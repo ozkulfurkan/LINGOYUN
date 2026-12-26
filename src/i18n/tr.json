@@ -397,16 +397,22 @@
   },
   "mini": {
     "worlds": {
-      "animals": "Hayvanlar",
-      "food": "Yiyecekler",
       "colors": "Renkler ve şekiller",
+      "numbers": "Sayılar",
+      "animals": "Hayvanlar",
+      "produce": "Meyve ve sebzeler",
       "body": "Vücudum",
+      "food": "Yiyecek ve içecek",
+      "toys": "Oyuncaklar",
+      "clothes": "Giysiler",
       "home": "Evim",
-      "nature": "Doğa"
+      "vehicles": "Taşıtlar",
+      "nature": "Doğa",
+      "opposites": "Zıtlıklar"
     },
     "homeHello": "Merhaba {{nickname}}! Hangi dünyaya gidelim?",
     "homeHelloSpoken": "Merhaba! Hangi dünyaya gidelim?",
-    "worldLabel": "{{world}} dünyası",
+    "worldLabel": "{{world}}, {{total}} yıldızdan {{done}} tanesi",
     "listen": "Hangisi?",
     "basket": "Sepete koy:",
     "read": "Resmin adını bul!",
@@ -441,7 +447,19 @@
     "missing": "Kim saklandı?",
     "missingBush": "Çalı",
     "train": "Sırayla trene bindir!",
-    "trainLabel": "Tren: {{count}} / {{total}} dolu"
+    "trainLabel": "Tren: {{count}} / {{total}} dolu",
+    "stages": {
+      "1": "Tanış",
+      "2": "Bul",
+      "3": "Hatırla",
+      "4": "Usta"
+    },
+    "stageLabel": "{{n}}. aşama: {{name}}",
+    "stageDone": "{{label}}, tamamlandı",
+    "stageLocked": "{{label}}, kilitli",
+    "nextStage": "Sonraki aşama",
+    "stageFinished": "Yeni yıldız kazandın!",
+    "topicFinished": "Bütün yıldızlar senin!"
   },
   "match": {
     "title": "Eşleri bul",
@@ -696,5 +714,14 @@
     "again": "Bir daha dinle, yapabilirsin!",
     "grow": "Harika! Şimdi bir kelime daha geliyor.",
     "replay": "Tekrar dinle"
+  },
+  "topics": {
+    "title": "{{nickname}} için konular",
+    "open": "Konuları seç: {{nickname}}",
+    "auto": "İlk 4 konu açık. Biri bitince sıradaki kendiliğinden açılır. İstersen konuları kendin seç.",
+    "own": "Konuları sen seçiyorsun. Yeni konular kendiliğinden açılmaz.",
+    "reset": "Kendiliğinden açılsın",
+    "stars": "{{total}} yıldızdan {{done}} tanesi",
+    "back": "Ayarlara dön"
   }
 }

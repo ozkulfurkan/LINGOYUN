@@ -49,12 +49,18 @@ const LINE_KEYS = [
   'mini.albumHello',
   'mini.pageFull',
   'mini.newStickers_one',
-  'mini.worlds.animals',
-  'mini.worlds.food',
   'mini.worlds.colors',
+  'mini.worlds.numbers',
+  'mini.worlds.animals',
+  'mini.worlds.produce',
   'mini.worlds.body',
+  'mini.worlds.food',
+  'mini.worlds.toys',
+  'mini.worlds.clothes',
   'mini.worlds.home',
+  'mini.worlds.vehicles',
   'mini.worlds.nature',
+  'mini.worlds.opposites',
 ];
 // "{{count}} yeni çıkartma!" for the counts a session can give (2, or 3 when perfect).
 const STICKER_COUNTS = [2, 3];

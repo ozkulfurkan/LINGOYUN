@@ -21,33 +21,60 @@ import {
   type MiniKind,
 } from './session';
 import { board, isAboard, nextPassenger, startTrain, trainGrade, trainHint } from './train';
-import { findWorld, miniWorlds } from './worlds';
+import { sessionWords } from './stickers';
+import { finishStageSession, topicState, type Topics } from './topics';
+import { cutStages, findWorld, miniWorlds, STAGE_COUNT, stagePool } from './worlds';
 
 const worlds = miniWorlds(content, 'tr-en');
 const animals = findWorld(content, 'tr-en', 'animals')!;
 const images = new Map(content.concepts.map((c) => [c.id, c.image]));
 
 describe('miniWorlds', () => {
-  it('has the six worlds of 50 words in course order, each with a cover picture', () => {
+  it('has twelve topics in course order, easy ones first, each with a cover picture', () => {
     expect(worlds.map((w) => w.id)).toEqual([
-      'animals',
-      'food',
       'colors',
+      'numbers',
+      'animals',
+      'produce',
       'body',
+      'food',
+      'toys',
+      'clothes',
       'home',
+      'vehicles',
       'nature',
+      'opposites',
     ]);
     for (const w of worlds) {
-      expect(w.concepts).toHaveLength(50);
       expect(w.cover).toBe(images.get(w.concepts[0]));
+      expect(w.stages).toHaveLength(STAGE_COUNT);
+      expect(w.stages.flat()).toEqual(w.concepts);
     }
     expect(findWorld(content, 'tr-en', 'space')).toBeUndefined();
+  });
+
+  it('keeps every topic to its own kind of thing', () => {
+    const kinds = (id: string) => [
+      ...new Set(findWorld(content, 'tr-en', id)!.concepts.map((c) => c.split('.')[0])),
+    ];
+    expect(kinds('nature')).toEqual(['nature']);
+    expect(kinds('body')).toEqual(['body']);
+    expect(kinds('numbers')).toEqual(['number']);
+    expect(kinds('home')).toEqual(['home']);
+  });
+
+  it('cuts words into even stages, or into the sizes given', () => {
+    const ids = Array.from({ length: 10 }, (_, i) => String(i));
+    expect(cutStages(ids).map((s) => s.length)).toEqual([3, 3, 2, 2]);
+    expect(cutStages(ids, [4, 4, 1, 1]).map((s) => s.length)).toEqual([4, 4, 1, 1]);
   });
 });
 
 describe('buildMiniSession', () => {
-  const session = (seed = 1, deck = {}, world = animals) =>
-    buildMiniSession({ world, deck, today: 100, rng: seededRng(seed) });
+  // The last stage plays every game.
+  const session = (seed = 1, deck = {}, world = animals, stage = STAGE_COUNT, met: string[] = []) =>
+    buildMiniSession({ world, stage, met, deck, today: 100, rng: seededRng(seed) });
+  const STAGES = [1, 2, 3, 4];
   const SEEDS = Array.from({ length: 30 }, (_, i) => i + 1);
   const ALL: MiniKind[] = [
     'balloon',
@@ -62,7 +89,7 @@ describe('buildMiniSession', () => {
     'train',
   ];
 
-  it('plays every game once, in an order that changes', () => {
+  it('the last stage plays every game once, in an order that changes', () => {
     const orders = SEEDS.map((seed) => session(seed).map((a) => a.kind));
     for (const order of orders) {
       expect(order).toHaveLength(SESSION_LENGTH);
@@ -119,20 +146,86 @@ describe('buildMiniSession', () => {
     }
   });
 
-  it('graded words are new ones in course order, each asked once', () => {
-    for (const seed of SEEDS) {
-      const s = session(seed);
-      const graded = s.filter((a) => isGraded(a.kind)).flatMap(activityWords);
-      expect(new Set(graded).size).toBe(graded.length);
-      const met = new Set(s.filter((a) => a.kind !== 'memory').flatMap(activityWords));
-      expect([...met].sort()).toEqual(animals.concepts.slice(0, met.size).sort());
+  it('every stage of every topic is a full, playable session with only words reached so far', () => {
+    for (const world of worlds) {
+      for (const stage of STAGES) {
+        for (const seed of SEEDS.slice(0, 8)) {
+          const s = session(seed, {}, world, stage);
+          const pool = stagePool(world, stage);
+          expect(s).toHaveLength(SESSION_LENGTH);
+          for (const a of s) {
+            const shown = [
+              ...activityWords(a),
+              ...('options' in a ? a.options : []),
+              ...(a.kind === 'missing' ? a.shown : []),
+            ];
+            expect(shown.every((id) => pool.includes(id))).toBe(true);
+            if (a.kind in OPTION_COUNT && 'options' in a) {
+              expect(new Set(a.options).size).toBe(
+                OPTION_COUNT[a.kind as keyof typeof OPTION_COUNT],
+              );
+            }
+            if (a.kind === 'missing') {
+              expect(new Set([...a.shown, ...a.options]).size).toBe(5);
+            }
+          }
+        }
+      }
     }
   });
 
-  it('asks due words first', () => {
-    const due = animals.concepts[40];
-    const [first] = session(1, recordAnswer({}, due, 'again', 100));
-    expect(activityWords(first)).toEqual([due]);
+  it('a stage is finished after one or two sessions in every topic', () => {
+    for (const world of worlds) {
+      for (const stage of STAGES) {
+        for (const seed of SEEDS.slice(0, 8)) {
+          let topics: Topics = {
+            progress: { [world.id]: { done: stage - 1, met: [] } },
+            chosen: null,
+          };
+          let sessions = 0;
+          for (let stageDone = false; !stageDone; sessions++) {
+            const { met } = topicState(topics, world.id);
+            const words = sessionWords(session(seed + sessions, {}, world, stage, met));
+            ({ topics, stageDone } = finishStageSession(topics, world, stage, words));
+            expect(sessions).toBeLessThan(2);
+          }
+        }
+      }
+    }
+  });
+
+  it('meets words by looking first: stage 1 listens only for a word it has shown', () => {
+    for (const seed of SEEDS) {
+      const s = session(seed, {}, animals, 1);
+      const at = s.findIndex((a) => a.kind === 'listen');
+      expect(at).toBeGreaterThan(0);
+      expect(s.slice(0, at).flatMap(activityWords)).toContain(activityWords(s[at])[0]);
+      expect(s.some((a) => a.kind === 'read')).toBe(false);
+    }
+  });
+
+  it('offers colors next to colors, never a blue circle for "blue"', () => {
+    const colors = findWorld(content, 'tr-en', 'colors')!;
+    for (const seed of SEEDS) {
+      for (const a of session(seed, {}, colors, 2)) {
+        if (!('options' in a) || a.kind === 'train' || a.kind === 'missing') continue;
+        expect(new Set(a.options.map((id) => id.split('.')[0])).size).toBe(1);
+      }
+    }
+  });
+
+  it('new words of the stage come first, then due ones of the same topic only', () => {
+    const due = animals.stages[0][5];
+    let deck: Deck = recordAnswer({}, due, 'again', 100);
+    deck = recordAnswer(deck, 'fruit.apple', 'again', 90);
+    // One new word left in this stage.
+    const met = animals.stages[1].slice(1);
+    for (const seed of SEEDS) {
+      const s = session(seed, deck, animals, 2, met);
+      expect(activityWords(s[0])).toEqual([animals.stages[1][0]]);
+      expect(activityWords(s[1])).toEqual([due]);
+      expect(s.flatMap(activityWords)).not.toContain('fruit.apple');
+    }
   });
 
   it('the train and the memory pairs use words already met in the session', () => {
@@ -157,11 +250,6 @@ describe('buildMiniSession', () => {
       for (let day = 0; day < 3; day++) deck = recordAnswer(deck, id, 'good', day);
     expect(train({})).toEqual([2, 3]);
     expect(train(deck)).toEqual([3, 4]);
-  });
-
-  it('is empty for a world too small to play', () => {
-    const tiny = { ...animals, concepts: animals.concepts.slice(0, 4) };
-    expect(session(1, {}, tiny)).toEqual([]);
   });
 });
 

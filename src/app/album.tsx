@@ -16,6 +16,7 @@ import {
   albumPage,
   isPageFull,
   miniWorlds,
+  openTopics,
   pageCount,
   type MiniWorld,
 } from '@/features/games/mini';
@@ -23,12 +24,13 @@ import { findCourse, isLanguageCode } from '@/features/languages';
 import { useActiveProfile } from '@/features/profiles';
 import { speakSequence } from '@/lib/speech';
 import { loadAlbum } from '@/storage/stickers';
+import { loadTopics } from '@/storage/topics';
 import { space, stroke, touchTarget, useTheme } from '@/theme';
 
 /** Stickers per row on a page. */
 const PER_ROW = 4;
 
-/** The sticker album of ages 2–7 (LNG-34): one page per world. */
+/** The sticker album of ages 2–7 (LNG-34): one page per topic. */
 export default function AlbumScreen() {
   const profile = useActiveProfile();
   const { world: start } = useLocalSearchParams<{ world?: string }>();
@@ -49,8 +51,13 @@ function Album({
   const { width } = useWindowDimensions();
   const course = findCourse(courseId)!;
   const uiLang = isLanguageCode(i18n.language) ? i18n.language : course.nativeLang;
-  const worlds = miniWorlds(content, courseId);
   const [album] = useState(() => loadAlbum(profileId));
+  // Topics the child can play, and any that already hold stickers.
+  const [worlds] = useState(() => {
+    const all = miniWorlds(content, courseId);
+    const open = openTopics(all, loadTopics(profileId, courseId));
+    return all.filter((w) => open.includes(w) || pageCount(album, w) > 0);
+  });
   // Opens on the asked page, else on the first page with a sticker.
   const [worldId, setWorldId] = useState(
     () =>

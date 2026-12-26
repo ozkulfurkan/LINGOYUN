@@ -8,7 +8,7 @@ import { CHARACTERS } from '@/components/art/characters';
 import { WordPicture } from '@/components/art/words/WordPicture';
 import { HomeArt } from '@/components/art/HomeArt';
 import { RiverHero, SettingsIcon } from '@/components/illustrations';
-import { AlbumIcon } from '@/components/mini/MiniParts';
+import { AlbumIcon, StageStars } from '@/components/mini/MiniParts';
 import { PressScale } from '@/components/PressScale';
 import { PrimaryButton } from '@/components/PrimaryButton';
 import { RiverMap } from '@/components/RiverMap';
@@ -18,7 +18,13 @@ import { ThemedText } from '@/components/ThemedText';
 import { pathOf } from '@/content';
 import { content } from '@/content/bundle';
 import { grammarTopics } from '@/content/grammar';
-import { miniCanStart, miniWorlds } from '@/features/games/mini';
+import {
+  miniCanStart,
+  miniWorlds,
+  openTopics,
+  STAGE_COUNT,
+  topicState,
+} from '@/features/games/mini';
 import { dailyReviewConcepts } from '@/features/games/multiple-choice/round';
 import { findCourse, isLanguageCode } from '@/features/languages';
 import { themeNodes } from '@/features/map';
@@ -41,10 +47,11 @@ import { loadGrammar } from '@/storage/grammar';
 import { loadPath } from '@/storage/path';
 import { loadProgress } from '@/storage/progress';
 import { loadDeck } from '@/storage/srs';
+import { loadTopics } from '@/storage/topics';
 import { space, stroke, touchTarget, useTheme } from '@/theme';
 
 // Sends unfinished setups to onboarding. Leveled profiles get the river map;
-// mini profiles (ages 2–7) get their picture worlds (LNG-33).
+// mini profiles (ages 2–7) get their picture topics (LNG-58).
 export default function HomeScreen() {
   const state = useProfiles();
   const step = onboardingStep(state);
@@ -81,14 +88,15 @@ function ComingSoon({ nickname }: { nickname: string }) {
 }
 
 /**
- * Ages 2–7: six big world cards, no text to read. Nehir greets the child out
- * loud; the first session is free, then a trial or subscription is needed.
+ * Ages 2–7: a big picture card per open topic with a star for each finished
+ * stage, no text to read. Nehir greets the child out loud; the first session is free, then a trial or subscription is needed.
  */
 function MiniHome({ profile }: { profile: Profile }) {
   const { t, i18n } = useTranslation();
   const { width } = useWindowDimensions();
   const access = useAccess();
   const worlds = miniWorlds(content, profile.courseId);
+  const [topics, setTopics] = useState(() => loadTopics(profile.id, profile.courseId));
   const [sessions, setSessions] = useState(() => loadProgress(profile.id).stats.sessions);
   const course = findCourse(profile.courseId);
   const uiLang = isLanguageCode(i18n.language) ? i18n.language : course?.nativeLang;
@@ -97,6 +105,7 @@ function MiniHome({ profile }: { profile: Profile }) {
   useFocusEffect(
     useCallback(() => {
       setSessions(loadProgress(profile.id).stats.sessions);
+      setTopics(loadTopics(profile.id, profile.courseId));
       if (!open || !uiLang) return;
       // Spoken without the nickname: that line is a recording (the screen shows the name).
       // Leaving the screen stops only this greeting, never the game it opens.
@@ -128,15 +137,18 @@ function MiniHome({ profile }: { profile: Profile }) {
         {t('mini.homeHello', { nickname: profile.nickname })}
       </ThemedText>
       <View style={styles.worlds}>
-        {worlds.map((world) => (
+        {openTopics(worlds, topics).map((world) => (
           <WorldCard
             key={world.id}
             cover={world.cover}
             label={t('mini.worldLabel', {
               world: t(`mini.worlds.${world.id}` as 'mini.worlds.animals'),
+              done: topicState(topics, world.id).done,
+              total: STAGE_COUNT,
             })}
+            done={topicState(topics, world.id).done}
             size={size}
-            onPress={() => router.push({ pathname: '/play/mini', params: { world: world.id } })}
+            onPress={() => router.push({ pathname: '/topic', params: { world: world.id } })}
           />
         ))}
       </View>
@@ -172,15 +184,18 @@ function NehirHello() {
   );
 }
 
-/** A world: its first word's picture on a big clay card. */
+/** A topic: its first word's picture on a big clay card, above its stars. */
 function WorldCard({
   cover,
   label,
+  done,
   size,
   onPress,
 }: {
   cover: string;
   label: string;
+  /** Finished stages. */
+  done: number;
   size: number;
   onPress: () => void;
 }) {
@@ -202,7 +217,8 @@ function WorldCard({
         },
       ]}
     >
-      <WordPicture image={cover} size={size * 0.8} />
+      <WordPicture image={cover} size={size * 0.68} />
+      <StageStars done={done} total={STAGE_COUNT} size={size * 0.15} />
     </PressScale>
   );
 }

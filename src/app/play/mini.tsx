@@ -13,6 +13,7 @@ import {
   HoldToExit,
   MemoryCardView,
   PictureCard,
+  StageStars,
   Sticker,
   WordCard,
 } from '@/components/mini/MiniParts';
@@ -33,7 +34,9 @@ import {
   buildMiniSession,
   choiceGrade,
   closeOpen,
+  currentStage,
   findWorld,
+  finishStageSession,
   flipCard,
   isFaceUp,
   isGraded,
@@ -41,13 +44,17 @@ import {
   miniCanStart,
   pickChoice,
   showHint,
+  STAGE_COUNT,
+  stagePool,
   START_CHOICE,
   startMemory,
   tapWord,
+  topicState,
   type ChoiceState,
   type MemoryState,
   type MiniActivity,
   type MiniKind,
+  type MiniWorld,
   type TrainState,
   awardStickers,
   sessionWords,
@@ -66,7 +73,8 @@ import { useAccess } from '@/lib/useAccess';
 import { loadProgress, saveProgress } from '@/storage/progress';
 import { loadDeck, saveDeck } from '@/storage/srs';
 import { loadAlbum, saveAlbum } from '@/storage/stickers';
-import { space, useTheme } from '@/theme';
+import { loadTopics, saveTopics } from '@/storage/topics';
+import { space, touchTarget, useTheme } from '@/theme';
 
 /** How long a non-matching memory pair stays face up before turning back. */
 const MISMATCH_MS = 1000;
@@ -75,10 +83,13 @@ function memoryFor(activity: MiniActivity | undefined): MemoryState | null {
   return activity?.kind === 'memory' ? startMemory(activity.pairs, seededRng(Date.now())) : null;
 }
 
-/** A session of picture games in one world, for ages 2–7 (LNG-33). */
+/** A session of picture games in one stage of a topic, for ages 2–7 (LNG-33, LNG-58). */
 export default function MiniGameScreen() {
   const profile = useActiveProfile();
-  const { world: worldId } = useLocalSearchParams<{ world?: string }>();
+  const { world: worldId, stage: asked } = useLocalSearchParams<{
+    world?: string;
+    stage?: string;
+  }>();
   const [round, setRound] = useState(0);
   // Checked once on the way in (the stored state, offline too): a finished
   // session's summary must not be taken away when the store answers later.
@@ -86,6 +97,13 @@ export default function MiniGameScreen() {
     () => !!profile && miniCanStart(currentAccess(), loadProgress(profile.id).stats.sessions),
   );
   const world = worldId ? findWorld(content, profile?.courseId ?? 'tr-en', worldId) : undefined;
+  // The stage asked for when it is open, else the one the child has reached.
+  const [stage, setStage] = useState(() => {
+    if (!profile || !worldId) return 1;
+    const reached = currentStage(loadTopics(profile.id, profile.courseId), worldId);
+    const wanted = Number(asked);
+    return Number.isInteger(wanted) && wanted >= 1 && wanted <= reached ? wanted : reached;
+  });
 
   if (!profile || profile.type !== 'mini' || !world || !allowed) return <Redirect href="/" />;
   return (
@@ -93,8 +111,12 @@ export default function MiniGameScreen() {
       key={round}
       profileId={profile.id}
       courseId={profile.courseId}
-      worldId={world.id}
-      onPlayAgain={() => setRound((r) => r + 1)}
+      world={world}
+      stage={stage}
+      onPlay={(next) => {
+        setStage(next);
+        setRound((r) => r + 1);
+      }}
     />
   );
 }
@@ -102,24 +124,30 @@ export default function MiniGameScreen() {
 type SessionProps = {
   profileId: string;
   courseId: CourseId;
-  worldId: string;
-  onPlayAgain: () => void;
+  world: MiniWorld;
+  stage: number;
+  /** Starts a new session in this stage. */
+  onPlay: (stage: number) => void;
 };
 
-function Session({ profileId, courseId, worldId, onPlayAgain }: SessionProps) {
+function Session({ profileId, courseId, world, stage, onPlay }: SessionProps) {
   const { t, i18n } = useTranslation();
   const course = findCourse(courseId)!;
   // Instructions in the language the app is shown in; words in the target language.
   const uiLang: LanguageCode = isLanguageCode(i18n.language) ? i18n.language : course.nativeLang;
   const [today] = useState(() => localDay(new Date()));
-  const [activities] = useState<MiniActivity[]>(() =>
-    buildMiniSession({
-      world: findWorld(content, courseId, worldId)!,
+  const [activities] = useState<MiniActivity[]>(() => {
+    const { done, met } = topicState(loadTopics(profileId, courseId), world.id);
+    return buildMiniSession({
+      world,
+      stage,
+      met: stage > done ? met : [],
       deck: loadDeck(profileId, courseId),
       today,
       rng: seededRng(Date.now()),
-    }),
-  );
+    });
+  });
+  const [stageDone, setStageDone] = useState(false);
   const [index, setIndex] = useState(0);
   const [choice, setChoice] = useState<ChoiceState>(START_CHOICE);
   const [memory, setMemory] = useState<MemoryState | null>(() => memoryFor(activities[0]));
@@ -214,7 +242,9 @@ function Session({ profileId, courseId, worldId, onPlayAgain }: SessionProps) {
         label={label}
         image={image}
         needsAccess={!miniCanStart(access, sessions)}
-        onPlayAgain={onPlayAgain}
+        stage={stage}
+        stageDone={stageDone}
+        onPlay={onPlay}
         uiLang={uiLang}
       />
     );
@@ -330,11 +360,16 @@ function Session({ profileId, courseId, worldId, onPlayAgain }: SessionProps) {
       wordsLearned: learnedCount(deck),
     });
     saveProgress(profileId, result.progress);
+    const words = sessionWords(activities);
+    const finished = finishStageSession(loadTopics(profileId, courseId), world, stage, words);
+    saveTopics(profileId, courseId, finished.topics);
+    setStageDone(finished.stageDone);
     // New stickers for the album (LNG-34): the words just played come first.
     const award = awardStickers({
       album: loadAlbum(profileId),
-      world: findWorld(content, courseId, worldId)!,
-      sessionWords: sessionWords(activities),
+      // Only words the child has already reached.
+      world: { ...world, concepts: stagePool(world, stage) },
+      sessionWords: words,
       perfect: result.reward.perfect,
       today,
       rng: seededRng(Date.now()),
@@ -744,7 +779,10 @@ type SummaryProps = {
   image: (id: string) => string | undefined;
   needsAccess: boolean;
   uiLang: LanguageCode;
-  onPlayAgain: () => void;
+  stage: number;
+  /** This session finished the stage: a new star. */
+  stageDone: boolean;
+  onPlay: (stage: number) => void;
 };
 
 /** All three characters cheer; "see you tomorrow" without pushing (kids-ux). */
@@ -756,7 +794,9 @@ function Summary({
   image,
   needsAccess,
   uiLang,
-  onPlayAgain,
+  stage,
+  stageDone,
+  onPlay,
 }: SummaryProps) {
   const { t } = useTranslation();
   const { colors } = useTheme();
@@ -772,6 +812,7 @@ function Summary({
     playFeedback('complete');
     return speakSequence(said);
   }, [said]);
+  const goesOn = stageDone && stage < STAGE_COUNT;
   const size = Math.min((width - space.xl * 2 - space.md * 2) / 3, 120);
   const cheerSize = Math.min((width - space.xl * 2) / 3, 150);
   return (
@@ -783,7 +824,10 @@ function Summary({
               // The first session is free; then a grown-up sees the plans (behind the gate).
               <PrimaryButton label={t('lock.parent')} onPress={() => router.replace('/paywall')} />
             ) : (
-              <PrimaryButton label={t('mini.again')} onPress={onPlayAgain} />
+              <PrimaryButton
+                label={t(goesOn ? 'mini.nextStage' : 'mini.again')}
+                onPress={() => onPlay(goesOn ? stage + 1 : stage)}
+              />
             )}
             <SecondaryButton label={t('mini.home')} onPress={() => goHome()} />
           </View>
@@ -799,6 +843,16 @@ function Summary({
         <ThemedText variant="title" accessibilityRole="header" style={styles.center}>
           {t('mini.done')}
         </ThemedText>
+        {stageDone ? (
+          <Bounce trigger={1}>
+            <View style={styles.star}>
+              <StageStars done={stage} total={STAGE_COUNT} size={touchTarget.mini * 0.7} />
+              <ThemedText variant="option" color="accentText" style={styles.center}>
+                {t(goesOn ? 'mini.stageFinished' : 'mini.topicFinished')}
+              </ThemedText>
+            </View>
+          </Bounce>
+        ) : null}
         {stickers.length > 0 ? (
           <View style={styles.stickers}>
             <ThemedText color="textMuted" style={styles.center}>
@@ -817,7 +871,7 @@ function Summary({
           <GemCount gems={reward.gems} />
         </View>
       </Screen>
-      {reward.perfect ? <Confetti /> : null}
+      {reward.perfect || stageDone ? <Confetti /> : null}
     </>
   );
 }
@@ -875,6 +929,10 @@ const styles = StyleSheet.create({
   },
   center: {
     textAlign: 'center',
+  },
+  star: {
+    alignItems: 'center',
+    gap: space.sm,
   },
   stickers: {
     gap: space.sm,

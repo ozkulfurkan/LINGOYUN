@@ -1,13 +1,14 @@
 import { Redirect, router } from 'expo-router';
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { StyleSheet, Switch, View } from 'react-native';
+import { StyleSheet, View } from 'react-native';
 
 import { ChoiceCard } from '@/components/ChoiceCard';
 import { PrimaryButton } from '@/components/PrimaryButton';
 import { Screen } from '@/components/Screen';
 import { SecondaryButton } from '@/components/SecondaryButton';
 import { ThemedText } from '@/components/ThemedText';
+import { ToggleRow } from '@/components/ToggleRow';
 import { closeGate } from '@/features/parental-gate';
 import { DIFFICULTIES, setDifficulty, type Difficulty } from '@/features/path';
 import {
@@ -57,12 +58,12 @@ function SettingsBody() {
       <ThemedText variant="title" accessibilityRole="header">
         {t('settings.title')}
       </ThemedText>
-      <Toggle
+      <ToggleRow
         label={t('settings.sound')}
         value={settings.sound}
         onChange={(sound) => update({ sound })}
       />
-      <Toggle
+      <ToggleRow
         label={t('settings.haptics')}
         value={settings.haptics}
         onChange={(haptics) => update({ haptics })}
@@ -174,32 +175,6 @@ function DifficultyPicker() {
   );
 }
 
-function Toggle({
-  label,
-  value,
-  onChange,
-}: {
-  label: string;
-  value: boolean;
-  onChange: (value: boolean) => void;
-}) {
-  const { colors } = useTheme();
-  return (
-    <View style={[styles.row, { borderTopColor: colors.border }]}>
-      <ThemedText variant="option" style={styles.grow}>
-        {label}
-      </ThemedText>
-      <Switch
-        accessibilityLabel={label}
-        value={value}
-        onValueChange={onChange}
-        trackColor={{ true: colors.correct, false: colors.surfaceShade }}
-        thumbColor={colors.surface}
-      />
-    </View>
-  );
-}
-
 function ProfileRow({ profile, active }: { profile: Profile; active: boolean }) {
   const { t } = useTranslation();
   const { colors } = useTheme();
@@ -212,6 +187,14 @@ function ProfileRow({ profile, active }: { profile: Profile; active: boolean }) 
           ? `${t(`settings.type.${profile.type}`)} · ${t('settings.active')}`
           : t(`settings.type.${profile.type}`)}
       </ThemedText>
+      {profile.type === 'mini' && !confirming ? (
+        <SecondaryButton
+          label={t('topics.open', { nickname: profile.nickname })}
+          onPress={() =>
+            router.push({ pathname: '/child-topics', params: { profile: profile.id } })
+          }
+        />
+      ) : null}
       {confirming ? (
         <>
           <ThemedText accessibilityRole="alert">
@@ -246,13 +229,6 @@ function ProfileRow({ profile, active }: { profile: Profile; active: boolean }) 
 }
 
 const styles = StyleSheet.create({
-  row: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: space.md,
-    borderTopWidth: stroke.thin,
-    paddingTop: space.md,
-  },
   grow: {
     flex: 1,
   },

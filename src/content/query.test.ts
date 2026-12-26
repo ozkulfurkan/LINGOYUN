@@ -18,12 +18,18 @@ describe('content queries', () => {
 
   it('lists units by profile type and level', () => {
     expect(unitsFor(content, 'tr-en', 'mini').map((u) => u.id)).toEqual([
-      'mini.animals',
-      'mini.food',
       'mini.colors',
+      'mini.numbers',
+      'mini.animals',
+      'mini.produce',
       'mini.body',
+      'mini.food',
+      'mini.toys',
+      'mini.clothes',
       'mini.home',
+      'mini.vehicles',
       'mini.nature',
+      'mini.opposites',
     ]);
     expect(unitsFor(content, 'tr-en', 'kid', 'L1').map((u) => u.id)).toContain('kid.l1.fruits');
     expect(unitsFor(content, 'tr-en', 'kid', 'L4')).toEqual([]);
@@ -31,17 +37,17 @@ describe('content queries', () => {
   });
 
   it('resolves a unit to concepts in order', () => {
-    const food = unitsFor(content, 'tr-en', 'mini').find((u) => u.id === 'mini.food')!;
+    const food = unitsFor(content, 'tr-en', 'mini').find((u) => u.id === 'mini.produce')!;
     expect(
       conceptsOf(content, food)
         .slice(0, 4)
         .map((c) => c.id),
-    ).toEqual(['fruit.apple', 'fruit.pear', 'fruit.cherry', 'fruit.grapes']);
+    ).toEqual(['fruit.apple', 'fruit.banana', 'fruit.orange', 'fruit.strawberry']);
   });
 
-  it('has 300 picture words in six worlds of 50 for mini', () => {
+  it('has 300 picture words in twelve topics for mini', () => {
     const worlds = unitsFor(content, 'tr-en', 'mini');
-    expect(worlds.map((u) => u.concepts.length)).toEqual([50, 50, 50, 50, 50, 50]);
+    expect(worlds).toHaveLength(12);
     const all = worlds.flatMap((u) => conceptsOf(content, u));
     expect(new Set(all.map((c) => c.id)).size).toBe(300);
     expect(all.every((c) => c.image && c.kind === 'word')).toBe(true);

@@ -7,13 +7,15 @@ import { renderRouter } from 'expo-router/testing-library';
 import AlbumScreen from '@/app/album';
 import HomeScreen from '@/app/index';
 import MiniGameScreen from '@/app/play/mini';
+import TopicScreen from '@/app/topic';
 import { content } from '@/content/bundle';
-import { SESSION_LENGTH, type MiniKind } from '@/features/games/mini';
+import { miniWorlds, SESSION_LENGTH, topicState, type MiniKind } from '@/features/games/mini';
 import { addProfile, deleteProfile, profilesStore } from '@/features/profiles';
 import i18n from '@/i18n';
 import { loadProgress, saveProgress } from '@/storage/progress';
 import { loadDeck } from '@/storage/srs';
 import { loadAlbum, saveAlbum } from '@/storage/stickers';
+import { loadTopics, saveTopics } from '@/storage/topics';
 import { clearTestAccess, startTestTrial } from '../test-support/access';
 
 jest.mock('expo-speech', () => ({
@@ -24,18 +26,34 @@ jest.mock('expo-speech', () => ({
 const ROUTES = {
   index: HomeScreen,
   'play/mini': MiniGameScreen,
+  topic: TopicScreen,
   album: AlbumScreen,
   paywall: () => null,
   'parent-gate': () => null,
 };
 
-function seedMini(): string {
+/** A 2–7 child who has finished `done` stages of every topic; after three, every game comes up. */
+function seedMini(done = 3): string {
   const added = profilesStore.update((s, d) =>
     addProfile(s, { nickname: 'Deniz', type: 'mini', courseId: 'tr-en' }, d),
   );
   if (!added.ok) throw new Error(added.error);
-  return added.value.activeId!;
+  const id = added.value.activeId!;
+  const progress = Object.fromEntries(
+    miniWorlds(content, 'tr-en').map((w) => [w.id, { done, met: [] }]),
+  );
+  saveTopics(id, 'tr-en', { progress, chosen: null });
+  return id;
 }
+
+const card = (id: string, done = 3) =>
+  i18n.t('mini.worldLabel', {
+    world: i18n.t(`mini.worlds.${id}` as 'mini.worlds.animals'),
+    done,
+    total: 4,
+  });
+const stageLabel = (n: 1 | 2 | 3 | 4) =>
+  i18n.t('mini.stageLabel', { n, name: i18n.t(`mini.stages.${n}`) });
 
 const spoken = () => jest.mocked(Speech.speak).mock.calls.map((c) => c[0]);
 const lastSpoken = () => spoken().at(-1) ?? '';
@@ -203,7 +221,7 @@ async function playUntil(kind: MiniKind) {
   while (kindNow() !== kind) await playActivity();
 }
 
-describe('ages 2–7: picture worlds (LNG-33)', () => {
+describe('ages 2–7: picture topics (LNG-33, LNG-58)', () => {
   beforeEach(async () => {
     await i18n.changeLanguage('tr');
     jest.mocked(Speech.speak).mockClear();
@@ -213,28 +231,55 @@ describe('ages 2–7: picture worlds (LNG-33)', () => {
     profilesStore.getState().profiles.forEach((p) => deleteProfile(p.id));
   });
 
-  it('shows six world cards and greets the child out loud', async () => {
+  it('shows the first four topics with their stars and greets the child out loud', async () => {
     startTestTrial();
-    seedMini();
+    seedMini(0);
     await renderRouter(ROUTES, { initialUrl: '/' });
-    for (const id of ['animals', 'food', 'colors', 'body', 'home', 'nature']) {
-      const world = i18n.t(`mini.worlds.${id}` as 'mini.worlds.animals');
-      expect(await screen.findByLabelText(i18n.t('mini.worldLabel', { world }))).toBeTruthy();
-    }
+    for (const id of ['colors', 'numbers', 'animals', 'produce'])
+      expect(await screen.findByLabelText(card(id, 0))).toBeTruthy();
+    expect(screen.queryByLabelText(card('body', 0))).toBeNull();
     // The screen shows the name; the spoken greeting is a recording without it.
     expect(screen.getByText('Merhaba Deniz! Hangi dünyaya gidelim?')).toBeTruthy();
     expect(spoken()).toContain('Merhaba! Hangi dünyaya gidelim?');
   });
 
-  it('opens a world and says the instruction, then the English word', async () => {
+  it('a topic shows four stages: the next one opens, later ones are locked', async () => {
     startTestTrial();
-    seedMini();
+    seedMini(1);
     await renderRouter(ROUTES, { initialUrl: '/' });
-    await press(i18n.t('mini.worldLabel', { world: i18n.t('mini.worlds.animals') }));
+    await press(card('animals', 1));
+    expect(spoken()).toContain('Hayvanlar');
+    expect(screen.getByLabelText(`${stageLabel(1)}, tamamlandı`)).toBeTruthy();
+    await press(`${stageLabel(3)}, kilitli`);
+    expect(screen).toHavePathname('/topic');
+    await press(stageLabel(2));
+    expect(screen).toHavePathname('/play/mini');
     expect(spoken()).toContain('Hangisi?');
     const word = lastSpoken();
     expect(screen.getByLabelText(labelOf(word))).toBeTruthy();
     expect(screen.queryByLabelText(i18n.t('mini.next'))).toBeNull();
+  });
+
+  it('finishing a stage gives a star and goes on to the next one', async () => {
+    startTestTrial();
+    const id = seedMini(0);
+    await renderRouter(ROUTES, { initialUrl: '/play/mini?world=numbers&stage=1' });
+    for (let i = 0; i < SESSION_LENGTH; i++) await playActivity();
+    expect(await screen.findByText(i18n.t('mini.stageFinished'))).toBeTruthy();
+    expect(topicState(loadTopics(id, 'tr-en'), 'numbers').done).toBe(1);
+    await press(i18n.t('mini.nextStage'));
+    expect(kindNow()).toBe('listen');
+    // The words of the first stage are 1–5; the second brings 6–10.
+    const numbers = miniWorlds(content, 'tr-en').find((w) => w.id === 'numbers')!;
+    expect(numbers.stages[1].map(englishWord)).toContain(lastSpoken());
+  });
+
+  it('a stage that is not open yet starts the one the child has reached', async () => {
+    startTestTrial();
+    const id = seedMini(0);
+    await renderRouter(ROUTES, { initialUrl: '/play/mini?world=numbers&stage=4' });
+    for (let i = 0; i < SESSION_LENGTH; i++) await playActivity();
+    expect(topicState(loadTopics(id, 'tr-en'), 'numbers').done).toBe(1);
   });
 
   it('a wrong picture asks again without ending anything; the right one moves on', async () => {
@@ -309,7 +354,8 @@ describe('ages 2–7: picture worlds (LNG-33)', () => {
     clearTestAccess();
     seedMini();
     await renderRouter(ROUTES, { initialUrl: '/' });
-    await press(i18n.t('mini.worldLabel', { world: i18n.t('mini.worlds.nature') }));
+    await press(card('animals'));
+    await press(stageLabel(4));
     for (let i = 0; i < SESSION_LENGTH; i++) await playActivity();
     expect(await screen.findByLabelText(i18n.t('lock.parent'))).toBeTruthy();
     expect(screen.queryByLabelText(i18n.t('mini.again'))).toBeNull();
@@ -327,11 +373,7 @@ describe('ages 2–7: picture worlds (LNG-33)', () => {
     await act(async () => {
       fireEvent(exit, 'longPress');
     });
-    expect(
-      await screen.findByLabelText(
-        i18n.t('mini.worldLabel', { world: i18n.t('mini.worlds.home') }),
-      ),
-    ).toBeTruthy();
+    expect(await screen.findByLabelText(card('animals'))).toBeTruthy();
   });
 
   it('a finished session sticks new stickers in the album and shows them', async () => {
@@ -361,8 +403,11 @@ describe('ages 2–7: picture worlds (LNG-33)', () => {
     await press(tr['animal.dog'].text);
     expect(lastSpoken()).toBe(content.languages.en.words['animal.dog'].text);
 
-    await press(i18n.t('mini.pageLabel', { world: i18n.t('mini.worlds.food'), count: 0 }));
-    expect(screen.getAllByLabelText(i18n.t('mini.emptySlot'))).toHaveLength(50);
+    // Pages of topics that are not open yet stay out of the album.
+    const page = (name: string) => i18n.t('mini.pageLabel', { world: name, count: 0 });
+    expect(screen.queryByLabelText(page(i18n.t('mini.worlds.food')))).toBeNull();
+    await press(page(i18n.t('mini.worlds.numbers')));
+    expect(screen.getAllByLabelText(i18n.t('mini.emptySlot'))).toHaveLength(20);
   });
 
   it('a full page cheers', async () => {

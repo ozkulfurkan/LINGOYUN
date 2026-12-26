@@ -2,7 +2,7 @@ import { planConcepts } from '@/features/games/multiple-choice/round';
 import { shuffle, type Rng } from '@/features/quiz/rng';
 import { learnedCount, type Deck, type Grade } from '@/features/srs';
 
-import type { MiniWorld } from './worlds';
+import { STAGE_COUNT, stagePool, type MiniWorld } from './worlds';
 
 /**
  * listen: hear a word, tap its picture among 4.
@@ -40,28 +40,44 @@ export const SESSION_LENGTH = 10;
 export const OPTION_COUNT = { listen: 4, read: 4, basket: 3, shadow: 3, balloon: 4 } as const;
 
 /**
- * Worlds whose pictures share one outline (colour swatches, body parts drawn
- * on the same child): their shadows look alike, so "listen" takes the place
- * of "shadow" there.
+ * Topics whose pictures share one outline (color swatches, body parts drawn on
+ * the same child, both halves of an opposite): their shadows look alike.
  */
-export const NO_SHADOW_WORLDS: readonly string[] = ['colors', 'body'];
-/** Plain colour swatches: four pieces of one colour are no puzzle. */
+export const NO_SHADOW_WORLDS: readonly string[] = ['colors', 'body', 'opposites'];
+/** Plain color swatches: four pieces of one color are no puzzle. */
 export const NO_JIGSAW_WORLDS: readonly string[] = ['colors'];
 
 /**
- * The session plan for a world. Every game comes up in every session, but in a
- * new order each time, so a child never knows what is behind the next door.
- * Fixed points: a listening game opens, a looking game follows every word game,
- * and the train waits until there are enough words to put on it.
+ * The games of a session, by stage (LNG-58):
+ * 1 meet: windows and puzzles show a word, then listening asks for it.
+ * 2 find: hear a word and find it, in balloons, a basket or shadows.
+ * 3 remember: memory, the train and "who is hiding".
+ * 4 master: every game once, with the written word.
+ * The order changes a little each time, so a child never knows what is behind
+ * the next door. A looking game keeps following a word game.
  */
-export function planFor(world: Pick<MiniWorld, 'id'>, rng: Rng): MiniKind[] {
-  const looks = shuffle(LOOK_KINDS, rng).map((kind): MiniKind =>
+export function planFor(world: Pick<MiniWorld, 'id'>, stage: number, rng: Rng): MiniKind[] {
+  const [look, puzzle] = shuffle(['fog', 'jigsaw'] as const, rng);
+  const [grab, drop] = shuffle(['balloon', 'basket'] as const, rng);
+  const plans: MiniKind[][] = [
+    [look, puzzle, 'listen', look, puzzle, 'listen', look, 'listen', puzzle, 'listen'],
+    ['listen', 'shadow', grab, drop, 'shadow', grab, 'listen', drop, 'shadow', grab],
+    ['missing', 'listen', grab, 'memory', 'missing', 'train', drop, 'missing', 'memory', 'train'],
+    masterPlan(rng, [grab, drop]),
+  ];
+  return plans[stage - 1].map((kind) =>
     (kind === 'shadow' && NO_SHADOW_WORLDS.includes(world.id)) ||
     (kind === 'jigsaw' && NO_JIGSAW_WORLDS.includes(world.id))
-      ? 'listen'
+      ? // "Who is hiding" already has its place in the last stage.
+        stage === STAGE_COUNT
+        ? 'listen'
+        : 'missing'
       : kind,
   );
-  const [first, second] = shuffle(['balloon', 'basket'] as const, rng);
+}
+
+function masterPlan(rng: Rng, [first, second]: readonly MiniKind[]): MiniKind[] {
+  const looks = shuffle(LOOK_KINDS, rng);
   const [middle, last] = shuffle([second, 'train'] as const, rng);
   return ['listen', looks[0], first, looks[1], middle, 'memory', looks[2], 'read', looks[3], last];
 }
@@ -75,67 +91,93 @@ export const MISSING_SHOWN = 3;
 /** A child who knows this many words gets three wagons (and four pictures) instead of two. */
 export const LONG_TRAIN_FROM = 10;
 
-type BuildInput = { world: MiniWorld; deck: Deck; today: number; rng: Rng };
+/** Before this activity stage 1 listens only for words it has just shown. */
+const MEET_FIRST = 6;
+
+type BuildInput = {
+  world: MiniWorld;
+  /** 1–4. */
+  stage: number;
+  /** New words of this stage met in earlier sessions; the others come first. */
+  met?: readonly string[];
+  deck: Deck;
+  today: number;
+  rng: Rng;
+};
 
 /**
- * A session in one world. Words to ask come in spaced-repetition order (due,
- * then new, then weakest); wrong options are other words of the same world.
- * The train, the memory pairs and the later looking games use words already
- * met in the session, so children meet them again.
+ * A session in one stage of a topic. The stage's new words come first, then
+ * words of the topic in spaced-repetition order (due, then weakest). Nothing
+ * from other topics or later stages ever shows up. The train, the memory pairs
+ * and "find the word" use words already met in the session.
  */
-export function buildMiniSession({ world, deck, today, rng }: BuildInput): MiniActivity[] {
-  const { concepts } = world;
-  const queue = planConcepts(deck, today, concepts);
-  // The missing game shows three pictures and offers two others.
-  if (concepts.length < MISSING_SHOWN + 2 || queue.length === 0) return [];
+export function buildMiniSession({
+  world,
+  stage,
+  met: metBefore = [],
+  deck,
+  today,
+  rng,
+}: BuildInput): MiniActivity[] {
+  const own = world.stages[stage - 1];
+  const pool = stagePool(world, stage);
+  const unmet = own.filter((id) => !metBefore.includes(id));
+  const inPool = Object.fromEntries(Object.entries(deck).filter(([id]) => pool.includes(id)));
+  const queue = [...new Set([...unmet, ...planConcepts(inPool, today, pool)])];
 
   const met: string[] = [];
+  const asked: string[] = [];
   const seen = new Set<MiniKind>();
-  let next = 0;
-  let again = 0;
-  const others = (not: readonly string[], count: number) =>
-    shuffle(
-      concepts.filter((id) => !not.includes(id)),
+  /** Other pictures; of the same kind first ("blue" among colors, not next to a blue circle). */
+  const others = (not: readonly string[], count: number) => {
+    const kindOf = (id: string) => id.split('.')[0];
+    const rest = shuffle(
+      pool.filter((id) => !not.includes(id)),
       rng,
-    ).slice(0, count);
+    );
+    const same = rest.filter((id) => kindOf(id) === kindOf(not[0] ?? ''));
+    return [...same, ...rest.filter((id) => !same.includes(id))].slice(0, count);
+  };
   const known = (count: number) => {
     const words = shuffle([...new Set(met)], rng);
     return [...words, ...others(words, count)].slice(0, count);
   };
-  const newWord = () => {
-    const id = queue[next % queue.length];
-    next += 1;
-    met.push(id);
-    return id;
+  /** The word used least in this session; never the same twice in a row. */
+  const leastUsed = (from: readonly string[], used: readonly string[]) => {
+    const times = (id: string) => used.filter((x) => x === id).length;
+    const last = used.at(-1);
+    const free = from.length > 1 ? from.filter((id) => id !== last) : from;
+    return free.reduce((best, id) => (times(id) < times(best) ? id : best));
   };
+  const nextWord = () => leastUsed(queue, met);
+  const metWord = () => (met.length > 0 ? leastUsed([...new Set(met)], asked) : nextWord());
 
-  return planFor(world, rng).map((kind, i): MiniActivity => {
+  return planFor(world, stage, rng).map((kind, i): MiniActivity => {
     const intro = !seen.has(kind);
     seen.add(kind);
     if (kind === 'memory') return { kind, intro, pairs: known(MEMORY_PAIRS) };
     if (kind === 'train') {
-      const long = learnedCount(deck) >= LONG_TRAIN_FROM;
+      const long = learnedCount(deck) >= LONG_TRAIN_FROM && pool.length > 3;
       const order = known(long ? 3 : 2);
       return { kind, intro, order, options: shuffle([...order, ...others(order, 1)], rng) };
     }
-    if (kind === 'fog' || kind === 'jigsaw' || kind === 'missing' || kind === 'shadow') {
-      // Early ones bring a new word, later ones one the child has just met.
-      const target = i < 5 ? newWord() : met[again++ % met.length];
-      if (kind === 'fog' || kind === 'jigsaw') return { kind, intro, target };
-      if (kind === 'missing') {
-        const extra = others([target], MISSING_SHOWN + 1);
-        return {
-          kind,
-          intro,
-          target,
-          shown: shuffle([target, ...extra.slice(0, MISSING_SHOWN - 1)], rng),
-          options: shuffle([target, ...extra.slice(MISSING_SHOWN - 1)], rng),
-        };
-      }
-      const rest = others([target], OPTION_COUNT.shadow - 1);
-      return { kind, intro, target, options: shuffle([target, ...rest], rng) };
+    const target =
+      kind === 'read' || (stage === 1 && kind === 'listen' && i < MEET_FIRST)
+        ? metWord()
+        : nextWord();
+    met.push(target);
+    if (isGraded(kind)) asked.push(target);
+    if (kind === 'fog' || kind === 'jigsaw') return { kind, intro, target };
+    if (kind === 'missing') {
+      const extra = others([target], MISSING_SHOWN + 1);
+      return {
+        kind,
+        intro,
+        target,
+        shown: shuffle([target, ...extra.slice(0, MISSING_SHOWN - 1)], rng),
+        options: shuffle([target, ...extra.slice(MISSING_SHOWN - 1)], rng),
+      };
     }
-    const target = newWord();
     const rest = others([target], OPTION_COUNT[kind] - 1);
     return { kind, intro, target, options: shuffle([target, ...rest], rng) };
   });

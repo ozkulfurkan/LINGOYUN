@@ -40,7 +40,7 @@ src/content/
 - `ageGroups`: kavramı görebilecek profil tipleri. `mini` içeren her kavramın **resmi olmalı**.
 - `alt`: doğru kabul edilen diğer cevaplar (eş anlamlı, farklı söyleyiş).
 - `review: true`: çeviri henüz bir insan tarafından kontrol edilmedi — uyarı verir, hata vermez.
-- **Ünite**: `mini` üniteleri tema dünyasıdır (seviye yok); `kid` ve `adult` üniteleri kursun bir seviyesine aittir.
+- **Ünite**: `mini` üniteleri konudur (seviye yok; kelimeler kolaydan zora, 4 aşama, istenirse `stageSizes`); `kid` ve `adult` üniteleri kursun bir seviyesine aittir.
 - Doğrulayıcının yakaladıkları: tekrar eden id, bozuk id, eksik çeviri, bilinmeyen kavram, yanlış dosyadaki cümle, boş/fazla boşluklu metin, yaş grubuna uymayan kavram, geçersiz seviye, boş ünite.
 
 - **Seviye kursa aittir**, kavrama değil. Bir kelime İngilizcede kolay, Almancada zor olabilir.

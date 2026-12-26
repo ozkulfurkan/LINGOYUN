@@ -147,5 +147,12 @@ Sesler `scripts/generate-sounds.mjs` ile sentezlenir. iOS'ta sessiz mod sesi kap
 
 ## Çocuk oyunları (LNG-53)
 
-- **2–7 oturumu (10 etkinlik):** dinle · buğulu cam · yapboz · kim saklandı · gölge · balon · sepet · tren · hafıza · kelimeyi bul. Sıra her oturumda karışır (`planFor`); dinleme hep başta, okuma ikinci yarıda. Bakma oyunları (buğu, yapboz, saklanan, gölge), hafıza ve tren tekrar destesine yazılmaz; tren tek bir not olarak taş kazandırabilir.
+- **2–7 konuları ve aşamaları (LNG-58):** 12 konu, her biri 4 aşama; kelimeler konunun içinde kolaydan zora (`stages`). Bir oturum 10 etkinlik (`planFor`):
+  - **1 Tanış:** buğulu cam ve yapboz kelimeyi gösterir, dinleme aynı kelimeyi sorar.
+  - **2 Bul:** dinle, balon, sepet, gölge.
+  - **3 Hatırla:** kim saklandı, hafıza, tren, araya balon ve sepet.
+  - **4 Usta:** on oyunun hepsi, yazılı kelimeyi bulma dahil.
+  - Aşamanın yeni kelimeleri önce gelir, sonra aynı konunun tekrarları. Başka konudan veya ileri aşamadan kelime çıkmaz; yanlış seçenekler önce aynı türden seçilir. Bütün yeni kelimeler çıkınca aşama biter (1–2 oturum) ve yıldız gelir.
+  - Çocuğa biten konular ve sıradaki 4 konu açıktır; veli `/child-topics` ekranında kendisi seçebilir (`topics.ts`).
+  - Bakma oyunları (buğu, yapboz, saklanan, gölge), hafıza ve tren tekrar destesine yazılmaz; tren tek bir not olarak taş kazandırabilir.
 - **7–12 serbest oyunlar (`/games`):** kelime avı, taştan taşa, doğru mu, harf dizme, cümle kurma, balık tut, hazine sandığı, eşini bul, sırayı tekrarla, hangisi farklı. Kelimeler `arcadeWords` ile yoldan gelir; "Hangisi farklı?" yol henüz yeterli grup vermiyorsa kolay 2–7 kelimeleriyle tamamlar. "Eşini bul" desteyi değiştirmez (hafıza ölçer). Can ve süre yok; "Doğru mu?"da yalnızca yanlışlar desteye yazılır.

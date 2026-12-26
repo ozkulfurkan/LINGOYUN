@@ -318,6 +318,46 @@ export function StickerSlot({ size, label }: { size: number; label: string }) {
   );
 }
 
+const STAR = 'M12 2 L14.9 8.6 L22 9.3 L16.6 14 L18.2 21 L12 17.3 L5.8 21 L7.4 14 L2 9.3 L9.1 8.6 Z';
+
+/** One star per stage: filled once the stage is finished, an outline before. */
+export function StageStars({ done, total, size }: { done: number; total: number; size: number }) {
+  const { colors } = useTheme();
+  return (
+    <View style={styles.stars}>
+      {Array.from({ length: total }, (_, i) => (
+        <Svg key={i} width={size} height={size} viewBox="0 0 24 24" accessible={false}>
+          <Path
+            d={STAR}
+            fill={i < done ? colors.reward : 'none'}
+            stroke={i < done ? colors.text : colors.textMuted}
+            strokeWidth={1.6}
+            strokeLinejoin="round"
+          />
+        </Svg>
+      ))}
+    </View>
+  );
+}
+
+/** A clay padlock on a stage that is not open yet. */
+export function StageLock({ size }: { size: number }) {
+  const { colors } = useTheme();
+  return (
+    <Svg width={size} height={size} viewBox="0 0 24 24" accessible={false}>
+      <Path
+        d="M7.5 11 V8 a4.5 4.5 0 0 1 9 0 V11"
+        fill="none"
+        stroke={colors.text}
+        strokeWidth={2.4}
+        strokeLinecap="round"
+      />
+      <Rect x={4.5} y={10.5} width={15} height={11} rx={3} fill={colors.reward} />
+      <Path d="M12 14.5 V17.5" stroke={colors.text} strokeWidth={2.2} strokeLinecap="round" />
+    </Svg>
+  );
+}
+
 /** An open album with a star on it: the way to the sticker album from home. */
 export function AlbumIcon({ size }: { size: number }) {
   const { colors } = useTheme();
@@ -357,6 +397,10 @@ export function HoldToExit({ onExit }: { onExit: () => void }) {
 }
 
 const styles = StyleSheet.create({
+  stars: {
+    flexDirection: 'row',
+    gap: space.xs,
+  },
   card: {
     minWidth: touchTarget.mini,
     minHeight: touchTarget.mini,

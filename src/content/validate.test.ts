@@ -102,6 +102,11 @@ describe('validateContent', () => {
       /not meant for mini/,
     ],
     ['bad level', (b) => (b.courses[0].units[1].level = 'L99'), /level must be one of/],
+    [
+      'stage sizes that miss words',
+      (b) => (b.courses[0].units[0].stageSizes = [1, 1, 1, 1]),
+      /stageSizes add up to 4/,
+    ],
     ['mini with level', (b) => (b.courses[0].units[0].level = 'L1'), /have no level/],
     ['empty unit', (b) => (b.courses[0].units[1].concepts = []), /no concepts/],
     [

@@ -397,16 +397,22 @@
   },
   "mini": {
     "worlds": {
-      "animals": "Animals",
-      "food": "Food",
       "colors": "Colours and shapes",
+      "numbers": "Numbers",
+      "animals": "Animals",
+      "produce": "Fruit and vegetables",
       "body": "My body",
+      "food": "Food and drinks",
+      "toys": "Toys",
+      "clothes": "Clothes",
       "home": "My home",
-      "nature": "Nature"
+      "vehicles": "Vehicles",
+      "nature": "Nature",
+      "opposites": "Opposites"
     },
     "homeHello": "Hello {{nickname}}! Which world shall we visit?",
     "homeHelloSpoken": "Hello! Which world shall we visit?",
-    "worldLabel": "{{world}} world",
+    "worldLabel": "{{world}}, {{done}} of {{total}} stars",
     "listen": "Which one?",
     "basket": "Put it in the basket:",
     "read": "Find the picture's name!",
@@ -441,7 +447,19 @@
     "missing": "Who is hiding?",
     "missingBush": "Bush",
     "train": "Put them on the train in order!",
-    "trainLabel": "Train: {{count}} of {{total}} full"
+    "trainLabel": "Train: {{count}} of {{total}} full",
+    "stages": {
+      "1": "Meet",
+      "2": "Find",
+      "3": "Remember",
+      "4": "Master"
+    },
+    "stageLabel": "Stage {{n}}: {{name}}",
+    "stageDone": "{{label}}, finished",
+    "stageLocked": "{{label}}, locked",
+    "nextStage": "Next stage",
+    "stageFinished": "You got a new star!",
+    "topicFinished": "All the stars are yours!"
   },
   "match": {
     "title": "Find the pairs",
@@ -696,5 +714,14 @@
     "again": "Listen once more, you can do it!",
     "grow": "Great! Now one more word is coming.",
     "replay": "Listen again"
+  },
+  "topics": {
+    "title": "Topics for {{nickname}}",
+    "open": "Choose topics: {{nickname}}",
+    "auto": "The first 4 topics are open. When one is finished, the next opens on its own. You can also choose them yourself.",
+    "own": "You choose the topics. New ones do not open on their own.",
+    "reset": "Open them automatically",
+    "stars": "{{done}} of {{total}} stars",
+    "back": "Back to settings"
   }
 }

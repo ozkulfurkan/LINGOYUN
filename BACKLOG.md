@@ -414,6 +414,20 @@ Etiketler: **BULUT** (bulutta doğrulanabilir) · **CİHAZ** (gerçek cihaz test
     2. 2–7 profilinde çıkartma albümünü, 7–12 profilinde Oyunlar, hikâye ve bir basamağı aç: kaydırma hiçbirini kapatmamalı, çarpı kapatmalı.
     3. Android'de aynı ekranlarda geri hareketini (veya tuşunu) dene: bir şey olmamalı.
     4. Yetişkin profilinde kaydırma eskisi gibi geri götürmeli.
+- [~] **LNG-58** CİHAZ — 2–7 yaş: 6 karışık dünya yerine 12 konu, her konuda 4 aşama (Furkan, 2026-12-26: "içerikler tutarlı değil… sayılar, hayvanlar gibi konularla başlasak, 4 aşama olsun basitten zora"; plan onaylandı).
+  - ✅ Konular: renkler ve şekiller, sayılar, hayvanlar, meyve ve sebzeler, vücudum, yiyecek ve içecek, oyuncaklar, giysiler, evim, taşıtlar, doğa, zıtlıklar. Aynı 300 kelime ve resim, kolaydan zora sıralı.
+  - ✅ Aşamalar: Tanış, Bul, Hatırla, Usta. Bir aşama 1–2 oturumda biter ve yıldız kazandırır; biten aşama yeniden oynanabilir, sonrakiler kilitli.
+  - ✅ İlk 4 konu açık; biri bitince sıradaki açılır. Veli, ayarlardaki "Konuları seç" ile konuları kendisi açıp kapatabilir.
+  - ✅ Hata düzeltildi: tekrar zamanı gelen kelime başka konudan da olsa oyuna giriyordu (Hayvanlar'da elma gibi).
+  - ✅ Çıkartmalar ve öğrenilen kelimeler korunur. Albümde yalnızca açık veya çıkartması olan konuların sayfası görünür.
+  - Furkan: yeni konu adlarının sesi için `npm run voices` (o zamana kadar telefonun sesi okur).
+  - Cihazda nasıl test edilir:
+    1. 2–7 profilinde ana sayfada 4 konu kartı ve altlarında 4 boş yıldız görünmeli.
+    2. "Sayılar"a gir: 1. aşama sarı, diğerleri kilitli olmalı; kilitliye dokununca bir şey olmamalı.
+    3. 1. aşamayı bitir: yalnızca 1–5 sorulmalı, sonunda yıldız ve "Sonraki aşama" düğmesi gelmeli.
+    4. Ayarlar → "Konuları seç": bir konuyu kapat, birini aç; ana sayfa değişmeli. "Kendiliğinden açılsın" eski hâline döndürmeli.
+    5. Aşamaların zorluğu çocuğa uygun mu, bir oturum uzun geliyor mu?
+- [ ] **LNG-59** CİHAZ — Çocuk hikâyeleri hareketli olsun (Furkan, 2026-12-26: "çocuk hikâyelerini animasyon haline getirelim"). Sahneler kil tarzı SVG + Reanimated; okunan cümleyle birlikte canlanır (zamanlar `timings.json`'da). Önce tek hikâyeyle örnek, Furkan beğenirse kalan 11'i.
 
 ## Faz 7 — Yayın
 

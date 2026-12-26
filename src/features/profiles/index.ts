@@ -5,6 +5,7 @@ import { removeStories } from '@/storage/stories';
 import { removeProgress } from '@/storage/progress';
 import { removeDecks } from '@/storage/srs';
 import { removeAlbum } from '@/storage/stickers';
+import { removeTopics } from '@/storage/topics';
 
 import { getActiveProfile, removeProfile } from './profiles';
 import { createProfilesStore, useProfilesState } from './store';
@@ -35,4 +36,5 @@ export function deleteProfile(id: string): void {
   removeGrammar(id);
   removeStories(id);
   removeAlbum(id);
+  removeTopics(id);
 }
