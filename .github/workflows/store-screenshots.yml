@@ -1,0 +1,52 @@
+# Takes the App Store screenshots on a real iOS simulator with sample data.
+# Runs only on the store-screenshots branch; the result is a build artifact.
+name: Store screenshots
+on:
+  push:
+    branches: [store-screenshots]
+permissions:
+  contents: read
+jobs:
+  capture:
+    runs-on: macos-26
+    timeout-minutes: 75
+    env:
+      SENTRY_DISABLE_AUTO_UPLOAD: 'true'
+      MAESTRO_CLI_NO_ANALYTICS: '1'
+      TZ: Europe/Istanbul
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm }
+      - run: npm ci --no-audit --no-fund
+      - run: node scripts/capture/patch.mjs
+      - uses: actions/cache@v4
+        id: app
+        with:
+          path: build/LINGOYUN.app
+          key: sim-app-${{ hashFiles('package-lock.json', 'app.config.ts', 'src/**', 'assets/**') }}
+      - name: Build for the simulator
+        if: steps.app.outputs.cache-hit != 'true'
+        run: |
+          set -o pipefail
+          xcodebuild -version
+          npx expo prebuild -p ios --no-install
+          (cd ios && pod install)
+          xcodebuild -workspace ios/LINGOYUN.xcworkspace -scheme LINGOYUN -configuration Release \
+            -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' ARCHS=arm64 \
+            -derivedDataPath dd CODE_SIGNING_ALLOWED=NO > xcode.log 2>&1 || { grep -E "error:|FAILED" xcode.log | head -40; tail -40 xcode.log; exit 1; }
+          mkdir -p build && cp -R dd/Build/Products/Release-iphonesimulator/LINGOYUN.app build/
+      - name: Capture
+        run: |
+          curl -fsSL https://get.maestro.mobile.dev | bash || true
+          export PATH="$HOME/.maestro/bin:$PATH"
+          xcrun simctl list devices available | grep iPhone
+          UDID=$(xcrun simctl list devices available | grep -m1 'iPhone 17 Pro Max' | grep -oE '[0-9A-F-]{36}')
+          xcrun simctl boot "$UDID" && xcrun simctl bootstatus "$UDID"
+          xcrun simctl spawn booted defaults write -g AppleLanguages -array tr-TR
+          xcrun simctl status_bar booted override --time 09:41 --batteryState charged --batteryLevel 100 --cellularBars 4 --wifiBars 3
+          xcrun simctl install booted build/LINGOYUN.app
+          bash scripts/capture/capture.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: shots, path: shots, retention-days: 7 }
