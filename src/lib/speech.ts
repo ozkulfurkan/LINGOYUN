@@ -1,12 +1,19 @@
 import * as Speech from 'expo-speech';
 
 import { getLanguage, type LanguageCode } from '@/features/languages';
+import { partAt } from '@/features/stories/reader';
 
 import { loadAudio, type AudioPlayerLike } from './sound';
 import { VOICE_CLIPS } from './voiceClips';
 
 /** Speech rate of the "listen slowly" button: half the normal speed. */
 export const SLOW_RATE = 0.5;
+/** The same for a recorded story: slower than this, a real voice starts to drag. */
+export const SLOW_NARRATION = 0.75;
+/** How often a playing story reports where it is (ms), so the mark follows the voice. */
+const NARRATION_TICK_MS = 100;
+/** A recording that has not started by then hands over to the phone's voice. */
+const NARRATION_START_MS = 4_000;
 /** A clip that never reports its end must not block what comes after it. */
 const CLIP_TIMEOUT_MS = 8_000;
 
@@ -166,6 +173,82 @@ export function readAloud(
     if (run === generation) onDone?.();
   })();
   return cancelFor(run);
+}
+
+/** One recording of a whole text; `starts` are the sentence times in seconds. */
+export type Narration = { source: number; starts: readonly number[] };
+
+type NarrateOptions = Omit<ReadAloudOptions, 'slow'> & {
+  /** Sentence to start with. */
+  from?: number;
+  slow?: boolean;
+  /** The recording cannot be played; called instead of onDone, with the sentence reached. */
+  onFail?: (index: number) => void;
+};
+
+/**
+ * Plays a recorded story from one sentence to the end without gaps and reports
+ * each sentence as the voice reaches it. stopSpeaking() ends it without onDone.
+ */
+export function narrate(
+  { source, starts }: Narration,
+  { from = 0, slow = false, onPart, onDone, onFail }: NarrateOptions = {},
+): CancelSpeech {
+  stopSpeaking();
+  const run = generation;
+  const cancel = cancelFor(run);
+  let part = from;
+  let over = false;
+  const end = (then?: () => void) => {
+    if (over) return;
+    over = true;
+    clearTimeout(watchdog);
+    subscription?.remove();
+    if (run !== generation) return;
+    stopSpeaking();
+    then?.();
+  };
+  const fail = () => end(() => onFail?.(part));
+  const watchdog = setTimeout(fail, NARRATION_START_MS);
+  let subscription: { remove(): void } | undefined;
+  // Leaves this call first, so the caller has set its state before any callback.
+  void Promise.resolve().then(() => {
+    if (run !== generation) return end();
+    try {
+      const player = loadAudio()?.createAudioPlayer(source, { updateInterval: NARRATION_TICK_MS });
+      if (!player?.addListener) return fail();
+      current = player;
+      onPart?.(from);
+      let placed = from === 0;
+      subscription = player.addListener('playbackStatusUpdate', (status) => {
+        if (run !== generation) return end();
+        if (status.error) return fail();
+        if (status.didJustFinish) return end(onDone);
+        const time = status.currentTime ?? 0;
+        if (!status.isLoaded) return;
+        // A jump asked for before loading can get lost: ask once more.
+        if (!placed) {
+          placed = true;
+          if (time < starts[from] - 0.5) {
+            player.seekTo(starts[from]);
+            return;
+          }
+        }
+        if (time > 0) clearTimeout(watchdog);
+        const now = partAt(starts, time);
+        if (now > part) {
+          part = now;
+          onPart?.(now);
+        }
+      });
+      if (slow) player.setPlaybackRate?.(SLOW_NARRATION, 'high');
+      if (from > 0) player.seekTo(starts[from]);
+      player.play();
+    } catch {
+      fail();
+    }
+  });
+  return cancel;
 }
 
 function say({ text, language, pitch }: SpokenPart, slow = false): Promise<void> {

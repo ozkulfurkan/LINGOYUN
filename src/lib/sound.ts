@@ -19,11 +19,19 @@ export type AudioPlayerLike = {
   seekTo(seconds: number): unknown;
   addListener?(
     event: 'playbackStatusUpdate',
-    listener: (status: { didJustFinish: boolean }) => void,
+    listener: (status: AudioStatusLike) => void,
   ): { remove(): void };
+  setPlaybackRate?(rate: number, pitchCorrectionQuality?: 'low' | 'medium' | 'high'): void;
+};
+export type AudioStatusLike = {
+  didJustFinish: boolean;
+  /** Seconds from the start. */
+  currentTime?: number;
+  isLoaded?: boolean;
+  error?: string | null;
 };
 type AudioModule = {
-  createAudioPlayer(source: number): AudioPlayerLike;
+  createAudioPlayer(source: number, options?: { updateInterval?: number }): AudioPlayerLike;
   setAudioModeAsync(mode: { playsInSilentMode: boolean }): Promise<void>;
 };
 

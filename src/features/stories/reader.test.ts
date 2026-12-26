@@ -1,4 +1,4 @@
-import { bubblePosition, markRead, parseReadStories, storySentences } from './reader';
+import { bubblePosition, markRead, parseReadStories, partAt, storySentences } from './reader';
 import type { Story } from './types';
 
 const story: Story = {
@@ -59,5 +59,12 @@ describe('story reader', () => {
     expect(markRead(markRead([], 'a'), 'a')).toEqual(['a']);
     expect(parseReadStories(['a', 3, 'a', 'b'])).toEqual(['a', 'b']);
     expect(parseReadStories({})).toEqual([]);
+  });
+});
+
+describe('partAt', () => {
+  it('finds the sentence being read at a moment of the recording', () => {
+    const starts = [0, 2.5, 6];
+    expect([0, 2.3, 2.5, 5.8, 6, 99].map((s) => partAt(starts, s))).toEqual([0, 0, 1, 1, 2, 2]);
   });
 });

@@ -41,3 +41,11 @@ export function parseReadStories(raw: unknown): string[] {
 export function markRead(read: readonly string[], id: string): string[] {
   return read.includes(id) ? [...read] : [...read, id];
 }
+
+/** The sentence being read `time` seconds into a recording; `starts` ascend from 0. */
+export function partAt(starts: readonly number[], time: number): number {
+  let part = 0;
+  // A tick early rather than late: the eye should already be there.
+  while (part + 1 < starts.length && starts[part + 1] <= time + 0.1) part++;
+  return part;
+}

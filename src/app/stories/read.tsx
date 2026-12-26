@@ -9,6 +9,7 @@ import {
   type ScrollViewInstance,
 } from 'react-native';
 
+import { StoryArt } from '@/components/art/StoryArt';
 import { CloseButton } from '@/components/GameChrome';
 import { SpeakerIcon } from '@/components/illustrations';
 import { PressScale } from '@/components/PressScale';
@@ -18,6 +19,7 @@ import { SecondaryButton } from '@/components/SecondaryButton';
 import { ThemedText } from '@/components/ThemedText';
 import { WordBubble } from '@/components/WordBubble';
 import { findStory, storyDictionary } from '@/content/stories';
+import { narrationOf } from '@/content/stories/audio';
 import { findCourse, type CourseId, type LanguageCode } from '@/features/languages';
 import { useActiveProfile } from '@/features/profiles';
 import {
@@ -30,7 +32,7 @@ import {
 } from '@/features/stories';
 import { playFeedback } from '@/lib/feedback';
 import { levelName } from '@/lib/levelName';
-import { readAloud, speak, stopSpeaking } from '@/lib/speech';
+import { narrate, readAloud, speak, stopSpeaking } from '@/lib/speech';
 import { loadReadStories, saveReadStories } from '@/storage/stories';
 import { space, stroke, touchTarget, useTheme } from '@/theme';
 
@@ -68,6 +70,7 @@ function Reader({
   const scrollRef = useRef<ScrollViewInstance | null>(null);
   const paragraphY = useRef<number[]>([]);
   const dictionary = storyDictionary();
+  const narration = narrationOf(story.id);
 
   // Leaving the screen stops the voice.
   useEffect(() => stopSpeaking, []);
@@ -80,27 +83,32 @@ function Reader({
       scrollRef.current?.scrollTo({ y: Math.max(0, y - space.xl), animated: true });
   }, [current, sentences]);
 
+  const finish = () => {
+    setPlaying(false);
+    setCurrent(null);
+    setFinished(true);
+    saveReadStories(profileId, courseId, markRead(loadReadStories(profileId, courseId), story.id));
+    playFeedback('correct');
+  };
+
+  /** Read by the phone's own voice: stories without a recording, or when it cannot play. */
+  const playByPhone = (from: number, slowly: boolean) =>
+    readAloud(
+      sentences.slice(from).map((s) => ({ text: s.target, language: target })),
+      { slow: slowly, onPart: (i) => setCurrent(from + i), onDone: finish },
+    );
+
   const play = (from: number, slowly = slow) => {
     setPlaying(true);
     setFinished(false);
-    readAloud(
-      sentences.slice(from).map((s) => ({ text: s.target, language: target })),
-      {
-        slow: slowly,
-        onPart: (i) => setCurrent(from + i),
-        onDone: () => {
-          setPlaying(false);
-          setCurrent(null);
-          setFinished(true);
-          saveReadStories(
-            profileId,
-            courseId,
-            markRead(loadReadStories(profileId, courseId), story.id),
-          );
-          playFeedback('correct');
-        },
-      },
-    );
+    if (!narration) return playByPhone(from, slowly);
+    narrate(narration, {
+      from,
+      slow: slowly,
+      onPart: setCurrent,
+      onDone: finish,
+      onFail: (i) => playByPhone(i, slowly),
+    });
   };
   const pause = () => {
     stopSpeaking();
@@ -208,6 +216,9 @@ function Reader({
       <View style={styles.header}>
         <CloseButton />
       </View>
+      <View style={styles.art}>
+        <StoryArt id={story.id} size={touchTarget.mini * 2.6} />
+      </View>
       <ThemedText variant="label" color="accentText">
         {`${levelName(t, story.band)} · ${story.summary}`}
       </ThemedText>
@@ -266,6 +277,9 @@ function Reader({
 const styles = StyleSheet.create({
   header: {
     flexDirection: 'row',
+  },
+  art: {
+    alignItems: 'center',
   },
   paragraph: {
     // Room between lines so a finger can pick one word.
