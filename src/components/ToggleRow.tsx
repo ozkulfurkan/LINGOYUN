@@ -2,7 +2,7 @@ import type { ReactNode } from 'react';
 import { StyleSheet, Switch, View } from 'react-native';
 
 import { ThemedText } from '@/components/ThemedText';
-import { space, stroke, useTheme } from '@/theme';
+import { space, stroke, touchTarget, useTheme } from '@/theme';
 
 type Props = {
   label: string;
@@ -12,14 +12,26 @@ type Props = {
   picture?: ReactNode;
   value: boolean;
   disabled?: boolean;
+  /** The line above the row; off inside a card that draws its own lines. */
+  divider?: boolean;
   onChange: (value: boolean) => void;
 };
 
 /** A setting that is on or off, for grown-ups' screens. */
-export function ToggleRow({ label, detail, picture, value, disabled = false, onChange }: Props) {
+export function ToggleRow({
+  label,
+  detail,
+  picture,
+  value,
+  disabled = false,
+  divider = true,
+  onChange,
+}: Props) {
   const { colors } = useTheme();
   return (
-    <View style={[styles.row, { borderTopColor: colors.border }]}>
+    <View
+      style={[styles.row, divider ? [styles.divider, { borderTopColor: colors.border }] : null]}
+    >
       {picture}
       <View style={styles.grow}>
         <ThemedText variant="option">{label}</ThemedText>
@@ -31,7 +43,8 @@ export function ToggleRow({ label, detail, picture, value, disabled = false, onC
         disabled={disabled}
         onValueChange={onChange}
         trackColor={{ true: colors.correct, false: colors.surfaceShade }}
-        thumbColor={colors.surface}
+        // Light in every theme; the dark theme's surface would vanish on the card.
+        thumbColor={colors.onSurfaceInverse}
       />
     </View>
   );
@@ -42,6 +55,9 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     gap: space.md,
+    minHeight: touchTarget.adult,
+  },
+  divider: {
     borderTopWidth: stroke.thin,
     paddingTop: space.md,
   },

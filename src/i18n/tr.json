@@ -203,13 +203,21 @@
       "2": "Orta",
       "3": "Zor",
       "title": "Zorluk",
-      "body": "Zor seçince daha çok yazar, daha uzun cümle kurarsın; kolay seçince daha çok şık çıkar. Oynadıkça kendiliğinden de ayarlanır."
+      "hint1": "Daha çok şık, daha az yazma. Oynadıkça kendiliğinden ayarlanır.",
+      "hint2": "Şık, yazma ve cümle kurma dengeli. Oynadıkça kendiliğinden ayarlanır.",
+      "hint3": "Daha çok yazma, daha uzun cümleler. Oynadıkça kendiliğinden ayarlanır."
     },
     "addChild": "Çocuğum için profil oluştur",
     "adult": "Yetişkin",
+    "learning": "Öğrenme · {{nickname}}",
+    "feel": "Ses ve titreşim",
+    "reading": "Okuma durumu",
+    "topics": "Konular",
+    "topicsDetail": "Hangi konular açık olsun?",
+    "deleteProfile": "Profili sil",
     "level": {
       "title": "Seviye",
-      "body": "Başka bir seviyeye geçebilirsin. Bu seviyede kaldığın yer saklanır."
+      "body": "Seviye değişince kalınan yer saklanır."
     }
   },
   "typing": {

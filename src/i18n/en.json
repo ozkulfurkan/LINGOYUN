@@ -203,13 +203,21 @@
       "2": "Medium",
       "3": "Hard",
       "title": "Difficulty",
-      "body": "Hard asks you to write more words and build longer sentences; easy gives more multiple choice. It also adjusts as you play."
+      "hint1": "More multiple choice, less writing. It adjusts as you play.",
+      "hint2": "A balance of choices, writing and sentences. It adjusts as you play.",
+      "hint3": "More writing, longer sentences. It adjusts as you play."
     },
     "addChild": "Create a profile for my child",
     "adult": "Adult",
+    "learning": "Learning · {{nickname}}",
+    "feel": "Sound and vibration",
+    "reading": "Reading stage",
+    "topics": "Topics",
+    "topicsDetail": "Which topics are open?",
+    "deleteProfile": "Delete profile",
     "level": {
       "title": "Level",
-      "body": "You can move to another level. Your place in this one is kept."
+      "body": "The place in each level is kept."
     }
   },
   "typing": {

@@ -2,7 +2,23 @@ import Svg, { Path } from 'react-native-svg';
 
 import { useTheme, type ColorTokens } from '@/theme';
 
-export type ButtonIconName = 'next' | 'again' | 'listen' | 'home' | 'play' | 'pause' | 'list';
+export type ButtonIconName =
+  | 'next'
+  | 'again'
+  | 'listen'
+  | 'home'
+  | 'play'
+  | 'pause'
+  | 'list'
+  | 'vibrate'
+  | 'ticket'
+  | 'book'
+  | 'swap'
+  | 'trash'
+  | 'add'
+  | 'right'
+  | 'down'
+  | 'up';
 
 const line = {
   fill: 'none',
@@ -11,7 +27,7 @@ const line = {
   strokeLinejoin: 'round',
 } as const;
 
-/** What a button does, for children who cannot read its label yet (LNG-60). */
+/** What a button or a settings row does; also for children who cannot read yet (LNG-60). */
 export function ButtonIcon({
   name,
   color,
@@ -58,6 +74,27 @@ export function ButtonIcon({
         strokeLinejoin="round"
       />
     ),
+    vibrate: <Path d="M14 6 H26 V34 H14 Z M6 14 V26 M34 14 V26" {...stroke} />,
+    ticket: (
+      <Path
+        d="M5 10 H35 V16 A4 4 0 0 0 35 24 V30 H5 V24 A4 4 0 0 0 5 16 Z M23 16 V24"
+        {...stroke}
+      />
+    ),
+    book: (
+      <Path d="M20 12 Q13 6 5 8 V30 Q13 28 20 33 Q27 28 35 30 V8 Q27 6 20 12 V33" {...stroke} />
+    ),
+    swap: <Path d="M7 14 H32 L25 7 M33 26 H8 L15 33" {...stroke} />,
+    trash: (
+      <Path
+        d="M7 11 H33 M15 11 V6 H25 V11 M10 11 L12 34 H28 L30 11 M17 18 V27 M23 18 V27"
+        {...stroke}
+      />
+    ),
+    add: <Path d="M20 7 V33 M7 20 H33" {...stroke} strokeWidth={5} />,
+    right: <Path d="M15 9 L26 20 L15 31" {...stroke} strokeWidth={5} />,
+    down: <Path d="M9 15 L20 26 L31 15" {...stroke} strokeWidth={5} />,
+    up: <Path d="M9 25 L20 14 L31 25" {...stroke} strokeWidth={5} />,
   }[name];
   return (
     <Svg width={size} height={size} viewBox="0 0 40 40" accessible={false}>

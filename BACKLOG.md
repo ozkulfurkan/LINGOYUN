@@ -484,6 +484,18 @@ Etiketler: **BULUT** (bulutta doğrulanabilir) · **CİHAZ** (gerçek cihaz test
     3. B2'nin son teması bitince "Akademik dil" açılmalı.
     4. Sınavda C1 veya C2 al → "Bu seviyeden öğrenmeye başla" → o seviyenin ilk teması açılmalı.
 
+- [~] **LNG-64** CİHAZ — Ayarlar sayfası sadeleşti (Furkan, 2026-12-27: "çok karmaşık duruyor").
+  - ✅ Dört grup, her biri tek kartta: Öğrenme (şu anki profil), Profiller, Ses ve titreşim, Abonelik.
+  - ✅ Seviye ve zorluk alt alta uzun liste değil, yan yana kutular; açıklama yalnızca seçili zorluğu anlatır.
+  - ✅ Profilin işlemleri (geç, okuma durumu, konular, sil) ada dokununca açılır. Çocuk oynarken okuma durumu ve konular en üstteki Öğrenme kartında.
+  - ✅ Ayarlardan başka profile geçince seviye ve zorluk artık yeni profilinkini gösterir (önceden eskisi kalabiliyordu). Koyu modda anahtarların topu görünür.
+  - Cihazda nasıl test edilir:
+    1. Yetişkin profiliyle Ayarlar'ı aç; açık ve koyu modda bak.
+    2. Seviye ve zorluğu değiştir, kapat, yeniden aç: seçimler kalmalı.
+    3. Profiller → bir çocuğun adına dokun → "Bu profile geç": üstteki kart o çocuğun adını ve seviyesini göstermeli.
+    4. "Profili sil" önce onay sormalı; "Vazgeç" hiçbir şeyi silmemeli.
+    5. Telefonun yazı boyutunu büyüt: kutulardaki yazılar taşmamalı.
+
 ## Faz 7 — Yayın
 
 - [x] **LNG-35** BULUT — Gizlilik politikası taslağı (KVKK, COPPA, GDPR-K), mağaza metinleri TR + EN.

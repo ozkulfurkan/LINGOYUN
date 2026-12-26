@@ -109,12 +109,13 @@ export function RiverHero() {
 }
 
 const ART_SIZE = 76;
+type ArtProps = { size?: number };
 
 /** Ages 2–7: chubby toy blocks and a ball. */
-export function MiniArt() {
+export function MiniArt({ size = ART_SIZE }: ArtProps) {
   const tones = useTones();
   return (
-    <Svg width={ART_SIZE} height={ART_SIZE} viewBox="0 0 76 76" accessible={false}>
+    <Svg width={size} height={size} viewBox="0 0 76 76" accessible={false}>
       <Defs>
         <ClayGradient id="a" tone={tones.sky} />
         <ClayGradient id="b" tone={tones.berry} />
@@ -131,11 +132,11 @@ export function MiniArt() {
 }
 
 /** A child who starts to read: a letter block and a pencil. */
-export function LettersArt() {
+export function LettersArt({ size = ART_SIZE }: ArtProps) {
   const tones = useTones();
   const { colors, text } = useTheme();
   return (
-    <Svg width={ART_SIZE} height={ART_SIZE} viewBox="0 0 76 76" accessible={false}>
+    <Svg width={size} height={size} viewBox="0 0 76 76" accessible={false}>
       <Defs>
         <ClayGradient id="a" tone={tones.lemon} />
         <ClayGradient id="b" tone={tones.berry} />
@@ -160,10 +161,10 @@ export function LettersArt() {
 }
 
 /** Ages 7–12: a kite on the wind. */
-export function KidArt() {
+export function KidArt({ size = ART_SIZE }: ArtProps) {
   const tones = useTones();
   return (
-    <Svg width={ART_SIZE} height={ART_SIZE} viewBox="0 0 76 76" accessible={false}>
+    <Svg width={size} height={size} viewBox="0 0 76 76" accessible={false}>
       <Defs>
         <ClayGradient id="a" tone={tones.mint} />
       </Defs>
@@ -185,10 +186,10 @@ export function KidArt() {
 }
 
 /** Adults: an open book. */
-export function AdultArt() {
+export function AdultArt({ size = ART_SIZE }: ArtProps) {
   const tones = useTones();
   return (
-    <Svg width={ART_SIZE} height={ART_SIZE} viewBox="0 0 76 76" accessible={false}>
+    <Svg width={size} height={size} viewBox="0 0 76 76" accessible={false}>
       <Defs>
         <ClayGradient id="a" tone={tones.berry} />
       </Defs>
