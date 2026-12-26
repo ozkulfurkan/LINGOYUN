@@ -1,7 +1,7 @@
 import type { ContentBundle } from '@/content';
 import { planConcepts } from '@/features/games/multiple-choice/round';
 import type { CourseId } from '@/features/languages';
-import { buildQuestion, type Question } from '@/features/quiz';
+import { buildQuestion, type Direction, type Question } from '@/features/quiz';
 import type { Rng } from '@/features/quiz/rng';
 import type { Deck, Grade } from '@/features/srs';
 
@@ -27,10 +27,25 @@ type StartInput = {
   today: number;
   words: readonly string[];
   rng: Rng;
+  /** Answers per row. */
+  choices?: number;
+  direction?: Direction;
 };
 
-/** Each row asks a word in the native language; the stones carry words to learn. */
-export function startCrossing({ bundle, courseId, deck, today, words, rng }: StartInput): Crossing {
+/**
+ * Each row asks a word and offers short answers. Stepping stones ask in the
+ * native language; "catch the fish" says a word to learn and shows meanings.
+ */
+export function startCrossing({
+  bundle,
+  courseId,
+  deck,
+  today,
+  words,
+  rng,
+  choices = STONES_PER_ROW,
+  direction = 'nativeToTarget',
+}: StartInput): Crossing {
   const rows: Question[] = [];
   for (const conceptId of planConcepts(deck, today, words)) {
     if (rows.length >= CROSSING_LENGTH) break;
@@ -38,12 +53,12 @@ export function startCrossing({ bundle, courseId, deck, today, words, rng }: Sta
       bundle,
       courseId,
       conceptId,
-      direction: 'nativeToTarget',
+      direction,
       distractorIds: words,
-      optionCount: STONES_PER_ROW,
+      optionCount: choices,
       rng,
     });
-    if (!row || row.options.length < STONES_PER_ROW) continue;
+    if (!row || row.options.length < choices) continue;
     if (row.options.some((o) => o.text.length > MAX_STONE_TEXT)) continue;
     rows.push(row);
   }

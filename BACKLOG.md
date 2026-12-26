@@ -370,6 +370,40 @@ Etiketler: **BULUT** (bulutta doğrulanabilir) · **CİHAZ** (gerçek cihaz test
     8. Doğru mu?: doğru cevapta kendiliğinden geçmeli, yanlışta gerçek anlamı gösterip beklemeli.
     9. Hareketi Azalt açıkken ve düşük seviye bir Android'de hepsini bir kez dene: takılma var mı?
 
+- [~] **LNG-54** CİHAZ — Yetişkin hikâyelerine gerçekçi insan sesi (Furkan, 2026-12-26: "şu anki ses gerçekçi ve akıcı değil").
+  - ✅ 16 yetişkin hikâyesi telefonun sesi yerine açık lisanslı (Apache 2.0) Kokoro-82M modeliyle önceden kaydedildi: masallar `af_heart`, makaleler `af_bella`. Hikâye başına tek ve kesintisiz dosya, toplam yaklaşık 6,4 MB. Uygulamanın içinde: internet, anahtar ya da kullanım ücreti yok. Yeniden üretmek: `scripts/story-voices.py`.
+  - ✅ Okunan cümle kayıtla birlikte işaretlenir (`src/content/stories/timings.json`); "Yavaş" kaydı 0,75 hızda çalar; kelimeye dokununca yine telefonun sesi. Kayıt çalmazsa telefonun sesine geçer.
+  - ✅ Kayıtlar bağımsız bir konuşma tanıyıcıyla metne karşı denetlendi; Hodja, Türkiye, cezve, Cai Lun okunuşları düzeltildi. Hikâye metni değişirse `audio.test.ts` uyarır.
+  - Çocuklar hep aynı (Azure) sesi duyar; bu sesler yalnız yetişkin hikâyelerinde. İstenirse çocuk hikâyeleri ve seviye sınavının dinleme bölümü de aynı yolla kaydedilebilir.
+  - Cihazda nasıl test edilir:
+    1. Telefonun sessiz anahtarını kapat (sessizdeyken kayıt duyulmaz). Yetişkin profili → Hikâyeler → "The Golden Goose" → Dinle: ses doğal mı, cümle işareti sesle birlikte mi ilerliyor?
+    2. Duraklat → Devam et: aynı cümleden sürmeli. Okurken "Yavaş": ses bozulmadan yavaşlamalı.
+    3. Uçak modunda dene: ses yine çalmalı. Okurken ekrandan çık: ses kesilmeli.
+    4. "The Pot That Had a Baby" ve "Volcanoes": Hodja ve Türkiye kulağa doğru geliyor mu?
+
+- [~] **LNG-55** CİHAZ — 7–12 "Oyunlar" sayfasına 5 oyun daha (Furkan, 2026-12-26).
+  - ✅ **Balık tut** (kelimeyi dinle, 4 balıktan doğrusunu yakala; yazısı ilk yanlıştan sonra çıkar), **Hazine sandığı** (harfleri bul; 3 yanlıştan sonra bir harf parlar), **Eşini bul** (6 çift hafıza kartı), **Sırayı tekrarla** (2'den 6 kelimeye büyüyen sıra), **Hangisi farklı?** (4 İngilizce kelimeden gruba uymayanı bul; resimler çözünce açılır, neden farklı olduğu söylenir). Süre ve ceza yok.
+  - ✅ Oyunlar sayfası büyük resimli iki sütun, toplam 10 oyun. Eşini bul hafıza ölçtüğü için tekrar planını değiştirmez.
+  - Önizleme: `docs/art-direction/kids-games-five-1.png`, `kids-games-five-2.png`. Yeni yerel paket yok.
+  - Cihazda nasıl test edilir:
+    1. Balık tut: yüzen balığa rahat dokunuluyor mu? Yanlış balık kaçmalı, doğru balık sevinmeli.
+    2. Hazine sandığı: bilerek 3 yanlış harfe bas; doğru bir harf parlamalı.
+    3. Eşini bul: kart dönüşü akıcı mı? Yanlış çift okunacak kadar açık kalıp kapanmalı.
+    4. Sırayı tekrarla: kart, kelimesi söylenirken yanmalı; sıra sana gelince dokunuş hemen algılanmalı.
+    5. Hangisi farklı?: resimler yalnız doğru cevaptan sonra gelmeli.
+    6. Her oyundan çıkınca Oyunlar sayfasına, oradan ana ekrana dönmeli.
+
+- [~] **LNG-56** CİHAZ — Yeni görseller ve kararlılık (Furkan, 2026-12-26).
+  - ✅ 7–12 temalarına 64 yeni kelime resmi (hayvan, yiyecek, okul, uzay, spor, müzik…); resimler bütün oyunlarda çıkar. `docs/art-direction/word-pictures-kid.png`
+  - ✅ 28 hikâyenin hepsine resim: yetişkinlere sırlı çini karoları, çocuklara oyun hamuru sahneleri (`docs/art-direction/story-pictures.png`). Ana ekran kartlarında çizilmiş simgeler.
+  - ✅ Düzeltildi: oyunlardan her çıkışta arkada bir ana ekran daha birikiyordu (bellek ve yavaşlama; Android'de geri tuşu eski ekranlara dönerdi). Artık tek ana ekran var (`src/lib/goHome.ts`, `__tests__/navigation.test.tsx`).
+  - ✅ Düzeltildi: profil değişince önceki profilin seçili teması ve sayıları bir an görünebiliyordu.
+  - ✅ Çökmede Expo'nun İngilizce teknik ekranı yerine "Küçük bir sorun oldu" ekranı: tekrar dene / ana sayfaya dön.
+  - Cihazda nasıl test edilir:
+    1. Android'de 5 oyun oynayıp çık, ana ekranda geri tuşuna bas: uygulama eski ekranları açmadan kapanmalı.
+    2. İki profil arasında geçiş yap: ana ekran hemen yeni profilin olmalı.
+    3. Hikâyeler listesini hızlı kaydır (açık ve koyu mod): takılma var mı?
+
 ## Faz 7 — Yayın
 
 - [x] **LNG-35** BULUT — Gizlilik politikası taslağı (KVKK, COPPA, GDPR-K), mağaza metinleri TR + EN.

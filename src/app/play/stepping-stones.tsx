@@ -105,6 +105,7 @@ function Game({ player, onPlayAgain }: { player: ArcadePlayer; onPlayAgain: () =
         correct={crossing.grades.filter((g) => g !== 'again').length}
         total={crossing.grades.length}
         onPlayAgain={onPlayAgain}
+        doneTo="/games"
       />
     );
   }

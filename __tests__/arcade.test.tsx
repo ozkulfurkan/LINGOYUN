@@ -72,12 +72,23 @@ describe('free games for ages 7–12 (LNG-53)', () => {
     profilesStore.getState().profiles.forEach((p) => deleteProfile(p.id));
   });
 
-  it('opens from the home screen of a child and lists five games', async () => {
+  it('opens from the home screen of a child and lists the games', async () => {
     seed('kid', 'L1');
     await renderRouter(ROUTES, { initialUrl: '/' });
     await press(`${i18n.t('arcade.open')}, ${i18n.t('arcade.home')}`);
     expect(await screen.findByText(i18n.t('arcade.intro'))).toBeTruthy();
-    for (const name of ['Kelime avı', 'Taştan taşa', 'Doğru mu?', 'Harf dizme', 'Cümle kurma']) {
+    for (const name of [
+      'Kelime avı',
+      'Taştan taşa',
+      'Doğru mu?',
+      'Harf dizme',
+      'Cümle kurma',
+      'Balık tut',
+      'Hazine sandığı',
+      'Eşini bul',
+      'Sırayı tekrarla',
+      'Hangisi farklı?',
+    ]) {
       expect(screen.getByText(name)).toBeTruthy();
     }
   });

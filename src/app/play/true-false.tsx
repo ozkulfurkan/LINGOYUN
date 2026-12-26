@@ -92,6 +92,7 @@ function Game({ player, onPlayAgain }: { player: ArcadePlayer; onPlayAgain: () =
         correct={grades.filter((g) => g !== 'again').length}
         total={grades.length}
         onPlayAgain={onPlayAgain}
+        doneTo="/games"
       />
     );
   }

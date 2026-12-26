@@ -5,6 +5,17 @@ import { seededRng } from '@/features/quiz/rng';
 import type { Deck } from '@/features/srs';
 
 import { arcadeWords, MIN_POOL } from './arcade';
+import { ECHO_CARDS, ECHO_END, echoDone, lightsUp, repeatCard, startEcho } from './echo';
+import {
+  currentSet,
+  groupOf,
+  nextSet,
+  ODD_CARDS,
+  ODD_LENGTH,
+  pickOdd,
+  startOdd,
+} from './odd-one-out';
+import { closePair, flip, PAIR_COUNT, pairGrades, pairsDone, startPairs } from './pairs';
 import {
   currentRow,
   CROSSING_LENGTH,
@@ -15,6 +26,16 @@ import {
   startCrossing,
   stepOn,
 } from './stepping-stones';
+import {
+  CHESTS_PER_ROUND,
+  currentChest,
+  hintKey,
+  isOpen,
+  KEY_COUNT,
+  nextChest,
+  startTreasure,
+  tryKey,
+} from './treasure';
 import {
   claimGrades,
   currentClaim,
@@ -210,5 +231,162 @@ describe('true or false', () => {
     r = judge(r, !currentClaim(r)!.isTrue);
     expect(verdict(r)).toBe(false);
     expect(claimGrades(r)).toEqual(['good', 'again']);
+  });
+});
+
+/** Every place on the path a child can stand on, sampled. */
+const PLACES = themes.flatMap((_, i) => (i % 3 === 0 ? [at(i)] : []));
+
+describe('pairs (LNG-55)', () => {
+  it('deals six clear pairs anywhere on the path', () => {
+    for (const [n, place] of PLACES.entries()) {
+      const b = startPairs({ ...base, words: arcadeWords(themes, place), rng: seededRng(n + 1) });
+      expect(b.cards).toHaveLength(PAIR_COUNT * 2);
+      expect(new Set(b.cards.map((c) => c.text)).size).toBe(PAIR_COUNT * 2);
+    }
+  });
+
+  it('keeps a pair, closes a miss, and ignores cards already up', () => {
+    let b = startPairs({ ...base, words: arcadeWords(themes, at(0)), rng: seededRng(3) });
+    const mate = b.cards.findIndex((c, i) => i > 0 && c.conceptId === b.cards[0].conceptId);
+    const other = b.cards.findIndex((c) => c.conceptId !== b.cards[0].conceptId);
+    b = flip(b, 0).state;
+    expect(flip(b, 0).result).toBe('ignored');
+    const missed = flip(b, other);
+    expect(missed.result).toBe('miss');
+    expect(closePair(missed.state).open).toEqual([]);
+    // The next card may be turned without waiting for the miss to close.
+    b = flip(missed.state, 0).state;
+    expect(b.open).toEqual([0]);
+    const hit = flip(b, mate);
+    expect(hit.result).toBe('match');
+    expect(flip(hit.state, mate).result).toBe('ignored');
+    b = hit.state;
+    for (const c of b.cards)
+      b.cards.forEach((d, i) => {
+        if (d.conceptId === c.conceptId) b = flip(b, i).state;
+      });
+    expect(pairsDone(b)).toBe(true);
+    expect(pairGrades(b)).toHaveLength(PAIR_COUNT);
+  });
+});
+
+describe('treasure chest (LNG-55)', () => {
+  it('locks six words with their own letters among the keys, anywhere on the path', () => {
+    for (const [n, place] of PLACES.entries()) {
+      const r = startTreasure({
+        ...base,
+        words: arcadeWords(themes, place),
+        rng: seededRng(n + 1),
+      });
+      expect(r.chests).toHaveLength(CHESTS_PER_ROUND);
+      for (const c of r.chests) {
+        expect(c.keys).toEqual(expect.arrayContaining(c.letters));
+        expect(new Set(c.keys).size).toBe(c.keys.length);
+        expect(c.keys.length).toBeLessThanOrEqual(KEY_COUNT);
+        expect(c.keys.length).toBeGreaterThanOrEqual(KEY_COUNT - 1);
+      }
+    }
+  });
+
+  it('opens with the right letters, hints after three misses and never locks the child out', () => {
+    let r = startTreasure({ ...base, words: arcadeWords(themes, at(0)), rng: seededRng(4) });
+    const chest = currentChest(r)!;
+    const wrong = chest.keys.filter((k) => !chest.letters.includes(k));
+    for (const k of wrong.slice(0, 3)) {
+      expect(hintKey(r)).toBeNull();
+      const step = tryKey(r, k);
+      expect(step.result).toBe('wrong');
+      r = step.state;
+    }
+    expect(hintKey(r)).toBe(chest.letters[0]);
+    expect(tryKey(r, wrong[0]).result).toBe('ignored');
+    for (const l of new Set(chest.letters)) r = tryKey(r, l).state;
+    expect(isOpen(r)).toBe(true);
+    expect(r.grades).toEqual(['hard']);
+    r = nextChest(r);
+    expect(r.tried).toEqual([]);
+    for (const l of new Set(currentChest(r)!.letters)) r = tryKey(r, l).state;
+    expect(r.grades).toEqual(['hard', 'good']);
+  });
+});
+
+describe('odd one out (LNG-55)', () => {
+  const spare = content.concepts.filter((c) => c.ageGroups.includes('mini')).map((c) => c.id);
+
+  it('three of a kind and one other, anywhere on the path', () => {
+    for (const [n, place] of PLACES.entries()) {
+      const words = arcadeWords(themes, place);
+      const { sets } = startOdd({ ...base, words, spare, rng: seededRng(n + 1) });
+      expect(sets).toHaveLength(ODD_LENGTH);
+      for (const s of sets) {
+        expect(new Set(s.cards.map((c) => c.word)).size).toBe(ODD_CARDS);
+        s.cards.forEach((c, i) => expect(groupOf(c.conceptId) === s.group).toBe(i !== s.odd));
+      }
+    }
+  });
+
+  it('leaves out words that fit two groups, and sentences', () => {
+    for (const id of ['animal.chicken', 'toy.toy_car', 'fruit.orange', 'kid_zoo.s1_lion_big'])
+      expect(groupOf(id)).toBeNull();
+    expect(groupOf('animal.cat')).toBe('animals');
+    expect(groupOf('kid_sports.trophy')).toBeNull();
+  });
+
+  it('lets the child try again after a miss', () => {
+    let r = startOdd({ ...base, words: arcadeWords(themes, at(0)), spare, rng: seededRng(2) });
+    const { odd } = currentSet(r)!;
+    const step = pickOdd(r, (odd + 1) % ODD_CARDS);
+    expect(step.result).toBe('wrong');
+    r = pickOdd(step.state, odd).state;
+    expect(r.grades).toEqual(['hard']);
+    expect(nextSet(r)).toMatchObject({ index: 1, wrong: [] });
+  });
+});
+
+describe('echo (LNG-55)', () => {
+  it('has six different cards anywhere on the path', () => {
+    for (const [n, place] of PLACES.entries()) {
+      const g = startEcho({ ...base, words: arcadeWords(themes, place), rng: seededRng(n + 1) });
+      expect(g.cards).toHaveLength(ECHO_CARDS);
+      expect([...g.order].sort()).toEqual([0, 1, 2, 3, 4, 5]);
+    }
+  });
+
+  it('grows by one word, says the new one without showing it, and helps after a miss', () => {
+    let g = startEcho({ ...base, words: arcadeWords(themes, at(0)), rng: seededRng(5) });
+    expect([lightsUp(g, 0), lightsUp(g, 1)]).toEqual([true, true]);
+    g = repeatCard(g, g.order[0]).state;
+    const row = repeatCard(g, g.order[1]);
+    expect(row.result).toBe('row');
+    g = row.state;
+    expect([0, 1, 2].map((n) => lightsUp(g, n))).toEqual([true, true, false]);
+    const miss = repeatCard(g, g.order[5]);
+    expect(miss.result).toBe('miss');
+    g = miss.state;
+    expect(lightsUp(g, 2)).toBe(true);
+    while (!echoDone(g)) g = repeatCard(g, g.order[g.position]).state;
+    expect(g.grades).toEqual(['good', 'good', 'hard', 'good', 'good', 'good']);
+    expect(g.grades).toHaveLength(ECHO_END);
+    expect(repeatCard(g, 0).result).toBe('ignored');
+  });
+});
+
+describe('catch the fish (LNG-55)', () => {
+  it('says a word and offers four meanings', () => {
+    for (const [n, place] of PLACES.entries()) {
+      const { rows } = startCrossing({
+        ...base,
+        words: arcadeWords(themes, place),
+        rng: seededRng(n + 1),
+        choices: 4,
+        direction: 'targetToNative',
+      });
+      expect(rows).toHaveLength(CROSSING_LENGTH);
+      for (const row of rows) {
+        expect(row.options).toHaveLength(4);
+        expect(row.promptLang).toBe('en');
+      }
+    }
   });
 });

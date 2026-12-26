@@ -1,6 +1,6 @@
 import { Redirect, router } from 'expo-router';
 import { useTranslation } from 'react-i18next';
-import { StyleSheet, View } from 'react-native';
+import { StyleSheet, useWindowDimensions, View } from 'react-native';
 
 import { ARCADE_GAMES, ArcadeArt, type ArcadeGame } from '@/components/ArcadeArt';
 import { CloseButton } from '@/components/GameChrome';
@@ -10,11 +10,19 @@ import { ThemedText } from '@/components/ThemedText';
 import { useArcadePlayer } from '@/lib/useArcadeGame';
 import { space, stroke, touchTarget, useTheme } from '@/theme';
 
+/** Preferred card width; decides the number of columns. */
+const CARD_WIDTH = 170;
+
 /** Free games for ages 7–12 (LNG-53): play any of them, with words from the path. */
 export default function GamesScreen() {
   const { t } = useTranslation();
   const player = useArcadePlayer();
+  const { width } = useWindowDimensions();
   if (!player) return <Redirect href="/" />;
+  // Two columns on a phone, more on a tablet.
+  const inner = width - space.xl * 2;
+  const columns = Math.max(2, Math.floor((inner + space.md) / (CARD_WIDTH + space.md)));
+  const card = (inner - space.md * (columns - 1)) / columns;
   return (
     <Screen>
       <View style={styles.header}>
@@ -24,14 +32,16 @@ export default function GamesScreen() {
         {t('arcade.title')}
       </ThemedText>
       <ThemedText color="textMuted">{t('arcade.intro')}</ThemedText>
-      {ARCADE_GAMES.map((game) => (
-        <GameCard key={game} game={game} />
-      ))}
+      <View style={styles.grid}>
+        {ARCADE_GAMES.map((game) => (
+          <GameCard key={game} game={game} width={card} />
+        ))}
+      </View>
     </Screen>
   );
 }
 
-function GameCard({ game }: { game: ArcadeGame }) {
+function GameCard({ game, width }: { game: ArcadeGame; width: number }) {
   const { t } = useTranslation();
   const { colors, radii, elevation } = useTheme();
   const name = t(`arcade.games.${game}.name`);
@@ -44,6 +54,7 @@ function GameCard({ game }: { game: ArcadeGame }) {
       style={[
         styles.card,
         {
+          width,
           backgroundColor: colors.surface,
           borderColor: colors.border,
           borderRadius: radii.lg,
@@ -51,11 +62,13 @@ function GameCard({ game }: { game: ArcadeGame }) {
         },
       ]}
     >
-      <ArcadeArt game={game} size={touchTarget.mini * 1.4} />
-      <View style={styles.grow}>
-        <ThemedText variant="option">{name}</ThemedText>
-        <ThemedText color="textMuted">{detail}</ThemedText>
-      </View>
+      <ArcadeArt game={game} size={touchTarget.mini * 1.5} />
+      <ThemedText variant="option" style={styles.center}>
+        {name}
+      </ThemedText>
+      <ThemedText variant="label" color="textMuted" style={styles.center}>
+        {detail}
+      </ThemedText>
     </PressScale>
   );
 }
@@ -64,15 +77,19 @@ const styles = StyleSheet.create({
   header: {
     flexDirection: 'row',
   },
-  card: {
+  grid: {
     flexDirection: 'row',
+    flexWrap: 'wrap',
+    gap: space.md,
+  },
+  card: {
     alignItems: 'center',
-    gap: space.lg,
-    padding: space.lg,
+    gap: space.xs,
+    paddingHorizontal: space.sm,
+    paddingVertical: space.lg,
     borderWidth: stroke.thin,
   },
-  grow: {
-    flex: 1,
-    gap: space.xs,
+  center: {
+    textAlign: 'center',
   },
 });

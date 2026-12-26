@@ -5,6 +5,11 @@ import { artPalette, type ArtToneName } from '@/theme/artPalette';
 import { ClayCanvas, Gloss, type ClayFill } from './art/clay';
 
 export const ARCADE_GAMES = [
+  'fishing',
+  'treasure',
+  'pairs',
+  'echo',
+  'odd-one-out',
   'word-search',
   'stepping-stones',
   'true-false',
@@ -15,6 +20,11 @@ export type ArcadeGame = (typeof ARCADE_GAMES)[number];
 
 const BOX = { width: 100, height: 100 };
 const TONES: Record<ArcadeGame, ArtToneName[]> = {
+  fishing: ['sky', 'orange', 'berry', 'brown', 'mint'],
+  treasure: ['ginger', 'brown', 'lemon', 'berry', 'sky', 'mint'],
+  pairs: ['berry', 'cream', 'lemon', 'sky'],
+  echo: ['lemon', 'mint', 'sky', 'berry'],
+  'odd-one-out': ['mint', 'berry'],
   'word-search': ['glass', 'berry', 'lemon', 'mint', 'sky'],
   'stepping-stones': ['sky', 'lemon', 'mint', 'berry'],
   'true-false': ['mint', 'berry'],
@@ -39,6 +49,114 @@ export function ArcadeArt({ game, size }: { game: ArcadeGame; size: number }) {
 }
 
 const DRAWINGS: Record<ArcadeGame, (fill: ClayFill) => React.ReactNode> = {
+  // A fish under the line.
+  fishing: (fill) => (
+    <>
+      <Path
+        d="M4 46 C16 38 28 54 42 46 C56 38 68 54 82 46 C88 43 92 44 96 46 V80 C96 88 90 92 82 92 H18 C10 92 4 88 4 80 Z"
+        fill={fill('sky')}
+      />
+      <Path d="M8 34 L78 6" stroke={artPalette.tones.brown.face} strokeWidth={6} {...line} />
+      <Path d="M78 6 V54" stroke={artPalette.ink} strokeWidth={2} {...line} />
+      <Path
+        d="M24 70 C14 58 9 60 10 66 C12 70 12 72 10 76 C9 82 14 84 24 70 Z"
+        fill={fill('berry')}
+      />
+      <Path
+        d="M18 70 C28 54 42 51 54 52 C70 53 80 62 80 70 C80 79 70 87 54 88 C42 89 28 86 18 70 Z"
+        fill={fill('orange')}
+      />
+      <Circle cx={68} cy={66} r={3.6} fill={artPalette.ink} />
+      <Gloss cx={44} cy={58} rx={9} ry={3} rotate={-8} />
+    </>
+  ),
+  // An open chest full of river stones.
+  treasure: (fill) => (
+    <>
+      <Path d="M12 48 C10 18 24 8 50 8 C76 8 90 18 88 48 Z" fill={fill('brown')} />
+      <Circle cx={32} cy={46} r={11} fill={fill('lemon')} />
+      <Circle cx={68} cy={45} r={12} fill={fill('sky')} />
+      <Circle cx={50} cy={38} r={13} fill={fill('berry')} />
+      <Circle cx={43} cy={52} r={8} fill={fill('mint')} />
+      <Gloss cx={45} cy={32} rx={4.5} ry={2.6} />
+      <Rect x={8} y={52} width={84} height={39} rx={9} fill={fill('ginger')} />
+      <Rect x={18} y={52} width={9} height={39} rx={2} fill={fill('lemon')} />
+      <Rect x={73} y={52} width={9} height={39} rx={2} fill={fill('lemon')} />
+      <Rect x={41} y={56} width={18} height={18} rx={5} fill={fill('lemon')} />
+      <Circle cx={50} cy={65} r={3} fill={artPalette.ink} />
+    </>
+  ),
+  // Two cards, the halves of a heart.
+  pairs: (fill) => (
+    <>
+      <Rect
+        x={8}
+        y={18}
+        width={42}
+        height={62}
+        rx={9}
+        fill={fill('berry')}
+        transform="rotate(-9 29 49)"
+      />
+      <Rect
+        x={50}
+        y={18}
+        width={42}
+        height={62}
+        rx={9}
+        fill={fill('cream')}
+        transform="rotate(9 71 49)"
+      />
+      <Path
+        d="M31 37 C27 28 14 31 16 43 C18 53 28 57 35 63 L32 53 L37 48 L31 43 Z"
+        fill={fill('lemon')}
+      />
+      <Path
+        d="M69 37 C73 28 86 31 84 43 C82 53 72 57 65 63 L68 53 L63 48 L69 43 Z"
+        fill={fill('berry')}
+      />
+      <Gloss cx={18} cy={28} rx={6} ry={3} />
+    </>
+  ),
+  // Four pads, one of them singing.
+  echo: (fill) => (
+    <>
+      <Rect x={8} y={12} width={36} height={36} rx={11} fill={fill('mint')} />
+      <Rect x={8} y={53} width={36} height={36} rx={11} fill={fill('sky')} />
+      <Rect x={50} y={53} width={36} height={36} rx={11} fill={fill('berry')} />
+      <Rect x={47} y={9} width={42} height={42} rx={13} fill={fill('lemon')} />
+      <Path d="M61 38 V22 L76 19 V35" stroke={artPalette.ink} strokeWidth={4} {...line} />
+      <Circle cx={57.5} cy={38} r={4.6} fill={artPalette.ink} />
+      <Circle cx={72.5} cy={35} r={4.6} fill={artPalette.ink} />
+      <Path
+        d="M94 18 Q98 30 94 42"
+        stroke={artPalette.tones.lemon.shade}
+        strokeWidth={4}
+        {...line}
+      />
+      <Gloss cx={17} cy={20} rx={5} ry={2.6} />
+      <Gloss cx={17} cy={61} rx={5} ry={2.6} />
+    </>
+  ),
+  // Three round ones and a star.
+  'odd-one-out': (fill) => (
+    <>
+      <Circle cx={28} cy={30} r={19} fill={fill('mint')} />
+      <Circle cx={28} cy={72} r={19} fill={fill('mint')} />
+      <Circle cx={72} cy={72} r={19} fill={fill('mint')} />
+      <Path
+        d="M72 5 L79 21 L96 23 L83 34 L87 51 L72 42 L57 51 L61 34 L48 23 L65 21 Z"
+        fill={fill('berry')}
+        stroke={artPalette.tones.berry.face}
+        strokeWidth={4}
+        strokeLinejoin="round"
+      />
+      <Gloss cx={21} cy={21} rx={6} ry={3.4} />
+      <Gloss cx={21} cy={63} rx={6} ry={3.4} />
+      <Gloss cx={65} cy={63} rx={6} ry={3.4} />
+      <Gloss cx={67} cy={22} rx={4} ry={2.4} />
+    </>
+  ),
   // A magnifying glass over letter tiles.
   'word-search': (fill) => (
     <>
