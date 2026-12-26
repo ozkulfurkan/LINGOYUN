@@ -4,34 +4,34 @@
     {
       "id": "l.A1.1",
       "level": "A1",
-      "context": "A customer is buying something in a small shop.",
+      "context": "Lisa is buying something in a small store. Tom works there.",
       "lines": [
         {
-          "speaker": "A",
+          "speaker": "Lisa",
           "text": "Hello. Can I have two bottles of water, please?"
         },
         {
-          "speaker": "B",
+          "speaker": "Tom",
           "text": "Yes, of course. Small or big?"
         },
         {
-          "speaker": "A",
+          "speaker": "Lisa",
           "text": "Small, please. And one apple."
         },
         {
-          "speaker": "B",
+          "speaker": "Tom",
           "text": "Here you are. Anything else?"
         },
         {
-          "speaker": "A",
+          "speaker": "Lisa",
           "text": "No, thank you. Goodbye."
         }
       ],
       "questions": [
         {
-          "prompt": "What does the customer buy?",
+          "prompt": "What does Lisa buy?",
           "options": [
-            "Two big bottles of water",
+            "Two big bottles of water and an apple",
             "Two small bottles of water and an apple",
             "One bottle of water and two apples",
             "An apple and a banana"
@@ -39,8 +39,8 @@
           "answer": 1
         },
         {
-          "prompt": "Does the customer want anything else at the end?",
-          "options": ["Yes, a bag", "Yes, some bread", "No"],
+          "prompt": "Does Lisa want anything else at the end?",
+          "options": ["Yes, a bag", "Yes, some bread", "No", "Yes, another apple"],
           "answer": 2,
           "shift": -0.3
         }
@@ -49,47 +49,47 @@
     {
       "id": "l.A1.2",
       "level": "A1",
-      "context": "Two friends make a plan for the evening.",
+      "context": "Two friends, Emma and Jack, make a plan for the evening.",
       "lines": [
         {
-          "speaker": "A",
+          "speaker": "Emma",
           "text": "What time is it now?"
         },
         {
-          "speaker": "B",
+          "speaker": "Jack",
           "text": "It's five o'clock."
         },
         {
-          "speaker": "A",
-          "text": "The film starts at seven. Let's meet at half past six."
+          "speaker": "Emma",
+          "text": "The movie starts at seven. Let's meet at six thirty."
         },
         {
-          "speaker": "B",
+          "speaker": "Jack",
           "text": "OK. Where?"
         },
         {
-          "speaker": "A",
+          "speaker": "Emma",
           "text": "At the bus stop near my house."
         },
         {
-          "speaker": "B",
+          "speaker": "Jack",
           "text": "Great. See you later!"
         }
       ],
       "questions": [
         {
-          "prompt": "What time does the film start?",
-          "options": [
-            "At five o'clock",
-            "At half past six",
-            "At seven o'clock",
-            "At half past seven"
-          ],
+          "prompt": "What time does the movie start?",
+          "options": ["At five o'clock", "At six thirty", "At seven o'clock", "At eight o'clock"],
           "answer": 2
         },
         {
-          "prompt": "Where do they meet?",
-          "options": ["At the cinema", "At the bus stop", "At B's house", "At the station"],
+          "prompt": "Where do Emma and Jack meet?",
+          "options": [
+            "At the movie theater",
+            "At the bus stop",
+            "At Jack's house",
+            "At the station"
+          ],
           "answer": 1,
           "shift": -0.2
         }
@@ -98,32 +98,32 @@
     {
       "id": "l.A1.3",
       "level": "A1",
-      "context": "A woman asks a man for directions in a town.",
+      "context": "A woman, Mia, asks a man, Ben, for directions in a town.",
       "lines": [
         {
-          "speaker": "A",
+          "speaker": "Mia",
           "text": "Excuse me, where is the post office?"
         },
         {
-          "speaker": "B",
-          "text": "Go straight on and turn left at the bank."
+          "speaker": "Ben",
+          "text": "Go straight ahead and turn left at the bank."
         },
         {
-          "speaker": "A",
+          "speaker": "Mia",
           "text": "Turn left at the bank?"
         },
         {
-          "speaker": "B",
+          "speaker": "Ben",
           "text": "Yes. The post office is next to the park."
         },
         {
-          "speaker": "A",
+          "speaker": "Mia",
           "text": "Thank you very much."
         }
       ],
       "questions": [
         {
-          "prompt": "What is the woman looking for?",
+          "prompt": "What is Mia looking for?",
           "options": ["The post office", "The bank", "The park", "The hospital"],
           "answer": 0,
           "shift": -0.3
@@ -131,7 +131,7 @@
         {
           "prompt": "Where is it?",
           "options": [
-            "Opposite the bank",
+            "Across from the bank",
             "Behind the school",
             "On the right of the bank",
             "Next to the park"
@@ -144,43 +144,43 @@
     {
       "id": "l.A2.1",
       "level": "A2",
-      "context": "Two colleagues talk on Monday morning.",
+      "context": "Two coworkers, Kate and Sam, talk on Monday morning.",
       "lines": [
         {
-          "speaker": "A",
+          "speaker": "Kate",
           "text": "Hi Sam. Did you have a nice weekend?"
         },
         {
-          "speaker": "B",
+          "speaker": "Sam",
           "text": "Yes, thanks. I went to the mountains with my sister."
         },
         {
-          "speaker": "A",
-          "text": "Oh, lovely. Was the weather good?"
+          "speaker": "Kate",
+          "text": "Oh, nice. Was the weather good?"
         },
         {
-          "speaker": "B",
+          "speaker": "Sam",
           "text": "On Saturday it was sunny, but on Sunday it rained all day, so we stayed in the hotel and played cards."
         },
         {
-          "speaker": "A",
-          "text": "That sounds fun anyway. I just stayed at home and cleaned the flat."
+          "speaker": "Kate",
+          "text": "That sounds fun anyway. I just stayed home and cleaned the apartment."
         },
         {
-          "speaker": "B",
+          "speaker": "Sam",
           "text": "Well, next time you should come with us."
         },
         {
-          "speaker": "A",
+          "speaker": "Kate",
           "text": "I'd love to."
         }
       ],
       "questions": [
         {
-          "prompt": "What are they mainly talking about?",
+          "prompt": "What are Kate and Sam mainly talking about?",
           "options": [
-            "Their plans for next weekend",
-            "What they did at the weekend",
+            "Their plans for next week",
+            "What they did on the weekend",
             "A new hotel in town",
             "Their work"
           ],
@@ -191,7 +191,7 @@
           "prompt": "What did Sam do on Sunday?",
           "options": [
             "Went walking in the mountains",
-            "Cleaned the flat",
+            "Cleaned the apartment",
             "Played cards in the hotel",
             "Drove home early"
           ],
@@ -200,10 +200,10 @@
         {
           "prompt": "What does Sam suggest at the end?",
           "options": [
-            "His colleague should come next time",
+            "Kate should come with them next time",
             "They should play cards tonight",
-            "They should clean the flat together",
-            "His colleague should visit his sister"
+            "They should clean the apartment together",
+            "Kate should go and visit his sister soon"
           ],
           "answer": 0,
           "shift": 0.2
@@ -213,72 +213,62 @@
     {
       "id": "l.A2.2",
       "level": "A2",
-      "context": "A woman phones a restaurant.",
+      "context": "A man, Peter, calls a restaurant. Anna answers the phone.",
       "lines": [
         {
-          "speaker": "A",
-          "text": "Good evening, Rosa's Kitchen. How can I help you?"
+          "speaker": "Anna",
+          "text": "Good evening, Rosa's Kitchen. This is Anna. How can I help you?"
         },
         {
-          "speaker": "B",
-          "text": "Hello. I'd like to book a table for Friday evening, please."
+          "speaker": "Peter",
+          "text": "Hello. I'd like to reserve a table for Friday evening, please."
         },
         {
-          "speaker": "A",
+          "speaker": "Anna",
           "text": "Certainly. For how many people?"
         },
         {
-          "speaker": "B",
+          "speaker": "Peter",
           "text": "Four people. At eight o'clock, if possible."
         },
         {
-          "speaker": "A",
-          "text": "I'm sorry, we're full at eight. We have a table at half past eight."
+          "speaker": "Anna",
+          "text": "I'm sorry, we're full at eight. We have a table at eight thirty."
         },
         {
-          "speaker": "B",
+          "speaker": "Peter",
           "text": "That's fine. Can we sit outside?"
         },
         {
-          "speaker": "A",
-          "text": "Yes, it should be warm, so I'll put you on the terrace. What's your name, please?"
+          "speaker": "Anna",
+          "text": "Yes, it should be warm, so I'll put you on the patio. What's your name, please?"
         },
         {
-          "speaker": "B",
-          "text": "Helen Park."
+          "speaker": "Peter",
+          "text": "Peter Park."
         }
       ],
       "questions": [
         {
-          "prompt": "Why does the woman call?",
+          "prompt": "Why does Peter call?",
           "options": [
-            "To order food for home",
-            "To book a table",
+            "To order food for delivery",
+            "To reserve a table",
             "To ask about the menu",
-            "To cancel a booking"
+            "To cancel a reservation"
           ],
           "answer": 1,
           "shift": -0.2
         },
         {
-          "prompt": "What time is the table?",
-          "options": [
-            "At eight o'clock",
-            "At half past seven",
-            "At half past eight",
-            "At four o'clock"
-          ],
+          "prompt": "What time is the table for?",
+          "options": ["At eight o'clock", "At seven thirty", "At eight thirty", "At four o'clock"],
           "answer": 2,
           "shift": 0.2
         },
         {
           "prompt": "Where will they sit?",
-          "options": [
-            "On the terrace",
-            "Inside, near the window",
-            "In a private room",
-            "At the bar"
-          ],
+          "options": ["On the patio", "Inside, near the window", "In a private room", "At the bar"],
           "answer": 0
         }
       ]
@@ -286,37 +276,37 @@
     {
       "id": "l.A2.3",
       "level": "A2",
-      "context": "A guide speaks to a group of tourists.",
+      "context": "A guide, Maria, speaks to a group of tourists.",
       "lines": [
         {
-          "speaker": "A",
-          "text": "Good morning, everyone, and welcome to the city tour."
+          "speaker": "Maria",
+          "text": "Good morning, everyone. My name is Maria. Welcome to the city tour."
         },
         {
-          "speaker": "A",
+          "speaker": "Maria",
           "text": "First, we're going to walk to the old market. It's about ten minutes from here."
         },
         {
-          "speaker": "A",
+          "speaker": "Maria",
           "text": "You'll have thirty minutes there to look around and buy something to eat."
         },
         {
-          "speaker": "A",
+          "speaker": "Maria",
           "text": "After that, we'll take the boat along the river to the castle."
         },
         {
-          "speaker": "A",
+          "speaker": "Maria",
           "text": "Please don't forget your tickets, because you need them on the boat."
         },
         {
-          "speaker": "A",
+          "speaker": "Maria",
           "text": "We'll come back here at about one o'clock."
         }
       ],
       "questions": [
         {
           "prompt": "Where do they go first?",
-          "options": ["To the castle", "To the river", "To the old market", "To the hotel"],
+          "options": ["To the castle", "To the river", "To the old market", "To the museum"],
           "answer": 2,
           "shift": -0.2
         },
@@ -340,58 +330,58 @@
     {
       "id": "l.B1.1",
       "level": "B1",
-      "context": "Two friends talk about summer holiday plans.",
+      "context": "Two friends, Lucy and Nick, talk about summer vacation plans.",
       "lines": [
         {
-          "speaker": "A",
+          "speaker": "Lucy",
           "text": "So, have you decided where to go this summer?"
         },
         {
-          "speaker": "B",
-          "text": "Not yet. I was thinking about the seaside, but it gets so crowded in August."
+          "speaker": "Nick",
+          "text": "Not yet. I was thinking about the beach, but it gets so crowded in August."
         },
         {
-          "speaker": "A",
+          "speaker": "Lucy",
           "text": "Why don't you go in June instead? It's quieter and cheaper."
         },
         {
-          "speaker": "B",
-          "text": "I can't. My manager has already said I have to take my holiday in August."
+          "speaker": "Nick",
+          "text": "I can't. My manager has already said I have to take my vacation in August."
         },
         {
-          "speaker": "A",
-          "text": "In that case, what about the lakes in the north? I went there last year and there were hardly any tourists."
+          "speaker": "Lucy",
+          "text": "In that case, what about the lakes up north? I went there last year and there were hardly any tourists."
         },
         {
-          "speaker": "B",
+          "speaker": "Nick",
           "text": "Really? Is there much to do there, though?"
         },
         {
-          "speaker": "A",
-          "text": "Well, there's hiking, cycling, and you can hire a boat. There isn't much nightlife, if that's what you want."
+          "speaker": "Lucy",
+          "text": "Well, there's hiking, biking, and you can rent a boat. There isn't much nightlife, if that's what you want."
         },
         {
-          "speaker": "B",
+          "speaker": "Nick",
           "text": "No, honestly, I just want some peace and quiet after this year."
         },
         {
-          "speaker": "A",
+          "speaker": "Lucy",
           "text": "Then it's perfect. I'll send you the name of the place I stayed."
         }
       ],
       "questions": [
         {
-          "prompt": "What is B's main problem?",
+          "prompt": "What is Nick's main problem?",
           "options": [
-            "B can't afford a holiday",
-            "B has to travel in August, when the seaside is crowded",
-            "B doesn't like lakes",
-            "B's manager won't give B any holiday"
+            "He can't afford a vacation this year",
+            "He must go in August, when the beach is crowded",
+            "He doesn't like lakes",
+            "His manager won't give him any vacation this year"
           ],
           "answer": 1
         },
         {
-          "prompt": "Why can't B go in June?",
+          "prompt": "Why can't Nick go in June?",
           "options": [
             "It is too expensive",
             "The weather is bad",
@@ -402,12 +392,12 @@
           "shift": -0.2
         },
         {
-          "prompt": "How does B probably feel about A's suggestion at the end?",
+          "prompt": "How does Nick probably feel about Lucy's suggestion at the end?",
           "options": [
-            "Interested, because B wants a quiet holiday",
-            "Disappointed, because there is no nightlife",
+            "Interested, because he wants a quiet vacation",
+            "Disappointed, because there isn't much nightlife",
             "Worried about the cost",
-            "Annoyed that A went there first"
+            "Annoyed that Lucy went there first without him"
           ],
           "answer": 0,
           "shift": 0.2
@@ -417,58 +407,58 @@
     {
       "id": "l.B1.2",
       "level": "B1",
-      "context": "An announcement is made at a train station.",
+      "context": "An announcer, Linda, speaks to passengers at a train station.",
       "lines": [
         {
-          "speaker": "A",
-          "text": "Attention, please. This is an announcement for passengers travelling to Northbridge."
+          "speaker": "Linda",
+          "text": "Attention, please. This is an announcement for passengers traveling to Northbridge."
         },
         {
-          "speaker": "A",
-          "text": "The ten fifteen service to Northbridge will now leave from platform six, not platform two."
+          "speaker": "Linda",
+          "text": "The ten fifteen train to Northbridge will now leave from track six, not track two."
         },
         {
-          "speaker": "A",
-          "text": "Because of engineering work on the line, this train will be about twenty minutes late."
+          "speaker": "Linda",
+          "text": "Because of repair work on the line, this train will be about twenty minutes late."
         },
         {
-          "speaker": "A",
-          "text": "Passengers who need to change at Elmford for trains to the coast should speak to a member of staff, as connecting trains may not wait."
+          "speaker": "Linda",
+          "text": "Passengers who need to change at Elmford for trains to the coast should speak to a station employee, as connecting trains may not wait."
         },
         {
-          "speaker": "A",
-          "text": "Hot drinks are available free of charge in the waiting room on platform one."
+          "speaker": "Linda",
+          "text": "Free hot drinks are available in the waiting room next to track one."
         },
         {
-          "speaker": "A",
-          "text": "Please keep your luggage with you at all times."
+          "speaker": "Linda",
+          "text": "Please keep your bags with you at all times."
         },
         {
-          "speaker": "A",
-          "text": "We apologise for any inconvenience this may cause."
+          "speaker": "Linda",
+          "text": "We apologize for any inconvenience this may cause."
         },
         {
-          "speaker": "A",
+          "speaker": "Linda",
           "text": "Thank you for your patience."
         }
       ],
       "questions": [
         {
-          "prompt": "What has changed for the Northbridge train?",
+          "prompt": "What two things are passengers told about the Northbridge train?",
           "options": [
-            "Its platform and its departure time",
-            "Its destination",
-            "Its ticket price",
-            "Only its platform"
+            "It leaves from a different track and it is late.",
+            "It goes to a different destination.",
+            "Its tickets cost more today.",
+            "It leaves from a different track but it is on time."
           ],
           "answer": 0
         },
         {
-          "prompt": "Who should speak to a member of staff?",
+          "prompt": "Who should speak to a station employee?",
           "options": [
             "All passengers going to Northbridge",
             "Passengers who need to change trains at Elmford",
-            "Passengers with heavy luggage",
+            "Passengers with heavy bags",
             "Passengers who want their money back"
           ],
           "answer": 1,
@@ -490,52 +480,52 @@
     {
       "id": "l.B1.3",
       "level": "B1",
-      "context": "A customer phones a shop about an online order.",
+      "context": "A customer, Ryan, calls a store about an online order. Amy from customer service answers.",
       "lines": [
         {
-          "speaker": "A",
-          "text": "Hello, customer service, Mark speaking. How can I help?"
+          "speaker": "Amy",
+          "text": "Hello, customer service, this is Amy. How can I help?"
         },
         {
-          "speaker": "B",
+          "speaker": "Ryan",
           "text": "Hi. I ordered a jacket from your website two weeks ago. It arrived yesterday, but it's the wrong size."
         },
         {
-          "speaker": "A",
+          "speaker": "Amy",
           "text": "I'm sorry about that. Can I have your order number, please?"
         },
         {
-          "speaker": "B",
+          "speaker": "Ryan",
           "text": "Yes, it's four, seven, two, nine, one."
         },
         {
-          "speaker": "A",
+          "speaker": "Amy",
           "text": "Thank you. I can see you ordered a medium, but we sent a large. That was our mistake."
         },
         {
-          "speaker": "B",
+          "speaker": "Ryan",
           "text": "So what should I do? I don't really want to pay to send it back."
         },
         {
-          "speaker": "A",
+          "speaker": "Amy",
           "text": "You won't have to. I'll email you a free return label today, and we'll send the medium as soon as we receive the large one."
         },
         {
-          "speaker": "B",
+          "speaker": "Ryan",
           "text": "How long will that take?"
         },
         {
-          "speaker": "A",
-          "text": "Usually about five working days."
+          "speaker": "Amy",
+          "text": "Usually about five business days."
         },
         {
-          "speaker": "B",
+          "speaker": "Ryan",
           "text": "OK, that's fine. Thanks for your help."
         }
       ],
       "questions": [
         {
-          "prompt": "Why does the customer call?",
+          "prompt": "Why does Ryan call?",
           "options": [
             "To order a new jacket",
             "To complain that a jacket hasn't arrived",
@@ -545,18 +535,18 @@
           "answer": 2
         },
         {
-          "prompt": "What will the company send by email?",
+          "prompt": "What will the store send by email?",
           "options": ["A discount code", "A free return label", "A new order number", "A receipt"],
           "answer": 1,
           "shift": -0.1
         },
         {
-          "prompt": "How does the customer feel at the end?",
+          "prompt": "How does Ryan feel at the end?",
           "options": [
             "Satisfied with the solution",
-            "Still angry",
+            "Still angry about the mistake",
             "Confused about what to do",
-            "Ready to cancel the order"
+            "Ready to cancel the whole order"
           ],
           "answer": 0,
           "shift": 0.2
@@ -566,64 +556,64 @@
     {
       "id": "l.B2.1",
       "level": "B2",
-      "context": "Two colleagues discuss a plan to change their office's working hours.",
+      "context": "Two coworkers, Sarah and James, discuss a plan to change their office's working hours.",
       "lines": [
         {
-          "speaker": "A",
-          "text": "Have you heard that management wants to introduce flexible hours from next month?"
+          "speaker": "Sarah",
+          "text": "Have you heard that management wants to introduce flexible hours starting next month?"
         },
         {
-          "speaker": "B",
-          "text": "I have, and to be honest, I've got mixed feelings about it."
+          "speaker": "James",
+          "text": "I have, and to be honest, I have mixed feelings about it."
         },
         {
-          "speaker": "A",
+          "speaker": "Sarah",
           "text": "Really? I thought you'd be delighted. You're always complaining about the morning traffic."
         },
         {
-          "speaker": "B",
-          "text": "Oh, I'd certainly appreciate starting later. My concern is that meetings will be impossible to arrange if everyone's working different hours."
+          "speaker": "James",
+          "text": "Oh, I'd certainly appreciate starting later. My concern is that meetings will be impossible to schedule if everyone's working different hours."
         },
         {
-          "speaker": "A",
+          "speaker": "Sarah",
           "text": "I think they've thought about that. Apparently there'll be core hours between ten and three, when everyone has to be available."
         },
         {
-          "speaker": "B",
+          "speaker": "James",
           "text": "Well, that would solve part of the problem. But what about people with clients abroad? They'll end up working longer days, not shorter ones."
         },
         {
-          "speaker": "A",
-          "text": "That's a fair point. Maybe they could agree something separately with their team leaders."
+          "speaker": "Sarah",
+          "text": "That's a fair point. Maybe they could work something out separately with their team leaders."
         },
         {
-          "speaker": "B",
-          "text": "Perhaps. I just hope it's not one of those ideas that sounds great on paper and then nobody actually follows."
+          "speaker": "James",
+          "text": "Maybe. I just hope it's not one of those ideas that sounds great on paper and then nobody actually follows."
         },
         {
-          "speaker": "A",
-          "text": "We'll see. There's a meeting about it on Thursday, so you could raise it there."
+          "speaker": "Sarah",
+          "text": "We'll see. There's a meeting about it on Thursday, so you could bring it up there."
         },
         {
-          "speaker": "B",
-          "text": "I might well do that."
+          "speaker": "James",
+          "text": "I might just do that."
         }
       ],
       "questions": [
         {
-          "prompt": "What is B's overall attitude to the plan?",
+          "prompt": "What is James's overall attitude to the plan?",
           "options": [
-            "Completely against it",
-            "Very enthusiastic",
-            "Positive about some parts but doubtful about others",
-            "Not interested"
+            "Completely against it from the start",
+            "Very enthusiastic about all of it",
+            "Mixed: he likes some parts but has doubts",
+            "Against it, because he hates starting work late"
           ],
           "answer": 2
         },
         {
           "prompt": "What are the core hours meant to do?",
           "options": [
-            "Make sure everyone is available at the same time for part of the day",
+            "Make sure everyone is available at the same times",
             "Reduce the total number of hours people work",
             "Help staff avoid the morning traffic",
             "Give extra time to staff with clients abroad"
@@ -631,12 +621,12 @@
           "answer": 0
         },
         {
-          "prompt": "What does B mean by \"sounds great on paper\"?",
+          "prompt": "What does James mean by \"sounds great on paper\"?",
           "options": [
             "The plan has been written very clearly",
             "The plan may not work in practice",
             "The plan will cost too much",
-            "The plan was B's own idea"
+            "The plan was James's own idea"
           ],
           "answer": 1,
           "shift": 0.2
@@ -646,48 +636,48 @@
     {
       "id": "l.B2.2",
       "level": "B2",
-      "context": "A speaker gives a short talk about sleep.",
+      "context": "A sleep researcher, Nina, gives a short talk about sleep.",
       "lines": [
         {
-          "speaker": "A",
-          "text": "Most of us know we should sleep more, but fewer people realise how much the timing of sleep matters."
+          "speaker": "Nina",
+          "text": "Most of us know we should sleep more, but fewer people realize how much the timing of sleep matters."
         },
         {
-          "speaker": "A",
+          "speaker": "Nina",
           "text": "Our bodies follow an internal clock that runs on a cycle of roughly twenty-four hours."
         },
         {
-          "speaker": "A",
+          "speaker": "Nina",
           "text": "Light is the main signal that keeps this clock on time, which is why bright screens late at night can be a problem."
         },
         {
-          "speaker": "A",
-          "text": "They tell the brain that it's still daytime, so we feel alert just when we should be winding down."
+          "speaker": "Nina",
+          "text": "They tell the brain that it's still daytime, so we feel alert just when we should be getting ready for sleep."
         },
         {
-          "speaker": "A",
+          "speaker": "Nina",
           "text": "Interestingly, the clock isn't the same for everyone."
         },
         {
-          "speaker": "A",
+          "speaker": "Nina",
           "text": "Some people are naturally early risers, while others genuinely function better later in the day."
         },
         {
-          "speaker": "A",
-          "text": "Teenagers, for example, tend to shift towards later sleep times, and that's biological, not simply laziness."
+          "speaker": "Nina",
+          "text": "Teenagers, for example, tend to shift toward later sleep times, and that's biological, not simply laziness."
         },
         {
-          "speaker": "A",
+          "speaker": "Nina",
           "text": "So if you want to improve your sleep, the advice is fairly simple."
         },
         {
-          "speaker": "A",
-          "text": "Get plenty of daylight in the morning, keep your evenings dim, and try to go to bed at roughly the same time every night, even at weekends."
+          "speaker": "Nina",
+          "text": "Get plenty of daylight in the morning, keep your evenings dim, and try to go to bed at roughly the same time every night, even on weekends."
         }
       ],
       "questions": [
         {
-          "prompt": "What is the main point of the talk?",
+          "prompt": "What is the main point of Nina's talk?",
           "options": [
             "Most people need more hours of sleep than they think",
             "The timing of sleep matters, not only the amount",
@@ -697,7 +687,7 @@
           "answer": 1
         },
         {
-          "prompt": "Why are screens at night a problem, according to the speaker?",
+          "prompt": "Why are screens at night a problem, according to Nina?",
           "options": [
             "They make the brain think it is still daytime",
             "They damage the eyes",
@@ -708,12 +698,12 @@
           "shift": -0.2
         },
         {
-          "prompt": "What does the speaker think about teenagers who go to bed late?",
+          "prompt": "What does Nina think about teenagers who go to bed late?",
           "options": [
             "They should have less free time",
-            "Their behaviour is mainly caused by screens",
+            "Their behavior is mainly caused by using screens late at night",
             "Their late sleep times have a natural, biological cause",
-            "They need more light in the evening"
+            "They need more bright light in the evening to fall asleep"
           ],
           "answer": 2,
           "shift": 0.2
@@ -723,77 +713,77 @@
     {
       "id": "l.B2.3",
       "level": "B2",
-      "context": "Two friends talk about buying or renting a home.",
+      "context": "Two friends, Rachel and Mike, talk about buying or renting a home.",
       "lines": [
         {
-          "speaker": "A",
-          "text": "So, are you still thinking of buying a flat?"
+          "speaker": "Rachel",
+          "text": "So, are you still thinking of buying an apartment?"
         },
         {
-          "speaker": "B",
+          "speaker": "Mike",
           "text": "I was, but I'm starting to wonder whether it's worth it right now."
         },
         {
-          "speaker": "A",
+          "speaker": "Rachel",
           "text": "Why? You've been saving for years."
         },
         {
-          "speaker": "B",
+          "speaker": "Mike",
           "text": "I know, but if I buy, I'll be tied to this city, and there's a chance my company will move me abroad next year."
         },
         {
-          "speaker": "A",
-          "text": "Couldn't you just rent the flat out if that happened?"
+          "speaker": "Rachel",
+          "text": "Couldn't you just rent the apartment out if that happened?"
         },
         {
-          "speaker": "B",
+          "speaker": "Mike",
           "text": "In theory, yes. But dealing with tenants from another country sounds like a nightmare."
         },
         {
-          "speaker": "A",
+          "speaker": "Rachel",
           "text": "Fair enough. Although renting isn't exactly cheap either. You're basically paying someone else's mortgage."
         },
         {
-          "speaker": "B",
+          "speaker": "Mike",
           "text": "That's what my parents keep telling me. Still, I'd rather wait until I know where I'll be living."
         },
         {
-          "speaker": "A",
+          "speaker": "Rachel",
           "text": "Makes sense. There's no point rushing into something that big."
         },
         {
-          "speaker": "B",
+          "speaker": "Mike",
           "text": "Exactly. If the move doesn't happen, I'll start looking again in the spring."
         }
       ],
       "questions": [
         {
-          "prompt": "Why is B hesitating to buy a flat?",
+          "prompt": "Why is Mike hesitating to buy an apartment?",
           "options": [
-            "B hasn't saved enough money",
-            "B may have to move abroad for work",
-            "B's parents are against it",
-            "B prefers renting"
+            "He hasn't saved enough money",
+            "He may have to move abroad for work",
+            "His parents are against it",
+            "He thinks apartment prices will soon fall"
           ],
           "answer": 1,
           "shift": -0.2
         },
         {
-          "prompt": "What solution does A suggest?",
+          "prompt": "What solution does Rachel suggest?",
           "options": [
-            "Renting the flat out to tenants",
+            "Renting the apartment out to tenants",
             "Asking the company for more money",
-            "Buying a smaller flat",
-            "Living with B's parents"
+            "Buying a smaller apartment",
+            "Living with Mike's parents"
           ],
           "answer": 0
         },
         {
-          "prompt": "What does A mean by \"paying someone else's mortgage\"?",
+          "prompt": "What does Rachel mean by \"paying someone else's mortgage\"?",
           "options": [
-            "B is paying too much tax",
-            "B has borrowed money from a friend",
-            "Homeowners never pay their own loans",
+            "Mike is paying too much tax",
+            "Mike has borrowed money from a friend",
+            "Most homeowners never pay back their own bank loans",
             "Rent benefits the owner, not the person renting"
           ],
           "answer": 3,
@@ -804,54 +794,54 @@
     {
       "id": "l.C1.1",
       "level": "C1",
-      "context": "Part of a university lecture about memory.",
+      "context": "A professor, Helen, gives part of a university lecture about memory.",
       "lines": [
         {
-          "speaker": "A",
+          "speaker": "Helen",
           "text": "Last week we looked at how memories are formed, so today I want to turn to the question of why we forget."
         },
         {
-          "speaker": "A",
+          "speaker": "Helen",
           "text": "The traditional view was that memories simply fade over time, rather like ink on old paper."
         },
         {
-          "speaker": "A",
+          "speaker": "Helen",
           "text": "That idea, sometimes called decay theory, has a certain intuitive appeal, but it's surprisingly difficult to test."
         },
         {
-          "speaker": "A",
+          "speaker": "Helen",
           "text": "After all, if you wait a month before recalling something, a great many other things have happened in that month as well."
         },
         {
-          "speaker": "A",
+          "speaker": "Helen",
           "text": "Which brings us to the main alternative: interference."
         },
         {
-          "speaker": "A",
+          "speaker": "Helen",
           "text": "The idea here is that memories don't so much disappear as compete with one another."
         },
         {
-          "speaker": "A",
+          "speaker": "Helen",
           "text": "New information can make older information harder to retrieve, and, equally, old habits can get in the way of new learning."
         },
         {
-          "speaker": "A",
+          "speaker": "Helen",
           "text": "Anyone who has changed their phone number and kept typing the old one will know exactly what I mean."
         },
         {
-          "speaker": "A",
+          "speaker": "Helen",
           "text": "Now, I should stress that these two explanations aren't mutually exclusive."
         },
         {
-          "speaker": "A",
+          "speaker": "Helen",
           "text": "Most researchers today would argue that both play a role, alongside factors such as stress and lack of sleep."
         },
         {
-          "speaker": "A",
+          "speaker": "Helen",
           "text": "What has become clear, though, is that forgetting isn't necessarily a failure of the system."
         },
         {
-          "speaker": "A",
+          "speaker": "Helen",
           "text": "In many ways, it's what allows us to focus on what's relevant, rather than being overwhelmed by detail."
         }
       ],
@@ -903,54 +893,54 @@
     {
       "id": "l.C1.2",
       "level": "C1",
-      "context": "Two guests on a radio programme discuss banning cars from city centres.",
+      "context": "Two guests on a radio program, Claire and Richard, discuss banning cars from city centers.",
       "lines": [
         {
-          "speaker": "A",
-          "text": "I'll be honest: I think the case for car-free centres is overwhelming. Air quality improves, streets become safer, and people actually spend more time in local shops."
+          "speaker": "Claire",
+          "text": "I'll be honest: I think the case for car-free city centers is overwhelming. Air quality improves, streets become safer, and people actually spend more time in local stores."
         },
         {
-          "speaker": "B",
-          "text": "I don't dispute the air quality figures. What concerns me is who these schemes are really designed for."
+          "speaker": "Richard",
+          "text": "I don't dispute the air quality figures. What concerns me is who these plans are really designed for."
         },
         {
-          "speaker": "A",
+          "speaker": "Claire",
           "text": "Meaning what, exactly?"
         },
         {
-          "speaker": "B",
-          "text": "Meaning that it's all very well for people who live in the centre and can walk everywhere. But for someone who's elderly, or who lives on the edge of the city with poor public transport, a ban can effectively cut them off."
+          "speaker": "Richard",
+          "text": "Meaning that it's all very well for people who live downtown and can walk everywhere. But for someone who's elderly, or who lives on the edge of the city with poor public transportation, a ban can effectively cut them off."
         },
         {
-          "speaker": "A",
+          "speaker": "Claire",
           "text": "That's precisely why any ban has to go hand in hand with better buses and exemptions for disabled drivers."
         },
         {
-          "speaker": "B",
-          "text": "In principle, I'd agree. In practice, the restrictions tend to arrive first, and the improvements to transport arrive years later, if at all."
+          "speaker": "Richard",
+          "text": "In principle, I'd agree. In practice, the restrictions tend to arrive first, and the improvements to transportation arrive years later, if at all."
         },
         {
-          "speaker": "A",
+          "speaker": "Claire",
           "text": "So your objection is really to the way it's carried out, rather than to the idea itself."
         },
         {
-          "speaker": "B",
+          "speaker": "Richard",
           "text": "I suppose that's a fair summary. I'm not defending traffic jams. I'm just wary of policies that look progressive but quietly push the costs onto the people with the least say."
         },
         {
-          "speaker": "A",
+          "speaker": "Claire",
           "text": "Well, I think on that point we're closer than it might seem."
         },
         {
-          "speaker": "B",
+          "speaker": "Richard",
           "text": "Perhaps, though I suspect we'd still disagree about how fast to move."
         }
       ],
       "questions": [
         {
-          "prompt": "What is B's main concern?",
+          "prompt": "What is Richard's main concern?",
           "options": [
-            "Car-free centres harm local shops",
+            "Car-free city centers will hurt local businesses",
             "The air quality figures are unreliable",
             "Some groups of people may be unfairly affected",
             "Traffic jams will get worse"
@@ -958,23 +948,23 @@
           "answer": 2
         },
         {
-          "prompt": "According to B, what usually happens in practice?",
+          "prompt": "According to Richard, what usually happens in practice?",
           "options": [
-            "Transport improvements come long after the restrictions",
+            "Better public transit arrives long after the ban",
             "Too many drivers are given exemptions",
-            "Shops close soon after a ban",
+            "Stores close soon after a ban",
             "Buses become overcrowded"
           ],
           "answer": 0,
           "shift": 0.1
         },
         {
-          "prompt": "How would you describe the two speakers' positions by the end?",
+          "prompt": "How would you describe Claire's and Richard's positions by the end?",
           "options": [
             "They agree completely",
             "They share a goal but differ on the pace of change",
-            "B now supports an immediate total ban",
-            "A no longer supports car-free centres"
+            "Richard now supports an immediate total ban on cars",
+            "Claire has changed her mind and no longer supports the ban"
           ],
           "answer": 1,
           "shift": 0.2
@@ -984,50 +974,50 @@
     {
       "id": "l.C1.3",
       "level": "C1",
-      "context": "A manager speaks to staff at the start of a meeting.",
+      "context": "A manager, Laura, speaks to her team at the start of a meeting.",
       "lines": [
         {
-          "speaker": "A",
+          "speaker": "Laura",
           "text": "Right, thanks for coming, everyone. I know this isn't the most enjoyable meeting to be called to."
         },
         {
-          "speaker": "A",
+          "speaker": "Laura",
           "text": "As you're all aware, we've decided not to continue with the new booking app."
         },
         {
-          "speaker": "A",
+          "speaker": "Laura",
           "text": "I want to be clear from the outset that this is not about finding someone to blame."
         },
         {
-          "speaker": "A",
+          "speaker": "Laura",
           "text": "The team worked incredibly hard, and a lot of what was built is genuinely good."
         },
         {
-          "speaker": "A",
+          "speaker": "Laura",
           "text": "The problem, frankly, was that we never properly checked whether customers wanted what we were building."
         },
         {
-          "speaker": "A",
+          "speaker": "Laura",
           "text": "We spent eight months on features that, when we finally tested them, people simply didn't use."
         },
         {
-          "speaker": "A",
+          "speaker": "Laura",
           "text": "So what I'd like to do today is go through the timeline together and identify the points where we could have caught that earlier."
         },
         {
-          "speaker": "A",
+          "speaker": "Laura",
           "text": "Not to dwell on it, but so that the next project doesn't fall into the same trap."
         },
         {
-          "speaker": "A",
+          "speaker": "Laura",
           "text": "And I'd encourage you to be candid. If you raised concerns at the time and felt they weren't listened to, I want to hear that too."
         },
         {
-          "speaker": "A",
+          "speaker": "Laura",
           "text": "Including if those concerns were about decisions I made."
         },
         {
-          "speaker": "A",
+          "speaker": "Laura",
           "text": "Right, let's start with the planning stage."
         }
       ],
@@ -1035,7 +1025,7 @@
         {
           "prompt": "What is the main purpose of the meeting?",
           "options": [
-            "To decide who was responsible for the failure",
+            "To decide which team member was responsible for the failure",
             "To learn lessons from a project that has been stopped",
             "To present a new booking app",
             "To plan tests for a new feature"
@@ -1044,22 +1034,22 @@
           "shift": -0.2
         },
         {
-          "prompt": "According to the manager, what was the main problem?",
+          "prompt": "According to Laura, what was the main problem?",
           "options": [
             "The team did not work hard enough",
-            "The app had too many technical faults",
+            "The app had too many technical problems to fix in time",
             "Nobody checked early enough what customers wanted",
-            "The project ran out of money"
+            "The project ran out of money before it was finished"
           ],
           "answer": 2
         },
         {
-          "prompt": "What can be inferred from the manager's final comments?",
+          "prompt": "What can be inferred from Laura's final comments?",
           "options": [
-            "The manager is open to criticism of their own decisions",
-            "The manager thinks staff complained too much",
-            "The manager wants the meeting to end quickly",
-            "The manager blames the planning team"
+            "Laura is open to criticism of her own decisions",
+            "Laura thinks the staff complained too much",
+            "Laura wants the meeting to end quickly",
+            "Laura blames the planning team"
           ],
           "answer": 0,
           "shift": 0.2
@@ -1069,89 +1059,89 @@
     {
       "id": "l.C2.1",
       "level": "C2",
-      "context": "Two old friends catch up after one of them has changed careers.",
+      "context": "Two old friends, Megan and Paul, catch up after Paul has changed careers.",
       "lines": [
         {
-          "speaker": "A",
+          "speaker": "Megan",
           "text": "So, how's life on the other side? Do you miss the courtroom?"
         },
         {
-          "speaker": "B",
+          "speaker": "Paul",
           "text": "Miss it? I'd sooner have my teeth pulled. Though I'll admit the first few months were a baptism of fire."
         },
         {
-          "speaker": "A",
+          "speaker": "Megan",
           "text": "I can imagine. Going from law to running a bakery isn't exactly a sideways step."
         },
         {
-          "speaker": "B",
-          "text": "No. I'd assumed the baking would be the hard part. Turns out that's the easy bit. It's the suppliers and the paperwork that drive me up the wall."
+          "speaker": "Paul",
+          "text": "No. I'd assumed the baking would be the hard part. Turns out that's the easy part. It's the suppliers and the paperwork that drive me up the wall."
         },
         {
-          "speaker": "A",
+          "speaker": "Megan",
           "text": "Out of the frying pan, then?"
         },
         {
-          "speaker": "B",
+          "speaker": "Paul",
           "text": "Not quite. The hours are punishing, but at least they're my hours. When things go wrong now, I've only got myself to blame, which is oddly liberating."
         },
         {
-          "speaker": "A",
+          "speaker": "Megan",
           "text": "And financially? I don't want to pry, but..."
         },
         {
-          "speaker": "B",
+          "speaker": "Paul",
           "text": "Let's just say I won't be retiring early. But money was never really the point."
         },
         {
-          "speaker": "A",
+          "speaker": "Megan",
           "text": "Well, you certainly look happier for it."
         },
         {
-          "speaker": "B",
+          "speaker": "Paul",
           "text": "Ask me again after the summer rush, and you might get a different answer."
         }
       ],
       "questions": [
         {
-          "prompt": "How does B feel about having left law?",
+          "prompt": "How does Paul feel about having left law?",
           "options": [
-            "B deeply regrets it",
-            "B has no wish to go back",
-            "B misses the courtroom but not the hours",
-            "B is still undecided"
+            "He deeply regrets it",
+            "He has no wish to go back",
+            "He misses the courtroom but not the hours",
+            "He is still undecided"
           ],
           "answer": 1
         },
         {
-          "prompt": "What surprised B about running a bakery?",
+          "prompt": "What surprised Paul about running a bakery?",
           "options": [
             "The baking was easier than the business side",
-            "The customers were very demanding",
+            "The customers were far more demanding than expected",
             "The bakery made a profit very quickly",
-            "B needed less sleep than expected"
+            "He needed less sleep than expected"
           ],
           "answer": 0,
           "shift": -0.1
         },
         {
-          "prompt": "What does B imply about the bakery's finances?",
+          "prompt": "What does Paul imply about the bakery's finances?",
           "options": [
             "It is losing money",
-            "It earns more than B's legal career did",
-            "It provides enough, but will not make B rich",
-            "B has not looked at the figures"
+            "It earns more than his legal career did",
+            "He earns a living from it, but not much money",
+            "He has not looked at the figures"
           ],
           "answer": 2,
           "shift": 0.1
         },
         {
-          "prompt": "When A says \"Out of the frying pan, then?\", what is A suggesting?",
+          "prompt": "When Megan says \"Out of the frying pan, then?\", what is she suggesting?",
           "options": [
-            "B has learned to cook",
-            "B should sell the bakery",
-            "B's old job was more dangerous",
-            "B's new situation might be just as bad as the old one"
+            "Paul has learned to cook",
+            "Paul should sell the bakery",
+            "Paul's old job in the courtroom was more dangerous than baking",
+            "Paul's new situation might be even worse than the old one"
           ],
           "answer": 3,
           "shift": 0.3
@@ -1161,62 +1151,62 @@
     {
       "id": "l.C2.2",
       "level": "C2",
-      "context": "A speaker comments on how people judge danger.",
+      "context": "A writer, Robert, comments on how people judge danger.",
       "lines": [
         {
-          "speaker": "A",
+          "speaker": "Robert",
           "text": "There's a well-worn observation that people are terrible at judging risk, and, like most well-worn observations, it's about half true."
         },
         {
-          "speaker": "A",
+          "speaker": "Robert",
           "text": "Yes, we fret about shark attacks and think nothing of driving to the beach, which is statistically far more dangerous."
         },
         {
-          "speaker": "A",
+          "speaker": "Robert",
           "text": "But to put that down to plain stupidity is to miss what's actually going on."
         },
         {
-          "speaker": "A",
+          "speaker": "Robert",
           "text": "Our sense of danger isn't a calculator. It's tuned to how vivid a threat is, how much control we feel we have, and whether the harm would be sudden or spread out over time."
         },
         {
-          "speaker": "A",
+          "speaker": "Robert",
           "text": "Driving feels manageable because we're the ones holding the wheel. A shark, by contrast, is the stuff of nightmares precisely because there's nothing you can do about it."
         },
         {
-          "speaker": "A",
+          "speaker": "Robert",
           "text": "None of which is to say our instincts are a reliable guide. They're not."
         },
         {
-          "speaker": "A",
+          "speaker": "Robert",
           "text": "The point is that if you want to change how people behave, bombarding them with figures rarely cuts it."
         },
         {
-          "speaker": "A",
-          "text": "Campaigns that simply quote statistics tend to fall flat, whereas a single, well-told story can shift behaviour almost overnight."
+          "speaker": "Robert",
+          "text": "Campaigns that simply quote statistics tend to fall flat, whereas a single, well-told story can shift behavior almost overnight."
         },
         {
-          "speaker": "A",
+          "speaker": "Robert",
           "text": "That's uncomfortable for those of us who'd like to believe that good data speaks for itself."
         },
         {
-          "speaker": "A",
+          "speaker": "Robert",
           "text": "It doesn't. It needs an interpreter, and more often than not, that interpreter is a story."
         }
       ],
       "questions": [
         {
-          "prompt": "What is the speaker's view of the claim that people are terrible at judging risk?",
+          "prompt": "What is Robert's view of the claim that people are terrible at judging risk?",
           "options": [
             "It is entirely accurate",
             "It is entirely wrong",
             "It contains some truth but oversimplifies",
-            "It only applies to drivers"
+            "It only applies to people who drive every day"
           ],
           "answer": 2
         },
         {
-          "prompt": "According to the speaker, why does driving feel less frightening than sharks?",
+          "prompt": "According to Robert, why does driving feel less frightening than sharks?",
           "options": [
             "Drivers feel in control",
             "Car accidents are rare",
@@ -1227,12 +1217,12 @@
           "shift": -0.1
         },
         {
-          "prompt": "What does the speaker imply about people who rely on data?",
+          "prompt": "What does Robert imply about people who rely on data?",
           "options": [
-            "They are usually proved right in the end",
+            "They are usually proven right in the end",
             "They may underestimate the power of stories",
             "They should not work on public campaigns",
-            "They judge risk better than other people"
+            "They judge risk better than most other people do"
           ],
           "answer": 1,
           "shift": 0.2
@@ -1252,82 +1242,82 @@
     {
       "id": "l.C2.3",
       "level": "C2",
-      "context": "Two colleagues discuss a report one of them has just read.",
+      "context": "Two coworkers, Olivia and Mark, discuss a report that Mark has just read.",
       "lines": [
         {
-          "speaker": "A",
+          "speaker": "Olivia",
           "text": "Have you had a chance to look at Daniel's report yet?"
         },
         {
-          "speaker": "B",
-          "text": "I've skimmed it. Well, I say skimmed. I got as far as the summary and needed a lie-down."
+          "speaker": "Mark",
+          "text": "I've skimmed it. Well, I tried to. I got as far as the summary and needed to lie down."
         },
         {
-          "speaker": "A",
+          "speaker": "Olivia",
           "text": "That bad?"
         },
         {
-          "speaker": "B",
-          "text": "It's not that it's wrong, exactly. He's just taken forty pages to say what could have been said in four, and buried the one genuinely useful finding on page thirty-one."
+          "speaker": "Mark",
+          "text": "It's not that it's wrong, exactly. He's just taken forty pages to say what could have been said in four, and buried the one really useful finding on page thirty-one."
         },
         {
-          "speaker": "A",
-          "text": "The bit about customer complaints doubling after the system change?"
+          "speaker": "Olivia",
+          "text": "The part about customer complaints doubling after the system change?"
         },
         {
-          "speaker": "B",
-          "text": "That's the one. Which, frankly, ought to have been the headline, not a footnote."
+          "speaker": "Mark",
+          "text": "That's the one. Which, frankly, should have been the headline, not a footnote."
         },
         {
-          "speaker": "A",
+          "speaker": "Olivia",
           "text": "To be fair to him, I think he was told to keep it low-key. Nobody upstairs wants to admit the new system was a mistake."
         },
         {
-          "speaker": "B",
+          "speaker": "Mark",
           "text": "Ah. So it's less a case of poor writing and more a case of strategic burial."
         },
         {
-          "speaker": "A",
+          "speaker": "Olivia",
           "text": "I wouldn't put it quite like that in the meeting, if I were you."
         },
         {
-          "speaker": "B",
+          "speaker": "Mark",
           "text": "Don't worry, I'll be the soul of diplomacy. I'll merely suggest we might want to move page thirty-one up a bit."
         },
         {
-          "speaker": "A",
+          "speaker": "Olivia",
           "text": "Very subtle."
         }
       ],
       "questions": [
         {
-          "prompt": "What is B's first criticism of the report?",
+          "prompt": "What is Mark's first criticism of the report?",
           "options": [
-            "Its facts are wrong",
+            "Its facts and figures are mostly wrong",
             "It is far too long and hides its key point",
-            "It is well written but dull",
-            "It is too short to be useful"
+            "It is too short to cover the topic properly",
+            "It uses too many technical words"
           ],
           "answer": 1,
           "shift": -0.1
         },
         {
-          "prompt": "What does A reveal that changes B's view?",
+          "prompt": "What does Olivia reveal that changes Mark's view?",
           "options": [
             "Daniel is new to the job",
-            "The figures in the report are wrong",
+            "The figures in Daniel's report came from another team",
             "The report was written in a hurry",
             "Daniel may have been told to play down a problem"
           ],
           "answer": 3
         },
         {
-          "prompt": "What does B intend to do at the meeting?",
+          "prompt": "What does Mark intend to do at the meeting?",
           "options": [
-            "Openly accuse managers of hiding the problem",
+            "Openly accuse the managers of hiding the complaints problem",
             "Say nothing about the report",
             "Tactfully suggest making the key finding more prominent",
-            "Ask Daniel to rewrite the whole report"
+            "Ask Daniel to rewrite the whole report before the meeting"
           ],
           "answer": 2,
           "shift": 0.2

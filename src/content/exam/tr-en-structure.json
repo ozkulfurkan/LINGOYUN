@@ -129,7 +129,7 @@
       "level": "A1",
       "skill": "vocabulary: days of the week",
       "prompt": "The day after Monday is ___.",
-      "options": ["Tuesday", "Sunday", "Wednesday"],
+      "options": ["Tuesday", "Sunday", "Wednesday", "Thursday"],
       "answer": 0,
       "shift": -0.5
     },
@@ -174,7 +174,7 @@
       "level": "A1",
       "skill": "dialogue: telling the time",
       "prompt": "A: What time is it? B: ___",
-      "options": ["It's Monday.", "It's half past three.", "It's three days.", "It's hot."],
+      "options": ["It's Monday.", "It's three thirty.", "It's three days.", "It's hot."],
       "answer": 1,
       "shift": 0.4
     },
@@ -332,7 +332,7 @@
       "id": "s.a2.18",
       "level": "A2",
       "skill": "word form: -ed / -ing adjectives",
-      "prompt": "The film was very ___, so I fell asleep.",
+      "prompt": "The movie was very ___, so I fell asleep.",
       "options": ["boring", "bored", "interesting", "excited"],
       "answer": 0
     },
@@ -340,7 +340,7 @@
       "id": "s.a2.19",
       "level": "A2",
       "skill": "vocabulary: home",
-      "prompt": "My flat is on the fifth ___ of the building.",
+      "prompt": "My apartment is on the fifth ___ of the building.",
       "options": ["roof", "ground", "wall", "floor"],
       "answer": 3,
       "shift": -0.1
@@ -402,7 +402,7 @@
       "id": "s.b1.06",
       "level": "B1",
       "skill": "used to",
-      "prompt": "I ___ play football every day when I was a child.",
+      "prompt": "I ___ play soccer every day when I was a child.",
       "options": ["use to", "was used to", "used to", "am used to"],
       "answer": 2,
       "shift": 0.1
@@ -455,8 +455,8 @@
     {
       "id": "s.b1.12",
       "level": "B1",
-      "skill": "collocation: do a favour",
-      "prompt": "Could you ___ me a favour and close the door?",
+      "skill": "collocation: do a favor",
+      "prompt": "Could you ___ me a favor and close the door?",
       "options": ["make", "do", "give", "have"],
       "answer": 1,
       "shift": 0.1
@@ -491,7 +491,7 @@
       "id": "s.b1.16",
       "level": "B1",
       "skill": "phrasal verb: put off",
-      "prompt": "The meeting has been ___ until next week because the manager is ill.",
+      "prompt": "The meeting has been ___ until next week because the manager is sick.",
       "options": ["put out", "put on", "put off", "put up"],
       "answer": 2,
       "shift": 0.5
@@ -509,7 +509,7 @@
       "id": "s.b1.18",
       "level": "B1",
       "skill": "past perfect",
-      "prompt": "When we arrived at the cinema, the film ___ already started.",
+      "prompt": "When we got to the movie theater, the movie ___ already started.",
       "options": ["has", "had", "was", "did"],
       "answer": 1,
       "shift": 0.2
@@ -588,7 +588,7 @@
       "id": "s.b2.07",
       "level": "B2",
       "skill": "non-defining relative clause",
-      "prompt": "My grandfather, ___ is ninety, still walks five kilometres every day.",
+      "prompt": "My grandfather, ___ is ninety, still walks three miles every day.",
       "options": ["that", "which", "who", "whom"],
       "answer": 2
     },
@@ -603,12 +603,11 @@
     },
     {
       "id": "s.b2.09",
-      "level": "B2",
+      "level": "B1",
       "skill": "contrast: despite + noun",
       "prompt": "___ the heavy traffic, we arrived on time.",
       "options": ["Although", "Despite", "However", "Even"],
-      "answer": 1,
-      "shift": -0.4
+      "answer": 1
     },
     {
       "id": "s.b2.10",
@@ -647,7 +646,7 @@
     },
     {
       "id": "s.b2.14",
-      "level": "B2",
+      "level": "B1",
       "skill": "vocabulary: cost / price",
       "prompt": "The ___ of living in big cities keeps rising.",
       "options": ["price", "cost", "value", "fee"],
@@ -675,13 +674,13 @@
         "Don't worry, these things happen."
       ],
       "answer": 3,
-      "shift": 0.3
+      "shift": -0.2
     },
     {
       "id": "s.b2.17",
       "level": "B2",
       "skill": "verb + into + -ing",
-      "prompt": "The shop assistant ___ me into buying a more expensive phone.",
+      "prompt": "The salesperson ___ me into buying a more expensive phone.",
       "options": ["said", "told", "spoke", "talked"],
       "answer": 3,
       "shift": 0.4
@@ -760,7 +759,7 @@
       "id": "s.c1.06",
       "level": "C1",
       "skill": "cleft sentence with what",
-      "prompt": "___ I really need is a long holiday.",
+      "prompt": "___ I really need is a long vacation.",
       "options": ["What", "That", "Which", "It"],
       "answer": 0,
       "shift": -0.3
@@ -770,18 +769,17 @@
       "level": "C1",
       "skill": "would rather + past",
       "prompt": "I'd rather you ___ tell anyone about this yet.",
-      "options": ["don't", "won't", "not", "didn't"],
+      "options": ["to not", "won't", "haven't", "didn't"],
       "answer": 3,
       "shift": 0.2
     },
     {
       "id": "s.c1.08",
       "level": "C1",
-      "skill": "needn't have",
-      "prompt": "You ___ have bought milk; we already had plenty.",
-      "options": ["mustn't", "can't", "needn't", "wouldn't"],
-      "answer": 2,
-      "shift": 0.2
+      "skill": "might as well",
+      "prompt": "There's nothing good on TV. We ___ as well go to bed.",
+      "options": ["might", "would", "should", "ought"],
+      "answer": 0
     },
     {
       "id": "s.c1.09",
@@ -803,7 +801,7 @@
     },
     {
       "id": "s.c1.11",
-      "level": "C1",
+      "level": "B2",
       "skill": "collocation: take measures",
       "prompt": "The government has ___ measures to reduce air pollution.",
       "options": ["taken", "made", "done", "given"],
@@ -815,14 +813,14 @@
       "level": "C1",
       "skill": "adverb–adjective collocation",
       "prompt": "She was ___ aware of the risks before she signed the contract.",
-      "options": ["highly", "heavily", "strongly", "fully"],
-      "answer": 3
+      "options": ["fully", "heavily", "widely", "greatly"],
+      "answer": 0
     },
     {
       "id": "s.c1.13",
       "level": "C1",
       "skill": "word form: negative prefix",
-      "prompt": "The plan was criticised as ___ and far too expensive.",
+      "prompt": "The plan was criticized as ___ and far too expensive.",
       "options": ["unreal", "irreal", "unrealistically", "unrealistic"],
       "answer": 3,
       "shift": -0.1
@@ -847,12 +845,12 @@
     },
     {
       "id": "s.c1.16",
-      "level": "C1",
+      "level": "B1",
       "skill": "dialogue: preference",
-      "prompt": "A: Shall we go out tonight? B: To be honest, I'd ___ stay in.",
+      "prompt": "A: Do you want to go out tonight? B: To be honest, I'd ___ stay in.",
       "options": ["rather", "prefer", "want", "like"],
       "answer": 0,
-      "shift": -0.4
+      "shift": 0.2
     },
     {
       "id": "s.c1.17",
@@ -893,7 +891,7 @@
       "id": "s.c2.01",
       "level": "C2",
       "skill": "conditional inversion: should",
-      "prompt": "___ you require further assistance, please contact a member of staff.",
+      "prompt": "___ you require further assistance, please contact a staff member.",
       "options": ["Would", "Should", "Were", "Had"],
       "answer": 1,
       "shift": -0.3
@@ -903,7 +901,7 @@
       "level": "C2",
       "skill": "had it not been for",
       "prompt": "___ for her help, the project would have failed.",
-      "options": ["Had it not been", "Had not it been", "Hadn't it been", "Not had it been"],
+      "options": ["Had it not been", "Had not it been", "Had it been not", "Not had it been"],
       "answer": 0,
       "shift": 0.1
     },
@@ -912,7 +910,7 @@
       "level": "C2",
       "skill": "inversion: little",
       "prompt": "Little ___ that he was being watched.",
-      "options": ["he knew", "knew he", "he did know", "did he know"],
+      "options": ["he knew", "he knows", "he did know", "did he know"],
       "answer": 3,
       "shift": -0.2
     },
@@ -939,7 +937,7 @@
       "level": "C2",
       "skill": "inversion: only when",
       "prompt": "Only when the final figures came in ___ how close the result had been.",
-      "options": ["we realised", "did we realise", "we did realise", "realised we"],
+      "options": ["we realized", "did we realize", "we did realize", "realized we"],
       "answer": 1
     },
     {
@@ -962,12 +960,11 @@
     },
     {
       "id": "s.c2.09",
-      "level": "C2",
+      "level": "C1",
       "skill": "however + adjective/adverb",
       "prompt": "___ hard he tried, he could never quite please his father.",
       "options": ["Whatever", "Although", "Despite", "However"],
-      "answer": 3,
-      "shift": -0.4
+      "answer": 3
     },
     {
       "id": "s.c2.10",
@@ -983,8 +980,8 @@
       "level": "C2",
       "skill": "collocation: scathing criticism",
       "prompt": "The decision was met with ___ criticism from experts.",
-      "options": ["scalding", "scathing", "scorching", "scolding"],
-      "answer": 1,
+      "options": ["scathing", "scolding", "scathed", "scalping"],
+      "answer": 0,
       "shift": 0.3
     },
     {
@@ -1034,7 +1031,7 @@
       "id": "s.c2.17",
       "level": "C2",
       "skill": "vocabulary: loath / loathe",
-      "prompt": "She was ___ to admit she had been wrong, but in the end she apologised.",
+      "prompt": "She was ___ to admit she had been wrong, but in the end she apologized.",
       "options": ["loathe", "loath", "lenient", "eager"],
       "answer": 1,
       "shift": 0.5
@@ -1062,7 +1059,7 @@
       "level": "C2",
       "skill": "mandative subjunctive",
       "prompt": "It is essential that every applicant ___ the form in person.",
-      "options": ["submits", "submitted", "submit", "will submit"],
+      "options": ["submitting", "submitted", "submit", "will submit"],
       "answer": 2,
       "shift": 0.3
     }

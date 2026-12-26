@@ -33,7 +33,7 @@
           "options": [
             "The child must swim with an adult.",
             "The child cannot go in the pool.",
-            "The child can swim only on Tuesday.",
+            "The child can swim on Tuesday.",
             "The child must take a lesson."
           ],
           "answer": 0,
@@ -47,20 +47,20 @@
       "title": "A Message for Sam",
       "paragraphs": [
         "Hi Sam,",
-        "I am at the shop now. We have no milk and no bread at home, so I am buying them. I can't find the apples. Do you want bananas?",
+        "I am at the store now. We have no milk and no bread at home, so I am buying them. I can't find the apples. Do you want bananas?",
         "Your sister is at her friend's house. Please get her at six o'clock. The house is next to the park.",
-        "I am home at seven. Then we can cook dinner together.",
-        "Love, Mum"
+        "I'll be home at seven. Then we can cook dinner together.",
+        "Love, Mom"
       ],
       "questions": [
         {
-          "prompt": "Where is Mum now?",
-          "options": ["At home", "At the park", "At the shop", "At a friend's house"],
+          "prompt": "Where is Mom now?",
+          "options": ["At home", "At the park", "At the store", "At a friend's house"],
           "answer": 2,
           "shift": -0.4
         },
         {
-          "prompt": "What does Mum want Sam to do?",
+          "prompt": "What does Mom want Sam to do?",
           "options": [
             "Buy milk and bread",
             "Get his sister at six",
@@ -71,7 +71,7 @@
           "shift": 0
         },
         {
-          "prompt": "Why does Mum ask about bananas?",
+          "prompt": "Why does Mom ask about bananas?",
           "options": [
             "She can't find any apples.",
             "Sam does not like apples.",
@@ -86,9 +86,9 @@
     {
       "id": "r.A1.3",
       "level": "A1",
-      "title": "My Neighbour",
+      "title": "My Neighbor",
       "paragraphs": [
-        "My neighbour's name is Elena. She is seventy years old, but she is very active. She lives alone in a small house with a big garden.",
+        "My neighbor's name is Elena. She is seventy years old, but she is very active. She lives alone in a small house with a big garden.",
         "Every morning, Elena walks her dog, Max, by the river. In the afternoon, she works in her garden. She grows tomatoes, beans and flowers.",
         "In summer, she often gives me vegetables from her garden. I help her with her shopping on Saturdays. She is a very good friend."
       ],
@@ -105,12 +105,12 @@
           "shift": -0.3
         },
         {
-          "prompt": "Who lives in Elena's house?",
+          "prompt": "Who does Elena live with?",
           "options": [
-            "Elena and the writer",
-            "Elena and her family",
-            "Elena and a friend",
-            "Only Elena and her dog"
+            "Her son and his family",
+            "The writer",
+            "A friend",
+            "Nobody. She lives alone."
           ],
           "answer": 3,
           "shift": 0.2
@@ -134,8 +134,8 @@
       "title": "An Email from a New Town",
       "paragraphs": [
         "Hi Anna,",
-        "Thanks for your email! We moved to our new flat two weeks ago, and I'm starting to like the town. It's much quieter than the city, and there are lots of trees everywhere.",
-        "The flat is on the third floor, so we can see the hills from the kitchen window. It's smaller than our old flat, but the rent is cheaper. The only problem is that there's no lift, so carrying the shopping upstairs is hard work!",
+        "Thanks for your email! We moved to our new apartment two weeks ago, and I'm starting to like the town. It's much quieter than the city, and there are lots of trees everywhere.",
+        "The apartment is on the third floor, so we can see the hills from the kitchen window. It's smaller than our old apartment, but the rent is cheaper. The only problem is that there's no elevator, so carrying the groceries upstairs is hard work!",
         "I started my new job last Monday. My colleagues are friendly, and I can walk to the office in ten minutes. Would you like to visit us next month? You can stay in our spare room.",
         "Write soon,",
         "Clara"
@@ -153,11 +153,11 @@
           "shift": 0
         },
         {
-          "prompt": "What is the problem with the new flat?",
+          "prompt": "What is the problem with the new apartment?",
           "options": [
             "It is very expensive.",
             "It is far from her office.",
-            "The building has no lift.",
+            "The building has no elevator.",
             "It has no view."
           ],
           "answer": 2,
@@ -175,7 +175,7 @@
             "To ask for help with moving",
             "To tell her news and invite her",
             "To ask about Anna's new job",
-            "To say sorry for a late email"
+            "To say sorry for writing so late"
           ],
           "answer": 1,
           "shift": 0.3
@@ -188,8 +188,8 @@
       "title": "More Than Books",
       "paragraphs": [
         "Many people think a library is just a place to borrow books. But the library in the small town of Westbrook is much more than that.",
-        "On Monday evenings, older people come to learn how to use computers and phones. Young volunteers teach them for free. On Wednesday mornings, parents bring their babies to listen to songs and stories. And every Friday, there is a film for teenagers.",
-        "The library also lends things that are not books. You can borrow a sewing machine, a guitar or even tools for the garden. \"People don't need to buy something they only use once or twice a year,\" says the librarian, Mr Patel.",
+        "On Monday evenings, older people come to learn how to use computers and phones. Young volunteers teach them for free. On Wednesday mornings, parents bring their babies to listen to songs and stories. And every Friday, there is a movie for teenagers.",
+        "The library also lends things that are not books. You can borrow a sewing machine, a guitar or even tools for the garden. \"People don't need to buy something they only use once or twice a year,\" says the librarian, Mr. Patel.",
         "Last year, the number of visitors doubled."
       ],
       "questions": [
@@ -198,7 +198,7 @@
           "options": [
             "The library in Westbrook needs more volunteers.",
             "The library in Westbrook offers many different services.",
-            "Libraries should only lend books.",
+            "The library in Westbrook is closing because it has few visitors.",
             "Young people do not visit libraries."
           ],
           "answer": 1,
@@ -206,16 +206,16 @@
         },
         {
           "prompt": "Who teaches the computer class?",
-          "options": ["Mr Patel", "Older people", "Parents", "Young volunteers"],
+          "options": ["Mr. Patel, the librarian", "Older people", "Parents", "Young volunteers"],
           "answer": 3,
           "shift": -0.3
         },
         {
           "prompt": "Why does the library lend tools and machines?",
           "options": [
-            "Because people rarely use them and don't need to buy them",
-            "Because they are cheaper than books",
-            "Because the library has no more books",
+            "Because people only use them once or twice a year",
+            "Because they make more money for the library than books",
+            "Because the library has no more space for books",
             "Because teenagers asked for them"
           ],
           "answer": 0,
@@ -227,7 +227,7 @@
             "became half as big",
             "stayed the same",
             "became two times bigger",
-            "became a little smaller"
+            "became a bit smaller"
           ],
           "answer": 2,
           "shift": 0.3
@@ -239,7 +239,7 @@
       "level": "A2",
       "title": "Saturday Cooking Class",
       "paragraphs": [
-        "Do you want to cook healthy meals but don't know where to start? Join our Saturday cooking class at the Green Kitchen Community Centre!",
+        "Do you want to cook healthy meals but don't know where to start? Join our Saturday cooking class at the Green Kitchen Community Center!",
         "In each class, you will learn to make three simple dishes: a soup, a main course and a dessert. All the dishes are cheap and quick to make. You don't need any experience, and we give you all the ingredients. At the end of the class, you can eat what you cooked or take it home.",
         "Classes start at 10 a.m. and finish at 1 p.m. There are only twelve places in each class, so please book early. Please tell us before the class if you can't eat certain foods, for example nuts or milk."
       ],
@@ -248,7 +248,7 @@
           "prompt": "Who is this class for?",
           "options": [
             "Only professional cooks",
-            "People with a lot of cooking experience",
+            "Only people who already have a lot of cooking experience",
             "Anyone who wants to learn to cook healthy food",
             "Children under twelve"
           ],
@@ -258,8 +258,8 @@
         {
           "prompt": "What do students need to bring?",
           "options": [
-            "Nothing, because the centre gives the ingredients",
-            "Three dishes",
+            "Nothing; the center gives the ingredients",
+            "Their own ingredients for all three dishes",
             "Their own food",
             "Nuts and milk"
           ],
@@ -281,9 +281,9 @@
           "prompt": "What should you do if you can't eat nuts?",
           "options": [
             "Bring your own food",
-            "Tell the centre before the class",
-            "Leave before the dessert",
-            "Go to a different class"
+            "Tell the center before the class",
+            "Leave the class before the dessert",
+            "Go to a different class without nuts"
           ],
           "answer": 1,
           "shift": 0.1
@@ -295,8 +295,8 @@
       "level": "B1",
       "title": "Learning to Swim at Forty",
       "paragraphs": [
-        "When I was a child, I never learned to swim. My family lived far from the sea, and there was no pool in our town. For years, I told myself it didn't matter. But on holidays, I always sat on the beach while my friends were having fun in the water.",
-        "Last spring, I finally decided to do something about it. I signed up for a beginners' class for adults at the local sports centre. On the first day, I was so nervous that I almost went home. However, the instructor was patient, and the other students were in the same situation, which made me feel much better.",
+        "When I was a child, I never learned to swim. My family lived far from the sea, and there was no pool in our town. For years, I told myself it didn't matter. But on vacation, I always sat on the beach while my friends were having fun in the water.",
+        "Last spring, I finally decided to do something about it. I signed up for a beginners' class for adults at the local sports center. On the first day, I was so nervous that I almost went home. However, the instructor was patient, and the other students were in the same situation, which made me feel much better.",
         "Progress was slow. For the first few weeks, I could only float with a board. Then, one evening, I swam across the pool without stopping. I couldn't stop smiling.",
         "Now I swim twice a week. My advice to anyone who is afraid to try something new is simple: it is never too late, and you are probably not alone."
       ],
@@ -306,7 +306,7 @@
           "options": [
             "There was nowhere to learn near home.",
             "Their parents were afraid of the water.",
-            "They were not interested in sport.",
+            "They were not interested in sports.",
             "Lessons were too expensive."
           ],
           "answer": 0,
@@ -364,7 +364,7 @@
             "The company paid for their lunches.",
             "They didn't have to travel to work every day.",
             "They got a new laptop.",
-            "Their colleagues also worked at home."
+            "Their colleagues also started working from home."
           ],
           "answer": 1,
           "shift": -0.2
@@ -409,8 +409,8 @@
       "level": "B1",
       "title": "The Garden on Mill Street",
       "paragraphs": [
-        "Five years ago, the empty land behind Mill Street was full of rubbish. People walked past it quickly and nobody wanted to live next to it. Then a retired teacher called Rosa had an idea: why not turn it into a garden for everyone?",
-        "At first, only a few neighbours joined her. They spent several weekends clearing the land and building wooden boxes for vegetables. Slowly, more people became interested. Some brought seeds, others brought tools, and a local café gave them free coffee on working days.",
+        "Five years ago, the empty land behind Mill Street was full of trash. People walked past it quickly and nobody wanted to live next to it. Then a retired teacher called Rosa had an idea: why not turn it into a garden for everyone?",
+        "At first, only a few neighbors joined her. They spent several weekends clearing the land and building wooden boxes for vegetables. Slowly, more people became interested. Some brought seeds, others brought tools, and a local café gave them free coffee on working days.",
         "Today, the garden has more than forty members. Each family looks after its own small area, but everyone shares the fruit trees. Children from the nearby school visit every week to learn where food comes from.",
         "Rosa says the vegetables are not the most important thing. \"Before, people in this street didn't know each other's names,\" she says. \"Now they stop and talk. It has become a real community.\""
       ],
@@ -421,14 +421,14 @@
             "It was a school playground.",
             "It was dirty and unused.",
             "It was a small farm.",
-            "It was a car park."
+            "It was a parking lot."
           ],
           "answer": 1,
           "shift": -0.3
         },
         {
           "prompt": "\"It\" in paragraph 1 (\"why not turn it into a garden\") refers to",
-          "options": ["the rubbish", "the street", "the empty land", "Rosa's idea"],
+          "options": ["the trash", "the whole street", "the empty land", "Rosa's idea"],
           "answer": 2,
           "shift": 0.1
         },
@@ -446,10 +446,10 @@
         {
           "prompt": "According to Rosa, what is the biggest benefit of the garden?",
           "options": [
-            "Neighbours have got to know each other.",
+            "Neighbors have gotten to know each other.",
             "Families save money on food.",
             "Children learn to cook.",
-            "The street looks more beautiful."
+            "The street looks cleaner and more beautiful."
           ],
           "answer": 0,
           "shift": 0.3
@@ -461,8 +461,8 @@
       "level": "B2",
       "title": "Why Repair Is Making a Comeback",
       "paragraphs": [
-        "Not so long ago, when a toaster or a lamp stopped working, most people simply threw it away and bought a new one. Replacing things was often quicker and cheaper than finding someone to fix them. In many towns, the small repair shops that once existed on every high street gradually disappeared.",
-        "Recently, however, a growing number of people have started to question this habit. In community centres and church halls, volunteers organise regular repair events where anyone can bring a broken item. Skilled volunteers, many of them retired engineers or tailors, work alongside the owners, showing them how to identify the fault and, where possible, fix it themselves.",
+        "Not so long ago, when a toaster or a lamp stopped working, most people simply threw it away and bought a new one. Replacing things was often quicker and cheaper than finding someone to fix them. In many towns, the small repair shops that once existed on every main street gradually disappeared.",
+        "Recently, however, a growing number of people have started to question this habit. In community centers and churches, volunteers organize regular repair events where anyone can bring a broken item. Skilled volunteers, many of them retired engineers or tailors, work alongside the owners, showing them how to identify the fault and, where possible, fix it themselves.",
         "Supporters argue that these events do more than reduce waste. Participants often leave with a new sense of confidence, having discovered that a machine is not a mysterious box but something they can understand. Many also say they enjoy the conversations that happen while they wait.",
         "Critics point out that some modern products are deliberately difficult to open, and that spare parts can be hard to obtain. Volunteers admit this is a real obstacle; not every item can be saved. Yet they insist that the point is not to fix everything. It is to change the way people think about the objects they own, so that throwing something away becomes the last option rather than the first."
       ],
@@ -470,7 +470,7 @@
         {
           "prompt": "According to paragraph 1, why did people stop repairing things?",
           "options": [
-            "Repairing was often slower and more expensive than buying new.",
+            "Buying new was often quicker and cheaper.",
             "Products had become impossible to repair.",
             "Repair shops charged unfair prices.",
             "People no longer had the tools at home."
@@ -491,15 +491,15 @@
         },
         {
           "prompt": "The word \"obstacle\" in paragraph 4 is closest in meaning to",
-          "options": ["advantage", "difficulty", "argument", "mistake"],
+          "options": ["advantage", "difficulty", "argument", "opportunity"],
           "answer": 1,
           "shift": 0
         },
         {
           "prompt": "What is the main purpose of the repair events, according to the volunteers?",
           "options": [
-            "To repair every broken object in the town",
-            "To bring back traditional repair shops",
+            "To repair every broken object that people bring to the events",
+            "To bring back the traditional repair shops on every main street",
             "To sell second-hand products",
             "To make people see throwing things away as a last resort"
           ],
@@ -513,7 +513,7 @@
       "level": "B2",
       "title": "In Praise of Boredom",
       "paragraphs": [
-        "Few of us like being bored. When we have nothing to do, even for a minute, most of us reach for our phones almost without thinking. A queue at the bank, a delayed bus, a few quiet moments in the kitchen: all of these have become opportunities to check messages or scroll through the news.",
+        "Few of us like being bored. When we have nothing to do, even for a minute, most of us reach for our phones almost without thinking. A line at the bank, a delayed bus, a few quiet moments in the kitchen: all of these have become opportunities to check messages or scroll through the news.",
         "Yet some writers and teachers have begun to wonder whether we are losing something valuable. Boredom, they suggest, is uncomfortable precisely because it pushes us to look for something to do. When there is no screen to fill the gap, the mind starts to wander. It returns to old problems, makes unexpected connections and invents plans. Many people say their best ideas come to them in the shower or on a long walk, moments when there is little else to occupy them.",
         "None of this means that we should deliberately make our lives dull. Long periods of boredom, especially when we have no control over them, can be harmful. But short, chosen moments of doing nothing may be worth protecting. The difference lies in choice.",
         "So the next time you find yourself waiting, you might try leaving your phone in your pocket. At first, it will probably feel strange. With a little practice, though, you may find that those empty minutes are not empty at all. Give it a week before deciding."
@@ -534,7 +534,7 @@
           "prompt": "Why, according to paragraph 2, can boredom be useful?",
           "options": [
             "It helps people sleep better.",
-            "It makes people more patient in queues.",
+            "It makes people more patient when they have to wait in line.",
             "It gives the mind space to wander and create ideas.",
             "It teaches people to use technology less."
           ],
@@ -546,7 +546,7 @@
           "options": [
             "The writer sees them as potentially damaging.",
             "The writer thinks everyone needs them.",
-            "The writer believes they lead to the best ideas.",
+            "The writer says they lead to the best ideas.",
             "The writer thinks they are rare nowadays."
           ],
           "answer": 0,
@@ -555,9 +555,9 @@
         {
           "prompt": "What is the writer's main purpose in the last paragraph?",
           "options": [
-            "To warn readers about the dangers of phones",
-            "To describe a scientific experiment",
-            "To criticise people who wait in queues",
+            "To warn readers about the dangers of using phones too much",
+            "To describe a scientific experiment about boredom and phones",
+            "To criticize people who check their phones in line",
             "To encourage readers to try a small change in habit"
           ],
           "answer": 3,
@@ -582,7 +582,7 @@
             "How to design a better meeting room",
             "Why managers should exercise more",
             "The reasons why office meetings are too long",
-            "The advantages and limits of holding meetings while walking"
+            "The benefits and limits of walking meetings"
           ],
           "answer": 3,
           "shift": -0.2
@@ -597,7 +597,7 @@
           "prompt": "Which problem with walking meetings is NOT mentioned in the text?",
           "options": [
             "Noise can make it hard to hear.",
-            "They may exclude some colleagues.",
+            "They may leave out colleagues who have difficulty walking.",
             "They take more time than normal meetings.",
             "They are not good for discussions that need documents."
           ],
@@ -605,7 +605,7 @@
           "shift": 0.2
         },
         {
-          "prompt": "What is the writer's attitude towards walking meetings?",
+          "prompt": "What is the writer's attitude toward walking meetings?",
           "options": [
             "Strongly against them",
             "Positive, but aware of their limits",
@@ -622,8 +622,8 @@
       "level": "C1",
       "title": "The Trouble with Doing Two Things at Once",
       "paragraphs": [
-        "Ask a room full of people whether they are good at multitasking and a surprising number will raise their hands. The ability to answer emails during a phone call, or to follow a film while chatting online, is often presented as a modern skill, even a requirement of working life. Job advertisements routinely list it alongside reliability and teamwork.",
-        "Psychologists who study attention tend to be more sceptical. What feels like doing two things simultaneously, they argue, is usually a matter of switching rapidly between them. Each switch carries a small cost: the mind has to put one task aside, retrieve the rules of the other and pick up where it left off. Individually, these costs are trivial; accumulated over a working day, they can add up to a considerable loss of time and accuracy.",
+        "Ask a room full of people whether they are good at multitasking and a surprising number will raise their hands. The ability to answer emails during a phone call, or to follow a movie while chatting online, is often presented as a modern skill, even a requirement of working life. Job ads routinely list it alongside reliability and teamwork.",
+        "Psychologists who study attention tend to be more skeptical. What feels like doing two things simultaneously, they argue, is usually a matter of switching rapidly between them. Each switch carries a small cost: the mind has to put one task aside, retrieve the rules of the other and pick up where it left off. Individually, these costs are trivial; accumulated over a working day, they can add up to a considerable loss of time and accuracy.",
         "More troubling, perhaps, is the finding that people who multitask most frequently are not necessarily the ones who do it best. Confidence in one's ability, it seems, is a poor guide to actual performance. Those who feel most at ease juggling tasks may simply be less aware of the mistakes they make.",
         "This is not to say that all combinations of activities are equally problematic. Listening to music while running or folding laundry while talking to a friend rarely causes difficulty, because one of the activities has become largely automatic. The real problems arise when two tasks compete for the same kind of attention, such as reading a report while following a conversation.",
         "The practical lesson is modest but worth taking seriously. Rather than priding ourselves on doing everything at once, we might do better to group similar tasks together and protect periods of uninterrupted concentration for work that genuinely demands it."
@@ -642,7 +642,7 @@
         },
         {
           "prompt": "The word \"trivial\" in paragraph 2 is closest in meaning to",
-          "options": ["insignificant", "unavoidable", "measurable", "temporary"],
+          "options": ["insignificant", "unavoidable", "uncertain", "temporary"],
           "answer": 0,
           "shift": 0
         },
@@ -661,9 +661,9 @@
           "prompt": "Why does the writer mention folding laundry while talking to a friend?",
           "options": [
             "To show that all multitasking is harmful",
-            "To suggest that housework improves concentration",
+            "To suggest that doing housework can improve people's concentration",
             "To contrast home life with working life",
-            "To illustrate a combination in which one activity requires little attention"
+            "To give an example where one task needs little attention"
           ],
           "answer": 3,
           "shift": 0.2
@@ -677,7 +677,7 @@
       "paragraphs": [
         "Every language seems to contain a handful of words that, according to popular articles, \"cannot be translated\". Lists of such words circulate widely, each accompanied by a charming definition. The implication is that speakers of that language possess a feeling or concept that the rest of the world simply lacks.",
         "Professional translators tend to view such claims with a degree of amusement. A word may lack a single-word equivalent in another language, they point out, but that is not the same as being untranslatable. If a concept can be explained in a sentence, as the lists themselves invariably do, then it has, in a sense, already been translated. What is lost is not the meaning but the economy: the neatness of expressing an idea in one word rather than ten.",
-        "That said, translators would be the first to admit that something does slip away. Words carry associations, rhythms and echoes of other texts that no dictionary entry can fully capture. A phrase that sounds tender in one language may sound formal or even slightly comic in another. Humour and poetry, which depend heavily on sound and double meaning, are notoriously resistant.",
+        "That said, translators would be the first to admit that something does slip away. Words carry associations, rhythms and echoes of other texts that no dictionary entry can fully capture. A phrase that sounds tender in one language may sound formal or even slightly comic in another. Humor and poetry, which depend heavily on sound and double meaning, are notoriously resistant.",
         "The translator's task, then, is not to find perfect equivalents, which rarely exist, but to make a series of informed compromises. Should a pun be preserved at the cost of accuracy, or should accuracy be preserved at the cost of the joke? There is no universal answer; the decision depends on the purpose of the text and its intended readers.",
         "Seen in this light, the so-called untranslatable word is less a barrier than a reminder that every translation involves choice, and that every choice reveals something about the person making it."
       ],
@@ -697,19 +697,19 @@
           "prompt": "According to paragraph 2, what is actually lost when such a word is translated?",
           "options": [
             "Its basic meaning",
-            "Its connection with a particular culture",
+            "Its connection with the particular culture it comes from",
             "The brevity of expressing the idea in one word",
-            "The ability to explain the idea at all"
+            "The ability to explain the idea in another language at all"
           ],
           "answer": 2,
           "shift": 0.1
         },
         {
-          "prompt": "The word \"resistant\" in paragraph 3 suggests that humour and poetry are",
+          "prompt": "The word \"resistant\" in paragraph 3 suggests that humor and poetry are",
           "options": [
             "unpopular with readers",
             "easy to adapt for children",
-            "the most common texts translated",
+            "the texts that are most often translated",
             "particularly hard to translate well"
           ],
           "answer": 3,
@@ -718,10 +718,10 @@
         {
           "prompt": "What is the writer's overall position?",
           "options": [
-            "Translation involves unavoidable choices rather than perfect equivalents.",
+            "Translation means making choices, not finding perfect equivalents.",
             "Some languages are impossible to translate.",
-            "Translators should always prioritise accuracy over humour.",
-            "Lists of untranslatable words should be banned."
+            "Translators should always prioritize accuracy over humor and wordplay.",
+            "Lists of so-called untranslatable words should no longer be published."
           ],
           "answer": 0,
           "shift": 0.3
@@ -734,7 +734,7 @@
       "title": "The Expert's Blind Spot",
       "paragraphs": [
         "It is widely assumed that the best person to teach a skill is someone who has mastered it. On the face of it, this makes perfect sense: who better to explain chess than a grandmaster, or surgery than an experienced surgeon? Yet anyone who has been taught by a brilliant but baffling expert will know that mastery and the ability to pass it on do not always go hand in hand.",
-        "Part of the problem lies in the nature of expertise itself. As people become highly skilled, many of the steps they once had to think about consciously become automatic. An experienced driver no longer reflects on when to change gear; a fluent reader no longer notices individual letters. This automaticity is precisely what allows experts to perform so efficiently, but it also means they may genuinely forget what it was like not to know.",
+        "Part of the problem lies in the nature of expertise itself. As people become highly skilled, many of the steps they once had to think about consciously become automatic. An experienced driver no longer reflects on when to shift gears; a fluent reader no longer notices individual letters. This automaticity is precisely what allows experts to perform so efficiently, but it also means they may genuinely forget what it was like not to know.",
         "The result is a kind of blind spot. Experts may skip steps that seem obvious to them, use terminology without explaining it, or underestimate how long a beginner needs to absorb a new idea. Their explanations are often accurate yet incomplete, rather like a map that marks the destination but omits half the roads.",
         "Some of the most effective teachers, by contrast, are those who learned the subject relatively recently, or who struggled with it themselves. Having faced the same obstacles as their students, they are better able to anticipate where confusion will arise. Their memory of not understanding is still fresh.",
         "None of this suggests that experts should be kept away from classrooms. It does, however, suggest that expertise needs to be complemented by a deliberate effort to reconstruct the learner's point of view, something that rarely happens by accident."
@@ -746,7 +746,7 @@
             "Experts are generally poor at their own jobs.",
             "Being highly skilled can make it harder to teach beginners.",
             "Only beginners should be allowed to teach.",
-            "Driving and reading are the hardest skills to teach."
+            "Driving and reading are the hardest skills for experts to teach."
           ],
           "answer": 1,
           "shift": -0.2
@@ -767,8 +767,8 @@
           "options": [
             "To suggest that experts deliberately mislead learners",
             "To show that experts' knowledge is out of date",
-            "To argue that maps are better than spoken explanations",
-            "To show that the explanations are correct but leave out necessary steps"
+            "To argue that maps are better than spoken explanations for learners",
+            "To show the explanations are accurate but leave out steps"
           ],
           "answer": 3,
           "shift": 0.2
@@ -776,9 +776,9 @@
         {
           "prompt": "What does the writer recommend in the final paragraph?",
           "options": [
-            "Experts should consciously try to see things from the learner's perspective.",
-            "Experts should be replaced by recent learners.",
-            "Students should choose teachers who struggled at school.",
+            "Experts should deliberately take the learner's point of view.",
+            "Experts should be replaced by people who have only recently learned.",
+            "Students should always choose teachers who struggled at school themselves.",
             "Teaching should be left to chance."
           ],
           "answer": 0,
@@ -801,7 +801,7 @@
         {
           "prompt": "According to paragraph 1, how was nostalgia traditionally regarded?",
           "options": [
-            "As a valuable source of comfort",
+            "As a valuable source of comfort and strength",
             "As a sign of a mature personality",
             "As something rather weak or unhealthy",
             "As an accurate way of understanding history"
@@ -812,9 +812,9 @@
         {
           "prompt": "The phrase \"a more charitable reading\" in paragraph 2 refers to",
           "options": [
-            "a more favourable interpretation of nostalgia",
-            "a study funded by charitable organisations",
-            "a more generous attitude towards soldiers",
+            "a more favorable interpretation of nostalgia",
+            "a study funded by charitable organizations",
+            "a more generous attitude toward soldiers",
             "a new way of reading historical documents"
           ],
           "answer": 0,
@@ -825,8 +825,8 @@
           "options": [
             "Between people who feel nostalgia and those who do not",
             "Between nostalgia for people and nostalgia for places",
-            "Between nostalgia in soldiers and nostalgia in civilians",
-            "Between nostalgia that recognises its selectivity and nostalgia that claims to be accurate"
+            "Between personal nostalgia rooted in memory and collective nostalgia for an imagined golden age",
+            "Between nostalgia that recognizes its selectivity and nostalgia that claims to be accurate"
           ],
           "answer": 3,
           "shift": 0.3
@@ -835,7 +835,7 @@
           "prompt": "What does the comparison with an old photograph imply?",
           "options": [
             "Memories of the past should be discarded.",
-            "The past can be cherished while recognising that much is left out.",
+            "The past can be cherished while recognizing that much is left out.",
             "Photographs are more reliable than memories.",
             "Only personal memories deserve affection."
           ],
@@ -849,15 +849,15 @@
       "level": "C2",
       "title": "When Measures Become Targets",
       "paragraphs": [
-        "Organisations of every kind rely on numbers to tell them how well they are doing. Hospitals record waiting times, schools publish examination results, and call centres track the length of each conversation. The appeal is obvious: figures are concise, comparable and seemingly impartial, offering a welcome antidote to vague impressions and personal favouritism. Few would wish to return to an era in which such matters were left entirely to intuition.",
-        "The difficulty begins when a figure that was intended merely to indicate performance is turned into a goal in its own right. Once people are rewarded or penalised according to a particular measure, they naturally direct their efforts towards improving that measure, and not always in the ways its designers envisaged. A call centre that judges staff by the brevity of their calls may find that problems are being hurried rather than solved; a school judged solely on pass rates may be tempted to steer weaker pupils away from demanding subjects. In each case, the figure looks healthier precisely because the underlying activity has been reshaped to suit it.",
+        "Organizations of every kind rely on numbers to tell them how well they are doing. Hospitals record waiting times, schools publish test scores, and call centers track the length of each conversation. The appeal is obvious: figures are concise, comparable and seemingly impartial, offering a welcome antidote to vague impressions and personal favoritism. Few would wish to return to an era in which such matters were left entirely to intuition.",
+        "The difficulty begins when a figure that was intended merely to indicate performance is turned into a goal in its own right. Once people are rewarded or penalized according to a particular measure, they naturally direct their efforts toward improving that measure, and not always in the ways its designers envisioned. A call center that judges staff by the brevity of their calls may find that problems are being hurried rather than solved; a school judged solely on pass rates may be tempted to steer weaker students away from demanding subjects. In each case, the figure looks healthier precisely because the underlying activity has been reshaped to suit it.",
         "In such cases, nobody need be acting dishonestly. Each individual is responding rationally to the incentives in front of them. The cumulative effect, however, is that the number improves while the reality it was meant to reflect stays the same or even deteriorates. The indicator, in effect, ceases to indicate.",
-        "The obvious remedy, adding further measures to capture what the first one missed, is only a partial solution. Each additional target creates its own opportunities for distortion, and an organisation buried under dozens of indicators may lose sight of its purpose altogether. Moreover, the effort required to collect and report so much data can itself divert time and energy from the work the measures were supposed to improve.",
-        "What seems to be required is not the abandonment of measurement but a certain humility about it: an acknowledgement that numbers are aids to judgement rather than substitutes for it, and that the things which matter most are frequently those that resist being counted."
+        "The obvious remedy, adding further measures to capture what the first one missed, is only a partial solution. Each additional target creates its own opportunities for distortion, and an organization buried under dozens of indicators may lose sight of its purpose altogether. Moreover, the effort required to collect and report so much data can itself divert time and energy from the work the measures were supposed to improve.",
+        "What seems to be required is not the abandonment of measurement but a certain humility about it: an acknowledgement that numbers are aids to judgment rather than substitutes for it, and that the things which matter most are frequently those that resist being counted."
       ],
       "questions": [
         {
-          "prompt": "Why, according to paragraph 1, are numbers attractive to organisations?",
+          "prompt": "Why, according to paragraph 1, are numbers attractive to organizations?",
           "options": [
             "They are cheap to collect.",
             "They appear brief, comparable and objective.",
@@ -870,10 +870,10 @@
         {
           "prompt": "What point does the writer make about the people in paragraph 3?",
           "options": [
-            "They are deliberately cheating the system.",
+            "They are deliberately cheating the system to get rewards.",
             "They do not understand the targets.",
             "They are behaving sensibly given how they are rewarded.",
-            "They should be penalised more severely."
+            "They should be penalized more severely."
           ],
           "answer": 2,
           "shift": 0.1
@@ -882,18 +882,18 @@
           "prompt": "\"The indicator, in effect, ceases to indicate\" means that the number",
           "options": [
             "is no longer published",
-            "becomes too difficult to calculate",
-            "is replaced by several new measures",
+            "becomes too difficult for staff to calculate accurately",
+            "is replaced by several new and more detailed measures",
             "no longer reflects what it was designed to show"
           ],
           "answer": 3,
           "shift": 0.2
         },
         {
-          "prompt": "What is the writer's attitude towards the use of measurement?",
+          "prompt": "What is the writer's attitude toward the use of measurement?",
           "options": [
-            "Measurement is useful but should support, not replace, human judgement.",
-            "Measurement should be abandoned in most organisations.",
+            "Measurement is useful but should support, not replace, human judgment.",
+            "Measurement should be abandoned in most organizations, as it distorts work.",
             "More indicators will eventually solve the problem.",
             "Numbers are always more reliable than impressions."
           ],
@@ -908,7 +908,7 @@
       "title": "The Myth of the Lone Genius",
       "paragraphs": [
         "Popular accounts of creativity are dominated by a single, enduring figure: the solitary genius who, through sheer force of talent, produces a work or discovery that no one else could have conceived. The image is dramatic and flattering, and it lends itself readily to biography. It is also, in most cases, misleading.",
-        "Look closely at almost any celebrated achievement and the supposedly solitary figure begins to acquire company. There are teachers and rivals, correspondents whose letters prompted a crucial insight, assistants whose labour went unrecorded, and predecessors whose half-finished ideas provided the raw material. Even the most original work is, in this sense, a contribution to a conversation that began long before its author arrived. The neat narrative of the isolated mind is usually the product of hindsight, constructed by later admirers who had little interest in the untidy collaborative reality.",
+        "Look closely at almost any celebrated achievement and the supposedly solitary figure begins to acquire company. There are teachers and rivals, correspondents whose letters prompted a crucial insight, assistants whose labor went unrecorded, and predecessors whose half-finished ideas provided the raw material. Even the most original work is, in this sense, a contribution to a conversation that began long before its author arrived. The neat narrative of the isolated mind is usually the product of hindsight, constructed by later admirers who had little interest in the untidy collaborative reality.",
         "None of this diminishes individual brilliance; some people undeniably see further than their contemporaries. The objection is rather to the way the myth distorts our understanding of how new ideas emerge. By attributing breakthroughs to rare and mysterious gifts, it implies that creativity is something one either possesses or lacks, rather than something that can be cultivated through exposure, collaboration and persistence. It also obscures the role of chance: being in the right place, among the right people, at the right moment.",
         "The myth has practical consequences, too. Institutions that subscribe to it may concentrate resources on a few supposed stars while neglecting the networks and environments in which talent tends to flourish. Individuals who absorb it may abandon promising work at the first sign of difficulty, interpreting struggle as proof that they lack the necessary spark. Neither outcome serves anyone well.",
         "A more accurate picture would not dispense with individuals altogether, but it would place them within the communities that made their work possible. Such a picture is admittedly less romantic. It is, however, considerably more encouraging, since it suggests that the conditions for creativity are, at least in part, within our power to create."
@@ -918,8 +918,8 @@
           "prompt": "What is the writer's main argument?",
           "options": [
             "Geniuses do not really exist.",
-            "Creative achievements usually depend on many people, not one isolated individual.",
-            "Biographies of famous people are always inaccurate.",
+            "Great achievements usually depend on many people, not one lone genius.",
+            "Biographies of famous creative people are always inaccurate and unreliable.",
             "Collaboration is less important than talent."
           ],
           "answer": 1,
@@ -951,8 +951,8 @@
           "prompt": "Why does the writer describe the more accurate picture as \"more encouraging\"?",
           "options": [
             "Because it is more romantic than the myth",
-            "Because it proves that anyone can become a genius",
-            "Because it removes the need for hard work",
+            "Because it proves that anyone can become a genius with enough work",
+            "Because it removes the need for hard work and long practice",
             "Because it implies that creativity can partly be fostered"
           ],
           "answer": 3,
