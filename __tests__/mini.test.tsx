@@ -8,7 +8,7 @@ import AlbumScreen from '@/app/album';
 import HomeScreen from '@/app/index';
 import MiniGameScreen from '@/app/play/mini';
 import { content } from '@/content/bundle';
-import { SESSION_PLAN } from '@/features/games/mini';
+import { SESSION_LENGTH, type MiniKind } from '@/features/games/mini';
 import { addProfile, deleteProfile, profilesStore } from '@/features/profiles';
 import i18n from '@/i18n';
 import { loadProgress, saveProgress } from '@/storage/progress';
@@ -108,24 +108,100 @@ function readTarget(): string | null {
 
 const englishWord = (id: string) => content.languages.en.words[id].text;
 
-/** Plays whatever activity is showing, answering right the first time. */
-async function playActivity() {
-  const target = readTarget();
-  if (screen.queryByLabelText(i18n.t('mini.cardBack', { n: 1 }))) {
-    await solveMemory();
-  } else if (target) {
-    // First tap reads the word out, the second answers.
-    await press(englishWord(target));
-    await press(englishWord(target));
-  } else {
-    // The last match: in "find the shadow" the picture asked is shown on top too.
-    const matches = screen.getAllByLabelText(labelOf(lastSpoken()));
-    await fireEvent.press(matches[matches.length - 1]);
+/** The game on screen right now. */
+function kindNow(): MiniKind {
+  const id = String(screen.getByTestId(/^activity:/).props.testID);
+  return id.slice('activity:'.length) as MiniKind;
+}
+
+/** Rubs the steamed-up window clear the screen-reader way: a row per press. */
+async function wipeWindow() {
+  for (let i = 0; i < 3; i++) {
+    await fireEvent(screen.getByTestId('fog-window'), 'accessibilityAction', {
+      nativeEvent: { actionName: 'activate' },
+    });
   }
+}
+
+async function solveJigsaw() {
+  for (const n of [1, 2, 3, 4]) {
+    await press(i18n.t('mini.jigsawPiece', { n }));
+    await press(i18n.t('mini.jigsawPlace', { n }));
+  }
+}
+
+/** Labels of the picture buttons on screen, without the page's own buttons. */
+function pictureLabels(): string[] {
+  const chrome = [i18n.t('mini.exit'), i18n.t('mini.replay'), i18n.t('mini.next')];
+  return screen
+    .getAllByRole('button')
+    .map((b) => b.props.accessibilityLabel as string)
+    .filter((l) => l && !chrome.includes(l));
+}
+
+/** Looks at the three pictures, waits for the bush; gives the label of the one that hid. */
+async function lookAndHide(): Promise<string> {
+  const shown = pictureLabels();
+  for (const label of shown) await press(label);
+  await screen.findByTestId('missing-ask', {}, { timeout: 3000 });
+  // The two left stay on top, so only the hidden one appears once.
+  const now = pictureLabels();
+  return shown.find((l) => now.filter((x) => x === l).length === 1 && !stillShown(l))!;
+}
+
+/** True when a picture still stands in the top row (disabled there). */
+function stillShown(label: string): boolean {
+  return screen
+    .getAllByLabelText(label)
+    .some((el) => el.props.accessibilityState?.disabled === true);
+}
+
+/** The words of the train that were just said, in order. */
+function trainWords(): string[] {
+  const words = Object.values(content.languages.en.words).map((w) => w.text);
+  const all = spoken();
+  let from = all.length;
+  while (from > 0 && words.includes(all[from - 1])) from -= 1;
+  return all.slice(from);
+}
+
+/** Plays whatever activity is showing, answering right the first time. */
+async function solve() {
+  switch (kindNow()) {
+    case 'memory':
+      return solveMemory();
+    case 'read': {
+      // First tap reads the word out, the second answers.
+      const word = englishWord(readTarget()!);
+      await press(word);
+      return press(word);
+    }
+    case 'fog':
+      return wipeWindow();
+    case 'jigsaw':
+      return solveJigsaw();
+    case 'missing':
+      return press(await lookAndHide());
+    case 'train':
+      for (const word of trainWords().slice(-2)) await press(labelOf(word));
+      return;
+    default: {
+      // The last match: in "find the shadow" the picture asked is shown on top too.
+      const matches = screen.getAllByLabelText(labelOf(lastSpoken()));
+      await fireEvent.press(matches[matches.length - 1]);
+    }
+  }
+}
+
+async function playActivity() {
+  await solve();
   await press(i18n.t('mini.next'));
 }
 
-const SESSION_LENGTH = SESSION_PLAN.length;
+/** Plays on until this game comes up (every game does, in an order that changes). */
+async function playUntil(kind: MiniKind) {
+  while (kindNow() !== kind) await playActivity();
+}
 
 describe('ages 2–7: picture worlds (LNG-33)', () => {
   beforeEach(async () => {
@@ -190,19 +266,22 @@ describe('ages 2–7: picture worlds (LNG-33)', () => {
     expect(Object.keys(loadDeck(id, 'tr-en')).length).toBeGreaterThan(0);
     expect(screen.getByLabelText(i18n.t('mini.again'))).toBeTruthy();
     // Each instruction once per session; later activities only say the word.
-    for (const key of ['mini.basket', 'mini.read'] as const) {
+    for (const key of ['mini.basket', 'mini.read', 'mini.memory'] as const) {
       expect(spoken().filter((text) => text === i18n.t(key))).toHaveLength(1);
     }
-    // "Which one?" starts listen, shadow and balloon until their own lines are recorded.
-    expect(spoken().filter((text) => text === i18n.t('mini.listen'))).toHaveLength(3);
+    // "Which one?" starts listen, and shadow, balloon, missing and train until
+    // their own lines are recorded; fog and jigsaw show a moving hand instead.
+    expect(spoken().filter((text) => text === i18n.t('mini.listen'))).toHaveLength(5);
+    for (const key of ['mini.fog', 'mini.jigsaw', 'mini.missing', 'mini.train'] as const) {
+      expect(spoken()).not.toContain(i18n.t(key));
+    }
   });
 
   it('find the word: a tap reads a word, a second tap answers; a miss never says the answer', async () => {
     startTestTrial();
     seedMini();
     await renderRouter(ROUTES, { initialUrl: '/play/mini?world=animals' });
-    // Picture games come first; the reading game is later in the session.
-    while (!readTarget()) await playActivity();
+    await playUntil('read');
     const target = readTarget()!;
     expect(spoken()).toContain(i18n.t('mini.read'));
     const other = screen
@@ -300,7 +379,7 @@ describe('ages 2–7: picture worlds (LNG-33)', () => {
     startTestTrial();
     const id = seedMini();
     await renderRouter(ROUTES, { initialUrl: '/play/mini?world=animals' });
-    await playActivity(); // listen
+    await playUntil('shadow');
     const word = lastSpoken();
     const label = labelOf(word);
     // The asked picture on top (disabled) and its shadow among the options.
@@ -318,8 +397,7 @@ describe('ages 2–7: picture worlds (LNG-33)', () => {
     startTestTrial();
     seedMini();
     await renderRouter(ROUTES, { initialUrl: '/play/mini?world=food' });
-    await playActivity(); // listen
-    await playActivity(); // shadow
+    await playUntil('balloon');
     const right = labelOf(lastSpoken());
     const wrong = screen
       .getAllByRole('button')
@@ -328,6 +406,71 @@ describe('ages 2–7: picture worlds (LNG-33)', () => {
     await press(wrong);
     expect(spoken()).toContain(i18n.t('mini.tryAgain'));
     await press(right);
+    expect(spoken()).toContain(i18n.t('mini.right'));
+    expect(screen.getByLabelText(i18n.t('mini.next'))).toBeTruthy();
+  });
+
+  it('wipe the window: a hand shows how, the picture says its word once it is clear', async () => {
+    startTestTrial();
+    const id = seedMini();
+    await renderRouter(ROUTES, { initialUrl: '/play/mini?world=animals' });
+    await playUntil('fog');
+    const deckBefore = loadDeck(id, 'tr-en');
+    expect(screen.getByTestId('hand-hint', { includeHiddenElements: true })).toBeTruthy();
+    await wipeWindow();
+    expect(spoken()).toContain(i18n.t('mini.right'));
+    expect(screen.getByLabelText(labelOf(lastSpoken()))).toBeTruthy();
+    expect(screen.queryByTestId('hand-hint', { includeHiddenElements: true })).toBeNull();
+    // Rubbing does not prove the word is known.
+    expect(loadDeck(id, 'tr-en')).toEqual(deckBefore);
+    expect(screen.getByLabelText(i18n.t('mini.next'))).toBeTruthy();
+  });
+
+  it('jigsaw: a piece in the wrong place waits, four right ones finish the picture', async () => {
+    startTestTrial();
+    seedMini();
+    await renderRouter(ROUTES, { initialUrl: '/play/mini?world=animals' });
+    await playUntil('jigsaw');
+    await press(i18n.t('mini.jigsawPiece', { n: 1 }));
+    await press(i18n.t('mini.jigsawPlace', { n: 4 }));
+    expect(screen.getByLabelText(i18n.t('mini.jigsawPiece', { n: 1 }))).toBeTruthy();
+    expect(screen.queryByLabelText(i18n.t('mini.next'))).toBeNull();
+    await solveJigsaw();
+    expect(spoken()).toContain(i18n.t('mini.right'));
+    expect(screen.getByLabelText(i18n.t('mini.next'))).toBeTruthy();
+  });
+
+  it('who is hiding: pictures say their words, one hides; a miss never names it', async () => {
+    startTestTrial();
+    seedMini();
+    await renderRouter(ROUTES, { initialUrl: '/play/mini?world=animals' });
+    await playUntil('missing');
+    expect(screen.getByTestId('missing-look')).toBeTruthy();
+    const right = await lookAndHide();
+    expect(screen.getByLabelText(i18n.t('mini.missingBush'))).toBeTruthy();
+    const wrong = pictureLabels().find((l) => l !== right && !stillShown(l))!;
+    jest.mocked(Speech.speak).mockClear();
+    await press(wrong);
+    expect(spoken()).toEqual([i18n.t('mini.tryAgain')]);
+    await press(right);
+    expect(spoken()).toContain(i18n.t('mini.right'));
+    expect(labelOf(lastSpoken())).toBe(right);
+    expect(screen.queryByLabelText(i18n.t('mini.missingBush'))).toBeNull();
+  });
+
+  it('word train: a picture out of turn waits; the order that was said fills the wagons', async () => {
+    startTestTrial();
+    seedMini();
+    await renderRouter(ROUTES, { initialUrl: '/play/mini?world=animals' });
+    await playUntil('train');
+    const [first, second] = trainWords().slice(-2);
+    await press(labelOf(second));
+    expect(lastSpoken()).toBe(first);
+    expect(screen.getByLabelText(i18n.t('mini.trainLabel', { count: 0, total: 2 }))).toBeTruthy();
+    await press(labelOf(first));
+    expect(lastSpoken()).toBe(second);
+    await press(labelOf(second));
+    expect(screen.getByLabelText(i18n.t('mini.trainLabel', { count: 2, total: 2 }))).toBeTruthy();
     expect(spoken()).toContain(i18n.t('mini.right'));
     expect(screen.getByLabelText(i18n.t('mini.next'))).toBeTruthy();
   });

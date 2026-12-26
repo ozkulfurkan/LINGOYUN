@@ -426,7 +426,16 @@
     "pageLabel": "{{world}} page, {{count}} stickers",
     "back": "Back",
     "shadow": "Find its shadow!",
-    "balloon": "Pop the balloon!"
+    "balloon": "Pop the balloon!",
+    "fog": "Wipe the window!",
+    "fogWindow": "Steamed-up window, tap to wipe",
+    "jigsaw": "Put the pieces together!",
+    "jigsawPiece": "Piece {{n}}",
+    "jigsawPlace": "Place {{n}}",
+    "missing": "Who is hiding?",
+    "missingBush": "Bush",
+    "train": "Put them on the train in order!",
+    "trainLabel": "Train: {{count}} of {{total}} full"
   },
   "match": {
     "title": "Find the pairs",
@@ -557,5 +566,60 @@
       "again": "Take the test again",
       "home": "Back to home"
     }
+  },
+  "arcade": {
+    "open": "Games",
+    "home": "Word hunt, stepping stones and more",
+    "title": "Games",
+    "intro": "Pick any game! The words come from your journey.",
+    "games": {
+      "word-search": {
+        "name": "Word hunt",
+        "detail": "Find the words hiding among the letters"
+      },
+      "stepping-stones": {
+        "name": "Stepping stones",
+        "detail": "Step on the right stone to cross the river"
+      },
+      "true-false": {
+        "name": "Is it true?",
+        "detail": "Do the word and the meaning match?"
+      },
+      "letter-order": {
+        "name": "Letter order",
+        "detail": "Put the letters in order to write the word"
+      },
+      "sentence-builder": {
+        "name": "Sentence building",
+        "detail": "Line up the blocks to make a sentence"
+      }
+    }
+  },
+  "wordSearch": {
+    "ask": {
+      "en": "Find them in English!",
+      "tr": "Find them in Turkish!"
+    },
+    "cell": "{{letter}}, row {{row}}, column {{column}}",
+    "found": "{{clue}}, found: {{word}}",
+    "show": "Show me one",
+    "tryAgain": "Not that one, look again!",
+    "done": "You found them all!"
+  },
+  "stones": {
+    "ask": {
+      "en": "Which stone has the English word?",
+      "tr": "Which stone has the Turkish word?"
+    },
+    "splash": "Splash! That stone sank, try another one.",
+    "across": "That is the stone!",
+    "sunk": "{{word}}, sunk"
+  },
+  "trueFalse": {
+    "ask": "Do the word and the meaning match?",
+    "claim": "{{word}}: {{meaning}}",
+    "truth": "{{word}} means {{meaning}}",
+    "yes": "True",
+    "no": "False"
   }
 }

@@ -3,6 +3,7 @@ import { useCallback, useState, type ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 import { StyleSheet, useWindowDimensions, View } from 'react-native';
 
+import { ArcadeArt } from '@/components/ArcadeArt';
 import { CHARACTERS } from '@/components/art/characters';
 import { WordPicture } from '@/components/art/words/WordPicture';
 import { GrammarBadge } from '@/components/GrammarBadge';
@@ -294,6 +295,14 @@ function MapHome({ profile, profileType }: MapHomeProps) {
       </View>
       <ReviewCard count={data.reviews} />
       <View style={styles.links}>
+        {profileType === 'kid' ? (
+          <LinkCard
+            title={t('arcade.open')}
+            detail={t('arcade.home')}
+            icon={<ArcadeArt game="stepping-stones" size={touchTarget.mini} />}
+            onPress={() => router.push('/games')}
+          />
+        ) : null}
         <LinkCard
           title={t('grammar.open')}
           detail={t('grammar.badges', {

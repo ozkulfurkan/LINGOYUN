@@ -426,7 +426,16 @@
     "pageLabel": "{{world}} sayfası, {{count}} çıkartma",
     "back": "Geri",
     "shadow": "Gölgesini bul!",
-    "balloon": "Balonu patlat!"
+    "balloon": "Balonu patlat!",
+    "fog": "Buğuyu sil!",
+    "fogWindow": "Buğulu cam, silmek için dokun",
+    "jigsaw": "Parçaları birleştir!",
+    "jigsawPiece": "Parça {{n}}",
+    "jigsawPlace": "Yer {{n}}",
+    "missing": "Kim saklandı?",
+    "missingBush": "Çalı",
+    "train": "Sırayla trene bindir!",
+    "trainLabel": "Tren: {{count}} / {{total}} dolu"
   },
   "match": {
     "title": "Eşleri bul",
@@ -557,5 +566,60 @@
       "again": "Sınavı tekrar çöz",
       "home": "Ana sayfaya dön"
     }
+  },
+  "arcade": {
+    "open": "Oyunlar",
+    "home": "Kelime avı, taştan taşa ve dahası",
+    "title": "Oyunlar",
+    "intro": "İstediğini seç! Kelimeler yolculuğundan gelir.",
+    "games": {
+      "word-search": {
+        "name": "Kelime avı",
+        "detail": "Harflerin içinde saklanan kelimeleri bul"
+      },
+      "stepping-stones": {
+        "name": "Taştan taşa",
+        "detail": "Doğru taşa bas, nehri geç"
+      },
+      "true-false": {
+        "name": "Doğru mu?",
+        "detail": "Kelime ile anlamı eşleşiyor mu?"
+      },
+      "letter-order": {
+        "name": "Harf dizme",
+        "detail": "Harfleri sırala, kelimeyi yaz"
+      },
+      "sentence-builder": {
+        "name": "Cümle kurma",
+        "detail": "Blokları dizip cümle kur"
+      }
+    }
+  },
+  "wordSearch": {
+    "ask": {
+      "en": "İngilizcelerini bul!",
+      "tr": "Türkçelerini bul!"
+    },
+    "cell": "{{letter}}, satır {{row}}, sütun {{column}}",
+    "found": "{{clue}}, bulundu: {{word}}",
+    "show": "Birini göster",
+    "tryAgain": "Bu değil, bir daha bak!",
+    "done": "Hepsi bulundu!"
+  },
+  "stones": {
+    "ask": {
+      "en": "İngilizcesi hangi taşta?",
+      "tr": "Türkçesi hangi taşta?"
+    },
+    "splash": "Şıp! O taş battı, başka taş dene.",
+    "across": "İşte bu taş!",
+    "sunk": "{{word}}, battı"
+  },
+  "trueFalse": {
+    "ask": "Kelime ile anlamı eşleşiyor mu?",
+    "claim": "{{word}}: {{meaning}}",
+    "truth": "{{word}}: {{meaning}} demek",
+    "yes": "Doğru",
+    "no": "Yanlış"
   }
 }

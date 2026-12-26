@@ -144,3 +144,8 @@ Sesler `scripts/generate-sounds.mjs` ile sentezlenir. iOS'ta sessiz mod sesi kap
 
 - Ana dildeki kelime/cümle gösterilir; hedef dilde yazılır. Cevap kontrolü `src/features/answer-check` (yukarıdaki tablo).
 - "Bilmiyorum" = yanlış; doğru cevap gösterilir ve okunur. Tur 8 madde.
+
+## Çocuk oyunları (LNG-53)
+
+- **2–7 oturumu (10 etkinlik):** dinle · buğulu cam · yapboz · kim saklandı · gölge · balon · sepet · tren · hafıza · kelimeyi bul. Sıra her oturumda karışır (`planFor`); dinleme hep başta, okuma ikinci yarıda. Bakma oyunları (buğu, yapboz, saklanan, gölge), hafıza ve tren tekrar destesine yazılmaz; tren tek bir not olarak taş kazandırabilir.
+- **7–12 serbest oyunlar (`/games`):** kelime avı, taştan taşa, doğru mu, harf dizme, cümle kurma. Yeni üç oyunun kelimeleri `arcadeWords` ile yoldan gelir. Can ve süre yok; "Doğru mu?"da yalnızca yanlışlar desteye yazılır.

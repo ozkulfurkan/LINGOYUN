@@ -352,6 +352,24 @@ Etiketler: **BULUT** (bulutta doğrulanabilir) · **CİHAZ** (gerçek cihaz test
   - Açık: (1) Ana dili İngilizce bir kişinin soru bankasını gözden geçirmesi. (1b) Okumada doğru şık neredeyse hiç en kısa şık değil (69'da 1): en kısa şıkkı eleyen kişi az da olsa avantaj kazanır; bir sonraki içerik turunda dengelenmeli. (2) Gerçek kullanıcı verisiyle soru zorluklarının kalibrasyonu (ileride, anonim cevap istatistiği gerekir; KVKK kararı). (3) Sonucun yetişkin profil oluşturulurken başlangıç seviyesi olarak önerilmesi (`courseBandFor` hazır). (4) Mağaza/ASO metni: "TOEFL" gibi markalar kullanılamaz; "uluslararası standartlarda (CEFR) seviye sınavı" denebilir.
   - **Cihazda nasıl test edilir:** 1) Uygulamayı silip kur → ilk ekranda "Ücretsiz seviye sınavı" → Sınava başla. 2) Bölüm ekranı → Bölümü başlat: süre geri saymalı. 3) Bir seçeneğe dokun: seçili görünmeli, "Sonraki" ile geçmeli; "Bilmiyorum" da geçmeli. 4) Okuma: uzun metin kaydırılabilmeli. 5) Dinleme: "Konuşmayı dinle" → konuşma okunmalı, bitince sorular açılmalı; ikinci dinlemeden sonra düğme kaybolmalı. 6) Sonuç: seviye, puan, üç bölüm çubuğu; "Sonucu paylaş" paylaşım menüsünü açmalı. 7) Bir bölümde süreyi bitir (ör. 15 dk bekle): kendiliğinden sonraki bölüme geçmeli. 8) Bildiğin seviyede dürüstçe çöz: sonuç seni tanımlıyor mu? (geri bildirimini yaz).
 
+- [~] **LNG-53** CİHAZ — Çocuk oyunları: 2–7 yaşa 4 yeni oyun, 7–12 yaşa "Oyunlar" sayfası ve 3 yeni oyun (Furkan, 2026-12-26: "Çocuk oyunlarını geliştir. Farklı oyunlar da istiyorum çocukların ilgisini çekecek").
+  - ✅ 2–7 yeni oyunlar: **Buğulu cam** (parmakla sil, resim çıksın), **Yapboz** (4 parça; sürükle ya da parçaya, sonra yerine dokun), **Kim saklandı?** (3 resme dokun, biri çalının arkasına saklanır), **Kelime treni** (duyulan sırayla vagonlara bindir; 10 kelime öğrenince 2 vagon yerine 3). Hiçbirinde süre ya da ceza yok.
+  - ✅ 2–7 oturumu: 10 etkinlik, her oturumda bütün oyunlar gelir ama sıra her seferinde değişir. Tren, hafıza ve sonraki görsel oyunlar o oturumda duyulan kelimeleri tekrar eder. Her çözülen oyunda karakterin çevresinde hamur parçacıkları. Renkler dünyasında yapboz ve gölge, Vücudum'da gölge yok ("resmi bul" gelir).
+  - ✅ 7–12: ana ekranda **Oyunlar** kartı. **Kelime avı** (6×6 harf, 2 tablo × 4 kelime, L3'ten itibaren çapraz), **Taştan taşa** (Nehir 8 taş sırasıyla nehri geçer), **Doğru mu?** (12 kart). Daha önce ana ekrandan açılamayan Harf dizme ve Cümle kurma da burada.
+  - ✅ Yeni üç oyunun kelimeleri çocuğun yolundan gelir, şimdiki tema önce. "Doğru mu?"da doğru cevap tekrar planını değiştirmez (yarı yarıya şans), yanlış cevap kelimeyi geri getirir.
+  - Sesler: "Buğuyu sil!", "Parçaları birleştir!", "Kim saklandı?", "Sırayla trene bindir!" henüz kaydedilmedi. `npm run voices` çalışana kadar buğu ve yapbozda yalnızca el işareti, diğerlerinde kayıtlı "Hangisi?" var.
+  - Önizleme: `docs/art-direction/kids-games-mini.png`, `docs/art-direction/kids-games-kid.png`. Yeni yerel paket yok.
+  - Cihazda nasıl test edilir:
+    1. 2–7 profiliyle bir dünyayı iki kez oyna: 10 etkinlik gelmeli, sıra farklı olmalı.
+    2. Buğulu cam: parmağını gezdir; sayfa kaymadan buğu silinmeli, çoğu silinince resim tamamen açılıp kelimesini söylemeli.
+    3. Yapboz: parçayı yerine yakın bırakınca oturmalı, uzakta bırakınca geri dönmeli. Dokunarak da dene.
+    4. Kim saklandı: üç resme dokununca son kelime bitmeden çalı gelmemeli.
+    5. Tren: sağdan gelmeli; iki kelime art arda anlaşılır mı?
+    6. 7–12 profilinde Oyunlar → Kelime avı: parmağını kelime boyunca kaydır (sayfa kaymamalı), sonra ilk ve son harfe dokunarak dene.
+    7. Taştan taşa: yanlış taş batmalı, doğru taşa Nehir zıplamalı, sonraki sıra kelime duyulduktan sonra gelmeli.
+    8. Doğru mu?: doğru cevapta kendiliğinden geçmeli, yanlışta gerçek anlamı gösterip beklemeli.
+    9. Hareketi Azalt açıkken ve düşük seviye bir Android'de hepsini bir kez dene: takılma var mı?
+
 ## Faz 7 — Yayın
 
 - [x] **LNG-35** BULUT — Gizlilik politikası taslağı (KVKK, COPPA, GDPR-K), mağaza metinleri TR + EN.

@@ -17,6 +17,11 @@ import {
   WordCard,
 } from '@/components/mini/MiniParts';
 import { Balloon, BALLOON_TONES } from '@/components/mini/Balloon';
+import { Burst } from '@/components/mini/Burst';
+import { FogGame } from '@/components/mini/FogGame';
+import { JigsawGame } from '@/components/mini/JigsawGame';
+import { MissingGame } from '@/components/mini/MissingGame';
+import { TrainGame } from '@/components/mini/TrainGame';
 import { Bounce, Shake } from '@/components/Motion';
 import { PrimaryButton } from '@/components/PrimaryButton';
 import { Screen } from '@/components/Screen';
@@ -42,6 +47,8 @@ import {
   type ChoiceState,
   type MemoryState,
   type MiniActivity,
+  type MiniKind,
+  type TrainState,
   awardStickers,
   sessionWords,
 } from '@/features/games/mini';
@@ -122,6 +129,10 @@ function Session({ profileId, courseId, worldId, onPlayAgain }: SessionProps) {
   const [misses, setMisses] = useState(0);
   // "find the word": the word tapped once, read out and waiting for a second tap.
   const [selected, setSelected] = useState<string | null>(null);
+  // Fog, jigsaw and train keep their own state and only report that they are done.
+  const [finished, setFinished] = useState(false);
+  // "Who is hiding?": a picture has gone and the question may be asked.
+  const [hiding, setHiding] = useState(false);
   const access = useAccess();
 
   const activity = activities[index];
@@ -129,36 +140,52 @@ function Session({ profileId, courseId, worldId, onPlayAgain }: SessionProps) {
   const label = (id: string) => getEntry(content, course.nativeLang, id)?.text ?? word(id);
   const image = (id: string) => content.concepts.find((c) => c.id === id)?.image;
 
+  const inTarget = (id: string) => ({ text: word(id), language: course.targetLang });
+
   /**
-   * The spoken instruction of a picture game. A new game's own line is used
-   * once it is recorded (npm run voices); until then "Which one?", so the
-   * children always hear the same recorded voice.
+   * The spoken instruction of a game. A new game's own line is used once it is
+   * recorded (npm run voices); until then "Which one?" where that fits, or
+   * nothing where a moving hand shows what to do. So the children always hear
+   * the same recorded voice.
    */
-  const instructionFor = (kind: 'listen' | 'basket' | 'shadow' | 'balloon'): string => {
+  const instructionFor = (
+    kind: Exclude<MiniKind, 'memory'>,
+  ): { text: string; language: LanguageCode }[] => {
     const own = t(`mini.${kind}`);
-    if (kind === 'listen' || kind === 'basket' || clipFor(own, uiLang)) return own;
-    return t('mini.listen');
+    const recorded = ['listen', 'basket', 'read'].includes(kind) || clipFor(own, uiLang);
+    if (recorded) return [{ text: own, language: uiLang }];
+    if (kind === 'fog' || kind === 'jigsaw') return [];
+    return [{ text: t('mini.listen'), language: uiLang }];
   };
 
   /**
    * Says what an activity asks. The instruction ("Which one?") only the first
-   * time in a session; later ones just say the word. "Find the word" never
-   * says its word (that would give the answer away); replaying it repeats the
-   * instruction.
+   * time in a session; later ones just say the word. "Find the word" and "who
+   * is hiding" never say their word (that would give the answer away), and the
+   * steamed-up window keeps its secret until it is clear.
    */
   const ask = (a: MiniActivity | undefined, replay = false): CancelSpeech | undefined => {
     if (!a) return undefined;
     if (a.kind === 'memory') return speakSequence([{ text: t('mini.memory'), language: uiLang }]);
-    if (a.kind === 'read') {
-      return a.intro || replay
-        ? speakSequence([{ text: t('mini.read'), language: uiLang }])
-        : undefined;
+    const instruction = a.intro || replay ? instructionFor(a.kind) : [];
+    switch (a.kind) {
+      case 'read':
+      case 'fog':
+        return instruction.length > 0 ? speakSequence(instruction) : undefined;
+      case 'missing':
+        // While looking, the moving hand is the instruction; the question comes after.
+        return hiding && replay ? speakSequence(instruction) : undefined;
+      case 'train':
+        return speakSequence([...(a.intro ? instruction : []), ...a.order.map(inTarget)]);
+      default:
+        return speakSequence([...(a.intro ? instruction : []), inTarget(a.target)]);
     }
-    const instruction = instructionFor(a.kind);
-    return speakSequence([
-      ...(a.intro ? [{ text: instruction, language: uiLang }] : []),
-      { text: word(a.target), language: course.targetLang },
-    ]);
+  };
+
+  const askWhoHides = () => {
+    setHiding(true);
+    const own = t('mini.missing');
+    speakSequence([{ text: clipFor(own, uiLang) ? own : t('mini.listen'), language: uiLang }]);
   };
 
   // Each activity is spoken when it comes up (the children cannot read yet).
@@ -194,7 +221,7 @@ function Session({ profileId, courseId, worldId, onPlayAgain }: SessionProps) {
   if (!activity) return <Redirect href="/" />;
 
   const answer = (picked: string) => {
-    if (activity.kind === 'memory') return;
+    if (!('options' in activity) || activity.kind === 'train') return;
     const { state, right } = pickChoice(choice, activity.target, picked);
     setChoice(state);
     if (right) {
@@ -221,15 +248,41 @@ function Session({ profileId, courseId, worldId, onPlayAgain }: SessionProps) {
     } else if (!choice.wrong.includes(picked)) {
       setMisses((m) => m + 1);
       playFeedback('wrong');
-      // Kerem encourages, then the word is said again (not in "find the word":
-      // there the word is the answer).
+      // Kerem encourages, then the word is said again (not in "find the word"
+      // and "who is hiding": there the word is the answer).
       speakSequence([
         { text: t('mini.tryAgain'), language: uiLang },
-        ...(activity.kind === 'read'
+        ...(activity.kind === 'read' || activity.kind === 'missing'
           ? []
-          : [{ text: word(activity.target), language: course.targetLang }]),
+          : [inTarget(activity.target)]),
       ]);
     }
+  };
+
+  /** A fog, jigsaw or train game is done: praise it and say its words. */
+  const finishOwn = (words: readonly string[], grade?: Grade) => {
+    setFinished(true);
+    if (grade) {
+      // The train's words are graded by their own games; here they earn a gem.
+      setGrades([...grades, grade]);
+      if (grade === 'good') setGems((g) => g + 1);
+    }
+    playFeedback('correct');
+    speakSequence([{ text: t('mini.right'), language: uiLang }, ...words.map(inTarget)]);
+  };
+
+  const trainMissed = (train: TrainState) => {
+    setMisses((m) => m + 1);
+    playFeedback('wrong');
+    speakSequence([
+      { text: t('mini.tryAgain'), language: uiLang },
+      ...train.order.slice(train.loaded, train.loaded + 1).map(inTarget),
+    ]);
+  };
+
+  const trainBoarded = (train: TrainState) => {
+    playFeedback('tap');
+    speakSequence(train.order.slice(train.loaded).map(inTarget));
   };
 
   /** "Find the word": a first tap reads the word out, a second tap on it answers. */
@@ -254,7 +307,8 @@ function Session({ profileId, courseId, worldId, onPlayAgain }: SessionProps) {
     if (result === 'match') playFeedback(isMemoryDone(state) ? 'combo3' : 'correct');
   };
 
-  const done = activity.kind === 'memory' ? !!memory && isMemoryDone(memory) : choice.solved;
+  const done =
+    activity.kind === 'memory' ? !!memory && isMemoryDone(memory) : choice.solved || finished;
 
   const next = () => {
     if (index + 1 < activities.length) {
@@ -263,6 +317,8 @@ function Session({ profileId, courseId, worldId, onPlayAgain }: SessionProps) {
       setMemory(memoryFor(activities[index + 1]));
       setMisses(0);
       setSelected(null);
+      setFinished(false);
+      setHiding(false);
       return;
     }
     // Rewards only for a finished session; no level-up for ages 2–7.
@@ -310,65 +366,117 @@ function Session({ profileId, courseId, worldId, onPlayAgain }: SessionProps) {
         />
         <GemCount gems={gems} />
       </View>
-      <Speaker id={speaker} expression={expression} />
-      {activity.kind === 'listen' ? (
-        <Pictures
-          options={activity.options}
-          target={activity.target}
-          choice={choice}
-          label={label}
-          image={image}
-          onPick={answer}
-        />
-      ) : activity.kind === 'read' ? (
-        <ReadGame
-          options={activity.options}
-          target={activity.target}
-          choice={choice}
-          selected={selected}
-          word={word}
-          image={image}
-          onTap={tapReadWord}
-        />
-      ) : activity.kind === 'shadow' ? (
-        <ShadowGame
-          options={activity.options}
-          target={activity.target}
-          choice={choice}
-          label={label}
-          image={image}
-          onPick={answer}
-        />
-      ) : activity.kind === 'balloon' ? (
-        <BalloonGame
-          options={activity.options}
-          target={activity.target}
-          choice={choice}
-          label={label}
-          image={image}
-          onPick={answer}
-        />
-      ) : activity.kind === 'basket' ? (
-        <BasketGame
-          options={activity.options}
-          target={activity.target}
-          choice={choice}
-          label={label}
-          image={image}
-          onPick={answer}
-        />
-      ) : memory ? (
-        <Memory memory={memory} label={label} image={image} onFlip={flip} />
-      ) : null}
+      <Speaker id={speaker} expression={expression} cheer={done ? index + 1 : 0} />
+      <View testID={`activity:${activity.kind}`}>
+        {activity.kind === 'listen' ? (
+          <Pictures
+            options={activity.options}
+            target={activity.target}
+            choice={choice}
+            label={label}
+            image={image}
+            onPick={answer}
+          />
+        ) : activity.kind === 'read' ? (
+          <ReadGame
+            options={activity.options}
+            target={activity.target}
+            choice={choice}
+            selected={selected}
+            word={word}
+            image={image}
+            onTap={tapReadWord}
+          />
+        ) : activity.kind === 'shadow' ? (
+          <ShadowGame
+            options={activity.options}
+            target={activity.target}
+            choice={choice}
+            label={label}
+            image={image}
+            onPick={answer}
+          />
+        ) : activity.kind === 'balloon' ? (
+          <BalloonGame
+            options={activity.options}
+            target={activity.target}
+            choice={choice}
+            label={label}
+            image={image}
+            onPick={answer}
+          />
+        ) : activity.kind === 'basket' ? (
+          <BasketGame
+            options={activity.options}
+            target={activity.target}
+            choice={choice}
+            label={label}
+            image={image}
+            onPick={answer}
+          />
+        ) : activity.kind === 'fog' ? (
+          <FogGame
+            key={index}
+            image={image(activity.target)}
+            label={label(activity.target)}
+            solved={finished}
+            onSolved={() => finishOwn([activity.target])}
+          />
+        ) : activity.kind === 'jigsaw' ? (
+          <JigsawGame
+            key={index}
+            image={image(activity.target)}
+            label={label(activity.target)}
+            solved={finished}
+            onSolved={() => finishOwn([activity.target])}
+          />
+        ) : activity.kind === 'missing' ? (
+          <MissingGame
+            key={index}
+            shown={activity.shown}
+            options={activity.options}
+            target={activity.target}
+            choice={choice}
+            label={label}
+            image={image}
+            onLook={(id) => speakSequence([inTarget(id)])}
+            onHidden={askWhoHides}
+            onPick={answer}
+          />
+        ) : activity.kind === 'train' ? (
+          <TrainGame
+            key={index}
+            order={activity.order}
+            options={activity.options}
+            label={label}
+            image={image}
+            onBoarded={trainBoarded}
+            onWrong={trainMissed}
+            onSolved={(grade) => finishOwn(activity.order, grade)}
+          />
+        ) : memory ? (
+          <Memory memory={memory} label={label} image={image} onFlip={flip} />
+        ) : null}
+      </View>
     </Screen>
   );
 }
 
 /** The character speaking right now: Zeynep asks, Kerem encourages, Nehir cheers. */
-function Speaker({ id, expression }: { id: CharacterId; expression: Expression }) {
+function Speaker({
+  id,
+  expression,
+  cheer,
+}: {
+  id: CharacterId;
+  expression: Expression;
+  /** Not 0 once the activity is solved: clay crumbs fly around the character. */
+  cheer: number;
+}) {
   const { Component } = CHARACTERS[id];
   return (
     <View style={styles.speaker}>
+      {cheer > 0 ? <Burst radius={120} seed={cheer} /> : null}
       <Bounce trigger={expression === 'happy'}>
         <Component size={120} framing="portrait" expression={expression} />
       </Bounce>
