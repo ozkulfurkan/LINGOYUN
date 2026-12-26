@@ -3,7 +3,7 @@
 **Durum:**
 
 - Çocuk profilleri (2–7, 7–12): **C — Oyun Hamuru**, görsel öncelikli ✅ (Furkan, LNG-4)
-- Yetişkin profili: **Sırlı Çini** (açık + koyu) — LNG-48 önerisi, kodda uygulandı; Furkan'ın onayını bekliyor. Önceki onaylı tema: **1 — Sözlük** + Gece Nehri koyu mod (LNG-39).
+- Yetişkin profili: **Sırlı Çini** (açık + koyu) — LNG-48, ✅ Furkan onayladı (2026-12-26). Önceki onaylı tema: **1 — Sözlük** + Gece Nehri koyu mod (LNG-39).
 
 ## Yetişkin teması v2 (LNG-48)
 

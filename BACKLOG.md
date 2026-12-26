@@ -312,8 +312,9 @@ Etiketler: **BULUT** (bulutta doğrulanabilir) · **CİHAZ** (gerçek cihaz test
     - **Boşluğu doldur:** Türkçe anlamı verilen İngilizce cümlede eksik kelimeyi 3 şıktan seç. Yanlış şıklar cümlede geçmeyen, aynı türden kelimeler.
     - Adım hâlâ 18 soru: 10 kelime, 1 eşleştirme, 3 yazma, 2 dinleme, 1 boşluk + 1 cümle kurma. Sınavda 2 dinleme, 1 eşleştirme.
   - **Mantıksız soru önlemi:** Eşleştirmede aynı anlamlı iki kelime ("he"/"she" → "o") aynı tahtaya konmaz. Boşlukta cümlede geçen ya da cevapla aynı yazılan şık çıkmaz.
-  - **Yetişkin teması v2 "Sırlı Çini"** (grafiker): bisküvi zemin, kiremit buton, İznik turkuazı doğru, kobalt ikincil; koyu mod parlak kobalt. Başlıklar Bricolage Grotesque. 3 yön önizlemesi: `docs/art-direction/adult-direction-{1,2,3}.png`. Furkan'ın onayı bekleniyor; 2 veya 3 seçilirse yalnızca tema token'ları değişir.
-  - Açık: seviye bantları hâlâ dengesiz (yetişkin B1'de 2 tema, B2/C1 yok; kid L3'te 5 tema). Yeni temalar için içerik partisi gerekiyor (oyun-muhendisi + ceviri-editoru), ayrı madde olarak önerildi.
+  - **Yetişkin teması v2 "Sırlı Çini"** (grafiker): bisküvi zemin, kiremit buton, İznik turkuazı doğru, kobalt ikincil; koyu mod parlak kobalt. Başlıklar Bricolage Grotesque. 3 yön önizlemesi: `docs/art-direction/adult-direction-{1,2,3}.png`. ✅ Furkan Sırlı Çini'yi onayladı (2026-12-26).
+  - **Yeni temalar (2026-12-26):** yetişkine 6 B1 + 4 B2 (37 tema: A1 13, A2 12, B1 8, B2 4), çocuğa 1 L2 + 3 L3 (24 tema: 8/8/8). C1 teması yok. Çeviri editörü kontrolü bekliyor.
+  - **Haritada adlar:** taşların altında tema adı, her seviyenin ilk taşının yanında seviye adı ("A2 · Temel", "Seviye 2").
   - **Cihazda nasıl test edilir:**
     1. Yeni font paketi eklendi: yeni development build al (`eas build --profile development`).
     2. Yetişkin profiliyle bir adım oyna: 10 kelimeden sonra "Eşleri bul" tahtası gelmeli. Yanlış eşte kartlar sallanmalı, 1 can gitmeli; ikinci yanlış can götürmemeli.
@@ -322,6 +323,25 @@ Etiketler: **BULUT** (bulutta doğrulanabilir) · **CİHAZ** (gerçek cihaz test
     5. A1 profilinde zorluk yükselse bile cümleler 12 kelimeyi geçmemeli.
     6. Ayarlardan açık/koyu modu değiştir: ana ekran, soru ekranı, ödeme ekranı okunaklı mı, gölge kenarları iOS ve Android'de düzgün mü?
     7. VoiceOver/TalkBack: eşleştirme kartları "seçildi / eşi bulundu" demeli.
+
+- [~] **LNG-49** CİHAZ — Gramer sayfası (yetişkin + 7–12) (Furkan, 2026-12-26: "tüm grammar konuları, konu anlatımı, örnek cümleler; 4 seviyeli sınavlar; her konu bir rozet").
+  - Ana ekranda "Gramer" kartı → konular seviyeye göre listelenir (yetişkin A1–B2: 64 konu; çocuk L1–L3: 17 konu).
+  - Her konu: Türkçe anlatım (bölümler, kalın kalıplar), dinlenebilir örnek cümleler, 4 kademeli sınav (her kademe 5 soru; 4 doğru geçer; bir sonraki kademe açılır). 4 kademe = konu rozeti.
+  - Soru türleri: boşluk doldurma, doğru cümleyi bulma (Türk öğrencilerin tipik hataları), Türkçeden çeviri. Her sorunun "neden" açıklaması var.
+  - Kod: `src/features/grammar` (saf mantık + doğrulayıcı), `src/content/grammar/*.json`, `src/app/grammar/*`, `src/storage/grammar.ts`.
+  - Açık: çeviri editörü kontrolü (ceviri-editoru), içerik ~1950 soru.
+  - **Cihazda nasıl test edilir:** 1) Yetişkin profil → ana ekran → Gramer. 2) Bir konuyu aç, örneğe dokun: İngilizce okunmalı. 3) 1. kademeyi 4+ doğruyla geç → 2. kademe açılmalı. 4) 3 yanlışla bitir → "Tekrar dene". 5) 4. kademeden sonra rozet dolu görünmeli, ana ekranda sayı artmalı. 6) Çocuk profilinde aynısı (daha kısa anlatımlar).
+
+- [~] **LNG-50** CİHAZ — Hikâye modu (Furkan, 2026-12-26: "hikâye sesli okunsun, altta metin; kelimeye dokununca baloncukta anlamı; masallar ve seviyeye göre makaleler").
+  - Ana ekranda "Hikâyeler" kartı → seviyeye göre liste, Masallar / Makaleler filtresi.
+  - Okuyucu: "Dinle" cümle cümle sesli okur, okunan cümle vurgulanır ve ekran onu takip eder; Durdur / Devam / Yavaş. Kelimeye dokununca baloncukta anlamı (deyimler bütün olarak: "fell asleep" → "uyuyakaldı") ve kelimeyi dinleme düğmesi; cümleye basılı tutunca Türkçe çevirisi. Sona kadar dinlenen hikâye "okundu" işaretlenir.
+  - İçerik: çocuk 12 metin (Ezop, Andersen, Grimm, Nasreddin Hoca + 3 makale), yetişkin 16 metin (A1–B2). Masallar kendi cümlelerimizle yeniden anlatıldı (telif yok).
+  - Ses şimdilik telefonun sesiyle (TTS). Azure kayıtları için `scripts/voices.mjs`'e hikâye cümleleri eklenebilir (ayrı iş, Furkan'ın anahtarıyla).
+  - **Cihazda nasıl test edilir:** 1) Hikâyeler → bir masal → Dinle: cümleler sırayla okunmalı, vurgu sesle aynı anda ilerlemeli. 2) Okurken bir kelimeye dokun: okuma durmalı, baloncuk kelimenin üstünde açılmalı (ekranın üst kenarında altına). 3) Baloncuk dışına dokun: kapanmalı; Devam: kaldığı cümleden sürmeli. 4) Yavaş'a bas: o cümleden itibaren yavaş okumalı. 5) Cümleye basılı tut: Türkçesi çıkmalı. 6) Uzun bir B2 makalede ekran okunan paragrafı takip etmeli. 7) iOS ve Android'de baloncuğun konumu parmağın olduğu yerde mi?
+
+- [ ] **LNG-51** FURKAN — Konuşma (speaking): `docs/learning-methods.md` bölüm 2. Aşama 1 (kaydet-dinle-karşılaştır) hemen yapılabilir; Aşama 2 için `expo-speech-recognition` paketi onayı, Aşama 3 için sunucu + Azure telaffuz bütçesi kararı gerekiyor.
+
+- [ ] **LNG-52** FURKAN — Gerçek seviye sınavı (TOEFL/IELTS benzeri, ücretsiz, kullanıcı çekmek için). Karar bekleyen sorular kullanıcıya soruldu: bölümler (konuşma/yazma puanlaması sunucu ister), adlandırma (TOEFL markası kullanılamaz), ücretsiz erişimin paywall ile ilişkisi.
 
 ## Faz 7 — Yayın
 

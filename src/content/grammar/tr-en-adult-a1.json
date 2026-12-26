@@ -1,0 +1,4681 @@
+{
+  "courseId": "tr-en",
+  "topics": [
+    {
+      "id": "adult.to_be",
+      "profileType": "adult",
+      "band": "A1",
+      "title": "am / is / are (to be)",
+      "summary": "\"Olmak\" fiili: kim, ne, nasıl, nerede olduğunu söyler.",
+      "badge": "be",
+      "sections": [
+        {
+          "heading": "Hangi özneyle hangisi?",
+          "body": "Türkçede \"-im, -sin, -dir\" ekleriyle söylediğimizi İngilizcede ayrı bir fiil söyler: **I am**, **he / she / it is**, **we / you / they are**. Bu fiil cümleden düşmez: \"Ben öğretmenim\" = **I am a teacher**, \"I teacher\" değil.",
+          "examples": [
+            { "target": "I am tired.", "native": "Yorgunum." },
+            { "target": "She is a doctor.", "native": "O bir doktor." },
+            { "target": "They are at home.", "native": "Onlar evde." }
+          ]
+        },
+        {
+          "heading": "Kısaltmalar",
+          "body": "Konuşmada çoğunlukla kısaltılır: **I'm**, **you're**, **he's**, **it's**, **we're**, **they're**.",
+          "examples": [
+            { "target": "I'm from Izmir.", "native": "İzmirliyim." },
+            { "target": "It's cold today.", "native": "Bugün hava soğuk." }
+          ]
+        },
+        {
+          "heading": "Olumsuz ve soru",
+          "body": "Olumsuz için **not** eklenir: **I am not**, **is not (isn't)**, **are not (aren't)**. Soruda fiil öne geçer: **Are you ready?** **Is he here?**",
+          "examples": [
+            { "target": "He isn't at work.", "native": "O işte değil." },
+            { "target": "Are you hungry?", "native": "Aç mısın?" },
+            { "target": "Is it expensive?", "native": "Pahalı mı?" }
+          ]
+        }
+      ],
+      "levels": [
+        [
+          {
+            "kind": "gap",
+            "prompt": "I ___ a student.",
+            "options": ["am", "is", "are"],
+            "answer": 0,
+            "why": "I ile her zaman am."
+          },
+          {
+            "kind": "gap",
+            "prompt": "She ___ my sister.",
+            "options": ["am", "is", "are"],
+            "answer": 1,
+            "why": "He / she / it ile is."
+          },
+          {
+            "kind": "gap",
+            "prompt": "We ___ friends.",
+            "options": ["am", "is", "are"],
+            "answer": 2,
+            "why": "We / you / they ile are."
+          },
+          {
+            "kind": "gap",
+            "prompt": "The coffee ___ hot.",
+            "options": ["am", "is", "are"],
+            "answer": 1,
+            "why": "Tekil bir şey (it) → is."
+          },
+          {
+            "kind": "gap",
+            "prompt": "You ___ late.",
+            "options": ["am", "is", "are"],
+            "answer": 2,
+            "why": "You ile are."
+          },
+          {
+            "kind": "gap",
+            "prompt": "My parents ___ in Ankara.",
+            "options": ["am", "is", "are"],
+            "answer": 2,
+            "why": "Çoğul (they) → are."
+          }
+        ],
+        [
+          {
+            "kind": "gap",
+            "prompt": "He ___ not here today.",
+            "options": ["is", "are", "am"],
+            "answer": 0,
+            "why": "He → is not (isn't)."
+          },
+          {
+            "kind": "gap",
+            "prompt": "___ you from Turkey?",
+            "options": ["Are", "Is", "Am"],
+            "answer": 0,
+            "why": "Soruda fiil öne geçer: Are you…?"
+          },
+          {
+            "kind": "gap",
+            "prompt": "___ it far from here?",
+            "options": ["Is", "Are", "Am"],
+            "answer": 0,
+            "why": "It → Is it…?"
+          },
+          {
+            "kind": "gap",
+            "prompt": "They ___ happy with the hotel.",
+            "options": ["aren't", "isn't", "am not"],
+            "answer": 0,
+            "why": "They → aren't."
+          },
+          {
+            "kind": "gap",
+            "prompt": "I ___ ready yet.",
+            "options": ["am not", "isn't", "aren't"],
+            "answer": 0,
+            "why": "I → am not (amn't diye bir kısaltma yok)."
+          },
+          {
+            "kind": "gap",
+            "prompt": "___ the shops open on Sunday?",
+            "options": ["Are", "Is", "Am"],
+            "answer": 0,
+            "why": "The shops = they → Are…?"
+          }
+        ],
+        [
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["She is a nurse.", "She a nurse.", "She are a nurse."],
+            "answer": 0,
+            "why": "Fiil düşmez ve she ile is gelir."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["Are you tired?", "You are tired?", "Is you tired?"],
+            "answer": 0,
+            "why": "Soruda are öne geçer."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["I'm not hungry.", "I amn't hungry.", "I not hungry."],
+            "answer": 0,
+            "why": "Doğru kısaltma: I'm not."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["My brother is 25.", "My brother has 25.", "My brother 25 is."],
+            "answer": 0,
+            "why": "Yaş be ile söylenir: He is 25."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "The children are at school.",
+              "The children is at school.",
+              "The children at school."
+            ],
+            "answer": 0,
+            "why": "Children çoğul → are."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["It's very cold.", "Is very cold.", "It very cold."],
+            "answer": 0,
+            "why": "Hava için özne it gerekir: It's cold."
+          }
+        ],
+        [
+          {
+            "kind": "translate",
+            "prompt": "Annem evde değil.",
+            "options": [
+              "My mother isn't at home.",
+              "My mother aren't at home.",
+              "My mother not at home."
+            ],
+            "answer": 0
+          },
+          {
+            "kind": "translate",
+            "prompt": "Kaç yaşındasın?",
+            "options": ["How old are you?", "How old is you?", "How many years you have?"],
+            "answer": 0,
+            "why": "Yaş sorusu: How old are you?"
+          },
+          {
+            "kind": "translate",
+            "prompt": "Biz geç kalmadık, erken geldik.",
+            "options": [
+              "We aren't late, we're early.",
+              "We isn't late, we're early.",
+              "We not late, we early."
+            ],
+            "answer": 0
+          },
+          {
+            "kind": "translate",
+            "prompt": "Toplantı saat üçte mi?",
+            "options": [
+              "Is the meeting at three?",
+              "Are the meeting at three?",
+              "The meeting is at three?"
+            ],
+            "answer": 0
+          },
+          {
+            "kind": "translate",
+            "prompt": "Korkuyorum.",
+            "options": ["I'm afraid.", "I afraid.", "I have afraid."],
+            "answer": 0,
+            "why": "Korkmak, açıkmak gibi durumlar be + sıfatla söylenir."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Anahtarlar masanın üstünde.",
+            "options": [
+              "The keys are on the table.",
+              "The keys is on the table.",
+              "The keys on the table are."
+            ],
+            "answer": 0
+          }
+        ]
+      ]
+    },
+    {
+      "id": "adult.articles",
+      "profileType": "adult",
+      "band": "A1",
+      "title": "a / an / the (Tanımlıklar)",
+      "summary": "\"Bir\" ve \"o belli olan\": isimlerin önündeki küçük kelimeler.",
+      "badge": "the",
+      "sections": [
+        {
+          "heading": "a / an: bir tane, ilk kez",
+          "body": "Türkçede \"bir\" çoğu zaman söylenmez, ama İngilizcede tekil ve sayılabilir bir isim tek başına durmaz: \"Öğretmenim\" = **I'm a teacher**, \"I'm teacher\" değil. Ünsüz **sesten** önce **a**, ünlü **sesten** önce **an** gelir. Önemli olan harf değil, ses: **an hour** (h okunmaz), **a university** (\"yu\" diye başlar).",
+          "examples": [
+            { "target": "I have a car.", "native": "Arabam var." },
+            { "target": "She's an engineer.", "native": "O bir mühendis." },
+            { "target": "It's an hour from here.", "native": "Buraya bir saat uzaklıkta." }
+          ]
+        },
+        {
+          "heading": "the: belli olan",
+          "body": "Konuşan da dinleyen de hangisi olduğunu biliyorsa **the** gelir: daha önce bahsedilen şey, ortamda tek olan şey ya da dünyada tek olan şey (**the sun**, **the moon**). Türkçede bunu çoğu zaman \"-ı\" hal ekiyle söyleriz: \"Kapıyı kapat\" = **Close the door**.",
+          "examples": [
+            { "target": "Can you close the door?", "native": "Kapıyı kapatır mısın?" },
+            {
+              "target": "I have a dog. The dog is very small.",
+              "native": "Bir köpeğim var. Köpek çok küçük."
+            },
+            { "target": "The sun is very hot today.", "native": "Bugün güneş çok sıcak." }
+          ]
+        },
+        {
+          "heading": "Hiç tanımlık yok",
+          "body": "Bir şeyden **genel** olarak söz ederken çoğul ve sayılamaz isimler tanımlıksız kullanılır: **I like cats** (genel olarak kedileri severim), **Life is short**. Diller, öğünler ve sporlar da tanımlık almaz: **speak English**, **have lunch**, **play football**. Sık hata: \"The life is short\", \"I speak the English\".",
+          "examples": [
+            { "target": "I like cats.", "native": "Kedileri severim." },
+            { "target": "Coffee is expensive here.", "native": "Burada kahve pahalı." },
+            { "target": "We have lunch at one.", "native": "Saat birde öğle yemeği yeriz." }
+          ]
+        }
+      ],
+      "levels": [
+        [
+          {
+            "kind": "gap",
+            "prompt": "I'm ___ engineer.",
+            "options": ["an", "a", "some"],
+            "answer": 0,
+            "why": "Engineer ünlü sesle başlar → an."
+          },
+          {
+            "kind": "gap",
+            "prompt": "My sister is ___ doctor.",
+            "options": ["some", "a", "an"],
+            "answer": 1,
+            "why": "Meslekten önce a/an gerekir; doctor ünsüzle başlar → a."
+          },
+          {
+            "kind": "gap",
+            "prompt": "We need ___ umbrella.",
+            "options": ["a", "some", "an"],
+            "answer": 2,
+            "why": "Umbrella ünlü sesle başlar → an."
+          },
+          {
+            "kind": "gap",
+            "prompt": "It's ___ hour from here.",
+            "options": ["an", "a", "some"],
+            "answer": 0,
+            "why": "Hour'da h okunmaz, ses ünlüyle başlar → an."
+          },
+          {
+            "kind": "gap",
+            "prompt": "She works at ___ university.",
+            "options": ["some", "a", "an"],
+            "answer": 1,
+            "why": "University \"yu\" sesiyle başlar, bu bir ünsüz ses → a."
+          },
+          {
+            "kind": "gap",
+            "prompt": "Look at ___ moon! It's beautiful.",
+            "options": ["a", "an", "the"],
+            "answer": 2,
+            "why": "Gökyüzünde tek bir ay var → the."
+          }
+        ],
+        [
+          {
+            "kind": "gap",
+            "prompt": "I bought a book. ___ book is very good.",
+            "options": ["The", "A", "An"],
+            "answer": 0,
+            "why": "Kitaptan daha önce bahsedildi, artık belli → the."
+          },
+          {
+            "kind": "gap",
+            "prompt": "We live on ___ third floor.",
+            "options": ["an", "the", "a"],
+            "answer": 1,
+            "why": "Sıra sayılarıyla (first, third…) the kullanılır."
+          },
+          {
+            "kind": "gap",
+            "prompt": "I have a cat and a dog. ___ cat is black.",
+            "options": ["A", "An", "The"],
+            "answer": 2,
+            "why": "Hangi kedi olduğu belli → the."
+          },
+          {
+            "kind": "gap",
+            "prompt": "Is there ___ bank near here?",
+            "options": ["a", "an", "the"],
+            "answer": 0,
+            "why": "\"Herhangi bir banka\" soruluyor; there is ile a/an gelir."
+          },
+          {
+            "kind": "gap",
+            "prompt": "What's ___ name of this street?",
+            "options": ["an", "the", "a"],
+            "answer": 1,
+            "why": "Sokağın tek bir adı var → the name."
+          },
+          {
+            "kind": "gap",
+            "prompt": "It's ___ old house.",
+            "options": ["a", "many", "an"],
+            "answer": 2,
+            "why": "Old ünlü sesle başlar → an."
+          }
+        ],
+        [
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["She is a teacher.", "She is teacher.", "She is an teacher."],
+            "answer": 0,
+            "why": "Meslekten önce a gerekir; teacher ünsüzle başlar."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["Life is a short.", "Life is short.", "The life is short."],
+            "answer": 1,
+            "why": "Genel kavramlar (life, love) the almaz."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "We have the lunch at 12.",
+              "We have lunch at the 12.",
+              "We have lunch at 12."
+            ],
+            "answer": 2,
+            "why": "Öğünler genelde tanımlık almaz."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["He speaks English.", "He speaks the English.", "He speaks an English."],
+            "answer": 0,
+            "why": "Dil adları tanımlık almaz."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["It's hour away.", "It's an hour away.", "It's a hour away."],
+            "answer": 1,
+            "why": "H okunmadığı için an hour."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "I have a car. A car is red.",
+              "I have car. The car is red.",
+              "I have a car. The car is red."
+            ],
+            "answer": 2,
+            "why": "İlk söyleyişte a, sonra the."
+          }
+        ],
+        [
+          {
+            "kind": "translate",
+            "prompt": "Bir sorum var.",
+            "options": ["I have a question.", "I have question.", "I have an question."],
+            "answer": 0,
+            "why": "Tekil sayılabilir isim a/an ister."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Kapıyı kapatır mısın?",
+            "options": ["Can you close a door?", "Can you close the door?", "Can you close door?"],
+            "answer": 1,
+            "why": "Hangi kapı olduğu belli → the door."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Para her şey değildir.",
+            "options": [
+              "The money isn't everything.",
+              "A money isn't everything.",
+              "Money isn't everything."
+            ],
+            "answer": 2,
+            "why": "Genel anlamda money tanımlık almaz."
+          },
+          {
+            "kind": "translate",
+            "prompt": "O bir avukat.",
+            "options": ["She's a lawyer.", "She's lawyer.", "She's an lawyer."],
+            "answer": 0,
+            "why": "Meslekten önce a; lawyer ünsüzle başlar."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Ay bu gece çok parlak.",
+            "options": [
+              "A moon is very bright tonight.",
+              "The moon is very bright tonight.",
+              "Moon is very bright tonight."
+            ],
+            "answer": 1,
+            "why": "Tek olan şey → the moon."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Sabahları kahvaltı yaparım.",
+            "options": [
+              "I have a breakfast in the morning.",
+              "I have the breakfast in the morning.",
+              "I have breakfast in the morning."
+            ],
+            "answer": 2,
+            "why": "Öğünler genelde tanımlıksız: have breakfast."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "adult.plural_nouns",
+      "profileType": "adult",
+      "band": "A1",
+      "title": "Çoğul isimler (Plural nouns)",
+      "summary": "Bir kitap, iki kitap: books, boxes, children, people.",
+      "badge": "-s",
+      "sections": [
+        {
+          "heading": "Düzenli çoğul: -s, -es, -ies",
+          "body": "Çoğu isim **-s** alır: book → **books**. Sonu -s, -sh, -ch, -x ile bitenler **-es** alır: bus → **buses**, box → **boxes**, watch → **watches**; bazı -o'lar da: potato → **potatoes**. Ünsüz + y → **-ies**: city → **cities**; ama ünlü + y → sadece -s: day → **days**. -f / -fe genelde **-ves** olur: knife → **knives**.",
+          "examples": [
+            { "target": "I have two cats.", "native": "İki kedim var." },
+            { "target": "There are three boxes in the car.", "native": "Arabada üç kutu var." },
+            { "target": "I love big cities.", "native": "Büyük şehirleri severim." }
+          ]
+        },
+        {
+          "heading": "Düzensiz çoğullar",
+          "body": "Bazı sık kullanılan isimler kural dışıdır, ezberlemek gerekir: man → **men**, woman → **women**, child → **children**, person → **people**, foot → **feet**, tooth → **teeth**, mouse → **mice**. Bazıları hiç değişmez: **sheep**, **fish**. Bunlara bir de -s eklenmez: \"childrens\", \"peoples\" yanlış.",
+          "examples": [
+            { "target": "The children are in the garden.", "native": "Çocuklar bahçede." },
+            { "target": "There are ten people in the room.", "native": "Odada on kişi var." },
+            { "target": "My feet are cold.", "native": "Ayaklarım soğuk." }
+          ]
+        },
+        {
+          "heading": "Sayıdan sonra da çoğul",
+          "body": "Türkçede sayıdan sonra çoğul eki gelmez: \"iki kitap\". İngilizcede gelir: **two books**, \"two book\" değil. Ayrıca **people** zaten çoğuldur, fiili de çoğul olur: **People are** friendly here.",
+          "examples": [
+            { "target": "I have two brothers.", "native": "İki erkek kardeşim var." },
+            { "target": "These people are very kind.", "native": "Bu insanlar çok nazik." }
+          ]
+        }
+      ],
+      "levels": [
+        [
+          {
+            "kind": "gap",
+            "prompt": "I have two ___.",
+            "options": ["sisters", "sister", "sisteres"],
+            "answer": 0,
+            "why": "Sayıdan sonra çoğul: two sisters."
+          },
+          {
+            "kind": "gap",
+            "prompt": "There are three ___ on the table.",
+            "options": ["box", "boxes", "boxs"],
+            "answer": 1,
+            "why": "-x ile biten isimler -es alır."
+          },
+          {
+            "kind": "gap",
+            "prompt": "London and Paris are big ___.",
+            "options": ["citys", "city", "cities"],
+            "answer": 2,
+            "why": "Ünsüz + y → -ies."
+          },
+          {
+            "kind": "gap",
+            "prompt": "We stayed there for five ___.",
+            "options": ["days", "daies", "day"],
+            "answer": 0,
+            "why": "Ünlü + y → sadece -s: days."
+          },
+          {
+            "kind": "gap",
+            "prompt": "She has two ___.",
+            "options": ["watch", "watches", "watchs"],
+            "answer": 1,
+            "why": "-ch ile biten isimler -es alır."
+          },
+          {
+            "kind": "gap",
+            "prompt": "Where are the ___?",
+            "options": ["knifes", "knifs", "knives"],
+            "answer": 2,
+            "why": "-fe → -ves: knife → knives."
+          }
+        ],
+        [
+          {
+            "kind": "gap",
+            "prompt": "Three ___ are waiting outside.",
+            "options": ["men", "mans", "man"],
+            "answer": 0,
+            "why": "Man'in çoğulu men."
+          },
+          {
+            "kind": "gap",
+            "prompt": "How many ___ do you have?",
+            "options": ["childrens", "children", "childs"],
+            "answer": 1,
+            "why": "Child'ın çoğulu children; ayrıca -s almaz."
+          },
+          {
+            "kind": "gap",
+            "prompt": "Brush your ___ twice a day.",
+            "options": ["tooths", "teeths", "teeth"],
+            "answer": 2,
+            "why": "Tooth → teeth."
+          },
+          {
+            "kind": "gap",
+            "prompt": "Ten ___ came to the party.",
+            "options": ["people", "peoples", "person"],
+            "answer": 0,
+            "why": "Person'ın çoğulu people."
+          },
+          {
+            "kind": "gap",
+            "prompt": "My ___ hurt after the long walk.",
+            "options": ["feets", "feet", "foots"],
+            "answer": 1,
+            "why": "Foot → feet."
+          },
+          {
+            "kind": "gap",
+            "prompt": "There are fifty ___ on the farm.",
+            "options": ["sheeps", "sheepes", "sheep"],
+            "answer": 2,
+            "why": "Sheep çoğulda değişmez."
+          }
+        ],
+        [
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["I have two brothers.", "I have two brother.", "I have two brotheres."],
+            "answer": 0,
+            "why": "Sayıdan sonra çoğul, düz -s."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "The children is in the park.",
+              "The children are in the park.",
+              "The childrens are in the park."
+            ],
+            "answer": 1,
+            "why": "Children zaten çoğul; fiil are."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "People is very friendly here.",
+              "Peoples are very friendly here.",
+              "People are very friendly here."
+            ],
+            "answer": 2,
+            "why": "People çoğuldur → are."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "These women are nurses.",
+              "These womans are nurses.",
+              "These women are nurse."
+            ],
+            "answer": 0,
+            "why": "Woman → women; nurse da çoğul olmalı."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["We have three baby.", "We have three babies.", "We have three babys."],
+            "answer": 1,
+            "why": "Ünsüz + y → -ies."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["I need two potatos.", "I need two potato.", "I need two potatoes."],
+            "answer": 2,
+            "why": "Potato → potatoes."
+          }
+        ],
+        [
+          {
+            "kind": "translate",
+            "prompt": "İki çocuğum var.",
+            "options": ["I have two children.", "I have two child.", "I have two childs."],
+            "answer": 0,
+            "why": "Child → children."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Bu odada beş kişi var.",
+            "options": [
+              "There is five people in this room.",
+              "There are five people in this room.",
+              "There are five person in this room."
+            ],
+            "answer": 1,
+            "why": "Kişiler → people; çoğul → there are."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Ayaklarım soğuk.",
+            "options": ["My foots are cold.", "My feet is cold.", "My feet are cold."],
+            "answer": 2,
+            "why": "Foot → feet, çoğul → are."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Üç bıçak ve iki tabak lazım.",
+            "options": [
+              "We need three knives and two plates.",
+              "We need three knifes and two plates.",
+              "We need three knife and two plate."
+            ],
+            "answer": 0,
+            "why": "Knife → knives; sayıdan sonra çoğul."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Fareler kedilerden korkar.",
+            "options": [
+              "Mice is afraid of cats.",
+              "Mice are afraid of cats.",
+              "Mouses are afraid of cats."
+            ],
+            "answer": 1,
+            "why": "Mouse → mice, çoğul → are."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Bu adamlar kim?",
+            "options": ["Who are these mans?", "Who is these men?", "Who are these men?"],
+            "answer": 2,
+            "why": "Man → men; çoğul → are."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "adult.demonstratives",
+      "profileType": "adult",
+      "band": "A1",
+      "title": "this / that / these / those",
+      "summary": "Bu, şu, bunlar, şunlar: yakın ve uzak, tekil ve çoğul.",
+      "badge": "this",
+      "sections": [
+        {
+          "heading": "Yakın: this / these",
+          "body": "Yakındaki tek bir şey için **this** (bu), yakındaki birden çok şey için **these** (bunlar / bu …-ler). Tanıştırırken ve telefonda da this kullanılır: **This is my friend.** **Hello, this is Murat.**",
+          "examples": [
+            { "target": "This coffee is delicious.", "native": "Bu kahve çok lezzetli." },
+            { "target": "These shoes are new.", "native": "Bu ayakkabılar yeni." },
+            { "target": "This is my friend, Kemal.", "native": "Bu arkadaşım Kemal." }
+          ]
+        },
+        {
+          "heading": "Uzak: that / those",
+          "body": "Uzaktaki tek bir şey için **that** (şu / o), uzaktaki birden çok şey için **those** (şunlar / şu …-ler).",
+          "examples": [
+            { "target": "Who is that man?", "native": "Şu adam kim?" },
+            { "target": "Those houses are very old.", "native": "Şu evler çok eski." }
+          ]
+        },
+        {
+          "heading": "Sık hata: \"this books\"",
+          "body": "Türkçede \"bu\" hiç değişmez: bu kitap, bu kitaplar. İngilizcede isim çoğulsa kelime de değişir: **these books**, \"this books\" değil; **those cars**, \"that cars\" değil. Fiil de uyar: **This is…**, **These are…**",
+          "examples": [
+            { "target": "These books are mine.", "native": "Bu kitaplar benim." },
+            { "target": "Are those your keys?", "native": "Şunlar senin anahtarların mı?" }
+          ]
+        }
+      ],
+      "levels": [
+        [
+          {
+            "kind": "gap",
+            "prompt": "___ book in my hand is new.",
+            "options": ["This", "These", "Those"],
+            "answer": 0,
+            "why": "Elimde, yakın ve tekil → this."
+          },
+          {
+            "kind": "gap",
+            "prompt": "___ shoes I'm wearing are very comfortable.",
+            "options": ["That", "These", "This"],
+            "answer": 1,
+            "why": "Yakın ve çoğul → these."
+          },
+          {
+            "kind": "gap",
+            "prompt": "Look at ___ mountains over there!",
+            "options": ["that", "this", "those"],
+            "answer": 2,
+            "why": "Uzak ve çoğul → those."
+          },
+          {
+            "kind": "gap",
+            "prompt": "Who is ___ man over there?",
+            "options": ["that", "those", "these"],
+            "answer": 0,
+            "why": "Uzak ve tekil → that."
+          },
+          {
+            "kind": "gap",
+            "prompt": "___ are my children, Ali and Elif.",
+            "options": ["That", "These", "This"],
+            "answer": 1,
+            "why": "İki çocuk, çoğul → these are."
+          },
+          {
+            "kind": "gap",
+            "prompt": "Mmm, ___ cake is delicious!",
+            "options": ["these", "those", "this"],
+            "answer": 2,
+            "why": "Yenen pasta yakında ve tekil → this."
+          }
+        ],
+        [
+          {
+            "kind": "gap",
+            "prompt": "Are ___ your keys over there?",
+            "options": ["those", "that", "this"],
+            "answer": 0,
+            "why": "Uzak ve çoğul → those."
+          },
+          {
+            "kind": "gap",
+            "prompt": "___ apples here are fresh, but those ones are old.",
+            "options": ["That", "These", "This"],
+            "answer": 1,
+            "why": "Burada ve çoğul → these."
+          },
+          {
+            "kind": "gap",
+            "prompt": "Hello, ___ is Murat. Can I speak to Ayşe?",
+            "options": ["these", "those", "this"],
+            "answer": 2,
+            "why": "Telefonda kendini tanıtırken: This is…"
+          },
+          {
+            "kind": "gap",
+            "prompt": "I don't like ___ music.",
+            "options": ["this", "these", "those"],
+            "answer": 0,
+            "why": "Music sayılamaz, tekil sayılır → this."
+          },
+          {
+            "kind": "gap",
+            "prompt": "How much are ___ jeans?",
+            "options": ["that", "these", "this"],
+            "answer": 1,
+            "why": "Jeans her zaman çoğuldur → these / those."
+          },
+          {
+            "kind": "gap",
+            "prompt": "___ people over there are very loud.",
+            "options": ["That", "This", "Those"],
+            "answer": 2,
+            "why": "People çoğul ve uzakta → those."
+          }
+        ],
+        [
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["These books are mine.", "This books are mine.", "These book are mine."],
+            "answer": 0,
+            "why": "Çoğul isimle these."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["Are this your coat?", "Is this your coat?", "Is these your coat?"],
+            "answer": 1,
+            "why": "Tekil → Is this…?"
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "That houses are very old.",
+              "Those house are very old.",
+              "Those houses are very old."
+            ],
+            "answer": 2,
+            "why": "Çoğul isimle those."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "This is my friend, Kemal.",
+              "This my friend, Kemal.",
+              "These is my friend, Kemal."
+            ],
+            "answer": 0,
+            "why": "Tanıştırma: This is…"
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["I love these shoe.", "I love these shoes.", "I love this shoes."],
+            "answer": 1,
+            "why": "Shoes çoğul → these."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["What is those noise?", "What are that noise?", "What is that noise?"],
+            "answer": 2,
+            "why": "Tekil → that, is."
+          }
+        ],
+        [
+          {
+            "kind": "translate",
+            "prompt": "Bu çiçekler çok güzel.",
+            "options": [
+              "These flowers are very beautiful.",
+              "This flowers are very beautiful.",
+              "These flowers is very beautiful."
+            ],
+            "answer": 0,
+            "why": "Çoğul → these … are."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Şu adam kim?",
+            "options": ["Who that man is?", "Who is that man?", "Who is those man?"],
+            "answer": 1,
+            "why": "Uzak tekil → that; soruda is öne gelir."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Bunlar senin mi?",
+            "options": ["Is these yours?", "Are this yours?", "Are these yours?"],
+            "answer": 2,
+            "why": "Çoğul → Are these…?"
+          },
+          {
+            "kind": "translate",
+            "prompt": "Şu ayakkabılar ne kadar?",
+            "options": [
+              "How much are those shoes?",
+              "How much is that shoes?",
+              "How much are that shoes?"
+            ],
+            "answer": 0,
+            "why": "Uzak çoğul → those."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Bu benim arkadaşım.",
+            "options": ["These are my friend.", "This is my friend.", "This my friend."],
+            "answer": 1,
+            "why": "Tanıştırma: This is my friend."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Şu kutular ağır.",
+            "options": ["That boxes are heavy.", "Those boxes is heavy.", "Those boxes are heavy."],
+            "answer": 2,
+            "why": "Uzak çoğul → those … are."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "adult.pronouns",
+      "profileType": "adult",
+      "band": "A1",
+      "title": "Kişi zamirleri (I / me, he / him…)",
+      "summary": "Özne zamirleri (I, he, they) ve nesne zamirleri (me, him, them).",
+      "badge": "me",
+      "sections": [
+        {
+          "heading": "Özne zamirleri",
+          "body": "**I, you, he, she, it, we, they** cümlenin öznesidir. Türkçede özne düşebilir (\"Geliyorum\"), İngilizcede düşmez: **I'm coming.** Türkçedeki \"o\" üçe ayrılır: erkek için **he**, kadın için **she**, eşya, hayvan ve hava durumu için **it**.",
+          "examples": [
+            {
+              "target": "My father is a doctor. He works in a hospital.",
+              "native": "Babam doktor. Bir hastanede çalışıyor."
+            },
+            { "target": "This is my mother. She is 60.", "native": "Bu annem. 60 yaşında." },
+            { "target": "It's late.", "native": "Geç oldu." }
+          ]
+        },
+        {
+          "heading": "Nesne zamirleri",
+          "body": "Fiilden ve edattan (with, for, to, at) sonra nesne biçimi gelir: **me, you, him, her, it, us, them**. \"Beni ara\" = **Call me**; \"Bizimle gel\" = **Come with us**.",
+          "examples": [
+            { "target": "Can you help me?", "native": "Bana yardım edebilir misin?" },
+            { "target": "I love her.", "native": "Onu seviyorum." },
+            { "target": "Come with us!", "native": "Bizimle gel!" }
+          ]
+        },
+        {
+          "heading": "Sık hatalar",
+          "body": "Türkçede \"dinlemek\" doğrudan nesne alır (\"beni dinle\"), İngilizcede **listen to me** denir. İki kişi özne olduğunda kibarca kendini sona koy: **My sister and I** live in Bursa. Fiilden sonra özne biçimi kullanılmaz: \"I know he\" değil, **I know him**.",
+          "examples": [
+            { "target": "Listen to me, please.", "native": "Beni dinle lütfen." },
+            {
+              "target": "My sister and I live in Bursa.",
+              "native": "Kız kardeşim ve ben Bursa'da yaşıyoruz."
+            }
+          ]
+        }
+      ],
+      "levels": [
+        [
+          {
+            "kind": "gap",
+            "prompt": "My brother is a teacher. ___ works in a school.",
+            "options": ["He", "She", "It"],
+            "answer": 0,
+            "why": "Erkek kardeş → he."
+          },
+          {
+            "kind": "gap",
+            "prompt": "This is my mother. ___ is 60.",
+            "options": ["Her", "She", "He"],
+            "answer": 1,
+            "why": "Kadın, özne → she."
+          },
+          {
+            "kind": "gap",
+            "prompt": "I like this song. ___ is very old.",
+            "options": ["He", "She", "It"],
+            "answer": 2,
+            "why": "Şarkı bir şey → it."
+          },
+          {
+            "kind": "gap",
+            "prompt": "My friends and I are hungry. ___ want pizza.",
+            "options": ["We", "They", "Us"],
+            "answer": 0,
+            "why": "\"Arkadaşlarım ve ben\" = we."
+          },
+          {
+            "kind": "gap",
+            "prompt": "Tom and Lisa are teachers. ___ live in Izmir.",
+            "options": ["Them", "They", "We"],
+            "answer": 1,
+            "why": "Başka iki kişi, özne → they."
+          },
+          {
+            "kind": "gap",
+            "prompt": "Can you help ___?",
+            "options": ["I", "my", "me"],
+            "answer": 2,
+            "why": "Fiilden sonra nesne biçimi → me."
+          }
+        ],
+        [
+          {
+            "kind": "gap",
+            "prompt": "I love my wife. I call ___ every day.",
+            "options": ["her", "she", "him"],
+            "answer": 0,
+            "why": "Kadın, nesne → her."
+          },
+          {
+            "kind": "gap",
+            "prompt": "This is Mr. Demir. Do you know ___?",
+            "options": ["his", "him", "he"],
+            "answer": 1,
+            "why": "Erkek, nesne → him."
+          },
+          {
+            "kind": "gap",
+            "prompt": "Your keys? I have ___.",
+            "options": ["they", "it", "them"],
+            "answer": 2,
+            "why": "Keys çoğul, nesne → them."
+          },
+          {
+            "kind": "gap",
+            "prompt": "Come with ___ to the cinema!",
+            "options": ["us", "we", "our"],
+            "answer": 0,
+            "why": "Edattan (with) sonra nesne biçimi → us."
+          },
+          {
+            "kind": "gap",
+            "prompt": "Where's the cake? I want to eat ___.",
+            "options": ["its", "it", "them"],
+            "answer": 1,
+            "why": "Pasta tek bir şey, nesne → it."
+          },
+          {
+            "kind": "gap",
+            "prompt": "My parents live far away, so I visit ___ twice a year.",
+            "options": ["they", "their", "them"],
+            "answer": 2,
+            "why": "Çoğul, nesne → them."
+          }
+        ],
+        [
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["It's late.", "Is late.", "Its late."],
+            "answer": 0,
+            "why": "Özne düşmez: It's (= it is) late."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["Can you help our?", "Can you help us?", "Can you help we?"],
+            "answer": 1,
+            "why": "Fiilden sonra nesne biçimi → us."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "My sister and me lives in Bursa.",
+              "I and my sister lives in Bursa.",
+              "My sister and I live in Bursa."
+            ],
+            "answer": 2,
+            "why": "Özne: My sister and I; fiil çoğul → live."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["I know him very well.", "I know he very well.", "I know his very well."],
+            "answer": 0,
+            "why": "Fiilden sonra nesne → him."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["Listen me, please.", "Listen to me, please.", "Listen to I, please."],
+            "answer": 1,
+            "why": "Listen to + nesne: listen to me."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "My husband is a cook. She works in a hotel.",
+              "My husband is a cook. Works in a hotel.",
+              "My husband is a cook. He works in a hotel."
+            ],
+            "answer": 2,
+            "why": "Erkek → he; özne düşmez."
+          }
+        ],
+        [
+          {
+            "kind": "translate",
+            "prompt": "Annemi çok seviyorum, onu her gün ararım.",
+            "options": [
+              "I love my mother very much, I call her every day.",
+              "I love my mother very much, I call she every day.",
+              "I love my mother very much, I call him every day."
+            ],
+            "answer": 0,
+            "why": "Anne → kadın, nesne → her."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Bize yardım edebilir misin?",
+            "options": ["Can you help to us?", "Can you help us?", "Can you help we?"],
+            "answer": 1,
+            "why": "Help + nesne: help us."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Geliyorum!",
+            "options": ["Coming am!", "Am coming!", "I'm coming!"],
+            "answer": 2,
+            "why": "Özne düşmez: I'm coming."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Babam doktor. Bir hastanede çalışıyor.",
+            "options": [
+              "My father is a doctor. He works in a hospital.",
+              "My father is a doctor. She works in a hospital.",
+              "My father is a doctor. Works in a hospital."
+            ],
+            "answer": 0,
+            "why": "Baba → he; özne yazılmalı."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Onlar benim komşularım.",
+            "options": [
+              "Their are my neighbours.",
+              "They are my neighbours.",
+              "Them are my neighbours."
+            ],
+            "answer": 1,
+            "why": "Özne → they."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Beni dinle!",
+            "options": ["Listen me!", "Listen to I!", "Listen to me!"],
+            "answer": 2,
+            "why": "Listen to + me."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "adult.possessives",
+      "profileType": "adult",
+      "band": "A1",
+      "title": "İyelik: my, your… ve 's",
+      "summary": "Kimin olduğunu söylemek: my car, her name, Ali's house.",
+      "badge": "'s",
+      "sections": [
+        {
+          "heading": "my, your, his, her…",
+          "body": "Türkçede iyelik bir ektir (kitab**ım**), İngilizcede ismin önüne bir kelime gelir: **my, your, his, her, its, our, their**. \"O\"nun iki biçimi var: erkekse **his**, kadınsa **her**. Eşya ve hayvan için **its** — kesme işareti yok! **it's** = it is.",
+          "examples": [
+            { "target": "My name is Deniz.", "native": "Benim adım Deniz." },
+            { "target": "Her husband is a pilot.", "native": "Kocası pilot." },
+            { "target": "Our house is near the sea.", "native": "Evimiz denize yakın." }
+          ]
+        },
+        {
+          "heading": "'s ile: Ali's car",
+          "body": "Bir kişinin bir şeyi için isme **'s** eklenir: **Ali's car** (Ali'nin arabası), **my mother's name** (annemin adı). Sonu -s ile biten çoğullarda yalnızca kesme işareti: **my parents' house**. Düzensiz çoğullarda yine 's: **the children's room**.",
+          "examples": [
+            { "target": "This is Ali's car.", "native": "Bu Ali'nin arabası." },
+            { "target": "My mother's name is Ayten.", "native": "Annemin adı Ayten." },
+            { "target": "My parents' house is in Bursa.", "native": "Annemlerin evi Bursa'da." }
+          ]
+        },
+        {
+          "heading": "Sık hatalar",
+          "body": "Özne biçimini iyelik yerine kullanma: \"She name\" değil **her name**; \"we teacher\" değil **our teacher**. Sıraya dikkat: önce sahip, sonra sahip olunan: **my brother's car**. **Their** (onların), **there** (orada) ve **they're** (they are) aynı okunur ama farklıdır.",
+          "examples": [
+            { "target": "Their car is red.", "native": "Onların arabası kırmızı." },
+            { "target": "The dog is eating its food.", "native": "Köpek mamasını yiyor." }
+          ]
+        }
+      ],
+      "levels": [
+        [
+          {
+            "kind": "gap",
+            "prompt": "I have a brother. ___ name is Emre.",
+            "options": ["His", "Her", "Its"],
+            "answer": 0,
+            "why": "Erkek kardeşin adı → his."
+          },
+          {
+            "kind": "gap",
+            "prompt": "This is my sister and this is ___ husband.",
+            "options": ["she", "her", "his"],
+            "answer": 1,
+            "why": "Kız kardeşin kocası → her."
+          },
+          {
+            "kind": "gap",
+            "prompt": "We love ___ new house.",
+            "options": ["us", "we", "our"],
+            "answer": 2,
+            "why": "Bizim → our."
+          },
+          {
+            "kind": "gap",
+            "prompt": "They live with ___ parents.",
+            "options": ["their", "they", "them"],
+            "answer": 0,
+            "why": "Onların → their."
+          },
+          {
+            "kind": "gap",
+            "prompt": "What's ___ name?",
+            "options": ["you're", "your", "you"],
+            "answer": 1,
+            "why": "Senin → your."
+          },
+          {
+            "kind": "gap",
+            "prompt": "I like ___ job.",
+            "options": ["me", "I", "my"],
+            "answer": 2,
+            "why": "Benim → my."
+          }
+        ],
+        [
+          {
+            "kind": "gap",
+            "prompt": "This is ___ car.",
+            "options": ["Ali's", "Alis", "Ali"],
+            "answer": 0,
+            "why": "Kişinin bir şeyi → 's."
+          },
+          {
+            "kind": "gap",
+            "prompt": "The ___ room is upstairs.",
+            "options": ["childs'", "children's", "childrens'"],
+            "answer": 1,
+            "why": "Children düzensiz çoğul → children's."
+          },
+          {
+            "kind": "gap",
+            "prompt": "The dog is eating ___ food.",
+            "options": ["it's", "it", "its"],
+            "answer": 2,
+            "why": "İyelik its, kesme işaretsiz; it's = it is."
+          },
+          {
+            "kind": "gap",
+            "prompt": "Where is ___ office?",
+            "options": ["my father's", "my father", "my fathers"],
+            "answer": 0,
+            "why": "Babamın ofisi → my father's office."
+          },
+          {
+            "kind": "gap",
+            "prompt": "My friends? ___ house is near the sea.",
+            "options": ["They're", "Their", "There"],
+            "answer": 1,
+            "why": "Onların → their."
+          },
+          {
+            "kind": "gap",
+            "prompt": "Is this ___ bag or your bag?",
+            "options": ["she", "hers", "her"],
+            "answer": 2,
+            "why": "İsimden önce → her bag."
+          }
+        ],
+        [
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["Her name is Selin.", "She name is Selin.", "Hers name is Selin."],
+            "answer": 0,
+            "why": "İsimden önce her."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "This is brother's my car.",
+              "This is my brother's car.",
+              "This is my brother car."
+            ],
+            "answer": 1,
+            "why": "Sahip + 's + şey: my brother's car."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "The cat is playing with it's toy.",
+              "The cat is playing with it toy.",
+              "The cat is playing with its toy."
+            ],
+            "answer": 2,
+            "why": "İyelik its, kesme işaretsiz."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "Our teacher is very kind.",
+              "Us teacher is very kind.",
+              "We teacher is very kind."
+            ],
+            "answer": 0,
+            "why": "Bizim → our."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "My parent's houses is old.",
+              "My parents' house is old.",
+              "My parents house is old."
+            ],
+            "answer": 1,
+            "why": "Çoğul -s'den sonra yalnızca kesme işareti."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "What is you phone number?",
+              "What is yours phone number?",
+              "What is your phone number?"
+            ],
+            "answer": 2,
+            "why": "İsimden önce your."
+          }
+        ],
+        [
+          {
+            "kind": "translate",
+            "prompt": "Kocamın adı Mert.",
+            "options": [
+              "My husband's name is Mert.",
+              "My husband name is Mert.",
+              "My husbands name is Mert."
+            ],
+            "answer": 0,
+            "why": "Kocamın → my husband's."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Onların evi çok büyük.",
+            "options": [
+              "They house is very big.",
+              "Their house is very big.",
+              "There house is very big."
+            ],
+            "answer": 1,
+            "why": "Onların → their."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Bu kimin çantası? Annemin.",
+            "options": [
+              "Who bag is this? My mother's.",
+              "Whose bag is this? My mother.",
+              "Whose bag is this? My mother's."
+            ],
+            "answer": 2,
+            "why": "Kimin → whose; annemin → my mother's."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Kızımın öğretmeni çok iyi.",
+            "options": [
+              "My daughter's teacher is very good.",
+              "My daughter teacher is very good.",
+              "The teacher my daughter is very good."
+            ],
+            "answer": 0,
+            "why": "Kızımın → my daughter's."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Köpeğin kuyruğu uzun.",
+            "options": [
+              "The dog its tail is long.",
+              "The dog's tail is long.",
+              "The dog tail's is long."
+            ],
+            "answer": 1,
+            "why": "Köpeğin → the dog's."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Ahmet evde değil, telefonu da kapalı.",
+            "options": [
+              "Ahmet isn't at home, and her phone is off.",
+              "Ahmet isn't at home, and he's phone is off.",
+              "Ahmet isn't at home, and his phone is off."
+            ],
+            "answer": 2,
+            "why": "Ahmet erkek → his phone."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "adult.there_is",
+      "profileType": "adult",
+      "band": "A1",
+      "title": "Var / yok: there is / there are",
+      "summary": "Bir yerde bir şeyin var olduğunu ya da olmadığını söylemek.",
+      "badge": "there",
+      "sections": [
+        {
+          "heading": "there is / there are",
+          "body": "Türkçedeki \"var\" bir yerde bir şeyin bulunduğunu söylüyorsa **there is** (tekil ve sayılamaz) ya da **there are** (çoğul) kullanılır. **There's a bank on this street.** **There are three bedrooms.** Sık hata: \"It has a park near my house\" — doğrusu **There's a park near my house.**",
+          "examples": [
+            {
+              "target": "There's a café near my office.",
+              "native": "Ofisimin yakınında bir kafe var."
+            },
+            {
+              "target": "There are two bedrooms in the flat.",
+              "native": "Dairede iki yatak odası var."
+            },
+            {
+              "target": "There's some milk in the fridge.",
+              "native": "Buzdolabında biraz süt var."
+            }
+          ]
+        },
+        {
+          "heading": "Yok ve soru",
+          "body": "Olumsuz: **there isn't** / **there aren't (any)**. Soru: **Is there…? / Are there…?** Kısa cevap: **Yes, there is. / No, there aren't.** Kaç tane? **How many … are there?**",
+          "examples": [
+            { "target": "There isn't a lift in the building.", "native": "Binada asansör yok." },
+            { "target": "Are there any eggs?", "native": "Hiç yumurta var mı?" },
+            { "target": "Is there a pharmacy near here?", "native": "Yakınlarda eczane var mı?" }
+          ]
+        },
+        {
+          "heading": "Sık hatalar",
+          "body": "Çoğulla is kullanma: \"There is two banks\" değil **There are two banks**. Yer cümlesini Türkçe sırayla kurma: \"On the table has a book\" değil **There's a book on the table.**",
+          "examples": [
+            {
+              "target": "There are many people in the street.",
+              "native": "Sokakta çok insan var."
+            },
+            { "target": "There's a book on the table.", "native": "Masada bir kitap var." }
+          ]
+        }
+      ],
+      "levels": [
+        [
+          {
+            "kind": "gap",
+            "prompt": "___ a bank on this street.",
+            "options": ["There's", "There are", "There have"],
+            "answer": 0,
+            "why": "Tekil → there's (there is)."
+          },
+          {
+            "kind": "gap",
+            "prompt": "There ___ three bedrooms in the flat.",
+            "options": ["have", "are", "is"],
+            "answer": 1,
+            "why": "Çoğul → there are."
+          },
+          {
+            "kind": "gap",
+            "prompt": "There ___ a lot of traffic today.",
+            "options": ["are", "have", "is"],
+            "answer": 2,
+            "why": "Traffic sayılamaz → there is."
+          },
+          {
+            "kind": "gap",
+            "prompt": "There ___ two cafés near my house.",
+            "options": ["are", "is", "has"],
+            "answer": 0,
+            "why": "Çoğul → there are."
+          },
+          {
+            "kind": "gap",
+            "prompt": "There ___ some milk in the fridge.",
+            "options": ["has", "is", "are"],
+            "answer": 1,
+            "why": "Milk sayılamaz → there is."
+          },
+          {
+            "kind": "gap",
+            "prompt": "___ a good restaurant near here.",
+            "options": ["It has", "Has", "There's"],
+            "answer": 2,
+            "why": "\"Var\" → there's, it has değil."
+          }
+        ],
+        [
+          {
+            "kind": "gap",
+            "prompt": "___ there a pharmacy near here?",
+            "options": ["Is", "Are", "Has"],
+            "answer": 0,
+            "why": "Tekil soru → Is there…?"
+          },
+          {
+            "kind": "gap",
+            "prompt": "___ there any eggs?",
+            "options": ["Do", "Are", "Is"],
+            "answer": 1,
+            "why": "Çoğul soru → Are there…?"
+          },
+          {
+            "kind": "gap",
+            "prompt": "There ___ any chairs in the room.",
+            "options": ["isn't", "don't", "aren't"],
+            "answer": 2,
+            "why": "Çoğul olumsuz → there aren't."
+          },
+          {
+            "kind": "gap",
+            "prompt": "There ___ a lift in the building, so we take the stairs.",
+            "options": ["isn't", "aren't", "hasn't"],
+            "answer": 0,
+            "why": "Tekil olumsuz → there isn't."
+          },
+          {
+            "kind": "gap",
+            "prompt": "Is there a park near your house? — Yes, there ___.",
+            "options": ["has", "is", "are"],
+            "answer": 1,
+            "why": "Kısa cevap: Yes, there is."
+          },
+          {
+            "kind": "gap",
+            "prompt": "How many people ___ in your family?",
+            "options": ["there are", "is there", "are there"],
+            "answer": 2,
+            "why": "Soruda are there sırası."
+          }
+        ],
+        [
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "There are two banks here.",
+              "There is two banks here.",
+              "There have two banks here."
+            ],
+            "answer": 0,
+            "why": "Çoğul → there are."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "Has a park near my house.",
+              "There's a park near my house.",
+              "It has a park near my house."
+            ],
+            "answer": 1,
+            "why": "\"Var\" → there's."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "Are there a toilet here?",
+              "Has it a toilet here?",
+              "Is there a toilet here?"
+            ],
+            "answer": 2,
+            "why": "Tekil soru → Is there…?"
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "There isn't any sugar.",
+              "There aren't any sugar.",
+              "There isn't no sugar."
+            ],
+            "answer": 0,
+            "why": "Sugar sayılamaz → isn't; iki olumsuz bir arada olmaz."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "There are many peoples in the street.",
+              "There are many people in the street.",
+              "There is many people in the street."
+            ],
+            "answer": 1,
+            "why": "People çoğul → there are."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "Is there any questions?",
+              "Have there any questions?",
+              "Are there any questions?"
+            ],
+            "answer": 2,
+            "why": "Questions çoğul → Are there…?"
+          }
+        ],
+        [
+          {
+            "kind": "translate",
+            "prompt": "Buzdolabında süt yok.",
+            "options": [
+              "There isn't any milk in the fridge.",
+              "There aren't any milk in the fridge.",
+              "In the fridge has no milk."
+            ],
+            "answer": 0,
+            "why": "Milk sayılamaz → there isn't."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Masada üç bardak var.",
+            "options": [
+              "On the table has three glasses.",
+              "There are three glasses on the table.",
+              "There is three glasses on the table."
+            ],
+            "answer": 1,
+            "why": "Çoğul → there are."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Yakınlarda bir eczane var mı?",
+            "options": [
+              "Are there a pharmacy near here?",
+              "Has a pharmacy near here?",
+              "Is there a pharmacy near here?"
+            ],
+            "answer": 2,
+            "why": "Tekil soru → Is there…?"
+          },
+          {
+            "kind": "translate",
+            "prompt": "Sınıfta kaç öğrenci var?",
+            "options": [
+              "How many students are there in the class?",
+              "How many students there are in the class?",
+              "How many students is there in the class?"
+            ],
+            "answer": 0,
+            "why": "How many … are there?"
+          },
+          {
+            "kind": "translate",
+            "prompt": "Bugün çok trafik var.",
+            "options": [
+              "It has a lot of traffic today.",
+              "There's a lot of traffic today.",
+              "There are a lot of traffic today."
+            ],
+            "answer": 1,
+            "why": "Traffic sayılamaz → there's."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Evimizin yakınında okul yok.",
+            "options": [
+              "There aren't a school near our house.",
+              "There isn't school near our house.",
+              "There isn't a school near our house."
+            ],
+            "answer": 2,
+            "why": "Tekil olumsuz → there isn't a…"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "adult.have_got",
+      "profileType": "adult",
+      "band": "A1",
+      "title": "Sahip olmak: have / have got",
+      "summary": "\"Arabam var\", \"iki çocuğu var\": sahiplik ve özellikler.",
+      "badge": "have",
+      "sections": [
+        {
+          "heading": "have / has",
+          "body": "Türkçede \"arabam var\" deriz; İngilizcede sahip olan kişi öznedir: **I have a car.** He / she / it ile **has**: **She has two children.** Aile, eşya, görünüş ve hastalıklar için kullanılır: **He has blue eyes.** **I have a headache.**",
+          "examples": [
+            { "target": "I have two sisters.", "native": "İki kız kardeşim var." },
+            { "target": "She has a new phone.", "native": "Yeni bir telefonu var." },
+            { "target": "Our flat has two balconies.", "native": "Dairemizin iki balkonu var." }
+          ]
+        },
+        {
+          "heading": "have got",
+          "body": "Özellikle İngiliz İngilizcesinde konuşmada **have got / has got** çok kullanılır, anlam aynıdır: **I've got a car.** **She's got blue eyes.** Olumsuz ve soru got ile kolaydır: **I haven't got…**, **Have you got…?**, **Has he got…?**",
+          "examples": [
+            { "target": "We've got a big garden.", "native": "Büyük bir bahçemiz var." },
+            { "target": "Have you got a pen?", "native": "Kalemin var mı?" },
+            { "target": "He hasn't got much time.", "native": "Pek vakti yok." }
+          ]
+        },
+        {
+          "heading": "have ile olumsuz ve soru: do / does",
+          "body": "Got kullanmadan have'in olumsuzu ve sorusu **do / does** ile yapılır: **I don't have a car.** **Does she have any brothers?** İkisini karıştırma: \"Do you have got…?\" yanlış. Durum ve yaş için have değil be: \"I have 30 years\" değil **I'm 30.**",
+          "examples": [
+            { "target": "I don't have a car.", "native": "Arabam yok." },
+            { "target": "Do you have a minute?", "native": "Bir dakikan var mı?" },
+            { "target": "She doesn't have any brothers.", "native": "Hiç erkek kardeşi yok." }
+          ]
+        }
+      ],
+      "levels": [
+        [
+          {
+            "kind": "gap",
+            "prompt": "I ___ two sisters.",
+            "options": ["have", "has", "am"],
+            "answer": 0,
+            "why": "I ile have."
+          },
+          {
+            "kind": "gap",
+            "prompt": "She ___ a new phone.",
+            "options": ["is", "has", "have"],
+            "answer": 1,
+            "why": "She ile has."
+          },
+          {
+            "kind": "gap",
+            "prompt": "We ___ got a big garden.",
+            "options": ["has", "are", "have"],
+            "answer": 2,
+            "why": "We ile have got."
+          },
+          {
+            "kind": "gap",
+            "prompt": "He's ___ a beard.",
+            "options": ["got", "have", "has"],
+            "answer": 0,
+            "why": "He's got = he has got."
+          },
+          {
+            "kind": "gap",
+            "prompt": "My flat ___ two balconies.",
+            "options": ["is", "has", "have"],
+            "answer": 1,
+            "why": "Tekil (it) → has."
+          },
+          {
+            "kind": "gap",
+            "prompt": "They ___ three children.",
+            "options": ["has", "are", "have"],
+            "answer": 2,
+            "why": "They ile have."
+          }
+        ],
+        [
+          {
+            "kind": "gap",
+            "prompt": "I ___ got a car.",
+            "options": ["haven't", "hasn't", "don't"],
+            "answer": 0,
+            "why": "I ile haven't got."
+          },
+          {
+            "kind": "gap",
+            "prompt": "___ you got a pen?",
+            "options": ["Do", "Have", "Has"],
+            "answer": 1,
+            "why": "Have you got…?"
+          },
+          {
+            "kind": "gap",
+            "prompt": "She ___ have any brothers.",
+            "options": ["don't", "hasn't", "doesn't"],
+            "answer": 2,
+            "why": "Got yoksa olumsuz → doesn't have."
+          },
+          {
+            "kind": "gap",
+            "prompt": "___ you have a minute?",
+            "options": ["Do", "Are", "Has"],
+            "answer": 0,
+            "why": "Got yoksa soru → Do you have…?"
+          },
+          {
+            "kind": "gap",
+            "prompt": "___ your brother got a car?",
+            "options": ["Does", "Has", "Have"],
+            "answer": 1,
+            "why": "Tekil → Has … got?"
+          },
+          {
+            "kind": "gap",
+            "prompt": "We ___ got much time.",
+            "options": ["hasn't", "don't", "haven't"],
+            "answer": 2,
+            "why": "We ile haven't got."
+          }
+        ],
+        [
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["I have a headache.", "I have headache.", "I am headache."],
+            "answer": 0,
+            "why": "Hastalıklar have + a ile: have a headache."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "Are you have any children?",
+              "Do you have any children?",
+              "Do you have got any children?"
+            ],
+            "answer": 1,
+            "why": "Got'suz soru → Do you have…?"
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "She have got blue eyes.",
+              "She has blue eyes got.",
+              "She has got blue eyes."
+            ],
+            "answer": 2,
+            "why": "She ile has got."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["He doesn't have a car.", "He doesn't has a car.", "He don't have a car."],
+            "answer": 0,
+            "why": "Doesn't'tan sonra yalın fiil: have."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["Has you got a pen?", "Have you got a pen?", "Have you get a pen?"],
+            "answer": 1,
+            "why": "Have you got…?"
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "Our house have three rooms.",
+              "Our house is three rooms.",
+              "Our house has three rooms."
+            ],
+            "answer": 2,
+            "why": "Tekil → has."
+          }
+        ],
+        [
+          {
+            "kind": "translate",
+            "prompt": "Arabam yok.",
+            "options": ["I don't have a car.", "I haven't car.", "My car is not."],
+            "answer": 0,
+            "why": "Olumsuz: I don't have a car."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Kardeşin var mı?",
+            "options": [
+              "Is there your brother?",
+              "Do you have any brothers or sisters?",
+              "Have you got any brother or sister?"
+            ],
+            "answer": 1,
+            "why": "Do you have any brothers or sisters?"
+          },
+          {
+            "kind": "translate",
+            "prompt": "Annemin mavi gözleri var.",
+            "options": [
+              "My mother have blue eyes.",
+              "There is blue eyes of my mother.",
+              "My mother has blue eyes."
+            ],
+            "answer": 2,
+            "why": "Sahip özne olur: My mother has…"
+          },
+          {
+            "kind": "translate",
+            "prompt": "Biraz vaktin var mı?",
+            "options": [
+              "Have you got a minute?",
+              "Has you got a minute?",
+              "Do you have got a minute?"
+            ],
+            "answer": 0,
+            "why": "Have you got…? (do ile got birlikte olmaz)"
+          },
+          {
+            "kind": "translate",
+            "prompt": "Başım ağrıyor.",
+            "options": ["My head is ache.", "I've got a headache.", "I've got headache."],
+            "answer": 1,
+            "why": "Başım ağrıyor → I've got a headache."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Onların büyük bir bahçesi var.",
+            "options": [
+              "They has a big garden.",
+              "Their have a big garden.",
+              "They have a big garden."
+            ],
+            "answer": 2,
+            "why": "They ile have."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "adult.present_simple",
+      "profileType": "adult",
+      "band": "A1",
+      "title": "Geniş zaman (Present Simple)",
+      "summary": "Alışkanlıklar, rutinler ve genel gerçekler: I work, she works.",
+      "badge": "he -s",
+      "sections": [
+        {
+          "heading": "Ne zaman kullanılır?",
+          "body": "Her zaman olan, alışkanlık hâline gelmiş şeyler ve genel gerçekler için: **I go to work by bus.** **Water boils at 100 degrees.** Dikkat: Türkçede bunları çoğu zaman \"-iyor\" ile söyleriz (\"Her gün işe gidiyorum\", \"Ablam Almanya'da yaşıyor\"), ama İngilizcede present simple gelir.",
+          "examples": [
+            { "target": "I work in a bank.", "native": "Bankada çalışıyorum." },
+            { "target": "My sister lives in Germany.", "native": "Ablam Almanya'da yaşıyor." },
+            { "target": "The shop opens at nine.", "native": "Dükkan dokuzda açılır." }
+          ]
+        },
+        {
+          "heading": "he / she / it → -s",
+          "body": "Fiil yalın kalır, yalnızca **he / she / it** ile **-s** alır: I work → **she works**. -s, -sh, -ch, -x, -o ile bitenler **-es** alır: go → **goes**, watch → **watches**, do → **does**. Ünsüz + y → **-ies**: study → **studies**. Have → **has**.",
+          "examples": [
+            { "target": "She drinks coffee every morning.", "native": "Her sabah kahve içer." },
+            { "target": "He goes to the gym after work.", "native": "İşten sonra spora gider." },
+            {
+              "target": "My son watches TV every evening.",
+              "native": "Oğlum her akşam televizyon izler."
+            }
+          ]
+        },
+        {
+          "heading": "Sık hatalar",
+          "body": "-s'yi unutmak: \"She work\" değil **she works**. Be ile birlikte kullanmak: \"I am work\" değil **I work**. Çoğul öznede -s yok: **My kids love pizza**, \"loves\" değil.",
+          "examples": [
+            { "target": "My father works a lot.", "native": "Babam çok çalışır." },
+            { "target": "My kids love pizza.", "native": "Çocuklarım pizzaya bayılır." }
+          ]
+        }
+      ],
+      "levels": [
+        [
+          {
+            "kind": "gap",
+            "prompt": "I ___ in a bank.",
+            "options": ["work", "works", "working"],
+            "answer": 0,
+            "why": "I ile yalın fiil."
+          },
+          {
+            "kind": "gap",
+            "prompt": "She ___ coffee every morning.",
+            "options": ["drinking", "drinks", "drink"],
+            "answer": 1,
+            "why": "She → fiil -s alır."
+          },
+          {
+            "kind": "gap",
+            "prompt": "My brother ___ in Istanbul.",
+            "options": ["live", "living", "lives"],
+            "answer": 2,
+            "why": "Tekil (he) → lives."
+          },
+          {
+            "kind": "gap",
+            "prompt": "We ___ English on Mondays.",
+            "options": ["study", "studies", "studys"],
+            "answer": 0,
+            "why": "We ile yalın fiil."
+          },
+          {
+            "kind": "gap",
+            "prompt": "He ___ to the gym after work.",
+            "options": ["go", "goes", "gos"],
+            "answer": 1,
+            "why": "Go → goes."
+          },
+          {
+            "kind": "gap",
+            "prompt": "The shop ___ at 9 a.m.",
+            "options": ["open", "opening", "opens"],
+            "answer": 2,
+            "why": "Tekil (it) → opens."
+          }
+        ],
+        [
+          {
+            "kind": "gap",
+            "prompt": "My son ___ TV every evening.",
+            "options": ["watches", "watchs", "watch"],
+            "answer": 0,
+            "why": "-ch ile biten fiil → -es."
+          },
+          {
+            "kind": "gap",
+            "prompt": "She ___ medicine at university.",
+            "options": ["study", "studies", "studys"],
+            "answer": 1,
+            "why": "Ünsüz + y → -ies."
+          },
+          {
+            "kind": "gap",
+            "prompt": "My parents ___ near the sea.",
+            "options": ["lives", "living", "live"],
+            "answer": 2,
+            "why": "Çoğul özne → -s yok."
+          },
+          {
+            "kind": "gap",
+            "prompt": "Water ___ at 100 degrees.",
+            "options": ["boils", "boil", "boiling"],
+            "answer": 0,
+            "why": "Genel gerçek, tekil → boils."
+          },
+          {
+            "kind": "gap",
+            "prompt": "Everybody ___ him.",
+            "options": ["knowing", "knows", "know"],
+            "answer": 1,
+            "why": "Everybody tekil sayılır → knows."
+          },
+          {
+            "kind": "gap",
+            "prompt": "He ___ his homework after dinner.",
+            "options": ["do", "dos", "does"],
+            "answer": 2,
+            "why": "Do → does."
+          }
+        ],
+        [
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "She works in a hospital.",
+              "She work in a hospital.",
+              "She is work in a hospital."
+            ],
+            "answer": 0,
+            "why": "She → works; be gerekmez."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "I gets up at seven every day.",
+              "I get up at seven every day.",
+              "I am get up at seven every day."
+            ],
+            "answer": 1,
+            "why": "I ile yalın fiil, be yok."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "My father reades the newspaper.",
+              "My father reading the newspaper.",
+              "My father reads the newspaper."
+            ],
+            "answer": 2,
+            "why": "Read → reads."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["The bus leaves at 8.", "The bus leave at 8.", "The bus is leave at 8."],
+            "answer": 0,
+            "why": "Tekil → leaves."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["He have two jobs.", "He has two jobs.", "He haves two jobs."],
+            "answer": 1,
+            "why": "Have → has."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["My kids loves pizza.", "My kids are love pizza.", "My kids love pizza."],
+            "answer": 2,
+            "why": "Çoğul özne → -s yok."
+          }
+        ],
+        [
+          {
+            "kind": "translate",
+            "prompt": "Her gün işe otobüsle giderim.",
+            "options": [
+              "I go to work by bus every day.",
+              "I goes to work by bus every day.",
+              "I go to work with bus every day."
+            ],
+            "answer": 0,
+            "why": "Otobüsle → by bus."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Ablam Almanya'da yaşıyor.",
+            "options": [
+              "My sister is live in Germany.",
+              "My sister lives in Germany.",
+              "My sister live in Germany."
+            ],
+            "answer": 1,
+            "why": "Kalıcı durum → present simple: lives."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Güneş doğudan doğar.",
+            "options": [
+              "The sun rise in the east.",
+              "The sun is rise in the east.",
+              "The sun rises in the east."
+            ],
+            "answer": 2,
+            "why": "Genel gerçek → rises."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Babam çok çalışır.",
+            "options": [
+              "My father works a lot.",
+              "My father work a lot.",
+              "My father is work a lot."
+            ],
+            "answer": 0,
+            "why": "Tekil → works."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Annem üç dil konuşur.",
+            "options": [
+              "My mother is speak three languages.",
+              "My mother speaks three languages.",
+              "My mother speak three languages."
+            ],
+            "answer": 1,
+            "why": "Tekil → speaks."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Dükkan saat dokuzda kapanır.",
+            "options": [
+              "The shop close at nine.",
+              "The shop is closes at nine.",
+              "The shop closes at nine."
+            ],
+            "answer": 2,
+            "why": "Tekil → closes."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "adult.present_simple_questions",
+      "profileType": "adult",
+      "band": "A1",
+      "title": "Geniş zaman: olumsuz ve soru (do / does)",
+      "summary": "I don't…, she doesn't…, Do you…?, Does he…?",
+      "badge": "do",
+      "sections": [
+        {
+          "heading": "Olumsuz: don't / doesn't",
+          "body": "I / you / we / they ile **don't**, he / she / it ile **doesn't** + yalın fiil. -s artık doesn't'ta olduğu için fiile eklenmez: **She doesn't work**, \"doesn't works\" değil.",
+          "examples": [
+            { "target": "I don't like fish.", "native": "Balık sevmem." },
+            { "target": "He doesn't eat meat.", "native": "Et yemez." },
+            { "target": "We don't have a car.", "native": "Arabamız yok." }
+          ]
+        },
+        {
+          "heading": "Soru: Do / Does",
+          "body": "Soru **Do / Does** ile başlar, fiil yalın kalır: **Do you speak English?** **Does she work on Saturdays?** Kısa cevap: **Yes, I do. / No, she doesn't.** Soru kelimesi en başa gelir: **Where do you live? What does your wife do?**",
+          "examples": [
+            { "target": "Do you speak English?", "native": "İngilizce konuşuyor musun?" },
+            {
+              "target": "Does your brother smoke? — No, he doesn't.",
+              "native": "Kardeşin sigara içer mi? — Hayır, içmez."
+            },
+            { "target": "Where do you work?", "native": "Nerede çalışıyorsun?" }
+          ]
+        },
+        {
+          "heading": "Sık hatalar",
+          "body": "Türkçe gibi yalnızca \"not\" eklemek: \"I not understand\" değil **I don't understand**. Soruyu be ile kurmak: \"Are you like jazz?\" değil **Do you like jazz?** Soru kelimesinden sonra do'yu unutmak: \"Where you work?\" değil **Where do you work?**",
+          "examples": [
+            { "target": "I don't understand.", "native": "Anlamıyorum." },
+            { "target": "Do you like jazz?", "native": "Caz sever misin?" },
+            { "target": "What time does the film start?", "native": "Film saat kaçta başlıyor?" }
+          ]
+        }
+      ],
+      "levels": [
+        [
+          {
+            "kind": "gap",
+            "prompt": "I ___ like fish.",
+            "options": ["don't", "doesn't", "am not"],
+            "answer": 0,
+            "why": "I ile don't."
+          },
+          {
+            "kind": "gap",
+            "prompt": "He ___ eat meat.",
+            "options": ["isn't", "doesn't", "don't"],
+            "answer": 1,
+            "why": "He ile doesn't."
+          },
+          {
+            "kind": "gap",
+            "prompt": "___ you speak English?",
+            "options": ["Does", "Are", "Do"],
+            "answer": 2,
+            "why": "You ile Do…?"
+          },
+          {
+            "kind": "gap",
+            "prompt": "___ she work on Saturdays?",
+            "options": ["Does", "Do", "Is"],
+            "answer": 0,
+            "why": "She ile Does…?"
+          },
+          {
+            "kind": "gap",
+            "prompt": "We ___ have a car.",
+            "options": ["aren't", "don't", "doesn't"],
+            "answer": 1,
+            "why": "We ile don't."
+          },
+          {
+            "kind": "gap",
+            "prompt": "___ they live near here?",
+            "options": ["Does", "Are", "Do"],
+            "answer": 2,
+            "why": "They ile Do…?"
+          }
+        ],
+        [
+          {
+            "kind": "gap",
+            "prompt": "She doesn't ___ coffee.",
+            "options": ["drink", "drinks", "drinking"],
+            "answer": 0,
+            "why": "Doesn't'tan sonra yalın fiil."
+          },
+          {
+            "kind": "gap",
+            "prompt": "Does your brother ___ in a bank?",
+            "options": ["working", "work", "works"],
+            "answer": 1,
+            "why": "Does'tan sonra yalın fiil."
+          },
+          {
+            "kind": "gap",
+            "prompt": "Where ___ your parents live?",
+            "options": ["does", "are", "do"],
+            "answer": 2,
+            "why": "Your parents = they → do."
+          },
+          {
+            "kind": "gap",
+            "prompt": "What ___ your wife do?",
+            "options": ["does", "do", "is"],
+            "answer": 0,
+            "why": "Your wife = she → does."
+          },
+          {
+            "kind": "gap",
+            "prompt": "Do you like tea? — Yes, I ___.",
+            "options": ["like", "do", "am"],
+            "answer": 1,
+            "why": "Kısa cevap: Yes, I do."
+          },
+          {
+            "kind": "gap",
+            "prompt": "Does he smoke? — No, he ___.",
+            "options": ["don't", "isn't", "doesn't"],
+            "answer": 2,
+            "why": "Kısa cevap: No, he doesn't."
+          }
+        ],
+        [
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "Does she speak French?",
+              "Does she speaks French?",
+              "Do she speak French?"
+            ],
+            "answer": 0,
+            "why": "Does + yalın fiil."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["I doesn't understand.", "I don't understand.", "I not understand."],
+            "answer": 1,
+            "why": "Olumsuz: I don't + fiil."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "My son don't like vegetables.",
+              "My son doesn't likes vegetables.",
+              "My son doesn't like vegetables."
+            ],
+            "answer": 2,
+            "why": "Tekil → doesn't + yalın fiil."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["Do you like jazz?", "Are you like jazz?", "Like you jazz?"],
+            "answer": 0,
+            "why": "Fiil sorusu do ile kurulur."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "What time does the film starts?",
+              "What time does the film start?",
+              "What time the film starts?"
+            ],
+            "answer": 1,
+            "why": "Soru kelimesi + does + özne + yalın fiil."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["Where you work?", "Where are you work?", "Where do you work?"],
+            "answer": 2,
+            "why": "Where + do + özne + fiil."
+          }
+        ],
+        [
+          {
+            "kind": "translate",
+            "prompt": "Et yemem.",
+            "options": ["I don't eat meat.", "I not eat meat.", "I am not eat meat."],
+            "answer": 0,
+            "why": "Olumsuz: don't + fiil."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Kocan nerede çalışıyor?",
+            "options": [
+              "Where does your husband works?",
+              "Where does your husband work?",
+              "Where do your husband work?"
+            ],
+            "answer": 1,
+            "why": "Tekil → does + yalın fiil."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Sigara içiyor musun?",
+            "options": ["Are you smoke?", "Does you smoke?", "Do you smoke?"],
+            "answer": 2,
+            "why": "Alışkanlık sorusu: Do you smoke?"
+          },
+          {
+            "kind": "translate",
+            "prompt": "Ali araba kullanmaz.",
+            "options": ["Ali doesn't drive.", "Ali don't drive.", "Ali doesn't drives."],
+            "answer": 0,
+            "why": "Tekil → doesn't + yalın fiil."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Ne iş yapıyorsun?",
+            "options": ["What do you job?", "What do you do?", "What are you do?"],
+            "answer": 1,
+            "why": "Meslek sorusu: What do you do?"
+          },
+          {
+            "kind": "translate",
+            "prompt": "Bu otobüs merkeze gidiyor mu?",
+            "options": [
+              "Does this bus goes to the centre?",
+              "Is this bus go to the centre?",
+              "Does this bus go to the centre?"
+            ],
+            "answer": 2,
+            "why": "Does + yalın fiil."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "adult.frequency_adverbs",
+      "profileType": "adult",
+      "band": "A1",
+      "title": "Sıklık zarfları (always, usually, never…)",
+      "summary": "Bir şeyi ne sıklıkla yaptığını söylemek ve bu kelimelerin yeri.",
+      "badge": "often",
+      "sections": [
+        {
+          "heading": "Ne sıklıkla?",
+          "body": "**always** (her zaman) → **usually** (genellikle) → **often** (sık sık) → **sometimes** (bazen) → **rarely** (nadiren) → **never** (asla, hiç). Soru: **How often…?** (Ne sıklıkla…?) Cevap: **once a week, twice a month, every day**.",
+          "examples": [
+            {
+              "target": "I always drink coffee in the morning.",
+              "native": "Sabahları her zaman kahve içerim."
+            },
+            { "target": "We sometimes eat out.", "native": "Bazen dışarıda yeriz." },
+            { "target": "How often do you go swimming?", "native": "Ne sıklıkla yüzmeye gidersin?" }
+          ]
+        },
+        {
+          "heading": "Cümledeki yeri",
+          "body": "Bu zarflar **ana fiilden önce**, ama **be'den sonra** gelir: **I usually walk** to work. **She is always late.** Olumsuz ve soruda do'dan sonra: **I don't often eat fast food. Do you usually work on Saturdays?** Sometimes cümle başına da gelebilir.",
+          "examples": [
+            { "target": "She is never late.", "native": "Asla geç kalmaz." },
+            { "target": "He often works late.", "native": "Sık sık geç saate kadar çalışır." },
+            {
+              "target": "Are you usually busy on Mondays?",
+              "native": "Pazartesileri genelde yoğun musun?"
+            }
+          ]
+        },
+        {
+          "heading": "Sık hatalar",
+          "body": "Zarfı fiilden sonraya koymak: \"I go always\" değil **I always go**. Never zaten olumsuzdur; Türkçedeki gibi ikinci bir olumsuzluk eklenmez: \"Asla içmem\" = **I never drink**, \"I don't never drink\" değil.",
+          "examples": [
+            { "target": "I never drink alcohol.", "native": "Asla alkol içmem." },
+            {
+              "target": "We rarely go out at weekends.",
+              "native": "Hafta sonları nadiren dışarı çıkarız."
+            }
+          ]
+        }
+      ],
+      "levels": [
+        [
+          {
+            "kind": "gap",
+            "prompt": "I ___ drink coffee in the morning. Every single day!",
+            "options": ["always", "never", "sometimes"],
+            "answer": 0,
+            "why": "Her gün → always."
+          },
+          {
+            "kind": "gap",
+            "prompt": "He ___ eats meat. He's a vegetarian.",
+            "options": ["often", "never", "always"],
+            "answer": 1,
+            "why": "Vejetaryen → never."
+          },
+          {
+            "kind": "gap",
+            "prompt": "We ___ go to the cinema, maybe once or twice a month.",
+            "options": ["always", "never", "sometimes"],
+            "answer": 2,
+            "why": "Ayda bir iki kez → sometimes."
+          },
+          {
+            "kind": "gap",
+            "prompt": "___ do you go swimming? — Twice a week.",
+            "options": ["How often", "How many", "How much"],
+            "answer": 0,
+            "why": "Sıklık sorusu → How often."
+          },
+          {
+            "kind": "gap",
+            "prompt": "I ___ get up early — about five days a week.",
+            "options": ["always", "usually", "never"],
+            "answer": 1,
+            "why": "Haftanın çoğu günü → usually."
+          },
+          {
+            "kind": "gap",
+            "prompt": "She ___ smiles. She's a very happy person.",
+            "options": ["never", "rarely", "always"],
+            "answer": 2,
+            "why": "Çok mutlu biri → always."
+          }
+        ],
+        [
+          {
+            "kind": "gap",
+            "prompt": "She ___ late.",
+            "options": ["is always", "always is", "always"],
+            "answer": 0,
+            "why": "Be'den sonra: is always."
+          },
+          {
+            "kind": "gap",
+            "prompt": "I ___ breakfast.",
+            "options": ["never", "never have", "have never"],
+            "answer": 1,
+            "why": "Ana fiilden önce: never have."
+          },
+          {
+            "kind": "gap",
+            "prompt": "They ___ to work by bus.",
+            "options": ["go usually", "usually goes", "usually go"],
+            "answer": 2,
+            "why": "Zarf fiilden önce; they ile go."
+          },
+          {
+            "kind": "gap",
+            "prompt": "___ you usually busy on Mondays?",
+            "options": ["Are", "Do", "Does"],
+            "answer": 0,
+            "why": "Busy bir sıfat → be ile soru: Are you…?"
+          },
+          {
+            "kind": "gap",
+            "prompt": "Do you ___ watch TV in the evening?",
+            "options": ["are often", "often", "oftens"],
+            "answer": 1,
+            "why": "Do + özne + zarf + fiil."
+          },
+          {
+            "kind": "gap",
+            "prompt": "I don't ___ eat fast food.",
+            "options": ["never", "ever often", "often"],
+            "answer": 2,
+            "why": "Don't ile never kullanılmaz; don't often."
+          }
+        ],
+        [
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "I always brush my teeth before bed.",
+              "I brush always my teeth before bed.",
+              "Always I brush my teeth before bed."
+            ],
+            "answer": 0,
+            "why": "Always ana fiilden önce."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["She is not never late.", "She is never late.", "Never she is late."],
+            "answer": 1,
+            "why": "Be'den sonra never; çift olumsuz yok."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "I don't never drink alcohol.",
+              "I never don't drink alcohol.",
+              "I never drink alcohol."
+            ],
+            "answer": 2,
+            "why": "Never tek başına olumsuzdur."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "We usually have dinner at seven.",
+              "We have usually dinner at seven.",
+              "We usual have dinner at seven."
+            ],
+            "answer": 0,
+            "why": "Usually ana fiilden önce."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "How many often do you go to the gym?",
+              "How often do you go to the gym?",
+              "How often you go to the gym?"
+            ],
+            "answer": 1,
+            "why": "How often + do + özne + fiil."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["He works often late.", "He often work late.", "He often works late."],
+            "answer": 2,
+            "why": "Zarf fiilden önce; he → works."
+          }
+        ],
+        [
+          {
+            "kind": "translate",
+            "prompt": "Genellikle evde yemek yerim.",
+            "options": [
+              "I usually eat at home.",
+              "I eat usually at home.",
+              "Usually I am eat at home."
+            ],
+            "answer": 0,
+            "why": "Usually ana fiilden önce."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Annem asla kahve içmez.",
+            "options": [
+              "My mother never drink coffee.",
+              "My mother never drinks coffee.",
+              "My mother doesn't never drink coffee."
+            ],
+            "answer": 1,
+            "why": "Never + fiil-s; çift olumsuz yok."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Her zaman yorgunsun.",
+            "options": ["You always tired.", "Always you tired.", "You're always tired."],
+            "answer": 2,
+            "why": "Be'den sonra always: You're always tired."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Ne sıklıkla annenleri ziyaret edersin?",
+            "options": [
+              "How often do you visit your parents?",
+              "How often you visit your parents?",
+              "How much do you visit your parents?"
+            ],
+            "answer": 0,
+            "why": "How often + do + özne + fiil."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Bazen işe yürüyerek giderim.",
+            "options": [
+              "I sometimes walks to work.",
+              "I sometimes walk to work.",
+              "I walk sometimes to work."
+            ],
+            "answer": 1,
+            "why": "Sometimes fiilden önce; I ile walk."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Hafta sonları nadiren dışarı çıkarız.",
+            "options": [
+              "We go rarely out at weekends.",
+              "We don't rarely go out at weekends.",
+              "We rarely go out at weekends."
+            ],
+            "answer": 2,
+            "why": "Rarely fiilden önce, zaten olumsuz anlamlı."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "adult.present_continuous",
+      "profileType": "adult",
+      "band": "A1",
+      "title": "Şimdiki zaman (Present Continuous)",
+      "summary": "Şu an olan şeyler: I'm reading, she's cooking.",
+      "badge": "-ing",
+      "sections": [
+        {
+          "heading": "Biçim: am / is / are + -ing",
+          "body": "Şu an, konuşma anında olan şeyler için **am / is / are + fiil-ing**: **I'm reading. She's cooking. They're playing.** Be düşmez: \"I reading\" değil **I'm reading**.",
+          "examples": [
+            { "target": "I'm reading a book.", "native": "Kitap okuyorum." },
+            { "target": "Look! It's raining.", "native": "Bak! Yağmur yağıyor." },
+            { "target": "We're waiting for the bus.", "native": "Otobüsü bekliyoruz." }
+          ]
+        },
+        {
+          "heading": "-ing yazımı",
+          "body": "Sonu sessiz -e ile biten fiilde e düşer: make → **making**, come → **coming**. Tek heceli, ünlü + ünsüz ile biten fiilde son harf ikilenir: sit → **sitting**, run → **running**, swim → **swimming**. -ie → -ying: lie → **lying**.",
+          "examples": [
+            { "target": "He's making a cake.", "native": "Pasta yapıyor." },
+            { "target": "I'm sitting on the sofa.", "native": "Kanepede oturuyorum." }
+          ]
+        },
+        {
+          "heading": "Olumsuz ve soru",
+          "body": "Olumsuz: **I'm not / isn't / aren't + -ing**. Soru: be öne geçer: **Are you listening? What is she doing?** Do kullanılmaz: \"Do you listening?\" yanlış.",
+          "examples": [
+            { "target": "I'm not working today.", "native": "Bugün çalışmıyorum." },
+            { "target": "What are you doing?", "native": "Ne yapıyorsun?" },
+            { "target": "Is it raining?", "native": "Yağmur yağıyor mu?" }
+          ]
+        },
+        {
+          "heading": "Her \"-iyor\" -ing değildir",
+          "body": "**know, like, love, want, need, understand** gibi durum fiilleri -ing almaz: \"Seni anlıyorum\" = **I understand you**, \"I'm understanding\" değil. Kalıcı durumlar da present simple ister: \"Burada yaşıyorum\" = **I live here**.",
+          "examples": [
+            { "target": "I understand you.", "native": "Seni anlıyorum." },
+            { "target": "I want a coffee.", "native": "Bir kahve istiyorum." }
+          ]
+        }
+      ],
+      "levels": [
+        [
+          {
+            "kind": "gap",
+            "prompt": "I ___ reading a book.",
+            "options": ["am", "is", "are"],
+            "answer": 0,
+            "why": "I ile am."
+          },
+          {
+            "kind": "gap",
+            "prompt": "She ___ cooking dinner now.",
+            "options": ["are", "is", "am"],
+            "answer": 1,
+            "why": "She ile is."
+          },
+          {
+            "kind": "gap",
+            "prompt": "They ___ playing football in the park.",
+            "options": ["is", "am", "are"],
+            "answer": 2,
+            "why": "They ile are."
+          },
+          {
+            "kind": "gap",
+            "prompt": "Look! It ___ raining.",
+            "options": ["is", "are", "am"],
+            "answer": 0,
+            "why": "It ile is."
+          },
+          {
+            "kind": "gap",
+            "prompt": "We ___ waiting for the bus.",
+            "options": ["am", "are", "is"],
+            "answer": 1,
+            "why": "We ile are."
+          },
+          {
+            "kind": "gap",
+            "prompt": "Be quiet, the baby is ___.",
+            "options": ["sleep", "sleeps", "sleeping"],
+            "answer": 2,
+            "why": "Is + fiil-ing."
+          }
+        ],
+        [
+          {
+            "kind": "gap",
+            "prompt": "He's ___ a cake.",
+            "options": ["making", "makeing", "make"],
+            "answer": 0,
+            "why": "Make → making (e düşer)."
+          },
+          {
+            "kind": "gap",
+            "prompt": "Why are you ___?",
+            "options": ["run", "running", "runing"],
+            "answer": 1,
+            "why": "Run → running (n ikilenir)."
+          },
+          {
+            "kind": "gap",
+            "prompt": "I'm not ___ now, I'm on holiday.",
+            "options": ["work", "works", "working"],
+            "answer": 2,
+            "why": "Am not + fiil-ing."
+          },
+          {
+            "kind": "gap",
+            "prompt": "___ you listening to me?",
+            "options": ["Are", "Do", "Is"],
+            "answer": 0,
+            "why": "Soru: Are you + -ing?"
+          },
+          {
+            "kind": "gap",
+            "prompt": "What ___ she doing?",
+            "options": ["are", "is", "does"],
+            "answer": 1,
+            "why": "She → is; do kullanılmaz."
+          },
+          {
+            "kind": "gap",
+            "prompt": "The children ___ watching TV right now.",
+            "options": ["isn't", "don't", "aren't"],
+            "answer": 2,
+            "why": "Children çoğul → aren't."
+          }
+        ],
+        [
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "I'm sitting on the sofa.",
+              "I'm siting on the sofa.",
+              "I sitting on the sofa."
+            ],
+            "answer": 0,
+            "why": "Sit → sitting; be düşmez."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "She is talk on the phone.",
+              "She is talking on the phone.",
+              "She talking on the phone."
+            ],
+            "answer": 1,
+            "why": "Is + talking."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["What you are doing?", "What do you doing?", "What are you doing?"],
+            "answer": 2,
+            "why": "Soru: What + are + you + -ing."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["I understand you.", "I'm understanding you.", "I am understand you."],
+            "answer": 0,
+            "why": "Understand durum fiili, -ing almaz."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["Is it rain?", "Is it raining?", "Does it raining?"],
+            "answer": 1,
+            "why": "Is it + -ing?"
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "We don't watching the film.",
+              "We not watching the film.",
+              "We aren't watching the film."
+            ],
+            "answer": 2,
+            "why": "Olumsuz: aren't + -ing."
+          }
+        ],
+        [
+          {
+            "kind": "translate",
+            "prompt": "Şu an ne yapıyorsun?",
+            "options": ["What are you doing now?", "What are you do now?", "What doing you now?"],
+            "answer": 0,
+            "why": "What + are + you + doing."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Yağmur yağıyor.",
+            "options": ["It raining.", "It's raining.", "Is raining."],
+            "answer": 1,
+            "why": "Özne it + is + -ing."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Seni bekliyorum.",
+            "options": ["I'm waiting you.", "I waiting for you.", "I'm waiting for you."],
+            "answer": 2,
+            "why": "Wait for + kişi."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Çocuklar uyuyor mu?",
+            "options": [
+              "Are the children sleeping?",
+              "Do the children sleeping?",
+              "Are the children sleep?"
+            ],
+            "answer": 0,
+            "why": "Are + özne + -ing?"
+          },
+          {
+            "kind": "translate",
+            "prompt": "Ayşe telefonda konuşmuyor, kitap okuyor.",
+            "options": [
+              "Ayşe isn't talk on the phone, she's read a book.",
+              "Ayşe isn't talking on the phone, she's reading a book.",
+              "Ayşe doesn't talking on the phone, she's reading a book."
+            ],
+            "answer": 1,
+            "why": "Isn't + -ing; she's + -ing."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Seni çok iyi anlıyorum.",
+            "options": [
+              "I'm understanding you very well.",
+              "I am understand you very well.",
+              "I understand you very well."
+            ],
+            "answer": 2,
+            "why": "Understand -ing almaz."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "adult.simple_vs_continuous",
+      "profileType": "adult",
+      "band": "A1",
+      "title": "Geniş zaman mı, şimdiki zaman mı?",
+      "summary": "I work mı, I'm working mi? Genel olanla şu an olanı ayırmak.",
+      "badge": "s/ing",
+      "sections": [
+        {
+          "heading": "Genel mi, şu an mı?",
+          "body": "**Present simple**: alışkanlık, rutin, kalıcı durum — every day, usually, on Mondays. **Present continuous**: şu an ya da bu aralar olan, geçici şey — now, right now, at the moment, today, this week, Look!",
+          "examples": [
+            { "target": "I walk to work every day.", "native": "Her gün işe yürüyerek giderim." },
+            { "target": "Look! The bus is coming.", "native": "Bak! Otobüs geliyor." },
+            { "target": "He plays tennis every Saturday.", "native": "Her cumartesi tenis oynar." }
+          ]
+        },
+        {
+          "heading": "Türkçedeki \"-iyor\" tuzağı",
+          "body": "Türkçede ikisi için de çoğu zaman \"-iyor\" deriz. \"Ankara'da yaşıyorum\" kalıcıysa **I live in Ankara**; \"Bu ay annemde kalıyorum\" geçiciyse **I'm staying with my mother this month**. Kendine sor: genelde mi, şu an / bu aralar mı?",
+          "examples": [
+            { "target": "I live in Ankara.", "native": "Ankara'da yaşıyorum." },
+            {
+              "target": "This week I'm working from home.",
+              "native": "Bu hafta evden çalışıyorum."
+            },
+            {
+              "target": "I usually drink tea, but today I'm drinking coffee.",
+              "native": "Genelde çay içerim ama bugün kahve içiyorum."
+            }
+          ]
+        },
+        {
+          "heading": "Durum fiilleri -ing almaz",
+          "body": "**like, love, hate, want, need, know, understand, believe, think (fikir)** şu an için bile present simple ile kullanılır: **I want a coffee. Do you know his number? What do you think about this?**",
+          "examples": [
+            { "target": "I need help right now.", "native": "Şu an yardıma ihtiyacım var." },
+            { "target": "I love you.", "native": "Seni seviyorum." },
+            { "target": "What do you think about this?", "native": "Bu konuda ne düşünüyorsun?" }
+          ]
+        }
+      ],
+      "levels": [
+        [
+          {
+            "kind": "gap",
+            "prompt": "I ___ to work every day.",
+            "options": ["walk", "am walking", "walks"],
+            "answer": 0,
+            "why": "Every day → present simple."
+          },
+          {
+            "kind": "gap",
+            "prompt": "Look! The bus ___.",
+            "options": ["come", "is coming", "comes"],
+            "answer": 1,
+            "why": "Look! → şu an olan."
+          },
+          {
+            "kind": "gap",
+            "prompt": "She ___ TV at the moment.",
+            "options": ["watches", "watch", "is watching"],
+            "answer": 2,
+            "why": "At the moment → continuous."
+          },
+          {
+            "kind": "gap",
+            "prompt": "We usually ___ dinner at eight.",
+            "options": ["have", "are having", "has"],
+            "answer": 0,
+            "why": "Usually → present simple."
+          },
+          {
+            "kind": "gap",
+            "prompt": "Shh! I ___ on the phone.",
+            "options": ["talks", "am talking", "talk"],
+            "answer": 1,
+            "why": "Şu an → continuous."
+          },
+          {
+            "kind": "gap",
+            "prompt": "He ___ tennis every Saturday.",
+            "options": ["is playing", "play", "plays"],
+            "answer": 2,
+            "why": "Her cumartesi → present simple."
+          }
+        ],
+        [
+          {
+            "kind": "gap",
+            "prompt": "I ___ a coffee, please.",
+            "options": ["want", "am wanting", "wants"],
+            "answer": 0,
+            "why": "Want durum fiili, -ing almaz."
+          },
+          {
+            "kind": "gap",
+            "prompt": "This week I ___ from home.",
+            "options": ["works", "am working", "work"],
+            "answer": 1,
+            "why": "Bu hafta, geçici → continuous."
+          },
+          {
+            "kind": "gap",
+            "prompt": "___ you know his number?",
+            "options": ["Are", "Does", "Do"],
+            "answer": 2,
+            "why": "Know durum fiili → Do you know…?"
+          },
+          {
+            "kind": "gap",
+            "prompt": "Where's Elif? — She ___ a shower.",
+            "options": ["is having", "has", "have"],
+            "answer": 0,
+            "why": "Şu an → is having."
+          },
+          {
+            "kind": "gap",
+            "prompt": "My brother ___ in London, but this month he's staying with us.",
+            "options": ["live", "lives", "is living"],
+            "answer": 1,
+            "why": "Kalıcı durum → lives."
+          },
+          {
+            "kind": "gap",
+            "prompt": "Water ___ at 0 degrees.",
+            "options": ["is freezing", "freeze", "freezes"],
+            "answer": 2,
+            "why": "Genel gerçek → present simple."
+          }
+        ],
+        [
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["I live in Izmir.", "I'm live in Izmir.", "I living in Izmir."],
+            "answer": 0,
+            "why": "Kalıcı durum → I live."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "I needing help right now.",
+              "I need help right now.",
+              "I'm needing help right now."
+            ],
+            "answer": 1,
+            "why": "Need durum fiili, -ing almaz."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "She cooks now, she can't talk.",
+              "She cooking now, she can't talk.",
+              "She's cooking now, she can't talk."
+            ],
+            "answer": 2,
+            "why": "Now → continuous."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "He usually drives to work.",
+              "He usually drive to work.",
+              "He usually is drive to work."
+            ],
+            "answer": 0,
+            "why": "Usually → present simple, he → drives."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "Does you like this song?",
+              "Do you like this song?",
+              "Are you like this song?"
+            ],
+            "answer": 1,
+            "why": "Like durum fiili → Do you like…?"
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "What do you doing these days?",
+              "What you are doing these days?",
+              "What are you doing these days?"
+            ],
+            "answer": 2,
+            "why": "Bu aralar → continuous."
+          }
+        ],
+        [
+          {
+            "kind": "translate",
+            "prompt": "Ankara'da yaşıyorum.",
+            "options": ["I live in Ankara.", "I'm live in Ankara.", "I living in Ankara."],
+            "answer": 0,
+            "why": "Kalıcı durum → present simple."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Kerem şu an duş alıyor.",
+            "options": [
+              "Kerem is have a shower now.",
+              "Kerem is having a shower now.",
+              "Kerem has a shower now."
+            ],
+            "answer": 1,
+            "why": "Şu an → is having."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Seni seviyorum.",
+            "options": ["I'm loving you.", "I am love you.", "I love you."],
+            "answer": 2,
+            "why": "Love durum fiili → I love you."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Bu hafta çok çalışıyorum.",
+            "options": [
+              "I'm working a lot this week.",
+              "I work a lot this week.",
+              "I am work a lot this week."
+            ],
+            "answer": 0,
+            "why": "Bu hafta, geçici → continuous."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Genellikle çay içerim ama bugün kahve içiyorum.",
+            "options": [
+              "I usually drinking tea, but today I drink coffee.",
+              "I usually drink tea, but today I'm drinking coffee.",
+              "I'm usually drinking tea, but today I drink coffee."
+            ],
+            "answer": 1,
+            "why": "Genelde → simple; bugün → continuous."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Bu konuda ne düşünüyorsun?",
+            "options": [
+              "What are you thinking about this?",
+              "What you think about this?",
+              "What do you think about this?"
+            ],
+            "answer": 2,
+            "why": "Fikir soran think → present simple."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "adult.can",
+      "profileType": "adult",
+      "band": "A1",
+      "title": "can / can't (yetenek, rica, izin)",
+      "summary": "Yapabildiklerin, yapamadıkların ve kibar istekler.",
+      "badge": "can",
+      "sections": [
+        {
+          "heading": "Yetenek: can / can't",
+          "body": "**can + yalın fiil**: \"-ebilmek\". Bütün öznelerle aynıdır, -s almaz: **She can drive**, \"she cans\" değil. Arkasından to gelmez: \"I can to swim\" değil **I can swim**. Olumsuz: **can't (cannot)**.",
+          "examples": [
+            { "target": "I can swim.", "native": "Yüzebilirim." },
+            { "target": "She can speak three languages.", "native": "Üç dil konuşabiliyor." },
+            {
+              "target": "My grandmother can't use a computer.",
+              "native": "Büyükannem bilgisayar kullanamıyor."
+            }
+          ]
+        },
+        {
+          "heading": "Soru, rica ve izin",
+          "body": "Soruda can öne geçer, do kullanılmaz: **Can you swim?** (\"Do you can…?\" değil). Rica: **Can you help me?** İzin: **Can I open the window? Can I pay by card?** Kısa cevap: **Yes, I can. / No, she can't.**",
+          "examples": [
+            {
+              "target": "Can you help me, please?",
+              "native": "Bana yardım edebilir misin lütfen?"
+            },
+            { "target": "Can I pay by card?", "native": "Kartla ödeyebilir miyim?" },
+            { "target": "When can you come?", "native": "Ne zaman gelebilirsin?" }
+          ]
+        }
+      ],
+      "levels": [
+        [
+          {
+            "kind": "gap",
+            "prompt": "I ___ swim very well; I learned as a child.",
+            "options": ["can", "can't", "cans"],
+            "answer": 0,
+            "why": "Çocukken öğrendi → can."
+          },
+          {
+            "kind": "gap",
+            "prompt": "She ___ speak three languages.",
+            "options": ["can to", "can", "cans"],
+            "answer": 1,
+            "why": "Can -s ve to almaz."
+          },
+          {
+            "kind": "gap",
+            "prompt": "Penguins ___ fly.",
+            "options": ["can", "cans", "can't"],
+            "answer": 2,
+            "why": "Penguenler uçamaz → can't."
+          },
+          {
+            "kind": "gap",
+            "prompt": "___ you help me, please?",
+            "options": ["Can", "Do", "Are"],
+            "answer": 0,
+            "why": "Rica: Can you…?"
+          },
+          {
+            "kind": "gap",
+            "prompt": "We can ___ you tomorrow.",
+            "options": ["to visit", "visit", "visits"],
+            "answer": 1,
+            "why": "Can + yalın fiil."
+          },
+          {
+            "kind": "gap",
+            "prompt": "My grandmother ___ use a computer. She never learned.",
+            "options": ["can", "cans", "can't"],
+            "answer": 2,
+            "why": "Hiç öğrenmedi → can't."
+          }
+        ],
+        [
+          {
+            "kind": "gap",
+            "prompt": "___ I open the window?",
+            "options": ["Can", "Do", "Am"],
+            "answer": 0,
+            "why": "İzin: Can I…?"
+          },
+          {
+            "kind": "gap",
+            "prompt": "Can he ___ a car?",
+            "options": ["driving", "drive", "drives"],
+            "answer": 1,
+            "why": "Can + yalın fiil."
+          },
+          {
+            "kind": "gap",
+            "prompt": "Can you cook? — Yes, I ___.",
+            "options": ["do", "cook", "can"],
+            "answer": 2,
+            "why": "Kısa cevap: Yes, I can."
+          },
+          {
+            "kind": "gap",
+            "prompt": "Can she swim? — No, she ___.",
+            "options": ["can't", "doesn't", "isn't"],
+            "answer": 0,
+            "why": "Kısa cevap: No, she can't."
+          },
+          {
+            "kind": "gap",
+            "prompt": "Sorry, I ___ come to your party on Saturday.",
+            "options": ["not can", "can't", "don't can"],
+            "answer": 1,
+            "why": "Olumsuz: can't."
+          },
+          {
+            "kind": "gap",
+            "prompt": "What ___ you see from your window?",
+            "options": ["do can", "are", "can"],
+            "answer": 2,
+            "why": "Soru: What can you…?"
+          }
+        ],
+        [
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "She can play the guitar.",
+              "She cans play the guitar.",
+              "She can plays the guitar."
+            ],
+            "answer": 0,
+            "why": "Can ve fiil -s almaz."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "I don't can find my keys.",
+              "I can't find my keys.",
+              "I can't to find my keys."
+            ],
+            "answer": 1,
+            "why": "Can't + yalın fiil."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "Do you can speak English?",
+              "Are you can speak English?",
+              "Can you speak English?"
+            ],
+            "answer": 2,
+            "why": "Soruda can öne geçer."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["Can I pay by card?", "Can I to pay by card?", "Do I can pay by card?"],
+            "answer": 0,
+            "why": "Can I + yalın fiil."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["He can't comes today.", "He can't come today.", "He not can come today."],
+            "answer": 1,
+            "why": "Can't + yalın fiil."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["My son can reads now.", "My son can to read now.", "My son can read now."],
+            "answer": 2,
+            "why": "Can + yalın fiil."
+          }
+        ],
+        [
+          {
+            "kind": "translate",
+            "prompt": "Yüzebiliyor musun?",
+            "options": ["Can you swim?", "Do you can swim?", "Can you swimming?"],
+            "answer": 0,
+            "why": "Can you + yalın fiil?"
+          },
+          {
+            "kind": "translate",
+            "prompt": "Kartla ödeyebilir miyim?",
+            "options": ["Do I can pay by card?", "Can I pay by card?", "Can I to pay by card?"],
+            "answer": 1,
+            "why": "Can I + yalın fiil?"
+          },
+          {
+            "kind": "translate",
+            "prompt": "Seni duyamıyorum.",
+            "options": ["I don't can hear you.", "I can't to hear you.", "I can't hear you."],
+            "answer": 2,
+            "why": "Can't + yalın fiil."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Bana yardım edebilir misin?",
+            "options": ["Can you help me?", "Can you help to me?", "Can you helping me?"],
+            "answer": 0,
+            "why": "Help + nesne: help me."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Annem araba kullanamaz.",
+            "options": [
+              "My mother doesn't can drive.",
+              "My mother can't drive.",
+              "My mother cans't drive."
+            ],
+            "answer": 1,
+            "why": "Can't her özneyle aynı."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Ne zaman gelebilirsin?",
+            "options": ["When you can come?", "When can you to come?", "When can you come?"],
+            "answer": 2,
+            "why": "Soru kelimesi + can + özne + fiil."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "adult.imperatives",
+      "profileType": "adult",
+      "band": "A1",
+      "title": "Emir cümleleri (Open…, Don't…)",
+      "summary": "Talimat, uyarı ve öneri: Sit down, Don't worry, Let's go.",
+      "badge": "Don't",
+      "sections": [
+        {
+          "heading": "Emir ve talimat",
+          "body": "Yalın fiille başlar, özne yoktur: **Open the window. Sit down. Come here.** Türkçedeki \"aç / açın\" farkı İngilizcede yok; ikisi de **open**. Kibarlık için **please** başa ya da sona: **Please sit down.**",
+          "examples": [
+            { "target": "Close the door, please.", "native": "Kapıyı kapatın lütfen." },
+            { "target": "Turn left at the bank.", "native": "Bankadan sola dönün." },
+            { "target": "Wash your hands before dinner.", "native": "Yemekten önce ellerini yıka." }
+          ]
+        },
+        {
+          "heading": "Olumsuz: Don't",
+          "body": "Olumsuz emir **Don't + yalın fiil**: **Don't touch! Don't worry.** Sıfatlarla be gerekir: **Don't be late. Don't be sad.** \"Not be late\" ya da \"Don't late\" yanlış.",
+          "examples": [
+            { "target": "Don't worry, it's OK.", "native": "Endişelenme, sorun yok." },
+            { "target": "Don't be late!", "native": "Geç kalma!" },
+            { "target": "Please be careful.", "native": "Lütfen dikkatli ol." }
+          ]
+        },
+        {
+          "heading": "Let's: hadi …-elim",
+          "body": "Öneri için **Let's + yalın fiil**: **Let's go! Let's have a coffee.** Arkasından to gelmez: \"Let's to go\" değil.",
+          "examples": [
+            { "target": "Let's go to the park!", "native": "Hadi parka gidelim!" },
+            { "target": "Let's take a taxi.", "native": "Taksiye binelim." }
+          ]
+        }
+      ],
+      "levels": [
+        [
+          {
+            "kind": "gap",
+            "prompt": "___ the window, please. It's hot.",
+            "options": ["Open", "Opens", "Opening"],
+            "answer": 0,
+            "why": "Emir yalın fiille başlar."
+          },
+          {
+            "kind": "gap",
+            "prompt": "___ down, please.",
+            "options": ["Sitting", "Sit", "Sits"],
+            "answer": 1,
+            "why": "Emir yalın fiille başlar."
+          },
+          {
+            "kind": "gap",
+            "prompt": "___ touch that! It's hot.",
+            "options": ["Not", "No", "Don't"],
+            "answer": 2,
+            "why": "Olumsuz emir → Don't."
+          },
+          {
+            "kind": "gap",
+            "prompt": "Please ___ quiet in the library.",
+            "options": ["be", "are", "is"],
+            "answer": 0,
+            "why": "Sıfatla emir → be quiet."
+          },
+          {
+            "kind": "gap",
+            "prompt": "___ go to the park! It's a lovely day.",
+            "options": ["Lets", "Let's", "Let"],
+            "answer": 1,
+            "why": "Öneri → Let's."
+          },
+          {
+            "kind": "gap",
+            "prompt": "___ your hands before dinner.",
+            "options": ["Washes", "To wash", "Wash"],
+            "answer": 2,
+            "why": "Emir yalın fiille başlar."
+          }
+        ],
+        [
+          {
+            "kind": "gap",
+            "prompt": "___ late tomorrow!",
+            "options": ["Don't be", "Don't", "Not be"],
+            "answer": 0,
+            "why": "Sıfatla olumsuz emir → Don't be."
+          },
+          {
+            "kind": "gap",
+            "prompt": "___ worry, everything is OK.",
+            "options": ["No", "Don't", "Not"],
+            "answer": 1,
+            "why": "Olumsuz emir → Don't."
+          },
+          {
+            "kind": "gap",
+            "prompt": "Turn left and ___ straight on.",
+            "options": ["goes", "going", "go"],
+            "answer": 2,
+            "why": "İkinci emir de yalın fiil."
+          },
+          {
+            "kind": "gap",
+            "prompt": "Please ___ your phone in the cinema.",
+            "options": ["don't use", "not use", "no use"],
+            "answer": 0,
+            "why": "Olumsuz emir → don't + fiil."
+          },
+          {
+            "kind": "gap",
+            "prompt": "Let's ___ a taxi.",
+            "options": ["taking", "take", "to take"],
+            "answer": 1,
+            "why": "Let's + yalın fiil."
+          },
+          {
+            "kind": "gap",
+            "prompt": "___ afraid, the dog is friendly.",
+            "options": ["Don't", "Not", "Don't be"],
+            "answer": 2,
+            "why": "Afraid bir sıfat → Don't be."
+          }
+        ],
+        [
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["Don't be sad.", "Not be sad.", "Don't sad."],
+            "answer": 0,
+            "why": "Sıfatla: Don't be."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "Closing the door, please.",
+              "Close the door, please.",
+              "Closes the door, please."
+            ],
+            "answer": 1,
+            "why": "Emir yalın fiille."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "Let's to eat out tonight.",
+              "Lets eating out tonight.",
+              "Let's eat out tonight."
+            ],
+            "answer": 2,
+            "why": "Let's + yalın fiil."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["Don't touch it!", "Not touch it!", "No touch it!"],
+            "answer": 0,
+            "why": "Olumsuz emir → Don't."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["Please are careful.", "Please be careful.", "Please careful."],
+            "answer": 1,
+            "why": "Sıfatla emir → be careful."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "Don't forgets your keys.",
+              "Not forget your keys.",
+              "Don't forget your keys."
+            ],
+            "answer": 2,
+            "why": "Don't + yalın fiil."
+          }
+        ],
+        [
+          {
+            "kind": "translate",
+            "prompt": "Buraya gel!",
+            "options": ["Come here!", "Comes here!", "You come to here!"],
+            "answer": 0,
+            "why": "Emir yalın fiil; here önünde to yok."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Geç kalma!",
+            "options": ["Not be late!", "Don't be late!", "Don't late!"],
+            "answer": 1,
+            "why": "Late sıfat → Don't be late."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Lütfen kapıyı kapatın.",
+            "options": [
+              "Please closing the door.",
+              "Please you closes the door.",
+              "Please close the door."
+            ],
+            "answer": 2,
+            "why": "Please + yalın fiil."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Hadi kahve içelim.",
+            "options": ["Let's have a coffee.", "Let's to have a coffee.", "Let we have a coffee."],
+            "answer": 0,
+            "why": "Let's + yalın fiil."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Endişelenme, sorun yok.",
+            "options": ["Not worry, it's OK.", "Don't worry, it's OK.", "No worry, it's OK."],
+            "answer": 1,
+            "why": "Olumsuz emir → Don't."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Sağa dönün, sonra düz gidin.",
+            "options": [
+              "Turn right, then going straight on.",
+              "Turns right, then goes straight on.",
+              "Turn right, then go straight on."
+            ],
+            "answer": 2,
+            "why": "İki emir de yalın fiil."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "adult.prepositions_time",
+      "profileType": "adult",
+      "band": "A1",
+      "title": "Zaman edatları: in / on / at",
+      "summary": "Saatte, günde, ayda: at 7, on Monday, in May.",
+      "badge": "at",
+      "sections": [
+        {
+          "heading": "at: saatler ve belirli anlar",
+          "body": "Saat ve belirli anlar için **at**: **at 7 o'clock, at noon, at night, at the weekend**.",
+          "examples": [
+            { "target": "The meeting is at ten.", "native": "Toplantı saat onda." },
+            { "target": "I can't sleep at night.", "native": "Geceleri uyuyamıyorum." }
+          ]
+        },
+        {
+          "heading": "on: günler ve tarihler",
+          "body": "Günler, tarihler ve özel günler için **on**: **on Monday, on 15 May, on my birthday, on Friday evening**.",
+          "examples": [
+            { "target": "We don't work on Sundays.", "native": "Pazarları çalışmayız." },
+            { "target": "My birthday is on 3 March.", "native": "Doğum günüm 3 Mart'ta." }
+          ]
+        },
+        {
+          "heading": "in: ay, yıl, mevsim, gün bölümü",
+          "body": "Daha uzun dönemler için **in**: **in June, in 2025, in summer**; gün bölümleri: **in the morning, in the afternoon, in the evening** — ama **at night**!",
+          "examples": [
+            { "target": "I drink coffee in the morning.", "native": "Sabahları kahve içerim." },
+            { "target": "We go on holiday in August.", "native": "Ağustosta tatile gideriz." }
+          ]
+        },
+        {
+          "heading": "Edat yok: next, last, every, this",
+          "body": "**next, last, this, every, tomorrow, yesterday** önüne edat gelmez: **next week, every day, tomorrow morning**. \"On next Monday\", \"in every day\" yanlış.",
+          "examples": [
+            { "target": "See you next week!", "native": "Haftaya görüşürüz!" },
+            { "target": "I go to the gym every day.", "native": "Her gün spora giderim." }
+          ]
+        }
+      ],
+      "levels": [
+        [
+          {
+            "kind": "gap",
+            "prompt": "The meeting is ___ 10 o'clock.",
+            "options": ["at", "on", "in"],
+            "answer": 0,
+            "why": "Saat → at."
+          },
+          {
+            "kind": "gap",
+            "prompt": "My birthday is ___ June.",
+            "options": ["at", "in", "on"],
+            "answer": 1,
+            "why": "Ay → in."
+          },
+          {
+            "kind": "gap",
+            "prompt": "We don't work ___ Sundays.",
+            "options": ["in", "at", "on"],
+            "answer": 2,
+            "why": "Gün → on."
+          },
+          {
+            "kind": "gap",
+            "prompt": "I was born ___ 1990.",
+            "options": ["in", "on", "at"],
+            "answer": 0,
+            "why": "Yıl → in."
+          },
+          {
+            "kind": "gap",
+            "prompt": "I drink coffee ___ the morning.",
+            "options": ["at", "in", "on"],
+            "answer": 1,
+            "why": "Gün bölümü → in the morning."
+          },
+          {
+            "kind": "gap",
+            "prompt": "It's very cold here ___ winter.",
+            "options": ["on", "at", "in"],
+            "answer": 2,
+            "why": "Mevsim → in."
+          }
+        ],
+        [
+          {
+            "kind": "gap",
+            "prompt": "I can't sleep ___ night.",
+            "options": ["at", "in", "on"],
+            "answer": 0,
+            "why": "İstisna: at night."
+          },
+          {
+            "kind": "gap",
+            "prompt": "The shop is closed ___ Monday morning.",
+            "options": ["at", "on", "in"],
+            "answer": 1,
+            "why": "Belli bir günün sabahı → on."
+          },
+          {
+            "kind": "gap",
+            "prompt": "My exam is ___ 15 May.",
+            "options": ["in", "at", "on"],
+            "answer": 2,
+            "why": "Tarih → on."
+          },
+          {
+            "kind": "gap",
+            "prompt": "See you ___!",
+            "options": ["next week", "on next week", "in next week"],
+            "answer": 0,
+            "why": "Next önüne edat gelmez."
+          },
+          {
+            "kind": "gap",
+            "prompt": "We have a party ___ New Year's Eve.",
+            "options": ["at", "on", "in"],
+            "answer": 1,
+            "why": "Özel gün → on."
+          },
+          {
+            "kind": "gap",
+            "prompt": "I go to the gym ___.",
+            "options": ["on every day", "in every day", "every day"],
+            "answer": 2,
+            "why": "Every önüne edat gelmez."
+          }
+        ],
+        [
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "The film starts at eight.",
+              "The film starts in eight.",
+              "The film starts on eight."
+            ],
+            "answer": 0,
+            "why": "Saat → at."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["I'm busy at Friday.", "I'm busy on Friday.", "I'm busy in Friday."],
+            "answer": 1,
+            "why": "Gün → on."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "We go on holiday on August.",
+              "We go on holiday at August.",
+              "We go on holiday in August."
+            ],
+            "answer": 2,
+            "why": "Ay → in."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "Call me tomorrow morning.",
+              "Call me in tomorrow morning.",
+              "Call me on tomorrow morning."
+            ],
+            "answer": 0,
+            "why": "Tomorrow önüne edat gelmez."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["She works on night.", "She works at night.", "She works in night."],
+            "answer": 1,
+            "why": "At night."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "I visit my parents on every weekend.",
+              "I visit my parents in every weekend.",
+              "I visit my parents every weekend."
+            ],
+            "answer": 2,
+            "why": "Every önüne edat gelmez."
+          }
+        ],
+        [
+          {
+            "kind": "translate",
+            "prompt": "Ders saat dokuzda başlar.",
+            "options": [
+              "The lesson starts at nine.",
+              "The lesson starts on nine.",
+              "The lesson starts in nine."
+            ],
+            "answer": 0,
+            "why": "Saat → at."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Pazartesi görüşürüz.",
+            "options": ["See you at Monday.", "See you on Monday.", "See you in Monday."],
+            "answer": 1,
+            "why": "Gün → on."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Yazın denize gideriz.",
+            "options": [
+              "We go to the seaside on summer.",
+              "We go to the seaside at summer.",
+              "We go to the seaside in summer."
+            ],
+            "answer": 2,
+            "why": "Mevsim → in."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Gelecek ay taşınıyoruz.",
+            "options": [
+              "We're moving next month.",
+              "We're moving in next month.",
+              "We're moving on next month."
+            ],
+            "answer": 0,
+            "why": "Next önüne edat gelmez."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Akşamları televizyon izlerim.",
+            "options": [
+              "I watch TV at the evening.",
+              "I watch TV in the evening.",
+              "I watch TV on the evening."
+            ],
+            "answer": 1,
+            "why": "In the evening."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Doğum günüm 3 Mart'ta.",
+            "options": [
+              "My birthday is in 3 March.",
+              "My birthday is at 3 March.",
+              "My birthday is on 3 March."
+            ],
+            "answer": 2,
+            "why": "Tarih → on."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "adult.prepositions_place",
+      "profileType": "adult",
+      "band": "A1",
+      "title": "Yer edatları: in, on, under, next to…",
+      "summary": "Bir şeyin nerede olduğunu söylemek.",
+      "badge": "under",
+      "sections": [
+        {
+          "heading": "in / on / under",
+          "body": "**in** = içinde (in the box, in the kitchen, in Turkey). **on** = üstünde, yüzeye değerek (on the table, on the wall). **under** = altında. Türkçede bu sözcükler ismin arkasına gelir (\"masanın altında\"), İngilizcede önüne: **under the table**.",
+          "examples": [
+            { "target": "The milk is in the fridge.", "native": "Süt buzdolabında." },
+            { "target": "The picture is on the wall.", "native": "Resim duvarda." },
+            { "target": "The cat is under the bed.", "native": "Kedi yatağın altında." }
+          ]
+        },
+        {
+          "heading": "next to, between, in front of, behind, opposite",
+          "body": "**next to** (yanında), **between … and …** (arasında), **in front of** (önünde), **behind** (arkasında), **opposite** (karşısında). \"Next the bank\", \"in front the school\" gibi parçaları eksik bırakma.",
+          "examples": [
+            { "target": "The pharmacy is next to the bank.", "native": "Eczane bankanın yanında." },
+            {
+              "target": "The park is between the school and the hospital.",
+              "native": "Park okulla hastanenin arasında."
+            },
+            {
+              "target": "The hotel is opposite the station.",
+              "native": "Otel istasyonun karşısında."
+            }
+          ]
+        },
+        {
+          "heading": "at: bir noktada",
+          "body": "Bir yerde bulunmayı nokta gibi düşündüğümüzde **at**: **at home, at work, at school, at the bus stop**. \"In home\" değil **at home**. Şehir ve ülke için **in**: **in Antalya, in Germany**.",
+          "examples": [
+            { "target": "I'm at home tonight.", "native": "Bu akşam evdeyim." },
+            { "target": "Let's meet at the bus stop.", "native": "Otobüs durağında buluşalım." },
+            { "target": "My parents live in Antalya.", "native": "Annemler Antalya'da yaşıyor." }
+          ]
+        }
+      ],
+      "levels": [
+        [
+          {
+            "kind": "gap",
+            "prompt": "The milk is ___ the fridge.",
+            "options": ["in", "on", "under"],
+            "answer": 0,
+            "why": "Buzdolabının içinde → in."
+          },
+          {
+            "kind": "gap",
+            "prompt": "The picture is ___ the wall.",
+            "options": ["under", "on", "in"],
+            "answer": 1,
+            "why": "Duvarın yüzeyinde → on."
+          },
+          {
+            "kind": "gap",
+            "prompt": "It's raining. Stand ___ my umbrella!",
+            "options": ["on", "in", "under"],
+            "answer": 2,
+            "why": "Şemsiyenin altında → under."
+          },
+          {
+            "kind": "gap",
+            "prompt": "My parents live ___ Antalya.",
+            "options": ["in", "on", "at"],
+            "answer": 0,
+            "why": "Şehir → in."
+          },
+          {
+            "kind": "gap",
+            "prompt": "I'm ___ home tonight.",
+            "options": ["on", "at", "in"],
+            "answer": 1,
+            "why": "At home."
+          },
+          {
+            "kind": "gap",
+            "prompt": "The bank is ___ the post office and the café.",
+            "options": ["next", "under", "between"],
+            "answer": 2,
+            "why": "İki şeyin arasında → between … and."
+          }
+        ],
+        [
+          {
+            "kind": "gap",
+            "prompt": "The pharmacy is next ___ the supermarket.",
+            "options": ["to", "of", "at"],
+            "answer": 0,
+            "why": "Next to."
+          },
+          {
+            "kind": "gap",
+            "prompt": "There's a big tree in front ___ our house.",
+            "options": ["at", "of", "to"],
+            "answer": 1,
+            "why": "In front of."
+          },
+          {
+            "kind": "gap",
+            "prompt": "Your phone is ___ your pocket.",
+            "options": ["on", "at", "in"],
+            "answer": 2,
+            "why": "Cebin içinde → in."
+          },
+          {
+            "kind": "gap",
+            "prompt": "I'm ___ work until six.",
+            "options": ["at", "in", "on"],
+            "answer": 0,
+            "why": "At work."
+          },
+          {
+            "kind": "gap",
+            "prompt": "The hotel is ___ the station, just across the road.",
+            "options": ["under", "opposite", "between"],
+            "answer": 1,
+            "why": "Yolun karşısında → opposite."
+          },
+          {
+            "kind": "gap",
+            "prompt": "Let's meet ___ the bus stop.",
+            "options": ["in", "on", "at"],
+            "answer": 2,
+            "why": "Bir nokta → at the bus stop."
+          }
+        ],
+        [
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "The book is on the table.",
+              "The book is on table.",
+              "The book is the table on."
+            ],
+            "answer": 0,
+            "why": "Edat isimden önce; the gerekir."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "The cat is in under bed.",
+              "The cat is under the bed.",
+              "The cat is the bed under."
+            ],
+            "answer": 1,
+            "why": "Under + the bed."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "The bank is next the hotel.",
+              "The bank is next of the hotel.",
+              "The bank is next to the hotel."
+            ],
+            "answer": 2,
+            "why": "Next to."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["I'm at home.", "I'm in home.", "I'm on home."],
+            "answer": 0,
+            "why": "At home."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["She lives on London.", "She lives in London.", "She lives at London."],
+            "answer": 1,
+            "why": "Şehir → in."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "The park is between the school with the hospital.",
+              "The park is among the school and the hospital.",
+              "The park is between the school and the hospital."
+            ],
+            "answer": 2,
+            "why": "Between … and …"
+          }
+        ],
+        [
+          {
+            "kind": "translate",
+            "prompt": "Anahtarlar çantamda.",
+            "options": [
+              "The keys are in my bag.",
+              "The keys are on my bag.",
+              "The keys are my bag in."
+            ],
+            "answer": 0,
+            "why": "Çantanın içinde → in."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Eczane bankanın yanında.",
+            "options": [
+              "The pharmacy is next the bank.",
+              "The pharmacy is next to the bank.",
+              "The pharmacy is the bank's next."
+            ],
+            "answer": 1,
+            "why": "Yanında → next to."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Kedi masanın altında.",
+            "options": [
+              "The cat is the table's under.",
+              "The cat is under of the table.",
+              "The cat is under the table."
+            ],
+            "answer": 2,
+            "why": "Altında → under."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Okulun önünde bekliyorum.",
+            "options": [
+              "I'm waiting in front of the school.",
+              "I'm waiting front of the school.",
+              "I'm waiting in front the school."
+            ],
+            "answer": 0,
+            "why": "Önünde → in front of."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Babam işte.",
+            "options": [
+              "My father is on work.",
+              "My father is at work.",
+              "My father is in the work."
+            ],
+            "answer": 1,
+            "why": "İşte → at work."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Otel istasyonun karşısında.",
+            "options": [
+              "The hotel is the station's opposite.",
+              "The hotel is in opposite the station.",
+              "The hotel is opposite the station."
+            ],
+            "answer": 2,
+            "why": "Karşısında → opposite."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "adult.question_words",
+      "profileType": "adult",
+      "band": "A1",
+      "title": "Soru kelimeleri (what, where, how…)",
+      "summary": "Ne, nerede, ne zaman, kim, neden, nasıl, kaç tane, ne kadar.",
+      "badge": "wh-",
+      "sections": [
+        {
+          "heading": "Soru kelimeleri",
+          "body": "**what** (ne), **where** (nerede, nereye), **when** (ne zaman), **who** (kim), **why** (neden), **how** (nasıl), **which** (hangi), **whose** (kimin). Cevap \"Because…\" ile verilir.",
+          "examples": [
+            { "target": "What is your name?", "native": "Adın ne?" },
+            { "target": "Where do you live?", "native": "Nerede yaşıyorsun?" },
+            {
+              "target": "Why are you late? — Because my car is broken.",
+              "native": "Neden geç kaldın? — Çünkü arabam bozuk."
+            }
+          ]
+        },
+        {
+          "heading": "Kelime sırası",
+          "body": "Türkçede soru kelimesi cümlenin ortasında durabilir (\"Sen nerede yaşıyorsun?\"), İngilizcede **en başa** gelir, sonra **be / do / can**, sonra özne: **Where do you live? When can you come? What is this?** Özneyi soruyorsan do gelmez: **Who lives here?**",
+          "examples": [
+            { "target": "When does the shop open?", "native": "Dükkan ne zaman açılıyor?" },
+            { "target": "Who wants coffee?", "native": "Kim kahve ister?" },
+            { "target": "What does this word mean?", "native": "Bu kelime ne demek?" }
+          ]
+        },
+        {
+          "heading": "how ile kalıplar",
+          "body": "**How old** (kaç yaşında), **How much** (ne kadar — fiyat ve sayılamayanlar), **How many** (kaç tane — sayılabilir çoğul), **How often** (ne sıklıkla), **How long** (ne kadar süre).",
+          "examples": [
+            { "target": "How much is this?", "native": "Bu ne kadar?" },
+            { "target": "How many children do you have?", "native": "Kaç çocuğun var?" },
+            { "target": "How old are you?", "native": "Kaç yaşındasın?" }
+          ]
+        }
+      ],
+      "levels": [
+        [
+          {
+            "kind": "gap",
+            "prompt": "___ is your name?",
+            "options": ["What", "Where", "Who"],
+            "answer": 0,
+            "why": "Ad sorusu → What."
+          },
+          {
+            "kind": "gap",
+            "prompt": "___ do you live? — In Izmir.",
+            "options": ["What", "Where", "When"],
+            "answer": 1,
+            "why": "Yer → Where."
+          },
+          {
+            "kind": "gap",
+            "prompt": "___ is your birthday? — In May.",
+            "options": ["Where", "Who", "When"],
+            "answer": 2,
+            "why": "Zaman → When."
+          },
+          {
+            "kind": "gap",
+            "prompt": "___ is that woman? — She's my boss.",
+            "options": ["Who", "What", "Where"],
+            "answer": 0,
+            "why": "Kişi → Who."
+          },
+          {
+            "kind": "gap",
+            "prompt": "___ are you late? — Because my car is broken.",
+            "options": ["When", "Why", "How"],
+            "answer": 1,
+            "why": "Sebep → Why."
+          },
+          {
+            "kind": "gap",
+            "prompt": "___ are you? — I'm fine, thanks.",
+            "options": ["What", "Who", "How"],
+            "answer": 2,
+            "why": "Hal hatır → How."
+          }
+        ],
+        [
+          {
+            "kind": "gap",
+            "prompt": "How ___ is this jacket?",
+            "options": ["much", "many", "often"],
+            "answer": 0,
+            "why": "Fiyat → How much."
+          },
+          {
+            "kind": "gap",
+            "prompt": "How ___ brothers do you have?",
+            "options": ["old", "many", "much"],
+            "answer": 1,
+            "why": "Sayılabilir çoğul → How many."
+          },
+          {
+            "kind": "gap",
+            "prompt": "How ___ are you? — I'm 32.",
+            "options": ["many", "much", "old"],
+            "answer": 2,
+            "why": "Yaş → How old."
+          },
+          {
+            "kind": "gap",
+            "prompt": "___ do you go to the gym? — Three times a week.",
+            "options": ["How often", "How many", "How much"],
+            "answer": 0,
+            "why": "Sıklık → How often."
+          },
+          {
+            "kind": "gap",
+            "prompt": "How much ___ do you need?",
+            "options": ["friends", "money", "coins"],
+            "answer": 1,
+            "why": "How much sayılamayanla: money."
+          },
+          {
+            "kind": "gap",
+            "prompt": "___ lives in this house?",
+            "options": ["Who does", "Whose", "Who"],
+            "answer": 2,
+            "why": "Özne soruluyor → do yok: Who lives…?"
+          }
+        ],
+        [
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["Where are you from?", "Where you are from?", "From where you are?"],
+            "answer": 0,
+            "why": "Soru kelimesi + be + özne."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["How much this is?", "How much is this?", "How many is this?"],
+            "answer": 1,
+            "why": "Fiyat → How much is…?"
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "What means this word?",
+              "What does this word means?",
+              "What does this word mean?"
+            ],
+            "answer": 2,
+            "why": "What + does + özne + yalın fiil."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "How many children do you have?",
+              "How much children do you have?",
+              "How many children you have?"
+            ],
+            "answer": 0,
+            "why": "Sayılabilir → many; do unutulmaz."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["Who is want coffee?", "Who wants coffee?", "Who want coffee?"],
+            "answer": 1,
+            "why": "Özne sorusu: Who + fiil-s."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["When opens the shop?", "When the shop opens?", "When does the shop open?"],
+            "answer": 2,
+            "why": "When + does + özne + yalın fiil."
+          }
+        ],
+        [
+          {
+            "kind": "translate",
+            "prompt": "Nerelisin?",
+            "options": ["Where are you from?", "Where from are you?", "Where you are from?"],
+            "answer": 0,
+            "why": "Where are you from?"
+          },
+          {
+            "kind": "translate",
+            "prompt": "Bu ne kadar?",
+            "options": ["What much is this?", "How much is this?", "How many is this?"],
+            "answer": 1,
+            "why": "Fiyat → How much."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Neden İngilizce öğreniyorsun?",
+            "options": [
+              "Why you are learning English?",
+              "Why do you learning English?",
+              "Why are you learning English?"
+            ],
+            "answer": 2,
+            "why": "Why + are + özne + -ing."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Kaç kardeşin var?",
+            "options": [
+              "How many brothers and sisters do you have?",
+              "How much brothers and sisters do you have?",
+              "How many brothers and sisters you have?"
+            ],
+            "answer": 0,
+            "why": "How many + do + özne + have."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Toplantı ne zaman?",
+            "options": ["When is meeting?", "When is the meeting?", "When the meeting is?"],
+            "answer": 1,
+            "why": "When + is + the meeting."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Bu çanta kimin?",
+            "options": ["Who bag is this?", "Whose is bag this?", "Whose bag is this?"],
+            "answer": 2,
+            "why": "Kimin → whose."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "adult.some_any",
+      "profileType": "adult",
+      "band": "A1",
+      "title": "Sayılabilen, sayılamayan; some / any",
+      "summary": "Apples ama water; biraz, hiç: some milk, any eggs.",
+      "badge": "some",
+      "sections": [
+        {
+          "heading": "Sayılabilir mi?",
+          "body": "Sayılabilen isimler tekil ve çoğul olur: **an apple, two apples**. Sayılamayanlar a/an ve çoğul almaz: **water, milk, bread, money, rice, information, advice, furniture**. Türkçede \"bilgiler\", \"tavsiyeler\", \"mobilyalar\" deriz ama İngilizcede **information, advice, furniture** tekil kalır. Tek bir parça için: **a glass of water, a piece of advice**. Kaç tane? **How many apples?** Ne kadar? **How much money?**",
+          "examples": [
+            { "target": "Can I have a glass of water?", "native": "Bir bardak su alabilir miyim?" },
+            { "target": "I need some information.", "native": "Biraz bilgiye ihtiyacım var." },
+            { "target": "How much money do you need?", "native": "Ne kadar paraya ihtiyacın var?" }
+          ]
+        },
+        {
+          "heading": "some / any",
+          "body": "**some** olumlu cümlede: biraz, birkaç — **some milk, some eggs**. **any** olumsuz ve soru cümlesinde: **I don't have any money. Are there any eggs?** Rica ve teklifte some kalır: **Can I have some water?**",
+          "examples": [
+            {
+              "target": "There's some milk in the fridge.",
+              "native": "Buzdolabında biraz süt var."
+            },
+            { "target": "We don't have any bread.", "native": "Hiç ekmeğimiz yok." },
+            { "target": "Are there any eggs?", "native": "Hiç yumurta var mı?" }
+          ]
+        },
+        {
+          "heading": "Sık hatalar",
+          "body": "\"An information\", \"advices\", \"furnitures\" yanlış. Sayılamayan isimle fiil tekildir: **The furniture is new.** Olumsuzda some değil any: \"I don't have some money\" değil **I don't have any money**.",
+          "examples": [
+            { "target": "This information is very useful.", "native": "Bu bilgiler çok faydalı." },
+            {
+              "target": "Can you give me some advice?",
+              "native": "Bana biraz tavsiye verebilir misin?"
+            }
+          ]
+        }
+      ],
+      "levels": [
+        [
+          {
+            "kind": "gap",
+            "prompt": "Can I have a glass of ___?",
+            "options": ["water", "waters", "a water"],
+            "answer": 0,
+            "why": "Water sayılamaz: a glass of water."
+          },
+          {
+            "kind": "gap",
+            "prompt": "I need some ___.",
+            "options": ["an eggs", "eggs", "egg"],
+            "answer": 1,
+            "why": "Some + sayılabilir çoğul."
+          },
+          {
+            "kind": "gap",
+            "prompt": "There's ___ milk in the fridge.",
+            "options": ["a", "many", "some"],
+            "answer": 2,
+            "why": "Sayılamayanla olumlu cümlede some."
+          },
+          {
+            "kind": "gap",
+            "prompt": "I eat ___ apple every day.",
+            "options": ["an", "some", "any"],
+            "answer": 0,
+            "why": "Tekil sayılabilir → an apple."
+          },
+          {
+            "kind": "gap",
+            "prompt": "We need ___ bread.",
+            "options": ["an", "some", "a"],
+            "answer": 1,
+            "why": "Bread sayılamaz → some bread."
+          },
+          {
+            "kind": "gap",
+            "prompt": "There are ___ chairs in the garden.",
+            "options": ["a", "much", "some"],
+            "answer": 2,
+            "why": "Olumlu, çoğul → some."
+          }
+        ],
+        [
+          {
+            "kind": "gap",
+            "prompt": "I don't have ___ money.",
+            "options": ["any", "some", "a"],
+            "answer": 0,
+            "why": "Olumsuzda any."
+          },
+          {
+            "kind": "gap",
+            "prompt": "Are there ___ eggs in the fridge?",
+            "options": ["much", "any", "a"],
+            "answer": 1,
+            "why": "Soruda any."
+          },
+          {
+            "kind": "gap",
+            "prompt": "Can I have ___ water, please?",
+            "options": ["a", "many", "some"],
+            "answer": 2,
+            "why": "Ricada some."
+          },
+          {
+            "kind": "gap",
+            "prompt": "Can you give me some ___?",
+            "options": ["advice", "advices", "an advice"],
+            "answer": 0,
+            "why": "Advice sayılamaz, çoğul olmaz."
+          },
+          {
+            "kind": "gap",
+            "prompt": "How ___ sugar do you want?",
+            "options": ["any", "much", "many"],
+            "answer": 1,
+            "why": "Sayılamayan → How much."
+          },
+          {
+            "kind": "gap",
+            "prompt": "There isn't ___ coffee left.",
+            "options": ["some", "a", "any"],
+            "answer": 2,
+            "why": "Olumsuzda any."
+          }
+        ],
+        [
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "I need some information.",
+              "I need some informations.",
+              "I need an information."
+            ],
+            "answer": 0,
+            "why": "Information sayılamaz."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "We don't have a bread.",
+              "We don't have any bread.",
+              "We don't have any breads."
+            ],
+            "answer": 1,
+            "why": "Bread sayılamaz; olumsuzda any."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "The furnitures are new.",
+              "The furniture are new.",
+              "The furniture is new."
+            ],
+            "answer": 2,
+            "why": "Furniture sayılamaz, fiil tekil."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": ["Is there any milk?", "Are there any milk?", "Is there a milk?"],
+            "answer": 0,
+            "why": "Milk sayılamaz → Is there any…?"
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "How much moneys do you need?",
+              "How much money do you need?",
+              "How many money do you need?"
+            ],
+            "answer": 1,
+            "why": "Money sayılamaz → How much."
+          },
+          {
+            "kind": "correct",
+            "prompt": "",
+            "options": [
+              "There is some apples on the table.",
+              "There are any apples on the table.",
+              "There are some apples on the table."
+            ],
+            "answer": 2,
+            "why": "Olumlu çoğul → there are some."
+          }
+        ],
+        [
+          {
+            "kind": "translate",
+            "prompt": "Biraz su alabilir miyim?",
+            "options": [
+              "Can I have some water?",
+              "Can I have some waters?",
+              "Can I have any waters?"
+            ],
+            "answer": 0,
+            "why": "Water sayılamaz; ricada some."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Hiç paramız yok.",
+            "options": [
+              "We don't have any moneys.",
+              "We don't have any money.",
+              "We don't have some money."
+            ],
+            "answer": 1,
+            "why": "Olumsuzda any; money çoğul olmaz."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Bir tavsiyem var.",
+            "options": ["I have an advice.", "I have a advices.", "I have a piece of advice."],
+            "answer": 2,
+            "why": "Tek tavsiye → a piece of advice."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Buzdolabında hiç yumurta var mı?",
+            "options": [
+              "Are there any eggs in the fridge?",
+              "Is there any eggs in the fridge?",
+              "Are there some egg in the fridge?"
+            ],
+            "answer": 0,
+            "why": "Çoğul soru → Are there any…?"
+          },
+          {
+            "kind": "translate",
+            "prompt": "Bu bilgiler çok faydalı.",
+            "options": [
+              "This informations is very useful.",
+              "This information is very useful.",
+              "These informations are very useful."
+            ],
+            "answer": 1,
+            "why": "Bilgiler → information (tekil)."
+          },
+          {
+            "kind": "translate",
+            "prompt": "Kaç tane elma istiyorsun?",
+            "options": [
+              "How much apples do you want?",
+              "How many apple do you want?",
+              "How many apples do you want?"
+            ],
+            "answer": 2,
+            "why": "Sayılabilir → How many + çoğul."
+          }
+        ]
+      ]
+    }
+  ]
+}

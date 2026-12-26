@@ -22,6 +22,10 @@ export type LevelNode = {
   state: LevelState;
   /** Spoken and shown name, e.g. "3. Numbers"; the level id when unset. */
   name?: string;
+  /** Short name drawn under the stone, e.g. "Numbers" (LNG-48). */
+  caption?: string;
+  /** Hidden level of a theme (A1, L2…), set on the first theme of each band. */
+  bandStart?: string;
 };
 
 type Leveled = 'kid' | 'adult';
@@ -93,10 +97,13 @@ export function themeNodes(
   currentIndex: number,
   deck: Deck,
   name: (theme: Theme, number: number) => string,
+  caption?: (theme: Theme) => string,
 ): LevelNode[] {
   return themes.map((theme, i) => ({
     level: String(i + 1),
     name: name(theme, i + 1),
+    ...(caption ? { caption: caption(theme) } : {}),
+    ...(i === 0 || themes[i - 1].band !== theme.band ? { bandStart: theme.band } : {}),
     conceptCount: theme.words.length,
     playable: theme.words.length > 0,
     mastery: masteryOf(deck, theme.words),

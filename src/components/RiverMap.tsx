@@ -4,12 +4,16 @@ import { Pressable, StyleSheet, View } from 'react-native';
 import Svg, { Circle, G, Path, Text as SvgText } from 'react-native-svg';
 
 import { riverLayout, type LevelNode } from '@/features/map';
-import { touchTarget, useTheme } from '@/theme';
+import { space, stroke, touchTarget, useTheme } from '@/theme';
+
+import { ThemedText } from './ThemedText';
 
 const STEP = touchTarget.mini * 2;
 const PADDING = touchTarget.mini;
 const STOP = touchTarget.mini / 2; // radius of a level stone
 const RING = STOP + 8;
+/** Width of the name under a stone; two lines at most. */
+const CAPTION = touchTarget.mini * 2.6;
 /** Width used until the first layout pass reports the real one. */
 const DEFAULT_WIDTH = 342;
 
@@ -19,6 +23,8 @@ type Props = {
   shortLabel: (level: string) => string;
   /** Called with the stop's index when a stone is tapped. */
   onSelect?: (index: number) => void;
+  /** Name of a band, shown beside the first stone of each band (e.g. "A2 · Temel"). */
+  bandLabel?: (band: string) => string;
 };
 
 /**
@@ -26,9 +32,9 @@ type Props = {
  * the current one large with a ring showing how much of it is learned, locked
  * ones faded. Drawn with react-native-svg (no extra native module).
  */
-export function RiverMap({ nodes, shortLabel, onSelect }: Props) {
+export function RiverMap({ nodes, shortLabel, onSelect, bandLabel }: Props) {
   const { t } = useTranslation();
-  const { colors, text } = useTheme();
+  const { colors, text, radii } = useTheme();
   const [width, setWidth] = useState(DEFAULT_WIDTH);
   const { points, path, height } = riverLayout(nodes.length, {
     width,
@@ -114,6 +120,52 @@ export function RiverMap({ nodes, shortLabel, onSelect }: Props) {
           );
         })}
       </Svg>
+      {/* Names under the stones and band names beside the first stone of each band.
+          Decorative: the buttons below read the full name. */}
+      {nodes.map((node, i) => {
+        const { x, y } = points[i];
+        const left = x < width / 2;
+        return (
+          <View
+            key={`label:${node.level}`}
+            pointerEvents="none"
+            accessible={false}
+            importantForAccessibility="no-hide-descendants"
+          >
+            {node.caption ? (
+              <ThemedText
+                variant="label"
+                color={node.state === 'locked' ? 'textMuted' : 'text'}
+                numberOfLines={2}
+                style={[
+                  styles.caption,
+                  { left: x - CAPTION / 2, top: y + RING * 1.2, width: CAPTION },
+                ]}
+              >
+                {node.caption}
+              </ThemedText>
+            ) : null}
+            {node.bandStart && bandLabel ? (
+              <View
+                style={[
+                  styles.band,
+                  {
+                    top: y - RING * 0.5,
+                    backgroundColor: colors.surface,
+                    borderColor: colors.accentText,
+                    borderRadius: radii.pill,
+                  },
+                  left ? { left: x + RING * 1.4 } : { right: width - x + RING * 1.4 },
+                ]}
+              >
+                <ThemedText variant="label" color="accentText">
+                  {bandLabel(node.bandStart)}
+                </ThemedText>
+              </View>
+            ) : null}
+          </View>
+        );
+      })}
       {/* Invisible, positioned buttons over the stones, also read by screen readers. */}
       {nodes.map((node, i) => (
         <Pressable
@@ -151,5 +203,15 @@ function stopLabel(t: T, node: LevelNode): string {
 const styles = StyleSheet.create({
   label: {
     position: 'absolute',
+  },
+  caption: {
+    position: 'absolute',
+    textAlign: 'center',
+  },
+  band: {
+    position: 'absolute',
+    borderWidth: stroke.thin,
+    paddingHorizontal: space.md,
+    paddingVertical: space.xs,
   },
 });
