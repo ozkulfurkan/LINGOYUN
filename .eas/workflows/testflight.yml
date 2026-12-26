@@ -1,14 +1,19 @@
 # Builds the iOS app on EAS and sends it to TestFlight (LNG-37).
-# Runs when a tag named testflight-* is pushed, e.g. testflight-2026-12-26,
-# or by hand: `eas workflow:run .eas/workflows/testflight.yml`.
+# Runs when a tag named testflight-* is pushed, when a pushed commit's
+# message contains "[testflight]", or by hand:
+# `eas workflow:run .eas/workflows/testflight.yml`.
 # Needs the GitHub repo linked in the Expo project's GitHub settings and the
 # App Store Connect API key set for the production profile (expo.dev).
 name: TestFlight
 
 on:
   push:
+    branches:
+      - '*'
+      - '**'
     tags:
       - testflight-*
+    if: ${{ github.ref_type == 'tag' || contains(github.commit_message, '[testflight]') }}
 
 jobs:
   build_ios:
