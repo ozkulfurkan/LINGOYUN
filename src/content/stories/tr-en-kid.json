@@ -70,7 +70,7 @@
             "native": "Tavşan uyanır."
           },
           {
-            "target": "Oh no! The tortoise is at the finish!",
+            "target": "Oh no! The tortoise is at the finish line!",
             "native": "Eyvah! Kaplumbağa bitiş çizgisinde!"
           },
           {
@@ -97,7 +97,9 @@
         "wins": "kazanır",
         "does not": "…-mez (olumsuz)",
         "under": "altında",
-        "wakes": "uyanır"
+        "wakes": "uyanır",
+        "finish line": "bitiş çizgisi",
+        "line": "çizgi"
       }
     },
     {
@@ -133,8 +135,8 @@
             "native": "\"Lütfen, bırak beni!\""
           },
           {
-            "target": "\"One day, I can help you.\"",
-            "native": "\"Bir gün ben de sana yardım edebilirim.\""
+            "target": "\"Maybe one day I can help you.\"",
+            "native": "\"Belki bir gün ben de sana yardım ederim.\""
           },
           {
             "target": "The lion laughs.",
@@ -216,7 +218,8 @@
         "thank": "teşekkür etmek",
         "friend": "arkadaş, dost",
         "big": "büyük",
-        "little": "küçük"
+        "little": "küçük",
+        "maybe": "belki"
       }
     },
     {
@@ -293,7 +296,7 @@
           },
           {
             "target": "Don't be like the fox!",
-            "native": "Sen tilki gibi olma!"
+            "native": "Tilki gibi olma!"
           }
         ]
       ],
@@ -394,7 +397,7 @@
         [
           {
             "target": "Pandas are bears.",
-            "native": "Pandalar birer ayıdır."
+            "native": "Pandalar bir ayı türüdür."
           },
           {
             "target": "People love pandas.",
@@ -447,7 +450,7 @@
         [
           {
             "target": "It is summer, and the sun is shining.",
-            "native": "Yaz mevsimi ve güneş parlıyor."
+            "native": "Mevsim yaz, güneş pırıl pırıl parlıyor."
           },
           {
             "target": "A grasshopper is sitting on a green leaf.",
@@ -487,7 +490,7 @@
         [
           {
             "target": "Now it is winter, and it is snowing.",
-            "native": "Şimdi kış ve kar yağıyor."
+            "native": "Artık kış gelmiş, kar yağıyor."
           },
           {
             "target": "The grasshopper is cold and hungry.",
@@ -520,8 +523,8 @@
             "native": "\"Teşekkür ederim,\" der çekirge."
           },
           {
-            "target": "\"Next summer, I can work, too!\"",
-            "native": "\"Gelecek yaz ben de çalışabilirim!\""
+            "target": "\"Next summer, I will work, too!\"",
+            "native": "\"Gelecek yaz ben de çalışacağım!\""
           }
         ]
       ],
@@ -576,8 +579,8 @@
         "thank": "teşekkür etmek",
         "next summer": "gelecek yaz",
         "next": "gelecek",
-        "can": "-ebilir",
-        "work": "çalışmak"
+        "work": "çalışmak",
+        "will": "-ecek"
       }
     },
     {
@@ -915,7 +918,7 @@
           },
           {
             "target": "Sometimes it is round and full.",
-            "native": "Bazen yuvarlak ve tamdır; buna dolunay denir."
+            "native": "Bazen yusyuvarlaktır, dolunay olur."
           },
           {
             "target": "Sometimes it is thin like a banana.",
@@ -1026,7 +1029,7 @@
             "native": "Ama son yumurta çok büyüktü."
           },
           {
-            "target": "When it cracked, a big grey bird came out.",
+            "target": "When it cracked, a big gray bird came out.",
             "native": "O çatlayınca büyük, gri bir yavru çıktı."
           }
         ],
@@ -1063,7 +1066,7 @@
           },
           {
             "target": "The duckling was cold and hungry, but he did not give up.",
-            "native": "Yavru üşüyordu ve açtı ama pes etmedi."
+            "native": "Yavru üşüyor, açlık çekiyordu ama pes etmedi."
           },
           {
             "target": "A kind farmer took him home for the winter.",
@@ -1092,7 +1095,7 @@
             "native": "Sonra aşağıya, suya baktı."
           },
           {
-            "target": "He was not a grey, ugly duckling any more!",
+            "target": "He was not a gray, ugly duckling anymore!",
             "native": "Artık gri, çirkin bir ördek yavrusu değildi!"
           }
         ],
@@ -1138,7 +1141,6 @@
         "came": "geldi",
         "last": "son",
         "big": "büyük",
-        "grey": "gri",
         "bird": "kuş",
         "birds": "kuşlar",
         "ugly": "çirkin",
@@ -1192,8 +1194,6 @@
         "looked down": "aşağı baktı",
         "looked": "baktı",
         "water": "su",
-        "any more": "artık (olumsuz)",
-        "not … any more": "artık … değil",
         "around": "etrafında",
         "happily": "mutlu mutlu",
         "look at": "-e bak",
@@ -1203,7 +1203,9 @@
         "the most beautiful": "en güzel",
         "of all": "hepsinin içinde",
         "young": "genç",
-        "happy": "mutlu"
+        "happy": "mutlu",
+        "gray": "gri",
+        "anymore": "artık (olumsuz)"
       }
     },
     {
@@ -1212,7 +1214,7 @@
       "band": "L3",
       "kind": "tale",
       "title": "The Elves and the Shoemaker",
-      "nativeTitle": "Cüceler ve Ayakkabıcı",
+      "nativeTitle": "Ayakkabıcı ile Cüceler",
       "summary": "Grimm Kardeşler masalı",
       "paragraphs": [
         [
@@ -1265,7 +1267,7 @@
         ],
         [
           {
-            "target": "Soon, the shoemaker and his wife were not poor any more.",
+            "target": "Soon, the shoemaker and his wife were not poor anymore.",
             "native": "Çok geçmeden ayakkabıcı ve karısı artık fakir değilmiş."
           },
           {
@@ -1370,7 +1372,6 @@
         "happened": "oldu",
         "again and again": "tekrar tekrar",
         "wife": "karısı, eş",
-        "any more": "artık (olumsuz)",
         "one night": "bir gece",
         "night": "gece",
         "hid": "saklandı",
@@ -1414,7 +1415,8 @@
         "came": "geldi",
         "all their lives": "ömürleri boyunca",
         "lives": "hayatlar, ömür",
-        "soon": "çok geçmeden"
+        "soon": "çok geçmeden",
+        "anymore": "artık (olumsuz)"
       }
     },
     {
@@ -1428,11 +1430,11 @@
       "paragraphs": [
         [
           {
-            "target": "One day, Nasreddin Hoca went to a big dinner.",
+            "target": "One day, Nasreddin Hodja went to a big dinner.",
             "native": "Bir gün Nasreddin Hoca büyük bir ziyafete gitti."
           },
           {
-            "target": "He was coming from his garden, so he wore old clothes.",
+            "target": "He was coming from his garden, so he was wearing old clothes.",
             "native": "Bahçesinden geliyordu, bu yüzden üstünde eski giysiler vardı."
           },
           {
@@ -1441,12 +1443,12 @@
           },
           {
             "target": "Nobody gave him a seat or any food.",
-            "native": "Kimse ona ne bir yer ne de yemek verdi."
+            "native": "Ne oturacak bir yer gösteren oldu ne de yemek veren."
           }
         ],
         [
           {
-            "target": "The Hoca waited for a long time.",
+            "target": "The Hodja waited for a long time.",
             "native": "Hoca uzun süre bekledi."
           },
           {
@@ -1455,7 +1457,7 @@
           },
           {
             "target": "He put on his best coat, a beautiful fur coat.",
-            "native": "En iyi kıyafetini, güzel bir kürkü giydi."
+            "native": "Sırtına en güzel kürkünü geçirdi."
           },
           {
             "target": "Then he went back to the dinner.",
@@ -1468,7 +1470,7 @@
             "native": "Bu kez herkes ona gülümsedi."
           },
           {
-            "target": "\"Welcome, Hoca! Please sit here!\" they said.",
+            "target": "\"Welcome, Hodja! Please sit here!\" they said.",
             "native": "\"Hoş geldin Hoca! Lütfen buraya otur!\" dediler."
           },
           {
@@ -1478,7 +1480,7 @@
         ],
         [
           {
-            "target": "The Hoca took the sleeve of his coat.",
+            "target": "The Hodja took the sleeve of his coat.",
             "native": "Hoca kürkünün yenini tuttu."
           },
           {
@@ -1494,13 +1496,13 @@
             "native": "Herkes ona şaşkınlıkla baktı."
           },
           {
-            "target": "\"Hoca, what are you doing?\" asked a man.",
+            "target": "\"Hodja, what are you doing?\" asked a man.",
             "native": "\"Hoca, ne yapıyorsun?\" diye sordu bir adam."
           }
         ],
         [
           {
-            "target": "The Hoca smiled.",
+            "target": "The Hodja smiled.",
             "native": "Hoca gülümsedi."
           },
           {
@@ -1516,7 +1518,7 @@
             "native": "\"Demek ki çorba benim için değil, kürküm için!\""
           },
           {
-            "target": "The people were quiet, and their faces went red.",
+            "target": "The people were quiet, and their faces turned red.",
             "native": "İnsanlar sustu, yüzleri kızardı."
           },
           {
@@ -1527,7 +1529,6 @@
       ],
       "glossary": {
         "nasreddin": "Nasreddin",
-        "hoca": "Hoca",
         "one day": "bir gün",
         "day": "gün",
         "went": "gitti",
@@ -1536,7 +1537,6 @@
         "was coming": "geliyordu",
         "coming": "geliyor",
         "garden": "bahçe",
-        "wore": "giydi, giyiyordu",
         "old": "eski",
         "clothes": "giysiler",
         "door": "kapı",
@@ -1593,13 +1593,17 @@
         "quiet": "sessiz",
         "were quiet": "sustu",
         "faces": "yüzler",
-        "went red": "kızardı",
         "red": "kırmızı",
         "should not": "-memeli",
         "should": "-meli",
         "judge": "yargılamak",
         "judge people by": "insanları … göre yargılamak",
-        "by": "-e göre"
+        "by": "-e göre",
+        "turned red": "kızardı",
+        "turned": "döndü, oldu",
+        "was wearing": "giyiyordu",
+        "wearing": "giyiyor",
+        "hodja": "Hoca (Nasreddin Hoca)"
       }
     },
     {
@@ -1695,8 +1699,8 @@
             "native": "Her seferinde iki dakika fırçala."
           },
           {
-            "target": "Eat fewer sweets and drink water instead of sugary drinks.",
-            "native": "Daha az tatlı ye, şekerli içecekler yerine su iç."
+            "target": "Eat less candy and drink water instead of sugary drinks.",
+            "native": "Daha az şeker ye, şekerli içecekler yerine su iç."
           },
           {
             "target": "Visit the dentist regularly.",
@@ -1792,8 +1796,6 @@
         "every time": "her seferinde",
         "time": "kez, sefer",
         "eat": "yemek",
-        "fewer": "daha az",
-        "sweets": "tatlılar, şekerlemeler",
         "drink": "içmek",
         "water": "su",
         "instead of": "yerine",
@@ -1806,7 +1808,9 @@
         "take care of": "-e iyi bakmak",
         "take": "almak",
         "care": "bakım",
-        "will": "-ecek"
+        "will": "-ecek",
+        "candy": "şeker, şekerleme",
+        "less": "daha az"
       }
     }
   ]

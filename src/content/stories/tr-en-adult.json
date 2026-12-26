@@ -67,7 +67,7 @@
           },
           {
             "target": "She drops it into the pitcher.",
-            "native": "Onu sürahinin içine bırakır."
+            "native": "Onu sürahinin içine atar."
           },
           {
             "target": "The water comes up a little.",
@@ -77,7 +77,7 @@
         [
           {
             "target": "She drops stone after stone.",
-            "native": "Birbiri ardına taş bırakır."
+            "native": "Ardı ardına taş atar."
           },
           {
             "target": "Slowly, the water rises to the top.",
@@ -124,11 +124,11 @@
         "picks": "alır",
         "small": "küçük",
         "stone": "taş",
-        "drops": "bırakır, düşürür",
+        "drops": "atar, bırakır",
         "comes up": "yükselir",
         "comes": "gelir",
         "a little": "biraz",
-        "stone after stone": "birbiri ardına taş",
+        "stone after stone": "ardı ardına taş",
         "slowly": "yavaşça, yavaş yavaş",
         "rises": "yükselir",
         "top": "üst, ağız",
@@ -150,7 +150,7 @@
       "paragraphs": [
         [
           {
-            "target": "Nasreddin Hoca needs a big pot.",
+            "target": "Nasreddin Hodja needs a big pot.",
             "native": "Nasreddin Hoca'nın büyük bir kazana ihtiyacı var."
           },
           {
@@ -158,8 +158,8 @@
             "native": "Komşusuna gider."
           },
           {
-            "target": "\"Can I have your pot, please?\"",
-            "native": "\"Kazanını alabilir miyim, lütfen?\""
+            "target": "\"Can I borrow your pot, please?\"",
+            "native": "\"Kazanını ödünç alabilir miyim, lütfen?\""
           },
           {
             "target": "The neighbor gives him the pot.",
@@ -168,7 +168,7 @@
         ],
         [
           {
-            "target": "The next day, Hoca brings the pot back.",
+            "target": "The next day, Hodja brings the pot back.",
             "native": "Ertesi gün Hoca kazanı geri getirir."
           },
           {
@@ -180,7 +180,7 @@
             "native": "\"Bu ne?\" diye sorar komşu."
           },
           {
-            "target": "\"Your pot has a baby!\" says Hoca.",
+            "target": "\"Your pot had a baby!\" says Hodja.",
             "native": "\"Kazanın doğurdu!\" der Hoca."
           },
           {
@@ -190,7 +190,7 @@
         ],
         [
           {
-            "target": "A week later, Hoca asks for the pot again.",
+            "target": "A week later, Hodja asks for the pot again.",
             "native": "Bir hafta sonra Hoca kazanı yine ister."
           },
           {
@@ -207,7 +207,7 @@
           },
           {
             "target": "\"I am sorry. Your pot is dead.\"",
-            "native": "\"Üzgünüm. Kazanın öldü.\""
+            "native": "\"Başın sağ olsun, kazanın öldü.\""
           }
         ],
         [
@@ -216,11 +216,11 @@
             "native": "\"Öldü mü? Kazan ölmez ki!\""
           },
           {
-            "target": "Hoca smiles.",
+            "target": "Hodja smiles.",
             "native": "Hoca gülümser."
           },
           {
-            "target": "\"You believe that a pot has babies,\" says Hoca.",
+            "target": "\"You believe that a pot has babies,\" says Hodja.",
             "native": "\"Kazanın doğurduğuna inanıyorsun,\" der Hoca."
           },
           {
@@ -231,14 +231,12 @@
       ],
       "glossary": {
         "nasreddin": "Nasreddin",
-        "hoca": "Hoca",
         "needs": "ihtiyacı var",
         "big": "büyük",
         "pot": "kazan",
         "pots": "kazanlar",
         "goes": "gider",
         "neighbor": "komşu",
-        "can i have": "alabilir miyim",
         "please": "lütfen",
         "gives": "verir",
         "next day": "ertesi gün",
@@ -267,13 +265,17 @@
         "comes": "gelir",
         "door": "kapı",
         "sorry": "üzgün",
-        "i am sorry": "üzgünüm",
+        "i am sorry": "üzgünüm; başın sağ olsun",
         "dead": "ölü",
         "cannot": "-emez",
         "die": "ölmek",
         "believe": "inanmak",
         "don't": "-mez (olumsuz)",
-        "why don't you": "neden …-mıyorsun"
+        "why don't you": "neden …-mıyorsun",
+        "can i borrow": "ödünç alabilir miyim",
+        "borrow": "ödünç almak",
+        "had a baby": "doğurdu",
+        "hodja": "Hoca (Nasreddin Hoca)"
       }
     },
     {
@@ -309,8 +311,8 @@
             "native": "Uyuduğumuzda vücut dinlenir."
           },
           {
-            "target": "It repairs muscles and other parts.",
-            "native": "Kasları ve diğer kısımları onarır."
+            "target": "It gets ready for a new day.",
+            "native": "Yeni bir güne hazırlanır."
           },
           {
             "target": "Children grow when they sleep.",
@@ -323,15 +325,15 @@
             "native": "Uyku beyin için de önemlidir."
           },
           {
-            "target": "The brain stores new information at night.",
-            "native": "Beyin yeni bilgileri gece kaydeder."
+            "target": "At night, the brain saves the new things we learn.",
+            "native": "Beyin, öğrendiğimiz yeni şeyleri gece kaydeder."
           },
           {
             "target": "We remember things better after a good sleep.",
             "native": "İyi bir uykudan sonra bir şeyleri daha iyi hatırlarız."
           },
           {
-            "target": "Most dreams come in a special stage of sleep.",
+            "target": "Most dreams happen in one special part of sleep.",
             "native": "Rüyaların çoğu uykunun özel bir evresinde görülür."
           }
         ],
@@ -341,7 +343,7 @@
             "native": "Çoğu yetişkinin yedi ila dokuz saat uykuya ihtiyacı vardır."
           },
           {
-            "target": "Children and teenagers need more.",
+            "target": "Children and young people need more.",
             "native": "Çocuklar ve gençler daha fazlasına ihtiyaç duyar."
           },
           {
@@ -367,28 +369,21 @@
         "important": "önemli",
         "body": "vücut",
         "rests": "dinlenir",
-        "repairs": "onarır",
-        "muscles": "kaslar",
-        "parts": "kısımlar, parçalar",
         "children": "çocuklar",
         "grow": "büyümek",
         "brain": "beyin",
-        "stores": "saklar, kaydeder",
         "new": "yeni",
-        "information": "bilgi",
         "remember": "hatırlamak",
         "things": "şeyler",
         "better": "daha iyi",
         "good": "iyi",
         "dreams": "rüyalar",
         "special": "özel",
-        "stage": "evre, aşama",
         "adults": "yetişkinler",
         "need": "ihtiyaç duymak",
         "seven": "yedi",
         "nine": "dokuz",
         "hours": "saat",
-        "teenagers": "gençler",
         "enough": "yeterli",
         "feel": "hissetmek",
         "tired": "yorgun",
@@ -396,7 +391,19 @@
         "go to bed": "yatmak",
         "bed": "yatak",
         "on time": "zamanında",
-        "tonight": "bu gece"
+        "tonight": "bu gece",
+        "happen": "olmak, gerçekleşmek",
+        "part": "kısım, evre",
+        "gets ready": "hazırlanır",
+        "gets": "olur, alır",
+        "ready": "hazır",
+        "day": "gün",
+        "saves": "saklar, kaydeder",
+        "learn": "öğrenmek",
+        "young people": "gençler",
+        "young": "genç",
+        "people": "insanlar",
+        "one": "bir"
       }
     },
     {
@@ -424,8 +431,8 @@
         ],
         [
           {
-            "target": "The Bosphorus connects two seas.",
-            "native": "Boğaz iki denizi birbirine bağlar."
+            "target": "The Bosphorus is between two seas.",
+            "native": "Boğaz iki denizin arasındadır."
           },
           {
             "target": "In the north is the Black Sea.",
@@ -442,8 +449,8 @@
         ],
         [
           {
-            "target": "The Bosphorus also separates two continents.",
-            "native": "Boğaz aynı zamanda iki kıtayı birbirinden ayırır."
+            "target": "The city has two sides.",
+            "native": "Şehrin iki yakası vardır."
           },
           {
             "target": "On one side is Europe.",
@@ -492,7 +499,6 @@
         "passes through": "içinden geçer",
         "passes": "geçer",
         "name": "ad, isim",
-        "connects": "bağlar",
         "two": "iki",
         "north": "kuzey",
         "black sea": "Karadeniz",
@@ -503,8 +509,6 @@
         "thirty": "otuz",
         "kilometers": "kilometre",
         "long": "uzun; uzunluğunda",
-        "separates": "ayırır",
-        "continents": "kıtalar",
         "side": "yaka, taraf",
         "one side": "bir yaka",
         "the other side": "öbür yaka",
@@ -529,7 +533,10 @@
         "watching": "seyretmek",
         "water": "su",
         "shore": "kıyı",
-        "heart": "kalp"
+        "heart": "kalp",
+        "between": "arasında",
+        "has two sides": "iki yakası var",
+        "sides": "yakalar, taraflar"
       }
     },
     {
@@ -573,8 +580,8 @@
             "native": "\"Hadi bir yarışma yapalım,\" dedi Güneş."
           },
           {
-            "target": "\"Whoever can make him take off his coat is stronger.\"",
-            "native": "\"Ona paltosunu kim çıkartabilirse, daha güçlü odur.\""
+            "target": "\"The one who can make him take off his coat is stronger.\"",
+            "native": "\"Adama paltosunu kim çıkarttırırsa, daha güçlü olan odur.\""
           }
         ],
         [
@@ -591,8 +598,8 @@
             "native": "Soğuk hava adamın paltosunu çekiştirdi."
           },
           {
-            "target": "But the harder the Wind blew, the tighter the man held his coat.",
-            "native": "Ama Rüzgâr ne kadar sert estiyse, adam paltosuna o kadar sıkı sarıldı."
+            "target": "The Wind blew harder and harder, but the man held his coat tighter.",
+            "native": "Rüzgâr sert estikçe adam paltosuna daha da sıkı sarıldı."
           },
           {
             "target": "Finally, the Wind was tired and he gave up.",
@@ -628,7 +635,7 @@
           },
           {
             "target": "Kindness is often stronger than force.",
-            "native": "Nezaket çoğu zaman kabakuvvetten daha güçlüdür."
+            "native": "Nezaket çoğu zaman kaba kuvvetten daha güçlüdür."
           }
         ]
       ],
@@ -657,7 +664,6 @@
         "let's": "hadi …-elim",
         "contest": "yarışma",
         "have a contest": "yarışma yapmak",
-        "whoever": "kim … ise",
         "make him": "onu …-dırmak",
         "take off": "çıkarmak",
         "went first": "önce başladı",
@@ -667,7 +673,6 @@
         "as hard as he could": "var gücüyle",
         "hard": "sert",
         "harder": "daha sert",
-        "the harder": "ne kadar sert",
         "cold": "soğuk",
         "air": "hava",
         "pulled at": "çekiştirdi",
@@ -696,7 +701,10 @@
         "accept": "kabul etmek",
         "winner": "kazanan",
         "kindness": "nezaket, iyilik",
-        "force": "zor, kaba kuvvet"
+        "force": "zor, kaba kuvvet",
+        "the one who": "… olan (kişi)",
+        "harder and harder": "gittikçe daha sert",
+        "held his coat tighter": "paltosuna daha sıkı sarıldı"
       }
     },
     {
@@ -704,13 +712,13 @@
       "profileType": "adult",
       "band": "A2",
       "kind": "tale",
-      "title": "Nasreddin Hoca and the Lost Ring",
+      "title": "Nasreddin Hodja and the Lost Ring",
       "nativeTitle": "Nasreddin Hoca ve Kayıp Yüzük",
       "summary": "Nasreddin Hoca fıkrası",
       "paragraphs": [
         [
           {
-            "target": "One evening, Nasreddin Hoca was walking around in his garden.",
+            "target": "One evening, Nasreddin Hodja was walking around in his garden.",
             "native": "Bir akşam Nasreddin Hoca bahçesinde dolaşıyordu."
           },
           {
@@ -722,11 +730,11 @@
             "native": "Komşusu onu gördü ve yanına geldi."
           },
           {
-            "target": "\"Hoca, what are you looking for?\" he asked.",
+            "target": "\"Hodja, what are you looking for?\" he asked.",
             "native": "\"Hocam, ne arıyorsun?\" diye sordu."
           },
           {
-            "target": "\"I lost my ring,\" said Hoca.",
+            "target": "\"I lost my ring,\" said Hodja.",
             "native": "\"Yüzüğümü kaybettim,\" dedi Hoca."
           }
         ],
@@ -754,11 +762,11 @@
             "native": "Sonunda komşulardan biri daha akıllıca bir soru sordu."
           },
           {
-            "target": "\"Hoca, where exactly did you lose the ring?\"",
+            "target": "\"Hodja, where exactly did you lose the ring?\"",
             "native": "\"Hocam, yüzüğü tam olarak nerede kaybettin?\""
           },
           {
-            "target": "\"In the house,\" answered Hoca calmly.",
+            "target": "\"In the house,\" answered Hodja calmly.",
             "native": "\"Evde,\" diye cevap verdi Hoca sakin sakin."
           },
           {
@@ -772,7 +780,7 @@
         ],
         [
           {
-            "target": "Hoca pointed at his house.",
+            "target": "Hodja pointed at his house.",
             "native": "Hoca evini gösterdi."
           },
           {
@@ -780,7 +788,7 @@
             "native": "\"İçerisi çok karanlık,\" dedi."
           },
           {
-            "target": "\"The garden is much lighter than the house.\"",
+            "target": "\"The garden is much brighter than the house.\"",
             "native": "\"Bahçe evden çok daha aydınlık.\""
           },
           {
@@ -801,7 +809,6 @@
       ],
       "glossary": {
         "nasreddin": "Nasreddin",
-        "hoca": "Hoca",
         "evening": "akşam",
         "was walking around": "dolaşıyordu",
         "walking around": "dolaşmak",
@@ -852,7 +859,6 @@
         "dark": "karanlık",
         "in there": "içeride",
         "much": "çok (daha)",
-        "lighter": "daha aydınlık",
         "easier": "daha kolay",
         "look": "bakmak, aramak",
         "laughed": "güldü",
@@ -860,7 +866,9 @@
         "answers": "cevaplar",
         "easy": "kolay",
         "place": "yer",
-        "right": "doğru"
+        "right": "doğru",
+        "brighter": "daha aydınlık",
+        "hodja": "Hoca (Nasreddin Hoca)"
       }
     },
     {
@@ -1059,7 +1067,7 @@
         [
           {
             "target": "Honeybees live together in large groups called colonies.",
-            "native": "Bal arıları koloni denen büyük gruplar halinde birlikte yaşar."
+            "native": "Bal arıları koloni denen büyük gruplar hâlinde birlikte yaşar."
           },
           {
             "target": "One colony can have tens of thousands of bees.",
@@ -1216,7 +1224,7 @@
       "kind": "tale",
       "title": "The Emperor's New Clothes",
       "nativeTitle": "İmparatorun Yeni Giysileri",
-      "summary": "Andersen masalı",
+      "summary": "Hans Christian Andersen masalı",
       "paragraphs": [
         [
           {
@@ -1416,7 +1424,8 @@
         "cannot": "-emez",
         "set": "kurmak",
         "look": "görünmek",
-        "until the end": "sonuna kadar"
+        "until the end": "sonuna kadar",
+        "could not": "-emedi"
       }
     },
     {
@@ -1448,7 +1457,7 @@
         ],
         [
           {
-            "target": "In the forest, a little grey old man asked him for some food.",
+            "target": "In the forest, a little gray old man asked him for some food.",
             "native": "Ormanda kır saçlı, ufak tefek yaşlı bir adam ondan biraz yiyecek istedi."
           },
           {
@@ -1515,7 +1524,7 @@
           },
           {
             "target": "A priest, his helper and two farmers tried to help, and they all got stuck as well.",
-            "native": "Bir papaz, yardımcısı ve iki çiftçi yardım etmeye çalıştı, onlar da yapışıp kaldı."
+            "native": "Bir papaz, zangocu ve iki çiftçi yardım etmeye çalıştı, onlar da yapışıp kaldı."
           }
         ],
         [
@@ -1574,7 +1583,6 @@
         "something to drink": "içecek bir şey",
         "drink": "içmek",
         "little": "ufak tefek, küçük",
-        "grey": "kır saçlı, gri",
         "old man": "yaşlı adam",
         "old": "yaşlı; eski",
         "asked him for": "ondan istedi",
@@ -1646,12 +1654,12 @@
         "walked on": "yürümeye devam etti",
         "under his arm": "koltuğunun altında",
         "priest": "papaz",
-        "helper": "yardımcı",
+        "helper": "yardımcı (burada: zangoç)",
         "farmers": "çiftçiler",
         "help": "yardım; yardım etmek",
         "as well": "de, da",
         "country": "ülke",
-        "lived": "yaşadı",
+        "lived": "yaşıyordu, yaşadı",
         "princess": "prenses",
         "had never laughed": "hiç gülmemişti",
         "life": "hayat",
@@ -1680,7 +1688,9 @@
         "in the end": "sonunda",
         "married": "evlendi",
         "became": "oldu",
-        "himself": "kendisi"
+        "himself": "kendisi",
+        "thing": "şey",
+        "gray": "kır saçlı, gri"
       }
     },
     {
@@ -1716,8 +1726,8 @@
             "native": "Başkaları hayvan derisinden yapılan parşömene yazıyordu."
           },
           {
-            "target": "The word 'parchment' comes from Pergamon, an ancient city near today's Bergama in Turkey.",
-            "native": "\"Parşömen\" kelimesi, Türkiye'de bugünkü Bergama yakınlarındaki antik kent Pergamon'un adından gelir."
+            "target": "The word 'parchment' comes from Pergamon, an ancient city at today's Bergama in Türkiye.",
+            "native": "\"Parşömen\" kelimesi, Türkiye'de bugünkü Bergama'daki antik kent Pergamon'un adından gelir."
           },
           {
             "target": "Both materials were expensive and took a long time to prepare.",
@@ -1739,7 +1749,7 @@
           },
           {
             "target": "The mixture was spread on a screen and left to dry in thin sheets.",
-            "native": "Karışım bir elek üzerine yayıldı ve ince tabakalar halinde kurumaya bırakıldı."
+            "native": "Karışım bir elek üzerine yayıldı ve ince tabakalar hâlinde kurumaya bırakıldı."
           }
         ],
         [
@@ -1825,7 +1835,6 @@
         "city": "kent, şehir",
         "today's": "bugünkü",
         "bergama": "Bergama",
-        "turkey": "Türkiye",
         "both": "her iki",
         "expensive": "pahalı",
         "took a long time": "uzun sürdü",
@@ -1922,7 +1931,8 @@
         "note": "not",
         "have used": "kullandınız",
         "two-thousand-year-old": "iki bin yıllık",
-        "invention": "buluş, icat"
+        "invention": "buluş, icat",
+        "türkiye": "Türkiye"
       }
     },
     {
@@ -1991,7 +2001,7 @@
           },
           {
             "target": "Volcanic ash makes the soil very rich, so farmers often grow crops near volcanoes.",
-            "native": "Volkanik kül toprağı çok verimli yapar, bu yüzden çiftçiler yanardağların yakınında sık sık ürün yetiştirir."
+            "native": "Volkanik kül toprağı çok verimli yapar, bu yüzden çiftçiler çoğu zaman yanardağların yakınında ürün yetiştirir."
           },
           {
             "target": "In Iceland, heat from under the ground is used to warm homes and produce electricity.",
@@ -2004,7 +2014,7 @@
         ],
         [
           {
-            "target": "Turkey also has volcanoes, but they have been quiet for a long time.",
+            "target": "Türkiye also has volcanoes, but they have been quiet for a long time.",
             "native": "Türkiye'de de yanardağlar var, ama uzun zamandır sessizler."
           },
           {
@@ -2124,7 +2134,6 @@
         "so that": "böylece",
         "be warned": "uyarılmak",
         "warned": "uyarılmış",
-        "turkey": "Türkiye",
         "have been quiet": "sessiz kaldılar",
         "quiet": "sessiz",
         "for a long time": "uzun zamandır",
@@ -2148,7 +2157,8 @@
         "visited": "ziyaret etti",
         "have seen": "görmüşsünüzdür",
         "seen": "görülmüş",
-        "create": "yaratmak"
+        "create": "yaratmak",
+        "türkiye": "Türkiye"
       }
     },
     {
@@ -2467,13 +2477,13 @@
             "native": "Denizde kaybolan ya da atılan balık ağları da soruna katkıda bulunur."
           },
           {
-            "target": "Ocean currents then gather the floating rubbish in certain areas, such as the so-called Great Pacific Garbage Patch.",
+            "target": "Ocean currents then gather the floating trash in certain areas, such as the so-called Great Pacific Garbage Patch.",
             "native": "Okyanus akıntıları da yüzen çöpleri, Büyük Pasifik Çöp Alanı denen yer gibi belirli bölgelerde toplar."
           }
         ],
         [
           {
-            "target": "Contrary to popular belief, this patch is not a solid island of rubbish that you could walk on.",
+            "target": "Contrary to popular belief, this patch is not a solid island of trash that you could walk on.",
             "native": "Sanılanın aksine, bu alan üzerinde yürünebilecek katı bir çöp adası değildir."
           },
           {
@@ -2605,7 +2615,6 @@
         "currents": "akıntılar",
         "gather": "toplamak",
         "floating": "yüzen",
-        "rubbish": "çöp",
         "certain": "belirli",
         "areas": "bölgeler",
         "such as": "gibi",
@@ -2715,7 +2724,9 @@
         "contrary": "aykırı, zıt",
         "consists": "oluşur",
         "example": "örnek",
-        "place": "yer"
+        "place": "yer",
+        "stop": "engellemek, durdurmak",
+        "trash": "çöp"
       }
     },
     {
@@ -2806,7 +2817,7 @@
           },
           {
             "target": "However, the time varied enormously, from under three weeks to more than eight months, depending on the person and the habit.",
-            "native": "Ancak süre, kişiye ve alışkanlığa bağlı olarak üç haftadan kısa bir süreden sekiz aydan fazlasına kadar büyük farklılık gösterdi."
+            "native": "Ancak bu süre kişiye ve alışkanlığa göre çok değişti: kimi zaman üç haftadan kısa, kimi zaman sekiz aydan uzun sürdü."
           },
           {
             "target": "Encouragingly, missing a single day did not seem to make much difference.",
@@ -3001,7 +3012,7 @@
           },
           {
             "target": "Today we call it the Silk Road, although this name was only invented in the nineteenth century.",
-            "native": "Bugün buna İpek Yolu diyoruz, ancak bu ad ancak on dokuzuncu yüzyılda ortaya çıktı."
+            "native": "Bugün buna İpek Yolu diyoruz; oysa bu ad ancak on dokuzuncu yüzyılda ortaya çıktı."
           },
           {
             "target": "It was introduced in 1877 by the German geographer Ferdinand von Richthofen.",
@@ -3045,7 +3056,7 @@
           },
           {
             "target": "Spices, porcelain and paper traveled west, while glassware, silver, wool and horses moved east.",
-            "native": "Baharatlar, porselen ve kâğıt batıya giderken; cam eşyalar, gümüş, yün ve atlar doğuya taşınıyordu."
+            "native": "Baharatlar, porselen ve kâğıt batıya giderken cam eşyalar, gümüş, yün ve atlar doğuya taşınıyordu."
           }
         ],
         [
@@ -3110,7 +3121,7 @@
         "call": "demek, adlandırmak",
         "name": "ad",
         "was invented": "uyduruldu, ortaya çıktı",
-        "invented": "icat edilmiş",
+        "invented": "uydurulmuş, ortaya çıkmış",
         "nineteenth": "on dokuzuncu",
         "century": "yüzyıl",
         "was introduced": "ortaya atıldı",
@@ -3263,7 +3274,8 @@
         "bring": "getirmek",
         "distant": "uzak",
         "cultures": "kültürler",
-        "way": "yol"
+        "way": "yol",
+        "still": "yine de; hâlâ"
       }
     }
   ]
