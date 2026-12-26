@@ -64,6 +64,7 @@ export const kidsTheme: Theme = {
     feedback: 300,
     celebrate: 750,
     screen: 300,
+    float: 1400,
     spring: { damping: 14, stiffness: 180 },
   },
 };
@@ -98,6 +99,7 @@ const adultBase = {
     feedback: 220,
     celebrate: 500,
     screen: 260,
+    float: 1400,
     spring: { damping: 20, stiffness: 220 },
   },
 } satisfies Pick<Theme, 'fonts' | 'text' | 'radii' | 'motion'>;

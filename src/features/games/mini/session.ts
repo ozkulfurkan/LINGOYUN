@@ -10,26 +10,56 @@ import type { MiniWorld } from './worlds';
  *   a second tap on the same word answers.
  * basket: hear a word, drag (or tap) its picture into the basket among 3.
  * memory: turn cards to find 3 pairs; each card says its word.
+ * shadow: see a picture (its word is said), tap its shadow among 3.
+ * balloon: hear a word, pop the balloon that carries its picture among 4.
  *
  * `intro` marks the first activity of its kind in a session: only then is
  * the instruction ("Which one?") spoken; later ones say just the word.
  */
 export type MiniActivity =
-  | { kind: 'listen' | 'read' | 'basket'; target: string; options: string[]; intro: boolean }
+  | {
+      kind: 'listen' | 'read' | 'basket' | 'shadow' | 'balloon';
+      target: string;
+      options: string[];
+      intro: boolean;
+    }
   | { kind: 'memory'; pairs: string[]; intro: boolean };
 
-/** kids-ux: about 8–10 activities, five minutes. */
+/**
+ * kids-ux: about 8–10 activities, five minutes. Picture games come first; the
+ * one reading game ("read") sits late in the session.
+ */
 export const SESSION_PLAN: readonly MiniActivity['kind'][] = [
   'listen',
-  'read',
+  'shadow',
+  'balloon',
   'basket',
-  'listen',
   'memory',
-  'read',
-  'basket',
   'listen',
+  'read',
+  'shadow',
+  'balloon',
 ];
-export const OPTION_COUNT = { listen: 4, read: 4, basket: 3 } as const;
+export const OPTION_COUNT = { listen: 4, read: 4, basket: 3, shadow: 3, balloon: 4 } as const;
+
+/**
+ * Worlds whose pictures share one outline (colour swatches, body parts drawn
+ * on the same child): their shadows look alike, so "listen" takes the place
+ * of "shadow" there.
+ */
+export const NO_SHADOW_WORLDS: readonly string[] = ['colors', 'body'];
+
+/** The session plan for a world. */
+export function planFor(world: Pick<MiniWorld, 'id'>): MiniActivity['kind'][] {
+  return SESSION_PLAN.map((kind) =>
+    kind === 'shadow' && NO_SHADOW_WORLDS.includes(world.id) ? 'listen' : kind,
+  );
+}
+
+/** Activities that teach the word and go into the review deck ("shadow" matches shapes, "memory" only repeats). */
+export function isGraded(kind: MiniActivity['kind']): boolean {
+  return kind !== 'shadow' && kind !== 'memory';
+}
 export const MEMORY_PAIRS = 3;
 
 type BuildInput = { world: MiniWorld; deck: Deck; today: number; rng: Rng };
@@ -42,14 +72,15 @@ type BuildInput = { world: MiniWorld; deck: Deck; today: number; rng: Rng };
  */
 export function buildMiniSession({ world, deck, today, rng }: BuildInput): MiniActivity[] {
   const { concepts } = world;
-  const asks = SESSION_PLAN.filter((k) => k !== 'memory').length;
+  const plan = planFor(world);
+  const asks = plan.filter((k) => k !== 'memory').length;
   const queue = planConcepts(deck, today, concepts).slice(0, asks);
   if (concepts.length < OPTION_COUNT.listen || queue.length === 0) return [];
 
   const asked: string[] = [];
   const seen = new Set<MiniActivity['kind']>();
   let next = 0;
-  return SESSION_PLAN.map((kind): MiniActivity => {
+  return plan.map((kind): MiniActivity => {
     const intro = !seen.has(kind);
     seen.add(kind);
     if (kind === 'memory') {

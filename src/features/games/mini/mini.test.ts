@@ -11,6 +11,8 @@ import {
   OPTION_COUNT,
   pickChoice,
   SESSION_PLAN,
+  planFor,
+  isGraded,
   showHint,
   tapWord,
   START_CHOICE,
@@ -47,9 +49,29 @@ describe('buildMiniSession', () => {
     expect(session().map((a) => a.kind)).toEqual(SESSION_PLAN);
   });
 
-  it('has two find-the-word activities among eight', () => {
-    expect(SESSION_PLAN).toHaveLength(8);
-    expect(SESSION_PLAN.filter((k) => k === 'read')).toHaveLength(2);
+  it('puts picture games first: nine activities, one reading game late in the session', () => {
+    expect(SESSION_PLAN).toHaveLength(9);
+    expect(SESSION_PLAN.filter((k) => k === 'read')).toHaveLength(1);
+    expect(SESSION_PLAN.indexOf('read')).toBeGreaterThan(SESSION_PLAN.length / 2);
+    expect(SESSION_PLAN.filter((k) => k === 'shadow' || k === 'balloon')).toHaveLength(4);
+  });
+
+  it('swaps the shadow game for listening where all shadows look alike', () => {
+    expect(planFor(animals)).toEqual(SESSION_PLAN);
+    for (const id of ['colors', 'body']) {
+      const world = findWorld(content, 'tr-en', id)!;
+      const plan = buildMiniSession({ world, deck: {}, today: 100, rng: seededRng(1) }).map(
+        (a) => a.kind,
+      );
+      expect(plan).not.toContain('shadow');
+      expect(plan).toHaveLength(SESSION_PLAN.length);
+    }
+  });
+
+  it('grades the word games, not shape matching or memory', () => {
+    expect(['listen', 'read', 'basket', 'balloon'].every((k) => isGraded(k as never))).toBe(true);
+    expect(isGraded('shadow')).toBe(false);
+    expect(isGraded('memory')).toBe(false);
   });
 
   it('marks only the first activity of each kind for its spoken instruction', () => {

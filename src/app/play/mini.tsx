@@ -16,6 +16,7 @@ import {
   Sticker,
   WordCard,
 } from '@/components/mini/MiniParts';
+import { Balloon, BALLOON_TONES } from '@/components/mini/Balloon';
 import { Bounce, Shake } from '@/components/Motion';
 import { PrimaryButton } from '@/components/PrimaryButton';
 import { Screen } from '@/components/Screen';
@@ -30,6 +31,7 @@ import {
   findWorld,
   flipCard,
   isFaceUp,
+  isGraded,
   isMemoryDone,
   miniCanStart,
   pickChoice,
@@ -50,7 +52,8 @@ import { seededRng } from '@/features/quiz/rng';
 import { learnedCount, localDay, recordAnswer, type Grade } from '@/features/srs';
 import { playFeedback } from '@/lib/feedback';
 import { comboEvent, trailingRun } from '@/lib/feedbackEvents';
-import { speakSequence, type CancelSpeech } from '@/lib/speech';
+import { clipFor, speakSequence, type CancelSpeech } from '@/lib/speech';
+import { currentAccess } from '@/lib/purchases';
 import { useAccess } from '@/lib/useAccess';
 import { loadProgress, saveProgress } from '@/storage/progress';
 import { loadDeck, saveDeck } from '@/storage/srs';
@@ -69,9 +72,14 @@ export default function MiniGameScreen() {
   const profile = useActiveProfile();
   const { world: worldId } = useLocalSearchParams<{ world?: string }>();
   const [round, setRound] = useState(0);
+  // Checked once on the way in (the stored state, offline too): a finished
+  // session's summary must not be taken away when the store answers later.
+  const [allowed] = useState(
+    () => !!profile && miniCanStart(currentAccess(), loadProgress(profile.id).stats.sessions),
+  );
   const world = worldId ? findWorld(content, profile?.courseId ?? 'tr-en', worldId) : undefined;
 
-  if (!profile || profile.type !== 'mini' || !world) return <Redirect href="/" />;
+  if (!profile || profile.type !== 'mini' || !world || !allowed) return <Redirect href="/" />;
   return (
     <Session
       key={round}
@@ -122,6 +130,17 @@ function Session({ profileId, courseId, worldId, onPlayAgain }: SessionProps) {
   const image = (id: string) => content.concepts.find((c) => c.id === id)?.image;
 
   /**
+   * The spoken instruction of a picture game. A new game's own line is used
+   * once it is recorded (npm run voices); until then "Which one?", so the
+   * children always hear the same recorded voice.
+   */
+  const instructionFor = (kind: 'listen' | 'basket' | 'shadow' | 'balloon'): string => {
+    const own = t(`mini.${kind}`);
+    if (kind === 'listen' || kind === 'basket' || clipFor(own, uiLang)) return own;
+    return t('mini.listen');
+  };
+
+  /**
    * Says what an activity asks. The instruction ("Which one?") only the first
    * time in a session; later ones just say the word. "Find the word" never
    * says its word (that would give the answer away); replaying it repeats the
@@ -135,7 +154,7 @@ function Session({ profileId, courseId, worldId, onPlayAgain }: SessionProps) {
         ? speakSequence([{ text: t('mini.read'), language: uiLang }])
         : undefined;
     }
-    const instruction = t(a.kind === 'listen' ? 'mini.listen' : 'mini.basket');
+    const instruction = instructionFor(a.kind);
     return speakSequence([
       ...(a.intro ? [{ text: instruction, language: uiLang }] : []),
       { text: word(a.target), language: course.targetLang },
@@ -179,17 +198,22 @@ function Session({ profileId, courseId, worldId, onPlayAgain }: SessionProps) {
     const { state, right } = pickChoice(choice, activity.target, picked);
     setChoice(state);
     if (right) {
-      const grade = choiceGrade(state);
-      const next = [...grades, grade];
-      setGrades(next);
-      saveDeck(
-        profileId,
-        courseId,
-        recordAnswer(loadDeck(profileId, courseId), activity.target, grade, today),
-      );
-      if (grade === 'good') setGems((g) => g + 1);
-      const combo = grade === 'good' ? comboEvent(trailingRun(next)) : null;
-      playFeedback(combo ?? 'correct');
+      // Shape matching ("shadow") is praised but does not count as knowing the word.
+      if (isGraded(activity.kind)) {
+        const grade = choiceGrade(state);
+        const next = [...grades, grade];
+        setGrades(next);
+        saveDeck(
+          profileId,
+          courseId,
+          recordAnswer(loadDeck(profileId, courseId), activity.target, grade, today),
+        );
+        if (grade === 'good') setGems((g) => g + 1);
+        const combo = grade === 'good' ? comboEvent(trailingRun(next)) : null;
+        playFeedback(combo ?? 'correct');
+      } else {
+        playFeedback('correct');
+      }
       speakSequence([
         { text: t('mini.right'), language: uiLang },
         { text: word(activity.target), language: course.targetLang },
@@ -306,6 +330,24 @@ function Session({ profileId, courseId, worldId, onPlayAgain }: SessionProps) {
           image={image}
           onTap={tapReadWord}
         />
+      ) : activity.kind === 'shadow' ? (
+        <ShadowGame
+          options={activity.options}
+          target={activity.target}
+          choice={choice}
+          label={label}
+          image={image}
+          onPick={answer}
+        />
+      ) : activity.kind === 'balloon' ? (
+        <BalloonGame
+          options={activity.options}
+          target={activity.target}
+          choice={choice}
+          label={label}
+          image={image}
+          onPick={answer}
+        />
       ) : activity.kind === 'basket' ? (
         <BasketGame
           options={activity.options}
@@ -421,6 +463,77 @@ function ReadGame({ options, target, choice, selected, word, image, onTap }: Rea
           </Shake>
         ))}
       </View>
+    </View>
+  );
+}
+
+/** See a picture (its word is said), tap its shadow among three. */
+function ShadowGame({ options, target, choice, label, image, onPick }: ChoiceProps) {
+  const { width } = useWindowDimensions();
+  const pictureSize = Math.min(width - space.xl * 2, 170);
+  const size = Math.min((width - space.xl * 2 - space.md * 2) / 3, 130);
+  return (
+    <View style={styles.read}>
+      <Bounce trigger={choice.solved}>
+        <PictureCard
+          image={image(target)}
+          label={label(target)}
+          size={pictureSize}
+          state={choice.solved ? 'right' : 'idle'}
+          disabled
+          onPress={() => undefined}
+        />
+      </Bounce>
+      <View style={styles.row}>
+        {options.map((id) => (
+          <Shake key={id} trigger={choice.wrong.includes(id) ? choice.wrong.indexOf(id) + 1 : 0}>
+            <Bounce trigger={choice.solved && id === target}>
+              <PictureCard
+                image={image(id)}
+                label={label(id)}
+                size={size}
+                state={pictureState(id, target, choice)}
+                disabled={choice.solved}
+                // The right shadow turns into the picture once found.
+                silhouette={!(choice.solved && id === target)}
+                onPress={() => onPick(id)}
+              />
+            </Bounce>
+          </Shake>
+        ))}
+      </View>
+    </View>
+  );
+}
+
+/** Hear a word, pop the balloon carrying its picture. */
+function BalloonGame({ options, target, choice, label, image, onPick }: ChoiceProps) {
+  const { width } = useWindowDimensions();
+  const balloonWidth = Math.min((width - space.xl * 2 - space.xl) / 2, 150);
+  return (
+    <View style={styles.balloons}>
+      {options.map((id, i) => (
+        <Shake key={id} trigger={choice.wrong.includes(id) ? choice.wrong.indexOf(id) + 1 : 0}>
+          <Balloon
+            image={image(id)}
+            label={label(id)}
+            width={balloonWidth}
+            tone={BALLOON_TONES[i % BALLOON_TONES.length]}
+            index={i}
+            state={
+              choice.solved && id === target
+                ? 'popped'
+                : choice.wrong.includes(id)
+                  ? 'wrong'
+                  : showHint(choice) && id === target
+                    ? 'hint'
+                    : 'idle'
+            }
+            disabled={choice.solved}
+            onPress={() => onPick(id)}
+          />
+        </Shake>
+      ))}
     </View>
   );
 }
@@ -551,6 +664,7 @@ function Summary({
     return speakSequence(said);
   }, [said]);
   const size = Math.min((width - space.xl * 2 - space.md * 2) / 3, 120);
+  const cheerSize = Math.min((width - space.xl * 2) / 3, 150);
   return (
     <>
       <Screen
@@ -569,7 +683,8 @@ function Summary({
         <View style={styles.cheer}>
           {(['zeynep', 'nehir', 'kerem'] as const).map((id) => {
             const { Component } = CHARACTERS[id];
-            return <Component key={id} size={150} expression="happy" />;
+            // Three side by side must fit a small phone too.
+            return <Component key={id} size={cheerSize} expression="happy" />;
           })}
         </View>
         <ThemedText variant="title" accessibilityRole="header" style={styles.center}>
@@ -612,6 +727,13 @@ const styles = StyleSheet.create({
     flexWrap: 'wrap',
     justifyContent: 'center',
     gap: space.lg,
+  },
+  balloons: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    justifyContent: 'center',
+    columnGap: space.xl,
+    rowGap: space.md,
   },
   basketGame: {
     gap: space.xxl,

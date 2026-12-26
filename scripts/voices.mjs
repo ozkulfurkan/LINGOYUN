@@ -37,6 +37,8 @@ const LINE_KEYS = [
   'mini.basket',
   'mini.read',
   'mini.memory',
+  'mini.shadow',
+  'mini.balloon',
   'mini.right',
   'mini.tryAgain',
   'mini.done',

@@ -286,6 +286,25 @@ Etiketler: **BULUT** (bulutta doğrulanabilir) · **CİHAZ** (gerçek cihaz test
     7. Çocuk gözüyle: çıkartmalar yeterince büyük ve "kazanılmış" hissi veriyor mu? 50 yerli sayfa kaydırması sorun mu?
     8. Koyu ve açık sistem modunda çıkartmaların beyaz kenarı ve boş yerler görünüyor mu?
 
+- [~] **LNG-47** CİHAZ — 2–7 yaşta görsel oyunlar öne: **Gölgesini bul** ve **Balonu patlat**; sürüm 1.0 öncesi gözden geçirme (Furkan, 2026-12-26: "yeni oyunlar oluştur, 2–7 yaş için görsel oyunları ön plana çıkar, hataları gider, kararlı sürüm").
+  - ✅ Gölgesini bul: üstte renkli resim (kelimesi söylenir), altta 3 gölge; doğru gölgeye dokununca gölge resme döner. Her kil çizim, SVG renk süzgeciyle (`feColorMatrix`) tek renk gölgeye çevrilir (`SilhouetteContext`, `src/components/art/clay.tsx`); yeni çizim gerekmez. Renkler ve vücut dünyasında gölgeler birbirine benzediği için orada bu oyun yerine "resmi bul" gelir. Şekil eşleştirme olduğu için aralıklı tekrar destesine yazılmaz.
+  - ✅ Balonu patlat: kelimeyi duy, doğru resmi taşıyan balona dokun; 4 kil balon yavaşça süzülür (uçup gitmez, süre yok), doğrusu büyüyüp kaybolur, yanlış balon sallanır ve solar, 2 yanlıştan sonra doğrusu kalın kenarla parlar. `src/components/mini/Balloon.tsx`.
+  - ✅ Oturum artık 9 etkinlik, resimli oyunlar önde: resmi bul, gölge, balon, sepet, hafıza, resmi bul, kelimeyi bul (okuma oyunu tek ve sonlarda), gölge, balon.
+  - ✅ Sesler: yeni yönergeler ("Gölgesini bul!", "Balonu patlat!") henüz kaydedilmedi; kaydedilene kadar kayıtlı "Hangisi?" söylenir (tek ses, karışık ses yok). `npm run voices` çalıştırılınca yeni satırlar kaydedilir ve kendiliğinden kullanılır.
+  - ✅ Hata düzeltmeleri: kilitli aile, ücretsiz ilk oturumdan sonra bir dünyayı doğrudan açamaz (oyun ekranı girişte erişimi denetler); tur sonundaki üç karakter küçük telefonlara sığacak kadar küçülür (3 × 150 = 450 pt, iPhone ekranından genişti).
+  - ✅ Mağaza metni (App Store TR/EN): 2–7 yaş oyun listesine gölge ve balon eklendi.
+  - Önizleme: `docs/art-direction/mini-games-shadow-balloon.png` (üstte renkli resim ve gölgeler, altta balonlar; biri ipucu kenarıyla).
+  - Gözden geçirme notları (değişiklik gerekmedi): yerleştirme testi yetişkini en fazla A2'ye, çocuğu L3'e yerleştiriyor; yol yetişkinde B1'in iki temasına kadar, çocukta L3'e kadar. İçerik: 7–12 yaş 20 tema (L1 8, L2 7, L3 5), yetişkin 27 tema (A1 13, A2 12, B1 2), 2–7 yaş 6 dünya × 50 kelime. L4–L10 ve B2–C1 temaları henüz yok (sonraki sürüm).
+  - Derleme: yeni yerel paket yok, ama sürüm için yeni bir production derlemesi gerekir.
+  - Cihazda nasıl test edilir:
+    1. 2–7 profiliyle Hayvanlar'ı aç: ikinci etkinlik gölge oyunu olmalı. Altta 3 düz renkli gölge görünüyor mu (renkli değil)? Gölgeler gerçekten resmin şeklinde mi? Doğruya dokununca gölge renkli resme dönmeli.
+    2. Üçüncü etkinlik balonlar: 4 balon yavaşça aşağı yukarı süzülmeli, birbirinden farklı zamanda. Doğru balon büyüyüp kaybolmalı; yanlış balon sallanmalı ve solmalı; iki yanlıştan sonra doğrusu kalın kenarla parlamalı.
+    3. Renkler ve şekiller ya da Vücudum dünyasında gölge oyunu hiç çıkmamalı.
+    4. Bir oturumu bitir: 9 etkinlik, sonda üç karakter ekrana sığmalı (iPhone SE dahil), çıkartmalar gelmeli.
+    5. Erişilebilirlik → Hareketi Azalt açıkken balonlar süzülmemeli, doğru balon yalnızca solarak kaybolmalı.
+    6. Deneme başlatılmamış yeni bir profille bir oturum bitir, ana ekrana dön: kilit ekranı görünmeli.
+    7. Düşük seviye bir Android telefonda balonlar takılmadan süzülüyor mu, gölgeler doğru çiziliyor mu (SVG süzgeci)?
+
 ## Faz 7 — Yayın
 
 - [x] **LNG-35** BULUT — Gizlilik politikası taslağı (KVKK, COPPA, GDPR-K), mağaza metinleri TR + EN.

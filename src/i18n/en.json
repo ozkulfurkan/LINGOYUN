@@ -401,6 +401,8 @@
     "emptySlot": "Empty spot",
     "pageFull": "The page is full! Well done!",
     "pageLabel": "{{world}} page, {{count}} stickers",
-    "back": "Back"
+    "back": "Back",
+    "shadow": "Find its shadow!",
+    "balloon": "Pop the balloon!"
   }
 }

@@ -68,6 +68,8 @@ export const artPalette = {
   /** Soft contact shadow under every picture. */
   shadow: kids.text,
   shadowOpacity: 0.15,
+  /** One flat colour for a picture's shadow shape ("find the shadow" game). */
+  silhouette: kids.text,
 } as const;
 
 export type ArtToneName = keyof typeof artPalette.tones;
