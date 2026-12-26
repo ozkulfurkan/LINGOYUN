@@ -62,7 +62,7 @@ type Fill = (tone: Tone) => string;
 const isWild = (tone: Tone): tone is WildToneName => Object.hasOwn(wildTones, tone);
 
 /** WordCanvas that also knows the derived tones; `ref(name)` makes unique clip ids. */
-function WildCanvas({
+export function WildCanvas({
   size,
   tones,
   shadowWidth,
@@ -96,11 +96,11 @@ function WildCanvas({
 }
 
 /** Flat colour of a tone (for far legs, spots, stripes). */
-const flat = (tone: Tone, stop: keyof ClayTone = 'face') =>
+export const flat = (tone: Tone, stop: keyof ClayTone = 'face') =>
   isWild(tone) ? wildTones[tone][stop] : T[tone][stop];
 
 /** Round dark eye with one white sparkle, the same on every animal. */
-function Eye({ cx, cy, r = 3.6 }: { cx: number; cy: number; r?: number }) {
+export function Eye({ cx, cy, r = 3.6 }: { cx: number; cy: number; r?: number }) {
   return (
     <G>
       <Circle cx={cx} cy={cy} r={r} fill={ink} />
@@ -109,7 +109,17 @@ function Eye({ cx, cy, r = 3.6 }: { cx: number; cy: number; r?: number }) {
   );
 }
 
-function Cheeks({ y, dx, cx = 50, r = 4 }: { y: number; dx: number; cx?: number; r?: number }) {
+export function Cheeks({
+  y,
+  dx,
+  cx = 50,
+  r = 4,
+}: {
+  y: number;
+  dx: number;
+  cx?: number;
+  r?: number;
+}) {
   return (
     <G opacity={0.55}>
       <Ellipse cx={cx - dx} cy={y} rx={r} ry={r * 0.65} fill={cheek} />
@@ -146,7 +156,7 @@ function Smile({
 }
 
 /** Rounded stroke used for tails, necks and tentacles. */
-function Limb({ d, color, width }: { d: string; color: string; width: number }) {
+export function Limb({ d, color, width }: { d: string; color: string; width: number }) {
   return (
     <Path
       d={d}
@@ -160,7 +170,7 @@ function Limb({ d, color, width }: { d: string; color: string; width: number }) 
 }
 
 /** Sitting body seen from the front (same shape as the pilot cat and dog). */
-const SIT_BODY =
+export const SIT_BODY =
   'M50 52 C32 52 26 68 27 80 C28 89 34 92 41 92 L59 92 C66 92 72 89 73 80 C74 68 68 52 50 52 Z';
 
 // ---------------------------------------------------------------- savanna

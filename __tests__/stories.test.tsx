@@ -64,6 +64,18 @@ describe('story mode', () => {
     expect(loadReadStories(profile.id, 'tr-en')).toEqual([STORY.id]);
   });
 
+  it('a moving story keeps its picture in view while it is read to the end', async () => {
+    seedKid();
+    await renderRouter(ROUTES, { initialUrl: '/stories/read?id=kid.lion_mouse' });
+    const stage = () => screen.queryByTestId('story-stage', { includeHiddenElements: true });
+    expect(stage()).toBeTruthy();
+    expect(screen.getAllByLabelText(i18n.t('game.close'))).toHaveLength(1);
+    await fireEvent.press(screen.getByLabelText('Dinle'));
+    for (let i = 0; i < 40; i++) await flush();
+    expect(screen.getByText('Hikâyeyi bitirdin!')).toBeTruthy();
+    expect(stage()).toBeTruthy();
+  });
+
   it('shows a word’s meaning in a bubble', async () => {
     seedKid();
     await renderRouter(ROUTES, { initialUrl: `/stories/read?id=${STORY.id}` });

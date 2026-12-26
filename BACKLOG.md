@@ -427,7 +427,15 @@ Etiketler: **BULUT** (bulutta doğrulanabilir) · **CİHAZ** (gerçek cihaz test
     3. 1. aşamayı bitir: yalnızca 1–5 sorulmalı, sonunda yıldız ve "Sonraki aşama" düğmesi gelmeli.
     4. Ayarlar → "Konuları seç": bir konuyu kapat, birini aç; ana sayfa değişmeli. "Kendiliğinden açılsın" eski hâline döndürmeli.
     5. Aşamaların zorluğu çocuğa uygun mu, bir oturum uzun geliyor mu?
-- [ ] **LNG-59** CİHAZ — Çocuk hikâyeleri hareketli olsun (Furkan, 2026-12-26: "çocuk hikâyelerini animasyon haline getirelim"). Sahneler kil tarzı SVG + Reanimated; okunan cümleyle birlikte canlanır (zamanlar `timings.json`'da). Önce tek hikâyeyle örnek, Furkan beğenirse kalan 11'i.
+- [~] **LNG-59** CİHAZ — Çocuk hikâyeleri hareketli olsun (Furkan, 2026-12-26: "çocuk hikâyelerini animasyon haline getirelim").
+  - ✅ Örnek hikâye: "The Lion and the Mouse". 16 cümlenin her birine bir sahne; sahne, ses o cümleye gelince başlar. Sahne metnin üstünde sabit durur, duraklatınca hareket de durur.
+  - ✅ Ortak motor: sahne verisi `src/features/stories/scenes.ts`, çizimler `src/components/story/`. Yeni hikâye = yeni sahne listesi + çizimler.
+  - Kalan: Furkan örneği beğenirse diğer 11 hikâye.
+  - Cihazda nasıl test edilir:
+    1. 7–12 profilinde "The Lion and the Mouse" hikâyesini aç, "Dinle"ye bas: sahneler sesle aynı anda değişmeli.
+    2. Hikâye boyunca hareket akıcı mı, takılma var mı?
+    3. Duraklat, devam et, "Yavaş"ı dene: sahne doğru cümlede kalmalı.
+    4. Metni kaydırınca sahne yerinde kalmalı; kelimeye dokununca balon eskisi gibi açılmalı.
 
 ## Faz 7 — Yayın
 

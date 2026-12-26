@@ -15,6 +15,8 @@ import { ScreenGlow } from './illustrations';
 type Props = {
   /** Fixed at the bottom, above the keyboard. */
   footer?: ReactNode;
+  /** Fixed at the top, edge to edge; the body scrolls under it. */
+  top?: ReactNode;
   /** Runs edge to edge above the scrolling content. */
   hero?: ReactNode;
   /** Drawn over the whole screen, e.g. a word bubble; touches pass through empty space. */
@@ -25,7 +27,7 @@ type Props = {
 };
 
 /** Page frame: themed background, safe areas, scrolling body, fixed footer. */
-export function Screen({ footer, hero, overlay, scrollRef, children }: Props) {
+export function Screen({ footer, top, hero, overlay, scrollRef, children }: Props) {
   const { colors } = useTheme();
   return (
     <View style={[styles.fill, { backgroundColor: colors.background }]}>
@@ -36,6 +38,7 @@ export function Screen({ footer, hero, overlay, scrollRef, children }: Props) {
         {/* The app draws edge to edge on both platforms, so the window does not
             resize for the keyboard on Android either: padding works on both. */}
         <KeyboardAvoidingView behavior="padding" style={styles.fill}>
+          {top}
           <ScrollView
             ref={scrollRef}
             style={styles.fill}

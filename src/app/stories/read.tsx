@@ -4,6 +4,7 @@ import { useTranslation } from 'react-i18next';
 import {
   StyleSheet,
   Text,
+  useWindowDimensions,
   View,
   type GestureResponderEvent,
   type ScrollViewInstance,
@@ -17,6 +18,7 @@ import { PrimaryButton } from '@/components/PrimaryButton';
 import { Screen } from '@/components/Screen';
 import { SecondaryButton } from '@/components/SecondaryButton';
 import { ThemedText } from '@/components/ThemedText';
+import { StoryStage } from '@/components/story/StoryStage';
 import { WordBubble } from '@/components/WordBubble';
 import { findStory, storyDictionary } from '@/content/stories';
 import { narrationOf } from '@/content/stories/audio';
@@ -26,6 +28,9 @@ import {
   lookupWord,
   markRead,
   phraseAt,
+  sceneOf,
+  shotAt,
+  STAGE_HEIGHT,
   storySentences,
   tokenize,
   type Story,
@@ -35,6 +40,9 @@ import { levelName } from '@/lib/levelName';
 import { narrate, readAloud, speak, stopSpeaking } from '@/lib/speech';
 import { loadReadStories, saveReadStories } from '@/storage/stories';
 import { space, stroke, touchTarget, useTheme } from '@/theme';
+
+/** Largest part of the screen's height a moving picture may take. */
+const STAGE_SHARE = 0.36;
 
 /** Story mode: the text is read aloud, the sentence being read is marked (LNG-50). */
 export default function StoryScreen() {
@@ -71,6 +79,8 @@ function Reader({
   const paragraphY = useRef<number[]>([]);
   const dictionary = storyDictionary();
   const narration = narrationOf(story.id);
+  const scene = sceneOf(story.id);
+  const { width, height } = useWindowDimensions();
 
   // Leaving the screen stops the voice.
   useEffect(() => stopSpeaking, []);
@@ -149,6 +159,23 @@ function Reader({
   return (
     <Screen
       scrollRef={scrollRef}
+      top={
+        scene ? (
+          // Stays in view while the text scrolls; on a low screen it is narrower.
+          <View style={styles.stage}>
+            <StoryStage
+              storyId={story.id}
+              scene={scene}
+              shot={shotAt(scene, current, finished)}
+              playing={playing}
+              width={Math.min(width, (height * STAGE_SHARE * 100) / STAGE_HEIGHT)}
+            />
+            <View style={styles.closeOnStage}>
+              <CloseButton />
+            </View>
+          </View>
+        ) : null
+      }
       overlay={
         <View style={StyleSheet.absoluteFill} pointerEvents="box-none">
           {bubble ? (
@@ -213,12 +240,16 @@ function Reader({
         </View>
       }
     >
-      <View style={styles.header}>
-        <CloseButton />
-      </View>
-      <View style={styles.art}>
-        <StoryArt id={story.id} size={touchTarget.mini * 2.6} />
-      </View>
+      {scene ? null : (
+        <>
+          <View style={styles.header}>
+            <CloseButton />
+          </View>
+          <View style={styles.art}>
+            <StoryArt id={story.id} size={touchTarget.mini * 2.6} />
+          </View>
+        </>
+      )}
       <ThemedText variant="label" color="accentText">
         {`${levelName(t, story.band)} · ${story.summary}`}
       </ThemedText>
@@ -275,6 +306,14 @@ function Reader({
 }
 
 const styles = StyleSheet.create({
+  stage: {
+    alignItems: 'center',
+  },
+  closeOnStage: {
+    position: 'absolute',
+    left: space.md,
+    top: space.md,
+  },
   header: {
     flexDirection: 'row',
   },
