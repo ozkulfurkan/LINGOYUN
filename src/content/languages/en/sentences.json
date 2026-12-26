@@ -7659,7 +7659,7 @@
   },
   "environment.s1_endangered": {
     "text": "Tigers are an endangered species.",
-    "alt": ["Tigers are endangered species."]
+    "alt": ["Tigers are endangered."]
   },
   "environment.s1_heat_wave": {
     "text": "We are having a terrible heat wave.",
@@ -7761,9 +7761,10 @@
     ]
   },
   "environment.s3_waste": {
-    "text": "Every family in our street produces several bags of waste each week, but only a small part of it is recycled.",
+    "text": "Every family on our street produces several bags of waste each week, but only a small part of it is recycled.",
     "alt": [
-      "Every family on our street produces several bags of waste each week, but only a small part of it is recycled.",
+      "Every family in our street produces several bags of waste each week, but only a small part of it is recycled.",
+      "Every family on our street produces several bags of waste every week, but only a small part of it is recycled.",
       "Every family in our street produces several bags of waste every week, but only a small part of it is recycled."
     ]
   },
@@ -8079,11 +8080,12 @@
     "alt": ["I could not agree more with you."]
   },
   "opinions.s1_fair_point": {
-    "text": "That is a fair point, I admit.",
+    "text": "That's a fair point, I admit.",
     "alt": [
-      "That's a fair point, I admit.",
+      "That is a fair point, I admit.",
       "I admit that is a fair point.",
-      "I admit that's a fair point."
+      "I admit that's a fair point.",
+      "Fair point, I admit."
     ]
   },
   "opinions.s1_doubt": {
@@ -8163,7 +8165,8 @@
   "opinions.s3_therefore": {
     "text": "Prices have risen much faster than salaries this year, and therefore many families are struggling to pay their bills.",
     "alt": [
-      "Prices have risen much faster than salaries this year, therefore many families are struggling to pay their bills.",
+      "Prices have risen much faster than salaries this year",
+      "therefore, many families are struggling to pay their bills.",
       "This year prices have risen much faster than salaries, and therefore many families are struggling to pay their bills."
     ]
   },
@@ -8838,8 +8841,11 @@
     "alt": ["Kerem plays the drum and keeps the beat for the whole class."]
   },
   "kid_music_art.s3_movie": {
-    "text": "This movie has a happy melody, and we sing it all day.",
+    "text": "This movie has a happy tune, and we sing it all day.",
     "alt": [
+      "This movie has a happy tune and we sing it all day.",
+      "This film has a happy tune, and we sing it all day.",
+      "This movie has a happy melody, and we sing it all day.",
       "This movie has a happy melody and we sing it all day.",
       "This film has a happy melody, and we sing it all day."
     ]
@@ -8924,8 +8930,8 @@
     "alt": ["There are lots of craters on the moon.", "The moon has many craters."]
   },
   "kid_space.s2_planets": {
-    "text": "Nehir knows the names of all planets.",
-    "alt": ["Nehir knows the names of all the planets."]
+    "text": "Nehir knows the names of all the planets.",
+    "alt": ["Nehir knows the names of all planets."]
   },
   "kid_space.s3_orbit": {
     "text": "The Earth moves in a big orbit around the sun every year.",
@@ -8967,5 +8973,26 @@
   "kid_space.s3_sunrise": {
     "text": "We wake up early to watch the sunrise from the hill.",
     "alt": ["We get up early to watch the sunrise from the hill."]
+  },
+  "environment.s3_smoke": {
+    "text": "For years, black smoke from the old factory polluted the air in our small town.",
+    "alt": [
+      "For years black smoke from the old factory polluted the air in our small town.",
+      "Black smoke from the old factory polluted the air in our small town for years."
+    ]
+  },
+  "environment.s3_oil": {
+    "text": "When the ship hit the rocks, oil spilled into the sea and damaged the beaches along the whole coast.",
+    "alt": [
+      "When the ship hit the rocks oil spilled into the sea and damaged the beaches along the whole coast.",
+      "When the ship hit the rocks, oil spilled into the sea and damaged the beaches along the entire coast."
+    ]
+  },
+  "kid_space.s3_spacewalk": {
+    "text": "During the spacewalk, the astronaut fixes a broken part of the space station.",
+    "alt": [
+      "During the spacewalk the astronaut fixes a broken part of the space station.",
+      "During the spacewalk, the astronaut repairs a broken part of the space station."
+    ]
   }
 }

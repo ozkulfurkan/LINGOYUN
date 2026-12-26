@@ -30,14 +30,14 @@ kid_space.milky_way|Milky Way|the Milky Way|Samanyolu|
 kid_space.solar_system|solar system|the solar system|Güneş Sistemi|
 kid_space.universe|universe|the universe|evren|kâinat
 kid_space.black_hole|black hole||kara delik|
-kid_space.constellation|constellation||takımyıldızı|takımyıldız
+kid_space.ufo|UFO|flying saucer|uçan daire|UFO
 kid_space.orbit|orbit||yörünge|
 kid_space.crater|crater||krater|
 kid_space.gravity|gravity||yer çekimi|yerçekimi;kütle çekimi
 kid_space.oxygen|oxygen||oksijen|
 kid_space.space_shuttle|space shuttle||uzay mekiği|
-kid_space.observatory|observatory||gözlemevi|rasathane
-kid_space.astronomer|astronomer||gök bilimci|gökbilimci;astronom
+kid_space.spacewalk|spacewalk|space walk|uzay yürüyüşü|
+kid_space.moonlight|moonlight||ay ışığı|
 kid_space.sunrise|sunrise||gün doğumu|güneşin doğuşu
 kid_space.sunset|sunset||gün batımı|güneşin batışı
 kid_space.countdown|countdown||geri sayım|
@@ -64,14 +64,14 @@ kid_space.s2_saturn|Saturn has beautiful rings around it.|Saturn has pretty ring
 kid_space.s2_spacesuit|The astronaut puts on a white spacesuit.|The astronaut puts a white spacesuit on.;The astronaut puts on a white space suit.|Astronot beyaz bir uzay giysisi giyer.|Astronot beyaz bir uzay giysisi giyiyor.;Astronot beyaz uzay giysisini giyer.
 kid_space.s2_sunset|The sky is orange and pink at sunset.|At sunset the sky is orange and pink.;At sunset, the sky is orange and pink.|Gün batımında gökyüzü turuncu ve pembe.|Gün batımında gökyüzü turuncu ve pembedir.;Gün batımında gök turuncu ve pembe.|orange;pink
 kid_space.s2_crater|There are many craters on the moon.|There are lots of craters on the moon.;The moon has many craters.|Ay'da birçok krater var.|Ay'da pek çok krater var.;Ay'da çok krater var.
-kid_space.s2_planets|Nehir knows the names of all planets.|Nehir knows the names of all the planets.|Nehir bütün gezegenlerin adlarını bilir.|Nehir tüm gezegenlerin isimlerini bilir.;Nehir bütün gezegenlerin isimlerini biliyor.;Nehir bütün gezegenlerin adlarını biliyor.
+kid_space.s2_planets|Nehir knows the names of all the planets.|Nehir knows the names of all planets.|Nehir bütün gezegenlerin adlarını bilir.|Nehir tüm gezegenlerin isimlerini bilir.;Nehir bütün gezegenlerin isimlerini biliyor.;Nehir bütün gezegenlerin adlarını biliyor.
 
 @sentences 3
 kid_space.s3_orbit|The Earth moves in a big orbit around the sun every year.|Every year the Earth moves in a big orbit around the sun.;The Earth moves in a big orbit around the Sun every year.|Dünya her yıl Güneş'in etrafındaki büyük yörüngesinde döner.|Dünya her yıl Güneş'in çevresindeki büyük yörüngesinde döner.;Dünya her yıl Güneş'in etrafında büyük bir yörüngede döner.
 kid_space.s3_oxygen|Astronauts need oxygen because there is no air in space.|Astronauts need oxygen because there's no air in space.|Astronotların oksijene ihtiyacı var çünkü uzayda hava yok.|Astronotlar oksijene ihtiyaç duyar çünkü uzayda hava yoktur.;Astronotların oksijene ihtiyacı vardır çünkü uzayda hava yoktur.
 kid_space.s3_milky_way|Our sun is one of many stars in the Milky Way.|Our Sun is one of many stars in the Milky Way.|Güneşimiz Samanyolu'ndaki birçok yıldızdan biridir.|Güneşimiz Samanyolu'ndaki pek çok yıldızdan biridir.;Güneşimiz Samanyolu'ndaki birçok yıldızdan biri.
-kid_space.s3_observatory|At the observatory, the astronomer shows us a comet through the telescope.|At the observatory the astronomer shows us a comet through the telescope.|Gözlemevinde gök bilimci bize teleskopla bir kuyruklu yıldız gösterir.|Gözlemevinde gökbilimci bize teleskopla bir kuyruklu yıldız gösterir.;Gözlemevinde astronom bize teleskopla bir kuyruklu yıldız gösteriyor.;Gözlemevinde gökbilimci bize teleskopla bir kuyruklu yıldız gösteriyor.
+kid_space.s3_spacewalk|During the spacewalk, the astronaut fixes a broken part of the space station.|During the spacewalk the astronaut fixes a broken part of the space station.;During the spacewalk, the astronaut repairs a broken part of the space station.|Uzay yürüyüşü sırasında astronot uzay istasyonunun bozuk bir parçasını tamir eder.|Uzay yürüyüşü sırasında astronot uzay istasyonunun bozuk bir parçasını onarır.;Uzay yürüyüşünde astronot uzay istasyonunun bozuk bir parçasını tamir eder.;Uzay yürüyüşü sırasında astronot uzay istasyonunun bozuk bir parçasını tamir ediyor.
 kid_space.s3_explore|Zeynep wants to explore Mars in a big spaceship one day.|One day Zeynep wants to explore Mars in a big spaceship.;One day, Zeynep wants to explore Mars in a big spaceship.|Zeynep bir gün büyük bir uzay gemisiyle Mars'ı keşfetmek istiyor.|Zeynep bir gün koca bir uzay gemisiyle Mars'ı keşfetmek istiyor.;Zeynep bir gün büyük bir uzay gemisiyle Mars'ı keşfetmek ister.
-kid_space.s3_gravity|Without gravity, your pencil and your book float in the air.|Without gravity your pencil and your book float in the air.|Yer çekimi olmasa kalemin ve kitabın havada süzülür.|Yerçekimi olmasa kalemin ve kitabın havada süzülür.;Yer çekimi olmadan kalemin ve kitabın havada süzülür.
+kid_space.s3_gravity|Without gravity, your pencil and your book float in the air.|Without gravity your pencil and your book float in the air.|Yer çekimi olmadan kalemin ve kitabın havada süzülür.|Yerçekimi olmadan kalemin ve kitabın havada süzülür.;Yer çekimi olmasaydı kalemin ve kitabın havada süzülürdü.;Yer çekimi olmasa kalemin ve kitabın havada süzülür.;Yerçekimi olmasa kalemin ve kitabın havada süzülür.
 kid_space.s3_black_hole|Nobody can see a black hole because it is very dark.|Nobody can see a black hole because it's very dark.;No one can see a black hole because it is very dark.|Kara delik çok karanlık olduğu için kimse onu göremez.|Kara delik çok karanlık olduğu için onu kimse göremez.;Kimse kara deliği göremez çünkü çok karanlıktır.
 kid_space.s3_sunrise|We wake up early to watch the sunrise from the hill.|We get up early to watch the sunrise from the hill.|Gün doğumunu tepeden izlemek için erken uyanırız.|Gün doğumunu tepeden izlemek için erken kalkarız.;Tepeden gün doğumunu izlemek için erken kalkarız.;Gün doğumunu tepeden izlemek için erkenden uyanırız.

@@ -3490,8 +3490,8 @@
     "alt": ["gücü yetmek"]
   },
   "work_tech.team": {
-    "text": "ekip",
-    "alt": ["takım"]
+    "text": "takım",
+    "alt": ["ekip"]
   },
   "work_tech.contract": {
     "text": "sözleşme",
@@ -3753,7 +3753,7 @@
   },
   "actions_2.practice": {
     "text": "pratik yapmak",
-    "alt": ["alıştırma yapmak"]
+    "alt": ["alıştırma yapmak", "antrenman yapmak", "çalışmak"]
   },
   "actions_2.relax": {
     "text": "rahatlamak"
@@ -4770,8 +4770,8 @@
     "text": "terfi"
   },
   "work_career.training": {
-    "text": "iş eğitimi",
-    "alt": ["eğitim", "kurs"]
+    "text": "mesleki eğitim",
+    "alt": ["eğitim", "iş eğitimi", "hizmet içi eğitim", "kurs"]
   },
   "work_career.qualification": {
     "text": "nitelik",
@@ -4964,7 +4964,7 @@
   },
   "money_banking.wealthy": {
     "text": "varlıklı",
-    "alt": ["hali vakti yerinde"]
+    "alt": ["hali vakti yerinde", "zengin"]
   },
   "money_banking.economy": {
     "text": "ekonomi"
@@ -5063,8 +5063,8 @@
     "alt": ["ev faturaları"]
   },
   "housing.gas": {
-    "text": "doğalgaz",
-    "alt": ["doğal gaz"]
+    "text": "doğal gaz",
+    "alt": ["doğalgaz"]
   },
   "housing.plumber": {
     "text": "tesisatçı",
@@ -5097,7 +5097,7 @@
   },
   "housing.cozy": {
     "text": "sıcacık",
-    "alt": ["şirin"]
+    "alt": ["şirin", "sıcak", "rahat"]
   },
   "housing.location": {
     "text": "konum",
@@ -5215,7 +5215,7 @@
   },
   "media_news.audience": {
     "text": "izleyiciler",
-    "alt": ["seyirci", "dinleyiciler"]
+    "alt": ["izleyici", "seyirci", "seyirciler", "dinleyiciler", "dinleyici"]
   },
   "media_news.episode": {
     "text": "bölüm"
@@ -5330,7 +5330,7 @@
   },
   "environment.waste": {
     "text": "atık",
-    "alt": ["atıklar"]
+    "alt": ["atıklar", "çöp"]
   },
   "environment.flood": {
     "text": "sel",
@@ -5467,7 +5467,7 @@
   },
   "education.study": {
     "text": "ders çalışmak",
-    "alt": ["okumak"]
+    "alt": ["okumak", "çalışmak"]
   },
   "education.dictionary": {
     "text": "sözlük"
@@ -5567,11 +5567,11 @@
   },
   "education.pass": {
     "text": "sınavı geçmek",
-    "alt": ["sınavı vermek"]
+    "alt": ["sınavı vermek", "sınavdan geçmek", "geçmek", "sınavı kazanmak"]
   },
   "education.native_language": {
-    "text": "ana dil",
-    "alt": ["anadil"]
+    "text": "ana dili",
+    "alt": ["anadili", "anadil", "ana dil"]
   },
   "education.online_learning": {
     "text": "uzaktan eğitim",
@@ -5826,8 +5826,8 @@
     "alt": ["sonuna kadar katılıyorum", "çok haklısın"]
   },
   "opinions.fair_point": {
-    "text": "haklı bir nokta",
-    "alt": ["yerinde bir tespit"]
+    "text": "yerinde bir tespit",
+    "alt": ["haklı bir nokta", "haklısın"]
   },
   "opinions.oppose": {
     "text": "karşı çıkmak",
@@ -6025,8 +6025,8 @@
     "text": "mahkeme"
   },
   "law_official.judge": {
-    "text": "hakim",
-    "alt": ["hâkim", "yargıç"]
+    "text": "hâkim",
+    "alt": ["hakim", "yargıç"]
   },
   "law_official.witness": {
     "text": "tanık",
@@ -6044,8 +6044,8 @@
     "alt": ["cezaevi"]
   },
   "law_official.arrest": {
-    "text": "tutuklamak",
-    "alt": ["gözaltına almak"]
+    "text": "gözaltına almak",
+    "alt": ["tutuklamak", "yakalamak"]
   },
   "law_official.evidence": {
     "text": "kanıt",
@@ -6065,7 +6065,8 @@
     "text": "ceza"
   },
   "law_official.sue": {
-    "text": "dava açmak"
+    "text": "dava açmak",
+    "alt": ["dava etmek"]
   },
   "law_official.trial": {
     "text": "duruşma",
@@ -6577,5 +6578,29 @@
   },
   "kid_space.explore": {
     "text": "keşfetmek"
+  },
+  "environment.smoke": {
+    "text": "duman"
+  },
+  "environment.plastic_bag": {
+    "text": "plastik poşet",
+    "alt": ["naylon poşet", "poşet"]
+  },
+  "environment.oil": {
+    "text": "petrol"
+  },
+  "environment.damage": {
+    "text": "zarar vermek",
+    "alt": ["hasar vermek"]
+  },
+  "kid_space.ufo": {
+    "text": "uçan daire",
+    "alt": ["UFO"]
+  },
+  "kid_space.spacewalk": {
+    "text": "uzay yürüyüşü"
+  },
+  "kid_space.moonlight": {
+    "text": "ay ışığı"
   }
 }

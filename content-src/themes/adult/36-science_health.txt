@@ -21,7 +21,7 @@ science_health.immune_system|immune system||bağışıklık sistemi|
 science_health.painkiller|painkiller|pain reliever;painkillers|ağrı kesici|
 science_health.antibiotic|antibiotic|antibiotics|antibiyotik|
 science_health.blood_pressure|blood pressure||tansiyon|kan basıncı
-science_health.specialist|specialist||uzman|uzman doktor
+science_health.specialist|specialist|expert;medical specialist|uzman|uzman doktor
 science_health.x_ray|X-ray|X ray;xray|röntgen|
 @kind word adjective
 science_health.pregnant|pregnant|expecting|hamile|

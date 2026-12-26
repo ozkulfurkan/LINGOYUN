@@ -41,7 +41,7 @@ actions_2.follow|follow||takip etmek|izlemek;peşinden gitmek
 actions_2.miss|miss||özlemek|
 actions_2.share|share||paylaşmak|
 actions_2.repeat|repeat||tekrarlamak|
-actions_2.practice|practice|practise|pratik yapmak|alıştırma yapmak
+actions_2.practice|practice|practise|pratik yapmak|alıştırma yapmak;antrenman yapmak;çalışmak
 actions_2.relax|relax||rahatlamak|
 actions_2.lie_down|lie down||uzanmak|
 

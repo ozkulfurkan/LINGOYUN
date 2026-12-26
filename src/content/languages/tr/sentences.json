@@ -5591,7 +5591,12 @@
   },
   "work_career.s1_quit": {
     "text": "İşinden neden ayrıldın?",
-    "alt": ["Neden işinden ayrıldın?", "İşini neden bıraktın?", "Neden işini bıraktın?"]
+    "alt": [
+      "Neden işinden ayrıldın?",
+      "İşini neden bıraktın?",
+      "Neden işini bıraktın?",
+      "İşten neden ayrıldın?"
+    ]
   },
   "work_career.s1_overtime": {
     "text": "Dün yine fazla mesai yaptım.",
@@ -5776,8 +5781,11 @@
     "alt": ["Masrafların gelirinden fazlaysa gerçekçi bir bütçe yapıp ona uymalısın."]
   },
   "money_banking.s3_worth": {
-    "text": "Büyükannemin tavan arasında sakladığı eski tablonun çok para değerinde olduğu ortaya çıktı.",
-    "alt": ["Büyükannemin tavan arasında sakladığı eski tablonun çok değerli olduğu ortaya çıktı."]
+    "text": "Büyükannemin tavan arasında sakladığı eski tablonun çok para ettiği ortaya çıktı.",
+    "alt": [
+      "Büyükannemin tavan arasında sakladığı eski tablonun çok değerli olduğu ortaya çıktı.",
+      "Büyükannemin tavan arasında sakladığı eski tablonun çok para değerinde olduğu ortaya çıktı."
+    ]
   },
   "money_banking.s3_amount": {
     "text": "Lütfen fişteki tutarın hesabınızdan çekilen tutarla aynı olduğunu kontrol edin.",
@@ -5816,8 +5824,11 @@
     "alt": ["Kombi yine bozuldu."]
   },
   "housing.s2_neighborhood": {
-    "text": "Çok parkı olan sakin bir mahallede yaşıyoruz.",
-    "alt": ["Parkı bol, sakin bir mahallede oturuyoruz."]
+    "text": "Bol parklı, sakin bir mahallede yaşıyoruz.",
+    "alt": [
+      "Parkı bol, sakin bir mahallede oturuyoruz.",
+      "Çok parkı olan sakin bir mahallede yaşıyoruz."
+    ]
   },
   "housing.s2_deposit": {
     "text": "Ev sahibi kırık bir pencere yüzünden depozitomuzu geri vermedi.",
@@ -5836,8 +5847,11 @@
     "alt": ["Lütfen kira sözleşmesini imzalamadan önce baştan sona dikkatlice okuyun."]
   },
   "housing.s2_attic": {
-    "text": "Kışlık kıyafetlerimizi ve eski oyuncakları tavan arasında saklıyoruz.",
-    "alt": ["Kışlık kıyafetlerimizi ve eski oyuncakları çatı katında tutuyoruz."]
+    "text": "Kışlık kıyafetlerimizi ve eski oyuncaklarımızı tavan arasında saklıyoruz.",
+    "alt": [
+      "Kışlık kıyafetlerimizi ve eski oyuncaklarımızı çatı katında tutuyoruz.",
+      "Kışlık kıyafetlerimizi ve eski oyuncakları tavan arasında saklıyoruz."
+    ]
   },
   "housing.s2_real_estate_agent": {
     "text": "Emlakçı bize tek bir öğleden sonrada beş daire gösterdi.",
@@ -5872,9 +5886,10 @@
     ]
   },
   "housing.s3_appliance": {
-    "text": "Kiraya tüm mutfak aletleri dahil, bu yüzden buzdolabı ya da çamaşır makinesi almana gerek kalmayacak.",
+    "text": "Kiraya tüm mutfak aletleri dâhil, bu yüzden buzdolabı ya da çamaşır makinesi almana gerek kalmayacak.",
     "alt": [
-      "Tüm mutfak aletleri kiraya dâhil, o yüzden buzdolabı veya çamaşır makinesi almak zorunda kalmayacaksın."
+      "Tüm mutfak aletleri kiraya dâhil, o yüzden buzdolabı veya çamaşır makinesi almak zorunda kalmayacaksın.",
+      "Kiraya tüm mutfak aletleri dahil, bu yüzden buzdolabı ya da çamaşır makinesi almana gerek kalmayacak."
     ]
   },
   "housing.s3_noise": {
@@ -6079,8 +6094,9 @@
     ]
   },
   "environment.s3_wildlife": {
-    "text": "Ormanlar yok edildiğinde orada yaşayan yaban hayatı yuvasını kaybeder ve çoğu zaman hayatta kalamaz.",
+    "text": "Ormanlar yok edildiğinde orada yaşayan yaban hayvanları yuvalarını kaybeder ve çoğu zaman hayatta kalamaz.",
     "alt": [
+      "Ormanlar yok edildiğinde orada yaşayan yaban hayatı yuvasını kaybeder ve çoğu zaman hayatta kalamaz.",
       "Ormanlar yok edilince oradaki yaban hayatı yuvasını kaybeder ve çoğu zaman hayatta kalamaz."
     ]
   },
@@ -6097,9 +6113,10 @@
     ]
   },
   "environment.s3_rainforest": {
-    "text": "Her yıl çiftliklere ve sığırlara yer açmak için yağmur ormanlarının büyük bir kısmı kesiliyor.",
+    "text": "Her yıl çiftliklere ve sığırlara yer açmak için geniş yağmur ormanı alanları kesiliyor.",
     "alt": [
-      "Her yıl çiftliklere ve büyükbaş hayvanlara yer açmak için geniş yağmur ormanı alanları kesiliyor."
+      "Her yıl çiftliklere ve büyükbaş hayvanlara yer açmak için geniş yağmur ormanı alanları kesiliyor.",
+      "Her yıl çiftliklere ve sığırlara yer açmak için çok büyük yağmur ormanı alanları kesiliyor."
     ]
   },
   "environment.s3_waste": {
@@ -6339,7 +6356,7 @@
   },
   "opinions.s1_fair_point": {
     "text": "Haklı bir nokta, kabul ediyorum.",
-    "alt": ["Kabul ediyorum, haklı bir nokta."]
+    "alt": ["Kabul ediyorum, haklı bir nokta.", "Haklısın, kabul ediyorum."]
   },
   "opinions.s1_doubt": {
     "text": "Bu plan konusunda şüphelerim var.",
@@ -6595,8 +6612,12 @@
     "alt": ["Bu formu doldurmanız ve ofise iki fotoğraf getirmeniz gerekiyor."]
   },
   "law_official.s2_arrest": {
-    "text": "Polis, bir dükkâna girmeye çalışan iki adamı tutukladı.",
-    "alt": ["Polis bir dükkana zorla girmeye çalışan iki adamı gözaltına aldı."]
+    "text": "Polis, bir dükkâna zorla girmeye çalışan iki adamı gözaltına aldı.",
+    "alt": [
+      "Polis bir dükkana zorla girmeye çalışan iki adamı gözaltına aldı.",
+      "Polis, bir dükkâna zorla girmeye çalışan iki adamı yakaladı.",
+      "Polis, bir dükkâna girmeye çalışan iki adamı tutukladı."
+    ]
   },
   "law_official.s2_evidence": {
     "text": "Suçu onun işlediğini kanıtlamak için yeterli delil yoktu.",
@@ -6659,9 +6680,10 @@
     ]
   },
   "law_official.s3_authorities": {
-    "text": "Yetkililer, vatandaşları kendini bankadan arıyormuş gibi tanıtan kimseyle kişisel bilgilerini paylaşmamaları konusunda uyardı.",
+    "text": "Yetkililer, vatandaşları bankadan aradığını söyleyen hiç kimseyle kişisel bilgilerini paylaşmamaları konusunda uyardı.",
     "alt": [
-      "Yetkililer, vatandaşları bankadan aradığını söyleyen hiç kimseyle kişisel bilgilerini paylaşmamaları için uyardı."
+      "Yetkililer, vatandaşları bankadan aradığını söyleyen hiç kimseyle kişisel bilgilerini paylaşmamaları için uyardı.",
+      "Yetkililer, vatandaşları kendini bankadan arıyormuş gibi tanıtan kimseyle kişisel bilgilerini paylaşmamaları konusunda uyardı."
     ]
   },
   "kid_sports.s1_play_soccer": {
@@ -6669,12 +6691,12 @@
     "alt": ["Futbol oynuyorum.", "Ben futbol oynarım."]
   },
   "kid_sports.s1_kerem_goal": {
-    "text": "Kerem gol atar!",
-    "alt": ["Kerem gol atıyor!", "Kerem gol atar.", "Kerem gol atıyor."]
+    "text": "Kerem gol atıyor!",
+    "alt": ["Kerem gol atar!", "Kerem gol atar.", "Kerem gol atıyor."]
   },
   "kid_sports.s1_win_race": {
-    "text": "Yarışı kazanırız!",
-    "alt": ["Yarışı kazanıyoruz!", "Yarışı kazanırız.", "Yarışı kazanıyoruz."]
+    "text": "Yarışı kazanıyoruz!",
+    "alt": ["Yarışı kazanırız!", "Yarışı kazanırız.", "Yarışı kazanıyoruz."]
   },
   "kid_sports.s1_nehir_tennis": {
     "text": "Nehir tenisi sever.",
@@ -7185,10 +7207,12 @@
     ]
   },
   "kid_space.s3_gravity": {
-    "text": "Yer çekimi olmasa kalemin ve kitabın havada süzülür.",
+    "text": "Yer çekimi olmadan kalemin ve kitabın havada süzülür.",
     "alt": [
-      "Yerçekimi olmasa kalemin ve kitabın havada süzülür.",
-      "Yer çekimi olmadan kalemin ve kitabın havada süzülür."
+      "Yerçekimi olmadan kalemin ve kitabın havada süzülür.",
+      "Yer çekimi olmasaydı kalemin ve kitabın havada süzülürdü.",
+      "Yer çekimi olmasa kalemin ve kitabın havada süzülür.",
+      "Yerçekimi olmasa kalemin ve kitabın havada süzülür."
     ]
   },
   "kid_space.s3_black_hole": {
@@ -7204,6 +7228,30 @@
       "Gün doğumunu tepeden izlemek için erken kalkarız.",
       "Tepeden gün doğumunu izlemek için erken kalkarız.",
       "Gün doğumunu tepeden izlemek için erkenden uyanırız."
+    ]
+  },
+  "environment.s3_smoke": {
+    "text": "Eski fabrikadan çıkan kara duman yıllarca küçük kasabamızın havasını kirletti.",
+    "alt": [
+      "Eski fabrikadan çıkan siyah duman yıllarca küçük kasabamızın havasını kirletti.",
+      "Yıllarca eski fabrikadan çıkan kara duman küçük kasabamızın havasını kirletti.",
+      "Yıllarca eski fabrikadan çıkan siyah duman küçük kasabamızın havasını kirletti."
+    ]
+  },
+  "environment.s3_oil": {
+    "text": "Gemi kayalara çarpınca denize petrol döküldü ve tüm kıyı boyunca plajlara zarar verdi.",
+    "alt": [
+      "Gemi kayalara çarptığında denize petrol döküldü ve tüm kıyı boyunca plajlara zarar verdi.",
+      "Gemi kayalara çarpınca denize petrol döküldü ve bütün kıyı boyunca plajlara zarar verdi.",
+      "Gemi kayalara çarpınca denize petrol döküldü ve tüm kıyı boyunca kumsallara zarar verdi."
+    ]
+  },
+  "kid_space.s3_spacewalk": {
+    "text": "Uzay yürüyüşü sırasında astronot uzay istasyonunun bozuk bir parçasını tamir eder.",
+    "alt": [
+      "Uzay yürüyüşü sırasında astronot uzay istasyonunun bozuk bir parçasını onarır.",
+      "Uzay yürüyüşünde astronot uzay istasyonunun bozuk bir parçasını tamir eder.",
+      "Uzay yürüyüşü sırasında astronot uzay istasyonunun bozuk bir parçasını tamir ediyor."
     ]
   }
 }

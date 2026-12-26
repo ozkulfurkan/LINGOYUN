@@ -11,7 +11,7 @@ meetings.postpone|postpone|put off|ertelemek|
 meetings.cancel|cancel||iptal etmek|
 @kind word noun
 meetings.feedback|feedback||geri bildirim|geri dönüş
-meetings.proposal|proposal||öneri|teklif
+meetings.proposal|proposal|suggestion;offer|öneri|teklif
 meetings.priority|priority||öncelik|
 @kind word adjective
 meetings.urgent|urgent||acil|
@@ -22,7 +22,7 @@ meetings.draft|draft||taslak|
 meetings.negotiate|negotiate||müzakere etmek|pazarlık etmek
 meetings.brainstorm|brainstorm||beyin fırtınası yapmak|
 @kind word noun
-meetings.objective|objective||amaç|hedef
+meetings.objective|objective|aim;goal;purpose|amaç|hedef
 @kind word verb
 meetings.delegate|delegate||görev devretmek|yetki devretmek;görev vermek
 meetings.collaborate|collaborate|cooperate;work together|iş birliği yapmak|birlikte çalışmak
@@ -38,13 +38,13 @@ meetings.compromise|compromise||orta yol|uzlaşma;taviz
 meetings.on_behalf_of|on behalf of||adına|namına
 meetings.in_charge_of|in charge of|responsible for|sorumlu|başında
 @kind word noun
-meetings.supervisor|supervisor||amir|yönetici
+meetings.supervisor|supervisor|boss;superior|amir|yönetici
 @kind word adjective
-meetings.efficient|efficient||verimli|etkin
-meetings.confidential|confidential||gizli|
+meetings.efficient|efficient|productive|verimli|etkin
+meetings.confidential|confidential|secret|gizli|
 @kind word verb
 meetings.approve|approve||onaylamak|
-meetings.reject|reject|turn down|geri çevirmek|reddetmek
+meetings.reject|reject|turn down;refuse|geri çevirmek|reddetmek
 meetings.implement|implement|put into practice|uygulamaya koymak|uygulamak;hayata geçirmek
 @kind word phrase
 meetings.behind_schedule|behind schedule||planın gerisinde|programın gerisinde;geride
@@ -55,7 +55,7 @@ meetings.workshop|workshop||atölye çalışması|atölye;çalıştay
 @kind word verb
 meetings.wrap_up|wrap up||toparlamak|bitirmek
 @kind word noun
-meetings.outcome|outcome||sonuç|netice
+meetings.outcome|outcome|result|sonuç|netice
 meetings.extension|extension|deadline extension|ek süre|süre uzatımı
 @kind word phrase
 meetings.set_up_a_meeting|set up a meeting|arrange a meeting;schedule a meeting|toplantı ayarlamak|toplantı düzenlemek

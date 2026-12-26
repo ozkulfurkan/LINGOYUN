@@ -15,10 +15,10 @@ work_career.full_time|full-time|full time|tam zamanlı|
 work_career.part_time|part-time|part time|yarı zamanlı|
 @kind word verb
 work_career.hire|hire|employ|işe almak|
-work_career.quit|quit|quit your job;resign|işten ayrılmak|istifa etmek;işi bırakmak
+work_career.quit|quit|quit your job;resign;leave;leave your job;leave a job|işten ayrılmak|istifa etmek;işi bırakmak
 @kind word noun
 work_career.promotion|promotion||terfi|
-work_career.training|training|job training|iş eğitimi|eğitim;kurs
+work_career.training|training|job training|mesleki eğitim|eğitim;iş eğitimi;hizmet içi eğitim;kurs
 work_career.qualification|qualification|qualifications|nitelik|yeterlilik
 @kind word verb
 work_career.retire|retire||emekli olmak|
@@ -29,7 +29,7 @@ work_career.employer|employer||işveren|
 work_career.staff|staff|personnel|personel|çalışanlar;kadro
 work_career.shift|shift|work shift|vardiya|
 work_career.overtime|overtime||fazla mesai|
-work_career.raise|raise|pay raise;pay rise|zam|maaş zammı
+work_career.raise|raise|pay raise;pay rise;rise|zam|maaş zammı
 work_career.position|position|role|pozisyon|görev
 work_career.department|department||departman|bölüm;birim
 work_career.responsibility|responsibility||sorumluluk|
@@ -52,7 +52,7 @@ work_career.earn_a_living|earn a living|make a living|geçimini sağlamak|hayat�
 work_career.commute|commute|commute to work|işe gidip gelmek|
 work_career.deserve|deserve||hak etmek|
 @kind word phrase
-work_career.get_fired|get fired|be fired;lose your job|kovulmak|işten atılmak;işten çıkarılmak
+work_career.get_fired|get fired|be fired;lose your job;get sacked;be sacked|kovulmak|işten atılmak;işten çıkarılmak
 @kind word noun
 work_career.opportunity|opportunity|chance|fırsat|imkân;imkan
 @kind word adjective
@@ -67,7 +67,7 @@ work_career.job_offer|job offer|offer|iş teklifi|teklif
 work_career.s1_applied_job|I applied for a new job.|I've applied for a new job.;I have applied for a new job.|Yeni bir işe başvurdum.|
 work_career.s1_part_time|She works part-time in a shop.|He works part-time in a shop.;She works part-time in a store.;He works part-time in a store.;She works part time in a shop.;He works part time in a shop.|Bir dükkânda yarı zamanlı çalışıyor.|Bir dükkanda yarı zamanlı çalışıyor.;Bir mağazada yarı zamanlı çalışıyor.
 work_career.s1_promotion|He finally got a promotion.|She finally got a promotion.;Finally, he got a promotion.;Finally, she got a promotion.|Sonunda terfi aldı.|Sonunda terfi etti.
-work_career.s1_quit|Why did you quit your job?|Why did you leave your job?|İşinden neden ayrıldın?|Neden işinden ayrıldın?;İşini neden bıraktın?;Neden işini bıraktın?
+work_career.s1_quit|Why did you quit your job?|Why did you leave your job?|İşinden neden ayrıldın?|Neden işinden ayrıldın?;İşini neden bıraktın?;Neden işini bıraktın?;İşten neden ayrıldın?
 work_career.s1_overtime|I worked overtime again yesterday.|Yesterday I worked overtime again.;I did overtime again yesterday.|Dün yine fazla mesai yaptım.|Dün yine mesaiye kaldım.
 work_career.s1_resume|Please send us your resume.|Please send us your CV.;Please send your resume to us.;Please send your CV to us.|Lütfen bize özgeçmişinizi gönderin.|Lütfen özgeçmişinizi bize gönderin.;Lütfen bize özgeçmişini gönder.
 work_career.s1_retire|My father retired last year.|My dad retired last year.;Last year my father retired.|Babam geçen yıl emekli oldu.|Babam geçen sene emekli oldu.

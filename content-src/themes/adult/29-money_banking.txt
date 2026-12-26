@@ -32,7 +32,7 @@ money_banking.investment|investment||yatırım|
 money_banking.bank_statement|bank statement|statement|hesap özeti|hesap dökümü;ekstre
 @kind word adjective
 money_banking.broke|broke||meteliksiz|beş parasız;parasız
-money_banking.wealthy|wealthy|well-off|varlıklı|hali vakti yerinde
+money_banking.wealthy|wealthy|well-off;well off;rich;affluent|varlıklı|hali vakti yerinde;zengin
 @kind word noun
 money_banking.economy|economy||ekonomi|
 money_banking.inflation|inflation||enflasyon|
@@ -85,5 +85,5 @@ money_banking.s3_online_banking|With online banking, I can pay my bills and tran
 money_banking.s3_bankrupt|The small company went bankrupt after two difficult years, and all of its employees lost their jobs.|The small company went bankrupt after two difficult years and all of its employees lost their jobs.;The small company went bankrupt after two difficult years, and all its employees lost their jobs.|Küçük şirket iki zor yılın ardından iflas etti ve tüm çalışanları işini kaybetti.|Küçük şirket iki zor yılın sonunda battı ve bütün çalışanları işsiz kaldı.
 money_banking.s3_investment|Buying a house is usually a good investment, but you should think carefully about the monthly payments.|Buying a house is usually a good investment, but you should think about the monthly payments carefully.|Ev almak genellikle iyi bir yatırımdır ama aylık ödemeleri dikkatlice düşünmelisin.|Ev satın almak çoğu zaman iyi bir yatırımdır ama aylık ödemeleri iyice düşünmelisin.
 money_banking.s3_income_expenses|If your expenses are higher than your income, you need to make a realistic budget and stick to it.|If your expenses are higher than your income, you need to make a realistic budget and stick with it.|Giderlerin gelirinden fazlaysa gerçekçi bir bütçe yapıp ona sadık kalman gerekir.|Masrafların gelirinden fazlaysa gerçekçi bir bütçe yapıp ona uymalısın.
-money_banking.s3_worth|The old painting that my grandmother kept in the attic turned out to be worth a lot of money.|The old painting my grandmother kept in the attic turned out to be worth a lot of money.|Büyükannemin tavan arasında sakladığı eski tablonun çok para değerinde olduğu ortaya çıktı.|Büyükannemin tavan arasında sakladığı eski tablonun çok değerli olduğu ortaya çıktı.
+money_banking.s3_worth|The old painting that my grandmother kept in the attic turned out to be worth a lot of money.|The old painting my grandmother kept in the attic turned out to be worth a lot of money.|Büyükannemin tavan arasında sakladığı eski tablonun çok para ettiği ortaya çıktı.|Büyükannemin tavan arasında sakladığı eski tablonun çok değerli olduğu ortaya çıktı.;Büyükannemin tavan arasında sakladığı eski tablonun çok para değerinde olduğu ortaya çıktı.
 money_banking.s3_amount|Please check that the amount on the receipt matches the amount that was taken from your account.|Please check that the amount on the receipt matches the amount taken from your account.|Lütfen fişteki tutarın hesabınızdan çekilen tutarla aynı olduğunu kontrol edin.|Lütfen fişteki tutarın hesabınızdan çekilen tutarla eşleştiğini kontrol edin.

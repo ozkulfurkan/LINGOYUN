@@ -14,7 +14,7 @@ education.graduate|graduate||mezun olmak|
 @kind word noun
 education.mistake|mistake|error|hata|yanlış
 @kind word verb
-education.study|study||ders çalışmak|okumak
+education.study|study||ders çalışmak|okumak;çalışmak
 @kind word noun
 education.dictionary|dictionary||sözlük|
 @kind word verb
@@ -40,7 +40,7 @@ education.scholarship|scholarship||burs|
 education.tuition_fees|tuition fees|tuition;tuition fee|okul ücreti|öğrenim ücreti;harç
 education.campus|campus||kampüs|yerleşke
 education.dormitory|dormitory|dorm;residence hall;hall of residence|yurt|öğrenci yurdu
-education.essay|essay||kompozisyon|deneme
+education.essay|essay|composition|kompozisyon|deneme
 education.research|research||araştırma|
 education.knowledge|knowledge||bilgi|
 @kind word verb
@@ -52,9 +52,9 @@ education.motivation|motivation||motivasyon|
 education.attend|attend||devam etmek|katılmak
 education.cheat|cheat||kopya çekmek|
 education.fail|fail|fail an exam|sınavdan kalmak|başarısız olmak
-education.pass|pass|pass an exam|sınavı geçmek|sınavı vermek
+education.pass|pass|pass an exam|sınavı geçmek|sınavı vermek;sınavdan geçmek;geçmek;sınavı kazanmak
 @kind word noun
-education.native_language|native language|mother tongue;first language|ana dil|anadil
+education.native_language|native language|mother tongue;first language|ana dili|anadili;anadil;ana dil
 education.online_learning|online learning|distance learning;e-learning|uzaktan eğitim|online eğitim
 
 @sentences 1

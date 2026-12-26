@@ -11,7 +11,7 @@ kid_sports.volleyball|volleyball||voleybol|
 kid_sports.tennis|tennis||tenis|
 kid_sports.swimming|swimming||yüzme|
 kid_sports.running|running||koşu|
-work_tech.team # team = ekip (takım)
+work_tech.team
 kid_sports.player|player||oyuncu|
 kid_sports.goal|goal||gol|
 action.win # win = kazanmak
@@ -26,10 +26,10 @@ kid_sports.kick|kick||tekmelemek|tekme atmak;vurmak
 kid_sports.table_tennis|table tennis|ping-pong;ping pong|masa tenisi|pinpon
 kid_sports.gymnastics|gymnastics||jimnastik|
 kid_sports.karate|karate||karate|
-kid_sports.skiing|skiing||kayak|kayak yapmak
+kid_sports.skiing|skiing|ski;skis|kayak|kayak yapmak
 kid_sports.ice_skating|ice skating||buz pateni|
 kid_sports.roller_skates|roller skates|skates|paten|
-kid_sports.horse_riding|horse riding|horseback riding;riding|ata binme|binicilik
+kid_sports.horse_riding|horseback riding|horse riding;riding|ata binme|binicilik
 kid_sports.baseball|baseball||beyzbol|
 kid_sports.golf|golf||golf|
 kid_sports.bowling|bowling||bovling|
@@ -43,14 +43,14 @@ kid_sports.trophy|trophy||kupa|
 kid_sports.score|score||skor|puan;sayı
 kid_sports.champion|champion||şampiyon|
 kid_sports.finish_line|finish line||bitiş çizgisi|
-actions_2.practice # practice = pratik yapmak
+actions_2.practice
 kid_sports.hide_and_seek|hide-and-seek|hide and seek|saklambaç|
 kid_sports.hopscotch|hopscotch||seksek|
 
 @sentences 1
 kid_sports.s1_play_soccer|I play soccer.|I play football.|Futbol oynarım.|Futbol oynuyorum.;Ben futbol oynarım.
-kid_sports.s1_kerem_goal|Kerem scores a goal!|Kerem scores a goal.|Kerem gol atar!|Kerem gol atıyor!;Kerem gol atar.;Kerem gol atıyor.
-kid_sports.s1_win_race|We win the race!|We win the race.|Yarışı kazanırız!|Yarışı kazanıyoruz!;Yarışı kazanırız.;Yarışı kazanıyoruz.
+kid_sports.s1_kerem_goal|Kerem scores a goal!|Kerem scores a goal.|Kerem gol atıyor!|Kerem gol atar!;Kerem gol atar.;Kerem gol atıyor.
+kid_sports.s1_win_race|We win the race!|We win the race.|Yarışı kazanıyoruz!|Yarışı kazanırız!;Yarışı kazanırız.;Yarışı kazanıyoruz.
 kid_sports.s1_nehir_tennis|Nehir likes tennis.||Nehir tenisi sever.|Nehir tenisi seviyor.
 kid_sports.s1_my_medal|This is my medal.||Bu benim madalyam.|Bu madalya benim.
 kid_sports.s1_helmet|Put on your helmet.|Put your helmet on.|Kaskını tak.|Kaskını giy.

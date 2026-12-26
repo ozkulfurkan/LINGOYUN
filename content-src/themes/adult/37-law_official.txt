@@ -11,7 +11,7 @@ law_official.illegal|illegal|unlawful|yasa dışı|yasadışı;kanunsuz
 @kind word noun
 law_official.crime|crime||suç|
 law_official.court|court||mahkeme|
-law_official.judge|judge||hakim|hâkim;yargıç
+law_official.judge|judge||hâkim|hakim;yargıç
 law_official.witness|witness||tanık|şahit
 @kind word adjective
 law_official.guilty|guilty||suçlu|
@@ -19,7 +19,7 @@ law_official.innocent|innocent||masum|suçsuz
 @kind word noun
 law_official.prison|prison|jail|hapishane|cezaevi
 @kind word verb
-law_official.arrest|arrest||tutuklamak|gözaltına almak
+law_official.arrest|arrest|detain|gözaltına almak|tutuklamak;yakalamak
 @kind word noun
 law_official.evidence|evidence|proof|kanıt|delil
 law_official.victim|victim||mağdur|kurban
@@ -29,9 +29,9 @@ law_official.steal|steal||çalmak|
 @kind word noun
 law_official.punishment|punishment|penalty|ceza|
 @kind word verb
-law_official.sue|sue||dava açmak|
+law_official.sue|sue||dava açmak|dava etmek
 @kind word noun
-law_official.trial|trial||duruşma|yargılama;dava
+law_official.trial|trial|case;hearing|duruşma|yargılama;dava
 law_official.document|document||belge|evrak
 law_official.signature|signature||imza|
 @kind word verb
@@ -43,14 +43,14 @@ law_official.id_card|ID card|identity card;ID|kimlik kartı|kimlik;nüfus cüzda
 law_official.citizen|citizen||vatandaş|yurttaş
 law_official.residence_permit|residence permit||oturma izni|ikamet izni
 @kind word adjective
-law_official.official|official||resmi|resmî
+law_official.official|official|formal|resmi|resmî
 law_official.valid|valid||geçerli|
 @kind word verb
 law_official.expire|expire||süresi dolmak|
 law_official.renew|renew||yenilemek|süresini uzatmak
 @kind word noun
 law_official.bureaucracy|bureaucracy|red tape|bürokrasi|
-law_official.authorities|authorities|the authorities|yetkililer|makamlar
+law_official.authorities|authorities|the authorities;officials|yetkililer|makamlar
 law_official.regulation|regulation|regulations|yönetmelik|düzenleme
 @kind word adjective
 law_official.compulsory|compulsory|mandatory;obligatory|zorunlu|mecburi
@@ -77,7 +77,7 @@ law_official.s1_steal|Someone stole my wallet on the bus.|Somebody stole my wall
 @sentences 2
 law_official.s2_residence_permit|Foreign students must apply for a residence permit within three months of arriving.|Foreign students have to apply for a residence permit within three months of arriving.;Foreign students must apply for a residence permit within three months of arrival.|Yabancı öğrenciler geldikten sonraki üç ay içinde oturma izni için başvurmalıdır.|Yabancı öğrencilerin geldikten sonra üç ay içinde ikamet izni için başvurması gerekir.
 law_official.s2_fill_in|You have to fill in this form and bring two photos to the office.|You have to fill out this form and bring two photos to the office.;You need to fill in this form and bring two photos to the office.;You need to fill out this form and bring two photos to the office.|Bu formu doldurup ofise iki fotoğraf getirmeniz gerekiyor.|Bu formu doldurmanız ve ofise iki fotoğraf getirmeniz gerekiyor.
-law_official.s2_arrest|The police arrested two men who were trying to break into a shop.|The police arrested two men who were trying to break into a store.;Police arrested two men who were trying to break into a shop.|Polis, bir dükkâna girmeye çalışan iki adamı tutukladı.|Polis bir dükkana zorla girmeye çalışan iki adamı gözaltına aldı.
+law_official.s2_arrest|The police arrested two men who were trying to break into a shop.|The police arrested two men who were trying to break into a store.;Police arrested two men who were trying to break into a shop.|Polis, bir dükkâna zorla girmeye çalışan iki adamı gözaltına aldı.|Polis bir dükkana zorla girmeye çalışan iki adamı gözaltına aldı.;Polis, bir dükkâna zorla girmeye çalışan iki adamı yakaladı.;Polis, bir dükkâna girmeye çalışan iki adamı tutukladı.
 law_official.s2_evidence|There was not enough evidence to prove that he had committed the crime.|There wasn't enough evidence to prove that he had committed the crime.;There was not enough evidence to prove he had committed the crime.;There wasn't enough evidence to prove he had committed the crime.|Suçu onun işlediğini kanıtlamak için yeterli delil yoktu.|Suçu onun işlediğini ispatlayacak yeterli kanıt yoktu.
 law_official.s2_compulsory|In many countries, it is compulsory to wear a seat belt in the back seat.|In many countries, it's compulsory to wear a seat belt in the back seat.;In many countries it is compulsory to wear a seat belt in the back seat.|Birçok ülkede arka koltukta emniyet kemeri takmak zorunludur.|Pek çok ülkede arka koltukta da emniyet kemeri takmak zorunlu.
 law_official.s2_renew|I need to renew my driver's license before I can rent a car abroad.|I need to renew my driving licence before I can rent a car abroad.;I have to renew my driver's license before I can rent a car abroad.|Yurt dışında araba kiralayabilmek için ehliyetimi yenilemem gerekiyor.|Yurt dışında araba kiralayabilmem için önce ehliyetimi yenilemem lazım.
@@ -92,4 +92,4 @@ law_official.s3_birth_certificate|To apply for citizenship, you will need a copy
 law_official.s3_consent|The hospital cannot share your medical information with anyone without your written consent, except in an emergency.|The hospital can't share your medical information with anyone without your written consent, except in an emergency.;Except in an emergency, the hospital cannot share your medical information with anyone without your written consent.|Hastane, acil durumlar dışında tıbbi bilgilerinizi yazılı onayınız olmadan kimseyle paylaşamaz.|Acil durumlar hariç, hastane tıbbi bilgilerinizi yazılı rızanız olmadan kimseyle paylaşamaz.
 law_official.s3_break_the_law|Even if you did not know about the rule, you still broke the law and will have to pay a fine.|Even if you didn't know about the rule, you still broke the law and will have to pay a fine.;Even if you did not know about the rule, you still broke the law and you will have to pay a fine.|Kuralı bilmiyor olsan bile yine de kanunu çiğnedin ve para cezası ödemek zorunda kalacaksın.|Kuralı bilmesen de yasayı ihlal ettin ve para cezası ödemen gerekecek.
 law_official.s3_regulation|According to the new regulations, all restaurants must clearly show the price of every dish on their menus.|Under the new regulations, all restaurants must clearly show the price of every dish on their menus.|Yeni yönetmeliğe göre tüm restoranlar menülerinde her yemeğin fiyatını açıkça göstermek zorunda.|Yeni düzenlemelere göre bütün restoranlar menülerinde her yemeğin fiyatını açıkça belirtmek zorunda.
-law_official.s3_authorities|The authorities have warned citizens not to share personal information with anyone who calls and claims to be from the bank.|The authorities have warned citizens not to share personal information with anyone who calls claiming to be from the bank.|Yetkililer, vatandaşları kendini bankadan arıyormuş gibi tanıtan kimseyle kişisel bilgilerini paylaşmamaları konusunda uyardı.|Yetkililer, vatandaşları bankadan aradığını söyleyen hiç kimseyle kişisel bilgilerini paylaşmamaları için uyardı.
+law_official.s3_authorities|The authorities have warned citizens not to share personal information with anyone who calls and claims to be from the bank.|The authorities have warned citizens not to share personal information with anyone who calls claiming to be from the bank.|Yetkililer, vatandaşları bankadan aradığını söyleyen hiç kimseyle kişisel bilgilerini paylaşmamaları konusunda uyardı.|Yetkililer, vatandaşları bankadan aradığını söyleyen hiç kimseyle kişisel bilgilerini paylaşmamaları için uyardı.;Yetkililer, vatandaşları kendini bankadan arıyormuş gibi tanıtan kimseyle kişisel bilgilerini paylaşmamaları konusunda uyardı.

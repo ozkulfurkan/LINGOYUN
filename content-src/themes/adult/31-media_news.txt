@@ -17,7 +17,7 @@ media_news.reporter|reporter||muhabir|
 media_news.post|post||gönderi|paylaşım
 media_news.follower|follower|followers|takipçi|
 media_news.comment|comment||yorum|
-media_news.audience|audience|viewers|izleyiciler|seyirci;dinleyiciler
+media_news.audience|audience|viewers|izleyiciler|izleyici;seyirci;seyirciler;dinleyiciler;dinleyici
 media_news.episode|episode||bölüm|
 media_news.presenter|presenter|TV presenter|sunucu|
 @kind word verb
@@ -31,7 +31,7 @@ media_news.editor|editor||editör|yayın yönetmeni
 media_news.source|source||kaynak|
 media_news.fake_news|fake news|false news|sahte haber|yalan haber
 media_news.rumor|rumor|rumour|söylenti|dedikodu
-media_news.celebrity|celebrity||ünlü kişi|ünlü;şöhret
+media_news.celebrity|celebrity|famous person;star|ünlü kişi|ünlü;şöhret
 media_news.influencer|influencer||fenomen|sosyal medya fenomeni;influencer
 @kind word phrase
 media_news.go_viral|go viral||viral olmak|hızla yayılmak

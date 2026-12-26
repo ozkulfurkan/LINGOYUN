@@ -14483,5 +14483,72 @@
     "topic": "kid_space",
     "kind": "sentence",
     "ageGroups": ["kid"]
+  },
+  {
+    "id": "environment.smoke",
+    "topic": "environment",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "environment.plastic_bag",
+    "topic": "environment",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "environment.oil",
+    "topic": "environment",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "environment.damage",
+    "topic": "environment",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "environment.s3_smoke",
+    "topic": "environment",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "environment.s3_oil",
+    "topic": "environment",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "kid_space.ufo",
+    "topic": "kid_space",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_space.spacewalk",
+    "topic": "kid_space",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_space.moonlight",
+    "topic": "kid_space",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_space.s3_spacewalk",
+    "topic": "kid_space",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
   }
 ]

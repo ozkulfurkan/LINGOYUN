@@ -11,7 +11,7 @@ environment.recycle|recycle||geri dönüştürmek|
 @kind word noun
 environment.plastic|plastic||plastik|
 environment.energy|energy||enerji|
-environment.waste|waste||atık|atıklar
+environment.waste|waste||atık|atıklar;çöp
 kid_nature.planet # planet = gezegen
 environment.flood|flood||sel|su baskını
 @kind word adjective
@@ -23,7 +23,7 @@ environment.global_warming|global warming||küresel ısınma|
 environment.drought|drought||kuraklık|
 environment.earthquake|earthquake||deprem|
 environment.disaster|disaster|natural disaster|felaket|afet;doğal afet
-environment.species|species||tür|canlı türü
+environment.smoke|smoke||duman|
 @kind word adjective
 environment.endangered|endangered||nesli tükenmekte olan|soyu tükenmekte olan
 @kind word noun
@@ -35,8 +35,8 @@ environment.reuse|reuse||yeniden kullanmak|tekrar kullanmak
 environment.renewable|renewable||yenilenebilir|
 @kind word noun
 environment.solar_panel|solar panel|solar panels|güneş paneli|güneş enerjisi paneli
-environment.carbon_footprint|carbon footprint||karbon ayak izi|
-environment.emissions|emissions|emission|emisyon|salım;salınım
+environment.plastic_bag|plastic bag|plastic bags|plastik poşet|naylon poşet;poşet
+environment.oil|oil||petrol|
 environment.packaging|packaging||ambalaj|
 environment.public_transportation|public transportation|public transport|toplu taşıma|
 @kind word adjective
@@ -55,7 +55,8 @@ environment.organic|organic||organik|
 environment.extinct|extinct||nesli tükenmiş|soyu tükenmiş
 @kind word noun
 environment.rainforest|rainforest|rain forest|yağmur ormanı|
-environment.ozone_layer|ozone layer||ozon tabakası|
+@kind word verb
+environment.damage|damage||zarar vermek|hasar vermek
 @kind word adjective
 environment.harmful|harmful||zararlı|
 @kind word verb
@@ -67,7 +68,7 @@ environment.s1_pollution|Air pollution is a serious problem.|Air pollution is a 
 environment.s1_flood|The flood destroyed many homes.|The flood destroyed a lot of homes.;The flood destroyed many houses.|Sel birçok evi yıktı.|Sel pek çok evi yıktı.;Sel birçok evi yok etti.
 environment.s1_energy|Turn off the lights to save energy.|Switch off the lights to save energy.|Enerji tasarrufu için ışıkları kapat.|Enerji tasarrufu yapmak için ışıkları kapat.
 environment.s1_climate|The climate here is very dry.|The climate is very dry here.|Buranın iklimi çok kuru.|Burada iklim çok kuru.
-environment.s1_endangered|Tigers are an endangered species.|Tigers are endangered species.|Kaplanların nesli tükenmekte.|Kaplanlar nesli tükenmekte olan bir türdür.;Kaplanlar nesli tükenmekte olan bir tür.
+environment.s1_endangered|Tigers are an endangered species.|Tigers are endangered.|Kaplanların nesli tükenmekte.|Kaplanlar nesli tükenmekte olan bir türdür.;Kaplanlar nesli tükenmekte olan bir tür.
 environment.s1_heat_wave|We are having a terrible heat wave.|We're having a terrible heat wave.;We are having a terrible heatwave.;We're having a terrible heatwave.|Korkunç bir sıcak hava dalgası yaşıyoruz.|Berbat bir sıcak hava dalgası yaşıyoruz.
 environment.s1_harmful|Plastic bags are harmful to animals.|Plastic bags are harmful for animals.|Plastik poşetler hayvanlara zararlı.|Plastik poşetler hayvanlar için zararlıdır.
 
@@ -83,10 +84,10 @@ environment.s2_melt|The ice on the mountains is melting faster than scientists e
 
 @sentences 3
 environment.s3_renewable|Our country produces more and more electricity from renewable sources such as wind and solar energy.|Our country is producing more and more electricity from renewable sources such as wind and solar energy.;Our country produces more and more electricity from renewable sources like wind and solar energy.|Ülkemiz rüzgâr ve güneş enerjisi gibi yenilenebilir kaynaklardan giderek daha fazla elektrik üretiyor.|Ülkemiz rüzgar ve güneş enerjisi gibi yenilenebilir kaynaklardan gittikçe daha çok elektrik üretiyor.
-environment.s3_carbon_footprint|One easy way to reduce your carbon footprint is to eat less meat and fly less often.|An easy way to reduce your carbon footprint is to eat less meat and fly less often.|Karbon ayak izini azaltmanın kolay bir yolu daha az et yemek ve daha seyrek uçmaktır.|Karbon ayak izini azaltmanın kolay bir yolu, daha az et yiyip daha az uçağa binmektir.
-environment.s3_emissions|The new law aims to cut harmful emissions from cars and factories in the next ten years.|The new law aims to cut harmful emissions from cars and factories over the next ten years.;The new law aims to reduce harmful emissions from cars and factories in the next ten years.|Yeni yasa önümüzdeki on yılda arabalardan ve fabrikalardan çıkan zararlı emisyonları azaltmayı amaçlıyor.|Yeni yasa, önümüzdeki on yıl içinde araba ve fabrikaların zararlı emisyonlarını azaltmayı hedefliyor.
-environment.s3_wildlife|When the forests are destroyed, the wildlife that lives there loses its home and often cannot survive.|When forests are destroyed, the wildlife that lives there loses its home and often cannot survive.;When the forests are destroyed, the wildlife that lives there loses its home and often can't survive.|Ormanlar yok edildiğinde orada yaşayan yaban hayatı yuvasını kaybeder ve çoğu zaman hayatta kalamaz.|Ormanlar yok edilince oradaki yaban hayatı yuvasını kaybeder ve çoğu zaman hayatta kalamaz.
+environment.s3_smoke|For years, black smoke from the old factory polluted the air in our small town.|For years black smoke from the old factory polluted the air in our small town.;Black smoke from the old factory polluted the air in our small town for years.|Eski fabrikadan çıkan kara duman yıllarca küçük kasabamızın havasını kirletti.|Eski fabrikadan çıkan siyah duman yıllarca küçük kasabamızın havasını kirletti.;Yıllarca eski fabrikadan çıkan kara duman küçük kasabamızın havasını kirletti.;Yıllarca eski fabrikadan çıkan siyah duman küçük kasabamızın havasını kirletti.
+environment.s3_oil|When the ship hit the rocks, oil spilled into the sea and damaged the beaches along the whole coast.|When the ship hit the rocks oil spilled into the sea and damaged the beaches along the whole coast.;When the ship hit the rocks, oil spilled into the sea and damaged the beaches along the entire coast.|Gemi kayalara çarpınca denize petrol döküldü ve tüm kıyı boyunca plajlara zarar verdi.|Gemi kayalara çarptığında denize petrol döküldü ve tüm kıyı boyunca plajlara zarar verdi.;Gemi kayalara çarpınca denize petrol döküldü ve bütün kıyı boyunca plajlara zarar verdi.;Gemi kayalara çarpınca denize petrol döküldü ve tüm kıyı boyunca kumsallara zarar verdi.
+environment.s3_wildlife|When the forests are destroyed, the wildlife that lives there loses its home and often cannot survive.|When forests are destroyed, the wildlife that lives there loses its home and often cannot survive.;When the forests are destroyed, the wildlife that lives there loses its home and often can't survive.|Ormanlar yok edildiğinde orada yaşayan yaban hayvanları yuvalarını kaybeder ve çoğu zaman hayatta kalamaz.|Ormanlar yok edildiğinde orada yaşayan yaban hayatı yuvasını kaybeder ve çoğu zaman hayatta kalamaz.;Ormanlar yok edilince oradaki yaban hayatı yuvasını kaybeder ve çoğu zaman hayatta kalamaz.
 environment.s3_sea_level|Scientists warn that rising sea levels could put many coastal cities under water by the end of this century.|Scientists warn that rising sea levels could put many coastal cities underwater by the end of this century.|Bilim insanları, yükselen deniz seviyesinin bu yüzyılın sonuna kadar birçok kıyı şehrini sular altında bırakabileceği konusunda uyarıyor.|Bilim insanları, deniz seviyesi yükseldikçe bu yüzyılın sonuna kadar pek çok kıyı kentinin sular altında kalabileceğini söylüyor.
 environment.s3_extinct|Sadly, many animals that lived on this island a hundred years ago are now completely extinct.|Sadly, many animals which lived on this island a hundred years ago are now completely extinct.;Sadly, many animals that lived on this island one hundred years ago are now completely extinct.|Ne yazık ki yüz yıl önce bu adada yaşayan birçok hayvanın nesli artık tamamen tükenmiş.|Ne yazık ki yüz yıl önce bu adada yaşayan pek çok hayvanın soyu artık tamamen tükenmiş.
-environment.s3_rainforest|Every year, huge areas of rainforest are cut down to make room for farms and cattle.|Every year huge areas of rainforest are cut down to make room for farms and cattle.;Every year, huge areas of rain forest are cut down to make room for farms and cattle.|Her yıl çiftliklere ve sığırlara yer açmak için yağmur ormanlarının büyük bir kısmı kesiliyor.|Her yıl çiftliklere ve büyükbaş hayvanlara yer açmak için geniş yağmur ormanı alanları kesiliyor.
-environment.s3_waste|Every family in our street produces several bags of waste each week, but only a small part of it is recycled.|Every family on our street produces several bags of waste each week, but only a small part of it is recycled.;Every family in our street produces several bags of waste every week, but only a small part of it is recycled.|Sokağımızdaki her aile her hafta birkaç torba atık üretiyor ama bunun yalnızca küçük bir kısmı geri dönüştürülüyor.|Sokağımızdaki her aile haftada birkaç torba atık çıkarıyor ama sadece küçük bir kısmı geri dönüştürülüyor.
+environment.s3_rainforest|Every year, huge areas of rainforest are cut down to make room for farms and cattle.|Every year huge areas of rainforest are cut down to make room for farms and cattle.;Every year, huge areas of rain forest are cut down to make room for farms and cattle.|Her yıl çiftliklere ve sığırlara yer açmak için geniş yağmur ormanı alanları kesiliyor.|Her yıl çiftliklere ve büyükbaş hayvanlara yer açmak için geniş yağmur ormanı alanları kesiliyor.;Her yıl çiftliklere ve sığırlara yer açmak için çok büyük yağmur ormanı alanları kesiliyor.
+environment.s3_waste|Every family on our street produces several bags of waste each week, but only a small part of it is recycled.|Every family in our street produces several bags of waste each week, but only a small part of it is recycled.;Every family on our street produces several bags of waste every week, but only a small part of it is recycled.;Every family in our street produces several bags of waste every week, but only a small part of it is recycled.|Sokağımızdaki her aile her hafta birkaç torba atık üretiyor ama bunun yalnızca küçük bir kısmı geri dönüştürülüyor.|Sokağımızdaki her aile haftada birkaç torba atık çıkarıyor ama sadece küçük bir kısmı geri dönüştürülüyor.

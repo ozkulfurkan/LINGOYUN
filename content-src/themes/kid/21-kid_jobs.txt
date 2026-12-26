@@ -37,7 +37,7 @@ kid_jobs.lifeguard|lifeguard||cankurtaran|
 kid_jobs.zookeeper|zookeeper||hayvan bakıcısı|
 kid_jobs.inventor|inventor||mucit|
 kid_jobs.butcher|butcher||kasap|
-kid_jobs.greengrocer|greengrocer||manav|
+kid_jobs.greengrocer|greengrocer|fruit and vegetable seller|manav|
 kid_jobs.worker|worker||işçi|
 work.customer # customer = müşteri
 place.office # office = ofis
