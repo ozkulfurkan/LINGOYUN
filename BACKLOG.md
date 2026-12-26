@@ -520,7 +520,7 @@ Etiketler: **BULUT** (bulutta doğrulanabilir) · **CİHAZ** (gerçek cihaz test
   - Cihazda nasıl test edilir: yeni derlemede ana ekrandaki ikon ve açılış ekranı yeni görselle mi; Android'de uzun basınca uyarlanabilir ikon dairede kesilmeden görünüyor mu; Android 13'te temalı ikon açıkken tek renkli ikon okunuyor mu.
 - [ ] **LNG-37** FURKAN — TestFlight + Play iç test, gönderim.
   - 2026-12-26: ilk TestFlight denemesinde derleme başarılı, App Store Connect'e gönderme adımı hatalıydı (API anahtarı EAS'te tanımlı olmalı). LNG-61'e kadarki sürümle yeniden başlatıldı.
-  - 2026-12-27: yeni harita (LNG-65), sade ayarlar (LNG-64), B2–C2 temaları (LNG-63) ve BUG-2/3 düzeltmeleriyle yeni sürüm TestFlight'a gönderildi (derleme sonucu Expo panelinde).
+  - 2026-12-27: yeni harita (LNG-65), sade ayarlar (LNG-64), B2–C2 temaları (LNG-63) ve BUG-2/3 düzeltmeleriyle yeni sürüm derlendi (a560a92), ama App Store Connect'e yükleme adımı yine hata verdi. Hazır derleme Furkan'ın bilgisayarından gönderilecek: `eas submit -p ios --profile production --latest`.
 
 ---
 
