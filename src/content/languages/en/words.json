@@ -4617,5 +4617,1777 @@
   },
   "kid_actions.climb": {
     "text": "climb"
+  },
+  "work_career.career": {
+    "text": "career"
+  },
+  "work_career.apply": {
+    "text": "apply",
+    "alt": ["apply for"]
+  },
+  "work_career.resume": {
+    "text": "resume",
+    "alt": ["CV", "résumé", "curriculum vitae"]
+  },
+  "work_career.skill": {
+    "text": "skill",
+    "alt": ["ability"]
+  },
+  "work_career.full_time": {
+    "text": "full-time",
+    "alt": ["full time"]
+  },
+  "work_career.part_time": {
+    "text": "part-time",
+    "alt": ["part time"]
+  },
+  "work_career.hire": {
+    "text": "hire",
+    "alt": ["employ"]
+  },
+  "work_career.quit": {
+    "text": "quit",
+    "alt": ["quit your job", "resign"]
+  },
+  "work_career.promotion": {
+    "text": "promotion"
+  },
+  "work_career.training": {
+    "text": "training",
+    "alt": ["job training"]
+  },
+  "work_career.qualification": {
+    "text": "qualification",
+    "alt": ["qualifications"]
+  },
+  "work_career.retire": {
+    "text": "retire"
+  },
+  "work_career.unemployed": {
+    "text": "unemployed",
+    "alt": ["out of work", "jobless"]
+  },
+  "work_career.employer": {
+    "text": "employer"
+  },
+  "work_career.staff": {
+    "text": "staff",
+    "alt": ["personnel"]
+  },
+  "work_career.shift": {
+    "text": "shift",
+    "alt": ["work shift"]
+  },
+  "work_career.overtime": {
+    "text": "overtime"
+  },
+  "work_career.raise": {
+    "text": "raise",
+    "alt": ["pay raise", "pay rise"]
+  },
+  "work_career.position": {
+    "text": "position",
+    "alt": ["role"]
+  },
+  "work_career.department": {
+    "text": "department"
+  },
+  "work_career.responsibility": {
+    "text": "responsibility"
+  },
+  "work_career.achieve": {
+    "text": "achieve",
+    "alt": ["accomplish"]
+  },
+  "work_career.goal": {
+    "text": "goal",
+    "alt": ["aim", "target"]
+  },
+  "work_career.ambitious": {
+    "text": "ambitious"
+  },
+  "work_career.reliable": {
+    "text": "reliable",
+    "alt": ["dependable"]
+  },
+  "work_career.flexible": {
+    "text": "flexible"
+  },
+  "work_career.workload": {
+    "text": "workload"
+  },
+  "work_career.intern": {
+    "text": "intern",
+    "alt": ["trainee"]
+  },
+  "work_career.internship": {
+    "text": "internship"
+  },
+  "work_career.volunteer": {
+    "text": "volunteer"
+  },
+  "work_career.earn_a_living": {
+    "text": "earn a living",
+    "alt": ["make a living"]
+  },
+  "work_career.commute": {
+    "text": "commute",
+    "alt": ["commute to work"]
+  },
+  "work_career.deserve": {
+    "text": "deserve"
+  },
+  "work_career.get_fired": {
+    "text": "get fired",
+    "alt": ["be fired", "lose your job"]
+  },
+  "work_career.opportunity": {
+    "text": "opportunity",
+    "alt": ["chance"]
+  },
+  "work_career.self_employed": {
+    "text": "self-employed",
+    "alt": ["self employed", "freelance"]
+  },
+  "work_career.workplace": {
+    "text": "workplace"
+  },
+  "work_career.candidate": {
+    "text": "candidate"
+  },
+  "work_career.reference": {
+    "text": "reference",
+    "alt": ["letter of reference", "referee"]
+  },
+  "work_career.job_offer": {
+    "text": "job offer",
+    "alt": ["offer"]
+  },
+  "money_banking.bank_account": {
+    "text": "bank account",
+    "alt": ["account"]
+  },
+  "money_banking.atm": {
+    "text": "ATM",
+    "alt": ["cash machine", "cashpoint"]
+  },
+  "money_banking.withdraw": {
+    "text": "withdraw"
+  },
+  "money_banking.deposit": {
+    "text": "deposit",
+    "alt": ["pay in"]
+  },
+  "money_banking.loan": {
+    "text": "loan"
+  },
+  "money_banking.debt": {
+    "text": "debt"
+  },
+  "money_banking.interest": {
+    "text": "interest",
+    "alt": ["interest rate"]
+  },
+  "money_banking.budget": {
+    "text": "budget"
+  },
+  "money_banking.balance": {
+    "text": "balance",
+    "alt": ["account balance"]
+  },
+  "money_banking.tax": {
+    "text": "tax",
+    "alt": ["taxes"]
+  },
+  "money_banking.income": {
+    "text": "income"
+  },
+  "money_banking.expenses": {
+    "text": "expenses",
+    "alt": ["expense", "costs"]
+  },
+  "money_banking.owe": {
+    "text": "owe"
+  },
+  "money_banking.bank_transfer": {
+    "text": "bank transfer",
+    "alt": ["transfer", "wire transfer"]
+  },
+  "money_banking.pin": {
+    "text": "PIN",
+    "alt": ["PIN code", "PIN number"]
+  },
+  "money_banking.currency": {
+    "text": "currency"
+  },
+  "money_banking.exchange_rate": {
+    "text": "exchange rate"
+  },
+  "money_banking.savings": {
+    "text": "savings"
+  },
+  "money_banking.insurance": {
+    "text": "insurance"
+  },
+  "money_banking.fee": {
+    "text": "fee"
+  },
+  "money_banking.investment": {
+    "text": "investment"
+  },
+  "money_banking.bank_statement": {
+    "text": "bank statement",
+    "alt": ["statement"]
+  },
+  "money_banking.broke": {
+    "text": "broke"
+  },
+  "money_banking.wealthy": {
+    "text": "wealthy",
+    "alt": ["well-off"]
+  },
+  "money_banking.economy": {
+    "text": "economy"
+  },
+  "money_banking.inflation": {
+    "text": "inflation"
+  },
+  "money_banking.profit": {
+    "text": "profit"
+  },
+  "money_banking.banknote": {
+    "text": "banknote",
+    "alt": ["note", "bank note"]
+  },
+  "money_banking.cost_of_living": {
+    "text": "cost of living"
+  },
+  "money_banking.pay_back": {
+    "text": "pay back",
+    "alt": ["repay", "pay off"]
+  },
+  "money_banking.charge": {
+    "text": "charge"
+  },
+  "money_banking.online_banking": {
+    "text": "online banking",
+    "alt": ["internet banking", "mobile banking"]
+  },
+  "money_banking.contactless": {
+    "text": "contactless"
+  },
+  "money_banking.installment": {
+    "text": "installment",
+    "alt": ["instalment", "installments", "instalments"]
+  },
+  "money_banking.value": {
+    "text": "value"
+  },
+  "money_banking.financial": {
+    "text": "financial"
+  },
+  "money_banking.worth": {
+    "text": "worth"
+  },
+  "money_banking.go_bankrupt": {
+    "text": "go bankrupt",
+    "alt": ["become bankrupt"]
+  },
+  "money_banking.pocket_money": {
+    "text": "pocket money",
+    "alt": ["allowance"]
+  },
+  "money_banking.amount": {
+    "text": "amount",
+    "alt": ["sum"]
+  },
+  "housing.tenant": {
+    "text": "tenant",
+    "alt": ["renter"]
+  },
+  "housing.neighborhood": {
+    "text": "neighborhood",
+    "alt": ["neighbourhood", "area"]
+  },
+  "housing.for_rent": {
+    "text": "for rent",
+    "alt": ["to rent", "to let"]
+  },
+  "housing.for_sale": {
+    "text": "for sale"
+  },
+  "housing.furnished": {
+    "text": "furnished"
+  },
+  "housing.move_in": {
+    "text": "move in",
+    "alt": ["move into"]
+  },
+  "housing.move_out": {
+    "text": "move out"
+  },
+  "housing.roommate": {
+    "text": "roommate",
+    "alt": ["flatmate", "housemate"]
+  },
+  "housing.owner": {
+    "text": "owner"
+  },
+  "housing.electricity": {
+    "text": "electricity"
+  },
+  "housing.utility_bills": {
+    "text": "utility bills",
+    "alt": ["utilities", "bills"]
+  },
+  "housing.gas": {
+    "text": "gas",
+    "alt": ["natural gas"]
+  },
+  "housing.plumber": {
+    "text": "plumber"
+  },
+  "housing.electrician": {
+    "text": "electrician"
+  },
+  "housing.leak": {
+    "text": "leak"
+  },
+  "housing.mold": {
+    "text": "mold",
+    "alt": ["mould"]
+  },
+  "housing.air_conditioning": {
+    "text": "air conditioning",
+    "alt": ["air conditioner", "AC"]
+  },
+  "housing.basement": {
+    "text": "basement",
+    "alt": ["cellar"]
+  },
+  "housing.attic": {
+    "text": "attic",
+    "alt": ["loft"]
+  },
+  "housing.spacious": {
+    "text": "spacious",
+    "alt": ["roomy"]
+  },
+  "housing.cozy": {
+    "text": "cozy",
+    "alt": ["cosy"]
+  },
+  "housing.location": {
+    "text": "location"
+  },
+  "housing.view": {
+    "text": "view"
+  },
+  "housing.suburbs": {
+    "text": "suburbs",
+    "alt": ["suburb", "outskirts"]
+  },
+  "housing.downtown": {
+    "text": "downtown",
+    "alt": ["city center", "city centre", "town center", "town centre"]
+  },
+  "housing.real_estate_agent": {
+    "text": "real estate agent",
+    "alt": ["estate agent", "realtor"]
+  },
+  "housing.property": {
+    "text": "property"
+  },
+  "housing.lease": {
+    "text": "lease",
+    "alt": ["rental agreement", "tenancy agreement"]
+  },
+  "housing.security_deposit": {
+    "text": "security deposit"
+  },
+  "housing.renovate": {
+    "text": "renovate",
+    "alt": ["refurbish", "do up"]
+  },
+  "housing.mortgage": {
+    "text": "mortgage",
+    "alt": ["home loan"]
+  },
+  "housing.detached_house": {
+    "text": "detached house",
+    "alt": ["single-family home", "detached home"]
+  },
+  "housing.apartment_building": {
+    "text": "apartment building",
+    "alt": ["block of flats", "apartment block"]
+  },
+  "housing.damp": {
+    "text": "damp"
+  },
+  "housing.appliance": {
+    "text": "appliance",
+    "alt": ["household appliance", "home appliance"]
+  },
+  "housing.caretaker": {
+    "text": "caretaker",
+    "alt": ["janitor", "superintendent", "building manager"]
+  },
+  "housing.noise": {
+    "text": "noise"
+  },
+  "housing.parking_space": {
+    "text": "parking space",
+    "alt": ["parking spot", "parking place"]
+  },
+  "housing.boiler": {
+    "text": "boiler",
+    "alt": ["combi boiler"]
+  },
+  "housing.square_meter": {
+    "text": "square meter",
+    "alt": ["square metre", "square meters", "square metres"]
+  },
+  "media_news.news": {
+    "text": "news",
+    "alt": ["the news"]
+  },
+  "media_news.journalist": {
+    "text": "journalist"
+  },
+  "media_news.article": {
+    "text": "article"
+  },
+  "media_news.channel": {
+    "text": "channel",
+    "alt": ["TV channel"]
+  },
+  "media_news.series": {
+    "text": "series",
+    "alt": ["TV series"]
+  },
+  "media_news.documentary": {
+    "text": "documentary"
+  },
+  "media_news.advertisement": {
+    "text": "advertisement",
+    "alt": ["ad", "advert", "commercial"]
+  },
+  "media_news.social_media": {
+    "text": "social media"
+  },
+  "media_news.headline": {
+    "text": "headline",
+    "alt": ["headlines"]
+  },
+  "media_news.reporter": {
+    "text": "reporter"
+  },
+  "media_news.post": {
+    "text": "post"
+  },
+  "media_news.follower": {
+    "text": "follower",
+    "alt": ["followers"]
+  },
+  "media_news.comment": {
+    "text": "comment"
+  },
+  "media_news.audience": {
+    "text": "audience",
+    "alt": ["viewers"]
+  },
+  "media_news.episode": {
+    "text": "episode"
+  },
+  "media_news.presenter": {
+    "text": "presenter",
+    "alt": ["TV presenter"]
+  },
+  "media_news.subscribe": {
+    "text": "subscribe"
+  },
+  "media_news.publish": {
+    "text": "publish"
+  },
+  "media_news.broadcast": {
+    "text": "broadcast"
+  },
+  "media_news.breaking_news": {
+    "text": "breaking news"
+  },
+  "media_news.press": {
+    "text": "the press",
+    "alt": ["press"]
+  },
+  "media_news.editor": {
+    "text": "editor"
+  },
+  "media_news.source": {
+    "text": "source"
+  },
+  "media_news.fake_news": {
+    "text": "fake news",
+    "alt": ["false news"]
+  },
+  "media_news.rumor": {
+    "text": "rumor",
+    "alt": ["rumour"]
+  },
+  "media_news.celebrity": {
+    "text": "celebrity"
+  },
+  "media_news.influencer": {
+    "text": "influencer"
+  },
+  "media_news.go_viral": {
+    "text": "go viral"
+  },
+  "media_news.announce": {
+    "text": "announce"
+  },
+  "media_news.current_affairs": {
+    "text": "current affairs",
+    "alt": ["current events"]
+  },
+  "media_news.live_broadcast": {
+    "text": "live broadcast",
+    "alt": ["live stream", "live coverage"]
+  },
+  "media_news.remote_control": {
+    "text": "remote control",
+    "alt": ["remote"]
+  },
+  "media_news.subscription": {
+    "text": "subscription"
+  },
+  "media_news.weather_forecast": {
+    "text": "weather forecast",
+    "alt": ["forecast"]
+  },
+  "media_news.trending": {
+    "text": "trending"
+  },
+  "media_news.critic": {
+    "text": "critic"
+  },
+  "media_news.review": {
+    "text": "review"
+  },
+  "media_news.privacy": {
+    "text": "privacy"
+  },
+  "media_news.inform": {
+    "text": "inform"
+  },
+  "media_news.politics": {
+    "text": "politics"
+  },
+  "environment.pollution": {
+    "text": "pollution"
+  },
+  "environment.climate": {
+    "text": "climate"
+  },
+  "environment.recycle": {
+    "text": "recycle"
+  },
+  "environment.plastic": {
+    "text": "plastic"
+  },
+  "environment.energy": {
+    "text": "energy"
+  },
+  "environment.waste": {
+    "text": "waste"
+  },
+  "environment.flood": {
+    "text": "flood"
+  },
+  "environment.natural": {
+    "text": "natural"
+  },
+  "environment.fuel": {
+    "text": "fuel"
+  },
+  "environment.climate_change": {
+    "text": "climate change"
+  },
+  "environment.global_warming": {
+    "text": "global warming"
+  },
+  "environment.drought": {
+    "text": "drought"
+  },
+  "environment.earthquake": {
+    "text": "earthquake"
+  },
+  "environment.disaster": {
+    "text": "disaster",
+    "alt": ["natural disaster"]
+  },
+  "environment.species": {
+    "text": "species"
+  },
+  "environment.endangered": {
+    "text": "endangered"
+  },
+  "environment.wildlife": {
+    "text": "wildlife"
+  },
+  "environment.reduce": {
+    "text": "reduce",
+    "alt": ["cut down"]
+  },
+  "environment.reuse": {
+    "text": "reuse"
+  },
+  "environment.renewable": {
+    "text": "renewable"
+  },
+  "environment.solar_panel": {
+    "text": "solar panel",
+    "alt": ["solar panels"]
+  },
+  "environment.carbon_footprint": {
+    "text": "carbon footprint"
+  },
+  "environment.emissions": {
+    "text": "emissions",
+    "alt": ["emission"]
+  },
+  "environment.packaging": {
+    "text": "packaging"
+  },
+  "environment.public_transportation": {
+    "text": "public transportation",
+    "alt": ["public transport"]
+  },
+  "environment.environmentally_friendly": {
+    "text": "environmentally friendly",
+    "alt": ["eco-friendly"]
+  },
+  "environment.heat_wave": {
+    "text": "heat wave",
+    "alt": ["heatwave"]
+  },
+  "environment.wildfire": {
+    "text": "wildfire",
+    "alt": ["forest fire"]
+  },
+  "environment.coal": {
+    "text": "coal"
+  },
+  "environment.natural_resources": {
+    "text": "natural resources",
+    "alt": ["natural resource"]
+  },
+  "environment.sea_level": {
+    "text": "sea level",
+    "alt": ["sea levels"]
+  },
+  "environment.melt": {
+    "text": "melt"
+  },
+  "environment.destroy": {
+    "text": "destroy"
+  },
+  "environment.organic": {
+    "text": "organic"
+  },
+  "environment.extinct": {
+    "text": "extinct"
+  },
+  "environment.rainforest": {
+    "text": "rainforest",
+    "alt": ["rain forest"]
+  },
+  "environment.ozone_layer": {
+    "text": "ozone layer"
+  },
+  "environment.harmful": {
+    "text": "harmful"
+  },
+  "environment.pollute": {
+    "text": "pollute"
+  },
+  "education.education": {
+    "text": "education"
+  },
+  "education.university": {
+    "text": "university",
+    "alt": ["college"]
+  },
+  "education.subject": {
+    "text": "subject"
+  },
+  "education.course": {
+    "text": "course"
+  },
+  "education.grade": {
+    "text": "grade",
+    "alt": ["mark"]
+  },
+  "education.graduate": {
+    "text": "graduate"
+  },
+  "education.mistake": {
+    "text": "mistake",
+    "alt": ["error"]
+  },
+  "education.study": {
+    "text": "study"
+  },
+  "education.dictionary": {
+    "text": "dictionary"
+  },
+  "education.translate": {
+    "text": "translate"
+  },
+  "education.grammar": {
+    "text": "grammar"
+  },
+  "education.vocabulary": {
+    "text": "vocabulary"
+  },
+  "education.pronunciation": {
+    "text": "pronunciation"
+  },
+  "education.fluent": {
+    "text": "fluent"
+  },
+  "education.translation": {
+    "text": "translation"
+  },
+  "education.kindergarten": {
+    "text": "kindergarten",
+    "alt": ["nursery school", "preschool"]
+  },
+  "education.elementary_school": {
+    "text": "elementary school",
+    "alt": ["primary school"]
+  },
+  "education.high_school": {
+    "text": "high school",
+    "alt": ["secondary school"]
+  },
+  "education.semester": {
+    "text": "semester",
+    "alt": ["term"]
+  },
+  "education.professor": {
+    "text": "professor"
+  },
+  "education.diploma": {
+    "text": "diploma"
+  },
+  "education.certificate": {
+    "text": "certificate"
+  },
+  "education.scholarship": {
+    "text": "scholarship"
+  },
+  "education.tuition_fees": {
+    "text": "tuition fees",
+    "alt": ["tuition", "tuition fee"]
+  },
+  "education.campus": {
+    "text": "campus"
+  },
+  "education.dormitory": {
+    "text": "dormitory",
+    "alt": ["dorm", "residence hall", "hall of residence"]
+  },
+  "education.essay": {
+    "text": "essay"
+  },
+  "education.research": {
+    "text": "research"
+  },
+  "education.knowledge": {
+    "text": "knowledge"
+  },
+  "education.concentrate": {
+    "text": "concentrate",
+    "alt": ["focus"]
+  },
+  "education.progress": {
+    "text": "progress"
+  },
+  "education.motivation": {
+    "text": "motivation"
+  },
+  "education.attend": {
+    "text": "attend"
+  },
+  "education.cheat": {
+    "text": "cheat"
+  },
+  "education.fail": {
+    "text": "fail",
+    "alt": ["fail an exam"]
+  },
+  "education.pass": {
+    "text": "pass",
+    "alt": ["pass an exam"]
+  },
+  "education.native_language": {
+    "text": "native language",
+    "alt": ["mother tongue", "first language"]
+  },
+  "education.online_learning": {
+    "text": "online learning",
+    "alt": ["distance learning", "e-learning"]
+  },
+  "meetings.presentation": {
+    "text": "presentation"
+  },
+  "meetings.schedule": {
+    "text": "schedule",
+    "alt": ["timetable"]
+  },
+  "meetings.postpone": {
+    "text": "postpone",
+    "alt": ["put off"]
+  },
+  "meetings.cancel": {
+    "text": "cancel"
+  },
+  "meetings.feedback": {
+    "text": "feedback"
+  },
+  "meetings.proposal": {
+    "text": "proposal"
+  },
+  "meetings.priority": {
+    "text": "priority"
+  },
+  "meetings.urgent": {
+    "text": "urgent"
+  },
+  "meetings.attachment": {
+    "text": "attachment"
+  },
+  "meetings.draft": {
+    "text": "draft"
+  },
+  "meetings.negotiate": {
+    "text": "negotiate"
+  },
+  "meetings.brainstorm": {
+    "text": "brainstorm"
+  },
+  "meetings.objective": {
+    "text": "objective"
+  },
+  "meetings.delegate": {
+    "text": "delegate"
+  },
+  "meetings.collaborate": {
+    "text": "collaborate",
+    "alt": ["cooperate", "work together"]
+  },
+  "meetings.clarify": {
+    "text": "clarify"
+  },
+  "meetings.summarize": {
+    "text": "summarize",
+    "alt": ["summarise"]
+  },
+  "meetings.interrupt": {
+    "text": "interrupt"
+  },
+  "meetings.point_out": {
+    "text": "point out"
+  },
+  "meetings.assign": {
+    "text": "assign"
+  },
+  "meetings.consensus": {
+    "text": "consensus"
+  },
+  "meetings.compromise": {
+    "text": "compromise"
+  },
+  "meetings.on_behalf_of": {
+    "text": "on behalf of"
+  },
+  "meetings.in_charge_of": {
+    "text": "in charge of",
+    "alt": ["responsible for"]
+  },
+  "meetings.supervisor": {
+    "text": "supervisor"
+  },
+  "meetings.efficient": {
+    "text": "efficient"
+  },
+  "meetings.confidential": {
+    "text": "confidential"
+  },
+  "meetings.approve": {
+    "text": "approve"
+  },
+  "meetings.reject": {
+    "text": "reject",
+    "alt": ["turn down"]
+  },
+  "meetings.implement": {
+    "text": "implement",
+    "alt": ["put into practice"]
+  },
+  "meetings.behind_schedule": {
+    "text": "behind schedule"
+  },
+  "meetings.remote_work": {
+    "text": "remote work",
+    "alt": ["remote working", "working from home", "work from home"]
+  },
+  "meetings.video_call": {
+    "text": "video call",
+    "alt": ["video conference"]
+  },
+  "meetings.workshop": {
+    "text": "workshop"
+  },
+  "meetings.wrap_up": {
+    "text": "wrap up"
+  },
+  "meetings.outcome": {
+    "text": "outcome"
+  },
+  "meetings.extension": {
+    "text": "extension",
+    "alt": ["deadline extension"]
+  },
+  "meetings.set_up_a_meeting": {
+    "text": "set up a meeting",
+    "alt": ["arrange a meeting", "schedule a meeting"]
+  },
+  "meetings.get_back_to": {
+    "text": "get back to"
+  },
+  "meetings.on_mute": {
+    "text": "on mute",
+    "alt": ["muted"]
+  },
+  "opinions.in_my_opinion": {
+    "text": "in my opinion",
+    "alt": ["in my view"]
+  },
+  "opinions.point_of_view": {
+    "text": "point of view",
+    "alt": ["viewpoint", "perspective"]
+  },
+  "opinions.society": {
+    "text": "society"
+  },
+  "opinions.issue": {
+    "text": "issue"
+  },
+  "opinions.benefit": {
+    "text": "benefit",
+    "alt": ["advantage"]
+  },
+  "opinions.drawback": {
+    "text": "drawback",
+    "alt": ["disadvantage"]
+  },
+  "opinions.convince": {
+    "text": "convince",
+    "alt": ["persuade"]
+  },
+  "opinions.claim": {
+    "text": "claim"
+  },
+  "opinions.debate": {
+    "text": "debate"
+  },
+  "opinions.controversial": {
+    "text": "controversial"
+  },
+  "opinions.on_the_other_hand": {
+    "text": "on the other hand"
+  },
+  "opinions.whereas": {
+    "text": "whereas"
+  },
+  "opinions.nevertheless": {
+    "text": "nevertheless",
+    "alt": ["nonetheless"]
+  },
+  "opinions.therefore": {
+    "text": "therefore",
+    "alt": ["thus"]
+  },
+  "opinions.in_fact": {
+    "text": "in fact",
+    "alt": ["as a matter of fact"]
+  },
+  "opinions.definitely": {
+    "text": "definitely",
+    "alt": ["certainly"]
+  },
+  "opinions.apparently": {
+    "text": "apparently"
+  },
+  "opinions.obviously": {
+    "text": "obviously",
+    "alt": ["clearly"]
+  },
+  "opinions.likely": {
+    "text": "likely",
+    "alt": ["probable"]
+  },
+  "opinions.unlikely": {
+    "text": "unlikely",
+    "alt": ["improbable"]
+  },
+  "opinions.assume": {
+    "text": "assume"
+  },
+  "opinions.doubt": {
+    "text": "doubt"
+  },
+  "opinions.tend_to": {
+    "text": "tend to"
+  },
+  "opinions.to_some_extent": {
+    "text": "to some extent",
+    "alt": ["to a certain extent", "to an extent"]
+  },
+  "opinions.admittedly": {
+    "text": "admittedly"
+  },
+  "opinions.couldnt_agree_more": {
+    "text": "I couldn't agree more",
+    "alt": ["I could not agree more", "I totally agree", "I completely agree"]
+  },
+  "opinions.fair_point": {
+    "text": "fair point",
+    "alt": ["good point", "that's a fair point"]
+  },
+  "opinions.oppose": {
+    "text": "oppose",
+    "alt": ["be against"]
+  },
+  "opinions.support": {
+    "text": "support"
+  },
+  "opinions.biased": {
+    "text": "biased"
+  },
+  "opinions.prejudice": {
+    "text": "prejudice"
+  },
+  "opinions.equality": {
+    "text": "equality"
+  },
+  "opinions.discrimination": {
+    "text": "discrimination"
+  },
+  "opinions.human_rights": {
+    "text": "human rights"
+  },
+  "opinions.poverty": {
+    "text": "poverty"
+  },
+  "opinions.unemployment": {
+    "text": "unemployment"
+  },
+  "opinions.generation": {
+    "text": "generation"
+  },
+  "opinions.tradition": {
+    "text": "tradition"
+  },
+  "opinions.majority": {
+    "text": "majority"
+  },
+  "opinions.minority": {
+    "text": "minority"
+  },
+  "science_health.scientist": {
+    "text": "scientist"
+  },
+  "science_health.experiment": {
+    "text": "experiment"
+  },
+  "science_health.laboratory": {
+    "text": "laboratory",
+    "alt": ["lab"]
+  },
+  "science_health.discovery": {
+    "text": "discovery"
+  },
+  "science_health.vaccine": {
+    "text": "vaccine",
+    "alt": ["vaccination"]
+  },
+  "science_health.virus": {
+    "text": "virus"
+  },
+  "science_health.disease": {
+    "text": "disease",
+    "alt": ["illness"]
+  },
+  "science_health.treatment": {
+    "text": "treatment"
+  },
+  "science_health.symptom": {
+    "text": "symptom",
+    "alt": ["symptoms"]
+  },
+  "science_health.surgery": {
+    "text": "surgery",
+    "alt": ["operation"]
+  },
+  "science_health.diagnosis": {
+    "text": "diagnosis"
+  },
+  "science_health.infection": {
+    "text": "infection"
+  },
+  "science_health.side_effect": {
+    "text": "side effect",
+    "alt": ["side effects"]
+  },
+  "science_health.immune_system": {
+    "text": "immune system"
+  },
+  "science_health.painkiller": {
+    "text": "painkiller",
+    "alt": ["pain reliever", "painkillers"]
+  },
+  "science_health.antibiotic": {
+    "text": "antibiotic",
+    "alt": ["antibiotics"]
+  },
+  "science_health.blood_pressure": {
+    "text": "blood pressure"
+  },
+  "science_health.specialist": {
+    "text": "specialist"
+  },
+  "science_health.x_ray": {
+    "text": "X-ray",
+    "alt": ["X ray", "xray"]
+  },
+  "science_health.pregnant": {
+    "text": "pregnant",
+    "alt": ["expecting"]
+  },
+  "science_health.chronic": {
+    "text": "chronic"
+  },
+  "science_health.contagious": {
+    "text": "contagious",
+    "alt": ["infectious"]
+  },
+  "science_health.epidemic": {
+    "text": "epidemic",
+    "alt": ["outbreak"]
+  },
+  "science_health.nutrition": {
+    "text": "nutrition"
+  },
+  "science_health.obesity": {
+    "text": "obesity"
+  },
+  "science_health.mental_health": {
+    "text": "mental health"
+  },
+  "science_health.anxiety": {
+    "text": "anxiety"
+  },
+  "science_health.depression": {
+    "text": "depression"
+  },
+  "science_health.lifestyle": {
+    "text": "lifestyle"
+  },
+  "science_health.prevent": {
+    "text": "prevent"
+  },
+  "science_health.theory": {
+    "text": "theory"
+  },
+  "science_health.data": {
+    "text": "data"
+  },
+  "science_health.analyze": {
+    "text": "analyze",
+    "alt": ["analyse"]
+  },
+  "science_health.sample": {
+    "text": "sample"
+  },
+  "science_health.measure": {
+    "text": "measure"
+  },
+  "science_health.genetic": {
+    "text": "genetic"
+  },
+  "science_health.lung": {
+    "text": "lung",
+    "alt": ["lungs"]
+  },
+  "science_health.kidney": {
+    "text": "kidney"
+  },
+  "science_health.microscope": {
+    "text": "microscope"
+  },
+  "law_official.law": {
+    "text": "law"
+  },
+  "law_official.legal": {
+    "text": "legal",
+    "alt": ["lawful"]
+  },
+  "law_official.illegal": {
+    "text": "illegal",
+    "alt": ["unlawful"]
+  },
+  "law_official.crime": {
+    "text": "crime"
+  },
+  "law_official.court": {
+    "text": "court"
+  },
+  "law_official.judge": {
+    "text": "judge"
+  },
+  "law_official.witness": {
+    "text": "witness"
+  },
+  "law_official.guilty": {
+    "text": "guilty"
+  },
+  "law_official.innocent": {
+    "text": "innocent"
+  },
+  "law_official.prison": {
+    "text": "prison",
+    "alt": ["jail"]
+  },
+  "law_official.arrest": {
+    "text": "arrest"
+  },
+  "law_official.evidence": {
+    "text": "evidence",
+    "alt": ["proof"]
+  },
+  "law_official.victim": {
+    "text": "victim"
+  },
+  "law_official.thief": {
+    "text": "thief"
+  },
+  "law_official.steal": {
+    "text": "steal"
+  },
+  "law_official.punishment": {
+    "text": "punishment",
+    "alt": ["penalty"]
+  },
+  "law_official.sue": {
+    "text": "sue"
+  },
+  "law_official.trial": {
+    "text": "trial"
+  },
+  "law_official.document": {
+    "text": "document"
+  },
+  "law_official.signature": {
+    "text": "signature"
+  },
+  "law_official.sign": {
+    "text": "sign"
+  },
+  "law_official.fill_in": {
+    "text": "fill in",
+    "alt": ["fill out", "complete"]
+  },
+  "law_official.form": {
+    "text": "form",
+    "alt": ["application form"]
+  },
+  "law_official.id_card": {
+    "text": "ID card",
+    "alt": ["identity card", "ID"]
+  },
+  "law_official.citizen": {
+    "text": "citizen"
+  },
+  "law_official.residence_permit": {
+    "text": "residence permit"
+  },
+  "law_official.official": {
+    "text": "official"
+  },
+  "law_official.valid": {
+    "text": "valid"
+  },
+  "law_official.expire": {
+    "text": "expire"
+  },
+  "law_official.renew": {
+    "text": "renew"
+  },
+  "law_official.bureaucracy": {
+    "text": "bureaucracy",
+    "alt": ["red tape"]
+  },
+  "law_official.authorities": {
+    "text": "authorities",
+    "alt": ["the authorities"]
+  },
+  "law_official.regulation": {
+    "text": "regulation",
+    "alt": ["regulations"]
+  },
+  "law_official.compulsory": {
+    "text": "compulsory",
+    "alt": ["mandatory", "obligatory"]
+  },
+  "law_official.notary": {
+    "text": "notary",
+    "alt": ["notary public"]
+  },
+  "law_official.birth_certificate": {
+    "text": "birth certificate"
+  },
+  "law_official.consent": {
+    "text": "consent"
+  },
+  "law_official.break_the_law": {
+    "text": "break the law"
+  },
+  "law_official.municipality": {
+    "text": "municipality",
+    "alt": ["town hall", "city hall"]
+  },
+  "law_official.applicant": {
+    "text": "applicant"
+  },
+  "kid_sports.basketball": {
+    "text": "basketball"
+  },
+  "kid_sports.volleyball": {
+    "text": "volleyball"
+  },
+  "kid_sports.tennis": {
+    "text": "tennis"
+  },
+  "kid_sports.swimming": {
+    "text": "swimming"
+  },
+  "kid_sports.running": {
+    "text": "running"
+  },
+  "kid_sports.player": {
+    "text": "player"
+  },
+  "kid_sports.goal": {
+    "text": "goal"
+  },
+  "kid_sports.race": {
+    "text": "race"
+  },
+  "kid_sports.winner": {
+    "text": "winner"
+  },
+  "kid_sports.medal": {
+    "text": "medal"
+  },
+  "kid_sports.helmet": {
+    "text": "helmet"
+  },
+  "kid_sports.kick": {
+    "text": "kick"
+  },
+  "kid_sports.table_tennis": {
+    "text": "table tennis",
+    "alt": ["ping-pong", "ping pong"]
+  },
+  "kid_sports.gymnastics": {
+    "text": "gymnastics"
+  },
+  "kid_sports.karate": {
+    "text": "karate"
+  },
+  "kid_sports.skiing": {
+    "text": "skiing"
+  },
+  "kid_sports.ice_skating": {
+    "text": "ice skating"
+  },
+  "kid_sports.roller_skates": {
+    "text": "roller skates",
+    "alt": ["skates"]
+  },
+  "kid_sports.horse_riding": {
+    "text": "horse riding",
+    "alt": ["horseback riding", "riding"]
+  },
+  "kid_sports.baseball": {
+    "text": "baseball"
+  },
+  "kid_sports.golf": {
+    "text": "golf"
+  },
+  "kid_sports.bowling": {
+    "text": "bowling"
+  },
+  "kid_sports.coach": {
+    "text": "coach"
+  },
+  "kid_sports.referee": {
+    "text": "referee"
+  },
+  "kid_sports.goalkeeper": {
+    "text": "goalkeeper",
+    "alt": ["goalie"]
+  },
+  "kid_sports.racket": {
+    "text": "racket",
+    "alt": ["racquet"]
+  },
+  "kid_sports.stadium": {
+    "text": "stadium"
+  },
+  "kid_sports.gym": {
+    "text": "gym"
+  },
+  "kid_sports.trophy": {
+    "text": "trophy"
+  },
+  "kid_sports.score": {
+    "text": "score"
+  },
+  "kid_sports.champion": {
+    "text": "champion"
+  },
+  "kid_sports.finish_line": {
+    "text": "finish line"
+  },
+  "kid_sports.hide_and_seek": {
+    "text": "hide-and-seek",
+    "alt": ["hide and seek"]
+  },
+  "kid_sports.hopscotch": {
+    "text": "hopscotch"
+  },
+  "kid_jobs.firefighter": {
+    "text": "firefighter",
+    "alt": ["fireman", "firewoman"]
+  },
+  "kid_jobs.pilot": {
+    "text": "pilot"
+  },
+  "kid_jobs.vet": {
+    "text": "vet",
+    "alt": ["veterinarian"]
+  },
+  "kid_jobs.baker": {
+    "text": "baker"
+  },
+  "kid_jobs.builder": {
+    "text": "builder"
+  },
+  "kid_jobs.mechanic": {
+    "text": "mechanic"
+  },
+  "kid_jobs.hairdresser": {
+    "text": "hairdresser"
+  },
+  "kid_jobs.mail_carrier": {
+    "text": "mail carrier",
+    "alt": ["mailman", "postman", "mail man"]
+  },
+  "kid_jobs.scientist": {
+    "text": "scientist"
+  },
+  "kid_jobs.photographer": {
+    "text": "photographer"
+  },
+  "kid_jobs.writer": {
+    "text": "writer",
+    "alt": ["author"]
+  },
+  "kid_jobs.fisherman": {
+    "text": "fisherman",
+    "alt": ["fisher"]
+  },
+  "kid_jobs.gardener": {
+    "text": "gardener"
+  },
+  "kid_jobs.shepherd": {
+    "text": "shepherd"
+  },
+  "kid_jobs.carpenter": {
+    "text": "carpenter"
+  },
+  "kid_jobs.tailor": {
+    "text": "tailor"
+  },
+  "kid_jobs.librarian": {
+    "text": "librarian"
+  },
+  "kid_jobs.pharmacist": {
+    "text": "pharmacist"
+  },
+  "kid_jobs.judge": {
+    "text": "judge"
+  },
+  "kid_jobs.lifeguard": {
+    "text": "lifeguard"
+  },
+  "kid_jobs.zookeeper": {
+    "text": "zookeeper"
+  },
+  "kid_jobs.inventor": {
+    "text": "inventor"
+  },
+  "kid_jobs.butcher": {
+    "text": "butcher"
+  },
+  "kid_jobs.greengrocer": {
+    "text": "greengrocer"
+  },
+  "kid_jobs.worker": {
+    "text": "worker"
+  },
+  "kid_jobs.hammer": {
+    "text": "hammer"
+  },
+  "kid_jobs.tool": {
+    "text": "tool"
+  },
+  "kid_music_art.singer": {
+    "text": "singer"
+  },
+  "kid_music_art.dancer": {
+    "text": "dancer"
+  },
+  "kid_music_art.art": {
+    "text": "art"
+  },
+  "kid_music_art.painter": {
+    "text": "painter"
+  },
+  "kid_music_art.paint": {
+    "text": "paint"
+  },
+  "kid_music_art.violin": {
+    "text": "violin"
+  },
+  "kid_music_art.flute": {
+    "text": "flute"
+  },
+  "kid_music_art.trumpet": {
+    "text": "trumpet"
+  },
+  "kid_music_art.harp": {
+    "text": "harp"
+  },
+  "kid_music_art.xylophone": {
+    "text": "xylophone"
+  },
+  "kid_music_art.tambourine": {
+    "text": "tambourine"
+  },
+  "kid_music_art.accordion": {
+    "text": "accordion"
+  },
+  "kid_music_art.saxophone": {
+    "text": "saxophone",
+    "alt": ["sax"]
+  },
+  "kid_music_art.microphone": {
+    "text": "microphone",
+    "alt": ["mic"]
+  },
+  "kid_music_art.musician": {
+    "text": "musician"
+  },
+  "kid_music_art.orchestra": {
+    "text": "orchestra"
+  },
+  "kid_music_art.choir": {
+    "text": "choir"
+  },
+  "kid_music_art.stage": {
+    "text": "stage"
+  },
+  "kid_music_art.audience": {
+    "text": "audience"
+  },
+  "kid_music_art.sculpture": {
+    "text": "sculpture",
+    "alt": ["statue"]
+  },
+  "kid_music_art.clay": {
+    "text": "clay"
+  },
+  "kid_music_art.canvas": {
+    "text": "canvas"
+  },
+  "kid_music_art.poem": {
+    "text": "poem"
+  },
+  "kid_music_art.poet": {
+    "text": "poet"
+  },
+  "kid_music_art.rhythm": {
+    "text": "rhythm"
+  },
+  "kid_music_art.melody": {
+    "text": "melody",
+    "alt": ["tune"]
+  },
+  "kid_music_art.headphones": {
+    "text": "headphones"
+  },
+  "kid_music_art.clap": {
+    "text": "clap"
+  },
+  "kid_music_art.ballet": {
+    "text": "ballet"
+  },
+  "kid_music_art.costume": {
+    "text": "costume"
+  },
+  "kid_music_art.palette": {
+    "text": "palette"
+  },
+  "kid_space.space": {
+    "text": "space",
+    "alt": ["outer space"]
+  },
+  "kid_space.astronaut": {
+    "text": "astronaut"
+  },
+  "kid_space.alien": {
+    "text": "alien"
+  },
+  "kid_space.spaceship": {
+    "text": "spaceship",
+    "alt": ["spacecraft"]
+  },
+  "kid_space.earth": {
+    "text": "Earth",
+    "alt": ["the Earth"]
+  },
+  "kid_space.mars": {
+    "text": "Mars"
+  },
+  "kid_space.jupiter": {
+    "text": "Jupiter"
+  },
+  "kid_space.saturn": {
+    "text": "Saturn"
+  },
+  "kid_space.venus": {
+    "text": "Venus"
+  },
+  "kid_space.mercury": {
+    "text": "Mercury"
+  },
+  "kid_space.uranus": {
+    "text": "Uranus"
+  },
+  "kid_space.neptune": {
+    "text": "Neptune"
+  },
+  "kid_space.telescope": {
+    "text": "telescope"
+  },
+  "kid_space.satellite": {
+    "text": "satellite"
+  },
+  "kid_space.space_station": {
+    "text": "space station"
+  },
+  "kid_space.spacesuit": {
+    "text": "spacesuit",
+    "alt": ["space suit"]
+  },
+  "kid_space.comet": {
+    "text": "comet"
+  },
+  "kid_space.meteor": {
+    "text": "meteor"
+  },
+  "kid_space.asteroid": {
+    "text": "asteroid"
+  },
+  "kid_space.shooting_star": {
+    "text": "shooting star",
+    "alt": ["falling star"]
+  },
+  "kid_space.full_moon": {
+    "text": "full moon"
+  },
+  "kid_space.galaxy": {
+    "text": "galaxy"
+  },
+  "kid_space.milky_way": {
+    "text": "Milky Way",
+    "alt": ["the Milky Way"]
+  },
+  "kid_space.solar_system": {
+    "text": "solar system",
+    "alt": ["the solar system"]
+  },
+  "kid_space.universe": {
+    "text": "universe",
+    "alt": ["the universe"]
+  },
+  "kid_space.black_hole": {
+    "text": "black hole"
+  },
+  "kid_space.constellation": {
+    "text": "constellation"
+  },
+  "kid_space.orbit": {
+    "text": "orbit"
+  },
+  "kid_space.crater": {
+    "text": "crater"
+  },
+  "kid_space.gravity": {
+    "text": "gravity"
+  },
+  "kid_space.oxygen": {
+    "text": "oxygen"
+  },
+  "kid_space.space_shuttle": {
+    "text": "space shuttle"
+  },
+  "kid_space.observatory": {
+    "text": "observatory"
+  },
+  "kid_space.astronomer": {
+    "text": "astronomer"
+  },
+  "kid_space.sunrise": {
+    "text": "sunrise"
+  },
+  "kid_space.sunset": {
+    "text": "sunset"
+  },
+  "kid_space.countdown": {
+    "text": "countdown"
+  },
+  "kid_space.launch": {
+    "text": "launch"
+  },
+  "kid_space.float": {
+    "text": "float"
+  },
+  "kid_space.explore": {
+    "text": "explore"
   }
 }

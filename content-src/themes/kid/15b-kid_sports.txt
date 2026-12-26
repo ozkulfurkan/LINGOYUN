@@ -1,0 +1,78 @@
+@theme kid.sports
+@title kid_sports
+@band L2
+
+@words
+leisure.sport # sport = spor
+leisure.football # soccer = futbol
+@kind word noun
+kid_sports.basketball|basketball||basketbol|
+kid_sports.volleyball|volleyball||voleybol|
+kid_sports.tennis|tennis||tenis|
+kid_sports.swimming|swimming||yüzme|
+kid_sports.running|running||koşu|
+work_tech.team # team = ekip (takım)
+kid_sports.player|player||oyuncu|
+kid_sports.goal|goal||gol|
+action.win # win = kazanmak
+action.lose # lose = kaybetmek
+kid_sports.race|race||yarış|
+kid_sports.winner|winner||kazanan|
+kid_sports.medal|medal||madalya|
+kid_sports.helmet|helmet||kask|
+@kind word verb
+kid_sports.kick|kick||tekmelemek|tekme atmak;vurmak
+@kind word noun
+kid_sports.table_tennis|table tennis|ping-pong;ping pong|masa tenisi|pinpon
+kid_sports.gymnastics|gymnastics||jimnastik|
+kid_sports.karate|karate||karate|
+kid_sports.skiing|skiing||kayak|kayak yapmak
+kid_sports.ice_skating|ice skating||buz pateni|
+kid_sports.roller_skates|roller skates|skates|paten|
+kid_sports.horse_riding|horse riding|horseback riding;riding|ata binme|binicilik
+kid_sports.baseball|baseball||beyzbol|
+kid_sports.golf|golf||golf|
+kid_sports.bowling|bowling||bovling|
+kid_sports.coach|coach||antrenör|koç;çalıştırıcı
+kid_sports.referee|referee||hakem|
+kid_sports.goalkeeper|goalkeeper|goalie|kaleci|
+kid_sports.racket|racket|racquet|raket|
+kid_sports.stadium|stadium||stadyum|
+kid_sports.gym|gym||spor salonu|
+kid_sports.trophy|trophy||kupa|
+kid_sports.score|score||skor|puan;sayı
+kid_sports.champion|champion||şampiyon|
+kid_sports.finish_line|finish line||bitiş çizgisi|
+actions_2.practice # practice = pratik yapmak
+kid_sports.hide_and_seek|hide-and-seek|hide and seek|saklambaç|
+kid_sports.hopscotch|hopscotch||seksek|
+
+@sentences 1
+kid_sports.s1_play_soccer|I play soccer.|I play football.|Futbol oynarım.|Futbol oynuyorum.;Ben futbol oynarım.
+kid_sports.s1_kerem_goal|Kerem scores a goal!|Kerem scores a goal.|Kerem gol atar!|Kerem gol atıyor!;Kerem gol atar.;Kerem gol atıyor.
+kid_sports.s1_win_race|We win the race!|We win the race.|Yarışı kazanırız!|Yarışı kazanıyoruz!;Yarışı kazanırız.;Yarışı kazanıyoruz.
+kid_sports.s1_nehir_tennis|Nehir likes tennis.||Nehir tenisi sever.|Nehir tenisi seviyor.
+kid_sports.s1_my_medal|This is my medal.||Bu benim madalyam.|Bu madalya benim.
+kid_sports.s1_helmet|Put on your helmet.|Put your helmet on.|Kaskını tak.|Kaskını giy.
+kid_sports.s1_good_team|We are a good team.|We're a good team.|Biz iyi bir takımız.|İyi bir takımız.;Biz iyi bir ekibiz.;İyi bir ekibiz.
+kid_sports.s1_hide_and_seek|Let's play hide-and-seek!|Let's play hide and seek!;Let us play hide-and-seek!;Let's play hide-and-seek.|Hadi saklambaç oynayalım!|Saklambaç oynayalım!;Hadi saklambaç oynayalım.
+
+@sentences 2
+kid_sports.s2_swimming_sunday|Zeynep goes swimming every Sunday morning.|Every Sunday morning Zeynep goes swimming.;Every Sunday morning, Zeynep goes swimming.|Zeynep her pazar sabahı yüzmeye gider.|Zeynep her pazar sabahı yüzmeye gidiyor.;Her pazar sabahı Zeynep yüzmeye gider.
+kid_sports.s2_goalkeeper|The goalkeeper catches the ball with both hands.|The goalkeeper catches the ball with two hands.|Kaleci topu iki eliyle tutar.|Kaleci topu iki eliyle yakalar.;Kaleci topu iki elle tutar.
+kid_sports.s2_referee|The referee blows his whistle loudly.|The referee blows her whistle loudly.;The referee loudly blows his whistle.;The referee loudly blows her whistle.|Hakem düdüğünü yüksek sesle çalar.|Hakem düdüğünü yüksek sesle öttürür.;Hakem düdüğünü yüksek sesle çalıyor.
+kid_sports.s2_coach|Our coach helps us every day.|Our coach helps us each day.|Antrenörümüz bize her gün yardım eder.|Koçumuz bize her gün yardım eder.;Antrenörümüz her gün bize yardım eder.
+kid_sports.s2_basketball|My brother is tall and plays basketball.|My brother is tall, and he plays basketball.;My brother is tall and he plays basketball.|Erkek kardeşim uzun boylu ve basketbol oynar.|Kardeşim uzun boylu ve basketbol oynar.;Erkek kardeşim uzun boylu ve basketbol oynuyor.
+kid_sports.s2_kick|Kerem kicks the ball very hard.||Kerem topa çok sert vurur.|Kerem topa çok sert tekme atar.;Kerem topa çok güçlü vurur.;Kerem topa çok sert vuruyor.
+kid_sports.s2_roller_skates|My new roller skates are pink and white.|My new skates are pink and white.|Yeni patenlerim pembe ve beyaz.|Yeni patenim pembe ve beyaz.;Yeni patenlerim pembe beyaz.|pink;white
+kid_sports.s2_champion|The champion is holding a big gold trophy.|The champion is holding a big golden trophy.;The champion holds a big gold trophy.|Şampiyon büyük bir altın kupa tutuyor.|Şampiyon büyük, altın bir kupa tutuyor.;Şampiyonun elinde büyük bir altın kupa var.
+
+@sentences 3
+kid_sports.s3_finish_line|Zeynep runs fast and is first at the finish line.|Zeynep runs fast and she is first at the finish line.|Zeynep hızlı koşar ve bitiş çizgisine ilk o varır.|Zeynep hızlı koşar ve bitiş çizgisine ilk varır.;Zeynep hızlı koşuyor ve bitiş çizgisine ilk varıyor.
+kid_sports.s3_win_lose|Sometimes we win and sometimes we lose, but we always have fun.|Sometimes we win and sometimes we lose but we always have fun.|Bazen kazanırız, bazen kaybederiz ama her zaman eğleniriz.|Bazen kazanırız bazen kaybederiz ama her zaman eğleniriz.;Bazen kazanırız, bazen kaybederiz ama hep eğleniriz.
+kid_sports.s3_gymnastics|We practice gymnastics at the gym after school on Tuesdays.|On Tuesdays we practice gymnastics at the gym after school.;On Tuesdays, we practice gymnastics at the gym after school.;We practise gymnastics at the gym after school on Tuesdays.|Salı günleri okuldan sonra spor salonunda jimnastik çalışırız.|Salıları okuldan sonra spor salonunda jimnastik çalışırız.;Salı günleri okuldan sonra spor salonunda jimnastik yaparız.
+kid_sports.s3_stadium|My father and I watch a soccer game at the big stadium.|My dad and I watch a soccer game at the big stadium.;My father and I watch a football game at the big stadium.;My dad and I watch a football match at the big stadium.;My father and I watch a football match at the big stadium.|Babamla büyük stadyumda bir futbol maçı izleriz.|Babam ve ben büyük stadyumda bir futbol maçı izleriz.;Babamla büyük stadyumda futbol maçı izliyoruz.
+kid_sports.s3_skiing|In winter, Kerem and his family go skiing in the mountains.|In winter Kerem and his family go skiing in the mountains.;Kerem and his family go skiing in the mountains in winter.|Kışın Kerem ve ailesi dağlarda kayak yapmaya gider.|Kışın Kerem ve ailesi dağda kayak yapmaya gider.;Kerem ve ailesi kışın dağlarda kayak yapmaya gider.;Kışın Kerem ve ailesi kayak yapmak için dağlara gider.
+kid_sports.s3_racket|Nehir needs a new racket because her old one is broken.|Nehir needs a new racquet because her old one is broken.;Nehir needs a new racket because her old one's broken.|Nehir'in yeni bir rakete ihtiyacı var çünkü eskisi kırık.|Nehir'e yeni bir raket lazım çünkü eskisi kırık.;Nehir'in yeni bir rakete ihtiyacı var, çünkü eskisi kırıldı.
+kid_sports.s3_score|The score is two to one, and our team is very happy.|The score is two to one and our team is very happy.;The score is 2 to 1, and our team is very happy.|Skor iki bir ve takımımız çok mutlu.|Skor ikiye bir ve takımımız çok mutlu.;Skor 2-1 ve takımımız çok mutlu.;Skor iki bir, takımımız çok mutlu.
+kid_sports.s3_hopscotch|At recess, the girls draw squares on the ground and play hopscotch.|At recess the girls draw squares on the ground and play hopscotch.|Teneffüste kızlar yere kareler çizer ve seksek oynar.|Teneffüste kızlar yere kare çizip seksek oynar.;Teneffüste kızlar yere kareler çiziyor ve seksek oynuyor.

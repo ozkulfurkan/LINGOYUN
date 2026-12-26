@@ -7024,5 +7024,1948 @@
       "My hands are dirty so I wash them before I eat.",
       "My hands are dirty, so before I eat I wash them."
     ]
+  },
+  "work_career.s1_applied_job": {
+    "text": "I applied for a new job.",
+    "alt": ["I've applied for a new job.", "I have applied for a new job."]
+  },
+  "work_career.s1_part_time": {
+    "text": "She works part-time in a shop.",
+    "alt": [
+      "He works part-time in a shop.",
+      "She works part-time in a store.",
+      "He works part-time in a store.",
+      "She works part time in a shop.",
+      "He works part time in a shop."
+    ]
+  },
+  "work_career.s1_promotion": {
+    "text": "He finally got a promotion.",
+    "alt": [
+      "She finally got a promotion.",
+      "Finally, he got a promotion.",
+      "Finally, she got a promotion."
+    ]
+  },
+  "work_career.s1_quit": {
+    "text": "Why did you quit your job?",
+    "alt": ["Why did you leave your job?"]
+  },
+  "work_career.s1_overtime": {
+    "text": "I worked overtime again yesterday.",
+    "alt": ["Yesterday I worked overtime again.", "I did overtime again yesterday."]
+  },
+  "work_career.s1_resume": {
+    "text": "Please send us your resume.",
+    "alt": [
+      "Please send us your CV.",
+      "Please send your resume to us.",
+      "Please send your CV to us."
+    ]
+  },
+  "work_career.s1_retire": {
+    "text": "My father retired last year.",
+    "alt": ["My dad retired last year.", "Last year my father retired."]
+  },
+  "work_career.s1_unemployed": {
+    "text": "He has been unemployed for months.",
+    "alt": [
+      "He's been unemployed for months.",
+      "She has been unemployed for months.",
+      "She's been unemployed for months."
+    ]
+  },
+  "work_career.s2_skills": {
+    "text": "You need good communication skills if you want to work in sales.",
+    "alt": [
+      "If you want to work in sales, you need good communication skills.",
+      "You need good communication skills if you want to work in sales jobs."
+    ]
+  },
+  "work_career.s2_night_shift": {
+    "text": "Nurses often work the night shift and sleep during the day.",
+    "alt": ["Nurses often work night shifts and sleep during the day."]
+  },
+  "work_career.s2_hire": {
+    "text": "The company is planning to hire twenty new employees this year.",
+    "alt": [
+      "The company plans to hire twenty new employees this year.",
+      "This year the company is planning to hire twenty new employees."
+    ]
+  },
+  "work_career.s2_commute": {
+    "text": "I commute to work by train, which takes about an hour.",
+    "alt": [
+      "I commute to work by train and it takes about an hour.",
+      "I commute to work by train, and it takes about an hour."
+    ]
+  },
+  "work_career.s2_internship": {
+    "text": "After graduating, she did a six-month internship at a bank.",
+    "alt": [
+      "After graduating she did a six-month internship at a bank.",
+      "After graduating, he did a six-month internship at a bank.",
+      "After graduating he did a six-month internship at a bank."
+    ]
+  },
+  "work_career.s2_raise": {
+    "text": "If you want a raise, you should talk to your manager.",
+    "alt": [
+      "If you want a raise you should talk to your manager.",
+      "If you want a pay rise, you should talk to your manager.",
+      "You should talk to your manager if you want a raise."
+    ]
+  },
+  "work_career.s2_volunteer": {
+    "text": "On weekends, he works as a volunteer at the animal shelter.",
+    "alt": [
+      "On weekends he works as a volunteer at the animal shelter.",
+      "On weekends, she works as a volunteer at the animal shelter.",
+      "On weekends she works as a volunteer at the animal shelter.",
+      "At weekends, he works as a volunteer at the animal shelter."
+    ]
+  },
+  "work_career.s2_job_offer": {
+    "text": "I got two job offers, but I have not decided yet.",
+    "alt": [
+      "I got two job offers, but I haven't decided yet.",
+      "I received two job offers, but I have not decided yet.",
+      "I received two job offers, but I haven't decided yet.",
+      "I got two job offers but I haven't decided yet."
+    ]
+  },
+  "work_career.s3_flexible": {
+    "text": "Many employees prefer flexible working hours because they help them balance their work and family life.",
+    "alt": [
+      "Many employees prefer flexible working hours because they help them balance work and family life.",
+      "Many employees prefer flexible hours because they help them balance their work and family life."
+    ]
+  },
+  "work_career.s3_ambitious": {
+    "text": "She is very ambitious and hopes to become the head of her department within five years.",
+    "alt": [
+      "She's very ambitious and hopes to become the head of her department within five years.",
+      "He is very ambitious and hopes to become the head of his department within five years.",
+      "He's very ambitious and hopes to become the head of his department within five years."
+    ]
+  },
+  "work_career.s3_reference": {
+    "text": "Before we can offer you the position, we need at least one reference from your previous employer.",
+    "alt": [
+      "Before we can offer you the job, we need at least one reference from your previous employer.",
+      "We need at least one reference from your previous employer before we can offer you the position."
+    ]
+  },
+  "work_career.s3_workload": {
+    "text": "My workload has doubled since my colleague left, and I often stay at the office until nine.",
+    "alt": [
+      "My workload has doubled since my colleague left and I often stay at the office until nine.",
+      "My workload has doubled since my colleague left, and I often stay in the office until nine."
+    ]
+  },
+  "work_career.s3_deserve": {
+    "text": "After all the hard work you put into this project, you really deserve a long vacation.",
+    "alt": [
+      "After all the hard work you put into this project, you really deserve a long holiday.",
+      "After all the hard work that you put into this project, you really deserve a long vacation."
+    ]
+  },
+  "work_career.s3_self_employed": {
+    "text": "Being self-employed gives you more freedom, but you have to find your own customers and pay your own taxes.",
+    "alt": [
+      "Being self-employed gives you more freedom, but you must find your own customers and pay your own taxes.",
+      "Being self employed gives you more freedom, but you have to find your own customers and pay your own taxes."
+    ]
+  },
+  "work_career.s3_candidates": {
+    "text": "We interviewed more than thirty candidates, but only two of them had the right qualifications for the job.",
+    "alt": [
+      "We interviewed over thirty candidates, but only two of them had the right qualifications for the job.",
+      "We interviewed more than thirty candidates but only two of them had the right qualifications for the job."
+    ]
+  },
+  "work_career.s3_opportunity": {
+    "text": "Moving abroad for work was a great opportunity, although it was hard to leave my family behind.",
+    "alt": [
+      "Moving abroad for work was a great opportunity, though it was hard to leave my family behind.",
+      "Moving abroad for work was a great opportunity, although it was difficult to leave my family behind."
+    ]
+  },
+  "money_banking.s1_withdraw": {
+    "text": "I need to withdraw some cash.",
+    "alt": ["I need to withdraw some money.", "I have to withdraw some cash."]
+  },
+  "money_banking.s1_atm": {
+    "text": "Is there an ATM near here?",
+    "alt": [
+      "Is there an ATM nearby?",
+      "Is there a cash machine near here?",
+      "Is there an ATM around here?"
+    ]
+  },
+  "money_banking.s1_owe": {
+    "text": "How much do I owe you?",
+    "alt": ["How much do I owe?"]
+  },
+  "money_banking.s1_broke": {
+    "text": "I am completely broke this month.",
+    "alt": [
+      "I'm completely broke this month.",
+      "I am totally broke this month.",
+      "I'm totally broke this month."
+    ]
+  },
+  "money_banking.s1_balance": {
+    "text": "Can I check my balance here?",
+    "alt": ["Could I check my balance here?", "Can I check my account balance here?"]
+  },
+  "money_banking.s1_budget": {
+    "text": "We are on a tight budget.",
+    "alt": ["We're on a tight budget."]
+  },
+  "money_banking.s1_contactless": {
+    "text": "You can pay contactless here.",
+    "alt": ["You can pay by contactless here.", "Here you can pay contactless."]
+  },
+  "money_banking.s1_installments": {
+    "text": "Can I pay in installments?",
+    "alt": [
+      "Could I pay in installments?",
+      "Can I pay in instalments?",
+      "Could I pay in instalments?"
+    ]
+  },
+  "money_banking.s2_loan": {
+    "text": "They took out a loan to buy their first car.",
+    "alt": ["They got a loan to buy their first car.", "They took a loan to buy their first car."]
+  },
+  "money_banking.s2_interest": {
+    "text": "The bank charges a high interest rate on credit card debt.",
+    "alt": ["The bank charges high interest on credit card debt."]
+  },
+  "money_banking.s2_exchange_rate": {
+    "text": "Check the exchange rate before you change your money at the airport.",
+    "alt": ["Check the exchange rate before changing your money at the airport."]
+  },
+  "money_banking.s2_savings": {
+    "text": "We spent most of our savings on the new kitchen last year.",
+    "alt": [
+      "Last year we spent most of our savings on the new kitchen.",
+      "Last year, we spent most of our savings on the new kitchen."
+    ]
+  },
+  "money_banking.s2_fee": {
+    "text": "My bank charges a small fee for every transfer to another country.",
+    "alt": ["My bank charges a small fee for each transfer to another country."]
+  },
+  "money_banking.s2_insurance": {
+    "text": "Do not forget to buy travel insurance before your trip to Japan.",
+    "alt": [
+      "Don't forget to buy travel insurance before your trip to Japan.",
+      "Don't forget to get travel insurance before your trip to Japan."
+    ]
+  },
+  "money_banking.s2_pocket_money": {
+    "text": "When I was a child, I got pocket money every Saturday.",
+    "alt": [
+      "When I was a child I got pocket money every Saturday.",
+      "When I was a kid, I got pocket money every Saturday."
+    ]
+  },
+  "money_banking.s2_pay_back": {
+    "text": "I will pay you back as soon as I get my salary.",
+    "alt": [
+      "I'll pay you back as soon as I get my salary.",
+      "I will pay you back as soon as I get paid.",
+      "I'll pay you back as soon as I get paid."
+    ]
+  },
+  "money_banking.s3_cost_of_living": {
+    "text": "The cost of living in big cities has risen so much that many young people cannot afford to rent an apartment.",
+    "alt": [
+      "The cost of living in big cities has risen so much that many young people can't afford to rent an apartment.",
+      "The cost of living in big cities has risen so much that many young people cannot afford to rent a flat.",
+      "The cost of living in big cities has risen so much that many young people can't afford to rent a flat."
+    ]
+  },
+  "money_banking.s3_inflation": {
+    "text": "Because of high inflation, the prices in our local supermarket seem to change almost every week.",
+    "alt": [
+      "Because of high inflation, prices in our local supermarket seem to change almost every week."
+    ]
+  },
+  "money_banking.s3_online_banking": {
+    "text": "With online banking, I can pay my bills and transfer money without ever going to a branch.",
+    "alt": [
+      "With online banking I can pay my bills and transfer money without ever going to a branch."
+    ]
+  },
+  "money_banking.s3_bankrupt": {
+    "text": "The small company went bankrupt after two difficult years, and all of its employees lost their jobs.",
+    "alt": [
+      "The small company went bankrupt after two difficult years and all of its employees lost their jobs.",
+      "The small company went bankrupt after two difficult years, and all its employees lost their jobs."
+    ]
+  },
+  "money_banking.s3_investment": {
+    "text": "Buying a house is usually a good investment, but you should think carefully about the monthly payments.",
+    "alt": [
+      "Buying a house is usually a good investment, but you should think about the monthly payments carefully."
+    ]
+  },
+  "money_banking.s3_income_expenses": {
+    "text": "If your expenses are higher than your income, you need to make a realistic budget and stick to it.",
+    "alt": [
+      "If your expenses are higher than your income, you need to make a realistic budget and stick with it."
+    ]
+  },
+  "money_banking.s3_worth": {
+    "text": "The old painting that my grandmother kept in the attic turned out to be worth a lot of money.",
+    "alt": [
+      "The old painting my grandmother kept in the attic turned out to be worth a lot of money."
+    ]
+  },
+  "money_banking.s3_amount": {
+    "text": "Please check that the amount on the receipt matches the amount that was taken from your account.",
+    "alt": [
+      "Please check that the amount on the receipt matches the amount taken from your account."
+    ]
+  },
+  "housing.s1_for_rent": {
+    "text": "Is this apartment still for rent?",
+    "alt": [
+      "Is the apartment still for rent?",
+      "Is this flat still for rent?",
+      "Is this apartment still available for rent?"
+    ]
+  },
+  "housing.s1_furnished": {
+    "text": "The apartment comes fully furnished.",
+    "alt": [
+      "The apartment is fully furnished.",
+      "The flat comes fully furnished.",
+      "The flat is fully furnished."
+    ]
+  },
+  "housing.s1_move_in": {
+    "text": "When can we move in?",
+    "alt": ["When can we move in, please?"]
+  },
+  "housing.s1_roommate": {
+    "text": "My roommate never washes the dishes.",
+    "alt": [
+      "My roommate never does the dishes.",
+      "My flatmate never washes the dishes.",
+      "My housemate never washes the dishes."
+    ]
+  },
+  "housing.s1_leak": {
+    "text": "There is a leak under the sink.",
+    "alt": ["There's a leak under the sink."]
+  },
+  "housing.s1_view": {
+    "text": "The bedroom has a wonderful view.",
+    "alt": ["The bedroom has a great view."]
+  },
+  "housing.s1_plumber": {
+    "text": "We need to call a plumber.",
+    "alt": ["We have to call a plumber."]
+  },
+  "housing.s1_boiler": {
+    "text": "Our boiler broke down again.",
+    "alt": ["Our boiler has broken down again.", "The boiler broke down again."]
+  },
+  "housing.s2_neighborhood": {
+    "text": "We live in a quiet neighborhood with a lot of parks.",
+    "alt": [
+      "We live in a quiet neighbourhood with a lot of parks.",
+      "We live in a quiet neighborhood with lots of parks.",
+      "We live in a quiet neighbourhood with lots of parks."
+    ]
+  },
+  "housing.s2_deposit": {
+    "text": "The landlord kept our security deposit because of a broken window.",
+    "alt": ["Our landlord kept our security deposit because of a broken window."]
+  },
+  "housing.s2_mold": {
+    "text": "There is mold on the bathroom wall because the room is so damp.",
+    "alt": [
+      "There's mold on the bathroom wall because the room is so damp.",
+      "There is mould on the bathroom wall because the room is so damp.",
+      "There's mould on the bathroom wall because the room is so damp."
+    ]
+  },
+  "housing.s2_utility_bills": {
+    "text": "Our rent is low, but the utility bills are quite high in winter.",
+    "alt": [
+      "Our rent is low but the utility bills are quite high in winter.",
+      "Our rent is low, but in winter the utility bills are quite high."
+    ]
+  },
+  "housing.s2_lease": {
+    "text": "Please read the whole lease carefully before you sign it.",
+    "alt": ["Please read the whole lease carefully before signing it."]
+  },
+  "housing.s2_attic": {
+    "text": "We keep our winter clothes and old toys in the attic.",
+    "alt": ["We keep our winter clothes and our old toys in the attic."]
+  },
+  "housing.s2_real_estate_agent": {
+    "text": "The real estate agent showed us five apartments in one afternoon.",
+    "alt": [
+      "The estate agent showed us five flats in one afternoon.",
+      "The real estate agent showed us five apartments in a single afternoon."
+    ]
+  },
+  "housing.s2_caretaker": {
+    "text": "The caretaker collects the garbage from every floor each evening.",
+    "alt": [
+      "The caretaker collects the trash from every floor each evening.",
+      "The caretaker collects the rubbish from every floor each evening.",
+      "Every evening the caretaker collects the garbage from every floor."
+    ]
+  },
+  "housing.s3_suburbs": {
+    "text": "We moved to the suburbs because houses there are cheaper and the children have more space to play.",
+    "alt": [
+      "We moved to the suburbs because the houses there are cheaper and the children have more space to play.",
+      "We moved to the suburbs because houses there are cheaper and the kids have more space to play."
+    ]
+  },
+  "housing.s3_mortgage": {
+    "text": "It will take us almost twenty years to pay off the mortgage on our new apartment.",
+    "alt": [
+      "It'll take us almost twenty years to pay off the mortgage on our new apartment.",
+      "It will take us almost twenty years to pay off the mortgage on our new flat.",
+      "It'll take us almost twenty years to pay off the mortgage on our new flat."
+    ]
+  },
+  "housing.s3_renovate": {
+    "text": "The owners decided to renovate the old kitchen before they put the house up for sale.",
+    "alt": ["The owners decided to renovate the old kitchen before putting the house up for sale."]
+  },
+  "housing.s3_spacious": {
+    "text": "The apartment is spacious and bright, but the location is not ideal because it is far from the station.",
+    "alt": [
+      "The apartment is spacious and bright, but the location isn't ideal because it's far from the station.",
+      "The flat is spacious and bright, but the location is not ideal because it is far from the station.",
+      "The flat is spacious and bright, but the location isn't ideal because it's far from the station."
+    ]
+  },
+  "housing.s3_tenant": {
+    "text": "As a tenant, you have the right to ask the landlord to repair anything that breaks in the apartment.",
+    "alt": [
+      "As a tenant, you have the right to ask the landlord to fix anything that breaks in the apartment.",
+      "As a tenant, you have the right to ask the landlord to repair anything that breaks in the flat."
+    ]
+  },
+  "housing.s3_appliance": {
+    "text": "The rent includes all the kitchen appliances, so you will not need to buy a fridge or a washing machine.",
+    "alt": [
+      "The rent includes all the kitchen appliances, so you won't need to buy a fridge or a washing machine.",
+      "The rent includes all kitchen appliances, so you will not need to buy a fridge or a washing machine.",
+      "The rent includes all kitchen appliances, so you won't need to buy a fridge or a washing machine."
+    ]
+  },
+  "housing.s3_noise": {
+    "text": "The walls in our apartment building are so thin that we can hear every noise our neighbors make.",
+    "alt": [
+      "The walls in our apartment building are so thin that we can hear every noise our neighbours make.",
+      "The walls of our apartment building are so thin that we can hear every noise our neighbors make."
+    ]
+  },
+  "housing.s3_parking": {
+    "text": "The apartment is about eighty square meters and comes with a parking space in the basement.",
+    "alt": [
+      "The apartment is about eighty square metres and comes with a parking space in the basement.",
+      "The flat is about eighty square meters and comes with a parking space in the basement.",
+      "The flat is about eighty square metres and comes with a parking space in the basement."
+    ]
+  },
+  "media_news.s1_news": {
+    "text": "Did you watch the news today?",
+    "alt": ["Have you watched the news today?", "Did you see the news today?"]
+  },
+  "media_news.s1_channel": {
+    "text": "Which channel is the match on?",
+    "alt": [
+      "What channel is the match on?",
+      "Which channel is the game on?",
+      "What channel is the game on?"
+    ]
+  },
+  "media_news.s1_series": {
+    "text": "We finished the whole series yesterday.",
+    "alt": ["Yesterday we finished the whole series.", "We finished the entire series yesterday."]
+  },
+  "media_news.s1_comments": {
+    "text": "Never read the comments online.",
+    "alt": ["Never read comments online."]
+  },
+  "media_news.s1_rumor": {
+    "text": "Is that rumor really true?",
+    "alt": [
+      "Is that rumour really true?",
+      "Is the rumor really true?",
+      "Is the rumour really true?"
+    ]
+  },
+  "media_news.s1_episode": {
+    "text": "The last episode was really disappointing.",
+    "alt": ["The final episode was really disappointing."]
+  },
+  "media_news.s1_subscribe": {
+    "text": "I subscribed to her channel.",
+    "alt": [
+      "I subscribed to his channel.",
+      "I have subscribed to her channel.",
+      "I've subscribed to her channel."
+    ]
+  },
+  "media_news.s1_advertisements": {
+    "text": "This website has too many advertisements.",
+    "alt": [
+      "This website has too many ads.",
+      "This site has too many advertisements.",
+      "This site has too many ads."
+    ]
+  },
+  "media_news.s2_headline": {
+    "text": "The election results were in the headlines of every newspaper this morning.",
+    "alt": [
+      "This morning the election results were in the headlines of every newspaper.",
+      "The election results were on the front page of every newspaper this morning."
+    ]
+  },
+  "media_news.s2_journalist": {
+    "text": "My sister works as a journalist for a local newspaper.",
+    "alt": [
+      "My sister is a journalist for a local newspaper.",
+      "My sister works as a journalist at a local newspaper."
+    ]
+  },
+  "media_news.s2_social_media": {
+    "text": "I try not to spend more than an hour a day on social media.",
+    "alt": ["I try not to spend more than one hour a day on social media."]
+  },
+  "media_news.s2_documentary": {
+    "text": "Last night we watched a fascinating documentary about life in the ocean.",
+    "alt": [
+      "We watched a fascinating documentary about life in the ocean last night.",
+      "Last night, we watched a fascinating documentary about life in the ocean."
+    ]
+  },
+  "media_news.s2_source": {
+    "text": "You should always check the source before you share a news story.",
+    "alt": [
+      "You should always check the source before sharing a news story.",
+      "Always check the source before you share a news story."
+    ]
+  },
+  "media_news.s2_breaking_news": {
+    "text": "The program was interrupted because of breaking news about the earthquake.",
+    "alt": [
+      "The programme was interrupted because of breaking news about the earthquake.",
+      "The show was interrupted because of breaking news about the earthquake."
+    ]
+  },
+  "media_news.s2_go_viral": {
+    "text": "Her video went viral and got millions of views in two days.",
+    "alt": [
+      "His video went viral and got millions of views in two days.",
+      "Her video went viral and got millions of views in just two days."
+    ]
+  },
+  "media_news.s2_weather_forecast": {
+    "text": "According to the weather forecast, it will rain all weekend.",
+    "alt": [
+      "According to the weather forecast, it's going to rain all weekend.",
+      "According to the weather forecast it will rain all weekend.",
+      "According to the weather forecast, it is going to rain all weekend."
+    ]
+  },
+  "media_news.s3_privacy": {
+    "text": "Many people share photos of their children online without thinking about their privacy in the future.",
+    "alt": [
+      "Many people post photos of their children online without thinking about their privacy in the future."
+    ]
+  },
+  "media_news.s3_press": {
+    "text": "The minister refused to answer questions from the press after the meeting with the union leaders.",
+    "alt": [
+      "After the meeting with the union leaders, the minister refused to answer questions from the press."
+    ]
+  },
+  "media_news.s3_influencer": {
+    "text": "Some influencers earn more money from advertising on social media than many famous actors earn from their movies.",
+    "alt": [
+      "Some influencers earn more money from advertising on social media than many famous actors earn from their films."
+    ]
+  },
+  "media_news.s3_critic": {
+    "text": "The critics loved the movie, but the audience at the cinema seemed bored and many people left early.",
+    "alt": [
+      "The critics loved the film, but the audience at the cinema seemed bored and many people left early.",
+      "The critics loved the movie, but the audience at the cinema seemed bored, and many people left early."
+    ]
+  },
+  "media_news.s3_announce": {
+    "text": "The company announced on its website that it will close two of its factories next year.",
+    "alt": [
+      "The company announced on its website that it would close two of its factories next year."
+    ]
+  },
+  "media_news.s3_live_broadcast": {
+    "text": "Millions of people around the world watched the live broadcast of the final match on television.",
+    "alt": [
+      "Millions of people around the world watched the live broadcast of the final on television.",
+      "Millions of people all over the world watched the live broadcast of the final match on television."
+    ]
+  },
+  "media_news.s3_current_affairs": {
+    "text": "I listen to a podcast about current affairs every morning while I am driving to work.",
+    "alt": [
+      "I listen to a podcast about current affairs every morning while I'm driving to work.",
+      "Every morning I listen to a podcast about current affairs while I am driving to work.",
+      "Every morning I listen to a podcast about current affairs while I'm driving to work."
+    ]
+  },
+  "media_news.s3_review": {
+    "text": "Before I buy anything expensive online, I always read the reviews that other customers have written.",
+    "alt": [
+      "Before I buy anything expensive online, I always read the reviews other customers have written.",
+      "Before buying anything expensive online, I always read the reviews that other customers have written."
+    ]
+  },
+  "environment.s1_recycle": {
+    "text": "We recycle all our plastic bottles.",
+    "alt": ["We recycle all of our plastic bottles."]
+  },
+  "environment.s1_pollution": {
+    "text": "Air pollution is a serious problem.",
+    "alt": ["Air pollution is a big problem."]
+  },
+  "environment.s1_flood": {
+    "text": "The flood destroyed many homes.",
+    "alt": ["The flood destroyed a lot of homes.", "The flood destroyed many houses."]
+  },
+  "environment.s1_energy": {
+    "text": "Turn off the lights to save energy.",
+    "alt": ["Switch off the lights to save energy."]
+  },
+  "environment.s1_climate": {
+    "text": "The climate here is very dry.",
+    "alt": ["The climate is very dry here."]
+  },
+  "environment.s1_endangered": {
+    "text": "Tigers are an endangered species.",
+    "alt": ["Tigers are endangered species."]
+  },
+  "environment.s1_heat_wave": {
+    "text": "We are having a terrible heat wave.",
+    "alt": [
+      "We're having a terrible heat wave.",
+      "We are having a terrible heatwave.",
+      "We're having a terrible heatwave."
+    ]
+  },
+  "environment.s1_harmful": {
+    "text": "Plastic bags are harmful to animals.",
+    "alt": ["Plastic bags are harmful for animals."]
+  },
+  "environment.s2_climate_change": {
+    "text": "Climate change is making summers hotter and winters shorter in our region.",
+    "alt": ["In our region, climate change is making summers hotter and winters shorter."]
+  },
+  "environment.s2_public_transportation": {
+    "text": "If more people used public transportation, there would be less traffic.",
+    "alt": [
+      "If more people used public transport, there would be less traffic.",
+      "There would be less traffic if more people used public transportation.",
+      "There would be less traffic if more people used public transport."
+    ]
+  },
+  "environment.s2_packaging": {
+    "text": "I try to buy fruit and vegetables without any plastic packaging.",
+    "alt": ["I try to buy fruit and vegetables without plastic packaging."]
+  },
+  "environment.s2_wildfire": {
+    "text": "Every summer, wildfires destroy thousands of trees along the coast.",
+    "alt": [
+      "Every summer wildfires destroy thousands of trees along the coast.",
+      "Every summer, forest fires destroy thousands of trees along the coast."
+    ]
+  },
+  "environment.s2_drought": {
+    "text": "After months without rain, the farmers are suffering from a terrible drought.",
+    "alt": ["After months without rain the farmers are suffering from a terrible drought."]
+  },
+  "environment.s2_reuse": {
+    "text": "Instead of throwing away glass jars, we reuse them to store food.",
+    "alt": ["Instead of throwing glass jars away, we reuse them to store food."]
+  },
+  "environment.s2_solar_panel": {
+    "text": "We put solar panels on our roof, and our bills are much lower now.",
+    "alt": [
+      "We put solar panels on our roof and our bills are much lower now.",
+      "We put solar panels on our roof, and now our bills are much lower."
+    ]
+  },
+  "environment.s2_melt": {
+    "text": "The ice on the mountains is melting faster than scientists expected.",
+    "alt": ["The ice on the mountains is melting more quickly than scientists expected."]
+  },
+  "environment.s3_renewable": {
+    "text": "Our country produces more and more electricity from renewable sources such as wind and solar energy.",
+    "alt": [
+      "Our country is producing more and more electricity from renewable sources such as wind and solar energy.",
+      "Our country produces more and more electricity from renewable sources like wind and solar energy."
+    ]
+  },
+  "environment.s3_carbon_footprint": {
+    "text": "One easy way to reduce your carbon footprint is to eat less meat and fly less often.",
+    "alt": ["An easy way to reduce your carbon footprint is to eat less meat and fly less often."]
+  },
+  "environment.s3_emissions": {
+    "text": "The new law aims to cut harmful emissions from cars and factories in the next ten years.",
+    "alt": [
+      "The new law aims to cut harmful emissions from cars and factories over the next ten years.",
+      "The new law aims to reduce harmful emissions from cars and factories in the next ten years."
+    ]
+  },
+  "environment.s3_wildlife": {
+    "text": "When the forests are destroyed, the wildlife that lives there loses its home and often cannot survive.",
+    "alt": [
+      "When forests are destroyed, the wildlife that lives there loses its home and often cannot survive.",
+      "When the forests are destroyed, the wildlife that lives there loses its home and often can't survive."
+    ]
+  },
+  "environment.s3_sea_level": {
+    "text": "Scientists warn that rising sea levels could put many coastal cities under water by the end of this century.",
+    "alt": [
+      "Scientists warn that rising sea levels could put many coastal cities underwater by the end of this century."
+    ]
+  },
+  "environment.s3_extinct": {
+    "text": "Sadly, many animals that lived on this island a hundred years ago are now completely extinct.",
+    "alt": [
+      "Sadly, many animals which lived on this island a hundred years ago are now completely extinct.",
+      "Sadly, many animals that lived on this island one hundred years ago are now completely extinct."
+    ]
+  },
+  "environment.s3_rainforest": {
+    "text": "Every year, huge areas of rainforest are cut down to make room for farms and cattle.",
+    "alt": [
+      "Every year huge areas of rainforest are cut down to make room for farms and cattle.",
+      "Every year, huge areas of rain forest are cut down to make room for farms and cattle."
+    ]
+  },
+  "environment.s3_waste": {
+    "text": "Every family in our street produces several bags of waste each week, but only a small part of it is recycled.",
+    "alt": [
+      "Every family on our street produces several bags of waste each week, but only a small part of it is recycled.",
+      "Every family in our street produces several bags of waste every week, but only a small part of it is recycled."
+    ]
+  },
+  "education.s1_fluent": {
+    "text": "Her English is very fluent.",
+    "alt": ["His English is very fluent."]
+  },
+  "education.s1_grade": {
+    "text": "I got a good grade today.",
+    "alt": ["I got a good mark today.", "Today I got a good grade."]
+  },
+  "education.s1_dictionary": {
+    "text": "Can I borrow your dictionary?",
+    "alt": ["Could I borrow your dictionary?", "May I borrow your dictionary?"]
+  },
+  "education.s1_study": {
+    "text": "I study every evening after work.",
+    "alt": ["I study every evening after I finish work.", "Every evening after work I study."]
+  },
+  "education.s1_graduate": {
+    "text": "My son graduated from university last year.",
+    "alt": [
+      "My son graduated from college last year.",
+      "Last year my son graduated from university."
+    ]
+  },
+  "education.s1_mistake": {
+    "text": "Everyone makes mistakes when learning.",
+    "alt": ["Everybody makes mistakes when learning.", "Everyone makes mistakes while learning."]
+  },
+  "education.s1_cheat": {
+    "text": "He was caught cheating on the exam.",
+    "alt": [
+      "She was caught cheating on the exam.",
+      "He was caught cheating in the exam.",
+      "She was caught cheating in the exam."
+    ]
+  },
+  "education.s1_translate": {
+    "text": "Can you translate this letter for me?",
+    "alt": ["Could you translate this letter for me?"]
+  },
+  "education.s2_pronunciation": {
+    "text": "English pronunciation is difficult because words are not written the way they sound.",
+    "alt": [
+      "English pronunciation is difficult because words aren't written the way they sound.",
+      "English pronunciation is hard because words are not written the way they sound."
+    ]
+  },
+  "education.s2_scholarship": {
+    "text": "She won a scholarship, so she does not have to pay tuition fees.",
+    "alt": [
+      "She won a scholarship, so she doesn't have to pay tuition fees.",
+      "He won a scholarship, so he does not have to pay tuition fees.",
+      "He won a scholarship, so he doesn't have to pay tuition fees."
+    ]
+  },
+  "education.s2_dormitory": {
+    "text": "During my first year at university, I lived in a dormitory on campus.",
+    "alt": [
+      "During my first year at university I lived in a dormitory on campus.",
+      "During my first year at college, I lived in a dorm on campus."
+    ]
+  },
+  "education.s2_vocabulary": {
+    "text": "Reading books in English is the best way to improve your vocabulary.",
+    "alt": ["Reading English books is the best way to improve your vocabulary."]
+  },
+  "education.s2_kindergarten": {
+    "text": "Our daughter started kindergarten this year and she loves her teacher.",
+    "alt": ["Our daughter started kindergarten this year, and she loves her teacher."]
+  },
+  "education.s2_semester": {
+    "text": "The new semester starts in September, so we must buy books soon.",
+    "alt": [
+      "The new semester starts in September, so we have to buy books soon.",
+      "The new term starts in September, so we must buy books soon."
+    ]
+  },
+  "education.s2_concentrate": {
+    "text": "I cannot concentrate when my neighbors are listening to loud music.",
+    "alt": [
+      "I can't concentrate when my neighbors are listening to loud music.",
+      "I cannot concentrate when my neighbours are listening to loud music.",
+      "I can't concentrate when my neighbours are listening to loud music."
+    ]
+  },
+  "education.s2_fail": {
+    "text": "If you do not study harder, you might fail the final exam.",
+    "alt": [
+      "If you don't study harder, you might fail the final exam.",
+      "If you do not study harder, you may fail the final exam.",
+      "If you don't study harder, you may fail the final exam."
+    ]
+  },
+  "education.s3_certificate": {
+    "text": "After finishing the course, every student receives an official certificate that shows their level of English.",
+    "alt": [
+      "After finishing the course, each student receives an official certificate that shows their level of English.",
+      "After the course, every student receives an official certificate that shows their level of English."
+    ]
+  },
+  "education.s3_research": {
+    "text": "The professor asked us to do some research and write an essay of at least two thousand words.",
+    "alt": [
+      "The professor asked us to do some research and to write an essay of at least two thousand words."
+    ]
+  },
+  "education.s3_online_learning": {
+    "text": "Online learning became very popular during the pandemic, but many students missed seeing their classmates every day.",
+    "alt": [
+      "Online learning became very popular during the pandemic, but a lot of students missed seeing their classmates every day."
+    ]
+  },
+  "education.s3_native_language": {
+    "text": "Children who grow up with two languages can often speak both as if each were their native language.",
+    "alt": [
+      "Children who grow up with two languages can often speak both as if each was their native language."
+    ]
+  },
+  "education.s3_progress": {
+    "text": "My teacher says I have made a lot of progress, but I still find listening much harder than reading.",
+    "alt": [
+      "My teacher says I've made a lot of progress, but I still find listening much harder than reading.",
+      "My teacher says that I have made a lot of progress, but I still find listening much harder than reading."
+    ]
+  },
+  "education.s3_attend": {
+    "text": "Students who do not attend at least eighty percent of the lessons are not allowed to take the exam.",
+    "alt": [
+      "Students who don't attend at least eighty percent of the lessons aren't allowed to take the exam.",
+      "Students who do not attend at least eighty percent of the classes are not allowed to take the exam."
+    ]
+  },
+  "education.s3_motivation": {
+    "text": "Learning a language takes a lot of time, so it is important to keep your motivation high.",
+    "alt": [
+      "Learning a language takes a lot of time, so it's important to keep your motivation high."
+    ]
+  },
+  "education.s3_high_school": {
+    "text": "When I was in high school, I wanted to become a doctor, but I studied engineering instead.",
+    "alt": [
+      "When I was in high school I wanted to become a doctor, but I studied engineering instead.",
+      "When I was in high school, I wanted to be a doctor, but I studied engineering instead."
+    ]
+  },
+  "meetings.s1_postpone": {
+    "text": "Can we postpone the meeting until Friday?",
+    "alt": [
+      "Could we postpone the meeting until Friday?",
+      "Can we postpone the meeting to Friday?",
+      "Could we postpone the meeting to Friday?"
+    ]
+  },
+  "meetings.s1_on_mute": {
+    "text": "Sorry, I think you are on mute.",
+    "alt": [
+      "Sorry, I think you're on mute.",
+      "Sorry, I think you are muted.",
+      "Sorry, I think you're muted."
+    ]
+  },
+  "meetings.s1_feedback": {
+    "text": "Thank you for your helpful feedback.",
+    "alt": [
+      "Thanks for your helpful feedback.",
+      "Thank you for the helpful feedback.",
+      "Thanks for the helpful feedback."
+    ]
+  },
+  "meetings.s1_attachment": {
+    "text": "Please see the attachment for details.",
+    "alt": [
+      "Please see the attachment for more details.",
+      "For details, please see the attachment."
+    ]
+  },
+  "meetings.s1_get_back_to": {
+    "text": "I will get back to you tomorrow.",
+    "alt": ["I'll get back to you tomorrow."]
+  },
+  "meetings.s1_interrupt": {
+    "text": "Sorry to interrupt, but we have a problem.",
+    "alt": [
+      "Sorry to interrupt, but there is a problem.",
+      "Sorry to interrupt, but there's a problem."
+    ]
+  },
+  "meetings.s1_urgent": {
+    "text": "This matter is urgent, so please reply today.",
+    "alt": [
+      "This is urgent, so please reply today.",
+      "This matter is urgent, so please answer today."
+    ]
+  },
+  "meetings.s1_summarize": {
+    "text": "Let me summarize the main points again.",
+    "alt": ["Let me summarise the main points again."]
+  },
+  "meetings.s2_behind_schedule": {
+    "text": "The project is already two weeks behind schedule, so we need more people.",
+    "alt": ["The project is already two weeks behind schedule, so we need more staff."]
+  },
+  "meetings.s2_clarify": {
+    "text": "Could you clarify what exactly you expect from our team this month?",
+    "alt": [
+      "Could you clarify exactly what you expect from our team this month?",
+      "Can you clarify what exactly you expect from our team this month?"
+    ]
+  },
+  "meetings.s2_negotiate": {
+    "text": "We managed to negotiate a better price with our supplier after several long meetings.",
+    "alt": [
+      "After several long meetings, we managed to negotiate a better price with our supplier."
+    ]
+  },
+  "meetings.s2_delegate": {
+    "text": "A good manager knows how to delegate tasks instead of doing everything alone.",
+    "alt": ["A good manager knows how to delegate tasks rather than doing everything alone."]
+  },
+  "meetings.s2_on_behalf_of": {
+    "text": "On behalf of the whole team, I would like to thank you for your support.",
+    "alt": [
+      "On behalf of the whole team, I'd like to thank you for your support.",
+      "On behalf of the entire team, I would like to thank you for your support."
+    ]
+  },
+  "meetings.s2_remote_work": {
+    "text": "Since we switched to remote work, most of our meetings take place on video calls.",
+    "alt": [
+      "Since we switched to remote work, most of our meetings happen on video calls.",
+      "Since we moved to remote work, most of our meetings take place on video calls."
+    ]
+  },
+  "meetings.s2_approve": {
+    "text": "The board has not approved the budget yet, so we cannot start hiring.",
+    "alt": [
+      "The board hasn't approved the budget yet, so we can't start hiring.",
+      "The board has not approved the budget yet, so we can't start hiring.",
+      "The board hasn't approved the budget yet, so we cannot start hiring."
+    ]
+  },
+  "meetings.s2_extension": {
+    "text": "If the client agrees, we will ask for a one-week extension on the deadline.",
+    "alt": [
+      "If the client agrees, we'll ask for a one-week extension on the deadline.",
+      "If the client agrees, we will ask for a one-week extension to the deadline."
+    ]
+  },
+  "meetings.s3_brainstorm": {
+    "text": "Before we make any decisions, let's spend twenty minutes as a team brainstorming ideas for the new advertising campaign.",
+    "alt": [
+      "Before we make any decisions, let us spend twenty minutes as a team brainstorming ideas for the new advertising campaign.",
+      "Before we make any decision, let's spend twenty minutes as a team brainstorming ideas for the new advertising campaign."
+    ]
+  },
+  "meetings.s3_consensus": {
+    "text": "After a long discussion, we finally reached a consensus, although not everyone was completely happy with the result.",
+    "alt": [
+      "After a long discussion we finally reached a consensus, although not everyone was completely happy with the result.",
+      "After a long discussion, we finally reached a consensus, though not everyone was completely happy with the result."
+    ]
+  },
+  "meetings.s3_compromise": {
+    "text": "Neither side wanted to give up, but in the end both companies accepted a compromise that saved the deal.",
+    "alt": [
+      "Neither side wanted to give in, but in the end both companies accepted a compromise that saved the deal.",
+      "Neither side wanted to give up, but in the end both companies agreed to a compromise that saved the deal."
+    ]
+  },
+  "meetings.s3_confidential": {
+    "text": "Please remember that the figures in this report are confidential and must not be shared with anyone outside the company.",
+    "alt": [
+      "Please remember that the figures in this report are confidential and mustn't be shared with anyone outside the company.",
+      "Please remember that the numbers in this report are confidential and must not be shared with anyone outside the company."
+    ]
+  },
+  "meetings.s3_assign": {
+    "text": "The manager assigned each of us a different part of the project and asked for a short progress report every Friday.",
+    "alt": [
+      "The manager assigned each of us a different part of the project and asked for a brief progress report every Friday."
+    ]
+  },
+  "meetings.s3_implement": {
+    "text": "It took us almost a year to implement the new system, and some colleagues still prefer the old one.",
+    "alt": [
+      "It took us almost a year to implement the new system and some colleagues still prefer the old one.",
+      "It took us nearly a year to implement the new system, and some colleagues still prefer the old one."
+    ]
+  },
+  "meetings.s3_point_out": {
+    "text": "During the presentation, one of the investors pointed out that our sales figures did not match the ones in the report.",
+    "alt": [
+      "During the presentation, one of the investors pointed out that our sales figures didn't match the ones in the report.",
+      "During the presentation one of the investors pointed out that our sales figures did not match the ones in the report."
+    ]
+  },
+  "meetings.s3_wrap_up": {
+    "text": "We are running out of time, so let's wrap up the meeting and continue the discussion by email tomorrow.",
+    "alt": [
+      "We're running out of time, so let's wrap up the meeting and continue the discussion by email tomorrow.",
+      "We are running out of time, so let us wrap up the meeting and continue the discussion by email tomorrow.",
+      "We're running out of time, so let's wrap up the meeting and continue the discussion by e-mail tomorrow."
+    ]
+  },
+  "opinions.s1_in_my_opinion": {
+    "text": "In my opinion, the price is too high.",
+    "alt": ["In my view, the price is too high.", "In my opinion the price is too high."]
+  },
+  "opinions.s1_agree_more": {
+    "text": "I couldn't agree more with you.",
+    "alt": ["I could not agree more with you."]
+  },
+  "opinions.s1_fair_point": {
+    "text": "That is a fair point, I admit.",
+    "alt": [
+      "That's a fair point, I admit.",
+      "I admit that is a fair point.",
+      "I admit that's a fair point."
+    ]
+  },
+  "opinions.s1_doubt": {
+    "text": "I have my doubts about this plan.",
+    "alt": ["I have some doubts about this plan."]
+  },
+  "opinions.s1_unlikely": {
+    "text": "It is unlikely to rain this afternoon.",
+    "alt": [
+      "It's unlikely to rain this afternoon.",
+      "It is unlikely that it will rain this afternoon."
+    ]
+  },
+  "opinions.s1_apparently": {
+    "text": "Apparently, the meeting has been canceled.",
+    "alt": [
+      "Apparently the meeting has been canceled.",
+      "Apparently, the meeting has been cancelled.",
+      "Apparently the meeting has been cancelled."
+    ]
+  },
+  "opinions.s1_controversial": {
+    "text": "This is a very controversial topic.",
+    "alt": ["This is a very controversial subject.", "This is a highly controversial topic."]
+  },
+  "opinions.s1_convince": {
+    "text": "Nothing you say will convince her.",
+    "alt": ["Nothing you say will convince him.", "Nothing you say is going to convince her."]
+  },
+  "opinions.s2_point_of_view": {
+    "text": "From my point of view, working from home has more benefits than drawbacks.",
+    "alt": [
+      "From my point of view, working from home has more advantages than disadvantages.",
+      "From my point of view working from home has more benefits than drawbacks."
+    ]
+  },
+  "opinions.s2_whereas": {
+    "text": "My brother loves living in the city, whereas I prefer the peace of the countryside.",
+    "alt": ["My brother loves living in the city, while I prefer the peace of the countryside."]
+  },
+  "opinions.s2_tend_to": {
+    "text": "Older people tend to read newspapers, while young people get their news online.",
+    "alt": [
+      "Older people tend to read newspapers, whereas young people get their news online.",
+      "Older people tend to read newspapers while young people get their news online."
+    ]
+  },
+  "opinions.s2_to_some_extent": {
+    "text": "I agree with you to some extent, but I think the problem is more complex.",
+    "alt": [
+      "I agree with you to some extent, but I think the problem is more complicated.",
+      "I agree with you to a certain extent, but I think the problem is more complex."
+    ]
+  },
+  "opinions.s2_nevertheless": {
+    "text": "The plan is far from perfect, but nevertheless it is the best option we have.",
+    "alt": [
+      "The plan is far from perfect, but nevertheless it's the best option we have.",
+      "The plan is far from perfect, but it is nevertheless the best option we have."
+    ]
+  },
+  "opinions.s2_equality": {
+    "text": "Equality between men and women should start at home and at school.",
+    "alt": ["Equality between women and men should start at home and at school."]
+  },
+  "opinions.s2_majority": {
+    "text": "The majority of people in the survey said they were against the new law.",
+    "alt": ["The majority of people in the survey said that they were against the new law."]
+  },
+  "opinions.s2_admittedly": {
+    "text": "Admittedly, the new rules are strict, but they have made the roads safer.",
+    "alt": [
+      "Admittedly the new rules are strict, but they have made the roads safer.",
+      "Admittedly, the new rules are strict, but they've made the roads safer."
+    ]
+  },
+  "opinions.s3_therefore": {
+    "text": "Prices have risen much faster than salaries this year, and therefore many families are struggling to pay their bills.",
+    "alt": [
+      "Prices have risen much faster than salaries this year, therefore many families are struggling to pay their bills.",
+      "This year prices have risen much faster than salaries, and therefore many families are struggling to pay their bills."
+    ]
+  },
+  "opinions.s3_biased": {
+    "text": "Many readers complained that the article was biased, because it only presented one side of a very complex issue.",
+    "alt": [
+      "Many readers complained that the article was biased because it only presented one side of a very complex issue.",
+      "Many readers complained that the article was biased, because it presented only one side of a very complex issue."
+    ]
+  },
+  "opinions.s3_in_fact": {
+    "text": "People often assume that this neighborhood is dangerous, but in fact it has one of the lowest crime rates in the city.",
+    "alt": [
+      "People often assume that this neighbourhood is dangerous, but in fact it has one of the lowest crime rates in the city.",
+      "People often assume this neighborhood is dangerous, but in fact it has one of the lowest crime rates in the city."
+    ]
+  },
+  "opinions.s3_discrimination": {
+    "text": "Although discrimination at work is illegal, many people still feel that they are treated differently because of their age.",
+    "alt": [
+      "Although discrimination at work is illegal, many people still feel they are treated differently because of their age.",
+      "Although discrimination in the workplace is illegal, many people still feel that they are treated differently because of their age."
+    ]
+  },
+  "opinions.s3_generation": {
+    "text": "Each generation seems to believe that the next one is lazier, but there is little evidence to support this idea.",
+    "alt": [
+      "Each generation seems to believe that the next one is lazier, but there's little evidence to support this idea.",
+      "Every generation seems to believe that the next one is lazier, but there is little evidence to support this idea."
+    ]
+  },
+  "opinions.s3_tradition": {
+    "text": "Some old traditions are definitely worth keeping, whereas others no longer make much sense in a modern society.",
+    "alt": [
+      "Some old traditions are definitely worth keeping, while others no longer make much sense in a modern society."
+    ]
+  },
+  "opinions.s3_poverty": {
+    "text": "Most experts agree that education is one of the most effective ways to reduce poverty in the long term.",
+    "alt": [
+      "Most experts agree that education is one of the most effective ways of reducing poverty in the long term."
+    ]
+  },
+  "opinions.s3_oppose": {
+    "text": "Several local groups strongly oppose the new shopping center, claiming that it will destroy the last green area in town.",
+    "alt": [
+      "Several local groups strongly oppose the new shopping centre, claiming that it will destroy the last green area in town.",
+      "Several local groups strongly oppose the new shopping center, claiming it will destroy the last green area in town."
+    ]
+  },
+  "science_health.s1_vaccine": {
+    "text": "Have you had your flu vaccine yet?",
+    "alt": [
+      "Have you had your flu shot yet?",
+      "Did you get your flu vaccine yet?",
+      "Have you got your flu vaccine yet?"
+    ]
+  },
+  "science_health.s1_side_effects": {
+    "text": "This medicine has almost no side effects.",
+    "alt": ["This medicine has hardly any side effects.", "This drug has almost no side effects."]
+  },
+  "science_health.s1_blood_pressure": {
+    "text": "The nurse checked my blood pressure this morning.",
+    "alt": [
+      "This morning the nurse checked my blood pressure.",
+      "The nurse took my blood pressure this morning."
+    ]
+  },
+  "science_health.s1_pregnant": {
+    "text": "My wife is five months pregnant now.",
+    "alt": ["My wife is now five months pregnant."]
+  },
+  "science_health.s1_contagious": {
+    "text": "Is the virus contagious before the symptoms start?",
+    "alt": [
+      "Is the virus contagious before symptoms start?",
+      "Is the virus contagious before the symptoms begin?"
+    ]
+  },
+  "science_health.s1_surgery": {
+    "text": "He needs surgery on his left knee.",
+    "alt": [
+      "She needs surgery on her left knee.",
+      "He needs an operation on his left knee.",
+      "She needs an operation on her left knee."
+    ]
+  },
+  "science_health.s1_x_ray": {
+    "text": "The doctor wants an X-ray of my arm.",
+    "alt": ["The doctor wants to X-ray my arm."]
+  },
+  "science_health.s1_painkiller": {
+    "text": "Take a painkiller if the pain gets worse.",
+    "alt": [
+      "Take a painkiller if the pain becomes worse.",
+      "If the pain gets worse, take a painkiller."
+    ]
+  },
+  "science_health.s2_antibiotic": {
+    "text": "Antibiotics do not work against viruses, so they will not help with a cold.",
+    "alt": [
+      "Antibiotics don't work against viruses, so they won't help with a cold.",
+      "Antibiotics do not work against viruses, so they won't help with a cold.",
+      "Antibiotics don't work against viruses, so they will not help with a cold."
+    ]
+  },
+  "science_health.s2_diagnosis": {
+    "text": "The specialist confirmed the diagnosis after looking at the results of my blood test.",
+    "alt": [
+      "The specialist confirmed the diagnosis after he looked at the results of my blood test.",
+      "The specialist confirmed the diagnosis after she looked at the results of my blood test."
+    ]
+  },
+  "science_health.s2_immune_system": {
+    "text": "Getting enough sleep is one of the best ways to support your immune system.",
+    "alt": ["Getting enough sleep is one of the best ways of supporting your immune system."]
+  },
+  "science_health.s2_experiment": {
+    "text": "The students repeated the experiment three times to make sure the results were correct.",
+    "alt": [
+      "The students repeated the experiment three times to make sure that the results were correct."
+    ]
+  },
+  "science_health.s2_mental_health": {
+    "text": "More and more companies offer free support for employees with mental health problems.",
+    "alt": [
+      "More and more companies offer free support to employees with mental health problems.",
+      "More and more companies are offering free support for employees with mental health problems."
+    ]
+  },
+  "science_health.s2_prevent": {
+    "text": "Washing your hands regularly is the simplest way to prevent many infections.",
+    "alt": ["Washing your hands regularly is the easiest way to prevent many infections."]
+  },
+  "science_health.s2_lungs": {
+    "text": "Smoking damages your lungs even if you only have a few cigarettes a day.",
+    "alt": ["Smoking damages your lungs even if you only smoke a few cigarettes a day."]
+  },
+  "science_health.s2_measure": {
+    "text": "Scientists measure the level of pollution in the river water every month.",
+    "alt": [
+      "Every month, scientists measure the level of pollution in the river water.",
+      "Scientists measure the pollution level in the river water every month."
+    ]
+  },
+  "science_health.s3_discovery": {
+    "text": "The discovery of penicillin in the last century saved millions of lives and changed modern medicine forever.",
+    "alt": [
+      "The discovery of penicillin last century saved millions of lives and changed modern medicine forever."
+    ]
+  },
+  "science_health.s3_chronic": {
+    "text": "People with chronic diseases such as diabetes need regular check-ups and often have to change their lifestyle.",
+    "alt": [
+      "People with chronic diseases like diabetes need regular check-ups and often have to change their lifestyle.",
+      "People with chronic diseases such as diabetes need regular checkups and often have to change their lifestyle."
+    ]
+  },
+  "science_health.s3_epidemic": {
+    "text": "When the epidemic spread to other countries, many governments closed their borders and asked people to stay at home.",
+    "alt": [
+      "When the epidemic spread to other countries, many governments closed their borders and asked people to stay home."
+    ]
+  },
+  "science_health.s3_nutrition": {
+    "text": "Good nutrition in the first years of life plays an important role in a child's physical and mental development.",
+    "alt": [
+      "Good nutrition in the first years of life plays a key role in a child's physical and mental development."
+    ]
+  },
+  "science_health.s3_genetic": {
+    "text": "Doctors believe that some forms of the disease are genetic, which means they can be passed from parents to children.",
+    "alt": [
+      "Doctors believe some forms of the disease are genetic, which means they can be passed from parents to children.",
+      "Doctors believe that some forms of the disease are genetic, which means that they can be passed from parents to children."
+    ]
+  },
+  "science_health.s3_data": {
+    "text": "The researchers analyzed data from more than ten thousand patients before they published their results in a medical journal.",
+    "alt": [
+      "The researchers analysed data from more than ten thousand patients before they published their results in a medical journal.",
+      "The researchers analyzed data from over ten thousand patients before they published their results in a medical journal."
+    ]
+  },
+  "science_health.s3_anxiety": {
+    "text": "Regular exercise can reduce stress and anxiety, but it should not replace professional treatment for serious depression.",
+    "alt": [
+      "Regular exercise can reduce stress and anxiety, but it shouldn't replace professional treatment for serious depression."
+    ]
+  },
+  "science_health.s3_sample": {
+    "text": "The nurse took a blood sample and told me that the results would be ready in about three days.",
+    "alt": [
+      "The nurse took a blood sample and told me the results would be ready in about three days."
+    ]
+  },
+  "law_official.s1_sign": {
+    "text": "Please sign the form at the bottom.",
+    "alt": [
+      "Please sign at the bottom of the form.",
+      "Please sign the form at the bottom of the page."
+    ]
+  },
+  "law_official.s1_id_card": {
+    "text": "Do not forget to bring your ID card.",
+    "alt": [
+      "Don't forget to bring your ID card.",
+      "Don't forget to bring your ID.",
+      "Do not forget to bring your ID."
+    ]
+  },
+  "law_official.s1_expire": {
+    "text": "My passport is going to expire next month.",
+    "alt": ["My passport will expire next month.", "My passport expires next month."]
+  },
+  "law_official.s1_witness": {
+    "text": "She was the only witness to the accident.",
+    "alt": [
+      "He was the only witness to the accident.",
+      "She was the only witness of the accident.",
+      "He was the only witness of the accident."
+    ]
+  },
+  "law_official.s1_innocent": {
+    "text": "He keeps saying that he is innocent.",
+    "alt": [
+      "He keeps saying he is innocent.",
+      "He keeps saying that he's innocent.",
+      "He keeps saying he's innocent.",
+      "She keeps saying that she is innocent."
+    ]
+  },
+  "law_official.s1_illegal": {
+    "text": "Parking here is illegal after eight o'clock.",
+    "alt": [
+      "It is illegal to park here after eight o'clock.",
+      "It's illegal to park here after eight o'clock.",
+      "Parking here is illegal after eight."
+    ]
+  },
+  "law_official.s1_valid": {
+    "text": "Is this ticket still valid for today?",
+    "alt": ["Is this ticket still valid today?"]
+  },
+  "law_official.s1_steal": {
+    "text": "Someone stole my wallet on the bus.",
+    "alt": ["Somebody stole my wallet on the bus.", "Someone stole my wallet on the bus yesterday."]
+  },
+  "law_official.s2_residence_permit": {
+    "text": "Foreign students must apply for a residence permit within three months of arriving.",
+    "alt": [
+      "Foreign students have to apply for a residence permit within three months of arriving.",
+      "Foreign students must apply for a residence permit within three months of arrival."
+    ]
+  },
+  "law_official.s2_fill_in": {
+    "text": "You have to fill in this form and bring two photos to the office.",
+    "alt": [
+      "You have to fill out this form and bring two photos to the office.",
+      "You need to fill in this form and bring two photos to the office.",
+      "You need to fill out this form and bring two photos to the office."
+    ]
+  },
+  "law_official.s2_arrest": {
+    "text": "The police arrested two men who were trying to break into a shop.",
+    "alt": [
+      "The police arrested two men who were trying to break into a store.",
+      "Police arrested two men who were trying to break into a shop."
+    ]
+  },
+  "law_official.s2_evidence": {
+    "text": "There was not enough evidence to prove that he had committed the crime.",
+    "alt": [
+      "There wasn't enough evidence to prove that he had committed the crime.",
+      "There was not enough evidence to prove he had committed the crime.",
+      "There wasn't enough evidence to prove he had committed the crime."
+    ]
+  },
+  "law_official.s2_compulsory": {
+    "text": "In many countries, it is compulsory to wear a seat belt in the back seat.",
+    "alt": [
+      "In many countries, it's compulsory to wear a seat belt in the back seat.",
+      "In many countries it is compulsory to wear a seat belt in the back seat."
+    ]
+  },
+  "law_official.s2_renew": {
+    "text": "I need to renew my driver's license before I can rent a car abroad.",
+    "alt": [
+      "I need to renew my driving licence before I can rent a car abroad.",
+      "I have to renew my driver's license before I can rent a car abroad."
+    ]
+  },
+  "law_official.s2_notary": {
+    "text": "The contract is not valid until both sides sign it in front of a notary.",
+    "alt": [
+      "The contract isn't valid until both sides sign it in front of a notary.",
+      "The contract is not valid until both parties sign it in front of a notary."
+    ]
+  },
+  "law_official.s2_sue": {
+    "text": "The family decided to sue the hospital after the doctor made a serious mistake.",
+    "alt": ["After the doctor made a serious mistake, the family decided to sue the hospital."]
+  },
+  "law_official.s3_bureaucracy": {
+    "text": "Getting a simple building permit took us six months because of all the bureaucracy at the local municipality.",
+    "alt": [
+      "Getting a simple building permit took us six months because of all the red tape at the local municipality."
+    ]
+  },
+  "law_official.s3_trial": {
+    "text": "The trial lasted almost three weeks, and in the end the judge decided that the man was not guilty.",
+    "alt": [
+      "The trial lasted almost three weeks, and in the end the judge decided that the man wasn't guilty.",
+      "The trial lasted nearly three weeks, and in the end the judge decided that the man was not guilty."
+    ]
+  },
+  "law_official.s3_victim": {
+    "text": "Victims of online fraud should report the crime to the police immediately and contact their bank as soon as possible.",
+    "alt": [
+      "Victims of online fraud should report the crime to the police right away and contact their bank as soon as possible."
+    ]
+  },
+  "law_official.s3_birth_certificate": {
+    "text": "To apply for citizenship, you will need a copy of your birth certificate and proof of your current address.",
+    "alt": [
+      "To apply for citizenship, you'll need a copy of your birth certificate and proof of your current address.",
+      "To apply for citizenship you will need a copy of your birth certificate and proof of your current address."
+    ]
+  },
+  "law_official.s3_consent": {
+    "text": "The hospital cannot share your medical information with anyone without your written consent, except in an emergency.",
+    "alt": [
+      "The hospital can't share your medical information with anyone without your written consent, except in an emergency.",
+      "Except in an emergency, the hospital cannot share your medical information with anyone without your written consent."
+    ]
+  },
+  "law_official.s3_break_the_law": {
+    "text": "Even if you did not know about the rule, you still broke the law and will have to pay a fine.",
+    "alt": [
+      "Even if you didn't know about the rule, you still broke the law and will have to pay a fine.",
+      "Even if you did not know about the rule, you still broke the law and you will have to pay a fine."
+    ]
+  },
+  "law_official.s3_regulation": {
+    "text": "According to the new regulations, all restaurants must clearly show the price of every dish on their menus.",
+    "alt": [
+      "Under the new regulations, all restaurants must clearly show the price of every dish on their menus."
+    ]
+  },
+  "law_official.s3_authorities": {
+    "text": "The authorities have warned citizens not to share personal information with anyone who calls and claims to be from the bank.",
+    "alt": [
+      "The authorities have warned citizens not to share personal information with anyone who calls claiming to be from the bank."
+    ]
+  },
+  "kid_sports.s1_play_soccer": {
+    "text": "I play soccer.",
+    "alt": ["I play football."]
+  },
+  "kid_sports.s1_kerem_goal": {
+    "text": "Kerem scores a goal!",
+    "alt": ["Kerem scores a goal."]
+  },
+  "kid_sports.s1_win_race": {
+    "text": "We win the race!",
+    "alt": ["We win the race."]
+  },
+  "kid_sports.s1_nehir_tennis": {
+    "text": "Nehir likes tennis."
+  },
+  "kid_sports.s1_my_medal": {
+    "text": "This is my medal."
+  },
+  "kid_sports.s1_helmet": {
+    "text": "Put on your helmet.",
+    "alt": ["Put your helmet on."]
+  },
+  "kid_sports.s1_good_team": {
+    "text": "We are a good team.",
+    "alt": ["We're a good team."]
+  },
+  "kid_sports.s1_hide_and_seek": {
+    "text": "Let's play hide-and-seek!",
+    "alt": ["Let's play hide and seek!", "Let us play hide-and-seek!", "Let's play hide-and-seek."]
+  },
+  "kid_sports.s2_swimming_sunday": {
+    "text": "Zeynep goes swimming every Sunday morning.",
+    "alt": [
+      "Every Sunday morning Zeynep goes swimming.",
+      "Every Sunday morning, Zeynep goes swimming."
+    ]
+  },
+  "kid_sports.s2_goalkeeper": {
+    "text": "The goalkeeper catches the ball with both hands.",
+    "alt": ["The goalkeeper catches the ball with two hands."]
+  },
+  "kid_sports.s2_referee": {
+    "text": "The referee blows his whistle loudly.",
+    "alt": [
+      "The referee blows her whistle loudly.",
+      "The referee loudly blows his whistle.",
+      "The referee loudly blows her whistle."
+    ]
+  },
+  "kid_sports.s2_coach": {
+    "text": "Our coach helps us every day.",
+    "alt": ["Our coach helps us each day."]
+  },
+  "kid_sports.s2_basketball": {
+    "text": "My brother is tall and plays basketball.",
+    "alt": [
+      "My brother is tall, and he plays basketball.",
+      "My brother is tall and he plays basketball."
+    ]
+  },
+  "kid_sports.s2_kick": {
+    "text": "Kerem kicks the ball very hard."
+  },
+  "kid_sports.s2_roller_skates": {
+    "text": "My new roller skates are pink and white.",
+    "alt": ["My new skates are pink and white."],
+    "anyOrder": ["pink", "white"]
+  },
+  "kid_sports.s2_champion": {
+    "text": "The champion is holding a big gold trophy.",
+    "alt": ["The champion is holding a big golden trophy.", "The champion holds a big gold trophy."]
+  },
+  "kid_sports.s3_finish_line": {
+    "text": "Zeynep runs fast and is first at the finish line.",
+    "alt": ["Zeynep runs fast and she is first at the finish line."]
+  },
+  "kid_sports.s3_win_lose": {
+    "text": "Sometimes we win and sometimes we lose, but we always have fun.",
+    "alt": ["Sometimes we win and sometimes we lose but we always have fun."]
+  },
+  "kid_sports.s3_gymnastics": {
+    "text": "We practice gymnastics at the gym after school on Tuesdays.",
+    "alt": [
+      "On Tuesdays we practice gymnastics at the gym after school.",
+      "On Tuesdays, we practice gymnastics at the gym after school.",
+      "We practise gymnastics at the gym after school on Tuesdays."
+    ]
+  },
+  "kid_sports.s3_stadium": {
+    "text": "My father and I watch a soccer game at the big stadium.",
+    "alt": [
+      "My dad and I watch a soccer game at the big stadium.",
+      "My father and I watch a football game at the big stadium.",
+      "My dad and I watch a football match at the big stadium.",
+      "My father and I watch a football match at the big stadium."
+    ]
+  },
+  "kid_sports.s3_skiing": {
+    "text": "In winter, Kerem and his family go skiing in the mountains.",
+    "alt": [
+      "In winter Kerem and his family go skiing in the mountains.",
+      "Kerem and his family go skiing in the mountains in winter."
+    ]
+  },
+  "kid_sports.s3_racket": {
+    "text": "Nehir needs a new racket because her old one is broken.",
+    "alt": [
+      "Nehir needs a new racquet because her old one is broken.",
+      "Nehir needs a new racket because her old one's broken."
+    ]
+  },
+  "kid_sports.s3_score": {
+    "text": "The score is two to one, and our team is very happy.",
+    "alt": [
+      "The score is two to one and our team is very happy.",
+      "The score is 2 to 1, and our team is very happy."
+    ]
+  },
+  "kid_sports.s3_hopscotch": {
+    "text": "At recess, the girls draw squares on the ground and play hopscotch.",
+    "alt": ["At recess the girls draw squares on the ground and play hopscotch."]
+  },
+  "kid_jobs.s1_doctor_kind": {
+    "text": "The doctor is kind."
+  },
+  "kid_jobs.s1_aunt_pilot": {
+    "text": "My aunt is a pilot."
+  },
+  "kid_jobs.s1_vet_cat": {
+    "text": "The vet helps my cat.",
+    "alt": ["The veterinarian helps my cat."]
+  },
+  "kid_jobs.s1_baker_bread": {
+    "text": "The baker makes bread."
+  },
+  "kid_jobs.s1_firefighters": {
+    "text": "Firefighters are very brave.",
+    "alt": ["Firefighters are so brave."]
+  },
+  "kid_jobs.s1_dad_engineer": {
+    "text": "My father is an engineer.",
+    "alt": ["My dad is an engineer."]
+  },
+  "kid_jobs.s1_hammer": {
+    "text": "Give me the hammer, please.",
+    "alt": ["Please give me the hammer.", "Give me the hammer please."]
+  },
+  "kid_jobs.s1_mail_carrier": {
+    "text": "The mail carrier is here!",
+    "alt": ["The mailman is here!", "The postman is here!", "The mail carrier is here."]
+  },
+  "kid_jobs.s2_nurse": {
+    "text": "My mother is a nurse at the hospital.",
+    "alt": ["My mom is a nurse at the hospital."]
+  },
+  "kid_jobs.s2_chef_soup": {
+    "text": "The chef cooks delicious soup for us."
+  },
+  "kid_jobs.s2_hairdresser": {
+    "text": "The hairdresser cuts Zeynep's hair very short."
+  },
+  "kid_jobs.s2_librarian": {
+    "text": "The librarian helps us find good books.",
+    "alt": ["The librarian helps us to find good books."]
+  },
+  "kid_jobs.s2_scientist": {
+    "text": "Nehir wants to be a scientist one day.",
+    "alt": ["One day Nehir wants to be a scientist."]
+  },
+  "kid_jobs.s2_gardener": {
+    "text": "The gardener waters the flowers every morning.",
+    "alt": [
+      "Every morning the gardener waters the flowers.",
+      "Every morning, the gardener waters the flowers."
+    ]
+  },
+  "kid_jobs.s2_mechanic": {
+    "text": "The mechanic fixes my father's old car.",
+    "alt": ["The mechanic fixes my dad's old car."]
+  },
+  "kid_jobs.s2_lifeguard": {
+    "text": "The lifeguard watches the children at the beach.",
+    "alt": ["The lifeguard watches the children on the beach."]
+  },
+  "kid_jobs.s3_police": {
+    "text": "The police officer helps the children cross the street after school.",
+    "alt": [
+      "The police officer helps the children to cross the street after school.",
+      "After school the police officer helps the children cross the street.",
+      "After school, the police officer helps the children cross the street."
+    ]
+  },
+  "kid_jobs.s3_fisherman": {
+    "text": "The fisherman goes to sea early and comes back with many fish.",
+    "alt": [
+      "The fisherman goes to sea early and comes back with lots of fish.",
+      "The fisherman goes to the sea early and comes back with many fish."
+    ]
+  },
+  "kid_jobs.s3_dentist": {
+    "text": "I brush my teeth every day, so the dentist is happy with me.",
+    "alt": ["I brush my teeth every day so the dentist is happy with me."]
+  },
+  "kid_jobs.s3_shepherd": {
+    "text": "The shepherd takes his sheep up the green hill every morning.",
+    "alt": [
+      "Every morning the shepherd takes his sheep up the green hill.",
+      "Every morning, the shepherd takes his sheep up the green hill."
+    ]
+  },
+  "kid_jobs.s3_inventor": {
+    "text": "Kerem wants to be an inventor and build a robot that cleans."
+  },
+  "kid_jobs.s3_greengrocer": {
+    "text": "We buy fresh fruit from the greengrocer and meat from the butcher.",
+    "alt": ["We buy fresh fruit from the greengrocer, and meat from the butcher."]
+  },
+  "kid_jobs.s3_tailor": {
+    "text": "The tailor makes a beautiful blue dress for my big sister.",
+    "alt": ["The tailor makes a beautiful blue dress for my older sister."]
+  },
+  "kid_jobs.s3_factory": {
+    "text": "Many workers make toys in the big factory near our town.",
+    "alt": [
+      "In the big factory near our town, many workers make toys.",
+      "In the big factory near our town many workers make toys."
+    ]
+  },
+  "kid_music_art.s1_love_music": {
+    "text": "I love music!",
+    "alt": ["I love music."]
+  },
+  "kid_music_art.s1_sing_song": {
+    "text": "Let's sing a song!",
+    "alt": ["Let's sing a song.", "Let us sing a song!"]
+  },
+  "kid_music_art.s1_nehir_violin": {
+    "text": "Nehir plays the violin.",
+    "alt": ["Nehir plays violin."]
+  },
+  "kid_music_art.s1_clap": {
+    "text": "Clap your hands!",
+    "alt": ["Clap your hands."]
+  },
+  "kid_music_art.s1_zeynep_paints": {
+    "text": "Zeynep paints a flower."
+  },
+  "kid_music_art.s1_singer": {
+    "text": "The singer is very good."
+  },
+  "kid_music_art.s1_flute": {
+    "text": "My flute is new."
+  },
+  "kid_music_art.s1_stage": {
+    "text": "We are on the stage!",
+    "alt": ["We're on the stage!", "We are on stage!", "We're on stage!", "We are on the stage."]
+  },
+  "kid_music_art.s2_choir": {
+    "text": "Kerem sings in the school choir every week.",
+    "alt": [
+      "Every week Kerem sings in the school choir.",
+      "Every week, Kerem sings in the school choir."
+    ]
+  },
+  "kid_music_art.s2_headphones": {
+    "text": "I listen to music with my headphones.",
+    "alt": ["I listen to music on my headphones."]
+  },
+  "kid_music_art.s2_clay": {
+    "text": "Nehir makes a little cat from clay.",
+    "alt": ["Nehir makes a small cat from clay.", "Nehir makes a little cat out of clay."]
+  },
+  "kid_music_art.s2_audience": {
+    "text": "The audience claps after the song.",
+    "alt": ["After the song the audience claps.", "After the song, the audience claps."]
+  },
+  "kid_music_art.s2_ballet": {
+    "text": "My sister wears a pink ballet costume."
+  },
+  "kid_music_art.s2_poem": {
+    "text": "I write a short poem for my mother.",
+    "alt": ["I write a short poem for my mom."]
+  },
+  "kid_music_art.s2_sculpture": {
+    "text": "There is a big sculpture in the museum.",
+    "alt": [
+      "There's a big sculpture in the museum.",
+      "There is a big statue in the museum.",
+      "In the museum there is a big sculpture."
+    ]
+  },
+  "kid_music_art.s2_trumpet": {
+    "text": "My uncle plays the trumpet in an orchestra.",
+    "alt": ["My uncle plays trumpet in an orchestra."]
+  },
+  "kid_music_art.s3_concert": {
+    "text": "On Saturday evening, our family goes to a big concert in the park.",
+    "alt": [
+      "On Saturday evening our family goes to a big concert in the park.",
+      "Our family goes to a big concert in the park on Saturday evening."
+    ]
+  },
+  "kid_music_art.s3_canvas": {
+    "text": "The painter puts her canvas near the window because she needs light.",
+    "alt": [
+      "The painter puts his canvas near the window because he needs light.",
+      "The painter puts her canvas near the window because she needs the light."
+    ]
+  },
+  "kid_music_art.s3_palette": {
+    "text": "Zeynep mixes blue and yellow on her palette to make green.",
+    "anyOrder": ["blue", "yellow"]
+  },
+  "kid_music_art.s3_rhythm": {
+    "text": "Kerem plays the drum and keeps the rhythm for the whole class.",
+    "alt": ["Kerem plays the drum and keeps the beat for the whole class."]
+  },
+  "kid_music_art.s3_movie": {
+    "text": "This movie has a happy melody, and we sing it all day.",
+    "alt": [
+      "This movie has a happy melody and we sing it all day.",
+      "This film has a happy melody, and we sing it all day."
+    ]
+  },
+  "kid_music_art.s3_theater": {
+    "text": "At the theater, the actors tell a funny story about a brave mouse.",
+    "alt": [
+      "At the theater the actors tell a funny story about a brave mouse.",
+      "At the theatre, the actors tell a funny story about a brave mouse."
+    ]
+  },
+  "kid_music_art.s3_exhibition": {
+    "text": "Our school has an art exhibition, and my painting is on the wall.",
+    "alt": ["Our school has an art exhibition and my painting is on the wall."]
+  },
+  "kid_music_art.s3_dancers": {
+    "text": "The dancers move fast when the music is loud and happy.",
+    "alt": [
+      "When the music is loud and happy, the dancers move fast.",
+      "When the music is loud and happy the dancers move fast."
+    ]
+  },
+  "kid_space.s1_astronaut": {
+    "text": "The astronaut is in space."
+  },
+  "kid_space.s1_mars": {
+    "text": "Mars is the red planet."
+  },
+  "kid_space.s1_alien": {
+    "text": "The little alien is green.",
+    "alt": ["The small alien is green."]
+  },
+  "kid_space.s1_earth": {
+    "text": "We live on Earth.",
+    "alt": ["We live on the Earth."]
+  },
+  "kid_space.s1_shooting_star": {
+    "text": "Look, a shooting star!",
+    "alt": ["Look! A shooting star!", "Look, a falling star!"]
+  },
+  "kid_space.s1_full_moon": {
+    "text": "The full moon is beautiful."
+  },
+  "kid_space.s1_countdown": {
+    "text": "Start the countdown!",
+    "alt": ["Start the countdown."]
+  },
+  "kid_space.s1_jupiter": {
+    "text": "Jupiter is very big.",
+    "alt": ["Jupiter is so big."]
+  },
+  "kid_space.s2_launch": {
+    "text": "They launch the rocket at nine o'clock.",
+    "alt": ["They launch the rocket at nine."]
+  },
+  "kid_space.s2_float": {
+    "text": "Astronauts float inside the space station.",
+    "alt": [
+      "The astronauts float inside the space station.",
+      "Astronauts float in the space station."
+    ]
+  },
+  "kid_space.s2_telescope": {
+    "text": "Kerem looks at the stars with a telescope.",
+    "alt": ["Kerem looks at the stars through a telescope."]
+  },
+  "kid_space.s2_saturn": {
+    "text": "Saturn has beautiful rings around it.",
+    "alt": ["Saturn has pretty rings around it."]
+  },
+  "kid_space.s2_spacesuit": {
+    "text": "The astronaut puts on a white spacesuit.",
+    "alt": ["The astronaut puts a white spacesuit on.", "The astronaut puts on a white space suit."]
+  },
+  "kid_space.s2_sunset": {
+    "text": "The sky is orange and pink at sunset.",
+    "alt": ["At sunset the sky is orange and pink.", "At sunset, the sky is orange and pink."],
+    "anyOrder": ["orange", "pink"]
+  },
+  "kid_space.s2_crater": {
+    "text": "There are many craters on the moon.",
+    "alt": ["There are lots of craters on the moon.", "The moon has many craters."]
+  },
+  "kid_space.s2_planets": {
+    "text": "Nehir knows the names of all planets.",
+    "alt": ["Nehir knows the names of all the planets."]
+  },
+  "kid_space.s3_orbit": {
+    "text": "The Earth moves in a big orbit around the sun every year.",
+    "alt": [
+      "Every year the Earth moves in a big orbit around the sun.",
+      "The Earth moves in a big orbit around the Sun every year."
+    ]
+  },
+  "kid_space.s3_oxygen": {
+    "text": "Astronauts need oxygen because there is no air in space.",
+    "alt": ["Astronauts need oxygen because there's no air in space."]
+  },
+  "kid_space.s3_milky_way": {
+    "text": "Our sun is one of many stars in the Milky Way.",
+    "alt": ["Our Sun is one of many stars in the Milky Way."]
+  },
+  "kid_space.s3_observatory": {
+    "text": "At the observatory, the astronomer shows us a comet through the telescope.",
+    "alt": ["At the observatory the astronomer shows us a comet through the telescope."]
+  },
+  "kid_space.s3_explore": {
+    "text": "Zeynep wants to explore Mars in a big spaceship one day.",
+    "alt": [
+      "One day Zeynep wants to explore Mars in a big spaceship.",
+      "One day, Zeynep wants to explore Mars in a big spaceship."
+    ]
+  },
+  "kid_space.s3_gravity": {
+    "text": "Without gravity, your pencil and your book float in the air.",
+    "alt": ["Without gravity your pencil and your book float in the air."]
+  },
+  "kid_space.s3_black_hole": {
+    "text": "Nobody can see a black hole because it is very dark.",
+    "alt": [
+      "Nobody can see a black hole because it's very dark.",
+      "No one can see a black hole because it is very dark."
+    ]
+  },
+  "kid_space.s3_sunrise": {
+    "text": "We wake up early to watch the sunrise from the hill.",
+    "alt": ["We get up early to watch the sunrise from the hill."]
   }
 }

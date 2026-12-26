@@ -263,7 +263,21 @@
       "kid_nature": "Nature",
       "kid_places": "Places and questions",
       "kid_actions": "Actions",
-      "kid_describing": "What is it like?"
+      "kid_describing": "What is it like?",
+      "kid_sports": "Sports and games",
+      "kid_jobs": "Jobs",
+      "kid_music_art": "Music and art",
+      "kid_space": "Space",
+      "work_career": "Work and career",
+      "money_banking": "Money and banking",
+      "housing": "Housing and renting",
+      "media_news": "Media and news",
+      "environment": "Environment and climate",
+      "education": "Education and learning",
+      "meetings": "Meetings at work",
+      "opinions": "Opinions and society",
+      "science_health": "Science and medicine",
+      "law_official": "Law and paperwork"
     }
   },
   "path": {

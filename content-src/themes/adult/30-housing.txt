@@ -1,0 +1,85 @@
+@theme adult.housing
+@title housing
+@band B1
+
+@words
+@kind word noun
+housing.tenant|tenant|renter|kiracı|
+housing.neighborhood|neighborhood|neighbourhood;area|mahalle|semt
+@kind word adjective
+housing.for_rent|for rent|to rent;to let|kiralık|
+housing.for_sale|for sale||satılık|
+housing.furnished|furnished||eşyalı|mobilyalı
+@kind word verb
+housing.move_in|move in|move into|eve yerleşmek|yerleşmek;eve taşınmak
+housing.move_out|move out||evden çıkmak|evi boşaltmak
+@kind word noun
+housing.roommate|roommate|flatmate;housemate|ev arkadaşı|
+housing.owner|owner||sahip|mal sahibi
+housing.electricity|electricity||elektrik|
+housing.utility_bills|utility bills|utilities;bills|faturalar|ev faturaları
+housing.gas|gas|natural gas|doğalgaz|doğal gaz
+housing.plumber|plumber||tesisatçı|su tesisatçısı
+housing.electrician|electrician||elektrikçi|
+housing.leak|leak||sızıntı|su kaçağı;kaçak
+housing.mold|mold|mould|küf|
+housing.air_conditioning|air conditioning|air conditioner;AC|klima|
+housing.basement|basement|cellar|bodrum|bodrum katı
+housing.attic|attic|loft|tavan arası|çatı katı
+@kind word adjective
+housing.spacious|spacious|roomy|ferah|geniş
+housing.cozy|cozy|cosy|sıcacık|şirin
+@kind word noun
+housing.location|location||konum|yer
+housing.view|view||manzara|
+housing.suburbs|suburbs|suburb;outskirts|banliyö|şehir dışı
+housing.downtown|downtown|city center;city centre;town center;town centre|şehir merkezi|merkez
+housing.real_estate_agent|real estate agent|estate agent;realtor|emlakçı|emlak danışmanı
+housing.property|property||mülk|gayrimenkul;emlak
+housing.lease|lease|rental agreement;tenancy agreement|kira sözleşmesi|
+housing.security_deposit|security deposit||depozito|güvence bedeli
+@kind word verb
+housing.renovate|renovate|refurbish;do up|tadilat yapmak|yenilemek;elden geçirmek
+@kind word noun
+housing.mortgage|mortgage|home loan|konut kredisi|ipotek
+housing.detached_house|detached house|single-family home;detached home|müstakil ev|
+housing.apartment_building|apartment building|block of flats;apartment block|apartman|apartman binası
+@kind word adjective
+housing.damp|damp||rutubetli|nemli
+@kind word noun
+housing.appliance|appliance|household appliance;home appliance|ev aleti|beyaz eşya;elektrikli ev aleti
+housing.caretaker|caretaker|janitor;superintendent;building manager|kapıcı|
+housing.noise|noise||gürültü|ses
+housing.parking_space|parking space|parking spot;parking place|park yeri|otopark yeri
+housing.boiler|boiler|combi boiler|kombi|kazan
+housing.square_meter|square meter|square metre;square meters;square metres|metrekare|
+
+@sentences 1
+housing.s1_for_rent|Is this apartment still for rent?|Is the apartment still for rent?;Is this flat still for rent?;Is this apartment still available for rent?|Bu daire hâlâ kiralık mı?|Bu daire hala kiralık mı?
+housing.s1_furnished|The apartment comes fully furnished.|The apartment is fully furnished.;The flat comes fully furnished.;The flat is fully furnished.|Daire tamamen eşyalı.|Daire komple eşyalı.;Daire tamamen mobilyalı.
+housing.s1_move_in|When can we move in?|When can we move in, please?|Ne zaman taşınabiliriz?|Eve ne zaman yerleşebiliriz?;Ne zaman eve taşınabiliriz?
+housing.s1_roommate|My roommate never washes the dishes.|My roommate never does the dishes.;My flatmate never washes the dishes.;My housemate never washes the dishes.|Ev arkadaşım bulaşıkları hiç yıkamıyor.|Ev arkadaşım asla bulaşık yıkamıyor.
+housing.s1_leak|There is a leak under the sink.|There's a leak under the sink.|Lavabonun altında bir sızıntı var.|Lavabonun altında su kaçağı var.
+housing.s1_view|The bedroom has a wonderful view.|The bedroom has a great view.|Yatak odasının harika bir manzarası var.|Yatak odasının muhteşem bir manzarası var.
+housing.s1_plumber|We need to call a plumber.|We have to call a plumber.|Bir tesisatçı çağırmamız gerekiyor.|Tesisatçı çağırmamız lazım.
+housing.s1_boiler|Our boiler broke down again.|Our boiler has broken down again.;The boiler broke down again.|Kombimiz yine bozuldu.|Kombi yine bozuldu.
+
+@sentences 2
+housing.s2_neighborhood|We live in a quiet neighborhood with a lot of parks.|We live in a quiet neighbourhood with a lot of parks.;We live in a quiet neighborhood with lots of parks.;We live in a quiet neighbourhood with lots of parks.|Çok parkı olan sakin bir mahallede yaşıyoruz.|Parkı bol, sakin bir mahallede oturuyoruz.
+housing.s2_deposit|The landlord kept our security deposit because of a broken window.|Our landlord kept our security deposit because of a broken window.|Ev sahibi kırık bir pencere yüzünden depozitomuzu geri vermedi.|Ev sahibi kırık bir pencere yüzünden depozitomuzu iade etmedi.
+housing.s2_mold|There is mold on the bathroom wall because the room is so damp.|There's mold on the bathroom wall because the room is so damp.;There is mould on the bathroom wall because the room is so damp.;There's mould on the bathroom wall because the room is so damp.|Banyo çok rutubetli olduğu için duvarda küf var.|Oda çok nemli olduğu için banyo duvarında küf var.
+housing.s2_utility_bills|Our rent is low, but the utility bills are quite high in winter.|Our rent is low but the utility bills are quite high in winter.;Our rent is low, but in winter the utility bills are quite high.|Kiramız düşük ama kışın faturalar oldukça yüksek.|Kiramız az ama kışın faturalar epey yüksek oluyor.
+housing.s2_lease|Please read the whole lease carefully before you sign it.|Please read the whole lease carefully before signing it.|Lütfen imzalamadan önce kira sözleşmesinin tamamını dikkatlice okuyun.|Lütfen kira sözleşmesini imzalamadan önce baştan sona dikkatlice okuyun.
+housing.s2_attic|We keep our winter clothes and old toys in the attic.|We keep our winter clothes and our old toys in the attic.|Kışlık kıyafetlerimizi ve eski oyuncakları tavan arasında saklıyoruz.|Kışlık kıyafetlerimizi ve eski oyuncakları çatı katında tutuyoruz.
+housing.s2_real_estate_agent|The real estate agent showed us five apartments in one afternoon.|The estate agent showed us five flats in one afternoon.;The real estate agent showed us five apartments in a single afternoon.|Emlakçı bize tek bir öğleden sonrada beş daire gösterdi.|Emlakçı bir öğleden sonra içinde bize beş daire gösterdi.
+housing.s2_caretaker|The caretaker collects the garbage from every floor each evening.|The caretaker collects the trash from every floor each evening.;The caretaker collects the rubbish from every floor each evening.;Every evening the caretaker collects the garbage from every floor.|Kapıcı her akşam her kattan çöpleri topluyor.|Kapıcı her akşam bütün katlardaki çöpleri topluyor.
+
+@sentences 3
+housing.s3_suburbs|We moved to the suburbs because houses there are cheaper and the children have more space to play.|We moved to the suburbs because the houses there are cheaper and the children have more space to play.;We moved to the suburbs because houses there are cheaper and the kids have more space to play.|Banliyöye taşındık çünkü oradaki evler daha ucuz ve çocukların oynayacak daha çok alanı var.|Şehir dışına taşındık, çünkü oradaki evler daha ucuz ve çocukların oynayacak daha fazla yeri var.
+housing.s3_mortgage|It will take us almost twenty years to pay off the mortgage on our new apartment.|It'll take us almost twenty years to pay off the mortgage on our new apartment.;It will take us almost twenty years to pay off the mortgage on our new flat.;It'll take us almost twenty years to pay off the mortgage on our new flat.|Yeni dairemizin konut kredisini ödemek neredeyse yirmi yılımızı alacak.|Yeni dairemizin kredisini kapatmamız neredeyse yirmi yıl sürecek.
+housing.s3_renovate|The owners decided to renovate the old kitchen before they put the house up for sale.|The owners decided to renovate the old kitchen before putting the house up for sale.|Ev sahipleri evi satışa çıkarmadan önce eski mutfağı yenilemeye karar verdi.|Sahipleri evi satılığa çıkarmadan önce eski mutfakta tadilat yapmaya karar verdi.
+housing.s3_spacious|The apartment is spacious and bright, but the location is not ideal because it is far from the station.|The apartment is spacious and bright, but the location isn't ideal because it's far from the station.;The flat is spacious and bright, but the location is not ideal because it is far from the station.;The flat is spacious and bright, but the location isn't ideal because it's far from the station.|Daire ferah ve aydınlık ama konumu ideal değil çünkü istasyona uzak.|Daire geniş ve aydınlık ama istasyona uzak olduğu için konumu pek ideal değil.
+housing.s3_tenant|As a tenant, you have the right to ask the landlord to repair anything that breaks in the apartment.|As a tenant, you have the right to ask the landlord to fix anything that breaks in the apartment.;As a tenant, you have the right to ask the landlord to repair anything that breaks in the flat.|Kiracı olarak dairede bozulan her şeyi tamir etmesini ev sahibinden isteme hakkın var.|Kiracı olarak, evde bozulan her şeyin tamir edilmesini ev sahibinden isteme hakkına sahipsin.
+housing.s3_appliance|The rent includes all the kitchen appliances, so you will not need to buy a fridge or a washing machine.|The rent includes all the kitchen appliances, so you won't need to buy a fridge or a washing machine.;The rent includes all kitchen appliances, so you will not need to buy a fridge or a washing machine.;The rent includes all kitchen appliances, so you won't need to buy a fridge or a washing machine.|Kiraya tüm mutfak aletleri dahil, bu yüzden buzdolabı ya da çamaşır makinesi almana gerek kalmayacak.|Tüm mutfak aletleri kiraya dâhil, o yüzden buzdolabı veya çamaşır makinesi almak zorunda kalmayacaksın.
+housing.s3_noise|The walls in our apartment building are so thin that we can hear every noise our neighbors make.|The walls in our apartment building are so thin that we can hear every noise our neighbours make.;The walls of our apartment building are so thin that we can hear every noise our neighbors make.|Apartmanımızın duvarları o kadar ince ki komşularımızın çıkardığı her sesi duyabiliyoruz.|Apartmanımızın duvarları öyle ince ki komşularımızın çıkardığı her gürültüyü duyabiliyoruz.
+housing.s3_parking|The apartment is about eighty square meters and comes with a parking space in the basement.|The apartment is about eighty square metres and comes with a parking space in the basement.;The flat is about eighty square meters and comes with a parking space in the basement.;The flat is about eighty square metres and comes with a parking space in the basement.|Daire yaklaşık seksen metrekare ve bodrum katta bir park yeri de var.|Daire yaklaşık seksen metrekare, bodrumda da bir park yeri var.

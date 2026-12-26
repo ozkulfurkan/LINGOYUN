@@ -1,0 +1,80 @@
+@theme kid.music_art
+@title kid_music_art
+@band L3
+
+@words
+leisure.music # music = müzik
+leisure.song # song = şarkı
+@kind word noun
+kid_music_art.singer|singer||şarkıcı|
+kid_music_art.dancer|dancer||dansçı|
+kid_music_art.art|art||sanat|
+work.artist # artist = sanatçı
+kid_music_art.painter|painter||ressam|
+@kind word verb
+kid_music_art.paint|paint||boyamak|resim yapmak
+@kind word noun
+leisure_world.painting # painting = tablo (resim)
+kid_music_art.violin|violin||keman|
+kid_music_art.flute|flute||flüt|
+kid_music_art.trumpet|trumpet||trompet|
+kid_music_art.harp|harp||arp|
+kid_music_art.xylophone|xylophone||ksilofon|
+kid_music_art.tambourine|tambourine||tef|
+kid_music_art.accordion|accordion||akordeon|akordiyon
+kid_music_art.saxophone|saxophone|sax|saksafon|
+kid_music_art.microphone|microphone|mic|mikrofon|
+kid_music_art.musician|musician||müzisyen|müzikçi
+leisure.concert # concert = konser
+kid_music_art.orchestra|orchestra||orkestra|
+kid_music_art.choir|choir||koro|
+kid_music_art.stage|stage||sahne|
+leisure.theater # theater = tiyatro
+kid_music_art.audience|audience||seyirci|izleyici;dinleyici
+kid_music_art.sculpture|sculpture|statue|heykel|
+kid_music_art.clay|clay||kil|
+kid_music_art.canvas|canvas||tuval|
+leisure_world.exhibition # exhibition = sergi
+kid_music_art.poem|poem||şiir|
+kid_music_art.poet|poet||şair|
+leisure.story # story = hikâye
+kid_music_art.rhythm|rhythm||ritim|
+kid_music_art.melody|melody|tune|melodi|ezgi
+kid_music_art.headphones|headphones||kulaklık|
+@kind word verb
+kid_music_art.clap|clap||alkışlamak|el çırpmak
+@kind word noun
+kid_music_art.ballet|ballet||bale|
+kid_music_art.costume|costume||kostüm|
+kid_music_art.palette|palette||palet|
+leisure.film # movie = film
+
+@sentences 1
+kid_music_art.s1_love_music|I love music!|I love music.|Müziği seviyorum!|Müziği seviyorum.;Müziği çok severim!;Müzik severim.
+kid_music_art.s1_sing_song|Let's sing a song!|Let's sing a song.;Let us sing a song!|Hadi bir şarkı söyleyelim!|Bir şarkı söyleyelim!;Hadi şarkı söyleyelim!;Hadi bir şarkı söyleyelim.
+kid_music_art.s1_nehir_violin|Nehir plays the violin.|Nehir plays violin.|Nehir keman çalar.|Nehir keman çalıyor.
+kid_music_art.s1_clap|Clap your hands!|Clap your hands.|Ellerini çırp!|Alkışla!;Ellerini çırp.;El çırp!
+kid_music_art.s1_zeynep_paints|Zeynep paints a flower.||Zeynep bir çiçek resmi yapar.|Zeynep çiçek resmi yapar.;Zeynep bir çiçek boyar.;Zeynep bir çiçek resmi yapıyor.
+kid_music_art.s1_singer|The singer is very good.||Şarkıcı çok iyi.|Şarkıcı çok iyidir.
+kid_music_art.s1_flute|My flute is new.||Flütüm yeni.|Benim flütüm yeni.
+kid_music_art.s1_stage|We are on the stage!|We're on the stage!;We are on stage!;We're on stage!;We are on the stage.|Sahnedeyiz!|Biz sahnedeyiz!;Sahnedeyiz.
+
+@sentences 2
+kid_music_art.s2_choir|Kerem sings in the school choir every week.|Every week Kerem sings in the school choir.;Every week, Kerem sings in the school choir.|Kerem her hafta okul korosunda şarkı söyler.|Kerem okul korosunda her hafta şarkı söyler.;Kerem her hafta okul korosunda şarkı söylüyor.
+kid_music_art.s2_headphones|I listen to music with my headphones.|I listen to music on my headphones.|Kulaklığımla müzik dinlerim.|Kulaklığımla müzik dinliyorum.;Kulaklıkla müzik dinlerim.
+kid_music_art.s2_clay|Nehir makes a little cat from clay.|Nehir makes a small cat from clay.;Nehir makes a little cat out of clay.|Nehir kilden küçük bir kedi yapar.|Nehir kilden küçük bir kedi yapıyor.;Nehir kilden minik bir kedi yapar.
+kid_music_art.s2_audience|The audience claps after the song.|After the song the audience claps.;After the song, the audience claps.|Şarkıdan sonra seyirci alkışlar.|Seyirci şarkıdan sonra alkışlar.;Şarkıdan sonra seyirciler alkışlar.;Şarkıdan sonra seyirciler alkışlıyor.
+kid_music_art.s2_ballet|My sister wears a pink ballet costume.||Kız kardeşim pembe bir bale kostümü giyer.|Kız kardeşim pembe bir bale kostümü giyiyor.;Ablam pembe bir bale kostümü giyer.
+kid_music_art.s2_poem|I write a short poem for my mother.|I write a short poem for my mom.|Annem için kısa bir şiir yazarım.|Anneme kısa bir şiir yazarım.;Annem için kısa bir şiir yazıyorum.
+kid_music_art.s2_sculpture|There is a big sculpture in the museum.|There's a big sculpture in the museum.;There is a big statue in the museum.;In the museum there is a big sculpture.|Müzede büyük bir heykel var.|Müzede kocaman bir heykel var.
+kid_music_art.s2_trumpet|My uncle plays the trumpet in an orchestra.|My uncle plays trumpet in an orchestra.|Amcam bir orkestrada trompet çalar.|Dayım bir orkestrada trompet çalar.;Amcam orkestrada trompet çalıyor.;Amcam bir orkestrada trompet çalıyor.
+
+@sentences 3
+kid_music_art.s3_concert|On Saturday evening, our family goes to a big concert in the park.|On Saturday evening our family goes to a big concert in the park.;Our family goes to a big concert in the park on Saturday evening.|Cumartesi akşamı ailecek parkta büyük bir konsere gideriz.|Cumartesi akşamı ailecek parktaki büyük bir konsere gideriz.;Cumartesi akşamı ailecek parkta büyük bir konsere gidiyoruz.;Ailemiz cumartesi akşamı parkta büyük bir konsere gider.
+kid_music_art.s3_canvas|The painter puts her canvas near the window because she needs light.|The painter puts his canvas near the window because he needs light.;The painter puts her canvas near the window because she needs the light.|Ressam tuvalini pencerenin yanına koyar çünkü ışığa ihtiyacı var.|Ressam tuvalini pencerenin yanına koyar, çünkü ışığa ihtiyacı vardır.;Ressam tuvalini pencere kenarına koyar çünkü ışığa ihtiyacı var.
+kid_music_art.s3_palette|Zeynep mixes blue and yellow on her palette to make green.||Zeynep yeşil yapmak için paletinde maviyle sarıyı karıştırır.|Zeynep yeşil yapmak için paletinde mavi ve sarıyı karıştırır.;Zeynep paletinde maviyle sarıyı karıştırıp yeşil yapar.;Zeynep yeşil elde etmek için paletinde mavi ve sarıyı karıştırır.|blue;yellow
+kid_music_art.s3_rhythm|Kerem plays the drum and keeps the rhythm for the whole class.|Kerem plays the drum and keeps the beat for the whole class.|Kerem davul çalar ve bütün sınıf için ritmi tutar.|Kerem davul çalar ve tüm sınıf için ritmi tutar.;Kerem davul çalıyor ve bütün sınıf için ritim tutuyor.
+kid_music_art.s3_movie|This movie has a happy melody, and we sing it all day.|This movie has a happy melody and we sing it all day.;This film has a happy melody, and we sing it all day.|Bu filmin neşeli bir melodisi var ve bütün gün onu söyleriz.|Bu filmin neşeli bir melodisi var ve bütün gün onu söylüyoruz.;Bu filmin neşeli bir melodisi var, bütün gün onu söyleriz.
+kid_music_art.s3_theater|At the theater, the actors tell a funny story about a brave mouse.|At the theater the actors tell a funny story about a brave mouse.;At the theatre, the actors tell a funny story about a brave mouse.|Tiyatroda oyuncular cesur bir fare hakkında komik bir hikâye anlatır.|Tiyatroda oyuncular cesur bir fare hakkında komik bir hikaye anlatır.;Tiyatroda oyuncular cesur bir fareyle ilgili komik bir hikâye anlatıyor.;Tiyatroda oyuncular cesur bir fare hakkında komik bir hikâye anlatıyor.
+kid_music_art.s3_exhibition|Our school has an art exhibition, and my painting is on the wall.|Our school has an art exhibition and my painting is on the wall.|Okulumuzda bir sanat sergisi var ve resmim duvarda.|Okulumuzda bir sanat sergisi var ve benim resmim duvarda.;Okulumuzda bir sanat sergisi var ve tablom duvarda.;Okulumuzda bir resim sergisi var ve resmim duvarda asılı.
+kid_music_art.s3_dancers|The dancers move fast when the music is loud and happy.|When the music is loud and happy, the dancers move fast.;When the music is loud and happy the dancers move fast.|Müzik yüksek ve neşeli olunca dansçılar hızlı hareket eder.|Müzik yüksek sesli ve neşeli olunca dansçılar hızlı hareket eder.;Dansçılar müzik yüksek ve neşeli olunca hızlı hareket eder.

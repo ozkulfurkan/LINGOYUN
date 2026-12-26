@@ -263,7 +263,21 @@
       "kid_nature": "Doğa",
       "kid_places": "Yerler ve sorular",
       "kid_actions": "Hareketler",
-      "kid_describing": "Nasıl?"
+      "kid_describing": "Nasıl?",
+      "kid_sports": "Spor ve oyunlar",
+      "kid_jobs": "Meslekler",
+      "kid_music_art": "Müzik ve sanat",
+      "kid_space": "Uzay",
+      "work_career": "İş ve kariyer",
+      "money_banking": "Para ve banka",
+      "housing": "Ev ve kira",
+      "media_news": "Medya ve haberler",
+      "environment": "Çevre ve iklim",
+      "education": "Eğitim ve öğrenme",
+      "meetings": "İş toplantıları",
+      "opinions": "Fikirler ve toplum",
+      "science_health": "Bilim ve tıp",
+      "law_official": "Hukuk ve resmî işler"
     }
   },
   "path": {

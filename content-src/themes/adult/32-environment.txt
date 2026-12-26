@@ -1,0 +1,92 @@
+@theme adult.environment
+@title environment
+@band B1
+
+@words
+@kind word noun
+environment.pollution|pollution||kirlilik|çevre kirliliği
+environment.climate|climate||iklim|
+@kind word verb
+environment.recycle|recycle||geri dönüştürmek|
+@kind word noun
+environment.plastic|plastic||plastik|
+environment.energy|energy||enerji|
+environment.waste|waste||atık|atıklar
+kid_nature.planet # planet = gezegen
+environment.flood|flood||sel|su baskını
+@kind word adjective
+environment.natural|natural||doğal|
+@kind word noun
+environment.fuel|fuel||yakıt|
+environment.climate_change|climate change||iklim değişikliği|
+environment.global_warming|global warming||küresel ısınma|
+environment.drought|drought||kuraklık|
+environment.earthquake|earthquake||deprem|
+environment.disaster|disaster|natural disaster|felaket|afet;doğal afet
+environment.species|species||tür|canlı türü
+@kind word adjective
+environment.endangered|endangered||nesli tükenmekte olan|soyu tükenmekte olan
+@kind word noun
+environment.wildlife|wildlife||yaban hayatı|vahşi yaşam
+@kind word verb
+environment.reduce|reduce|cut down|azaltmak|
+environment.reuse|reuse||yeniden kullanmak|tekrar kullanmak
+@kind word adjective
+environment.renewable|renewable||yenilenebilir|
+@kind word noun
+environment.solar_panel|solar panel|solar panels|güneş paneli|güneş enerjisi paneli
+environment.carbon_footprint|carbon footprint||karbon ayak izi|
+environment.emissions|emissions|emission|emisyon|salım;salınım
+environment.packaging|packaging||ambalaj|
+environment.public_transportation|public transportation|public transport|toplu taşıma|
+@kind word adjective
+environment.environmentally_friendly|environmentally friendly|eco-friendly|çevre dostu|
+@kind word noun
+environment.heat_wave|heat wave|heatwave|sıcak hava dalgası|
+environment.wildfire|wildfire|forest fire|orman yangını|
+environment.coal|coal||kömür|
+environment.natural_resources|natural resources|natural resource|doğal kaynaklar|
+environment.sea_level|sea level|sea levels|deniz seviyesi|
+@kind word verb
+environment.melt|melt||erimek|
+environment.destroy|destroy||yok etmek|tahrip etmek
+@kind word adjective
+environment.organic|organic||organik|
+environment.extinct|extinct||nesli tükenmiş|soyu tükenmiş
+@kind word noun
+environment.rainforest|rainforest|rain forest|yağmur ormanı|
+environment.ozone_layer|ozone layer||ozon tabakası|
+@kind word adjective
+environment.harmful|harmful||zararlı|
+@kind word verb
+environment.pollute|pollute||kirletmek|
+
+@sentences 1
+environment.s1_recycle|We recycle all our plastic bottles.|We recycle all of our plastic bottles.|Bütün plastik şişelerimizi geri dönüştürüyoruz.|Tüm plastik şişelerimizi geri dönüştürüyoruz.
+environment.s1_pollution|Air pollution is a serious problem.|Air pollution is a big problem.|Hava kirliliği ciddi bir sorun.|Hava kirliliği ciddi bir sorundur.
+environment.s1_flood|The flood destroyed many homes.|The flood destroyed a lot of homes.;The flood destroyed many houses.|Sel birçok evi yıktı.|Sel pek çok evi yıktı.;Sel birçok evi yok etti.
+environment.s1_energy|Turn off the lights to save energy.|Switch off the lights to save energy.|Enerji tasarrufu için ışıkları kapat.|Enerji tasarrufu yapmak için ışıkları kapat.
+environment.s1_climate|The climate here is very dry.|The climate is very dry here.|Buranın iklimi çok kuru.|Burada iklim çok kuru.
+environment.s1_endangered|Tigers are an endangered species.|Tigers are endangered species.|Kaplanların nesli tükenmekte.|Kaplanlar nesli tükenmekte olan bir türdür.;Kaplanlar nesli tükenmekte olan bir tür.
+environment.s1_heat_wave|We are having a terrible heat wave.|We're having a terrible heat wave.;We are having a terrible heatwave.;We're having a terrible heatwave.|Korkunç bir sıcak hava dalgası yaşıyoruz.|Berbat bir sıcak hava dalgası yaşıyoruz.
+environment.s1_harmful|Plastic bags are harmful to animals.|Plastic bags are harmful for animals.|Plastik poşetler hayvanlara zararlı.|Plastik poşetler hayvanlar için zararlıdır.
+
+@sentences 2
+environment.s2_climate_change|Climate change is making summers hotter and winters shorter in our region.|In our region, climate change is making summers hotter and winters shorter.|İklim değişikliği bölgemizde yazları daha sıcak, kışları daha kısa hale getiriyor.|İklim değişikliği yüzünden bölgemizde yazlar daha sıcak, kışlar daha kısa oluyor.
+environment.s2_public_transportation|If more people used public transportation, there would be less traffic.|If more people used public transport, there would be less traffic.;There would be less traffic if more people used public transportation.;There would be less traffic if more people used public transport.|Daha çok insan toplu taşıma kullansaydı daha az trafik olurdu.|Daha fazla kişi toplu taşımayı kullansa trafik daha az olurdu.
+environment.s2_packaging|I try to buy fruit and vegetables without any plastic packaging.|I try to buy fruit and vegetables without plastic packaging.|Meyve ve sebzeleri plastik ambalajsız almaya çalışıyorum.|Meyve ve sebzeyi hiç plastik ambalaj olmadan almaya çalışıyorum.
+environment.s2_wildfire|Every summer, wildfires destroy thousands of trees along the coast.|Every summer wildfires destroy thousands of trees along the coast.;Every summer, forest fires destroy thousands of trees along the coast.|Her yaz orman yangınları kıyı boyunca binlerce ağacı yok ediyor.|Her yaz orman yangınları sahil boyunca binlerce ağacı yok ediyor.
+environment.s2_drought|After months without rain, the farmers are suffering from a terrible drought.|After months without rain the farmers are suffering from a terrible drought.|Aylardır yağmur yağmadığı için çiftçiler korkunç bir kuraklık çekiyor.|Aylarca yağmur yağmayınca çiftçiler korkunç bir kuraklıkla boğuşuyor.
+environment.s2_reuse|Instead of throwing away glass jars, we reuse them to store food.|Instead of throwing glass jars away, we reuse them to store food.|Cam kavanozları atmak yerine yiyecek saklamak için yeniden kullanıyoruz.|Cam kavanozları atmak yerine onları yiyecek saklamak için tekrar kullanıyoruz.
+environment.s2_solar_panel|We put solar panels on our roof, and our bills are much lower now.|We put solar panels on our roof and our bills are much lower now.;We put solar panels on our roof, and now our bills are much lower.|Çatımıza güneş paneli taktırdık ve faturalarımız artık çok daha düşük.|Çatımıza güneş panelleri koyduk ve artık faturalarımız çok daha düşük.
+environment.s2_melt|The ice on the mountains is melting faster than scientists expected.|The ice on the mountains is melting more quickly than scientists expected.|Dağlardaki buzlar bilim insanlarının beklediğinden daha hızlı eriyor.|Dağlardaki buzlar bilim insanlarının tahmin ettiğinden daha hızlı eriyor.
+
+@sentences 3
+environment.s3_renewable|Our country produces more and more electricity from renewable sources such as wind and solar energy.|Our country is producing more and more electricity from renewable sources such as wind and solar energy.;Our country produces more and more electricity from renewable sources like wind and solar energy.|Ülkemiz rüzgâr ve güneş enerjisi gibi yenilenebilir kaynaklardan giderek daha fazla elektrik üretiyor.|Ülkemiz rüzgar ve güneş enerjisi gibi yenilenebilir kaynaklardan gittikçe daha çok elektrik üretiyor.
+environment.s3_carbon_footprint|One easy way to reduce your carbon footprint is to eat less meat and fly less often.|An easy way to reduce your carbon footprint is to eat less meat and fly less often.|Karbon ayak izini azaltmanın kolay bir yolu daha az et yemek ve daha seyrek uçmaktır.|Karbon ayak izini azaltmanın kolay bir yolu, daha az et yiyip daha az uçağa binmektir.
+environment.s3_emissions|The new law aims to cut harmful emissions from cars and factories in the next ten years.|The new law aims to cut harmful emissions from cars and factories over the next ten years.;The new law aims to reduce harmful emissions from cars and factories in the next ten years.|Yeni yasa önümüzdeki on yılda arabalardan ve fabrikalardan çıkan zararlı emisyonları azaltmayı amaçlıyor.|Yeni yasa, önümüzdeki on yıl içinde araba ve fabrikaların zararlı emisyonlarını azaltmayı hedefliyor.
+environment.s3_wildlife|When the forests are destroyed, the wildlife that lives there loses its home and often cannot survive.|When forests are destroyed, the wildlife that lives there loses its home and often cannot survive.;When the forests are destroyed, the wildlife that lives there loses its home and often can't survive.|Ormanlar yok edildiğinde orada yaşayan yaban hayatı yuvasını kaybeder ve çoğu zaman hayatta kalamaz.|Ormanlar yok edilince oradaki yaban hayatı yuvasını kaybeder ve çoğu zaman hayatta kalamaz.
+environment.s3_sea_level|Scientists warn that rising sea levels could put many coastal cities under water by the end of this century.|Scientists warn that rising sea levels could put many coastal cities underwater by the end of this century.|Bilim insanları, yükselen deniz seviyesinin bu yüzyılın sonuna kadar birçok kıyı şehrini sular altında bırakabileceği konusunda uyarıyor.|Bilim insanları, deniz seviyesi yükseldikçe bu yüzyılın sonuna kadar pek çok kıyı kentinin sular altında kalabileceğini söylüyor.
+environment.s3_extinct|Sadly, many animals that lived on this island a hundred years ago are now completely extinct.|Sadly, many animals which lived on this island a hundred years ago are now completely extinct.;Sadly, many animals that lived on this island one hundred years ago are now completely extinct.|Ne yazık ki yüz yıl önce bu adada yaşayan birçok hayvanın nesli artık tamamen tükenmiş.|Ne yazık ki yüz yıl önce bu adada yaşayan pek çok hayvanın soyu artık tamamen tükenmiş.
+environment.s3_rainforest|Every year, huge areas of rainforest are cut down to make room for farms and cattle.|Every year huge areas of rainforest are cut down to make room for farms and cattle.;Every year, huge areas of rain forest are cut down to make room for farms and cattle.|Her yıl çiftliklere ve sığırlara yer açmak için yağmur ormanlarının büyük bir kısmı kesiliyor.|Her yıl çiftliklere ve büyükbaş hayvanlara yer açmak için geniş yağmur ormanı alanları kesiliyor.
+environment.s3_waste|Every family in our street produces several bags of waste each week, but only a small part of it is recycled.|Every family on our street produces several bags of waste each week, but only a small part of it is recycled.;Every family in our street produces several bags of waste every week, but only a small part of it is recycled.|Sokağımızdaki her aile her hafta birkaç torba atık üretiyor ama bunun yalnızca küçük bir kısmı geri dönüştürülüyor.|Sokağımızdaki her aile haftada birkaç torba atık çıkarıyor ama sadece küçük bir kısmı geri dönüştürülüyor.

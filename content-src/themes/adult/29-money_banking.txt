@@ -1,0 +1,89 @@
+@theme adult.money_banking
+@title money_banking
+@band B1
+
+@words
+@kind word noun
+money_banking.bank_account|bank account|account|banka hesabı|hesap
+money_banking.atm|ATM|cash machine;cashpoint|bankamatik|ATM
+@kind word verb
+money_banking.withdraw|withdraw||para çekmek|
+money_banking.deposit|deposit|pay in|para yatırmak|
+@kind word noun
+money_banking.loan|loan||kredi|banka kredisi;borç para
+money_banking.debt|debt||borç|
+money_banking.interest|interest|interest rate|faiz|faiz oranı
+money_banking.budget|budget||bütçe|
+money_banking.balance|balance|account balance|bakiye|hesap bakiyesi
+money_banking.tax|tax|taxes|vergi|
+money_banking.income|income||gelir|
+money_banking.expenses|expenses|expense;costs|masraflar|giderler;harcamalar
+@kind word verb
+money_banking.owe|owe||borçlu olmak|borcu olmak
+@kind word noun
+money_banking.bank_transfer|bank transfer|transfer;wire transfer|havale|para transferi;EFT
+money_banking.pin|PIN|PIN code;PIN number|PIN kodu|şifre
+money_banking.currency|currency||para birimi|döviz
+money_banking.exchange_rate|exchange rate||döviz kuru|kur
+money_banking.savings|savings||birikim|tasarruf;birikmiş para
+money_banking.insurance|insurance||sigorta|
+money_banking.fee|fee||ücret|harç
+money_banking.investment|investment||yatırım|
+money_banking.bank_statement|bank statement|statement|hesap özeti|hesap dökümü;ekstre
+@kind word adjective
+money_banking.broke|broke||meteliksiz|beş parasız;parasız
+money_banking.wealthy|wealthy|well-off|varlıklı|hali vakti yerinde
+@kind word noun
+money_banking.economy|economy||ekonomi|
+money_banking.inflation|inflation||enflasyon|
+money_banking.profit|profit||kâr|kar;kazanç
+money_banking.banknote|banknote|note;bank note|banknot|kâğıt para;kağıt para
+money_banking.cost_of_living|cost of living||hayat pahalılığı|geçim maliyeti;yaşam maliyeti
+@kind word verb
+money_banking.pay_back|pay back|repay;pay off|geri ödemek|borcunu ödemek
+money_banking.charge|charge||ücret almak|ücretlendirmek
+@kind word noun
+money_banking.online_banking|online banking|internet banking;mobile banking|internet bankacılığı|online bankacılık;mobil bankacılık
+@kind word adjective
+money_banking.contactless|contactless||temassız|
+@kind word noun
+money_banking.installment|installment|instalment;installments;instalments|taksit|
+money_banking.value|value||değer|
+@kind word adjective
+money_banking.financial|financial||mali|finansal;parasal
+money_banking.worth|worth||değerinde|
+@kind word phrase
+money_banking.go_bankrupt|go bankrupt|become bankrupt|iflas etmek|batmak
+@kind word noun
+money_banking.pocket_money|pocket money|allowance|harçlık|
+money_banking.amount|amount|sum|tutar|miktar
+
+@sentences 1
+money_banking.s1_withdraw|I need to withdraw some cash.|I need to withdraw some money.;I have to withdraw some cash.|Biraz nakit para çekmem gerekiyor.|Biraz nakit çekmem lazım.;Biraz para çekmem gerekiyor.
+money_banking.s1_atm|Is there an ATM near here?|Is there an ATM nearby?;Is there a cash machine near here?;Is there an ATM around here?|Buralarda bir bankamatik var mı?|Yakında bir bankamatik var mı?;Buralarda bir ATM var mı?
+money_banking.s1_owe|How much do I owe you?|How much do I owe?|Sana ne kadar borçluyum?|Size ne kadar borçluyum?
+money_banking.s1_broke|I am completely broke this month.|I'm completely broke this month.;I am totally broke this month.;I'm totally broke this month.|Bu ay tamamen meteliksizim.|Bu ay beş parasızım.;Bu ay hiç param yok.
+money_banking.s1_balance|Can I check my balance here?|Could I check my balance here?;Can I check my account balance here?|Bakiyemi burada kontrol edebilir miyim?|Bakiyeme buradan bakabilir miyim?
+money_banking.s1_budget|We are on a tight budget.|We're on a tight budget.|Bütçemiz kısıtlı.|Bütçemiz çok dar.;Kısıtlı bir bütçemiz var.
+money_banking.s1_contactless|You can pay contactless here.|You can pay by contactless here.;Here you can pay contactless.|Burada temassız ödeyebilirsiniz.|Burada temassız ödeme yapabilirsiniz.;Burada temassız ödeyebilirsin.
+money_banking.s1_installments|Can I pay in installments?|Could I pay in installments?;Can I pay in instalments?;Could I pay in instalments?|Taksitle ödeyebilir miyim?|Taksitle ödeme yapabilir miyim?
+
+@sentences 2
+money_banking.s2_loan|They took out a loan to buy their first car.|They got a loan to buy their first car.;They took a loan to buy their first car.|İlk arabalarını almak için kredi çektiler.|İlk arabalarını almak için kredi aldılar.
+money_banking.s2_interest|The bank charges a high interest rate on credit card debt.|The bank charges high interest on credit card debt.|Banka kredi kartı borcuna yüksek faiz uyguluyor.|Banka, kredi kartı borçlarına yüksek faiz uyguluyor.
+money_banking.s2_exchange_rate|Check the exchange rate before you change your money at the airport.|Check the exchange rate before changing your money at the airport.|Havalimanında paranı bozdurmadan önce döviz kurunu kontrol et.|Havalimanında paranı değiştirmeden önce döviz kuruna bak.
+money_banking.s2_savings|We spent most of our savings on the new kitchen last year.|Last year we spent most of our savings on the new kitchen.;Last year, we spent most of our savings on the new kitchen.|Geçen yıl birikimlerimizin çoğunu yeni mutfağa harcadık.|Geçen sene birikimlerimizin çoğunu yeni mutfağa harcadık.
+money_banking.s2_fee|My bank charges a small fee for every transfer to another country.|My bank charges a small fee for each transfer to another country.|Bankam başka bir ülkeye yapılan her havale için küçük bir ücret alıyor.|Bankam yurt dışına yapılan her havale için küçük bir ücret alıyor.
+money_banking.s2_insurance|Do not forget to buy travel insurance before your trip to Japan.|Don't forget to buy travel insurance before your trip to Japan.;Don't forget to get travel insurance before your trip to Japan.|Japonya seyahatinden önce seyahat sigortası yaptırmayı unutma.|Japonya yolculuğundan önce seyahat sigortası yaptırmayı unutma.
+money_banking.s2_pocket_money|When I was a child, I got pocket money every Saturday.|When I was a child I got pocket money every Saturday.;When I was a kid, I got pocket money every Saturday.|Çocukken her cumartesi harçlık alırdım.|Küçükken her cumartesi harçlık alırdım.
+money_banking.s2_pay_back|I will pay you back as soon as I get my salary.|I'll pay you back as soon as I get my salary.;I will pay you back as soon as I get paid.;I'll pay you back as soon as I get paid.|Maaşımı alır almaz sana borcumu geri ödeyeceğim.|Maaşımı alır almaz parayı sana geri ödeyeceğim.
+
+@sentences 3
+money_banking.s3_cost_of_living|The cost of living in big cities has risen so much that many young people cannot afford to rent an apartment.|The cost of living in big cities has risen so much that many young people can't afford to rent an apartment.;The cost of living in big cities has risen so much that many young people cannot afford to rent a flat.;The cost of living in big cities has risen so much that many young people can't afford to rent a flat.|Büyük şehirlerde hayat pahalılığı o kadar arttı ki birçok gencin bir daire kiralamaya gücü yetmiyor.|Büyük şehirlerde hayat pahalılığı öyle arttı ki pek çok genç bir daire kiralayamıyor.
+money_banking.s3_inflation|Because of high inflation, the prices in our local supermarket seem to change almost every week.|Because of high inflation, prices in our local supermarket seem to change almost every week.|Yüksek enflasyon nedeniyle yakınımızdaki süpermarkette fiyatlar neredeyse her hafta değişiyor gibi görünüyor.|Yüksek enflasyon yüzünden mahalledeki süpermarkette fiyatlar neredeyse her hafta değişiyor.
+money_banking.s3_online_banking|With online banking, I can pay my bills and transfer money without ever going to a branch.|With online banking I can pay my bills and transfer money without ever going to a branch.|İnternet bankacılığı sayesinde hiç şubeye gitmeden faturalarımı ödeyip para gönderebiliyorum.|İnternet bankacılığıyla şubeye hiç gitmeden faturalarımı ödeyebiliyor ve para gönderebiliyorum.
+money_banking.s3_bankrupt|The small company went bankrupt after two difficult years, and all of its employees lost their jobs.|The small company went bankrupt after two difficult years and all of its employees lost their jobs.;The small company went bankrupt after two difficult years, and all its employees lost their jobs.|Küçük şirket iki zor yılın ardından iflas etti ve tüm çalışanları işini kaybetti.|Küçük şirket iki zor yılın sonunda battı ve bütün çalışanları işsiz kaldı.
+money_banking.s3_investment|Buying a house is usually a good investment, but you should think carefully about the monthly payments.|Buying a house is usually a good investment, but you should think about the monthly payments carefully.|Ev almak genellikle iyi bir yatırımdır ama aylık ödemeleri dikkatlice düşünmelisin.|Ev satın almak çoğu zaman iyi bir yatırımdır ama aylık ödemeleri iyice düşünmelisin.
+money_banking.s3_income_expenses|If your expenses are higher than your income, you need to make a realistic budget and stick to it.|If your expenses are higher than your income, you need to make a realistic budget and stick with it.|Giderlerin gelirinden fazlaysa gerçekçi bir bütçe yapıp ona sadık kalman gerekir.|Masrafların gelirinden fazlaysa gerçekçi bir bütçe yapıp ona uymalısın.
+money_banking.s3_worth|The old painting that my grandmother kept in the attic turned out to be worth a lot of money.|The old painting my grandmother kept in the attic turned out to be worth a lot of money.|Büyükannemin tavan arasında sakladığı eski tablonun çok para değerinde olduğu ortaya çıktı.|Büyükannemin tavan arasında sakladığı eski tablonun çok değerli olduğu ortaya çıktı.
+money_banking.s3_amount|Please check that the amount on the receipt matches the amount that was taken from your account.|Please check that the amount on the receipt matches the amount taken from your account.|Lütfen fişteki tutarın hesabınızdan çekilen tutarla aynı olduğunu kontrol edin.|Lütfen fişteki tutarın hesabınızdan çekilen tutarla eşleştiğini kontrol edin.

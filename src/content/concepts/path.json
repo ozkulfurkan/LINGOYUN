@@ -2046,7 +2046,7 @@
     "id": "shopping.cashier",
     "topic": "shopping",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["noun"]
   },
   {
@@ -2282,7 +2282,7 @@
     "id": "work_tech.team",
     "topic": "work_tech",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["noun"]
   },
   {
@@ -3407,7 +3407,7 @@
     "id": "actions_2.practice",
     "topic": "actions_2",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["verb"]
   },
   {
@@ -3789,14 +3789,14 @@
     "id": "leisure_world.exhibition",
     "topic": "leisure_world",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["noun"]
   },
   {
     "id": "leisure_world.painting",
     "topic": "leisure_world",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["noun"]
   },
   {
@@ -6371,7 +6371,7 @@
     "id": "kid_body.brain",
     "topic": "kid_body",
     "kind": "word",
-    "ageGroups": ["kid"],
+    "ageGroups": ["kid", "adult"],
     "tags": ["noun"]
   },
   {
@@ -6983,7 +6983,7 @@
     "id": "kid_school.classmate",
     "topic": "kid_school",
     "kind": "word",
-    "ageGroups": ["kid"],
+    "ageGroups": ["kid", "adult"],
     "tags": ["noun"]
   },
   {
@@ -7074,7 +7074,7 @@
     "id": "kid_school.principal",
     "topic": "kid_school",
     "kind": "word",
-    "ageGroups": ["kid"],
+    "ageGroups": ["kid", "adult"],
     "tags": ["noun"]
   },
   {
@@ -8155,7 +8155,7 @@
     "id": "kid_nature.planet",
     "topic": "kid_nature",
     "kind": "word",
-    "ageGroups": ["kid"],
+    "ageGroups": ["kid", "adult"],
     "tags": ["noun"]
   },
   {
@@ -8771,6 +8771,5716 @@
   {
     "id": "kid_describing.s3_dirty_hands",
     "topic": "kid_describing",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "work_career.career",
+    "topic": "work_career",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "work_career.apply",
+    "topic": "work_career",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "work_career.resume",
+    "topic": "work_career",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "work_career.skill",
+    "topic": "work_career",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "work_career.full_time",
+    "topic": "work_career",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "work_career.part_time",
+    "topic": "work_career",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "work_career.hire",
+    "topic": "work_career",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "work_career.quit",
+    "topic": "work_career",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "work_career.promotion",
+    "topic": "work_career",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "work_career.training",
+    "topic": "work_career",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "work_career.qualification",
+    "topic": "work_career",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "work_career.retire",
+    "topic": "work_career",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "work_career.unemployed",
+    "topic": "work_career",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "work_career.employer",
+    "topic": "work_career",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "work_career.staff",
+    "topic": "work_career",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "work_career.shift",
+    "topic": "work_career",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "work_career.overtime",
+    "topic": "work_career",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "work_career.raise",
+    "topic": "work_career",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "work_career.position",
+    "topic": "work_career",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "work_career.department",
+    "topic": "work_career",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "work_career.responsibility",
+    "topic": "work_career",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "work_career.achieve",
+    "topic": "work_career",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "work_career.goal",
+    "topic": "work_career",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "work_career.ambitious",
+    "topic": "work_career",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "work_career.reliable",
+    "topic": "work_career",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "work_career.flexible",
+    "topic": "work_career",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "work_career.workload",
+    "topic": "work_career",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "work_career.intern",
+    "topic": "work_career",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "work_career.internship",
+    "topic": "work_career",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "work_career.volunteer",
+    "topic": "work_career",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "work_career.earn_a_living",
+    "topic": "work_career",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "work_career.commute",
+    "topic": "work_career",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "work_career.deserve",
+    "topic": "work_career",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "work_career.get_fired",
+    "topic": "work_career",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "work_career.opportunity",
+    "topic": "work_career",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "work_career.self_employed",
+    "topic": "work_career",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "work_career.workplace",
+    "topic": "work_career",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "work_career.candidate",
+    "topic": "work_career",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "work_career.reference",
+    "topic": "work_career",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "work_career.job_offer",
+    "topic": "work_career",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "work_career.s1_applied_job",
+    "topic": "work_career",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "work_career.s1_part_time",
+    "topic": "work_career",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "work_career.s1_promotion",
+    "topic": "work_career",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "work_career.s1_quit",
+    "topic": "work_career",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "work_career.s1_overtime",
+    "topic": "work_career",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "work_career.s1_resume",
+    "topic": "work_career",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "work_career.s1_retire",
+    "topic": "work_career",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "work_career.s1_unemployed",
+    "topic": "work_career",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "work_career.s2_skills",
+    "topic": "work_career",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "work_career.s2_night_shift",
+    "topic": "work_career",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "work_career.s2_hire",
+    "topic": "work_career",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "work_career.s2_commute",
+    "topic": "work_career",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "work_career.s2_internship",
+    "topic": "work_career",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "work_career.s2_raise",
+    "topic": "work_career",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "work_career.s2_volunteer",
+    "topic": "work_career",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "work_career.s2_job_offer",
+    "topic": "work_career",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "work_career.s3_flexible",
+    "topic": "work_career",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "work_career.s3_ambitious",
+    "topic": "work_career",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "work_career.s3_reference",
+    "topic": "work_career",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "work_career.s3_workload",
+    "topic": "work_career",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "work_career.s3_deserve",
+    "topic": "work_career",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "work_career.s3_self_employed",
+    "topic": "work_career",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "work_career.s3_candidates",
+    "topic": "work_career",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "work_career.s3_opportunity",
+    "topic": "work_career",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "money_banking.bank_account",
+    "topic": "money_banking",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "money_banking.atm",
+    "topic": "money_banking",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "money_banking.withdraw",
+    "topic": "money_banking",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "money_banking.deposit",
+    "topic": "money_banking",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "money_banking.loan",
+    "topic": "money_banking",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "money_banking.debt",
+    "topic": "money_banking",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "money_banking.interest",
+    "topic": "money_banking",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "money_banking.budget",
+    "topic": "money_banking",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "money_banking.balance",
+    "topic": "money_banking",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "money_banking.tax",
+    "topic": "money_banking",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "money_banking.income",
+    "topic": "money_banking",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "money_banking.expenses",
+    "topic": "money_banking",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "money_banking.owe",
+    "topic": "money_banking",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "money_banking.bank_transfer",
+    "topic": "money_banking",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "money_banking.pin",
+    "topic": "money_banking",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "money_banking.currency",
+    "topic": "money_banking",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "money_banking.exchange_rate",
+    "topic": "money_banking",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "money_banking.savings",
+    "topic": "money_banking",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "money_banking.insurance",
+    "topic": "money_banking",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "money_banking.fee",
+    "topic": "money_banking",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "money_banking.investment",
+    "topic": "money_banking",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "money_banking.bank_statement",
+    "topic": "money_banking",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "money_banking.broke",
+    "topic": "money_banking",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "money_banking.wealthy",
+    "topic": "money_banking",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "money_banking.economy",
+    "topic": "money_banking",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "money_banking.inflation",
+    "topic": "money_banking",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "money_banking.profit",
+    "topic": "money_banking",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "money_banking.banknote",
+    "topic": "money_banking",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "money_banking.cost_of_living",
+    "topic": "money_banking",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "money_banking.pay_back",
+    "topic": "money_banking",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "money_banking.charge",
+    "topic": "money_banking",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "money_banking.online_banking",
+    "topic": "money_banking",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "money_banking.contactless",
+    "topic": "money_banking",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "money_banking.installment",
+    "topic": "money_banking",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "money_banking.value",
+    "topic": "money_banking",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "money_banking.financial",
+    "topic": "money_banking",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "money_banking.worth",
+    "topic": "money_banking",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "money_banking.go_bankrupt",
+    "topic": "money_banking",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "money_banking.pocket_money",
+    "topic": "money_banking",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "money_banking.amount",
+    "topic": "money_banking",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "money_banking.s1_withdraw",
+    "topic": "money_banking",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "money_banking.s1_atm",
+    "topic": "money_banking",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "money_banking.s1_owe",
+    "topic": "money_banking",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "money_banking.s1_broke",
+    "topic": "money_banking",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "money_banking.s1_balance",
+    "topic": "money_banking",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "money_banking.s1_budget",
+    "topic": "money_banking",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "money_banking.s1_contactless",
+    "topic": "money_banking",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "money_banking.s1_installments",
+    "topic": "money_banking",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "money_banking.s2_loan",
+    "topic": "money_banking",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "money_banking.s2_interest",
+    "topic": "money_banking",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "money_banking.s2_exchange_rate",
+    "topic": "money_banking",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "money_banking.s2_savings",
+    "topic": "money_banking",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "money_banking.s2_fee",
+    "topic": "money_banking",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "money_banking.s2_insurance",
+    "topic": "money_banking",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "money_banking.s2_pocket_money",
+    "topic": "money_banking",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "money_banking.s2_pay_back",
+    "topic": "money_banking",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "money_banking.s3_cost_of_living",
+    "topic": "money_banking",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "money_banking.s3_inflation",
+    "topic": "money_banking",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "money_banking.s3_online_banking",
+    "topic": "money_banking",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "money_banking.s3_bankrupt",
+    "topic": "money_banking",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "money_banking.s3_investment",
+    "topic": "money_banking",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "money_banking.s3_income_expenses",
+    "topic": "money_banking",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "money_banking.s3_worth",
+    "topic": "money_banking",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "money_banking.s3_amount",
+    "topic": "money_banking",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "housing.tenant",
+    "topic": "housing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "housing.neighborhood",
+    "topic": "housing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "housing.for_rent",
+    "topic": "housing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "housing.for_sale",
+    "topic": "housing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "housing.furnished",
+    "topic": "housing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "housing.move_in",
+    "topic": "housing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "housing.move_out",
+    "topic": "housing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "housing.roommate",
+    "topic": "housing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "housing.owner",
+    "topic": "housing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "housing.electricity",
+    "topic": "housing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "housing.utility_bills",
+    "topic": "housing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "housing.gas",
+    "topic": "housing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "housing.plumber",
+    "topic": "housing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "housing.electrician",
+    "topic": "housing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "housing.leak",
+    "topic": "housing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "housing.mold",
+    "topic": "housing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "housing.air_conditioning",
+    "topic": "housing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "housing.basement",
+    "topic": "housing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "housing.attic",
+    "topic": "housing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "housing.spacious",
+    "topic": "housing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "housing.cozy",
+    "topic": "housing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "housing.location",
+    "topic": "housing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "housing.view",
+    "topic": "housing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "housing.suburbs",
+    "topic": "housing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "housing.downtown",
+    "topic": "housing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "housing.real_estate_agent",
+    "topic": "housing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "housing.property",
+    "topic": "housing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "housing.lease",
+    "topic": "housing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "housing.security_deposit",
+    "topic": "housing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "housing.renovate",
+    "topic": "housing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "housing.mortgage",
+    "topic": "housing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "housing.detached_house",
+    "topic": "housing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "housing.apartment_building",
+    "topic": "housing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "housing.damp",
+    "topic": "housing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "housing.appliance",
+    "topic": "housing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "housing.caretaker",
+    "topic": "housing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "housing.noise",
+    "topic": "housing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "housing.parking_space",
+    "topic": "housing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "housing.boiler",
+    "topic": "housing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "housing.square_meter",
+    "topic": "housing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "housing.s1_for_rent",
+    "topic": "housing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "housing.s1_furnished",
+    "topic": "housing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "housing.s1_move_in",
+    "topic": "housing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "housing.s1_roommate",
+    "topic": "housing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "housing.s1_leak",
+    "topic": "housing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "housing.s1_view",
+    "topic": "housing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "housing.s1_plumber",
+    "topic": "housing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "housing.s1_boiler",
+    "topic": "housing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "housing.s2_neighborhood",
+    "topic": "housing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "housing.s2_deposit",
+    "topic": "housing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "housing.s2_mold",
+    "topic": "housing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "housing.s2_utility_bills",
+    "topic": "housing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "housing.s2_lease",
+    "topic": "housing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "housing.s2_attic",
+    "topic": "housing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "housing.s2_real_estate_agent",
+    "topic": "housing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "housing.s2_caretaker",
+    "topic": "housing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "housing.s3_suburbs",
+    "topic": "housing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "housing.s3_mortgage",
+    "topic": "housing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "housing.s3_renovate",
+    "topic": "housing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "housing.s3_spacious",
+    "topic": "housing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "housing.s3_tenant",
+    "topic": "housing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "housing.s3_appliance",
+    "topic": "housing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "housing.s3_noise",
+    "topic": "housing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "housing.s3_parking",
+    "topic": "housing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "media_news.news",
+    "topic": "media_news",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "media_news.journalist",
+    "topic": "media_news",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "media_news.article",
+    "topic": "media_news",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "media_news.channel",
+    "topic": "media_news",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "media_news.series",
+    "topic": "media_news",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "media_news.documentary",
+    "topic": "media_news",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "media_news.advertisement",
+    "topic": "media_news",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "media_news.social_media",
+    "topic": "media_news",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "media_news.headline",
+    "topic": "media_news",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "media_news.reporter",
+    "topic": "media_news",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "media_news.post",
+    "topic": "media_news",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "media_news.follower",
+    "topic": "media_news",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "media_news.comment",
+    "topic": "media_news",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "media_news.audience",
+    "topic": "media_news",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "media_news.episode",
+    "topic": "media_news",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "media_news.presenter",
+    "topic": "media_news",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "media_news.subscribe",
+    "topic": "media_news",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "media_news.publish",
+    "topic": "media_news",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "media_news.broadcast",
+    "topic": "media_news",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "media_news.breaking_news",
+    "topic": "media_news",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "media_news.press",
+    "topic": "media_news",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "media_news.editor",
+    "topic": "media_news",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "media_news.source",
+    "topic": "media_news",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "media_news.fake_news",
+    "topic": "media_news",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "media_news.rumor",
+    "topic": "media_news",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "media_news.celebrity",
+    "topic": "media_news",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "media_news.influencer",
+    "topic": "media_news",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "media_news.go_viral",
+    "topic": "media_news",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "media_news.announce",
+    "topic": "media_news",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "media_news.current_affairs",
+    "topic": "media_news",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "media_news.live_broadcast",
+    "topic": "media_news",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "media_news.remote_control",
+    "topic": "media_news",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "media_news.subscription",
+    "topic": "media_news",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "media_news.weather_forecast",
+    "topic": "media_news",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "media_news.trending",
+    "topic": "media_news",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "media_news.critic",
+    "topic": "media_news",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "media_news.review",
+    "topic": "media_news",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "media_news.privacy",
+    "topic": "media_news",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "media_news.inform",
+    "topic": "media_news",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "media_news.politics",
+    "topic": "media_news",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "media_news.s1_news",
+    "topic": "media_news",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "media_news.s1_channel",
+    "topic": "media_news",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "media_news.s1_series",
+    "topic": "media_news",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "media_news.s1_comments",
+    "topic": "media_news",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "media_news.s1_rumor",
+    "topic": "media_news",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "media_news.s1_episode",
+    "topic": "media_news",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "media_news.s1_subscribe",
+    "topic": "media_news",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "media_news.s1_advertisements",
+    "topic": "media_news",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "media_news.s2_headline",
+    "topic": "media_news",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "media_news.s2_journalist",
+    "topic": "media_news",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "media_news.s2_social_media",
+    "topic": "media_news",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "media_news.s2_documentary",
+    "topic": "media_news",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "media_news.s2_source",
+    "topic": "media_news",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "media_news.s2_breaking_news",
+    "topic": "media_news",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "media_news.s2_go_viral",
+    "topic": "media_news",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "media_news.s2_weather_forecast",
+    "topic": "media_news",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "media_news.s3_privacy",
+    "topic": "media_news",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "media_news.s3_press",
+    "topic": "media_news",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "media_news.s3_influencer",
+    "topic": "media_news",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "media_news.s3_critic",
+    "topic": "media_news",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "media_news.s3_announce",
+    "topic": "media_news",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "media_news.s3_live_broadcast",
+    "topic": "media_news",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "media_news.s3_current_affairs",
+    "topic": "media_news",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "media_news.s3_review",
+    "topic": "media_news",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "environment.pollution",
+    "topic": "environment",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "environment.climate",
+    "topic": "environment",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "environment.recycle",
+    "topic": "environment",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "environment.plastic",
+    "topic": "environment",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "environment.energy",
+    "topic": "environment",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "environment.waste",
+    "topic": "environment",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "environment.flood",
+    "topic": "environment",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "environment.natural",
+    "topic": "environment",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "environment.fuel",
+    "topic": "environment",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "environment.climate_change",
+    "topic": "environment",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "environment.global_warming",
+    "topic": "environment",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "environment.drought",
+    "topic": "environment",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "environment.earthquake",
+    "topic": "environment",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "environment.disaster",
+    "topic": "environment",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "environment.species",
+    "topic": "environment",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "environment.endangered",
+    "topic": "environment",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "environment.wildlife",
+    "topic": "environment",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "environment.reduce",
+    "topic": "environment",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "environment.reuse",
+    "topic": "environment",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "environment.renewable",
+    "topic": "environment",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "environment.solar_panel",
+    "topic": "environment",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "environment.carbon_footprint",
+    "topic": "environment",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "environment.emissions",
+    "topic": "environment",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "environment.packaging",
+    "topic": "environment",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "environment.public_transportation",
+    "topic": "environment",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "environment.environmentally_friendly",
+    "topic": "environment",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "environment.heat_wave",
+    "topic": "environment",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "environment.wildfire",
+    "topic": "environment",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "environment.coal",
+    "topic": "environment",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "environment.natural_resources",
+    "topic": "environment",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "environment.sea_level",
+    "topic": "environment",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "environment.melt",
+    "topic": "environment",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "environment.destroy",
+    "topic": "environment",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "environment.organic",
+    "topic": "environment",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "environment.extinct",
+    "topic": "environment",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "environment.rainforest",
+    "topic": "environment",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "environment.ozone_layer",
+    "topic": "environment",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "environment.harmful",
+    "topic": "environment",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "environment.pollute",
+    "topic": "environment",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "environment.s1_recycle",
+    "topic": "environment",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "environment.s1_pollution",
+    "topic": "environment",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "environment.s1_flood",
+    "topic": "environment",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "environment.s1_energy",
+    "topic": "environment",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "environment.s1_climate",
+    "topic": "environment",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "environment.s1_endangered",
+    "topic": "environment",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "environment.s1_heat_wave",
+    "topic": "environment",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "environment.s1_harmful",
+    "topic": "environment",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "environment.s2_climate_change",
+    "topic": "environment",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "environment.s2_public_transportation",
+    "topic": "environment",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "environment.s2_packaging",
+    "topic": "environment",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "environment.s2_wildfire",
+    "topic": "environment",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "environment.s2_drought",
+    "topic": "environment",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "environment.s2_reuse",
+    "topic": "environment",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "environment.s2_solar_panel",
+    "topic": "environment",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "environment.s2_melt",
+    "topic": "environment",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "environment.s3_renewable",
+    "topic": "environment",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "environment.s3_carbon_footprint",
+    "topic": "environment",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "environment.s3_emissions",
+    "topic": "environment",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "environment.s3_wildlife",
+    "topic": "environment",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "environment.s3_sea_level",
+    "topic": "environment",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "environment.s3_extinct",
+    "topic": "environment",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "environment.s3_rainforest",
+    "topic": "environment",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "environment.s3_waste",
+    "topic": "environment",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "education.education",
+    "topic": "education",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "education.university",
+    "topic": "education",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "education.subject",
+    "topic": "education",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "education.course",
+    "topic": "education",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "education.grade",
+    "topic": "education",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "education.graduate",
+    "topic": "education",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "education.mistake",
+    "topic": "education",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "education.study",
+    "topic": "education",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "education.dictionary",
+    "topic": "education",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "education.translate",
+    "topic": "education",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "education.grammar",
+    "topic": "education",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "education.vocabulary",
+    "topic": "education",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "education.pronunciation",
+    "topic": "education",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "education.fluent",
+    "topic": "education",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "education.translation",
+    "topic": "education",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "education.kindergarten",
+    "topic": "education",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "education.elementary_school",
+    "topic": "education",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "education.high_school",
+    "topic": "education",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "education.semester",
+    "topic": "education",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "education.professor",
+    "topic": "education",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "education.diploma",
+    "topic": "education",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "education.certificate",
+    "topic": "education",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "education.scholarship",
+    "topic": "education",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "education.tuition_fees",
+    "topic": "education",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "education.campus",
+    "topic": "education",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "education.dormitory",
+    "topic": "education",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "education.essay",
+    "topic": "education",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "education.research",
+    "topic": "education",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "education.knowledge",
+    "topic": "education",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "education.concentrate",
+    "topic": "education",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "education.progress",
+    "topic": "education",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "education.motivation",
+    "topic": "education",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "education.attend",
+    "topic": "education",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "education.cheat",
+    "topic": "education",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "education.fail",
+    "topic": "education",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "education.pass",
+    "topic": "education",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "education.native_language",
+    "topic": "education",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "education.online_learning",
+    "topic": "education",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "education.s1_fluent",
+    "topic": "education",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "education.s1_grade",
+    "topic": "education",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "education.s1_dictionary",
+    "topic": "education",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "education.s1_study",
+    "topic": "education",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "education.s1_graduate",
+    "topic": "education",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "education.s1_mistake",
+    "topic": "education",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "education.s1_cheat",
+    "topic": "education",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "education.s1_translate",
+    "topic": "education",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "education.s2_pronunciation",
+    "topic": "education",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "education.s2_scholarship",
+    "topic": "education",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "education.s2_dormitory",
+    "topic": "education",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "education.s2_vocabulary",
+    "topic": "education",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "education.s2_kindergarten",
+    "topic": "education",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "education.s2_semester",
+    "topic": "education",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "education.s2_concentrate",
+    "topic": "education",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "education.s2_fail",
+    "topic": "education",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "education.s3_certificate",
+    "topic": "education",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "education.s3_research",
+    "topic": "education",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "education.s3_online_learning",
+    "topic": "education",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "education.s3_native_language",
+    "topic": "education",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "education.s3_progress",
+    "topic": "education",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "education.s3_attend",
+    "topic": "education",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "education.s3_motivation",
+    "topic": "education",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "education.s3_high_school",
+    "topic": "education",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "meetings.presentation",
+    "topic": "meetings",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "meetings.schedule",
+    "topic": "meetings",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "meetings.postpone",
+    "topic": "meetings",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "meetings.cancel",
+    "topic": "meetings",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "meetings.feedback",
+    "topic": "meetings",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "meetings.proposal",
+    "topic": "meetings",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "meetings.priority",
+    "topic": "meetings",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "meetings.urgent",
+    "topic": "meetings",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "meetings.attachment",
+    "topic": "meetings",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "meetings.draft",
+    "topic": "meetings",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "meetings.negotiate",
+    "topic": "meetings",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "meetings.brainstorm",
+    "topic": "meetings",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "meetings.objective",
+    "topic": "meetings",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "meetings.delegate",
+    "topic": "meetings",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "meetings.collaborate",
+    "topic": "meetings",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "meetings.clarify",
+    "topic": "meetings",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "meetings.summarize",
+    "topic": "meetings",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "meetings.interrupt",
+    "topic": "meetings",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "meetings.point_out",
+    "topic": "meetings",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "meetings.assign",
+    "topic": "meetings",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "meetings.consensus",
+    "topic": "meetings",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "meetings.compromise",
+    "topic": "meetings",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "meetings.on_behalf_of",
+    "topic": "meetings",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "meetings.in_charge_of",
+    "topic": "meetings",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "meetings.supervisor",
+    "topic": "meetings",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "meetings.efficient",
+    "topic": "meetings",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "meetings.confidential",
+    "topic": "meetings",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "meetings.approve",
+    "topic": "meetings",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "meetings.reject",
+    "topic": "meetings",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "meetings.implement",
+    "topic": "meetings",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "meetings.behind_schedule",
+    "topic": "meetings",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "meetings.remote_work",
+    "topic": "meetings",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "meetings.video_call",
+    "topic": "meetings",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "meetings.workshop",
+    "topic": "meetings",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "meetings.wrap_up",
+    "topic": "meetings",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "meetings.outcome",
+    "topic": "meetings",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "meetings.extension",
+    "topic": "meetings",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "meetings.set_up_a_meeting",
+    "topic": "meetings",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "meetings.get_back_to",
+    "topic": "meetings",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "meetings.on_mute",
+    "topic": "meetings",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "meetings.s1_postpone",
+    "topic": "meetings",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "meetings.s1_on_mute",
+    "topic": "meetings",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "meetings.s1_feedback",
+    "topic": "meetings",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "meetings.s1_attachment",
+    "topic": "meetings",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "meetings.s1_get_back_to",
+    "topic": "meetings",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "meetings.s1_interrupt",
+    "topic": "meetings",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "meetings.s1_urgent",
+    "topic": "meetings",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "meetings.s1_summarize",
+    "topic": "meetings",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "meetings.s2_behind_schedule",
+    "topic": "meetings",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "meetings.s2_clarify",
+    "topic": "meetings",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "meetings.s2_negotiate",
+    "topic": "meetings",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "meetings.s2_delegate",
+    "topic": "meetings",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "meetings.s2_on_behalf_of",
+    "topic": "meetings",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "meetings.s2_remote_work",
+    "topic": "meetings",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "meetings.s2_approve",
+    "topic": "meetings",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "meetings.s2_extension",
+    "topic": "meetings",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "meetings.s3_brainstorm",
+    "topic": "meetings",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "meetings.s3_consensus",
+    "topic": "meetings",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "meetings.s3_compromise",
+    "topic": "meetings",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "meetings.s3_confidential",
+    "topic": "meetings",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "meetings.s3_assign",
+    "topic": "meetings",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "meetings.s3_implement",
+    "topic": "meetings",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "meetings.s3_point_out",
+    "topic": "meetings",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "meetings.s3_wrap_up",
+    "topic": "meetings",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "opinions.in_my_opinion",
+    "topic": "opinions",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "opinions.point_of_view",
+    "topic": "opinions",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "opinions.society",
+    "topic": "opinions",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "opinions.issue",
+    "topic": "opinions",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "opinions.benefit",
+    "topic": "opinions",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "opinions.drawback",
+    "topic": "opinions",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "opinions.convince",
+    "topic": "opinions",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "opinions.claim",
+    "topic": "opinions",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "opinions.debate",
+    "topic": "opinions",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "opinions.controversial",
+    "topic": "opinions",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "opinions.on_the_other_hand",
+    "topic": "opinions",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "opinions.whereas",
+    "topic": "opinions",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["conjunction"]
+  },
+  {
+    "id": "opinions.nevertheless",
+    "topic": "opinions",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adverb"]
+  },
+  {
+    "id": "opinions.therefore",
+    "topic": "opinions",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adverb"]
+  },
+  {
+    "id": "opinions.in_fact",
+    "topic": "opinions",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "opinions.definitely",
+    "topic": "opinions",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adverb"]
+  },
+  {
+    "id": "opinions.apparently",
+    "topic": "opinions",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adverb"]
+  },
+  {
+    "id": "opinions.obviously",
+    "topic": "opinions",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adverb"]
+  },
+  {
+    "id": "opinions.likely",
+    "topic": "opinions",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "opinions.unlikely",
+    "topic": "opinions",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "opinions.assume",
+    "topic": "opinions",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "opinions.doubt",
+    "topic": "opinions",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "opinions.tend_to",
+    "topic": "opinions",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "opinions.to_some_extent",
+    "topic": "opinions",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "opinions.admittedly",
+    "topic": "opinions",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adverb"]
+  },
+  {
+    "id": "opinions.couldnt_agree_more",
+    "topic": "opinions",
+    "kind": "phrase",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "opinions.fair_point",
+    "topic": "opinions",
+    "kind": "phrase",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "opinions.oppose",
+    "topic": "opinions",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "opinions.support",
+    "topic": "opinions",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "opinions.biased",
+    "topic": "opinions",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "opinions.prejudice",
+    "topic": "opinions",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "opinions.equality",
+    "topic": "opinions",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "opinions.discrimination",
+    "topic": "opinions",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "opinions.human_rights",
+    "topic": "opinions",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "opinions.poverty",
+    "topic": "opinions",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "opinions.unemployment",
+    "topic": "opinions",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "opinions.generation",
+    "topic": "opinions",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "opinions.tradition",
+    "topic": "opinions",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "opinions.majority",
+    "topic": "opinions",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "opinions.minority",
+    "topic": "opinions",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "opinions.s1_in_my_opinion",
+    "topic": "opinions",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "opinions.s1_agree_more",
+    "topic": "opinions",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "opinions.s1_fair_point",
+    "topic": "opinions",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "opinions.s1_doubt",
+    "topic": "opinions",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "opinions.s1_unlikely",
+    "topic": "opinions",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "opinions.s1_apparently",
+    "topic": "opinions",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "opinions.s1_controversial",
+    "topic": "opinions",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "opinions.s1_convince",
+    "topic": "opinions",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "opinions.s2_point_of_view",
+    "topic": "opinions",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "opinions.s2_whereas",
+    "topic": "opinions",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "opinions.s2_tend_to",
+    "topic": "opinions",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "opinions.s2_to_some_extent",
+    "topic": "opinions",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "opinions.s2_nevertheless",
+    "topic": "opinions",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "opinions.s2_equality",
+    "topic": "opinions",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "opinions.s2_majority",
+    "topic": "opinions",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "opinions.s2_admittedly",
+    "topic": "opinions",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "opinions.s3_therefore",
+    "topic": "opinions",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "opinions.s3_biased",
+    "topic": "opinions",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "opinions.s3_in_fact",
+    "topic": "opinions",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "opinions.s3_discrimination",
+    "topic": "opinions",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "opinions.s3_generation",
+    "topic": "opinions",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "opinions.s3_tradition",
+    "topic": "opinions",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "opinions.s3_poverty",
+    "topic": "opinions",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "opinions.s3_oppose",
+    "topic": "opinions",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "science_health.scientist",
+    "topic": "science_health",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "science_health.experiment",
+    "topic": "science_health",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "science_health.laboratory",
+    "topic": "science_health",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "science_health.discovery",
+    "topic": "science_health",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "science_health.vaccine",
+    "topic": "science_health",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "science_health.virus",
+    "topic": "science_health",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "science_health.disease",
+    "topic": "science_health",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "science_health.treatment",
+    "topic": "science_health",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "science_health.symptom",
+    "topic": "science_health",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "science_health.surgery",
+    "topic": "science_health",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "science_health.diagnosis",
+    "topic": "science_health",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "science_health.infection",
+    "topic": "science_health",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "science_health.side_effect",
+    "topic": "science_health",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "science_health.immune_system",
+    "topic": "science_health",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "science_health.painkiller",
+    "topic": "science_health",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "science_health.antibiotic",
+    "topic": "science_health",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "science_health.blood_pressure",
+    "topic": "science_health",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "science_health.specialist",
+    "topic": "science_health",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "science_health.x_ray",
+    "topic": "science_health",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "science_health.pregnant",
+    "topic": "science_health",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "science_health.chronic",
+    "topic": "science_health",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "science_health.contagious",
+    "topic": "science_health",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "science_health.epidemic",
+    "topic": "science_health",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "science_health.nutrition",
+    "topic": "science_health",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "science_health.obesity",
+    "topic": "science_health",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "science_health.mental_health",
+    "topic": "science_health",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "science_health.anxiety",
+    "topic": "science_health",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "science_health.depression",
+    "topic": "science_health",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "science_health.lifestyle",
+    "topic": "science_health",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "science_health.prevent",
+    "topic": "science_health",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "science_health.theory",
+    "topic": "science_health",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "science_health.data",
+    "topic": "science_health",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "science_health.analyze",
+    "topic": "science_health",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "science_health.sample",
+    "topic": "science_health",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "science_health.measure",
+    "topic": "science_health",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "science_health.genetic",
+    "topic": "science_health",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "science_health.lung",
+    "topic": "science_health",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "science_health.kidney",
+    "topic": "science_health",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "science_health.microscope",
+    "topic": "science_health",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "science_health.s1_vaccine",
+    "topic": "science_health",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "science_health.s1_side_effects",
+    "topic": "science_health",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "science_health.s1_blood_pressure",
+    "topic": "science_health",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "science_health.s1_pregnant",
+    "topic": "science_health",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "science_health.s1_contagious",
+    "topic": "science_health",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "science_health.s1_surgery",
+    "topic": "science_health",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "science_health.s1_x_ray",
+    "topic": "science_health",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "science_health.s1_painkiller",
+    "topic": "science_health",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "science_health.s2_antibiotic",
+    "topic": "science_health",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "science_health.s2_diagnosis",
+    "topic": "science_health",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "science_health.s2_immune_system",
+    "topic": "science_health",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "science_health.s2_experiment",
+    "topic": "science_health",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "science_health.s2_mental_health",
+    "topic": "science_health",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "science_health.s2_prevent",
+    "topic": "science_health",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "science_health.s2_lungs",
+    "topic": "science_health",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "science_health.s2_measure",
+    "topic": "science_health",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "science_health.s3_discovery",
+    "topic": "science_health",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "science_health.s3_chronic",
+    "topic": "science_health",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "science_health.s3_epidemic",
+    "topic": "science_health",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "science_health.s3_nutrition",
+    "topic": "science_health",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "science_health.s3_genetic",
+    "topic": "science_health",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "science_health.s3_data",
+    "topic": "science_health",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "science_health.s3_anxiety",
+    "topic": "science_health",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "science_health.s3_sample",
+    "topic": "science_health",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "law_official.law",
+    "topic": "law_official",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "law_official.legal",
+    "topic": "law_official",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "law_official.illegal",
+    "topic": "law_official",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "law_official.crime",
+    "topic": "law_official",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "law_official.court",
+    "topic": "law_official",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "law_official.judge",
+    "topic": "law_official",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "law_official.witness",
+    "topic": "law_official",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "law_official.guilty",
+    "topic": "law_official",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "law_official.innocent",
+    "topic": "law_official",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "law_official.prison",
+    "topic": "law_official",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "law_official.arrest",
+    "topic": "law_official",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "law_official.evidence",
+    "topic": "law_official",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "law_official.victim",
+    "topic": "law_official",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "law_official.thief",
+    "topic": "law_official",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "law_official.steal",
+    "topic": "law_official",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "law_official.punishment",
+    "topic": "law_official",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "law_official.sue",
+    "topic": "law_official",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "law_official.trial",
+    "topic": "law_official",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "law_official.document",
+    "topic": "law_official",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "law_official.signature",
+    "topic": "law_official",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "law_official.sign",
+    "topic": "law_official",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "law_official.fill_in",
+    "topic": "law_official",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "law_official.form",
+    "topic": "law_official",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "law_official.id_card",
+    "topic": "law_official",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "law_official.citizen",
+    "topic": "law_official",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "law_official.residence_permit",
+    "topic": "law_official",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "law_official.official",
+    "topic": "law_official",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "law_official.valid",
+    "topic": "law_official",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "law_official.expire",
+    "topic": "law_official",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "law_official.renew",
+    "topic": "law_official",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "law_official.bureaucracy",
+    "topic": "law_official",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "law_official.authorities",
+    "topic": "law_official",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "law_official.regulation",
+    "topic": "law_official",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "law_official.compulsory",
+    "topic": "law_official",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "law_official.notary",
+    "topic": "law_official",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "law_official.birth_certificate",
+    "topic": "law_official",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "law_official.consent",
+    "topic": "law_official",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "law_official.break_the_law",
+    "topic": "law_official",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "law_official.municipality",
+    "topic": "law_official",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "law_official.applicant",
+    "topic": "law_official",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "law_official.s1_sign",
+    "topic": "law_official",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "law_official.s1_id_card",
+    "topic": "law_official",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "law_official.s1_expire",
+    "topic": "law_official",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "law_official.s1_witness",
+    "topic": "law_official",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "law_official.s1_innocent",
+    "topic": "law_official",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "law_official.s1_illegal",
+    "topic": "law_official",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "law_official.s1_valid",
+    "topic": "law_official",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "law_official.s1_steal",
+    "topic": "law_official",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "law_official.s2_residence_permit",
+    "topic": "law_official",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "law_official.s2_fill_in",
+    "topic": "law_official",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "law_official.s2_arrest",
+    "topic": "law_official",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "law_official.s2_evidence",
+    "topic": "law_official",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "law_official.s2_compulsory",
+    "topic": "law_official",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "law_official.s2_renew",
+    "topic": "law_official",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "law_official.s2_notary",
+    "topic": "law_official",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "law_official.s2_sue",
+    "topic": "law_official",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "law_official.s3_bureaucracy",
+    "topic": "law_official",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "law_official.s3_trial",
+    "topic": "law_official",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "law_official.s3_victim",
+    "topic": "law_official",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "law_official.s3_birth_certificate",
+    "topic": "law_official",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "law_official.s3_consent",
+    "topic": "law_official",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "law_official.s3_break_the_law",
+    "topic": "law_official",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "law_official.s3_regulation",
+    "topic": "law_official",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "law_official.s3_authorities",
+    "topic": "law_official",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "kid_sports.basketball",
+    "topic": "kid_sports",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_sports.volleyball",
+    "topic": "kid_sports",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_sports.tennis",
+    "topic": "kid_sports",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_sports.swimming",
+    "topic": "kid_sports",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_sports.running",
+    "topic": "kid_sports",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_sports.player",
+    "topic": "kid_sports",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_sports.goal",
+    "topic": "kid_sports",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_sports.race",
+    "topic": "kid_sports",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_sports.winner",
+    "topic": "kid_sports",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_sports.medal",
+    "topic": "kid_sports",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_sports.helmet",
+    "topic": "kid_sports",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_sports.kick",
+    "topic": "kid_sports",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "kid_sports.table_tennis",
+    "topic": "kid_sports",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_sports.gymnastics",
+    "topic": "kid_sports",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_sports.karate",
+    "topic": "kid_sports",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_sports.skiing",
+    "topic": "kid_sports",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_sports.ice_skating",
+    "topic": "kid_sports",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_sports.roller_skates",
+    "topic": "kid_sports",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_sports.horse_riding",
+    "topic": "kid_sports",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_sports.baseball",
+    "topic": "kid_sports",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_sports.golf",
+    "topic": "kid_sports",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_sports.bowling",
+    "topic": "kid_sports",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_sports.coach",
+    "topic": "kid_sports",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_sports.referee",
+    "topic": "kid_sports",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_sports.goalkeeper",
+    "topic": "kid_sports",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_sports.racket",
+    "topic": "kid_sports",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_sports.stadium",
+    "topic": "kid_sports",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_sports.gym",
+    "topic": "kid_sports",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_sports.trophy",
+    "topic": "kid_sports",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_sports.score",
+    "topic": "kid_sports",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_sports.champion",
+    "topic": "kid_sports",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_sports.finish_line",
+    "topic": "kid_sports",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_sports.hide_and_seek",
+    "topic": "kid_sports",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_sports.hopscotch",
+    "topic": "kid_sports",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_sports.s1_play_soccer",
+    "topic": "kid_sports",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_sports.s1_kerem_goal",
+    "topic": "kid_sports",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_sports.s1_win_race",
+    "topic": "kid_sports",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_sports.s1_nehir_tennis",
+    "topic": "kid_sports",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_sports.s1_my_medal",
+    "topic": "kid_sports",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_sports.s1_helmet",
+    "topic": "kid_sports",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_sports.s1_good_team",
+    "topic": "kid_sports",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_sports.s1_hide_and_seek",
+    "topic": "kid_sports",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_sports.s2_swimming_sunday",
+    "topic": "kid_sports",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_sports.s2_goalkeeper",
+    "topic": "kid_sports",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_sports.s2_referee",
+    "topic": "kid_sports",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_sports.s2_coach",
+    "topic": "kid_sports",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_sports.s2_basketball",
+    "topic": "kid_sports",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_sports.s2_kick",
+    "topic": "kid_sports",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_sports.s2_roller_skates",
+    "topic": "kid_sports",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_sports.s2_champion",
+    "topic": "kid_sports",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_sports.s3_finish_line",
+    "topic": "kid_sports",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_sports.s3_win_lose",
+    "topic": "kid_sports",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_sports.s3_gymnastics",
+    "topic": "kid_sports",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_sports.s3_stadium",
+    "topic": "kid_sports",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_sports.s3_skiing",
+    "topic": "kid_sports",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_sports.s3_racket",
+    "topic": "kid_sports",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_sports.s3_score",
+    "topic": "kid_sports",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_sports.s3_hopscotch",
+    "topic": "kid_sports",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_jobs.firefighter",
+    "topic": "kid_jobs",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_jobs.pilot",
+    "topic": "kid_jobs",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_jobs.vet",
+    "topic": "kid_jobs",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_jobs.baker",
+    "topic": "kid_jobs",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_jobs.builder",
+    "topic": "kid_jobs",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_jobs.mechanic",
+    "topic": "kid_jobs",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_jobs.hairdresser",
+    "topic": "kid_jobs",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_jobs.mail_carrier",
+    "topic": "kid_jobs",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_jobs.scientist",
+    "topic": "kid_jobs",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_jobs.photographer",
+    "topic": "kid_jobs",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_jobs.writer",
+    "topic": "kid_jobs",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_jobs.fisherman",
+    "topic": "kid_jobs",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_jobs.gardener",
+    "topic": "kid_jobs",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_jobs.shepherd",
+    "topic": "kid_jobs",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_jobs.carpenter",
+    "topic": "kid_jobs",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_jobs.tailor",
+    "topic": "kid_jobs",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_jobs.librarian",
+    "topic": "kid_jobs",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_jobs.pharmacist",
+    "topic": "kid_jobs",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_jobs.judge",
+    "topic": "kid_jobs",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_jobs.lifeguard",
+    "topic": "kid_jobs",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_jobs.zookeeper",
+    "topic": "kid_jobs",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_jobs.inventor",
+    "topic": "kid_jobs",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_jobs.butcher",
+    "topic": "kid_jobs",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_jobs.greengrocer",
+    "topic": "kid_jobs",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_jobs.worker",
+    "topic": "kid_jobs",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_jobs.hammer",
+    "topic": "kid_jobs",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_jobs.tool",
+    "topic": "kid_jobs",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_jobs.s1_doctor_kind",
+    "topic": "kid_jobs",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_jobs.s1_aunt_pilot",
+    "topic": "kid_jobs",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_jobs.s1_vet_cat",
+    "topic": "kid_jobs",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_jobs.s1_baker_bread",
+    "topic": "kid_jobs",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_jobs.s1_firefighters",
+    "topic": "kid_jobs",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_jobs.s1_dad_engineer",
+    "topic": "kid_jobs",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_jobs.s1_hammer",
+    "topic": "kid_jobs",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_jobs.s1_mail_carrier",
+    "topic": "kid_jobs",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_jobs.s2_nurse",
+    "topic": "kid_jobs",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_jobs.s2_chef_soup",
+    "topic": "kid_jobs",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_jobs.s2_hairdresser",
+    "topic": "kid_jobs",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_jobs.s2_librarian",
+    "topic": "kid_jobs",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_jobs.s2_scientist",
+    "topic": "kid_jobs",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_jobs.s2_gardener",
+    "topic": "kid_jobs",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_jobs.s2_mechanic",
+    "topic": "kid_jobs",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_jobs.s2_lifeguard",
+    "topic": "kid_jobs",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_jobs.s3_police",
+    "topic": "kid_jobs",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_jobs.s3_fisherman",
+    "topic": "kid_jobs",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_jobs.s3_dentist",
+    "topic": "kid_jobs",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_jobs.s3_shepherd",
+    "topic": "kid_jobs",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_jobs.s3_inventor",
+    "topic": "kid_jobs",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_jobs.s3_greengrocer",
+    "topic": "kid_jobs",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_jobs.s3_tailor",
+    "topic": "kid_jobs",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_jobs.s3_factory",
+    "topic": "kid_jobs",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_music_art.singer",
+    "topic": "kid_music_art",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_music_art.dancer",
+    "topic": "kid_music_art",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_music_art.art",
+    "topic": "kid_music_art",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_music_art.painter",
+    "topic": "kid_music_art",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_music_art.paint",
+    "topic": "kid_music_art",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "kid_music_art.violin",
+    "topic": "kid_music_art",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_music_art.flute",
+    "topic": "kid_music_art",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_music_art.trumpet",
+    "topic": "kid_music_art",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_music_art.harp",
+    "topic": "kid_music_art",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_music_art.xylophone",
+    "topic": "kid_music_art",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_music_art.tambourine",
+    "topic": "kid_music_art",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_music_art.accordion",
+    "topic": "kid_music_art",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_music_art.saxophone",
+    "topic": "kid_music_art",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_music_art.microphone",
+    "topic": "kid_music_art",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_music_art.musician",
+    "topic": "kid_music_art",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_music_art.orchestra",
+    "topic": "kid_music_art",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_music_art.choir",
+    "topic": "kid_music_art",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_music_art.stage",
+    "topic": "kid_music_art",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_music_art.audience",
+    "topic": "kid_music_art",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_music_art.sculpture",
+    "topic": "kid_music_art",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_music_art.clay",
+    "topic": "kid_music_art",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_music_art.canvas",
+    "topic": "kid_music_art",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_music_art.poem",
+    "topic": "kid_music_art",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_music_art.poet",
+    "topic": "kid_music_art",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_music_art.rhythm",
+    "topic": "kid_music_art",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_music_art.melody",
+    "topic": "kid_music_art",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_music_art.headphones",
+    "topic": "kid_music_art",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_music_art.clap",
+    "topic": "kid_music_art",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "kid_music_art.ballet",
+    "topic": "kid_music_art",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_music_art.costume",
+    "topic": "kid_music_art",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_music_art.palette",
+    "topic": "kid_music_art",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_music_art.s1_love_music",
+    "topic": "kid_music_art",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_music_art.s1_sing_song",
+    "topic": "kid_music_art",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_music_art.s1_nehir_violin",
+    "topic": "kid_music_art",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_music_art.s1_clap",
+    "topic": "kid_music_art",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_music_art.s1_zeynep_paints",
+    "topic": "kid_music_art",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_music_art.s1_singer",
+    "topic": "kid_music_art",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_music_art.s1_flute",
+    "topic": "kid_music_art",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_music_art.s1_stage",
+    "topic": "kid_music_art",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_music_art.s2_choir",
+    "topic": "kid_music_art",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_music_art.s2_headphones",
+    "topic": "kid_music_art",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_music_art.s2_clay",
+    "topic": "kid_music_art",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_music_art.s2_audience",
+    "topic": "kid_music_art",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_music_art.s2_ballet",
+    "topic": "kid_music_art",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_music_art.s2_poem",
+    "topic": "kid_music_art",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_music_art.s2_sculpture",
+    "topic": "kid_music_art",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_music_art.s2_trumpet",
+    "topic": "kid_music_art",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_music_art.s3_concert",
+    "topic": "kid_music_art",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_music_art.s3_canvas",
+    "topic": "kid_music_art",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_music_art.s3_palette",
+    "topic": "kid_music_art",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_music_art.s3_rhythm",
+    "topic": "kid_music_art",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_music_art.s3_movie",
+    "topic": "kid_music_art",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_music_art.s3_theater",
+    "topic": "kid_music_art",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_music_art.s3_exhibition",
+    "topic": "kid_music_art",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_music_art.s3_dancers",
+    "topic": "kid_music_art",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_space.space",
+    "topic": "kid_space",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_space.astronaut",
+    "topic": "kid_space",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_space.alien",
+    "topic": "kid_space",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_space.spaceship",
+    "topic": "kid_space",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_space.earth",
+    "topic": "kid_space",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_space.mars",
+    "topic": "kid_space",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_space.jupiter",
+    "topic": "kid_space",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_space.saturn",
+    "topic": "kid_space",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_space.venus",
+    "topic": "kid_space",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_space.mercury",
+    "topic": "kid_space",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_space.uranus",
+    "topic": "kid_space",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_space.neptune",
+    "topic": "kid_space",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_space.telescope",
+    "topic": "kid_space",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_space.satellite",
+    "topic": "kid_space",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_space.space_station",
+    "topic": "kid_space",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_space.spacesuit",
+    "topic": "kid_space",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_space.comet",
+    "topic": "kid_space",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_space.meteor",
+    "topic": "kid_space",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_space.asteroid",
+    "topic": "kid_space",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_space.shooting_star",
+    "topic": "kid_space",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_space.full_moon",
+    "topic": "kid_space",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_space.galaxy",
+    "topic": "kid_space",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_space.milky_way",
+    "topic": "kid_space",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_space.solar_system",
+    "topic": "kid_space",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_space.universe",
+    "topic": "kid_space",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_space.black_hole",
+    "topic": "kid_space",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_space.constellation",
+    "topic": "kid_space",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_space.orbit",
+    "topic": "kid_space",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_space.crater",
+    "topic": "kid_space",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_space.gravity",
+    "topic": "kid_space",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_space.oxygen",
+    "topic": "kid_space",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_space.space_shuttle",
+    "topic": "kid_space",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_space.observatory",
+    "topic": "kid_space",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_space.astronomer",
+    "topic": "kid_space",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_space.sunrise",
+    "topic": "kid_space",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_space.sunset",
+    "topic": "kid_space",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_space.countdown",
+    "topic": "kid_space",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_space.launch",
+    "topic": "kid_space",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "kid_space.float",
+    "topic": "kid_space",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "kid_space.explore",
+    "topic": "kid_space",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "kid_space.s1_astronaut",
+    "topic": "kid_space",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_space.s1_mars",
+    "topic": "kid_space",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_space.s1_alien",
+    "topic": "kid_space",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_space.s1_earth",
+    "topic": "kid_space",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_space.s1_shooting_star",
+    "topic": "kid_space",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_space.s1_full_moon",
+    "topic": "kid_space",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_space.s1_countdown",
+    "topic": "kid_space",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_space.s1_jupiter",
+    "topic": "kid_space",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_space.s2_launch",
+    "topic": "kid_space",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_space.s2_float",
+    "topic": "kid_space",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_space.s2_telescope",
+    "topic": "kid_space",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_space.s2_saturn",
+    "topic": "kid_space",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_space.s2_spacesuit",
+    "topic": "kid_space",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_space.s2_sunset",
+    "topic": "kid_space",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_space.s2_crater",
+    "topic": "kid_space",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_space.s2_planets",
+    "topic": "kid_space",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_space.s3_orbit",
+    "topic": "kid_space",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_space.s3_oxygen",
+    "topic": "kid_space",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_space.s3_milky_way",
+    "topic": "kid_space",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_space.s3_observatory",
+    "topic": "kid_space",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_space.s3_explore",
+    "topic": "kid_space",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_space.s3_gravity",
+    "topic": "kid_space",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_space.s3_black_hole",
+    "topic": "kid_space",
+    "kind": "sentence",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_space.s3_sunrise",
+    "topic": "kid_space",
     "kind": "sentence",
     "ageGroups": ["kid"]
   }
