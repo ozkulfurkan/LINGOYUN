@@ -2,14 +2,15 @@ import '@/i18n';
 
 import * as Sentry from '@sentry/react-native';
 import { useFonts } from 'expo-font';
-import { Stack } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
 import { useEffect } from 'react';
 
+import { AppStack } from '@/components/AppStack';
 import { ErrorScreen } from '@/components/ErrorScreen';
 import { useActiveProfile } from '@/features/profiles';
 import { buildSentryOptions } from '@/lib/monitoring';
+import { useChildBackLock } from '@/lib/useChildBackLock';
 import { FONT_ASSETS, ThemeProvider, useTheme } from '@/theme';
 
 Sentry.init(buildSentryOptions({ dsn: process.env.EXPO_PUBLIC_SENTRY_DSN, isDev: __DEV__ }));
@@ -23,14 +24,10 @@ void SplashScreen.preventAutoHideAsync();
 
 function ThemedStack() {
   const theme = useTheme();
+  useChildBackLock();
   return (
     <>
-      <Stack
-        screenOptions={{
-          headerShown: false,
-          contentStyle: { backgroundColor: theme.colors.background },
-        }}
-      />
+      <AppStack />
       <StatusBar style={theme.mode === 'dark' ? 'light' : 'dark'} />
     </>
   );

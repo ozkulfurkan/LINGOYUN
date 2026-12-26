@@ -57,6 +57,10 @@ type NewProfile = { nickname: string; type: ProfileType; courseId: CourseId };
 /** Age groups a parent can add for a child (adults set up their own profile). */
 export const CHILD_TYPES = ['mini', 'kid'] as const satisfies readonly ProfileType[];
 
+export function isChildType(type: ProfileType): boolean {
+  return (CHILD_TYPES as readonly ProfileType[]).includes(type);
+}
+
 /** Another profile fits in the family subscription. */
 export function canAddProfile(state: ProfilesState): boolean {
   return state.profiles.length < MAX_PROFILES;

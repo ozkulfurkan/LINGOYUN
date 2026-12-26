@@ -68,7 +68,12 @@ function NewChild() {
 
   return (
     <Screen
-      footer={type ? <PrimaryButton label={t('child.create')} onPress={submit} /> : undefined}
+      footer={
+        <View style={styles.footer}>
+          {type ? <PrimaryButton label={t('child.create')} onPress={submit} /> : null}
+          <SecondaryButton label={t('child.back')} onPress={() => router.dismissTo('/settings')} />
+        </View>
+      }
     >
       <ThemedText variant="title" accessibilityRole="header">
         {t('child.title')}
@@ -125,7 +130,7 @@ function Ready({ child }: { child: Profile }) {
             label={t('child.playNow', { nickname: child.nickname })}
             onPress={playNow}
           />
-          <SecondaryButton label={t('child.back')} onPress={() => router.replace('/settings')} />
+          <SecondaryButton label={t('child.back')} onPress={() => router.dismissTo('/settings')} />
         </View>
       }
     >

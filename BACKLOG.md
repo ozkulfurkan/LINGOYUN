@@ -406,6 +406,14 @@ Etiketler: **BULUT** (bulutta doğrulanabilir) · **CİHAZ** (gerçek cihaz test
     1. Android'de 5 oyun oynayıp çık, ana ekranda geri tuşuna bas: uygulama eski ekranları açmadan kapanmalı.
     2. İki profil arasında geçiş yap: ana ekran hemen yeni profilin olmalı.
     3. Hikâyeler listesini hızlı kaydır (açık ve koyu mod): takılma var mı?
+- [~] **LNG-57** CİHAZ — Çocuk modunda kaydırınca önceki ekrana dönülmesin (Furkan, 2026-12-26).
+  - ✅ 2–7 ve 7–12 profilinde iPhone'da kenardan kaydırma, Android'de geri hareketi ve geri tuşu ekranı kapatmaz (`AppStack`, `useChildBackLock`). Ana ekranda Android'in geri hareketi eskisi gibi uygulamadan çıkar. Yetişkin profilinde değişiklik yok.
+  - ✅ Çocuk profili oluşturma ekranına "Ayarlara dön" düğmesi (kaydırma kapanınca çıkışsız kalıyordu).
+  - Cihazda nasıl test edilir:
+    1. 2–7 profilinde bir oyun aç, ekranın sol kenarından sağa kaydır: oyun yerinde kalmalı. Çıkış düğmesine basılı tutunca ana ekrana dönmeli.
+    2. 2–7 profilinde çıkartma albümünü, 7–12 profilinde Oyunlar, hikâye ve bir basamağı aç: kaydırma hiçbirini kapatmamalı, çarpı kapatmalı.
+    3. Android'de aynı ekranlarda geri hareketini (veya tuşunu) dene: bir şey olmamalı.
+    4. Yetişkin profilinde kaydırma eskisi gibi geri götürmeli.
 
 ## Faz 7 — Yayın
 

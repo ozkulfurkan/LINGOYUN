@@ -1,5 +1,5 @@
-import { Stack } from 'expo-router';
+import { AppStack } from '@/components/AppStack';
 
 export default function StoriesLayout() {
-  return <Stack screenOptions={{ headerShown: false }} />;
+  return <AppStack />;
 }
