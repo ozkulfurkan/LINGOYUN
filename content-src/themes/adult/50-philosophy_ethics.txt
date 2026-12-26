@@ -7,18 +7,18 @@
 philosophy_ethics.dilemma|dilemma||ikilem|
 philosophy_ethics.autonomy|autonomy||özerklik|
 @kind word verb
-philosophy_ethics.condone|condone||hoş görmek|göz yummak
+philosophy_ethics.condone|condone|tolerate;overlook|hoş görmek|göz yummak
 @kind word noun
 philosophy_ethics.free_will|free will||özgür irade|
 philosophy_ethics.determinism|determinism||determinizm|belirlenimcilik
-philosophy_ethics.morality|morality||ahlak|
+philosophy_ethics.morality|morality|ethics;morals|ahlak|
 @kind word verb
 philosophy_ethics.condemn|condemn|denounce|kınamak|
 @kind word adjective
 philosophy_ethics.unethical|unethical|immoral|etik dışı|ahlak dışı
 @kind word noun
 philosophy_ethics.virtue|virtue||erdem|
-philosophy_ethics.vice|vice||kötü alışkanlık|ahlaksızlık
+philosophy_ethics.vice|vice|bad habit;immorality|erdemsizlik|kötü alışkanlık;ahlaksızlık
 philosophy_ethics.conscience|conscience||vicdan|
 @kind word verb
 philosophy_ethics.exonerate|exonerate|acquit;absolve|aklamak|temize çıkarmak
@@ -27,7 +27,7 @@ philosophy_ethics.altruism|altruism||özgecilik|diğerkâmlık
 philosophy_ethics.utilitarianism|utilitarianism||faydacılık|
 philosophy_ethics.relativism|relativism||görecilik|rölativizm
 @kind word verb
-philosophy_ethics.infringe_on|infringe on|encroach on|ihlal etmek|çiğnemek
+philosophy_ethics.infringe_on|infringe on|encroach on;violate;breach;infringe|ihlal etmek|çiğnemek
 @kind word noun
 philosophy_ethics.skepticism|skepticism|scepticism|şüphecilik|kuşkuculuk
 philosophy_ethics.dogma|dogma||dogma|
@@ -45,39 +45,39 @@ philosophy_ethics.reconcile|reconcile||bağdaştırmak|uzlaştırmak
 @kind word noun
 philosophy_ethics.mortality|mortality||ölümlülük|
 philosophy_ethics.epiphany|epiphany|revelation|aydınlanma anı|
-philosophy_ethics.quandary|quandary|predicament|açmaz|çıkmaz
+philosophy_ethics.quandary|quandary|predicament;dilemma|açmaz|çıkmaz;ikilem
 @kind word verb
-philosophy_ethics.uphold|uphold||desteklemek|korumak
+philosophy_ethics.uphold|uphold|support;defend|savunup korumak|desteklemek;korumak
 @kind word noun
 philosophy_ethics.repercussion|repercussion|consequence|olumsuz yansıma|yankı
 philosophy_ethics.atonement|atonement||kefaret|
-philosophy_ethics.retribution|retribution||hak edilen ceza|
+philosophy_ethics.retribution|retribution|deserved punishment;punishment|hak edilen ceza|
 @kind word verb
-philosophy_ethics.abstain_from|abstain from|refrain from|kaçınmak|uzak durmak
+philosophy_ethics.abstain_from|abstain from|refrain from;avoid;abstain|kaçınmak|uzak durmak
 @kind word adjective
 philosophy_ethics.subjective|subjective||öznel|
 @kind word noun
-philosophy_ethics.clemency|clemency|leniency|merhamet|af
+philosophy_ethics.clemency|clemency|leniency;mercy|merhamet|af
 philosophy_ethics.impunity|impunity||cezasızlık|cezasız kalma
 philosophy_ethics.precedent|precedent||emsal|
 @kind word verb
 philosophy_ethics.rationalize|rationalize|rationalise|kendine mantıklı göstermek|mantığa bürümek
 @kind word noun
-philosophy_ethics.loophole|loophole||yasal boşluk|açık kapı
-philosophy_ethics.culpability|culpability||suçluluk|kusurlu olma
+philosophy_ethics.loophole|loophole|legal loophole;legal gap|yasal boşluk|açık kapı
+philosophy_ethics.culpability|culpability|guilt|suçluluk|kusurlu olma
 
 @sentences 1
 philosophy_ethics.s1_dilemma|It was a genuine moral dilemma.||Gerçek bir ahlaki ikilemdi.|
 philosophy_ethics.s1_conscience|My conscience is completely clear.|I have a completely clear conscience.|Vicdanım tamamen rahat.|
 philosophy_ethics.s1_condone|We do not condone violence here.|We don't condone violence here.|Biz burada şiddeti hoş görmeyiz.|
-philosophy_ethics.s1_subjective|Beauty is notoriously subjective.|Beauty isn'toriously subjective.|Güzelliğin öznel olduğu herkesçe bilinir.|
+philosophy_ethics.s1_subjective|Beauty is notoriously subjective.||Güzelliğin öznel olduğu herkesçe bilinir.|
 philosophy_ethics.s1_arbitrary|The age limit seems rather arbitrary.||Yaş sınırı oldukça keyfî görünüyor.|
 philosophy_ethics.s1_virtue|Patience is not my greatest virtue.|Patience isn't my greatest virtue.|Sabır benim en büyük erdemim değil.|
 philosophy_ethics.s1_loophole|The lawyers soon found a loophole.||Avukatlar kısa sürede yasal bir boşluk buldu.|
 philosophy_ethics.s1_ponder|We had little time to ponder the question.||Soru üzerine derin düşünmek için az zamanımız vardı.|
 
 @sentences 2
-philosophy_ethics.s2_free_will|If everything has a cause, is there any room left for free will?||Her şeyin bir nedeni varsa, özgür iradeye yer kalır mı?|
+philosophy_ethics.s2_free_will|If everything has a cause, is there any room left for free will?|If everything has a cause, is there any room for free will left?|Her şeyin bir nedeni varsa, özgür iradeye yer kalır mı?|
 philosophy_ethics.s2_precedent|The court's decision set a precedent for hundreds of similar cases.||Mahkemenin kararı yüzlerce benzer dava için emsal oluşturdu.|
 philosophy_ethics.s2_impunity|For decades, the company polluted the river with complete impunity.|For decades, the company polluted the river with total impunity.|Şirket onlarca yıl boyunca nehri tam bir cezasızlık içinde kirletti.|
 philosophy_ethics.s2_rationalize|People can rationalize almost anything when their own interests are at stake.|People can rationalise almost anything when their own interests are at stake.|İnsanlar kendi çıkarları söz konusu olduğunda hemen her şeyi kendilerine mantıklı gösterebilir.|
@@ -89,9 +89,9 @@ philosophy_ethics.s2_abstain_from|Three members chose to abstain from voting on 
 @sentences 3
 philosophy_ethics.s3_reconcile|Many scientists find it perfectly possible to reconcile their religious beliefs with the results of their research.||Birçok bilim insanı, dinî inançlarını araştırmalarının sonuçlarıyla bağdaştırmayı gayet mümkün bulur.|
 philosophy_ethics.s3_paradox|It is a strange paradox that the more choices we are given, the less satisfied we tend to be.|It's a strange paradox that the more choices we're given, the less satisfied we tend to be.|Bize ne kadar çok seçenek sunulursa o kadar az tatmin olmamız tuhaf bir paradokstur.|
-philosophy_ethics.s3_consciousness|No one has yet explained how a kilogram of ordinary cells can produce something as extraordinary as consciousness.||Bir kilogram sıradan hücrenin bilinç kadar olağanüstü bir şeyi nasıl üretebildiğini henüz hiç kimse açıklayamadı.|
+philosophy_ethics.s3_consciousness|No one has yet explained how a kilogram of ordinary cells can produce something as extraordinary as consciousness.|No one has explained yet how a kilogram of ordinary cells can produce something as extraordinary as consciousness.|Bir kilogram sıradan hücrenin bilinç kadar olağanüstü bir şeyi nasıl üretebildiğini henüz hiç kimse açıklayamadı.|
 philosophy_ethics.s3_infringe_on|Any law that aims to protect the public should not infringe on the privacy of innocent citizens.|Any law aiming to protect the public should not infringe on the privacy of innocent citizens.;Any law that aims to protect the public shouldn't infringe on the privacy of innocent citizens.;Any law aiming to protect the public shouldn't infringe on the privacy of innocent citizens.|Halkı korumayı amaçlayan hiçbir yasa, masum vatandaşların mahremiyetini ihlal etmemelidir.|
 philosophy_ethics.s3_repercussion|She spoke out against the director, fully aware that every repercussion of her decision would fall on her family.||Kararının her olumsuz yansımasının ailesine düşeceğini bile bile yöneticiye karşı sesini yükseltti.|
-philosophy_ethics.s3_skepticism|A healthy skepticism towards extraordinary claims is not the same thing as refusing to believe anything at all.|A healthy scepticism towards extraordinary claims is not the same thing as refusing to believe anything at all.;A healthy skepticism towards extraordinary claims isn't the same thing as refusing to believe anything at all.;A healthy scepticism towards extraordinary claims isn't the same thing as refusing to believe anything at all.|Olağanüstü iddialara karşı sağlıklı bir şüphecilik, hiçbir şeye inanmayı reddetmekle aynı şey değildir.|
-philosophy_ethics.s3_mortality|It was only after the accident that he began to think seriously about his own mortality.||Kendi ölümlülüğü üzerine ciddi olarak ancak kazadan sonra düşünmeye başladı.|
+philosophy_ethics.s3_skepticism|A healthy skepticism toward extraordinary claims is not the same thing as refusing to believe anything at all.|A healthy skepticism towards extraordinary claims is not the same thing as refusing to believe anything at all.;A healthy scepticism towards extraordinary claims is not the same thing as refusing to believe anything at all.;A healthy skepticism towards extraordinary claims isn't the same thing as refusing to believe anything at all.;A healthy scepticism towards extraordinary claims isn't the same thing as refusing to believe anything at all.;A healthy skepticism toward extraordinary claims isn't the same thing as refusing to believe anything at all.|Olağanüstü iddialara karşı sağlıklı bir şüphecilik, hiçbir şeye inanmayı reddetmekle aynı şey değildir.|
+philosophy_ethics.s3_mortality|It was only after the accident that he began to think seriously about his own mortality.|It was only after the accident that he began to seriously think about his own mortality.|Kendi ölümlülüğü üzerine ciddi olarak ancak kazadan sonra düşünmeye başladı.|
 philosophy_ethics.s3_uphold|Judges are expected to uphold the law even in cases where they personally find the result deeply unfair.||Hâkimlerin, sonucu kişisel olarak son derece adaletsiz buldukları davalarda bile yasayı korumaları beklenir.|

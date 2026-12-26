@@ -9036,7 +9036,8 @@
     "text": "Her strict upbringing taught her to be careful with money."
   },
   "relationships.s2_in_laws": {
-    "text": "We spend every New Year's Eve with my in-laws in Bursa."
+    "text": "We spend every New Year's Eve with my in-laws in Bursa.",
+    "alt": ["We spend every New Year's Eve in Bursa with my in-laws."]
   },
   "relationships.s2_misunderstanding": {
     "text": "The argument started because of a simple misunderstanding about the dates.",
@@ -9057,9 +9058,9 @@
     "text": "We often take our closest friends for granted and only notice how much they matter when they move away."
   },
   "relationships.s3_grow_apart": {
-    "text": "Although they had been best friends at school, they began to grow apart after moving to different cities.",
+    "text": "Although they had been best friends in school, they began to grow apart after moving to different cities.",
     "alt": [
-      "Although they had been best friends in school, they began to grow apart after moving to different cities."
+      "Although they had been best friends at school, they began to grow apart after moving to different cities."
     ]
   },
   "relationships.s3_mutual": {
@@ -9073,7 +9074,8 @@
     "alt": ["She was the only person in the room brave enough to stand up for the new employee."]
   },
   "relationships.s3_commitment": {
-    "text": "Raising a child requires patience, energy and a commitment that lasts far longer than most people expect."
+    "text": "Raising a child requires patience, energy and a commitment that lasts far longer than most people expect.",
+    "anyOrder": ["patience", "energy"]
   },
   "relationships.s3_sibling": {
     "text": "Having a sibling teaches you how to share, how to argue and, most importantly, how to make peace again."
@@ -9092,7 +9094,8 @@
     "alt": ["Those old computers crash every day."]
   },
   "digital_future.s1_back_up": {
-    "text": "Back up your photos before the update."
+    "text": "Back up your photos before the update.",
+    "alt": ["Back your photos up before the update."]
   },
   "digital_future.s1_user_friendly": {
     "text": "The new app is really user-friendly."
@@ -9101,7 +9104,8 @@
     "text": "Some mobile games are extremely addictive."
   },
   "digital_future.s1_wireless": {
-    "text": "The keyboard and the mouse are wireless."
+    "text": "The keyboard and the mouse are wireless.",
+    "anyOrder": ["keyboard", "mouse"]
   },
   "digital_future.s1_install": {
     "text": "You need to install the latest version.",
@@ -9111,7 +9115,8 @@
     "text": "We should reduce our children's screen time."
   },
   "digital_future.s1_device": {
-    "text": "Please turn off your device during takeoff."
+    "text": "Please turn off your device during takeoff.",
+    "alt": ["Please turn your device off during takeoff."]
   },
   "digital_future.s2_outdated": {
     "text": "The hospital is still using outdated software from the early 2000s."
@@ -9127,23 +9132,31 @@
   },
   "digital_future.s2_algorithm": {
     "text": "The algorithm decides which videos you will see on your screen next.",
-    "alt": ["The algorithm decides which videos you'll see on your screen next."]
+    "alt": [
+      "The algorithm decides which videos you'll see on your screen next.",
+      "The algorithm decides which videos you will see next on your screen."
+    ]
   },
   "digital_future.s2_track": {
-    "text": "This watch can track your sleep, your heart rate and your steps."
+    "text": "This watch can track your sleep, your heart rate and your steps.",
+    "anyOrder": ["your sleep", "your heart rate", "your steps"]
   },
   "digital_future.s2_unplug": {
     "text": "If the machine makes a strange noise, unplug it and call us."
   },
   "digital_future.s2_innovation": {
     "text": "The company spends a third of its budget on research and innovation.",
-    "alt": ["The company spends one third of its budget on research and innovation."]
+    "alt": ["The company spends one third of its budget on research and innovation."],
+    "anyOrder": ["research", "innovation"]
   },
   "digital_future.s3_artificial_intelligence": {
     "text": "Doctors are already using artificial intelligence to find diseases that the human eye can easily miss."
   },
   "digital_future.s3_digital_footprint": {
-    "text": "Everything you post online becomes part of your digital footprint, which future employers may look at one day."
+    "text": "Everything you post online becomes part of your digital footprint, which future employers may look at one day.",
+    "alt": [
+      "Everything you post online becomes part of your digital footprint, which future employers may one day look at."
+    ]
   },
   "digital_future.s3_breakthrough": {
     "text": "Scientists describe the new battery as a breakthrough because it can be fully charged in less than five minutes."
@@ -9265,18 +9278,24 @@
     "text": "Calm down and tell me everything."
   },
   "phrasal_verbs.s1_put_off": {
-    "text": "Do not put off your homework."
+    "text": "Do not put off your homework.",
+    "alt": [
+      "Don't put off your homework.",
+      "Do not put your homework off.",
+      "Don't put your homework off."
+    ]
   },
   "phrasal_verbs.s1_get_rid_of": {
     "text": "We should get rid of this sofa.",
     "alt": ["We should get rid of this couch."]
   },
   "phrasal_verbs.s1_make_up": {
-    "text": "Did you make up that story?"
+    "text": "Did you make up that story?",
+    "alt": ["Did you make that story up?"]
   },
   "phrasal_verbs.s1_show_off": {
     "text": "He bought it just to show off.",
-    "alt": ["He only bought it to show off."]
+    "alt": ["He only bought it to show off.", "He just bought it to show off."]
   },
   "phrasal_verbs.s1_pull_over": {
     "text": "The police told us to pull over."
@@ -9326,7 +9345,8 @@
   "phrasal_verbs.s3_bring_up": {
     "text": "It is never easy to bring up money with friends, especially when one of them owes you some.",
     "alt": [
-      "It's never easy to bring up money with friends, especially when one of them owes you some."
+      "It's never easy to bring up money with friends, especially when one of them owes you some.",
+      "It is never easy to bring money up with friends, especially when one of them owes you some."
     ]
   },
   "phrasal_verbs.s3_get_over": {
@@ -9340,10 +9360,16 @@
     ]
   },
   "phrasal_verbs.s3_take_over": {
-    "text": "When the owner retires next spring, his daughter will take over the bakery and open a second shop."
+    "text": "When the owner retires next spring, his daughter will take over the bakery and open a second shop.",
+    "alt": [
+      "When the owner retires next spring, his daughter will take the bakery over and open a second shop."
+    ]
   },
   "phrasal_verbs.s3_drop_out_of": {
-    "text": "He decided to drop out of university because he wanted to spend all his time on his music."
+    "text": "He decided to drop out of college because he wanted to spend all his time on his music.",
+    "alt": [
+      "He decided to drop out of university because he wanted to spend all his time on his music."
+    ]
   },
   "phrasal_verbs.s3_sort_out": {
     "text": "We need to sort out the problems with the heating before the guests arrive on Friday evening.",
@@ -9382,7 +9408,8 @@
   },
   "academic_language.s2_correlation": {
     "text": "There is a strong correlation between sleep and memory, but not a perfect one.",
-    "alt": ["There's a strong correlation between sleep and memory, but not a perfect one."]
+    "alt": ["There's a strong correlation between sleep and memory, but not a perfect one."],
+    "anyOrder": ["sleep", "memory"]
   },
   "academic_language.s2_undermine": {
     "text": "A single careless mistake can undermine the credibility of an entire study."
@@ -9427,7 +9454,8 @@
     ]
   },
   "academic_language.s3_attribute": {
-    "text": "Historians generally attribute the decline of the city to a combination of war, disease and poor leadership."
+    "text": "Historians generally attribute the decline of the city to a combination of war, disease and poor leadership.",
+    "anyOrder": ["war", "disease", "poor leadership"]
   },
   "academic_language.s3_comprehensive": {
     "text": "What we need is a comprehensive review of the literature, not yet another survey with fifty volunteers."
@@ -9435,7 +9463,8 @@
   "academic_language.s3_inherent": {
     "text": "There is an inherent risk in any experiment that depends on people remembering their own behavior accurately.",
     "alt": [
-      "There's an inherent risk in any experiment that depends on people remembering their own behavior accurately."
+      "There's an inherent risk in any experiment that depends on people remembering their own behavior accurately.",
+      "There is an inherent risk in any experiment that depends on people accurately remembering their own behavior."
     ]
   },
   "academic_language.s3_facilitate": {
@@ -9471,7 +9500,8 @@
     "alt": ["I'm not that gullible anymore."]
   },
   "character_nuance.s1_empathy": {
-    "text": "True leadership requires empathy and courage."
+    "text": "True leadership requires empathy and courage.",
+    "anyOrder": ["empathy", "courage"]
   },
   "character_nuance.s2_assertive": {
     "text": "You can be assertive without being rude to the people around you."
@@ -9553,7 +9583,8 @@
     "text": "The government took unprecedented measures to protect small businesses during the crisis."
   },
   "politics_economy.s2_allocate": {
-    "text": "Parliament voted to allocate more money to rural schools and clinics."
+    "text": "Parliament voted to allocate more money to rural schools and clinics.",
+    "anyOrder": ["schools", "clinics"]
   },
   "politics_economy.s2_enforce": {
     "text": "It is one thing to pass a law and quite another to enforce it.",
@@ -9585,25 +9616,28 @@
     "text": "Unless we tackle inequality in education, no amount of economic growth will make society genuinely fair."
   },
   "politics_economy.s3_impose": {
-    "text": "The neighboring states agreed to impose a sanction on any company that continued to trade in illegal weapons.",
+    "text": "The neighboring states agreed to impose sanctions on any company that continued to trade in illegal weapons.",
     "alt": [
-      "The neighbouring states agreed to impose a sanction on any company that continued to trade in illegal weapons."
+      "The neighbouring states agreed to impose sanctions on any company that continued to trade in illegal weapons."
     ]
   },
   "politics_economy.s3_grassroots_movement": {
     "text": "What began as a small grassroots movement in one village has changed environmental policy across the whole continent."
   },
   "politics_economy.s3_privatize": {
-    "text": "Critics argue that the decision to privatize the railways led to higher fares and fewer trains in remote areas."
+    "text": "Critics argue that the decision to privatize the railroads led to higher fares and fewer trains in remote areas.",
+    "alt": [
+      "Critics argue that the decision to privatize the railways led to higher fares and fewer trains in remote areas."
+    ]
   },
   "politics_economy.s3_accountability": {
-    "text": "There can be no real accountability as long as the people who investigate the police are police officers themselves."
+    "text": "Critics say there can be no real accountability as long as the people who investigate the police are police officers themselves."
   },
   "politics_economy.s3_diplomacy": {
     "text": "Months of quiet diplomacy achieved what years of threats and public speeches had completely failed to do."
   },
   "politics_economy.s3_sustainable": {
-    "text": "A pension system in which ever fewer workers support ever more retired people is simply not sustainable."
+    "text": "Many economists doubt that a pension system in which ever fewer workers support ever more retired people is sustainable."
   },
   "mind_behavior.s1_instinct": {
     "text": "My first instinct was to run."
@@ -9633,7 +9667,8 @@
     "alt": ["A positive mindset isn't enough."]
   },
   "mind_behavior.s2_attention_span": {
-    "text": "Constant notifications are said to shorten our attention span considerably."
+    "text": "Constant notifications are said to shorten our attention span considerably.",
+    "alt": ["Constant notifications are said to considerably shorten our attention span."]
   },
   "mind_behavior.s2_suppress": {
     "text": "If you suppress your feelings for too long, they will find another way out.",
@@ -9650,7 +9685,10 @@
   },
   "mind_behavior.s2_self_esteem": {
     "text": "Praise is only good for a child's self-esteem when it is honest.",
-    "alt": ["Praise is only good for a child's self-esteem when it's honest."]
+    "alt": [
+      "Praise is only good for a child's self-esteem when it's honest.",
+      "Praise is good for a child's self-esteem only when it is honest."
+    ]
   },
   "mind_behavior.s2_evoke": {
     "text": "The songs on this album evoke the long, slow summers of my childhood."
@@ -9715,7 +9753,8 @@
     "text": "Virtually nobody reads the full contract."
   },
   "argument_style.s1_to_say_the_least": {
-    "text": "The result was surprising, to say the least."
+    "text": "The result was surprising, to say the least.",
+    "alt": ["The result was, to say the least, surprising."]
   },
   "argument_style.s1_double_standard": {
     "text": "That is a clear double standard.",
@@ -9753,9 +9792,9 @@
     "text": "Even his strongest critics had to concede that the plan had saved thousands of jobs in the region."
   },
   "argument_style.s3_in_light_of": {
-    "text": "In light of the new evidence, the committee has decided to postpone its final report until the autumn.",
+    "text": "In light of the new evidence, the committee has decided to postpone its final report until the fall.",
     "alt": [
-      "In light of the new evidence, the committee has decided to postpone its final report until the fall."
+      "In light of the new evidence, the committee has decided to postpone its final report until the autumn."
     ]
   },
   "argument_style.s3_premise": {
@@ -9774,7 +9813,10 @@
     "text": "They agreed to stay polite to each other for the sake of the children, whatever the lawyers decided."
   },
   "argument_style.s3_that_being_said": {
-    "text": "The film is far too long, but that being said, the final scene alone is worth the price of a ticket."
+    "text": "The movie is far too long, but that being said, the final scene alone is worth the price of a ticket.",
+    "alt": [
+      "The film is far too long, but that being said, the final scene alone is worth the price of a ticket."
+    ]
   },
   "idioms_3.s1_play_it_by_ear": {
     "text": "Let's just play it by ear."
@@ -9873,7 +9915,8 @@
     "alt": ["Her manners were absolutely impeccable."]
   },
   "precise_adjectives.s1_tedious": {
-    "text": "The paperwork was endless and tedious."
+    "text": "The paperwork was endless and tedious.",
+    "anyOrder": ["endless", "tedious"]
   },
   "precise_adjectives.s1_frugal": {
     "text": "My grandparents led a frugal life.",
@@ -9904,7 +9947,8 @@
       "She is a versatile actor, equally at home in comedy and tragedy.",
       "She's a versatile actress, equally at home in comedy and tragedy.",
       "She's a versatile actor, equally at home in comedy and tragedy."
-    ]
+    ],
+    "anyOrder": ["comedy", "tragedy"]
   },
   "precise_adjectives.s2_tacit": {
     "text": "There was a tacit agreement that nobody would mention the money."
@@ -9919,15 +9963,17 @@
     "text": "Two years later, the project has yet to produce any tangible results."
   },
   "precise_adjectives.s3_ephemeral": {
-    "text": "Part of the beauty of cherry blossom is that it is ephemeral, gone almost as soon as we have noticed it.",
+    "text": "Part of the beauty of cherry blossoms is that they are ephemeral, gone almost as soon as we have noticed them.",
     "alt": [
-      "Part of the beauty of cherry blossom is that it's ephemeral, gone almost as soon as we have noticed it."
+      "Part of the beauty of cherry blossom is that it is ephemeral, gone almost as soon as we have noticed it.",
+      "Part of the beauty of cherry blossom is that it's ephemeral, gone almost as soon as we have noticed it.",
+      "Part of the beauty of cherry blossoms is that they're ephemeral, gone almost as soon as we have noticed them."
     ]
   },
   "precise_adjectives.s3_precarious": {
-    "text": "Freelance work may offer freedom, but for most people it also means a precarious income and no paid holidays.",
+    "text": "Freelance work may offer freedom, but for most people it also means a precarious income and no paid vacation.",
     "alt": [
-      "Freelance work may offer freedom, but for most people it also means a precarious income and no paid vacation."
+      "Freelance work may offer freedom, but for most people it also means a precarious income and no paid holidays."
     ]
   },
   "precise_adjectives.s3_prolific": {
@@ -9952,7 +9998,8 @@
     "text": "Under the microscope, even a grain of sand reveals an intricate pattern that no artist could ever have planned."
   },
   "arts_literature.s1_masterpiece": {
-    "text": "Critics immediately called it a masterpiece."
+    "text": "Critics immediately called it a masterpiece.",
+    "alt": ["Critics called it a masterpiece immediately."]
   },
   "arts_literature.s1_narrator": {
     "text": "The narrator is clearly lying to us."
@@ -10038,8 +10085,7 @@
     "alt": ["We don't condone violence here."]
   },
   "philosophy_ethics.s1_subjective": {
-    "text": "Beauty is notoriously subjective.",
-    "alt": ["Beauty isn'toriously subjective."]
+    "text": "Beauty is notoriously subjective."
   },
   "philosophy_ethics.s1_arbitrary": {
     "text": "The age limit seems rather arbitrary."
@@ -10055,7 +10101,8 @@
     "text": "We had little time to ponder the question."
   },
   "philosophy_ethics.s2_free_will": {
-    "text": "If everything has a cause, is there any room left for free will?"
+    "text": "If everything has a cause, is there any room left for free will?",
+    "alt": ["If everything has a cause, is there any room for free will left?"]
   },
   "philosophy_ethics.s2_precedent": {
     "text": "The court's decision set a precedent for hundreds of similar cases."
@@ -10091,7 +10138,10 @@
     ]
   },
   "philosophy_ethics.s3_consciousness": {
-    "text": "No one has yet explained how a kilogram of ordinary cells can produce something as extraordinary as consciousness."
+    "text": "No one has yet explained how a kilogram of ordinary cells can produce something as extraordinary as consciousness.",
+    "alt": [
+      "No one has explained yet how a kilogram of ordinary cells can produce something as extraordinary as consciousness."
+    ]
   },
   "philosophy_ethics.s3_infringe_on": {
     "text": "Any law that aims to protect the public should not infringe on the privacy of innocent citizens.",
@@ -10105,15 +10155,20 @@
     "text": "She spoke out against the director, fully aware that every repercussion of her decision would fall on her family."
   },
   "philosophy_ethics.s3_skepticism": {
-    "text": "A healthy skepticism towards extraordinary claims is not the same thing as refusing to believe anything at all.",
+    "text": "A healthy skepticism toward extraordinary claims is not the same thing as refusing to believe anything at all.",
     "alt": [
+      "A healthy skepticism towards extraordinary claims is not the same thing as refusing to believe anything at all.",
       "A healthy scepticism towards extraordinary claims is not the same thing as refusing to believe anything at all.",
       "A healthy skepticism towards extraordinary claims isn't the same thing as refusing to believe anything at all.",
-      "A healthy scepticism towards extraordinary claims isn't the same thing as refusing to believe anything at all."
+      "A healthy scepticism towards extraordinary claims isn't the same thing as refusing to believe anything at all.",
+      "A healthy skepticism toward extraordinary claims isn't the same thing as refusing to believe anything at all."
     ]
   },
   "philosophy_ethics.s3_mortality": {
-    "text": "It was only after the accident that he began to think seriously about his own mortality."
+    "text": "It was only after the accident that he began to think seriously about his own mortality.",
+    "alt": [
+      "It was only after the accident that he began to seriously think about his own mortality."
+    ]
   },
   "philosophy_ethics.s3_uphold": {
     "text": "Judges are expected to uphold the law even in cases where they personally find the result deeply unfair."
@@ -10123,7 +10178,8 @@
     "alt": ["High prices didn't deter the tourists."]
   },
   "powerful_verbs.s1_squander": {
-    "text": "Do not squander this opportunity."
+    "text": "Do not squander this opportunity.",
+    "alt": ["Don't squander this opportunity."]
   },
   "powerful_verbs.s1_alleviate": {
     "text": "This cream should alleviate the pain."
@@ -10161,7 +10217,8 @@
     "text": "Too many rules can stifle the creativity of even the best designers."
   },
   "powerful_verbs.s2_circumvent": {
-    "text": "Large companies often hire experts to circumvent the tax rules legally."
+    "text": "Large companies often hire experts to circumvent the tax rules legally.",
+    "alt": ["Large companies often hire experts to legally circumvent the tax rules."]
   },
   "powerful_verbs.s2_mitigate": {
     "text": "Planting trees along the streets helps to mitigate the effects of extreme heat.",

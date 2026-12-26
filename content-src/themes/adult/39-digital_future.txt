@@ -6,30 +6,30 @@
 @kind word noun
 digital_future.artificial_intelligence|artificial intelligence|AI|yapay zekâ|yapay zeka
 @kind word verb
-digital_future.install|install||kurmak|yüklemek
+digital_future.install|install|set up|program kurmak|kurmak;yüklemek
 @kind word noun
 digital_future.device|device|gadget|cihaz|aygıt
 digital_future.software|software||yazılım|
 @kind word adjective
-digital_future.user_friendly|user-friendly||kullanımı kolay|kullanıcı dostu
+digital_future.user_friendly|user-friendly|easy to use|kullanımı kolay|kullanıcı dostu
 @kind word noun
 digital_future.hardware|hardware||donanım|
 @kind word verb
-digital_future.crash|crash||çökmek|
+digital_future.crash|crash||çökmek (bilgisayar)|çökmek
 @kind word noun
 digital_future.security_update|security update||güvenlik güncellemesi|
-digital_future.backup|backup||yedek|yedekleme
+digital_future.backup|backup|back up;backup copy|yedek kopya|yedek;yedekleme
 @kind word verb
-digital_future.back_up|back up||yedeklemek|yedek almak
+digital_future.back_up|back up|backup;make a backup|yedeklemek|yedek almak
 @kind word noun
 digital_future.search_engine|search engine||arama motoru|
 digital_future.user|user||kullanıcı|
 @kind word adjective
-digital_future.outdated|outdated|out of date;obsolete|modası geçmiş|eski;güncelliğini yitirmiş
+digital_future.outdated|outdated|out of date;obsolete;old-fashioned|güncelliğini yitirmiş|modası geçmiş;eskimiş
 @kind word noun
 digital_future.data_breach|data breach|data leak|veri sızıntısı|veri ihlali
 @kind word verb
-digital_future.log_out|log out|sign out|çıkış yapmak|oturumu kapatmak
+digital_future.log_out|log out|sign out;log off|çıkış yapmak|oturumu kapatmak
 @kind word noun
 digital_future.encryption|encryption||şifreleme|
 digital_future.hacker|hacker||bilgisayar korsanı|
@@ -39,7 +39,7 @@ digital_future.scroll|scroll||ekranı kaydırmak|kaydırmak
 digital_future.algorithm|algorithm||algoritma|
 digital_future.innovation|innovation||yenilik|inovasyon
 @kind word adjective
-digital_future.cutting_edge|cutting-edge|state-of-the-art|en son teknoloji|son teknoloji
+digital_future.cutting_edge|cutting-edge|state-of-the-art;latest;advanced|son teknoloji ürünü|en son teknoloji;son teknoloji
 @kind word noun
 digital_future.invention|invention||icat|buluş
 @kind word verb
@@ -48,16 +48,16 @@ digital_future.unplug|unplug||fişini çekmek|fişten çekmek
 digital_future.breakthrough|breakthrough||çığır açan gelişme|büyük buluş
 digital_future.automation|automation||otomasyon|
 @kind word verb
-digital_future.replace|replace||yerini almak|değiştirmek
+digital_future.replace|replace|take the place of|yerini almak|değiştirmek
 @kind word noun
-digital_future.driverless_car|driverless car|self-driving car|sürücüsüz araba|
+digital_future.driverless_car|driverless car|self-driving car;autonomous car;driverless vehicle|sürücüsüz araba|
 digital_future.virtual_reality|virtual reality|VR|sanal gerçeklik|
 @kind word adjective
 digital_future.wireless|wireless||kablosuz|
 @kind word noun
 digital_future.screen_time|screen time||ekran süresi|
 @kind word verb
-digital_future.track|track||takip etmek|izlemek
+digital_future.track|track|monitor|takip etmek|izlemek
 @kind word noun
 digital_future.digital_footprint|digital footprint||dijital ayak izi|
 digital_future.bandwidth|bandwidth||bant genişliği|
@@ -65,7 +65,7 @@ digital_future.bandwidth|bandwidth||bant genişliği|
 digital_future.troubleshoot|troubleshoot||sorunu bulup gidermek|arıza gidermek
 @kind word noun
 digital_future.compatibility|compatibility||uyumluluk|
-digital_future.wearable_device|wearable device||giyilebilir cihaz|
+digital_future.wearable_device|wearable device|wearable|giyilebilir cihaz|
 @kind word adjective
 digital_future.addictive|addictive||bağımlılık yapan|bağımlılık yapıcı
 @kind word noun
@@ -77,30 +77,30 @@ digital_future.satellite|satellite||uydu|
 
 @sentences 1
 digital_future.s1_crash|These old computers crash every day.|Those old computers crash every day.|Bu eski bilgisayarlar her gün çöküyor.|
-digital_future.s1_back_up|Back up your photos before the update.||Güncellemeden önce fotoğraflarını yedekle.|
+digital_future.s1_back_up|Back up your photos before the update.|Back your photos up before the update.|Güncellemeden önce fotoğraflarını yedekle.|
 digital_future.s1_user_friendly|The new app is really user-friendly.||Yeni uygulamanın kullanımı gerçekten kolay.|
 digital_future.s1_addictive|Some mobile games are extremely addictive.||Bazı mobil oyunlar aşırı derecede bağımlılık yapıyor.|
-digital_future.s1_wireless|The keyboard and the mouse are wireless.||Klavye ve fare kablosuz.|
+digital_future.s1_wireless|The keyboard and the mouse are wireless.||Klavye ve fare kablosuz.||keyboard;mouse
 digital_future.s1_install|You need to install the latest version.|You have to install the latest version.|En son sürümü kurman gerekiyor.|
 digital_future.s1_screen_time|We should reduce our children's screen time.||Çocuklarımızın ekran süresini azaltmalıyız.|
-digital_future.s1_device|Please turn off your device during takeoff.||Kalkış sırasında lütfen cihazınızı kapatın.|
+digital_future.s1_device|Please turn off your device during takeoff.|Please turn your device off during takeoff.|Kalkış sırasında lütfen cihazınızı kapatın.|
 
 @sentences 2
-digital_future.s2_outdated|The hospital is still using outdated software from the early 2000s.||Hastane hâlâ 2000'lerin başından kalma, modası geçmiş bir yazılım kullanıyor.|
+digital_future.s2_outdated|The hospital is still using outdated software from the early 2000s.||Hastane hâlâ 2000'lerin başından kalma, güncelliğini yitirmiş bir yazılım kullanıyor.|
 digital_future.s2_data_breach|After the data breach, millions of customers had to change their passwords.||Veri sızıntısından sonra milyonlarca müşteri şifresini değiştirmek zorunda kaldı.|
 digital_future.s2_replace|Many people fear that robots will replace workers in the near future.||Birçok kişi, robotların yakın gelecekte çalışanların yerini almasından korkuyor.|
 digital_future.s2_driverless_car|Would you feel safe in a driverless car on a busy highway?||Yoğun bir otoyolda sürücüsüz bir arabada kendini güvende hisseder miydin?|
-digital_future.s2_algorithm|The algorithm decides which videos you will see on your screen next.|The algorithm decides which videos you'll see on your screen next.|Ekranında bir sonraki hangi videoları göreceğine algoritma karar verir.|
-digital_future.s2_track|This watch can track your sleep, your heart rate and your steps.||Bu saat uykunu, nabzını ve adımlarını takip edebilir.|
+digital_future.s2_algorithm|The algorithm decides which videos you will see on your screen next.|The algorithm decides which videos you'll see on your screen next.;The algorithm decides which videos you will see next on your screen.|Ekranında bundan sonra hangi videoları göreceğine algoritma karar verir.|
+digital_future.s2_track|This watch can track your sleep, your heart rate and your steps.||Bu saat uykunu, nabzını ve adımlarını takip edebilir.||your sleep;your heart rate;your steps
 digital_future.s2_unplug|If the machine makes a strange noise, unplug it and call us.||Makine garip bir ses çıkarırsa fişini çekin ve bizi arayın.|
-digital_future.s2_innovation|The company spends a third of its budget on research and innovation.|The company spends one third of its budget on research and innovation.|Şirket bütçesinin üçte birini araştırma ve yeniliğe harcıyor.|
+digital_future.s2_innovation|The company spends a third of its budget on research and innovation.|The company spends one third of its budget on research and innovation.|Şirket bütçesinin üçte birini araştırma ve yeniliğe harcıyor.||research;innovation
 
 @sentences 3
 digital_future.s3_artificial_intelligence|Doctors are already using artificial intelligence to find diseases that the human eye can easily miss.||Doktorlar, insan gözünün kolayca kaçırabileceği hastalıkları bulmak için şimdiden yapay zekâ kullanıyor.|
-digital_future.s3_digital_footprint|Everything you post online becomes part of your digital footprint, which future employers may look at one day.||İnternette paylaştığın her şey, gelecekteki işverenlerin bir gün bakabileceği dijital ayak izinin bir parçası olur.|
+digital_future.s3_digital_footprint|Everything you post online becomes part of your digital footprint, which future employers may look at one day.|Everything you post online becomes part of your digital footprint, which future employers may one day look at.|İnternette paylaştığın her şey, gelecekteki işverenlerin bir gün bakabileceği dijital ayak izinin bir parçası olur.|
 digital_future.s3_breakthrough|Scientists describe the new battery as a breakthrough because it can be fully charged in less than five minutes.||Bilim insanları yeni bataryayı çığır açan bir gelişme olarak tanımlıyor çünkü beş dakikadan kısa sürede tamamen şarj olabiliyor.|
 digital_future.s3_automation|Automation has made factories faster and safer, but it has also changed the skills that workers need.||Otomasyon fabrikaları daha hızlı ve güvenli hâle getirdi, ama çalışanların ihtiyaç duyduğu becerileri de değiştirdi.|
-digital_future.s3_encryption|Thanks to encryption, nobody except the sender and the receiver can read the messages you send with this app.||Şifreleme sayesinde bu uygulamayla gönderdiğin mesajları gönderen ve alan dışında hiç kimse okuyamaz.|
+digital_future.s3_encryption|Thanks to encryption, nobody except the sender and the receiver can read the messages you send with this app.||Şifreleme sayesinde bu uygulamayla gönderdiğin mesajları, gönderici ve alıcı dışında hiç kimse okuyamaz.|
 digital_future.s3_virtual_reality|Medical students can now practice difficult operations in virtual reality before they ever touch a real patient.|Medical students can now practise difficult operations in virtual reality before they ever touch a real patient.|Tıp öğrencileri artık gerçek bir hastaya dokunmadan önce zor ameliyatları sanal gerçeklikte çalışabiliyor.|
 digital_future.s3_cutting_edge|Even the most cutting-edge technology is useless if the people who need it cannot afford to buy it.|Even the most cutting-edge technology is useless if the people who need it can't afford to buy it.|İhtiyacı olan insanlar satın alamıyorsa en son teknoloji bile işe yaramaz.|
 digital_future.s3_hacker|A hacker managed to break into the system by guessing that the manager's password was simply his birthday.||Bir bilgisayar korsanı, müdürün şifresinin sadece doğum günü olduğunu tahmin ederek sisteme girmeyi başardı.|

@@ -6437,7 +6437,8 @@
     "text": "moonlight"
   },
   "relationships.get_along_with": {
-    "text": "get along with"
+    "text": "get along with",
+    "alt": ["get along", "get along well with", "get on with", "get on well with"]
   },
   "relationships.engagement": {
     "text": "engagement"
@@ -6446,7 +6447,8 @@
     "text": "supportive"
   },
   "relationships.fall_out_with": {
-    "text": "fall out with"
+    "text": "fall out with",
+    "alt": ["fall out"]
   },
   "relationships.fiance": {
     "text": "fiancé",
@@ -6458,14 +6460,14 @@
   },
   "relationships.break_up_with": {
     "text": "break up with",
-    "alt": ["split up with"]
+    "alt": ["split up with", "break up", "split up"]
   },
   "relationships.acquaintance": {
     "text": "acquaintance"
   },
   "relationships.make_up_with": {
     "text": "make up with",
-    "alt": ["reconcile with"]
+    "alt": ["reconcile with", "make up", "make peace", "make peace with", "reconcile"]
   },
   "relationships.in_laws": {
     "text": "in-laws"
@@ -6475,7 +6477,7 @@
   },
   "relationships.rely_on": {
     "text": "rely on",
-    "alt": ["depend on", "count on"]
+    "alt": ["depend on", "count on", "trust"]
   },
   "relationships.sibling": {
     "text": "sibling"
@@ -6491,7 +6493,8 @@
     "text": "stepmother"
   },
   "relationships.confide_in": {
-    "text": "confide in"
+    "text": "confide in",
+    "alt": ["open up to"]
   },
   "relationships.affectionate": {
     "text": "affectionate",
@@ -6515,11 +6518,11 @@
   },
   "relationships.argue": {
     "text": "argue",
-    "alt": ["quarrel"]
+    "alt": ["quarrel", "have an argument"]
   },
   "relationships.bond": {
     "text": "bond",
-    "alt": ["tie"]
+    "alt": ["tie", "connection", "link"]
   },
   "relationships.independent": {
     "text": "independent"
@@ -6530,10 +6533,11 @@
   },
   "relationships.commitment": {
     "text": "commitment",
-    "alt": ["dedication"]
+    "alt": ["dedication", "devotion", "loyalty"]
   },
   "relationships.look_up_to": {
-    "text": "look up to"
+    "text": "look up to",
+    "alt": ["admire"]
   },
   "relationships.misunderstanding": {
     "text": "misunderstanding"
@@ -6543,7 +6547,7 @@
   },
   "relationships.stand_up_for": {
     "text": "stand up for",
-    "alt": ["defend"]
+    "alt": ["defend", "stand by", "support"]
   },
   "relationships.gossip": {
     "text": "gossip"
@@ -6553,7 +6557,8 @@
     "alt": ["drift apart"]
   },
   "relationships.sincere": {
-    "text": "sincere"
+    "text": "sincere",
+    "alt": ["genuine"]
   },
   "relationships.respect": {
     "text": "respect"
@@ -6577,7 +6582,8 @@
     "alt": ["AI"]
   },
   "digital_future.install": {
-    "text": "install"
+    "text": "install",
+    "alt": ["set up"]
   },
   "digital_future.device": {
     "text": "device",
@@ -6587,7 +6593,8 @@
     "text": "software"
   },
   "digital_future.user_friendly": {
-    "text": "user-friendly"
+    "text": "user-friendly",
+    "alt": ["easy to use"]
   },
   "digital_future.hardware": {
     "text": "hardware"
@@ -6599,10 +6606,12 @@
     "text": "security update"
   },
   "digital_future.backup": {
-    "text": "backup"
+    "text": "backup",
+    "alt": ["back up", "backup copy"]
   },
   "digital_future.back_up": {
-    "text": "back up"
+    "text": "back up",
+    "alt": ["backup", "make a backup"]
   },
   "digital_future.search_engine": {
     "text": "search engine"
@@ -6612,7 +6621,7 @@
   },
   "digital_future.outdated": {
     "text": "outdated",
-    "alt": ["out of date", "obsolete"]
+    "alt": ["out of date", "obsolete", "old-fashioned"]
   },
   "digital_future.data_breach": {
     "text": "data breach",
@@ -6620,7 +6629,7 @@
   },
   "digital_future.log_out": {
     "text": "log out",
-    "alt": ["sign out"]
+    "alt": ["sign out", "log off"]
   },
   "digital_future.encryption": {
     "text": "encryption"
@@ -6639,7 +6648,7 @@
   },
   "digital_future.cutting_edge": {
     "text": "cutting-edge",
-    "alt": ["state-of-the-art"]
+    "alt": ["state-of-the-art", "latest", "advanced"]
   },
   "digital_future.invention": {
     "text": "invention"
@@ -6654,11 +6663,12 @@
     "text": "automation"
   },
   "digital_future.replace": {
-    "text": "replace"
+    "text": "replace",
+    "alt": ["take the place of"]
   },
   "digital_future.driverless_car": {
     "text": "driverless car",
-    "alt": ["self-driving car"]
+    "alt": ["self-driving car", "autonomous car", "driverless vehicle"]
   },
   "digital_future.virtual_reality": {
     "text": "virtual reality",
@@ -6671,7 +6681,8 @@
     "text": "screen time"
   },
   "digital_future.track": {
-    "text": "track"
+    "text": "track",
+    "alt": ["monitor"]
   },
   "digital_future.digital_footprint": {
     "text": "digital footprint"
@@ -6686,7 +6697,8 @@
     "text": "compatibility"
   },
   "digital_future.wearable_device": {
-    "text": "wearable device"
+    "text": "wearable device",
+    "alt": ["wearable"]
   },
   "digital_future.addictive": {
     "text": "addictive"
@@ -6710,19 +6722,21 @@
   },
   "business_marketing.competitor": {
     "text": "competitor",
-    "alt": ["rival"]
+    "alt": ["rival", "opponent"]
   },
   "business_marketing.customer_loyalty": {
     "text": "customer loyalty"
   },
   "business_marketing.expand": {
-    "text": "expand"
+    "text": "expand",
+    "alt": ["grow"]
   },
   "business_marketing.market_share": {
     "text": "market share"
   },
   "business_marketing.demand": {
-    "text": "demand"
+    "text": "demand",
+    "alt": ["request"]
   },
   "business_marketing.import": {
     "text": "import"
@@ -6755,7 +6769,7 @@
   },
   "business_marketing.revenue": {
     "text": "revenue",
-    "alt": ["turnover"]
+    "alt": ["turnover", "income"]
   },
   "business_marketing.investor": {
     "text": "investor"
@@ -6768,7 +6782,8 @@
     "alt": ["stockholder"]
   },
   "business_marketing.warehouse": {
-    "text": "warehouse"
+    "text": "warehouse",
+    "alt": ["storehouse", "depot"]
   },
   "business_marketing.outsource": {
     "text": "outsource"
@@ -6791,7 +6806,7 @@
   },
   "business_marketing.go_out_of_business": {
     "text": "go out of business",
-    "alt": ["close down"]
+    "alt": ["close down", "go bankrupt", "shut down"]
   },
   "business_marketing.headquarters": {
     "text": "headquarters",
@@ -6804,19 +6819,23 @@
     "text": "competitive"
   },
   "business_marketing.franchise": {
-    "text": "franchise"
+    "text": "franchise",
+    "alt": ["dealership"]
   },
   "business_marketing.place_an_order": {
-    "text": "place an order"
+    "text": "place an order",
+    "alt": ["order"]
   },
   "business_marketing.slogan": {
     "text": "slogan"
   },
   "business_marketing.sales_target": {
-    "text": "sales target"
+    "text": "sales target",
+    "alt": ["sales goal"]
   },
   "business_marketing.run_out_of": {
-    "text": "run out of"
+    "text": "run out of",
+    "alt": ["run out"]
   },
   "business_marketing.quality_control": {
     "text": "quality control"
@@ -6826,61 +6845,66 @@
   },
   "business_marketing.set_up_a_business": {
     "text": "set up a business",
-    "alt": ["start a business"]
+    "alt": ["start a business", "start a company", "establish a business"]
   },
   "business_marketing.supply_chain": {
     "text": "supply chain"
   },
   "phrasal_verbs.come_across": {
-    "text": "come across"
+    "text": "come across",
+    "alt": ["stumble upon", "run into"]
   },
   "phrasal_verbs.put_off": {
-    "text": "put off"
+    "text": "put off",
+    "alt": ["postpone", "delay"]
   },
   "phrasal_verbs.carry_out": {
     "text": "carry out",
-    "alt": ["conduct"]
+    "alt": ["conduct", "execute", "perform"]
   },
   "phrasal_verbs.come_up_with": {
     "text": "come up with",
-    "alt": ["think of"]
+    "alt": ["think of", "think up"]
   },
   "phrasal_verbs.get_over": {
     "text": "get over",
-    "alt": ["recover from"]
+    "alt": ["recover from", "overcome"]
   },
   "phrasal_verbs.put_up_with": {
     "text": "put up with",
-    "alt": ["tolerate"]
+    "alt": ["tolerate", "bear", "stand", "endure"]
   },
   "phrasal_verbs.turn_down": {
-    "text": "turn down"
+    "text": "turn down",
+    "alt": ["reject", "refuse", "decline"]
   },
   "phrasal_verbs.bring_up": {
     "text": "bring up",
-    "alt": ["mention"]
+    "alt": ["mention", "raise"]
   },
   "phrasal_verbs.look_into": {
     "text": "look into",
-    "alt": ["investigate"]
+    "alt": ["investigate", "research", "look up"]
   },
   "phrasal_verbs.figure_out": {
     "text": "figure out",
-    "alt": ["work out"]
+    "alt": ["work out", "solve", "understand"]
   },
   "phrasal_verbs.end_up": {
-    "text": "end up"
+    "text": "end up",
+    "alt": ["find yourself", "wind up"]
   },
   "phrasal_verbs.run_into": {
     "text": "run into",
-    "alt": ["bump into"]
+    "alt": ["bump into", "come across", "run across"]
   },
   "phrasal_verbs.give_in": {
-    "text": "give in"
+    "text": "give in",
+    "alt": ["give up", "surrender", "yield"]
   },
   "phrasal_verbs.hold_on": {
     "text": "hold on",
-    "alt": ["hang on"]
+    "alt": ["hang on", "wait"]
   },
   "phrasal_verbs.take_over": {
     "text": "take over"
@@ -6892,41 +6916,51 @@
     "text": "show off"
   },
   "phrasal_verbs.calm_down": {
-    "text": "calm down"
+    "text": "calm down",
+    "alt": ["settle down", "relax"]
   },
   "phrasal_verbs.cut_down_on": {
-    "text": "cut down on"
+    "text": "cut down on",
+    "alt": ["cut down", "cut back on", "reduce"]
   },
   "phrasal_verbs.drop_out_of": {
-    "text": "drop out of"
+    "text": "drop out of",
+    "alt": ["drop out", "quit"]
   },
   "phrasal_verbs.get_rid_of": {
-    "text": "get rid of"
+    "text": "get rid of",
+    "alt": ["dispose of"]
   },
   "phrasal_verbs.go_through": {
-    "text": "go through"
+    "text": "go through",
+    "alt": ["experience", "undergo"]
   },
   "phrasal_verbs.keep_up_with": {
-    "text": "keep up with"
+    "text": "keep up with",
+    "alt": ["keep up", "keep pace with", "adapt to"]
   },
   "phrasal_verbs.look_forward_to": {
     "text": "look forward to"
   },
   "phrasal_verbs.make_up": {
-    "text": "make up"
+    "text": "make up",
+    "alt": ["invent", "fabricate"]
   },
   "phrasal_verbs.pass_away": {
-    "text": "pass away"
+    "text": "pass away",
+    "alt": ["die"]
   },
   "phrasal_verbs.pass_out": {
     "text": "pass out",
     "alt": ["faint"]
   },
   "phrasal_verbs.pick_up_on": {
-    "text": "pick up on"
+    "text": "pick up on",
+    "alt": ["notice"]
   },
   "phrasal_verbs.point_to": {
-    "text": "point to"
+    "text": "point to",
+    "alt": ["point at", "point out", "indicate"]
   },
   "phrasal_verbs.pull_over": {
     "text": "pull over"
@@ -6936,10 +6970,12 @@
     "alt": ["extinguish"]
   },
   "phrasal_verbs.settle_down": {
-    "text": "settle down"
+    "text": "settle down",
+    "alt": ["calm down"]
   },
   "phrasal_verbs.sort_out": {
-    "text": "sort out"
+    "text": "sort out",
+    "alt": ["solve", "resolve"]
   },
   "phrasal_verbs.stick_to": {
     "text": "stick to"
@@ -6962,34 +6998,39 @@
     "text": "wear out"
   },
   "phrasal_verbs.live_up_to": {
-    "text": "live up to"
+    "text": "live up to",
+    "alt": ["meet expectations", "live up to expectations"]
   },
   "academic_language.hypothesis": {
     "text": "hypothesis"
   },
   "academic_language.imply": {
     "text": "imply",
-    "alt": ["suggest"]
+    "alt": ["suggest", "hint"]
   },
   "academic_language.empirical": {
-    "text": "empirical"
+    "text": "empirical",
+    "alt": ["experimental"]
   },
   "academic_language.assumption": {
-    "text": "assumption"
+    "text": "assumption",
+    "alt": ["supposition", "presumption"]
   },
   "academic_language.infer": {
     "text": "infer",
-    "alt": ["deduce"]
+    "alt": ["deduce", "make an inference"]
   },
   "academic_language.findings": {
     "text": "findings",
     "alt": ["results"]
   },
   "academic_language.comprehensive": {
-    "text": "comprehensive"
+    "text": "comprehensive",
+    "alt": ["extensive"]
   },
   "academic_language.framework": {
-    "text": "framework"
+    "text": "framework",
+    "alt": ["conceptual framework", "theoretical framework"]
   },
   "academic_language.emphasize": {
     "text": "emphasize",
@@ -6997,11 +7038,11 @@
   },
   "academic_language.perspective": {
     "text": "perspective",
-    "alt": ["viewpoint"]
+    "alt": ["viewpoint", "point of view"]
   },
   "academic_language.subsequently": {
     "text": "subsequently",
-    "alt": ["afterwards"]
+    "alt": ["afterwards", "later", "later on"]
   },
   "academic_language.undermine": {
     "text": "undermine",
@@ -7011,7 +7052,8 @@
     "text": "correlation"
   },
   "academic_language.ambiguous": {
-    "text": "ambiguous"
+    "text": "ambiguous",
+    "alt": ["vague", "unclear"]
   },
   "academic_language.causation": {
     "text": "causation",
@@ -7022,17 +7064,20 @@
     "alt": ["disprove"]
   },
   "academic_language.implication": {
-    "text": "implication"
+    "text": "implication",
+    "alt": ["consequence", "possible outcome"]
   },
   "academic_language.coherent": {
-    "text": "coherent"
+    "text": "coherent",
+    "alt": ["consistent"]
   },
   "academic_language.acknowledge": {
     "text": "acknowledge",
-    "alt": ["admit"]
+    "alt": ["admit", "accept", "recognize"]
   },
   "academic_language.limitation": {
-    "text": "limitation"
+    "text": "limitation",
+    "alt": ["restriction", "constraint"]
   },
   "academic_language.phenomenon": {
     "text": "phenomenon"
@@ -7057,26 +7102,29 @@
   },
   "academic_language.substantial": {
     "text": "substantial",
-    "alt": ["considerable"]
+    "alt": ["considerable", "significant"]
   },
   "academic_language.criterion": {
     "text": "criterion"
   },
   "academic_language.encompass": {
     "text": "encompass",
-    "alt": ["include"]
+    "alt": ["include", "cover"]
   },
   "academic_language.abstract": {
-    "text": "abstract"
+    "text": "abstract",
+    "alt": ["summary"]
   },
   "academic_language.arguably": {
     "text": "arguably"
   },
   "academic_language.facilitate": {
-    "text": "facilitate"
+    "text": "facilitate",
+    "alt": ["make easier", "ease"]
   },
   "academic_language.citation": {
-    "text": "citation"
+    "text": "citation",
+    "alt": ["reference", "quotation"]
   },
   "academic_language.inherent": {
     "text": "inherent",
@@ -7086,7 +7134,8 @@
     "text": "peer review"
   },
   "academic_language.yield": {
-    "text": "yield"
+    "text": "yield",
+    "alt": ["produce results", "give results"]
   },
   "academic_language.variable": {
     "text": "variable"
@@ -7096,14 +7145,15 @@
   },
   "academic_language.elaborate_on": {
     "text": "elaborate on",
-    "alt": ["expand on"]
+    "alt": ["expand on", "elaborate", "detail", "go into detail"]
   },
   "academic_language.notion": {
     "text": "notion",
     "alt": ["concept"]
   },
   "character_nuance.assertive": {
-    "text": "assertive"
+    "text": "assertive",
+    "alt": ["self-confident"]
   },
   "character_nuance.arrogant": {
     "text": "arrogant",
@@ -7114,14 +7164,16 @@
     "alt": ["modest"]
   },
   "character_nuance.integrity": {
-    "text": "integrity"
+    "text": "integrity",
+    "alt": ["honesty"]
   },
   "character_nuance.resilient": {
-    "text": "resilient"
+    "text": "resilient",
+    "alt": ["tough"]
   },
   "character_nuance.meticulous": {
     "text": "meticulous",
-    "alt": ["painstaking"]
+    "alt": ["painstaking", "careful", "thorough"]
   },
   "character_nuance.exaggerate": {
     "text": "exaggerate",
@@ -7142,7 +7194,7 @@
   },
   "character_nuance.ruthless": {
     "text": "ruthless",
-    "alt": ["merciless"]
+    "alt": ["merciless", "cruel"]
   },
   "character_nuance.charismatic": {
     "text": "charismatic"
@@ -7160,10 +7212,12 @@
     "alt": ["practical"]
   },
   "character_nuance.temper": {
-    "text": "temper"
+    "text": "temper",
+    "alt": ["short temper", "anger"]
   },
   "character_nuance.conscientious": {
-    "text": "conscientious"
+    "text": "conscientious",
+    "alt": ["careful"]
   },
   "character_nuance.eccentric": {
     "text": "eccentric"
@@ -7186,14 +7240,15 @@
   },
   "character_nuance.trait": {
     "text": "trait",
-    "alt": ["characteristic"]
+    "alt": ["characteristic", "personality trait", "character trait", "feature"]
   },
   "character_nuance.tenacious": {
     "text": "tenacious",
-    "alt": ["persistent"]
+    "alt": ["persistent", "determined"]
   },
   "character_nuance.complacent": {
-    "text": "complacent"
+    "text": "complacent",
+    "alt": ["self-satisfied"]
   },
   "character_nuance.vindictive": {
     "text": "vindictive",
@@ -7201,21 +7256,22 @@
   },
   "character_nuance.apathetic": {
     "text": "apathetic",
-    "alt": ["indifferent"]
+    "alt": ["indifferent", "uninterested"]
   },
   "character_nuance.witty": {
     "text": "witty"
   },
   "character_nuance.flaw": {
     "text": "flaw",
-    "alt": ["defect"]
+    "alt": ["defect", "fault"]
   },
   "character_nuance.stingy": {
     "text": "stingy",
     "alt": ["miserly"]
   },
   "character_nuance.generous_to_a_fault": {
-    "text": "generous to a fault"
+    "text": "generous to a fault",
+    "alt": ["overly generous", "too generous", "extremely generous"]
   },
   "character_nuance.narrow_minded": {
     "text": "narrow-minded"
@@ -7235,10 +7291,11 @@
   },
   "character_nuance.easygoing": {
     "text": "easygoing",
-    "alt": ["easy-going", "laid-back"]
+    "alt": ["easy-going", "laid-back", "relaxed"]
   },
   "character_nuance.level_headed": {
-    "text": "level-headed"
+    "text": "level-headed",
+    "alt": ["sensible"]
   },
   "character_nuance.self_conscious": {
     "text": "self-conscious"
@@ -7275,7 +7332,8 @@
     "text": "sovereignty"
   },
   "politics_economy.abolish": {
-    "text": "abolish"
+    "text": "abolish",
+    "alt": ["repeal"]
   },
   "politics_economy.diplomacy": {
     "text": "diplomacy"
@@ -7284,7 +7342,8 @@
     "text": "treaty"
   },
   "politics_economy.ratify": {
-    "text": "ratify"
+    "text": "ratify",
+    "alt": ["approve"]
   },
   "politics_economy.sanction": {
     "text": "sanction"
@@ -7322,7 +7381,8 @@
     "text": "subsidy"
   },
   "politics_economy.deficit": {
-    "text": "deficit"
+    "text": "deficit",
+    "alt": ["budget deficit"]
   },
   "politics_economy.deregulate": {
     "text": "deregulate"
@@ -7335,7 +7395,8 @@
     "text": "inequality"
   },
   "politics_economy.advocate": {
-    "text": "advocate"
+    "text": "advocate",
+    "alt": ["defend", "support"]
   },
   "politics_economy.welfare": {
     "text": "welfare"
@@ -7352,7 +7413,7 @@
   },
   "politics_economy.curb": {
     "text": "curb",
-    "alt": ["restrain"]
+    "alt": ["restrain", "rein in", "limit"]
   },
   "politics_economy.monopoly": {
     "text": "monopoly"
@@ -7375,7 +7436,8 @@
     "text": "perception"
   },
   "mind_behavior.evoke": {
-    "text": "evoke"
+    "text": "evoke",
+    "alt": ["call to mind", "bring to mind"]
   },
   "mind_behavior.overwhelmed": {
     "text": "overwhelmed"
@@ -7391,7 +7453,8 @@
     "alt": ["strengthen"]
   },
   "mind_behavior.self_esteem": {
-    "text": "self-esteem"
+    "text": "self-esteem",
+    "alt": ["self-respect"]
   },
   "mind_behavior.subtle": {
     "text": "subtle"
@@ -7408,10 +7471,12 @@
     "alt": ["repress"]
   },
   "mind_behavior.coping_mechanism": {
-    "text": "coping mechanism"
+    "text": "coping mechanism",
+    "alt": ["coping strategy", "coping method"]
   },
   "mind_behavior.irrational": {
-    "text": "irrational"
+    "text": "irrational",
+    "alt": ["illogical"]
   },
   "mind_behavior.stigma": {
     "text": "stigma"
@@ -7450,10 +7515,11 @@
   },
   "mind_behavior.grief": {
     "text": "grief",
-    "alt": ["sorrow"]
+    "alt": ["sorrow", "mourning"]
   },
   "mind_behavior.come_to_terms_with": {
-    "text": "come to terms with"
+    "text": "come to terms with",
+    "alt": ["accept"]
   },
   "mind_behavior.resentment": {
     "text": "resentment"
@@ -7468,13 +7534,15 @@
     "text": "phobia"
   },
   "mind_behavior.overcome": {
-    "text": "overcome"
+    "text": "overcome",
+    "alt": ["get over"]
   },
   "mind_behavior.placebo_effect": {
     "text": "placebo effect"
   },
   "mind_behavior.restless": {
-    "text": "restless"
+    "text": "restless",
+    "alt": ["uneasy"]
   },
   "mind_behavior.confirmation_bias": {
     "text": "confirmation bias"
@@ -7509,10 +7577,11 @@
   },
   "argument_style.contend": {
     "text": "contend",
-    "alt": ["maintain"]
+    "alt": ["maintain", "claim", "argue"]
   },
   "argument_style.fallacy": {
-    "text": "fallacy"
+    "text": "fallacy",
+    "alt": ["logical error"]
   },
   "argument_style.allegedly": {
     "text": "allegedly",
@@ -7520,7 +7589,7 @@
   },
   "argument_style.by_and_large": {
     "text": "by and large",
-    "alt": ["on the whole"]
+    "alt": ["on the whole", "in general", "generally", "for the most part", "mostly"]
   },
   "argument_style.inevitably": {
     "text": "inevitably",
@@ -7530,14 +7599,15 @@
     "text": "for the sake of"
   },
   "argument_style.concede": {
-    "text": "concede"
+    "text": "concede",
+    "alt": ["admit"]
   },
   "argument_style.premise": {
     "text": "premise"
   },
   "argument_style.merely": {
     "text": "merely",
-    "alt": ["only", "simply"]
+    "alt": ["only", "simply", "just"]
   },
   "argument_style.in_the_long_run": {
     "text": "in the long run",
@@ -7545,11 +7615,11 @@
   },
   "argument_style.notably": {
     "text": "notably",
-    "alt": ["in particular"]
+    "alt": ["in particular", "especially", "particularly"]
   },
   "argument_style.dismiss": {
     "text": "dismiss",
-    "alt": ["disregard"]
+    "alt": ["disregard", "ignore", "not take seriously"]
   },
   "argument_style.stance": {
     "text": "stance",
@@ -7564,13 +7634,16 @@
     "alt": ["mainly", "mostly"]
   },
   "argument_style.at_the_expense_of": {
-    "text": "at the expense of"
+    "text": "at the expense of",
+    "alt": ["at the cost of"]
   },
   "argument_style.seemingly": {
-    "text": "seemingly"
+    "text": "seemingly",
+    "alt": ["apparently"]
   },
   "argument_style.persuade": {
-    "text": "persuade"
+    "text": "persuade",
+    "alt": ["convince"]
   },
   "argument_style.nuance": {
     "text": "nuance"
@@ -7580,11 +7653,12 @@
     "alt": ["without a doubt"]
   },
   "argument_style.in_the_wake_of": {
-    "text": "in the wake of"
+    "text": "in the wake of",
+    "alt": ["after", "following", "right after"]
   },
   "argument_style.virtually": {
     "text": "virtually",
-    "alt": ["practically"]
+    "alt": ["practically", "almost", "nearly"]
   },
   "argument_style.to_say_the_least": {
     "text": "to say the least"
@@ -7598,48 +7672,53 @@
   },
   "argument_style.albeit": {
     "text": "albeit",
-    "alt": ["although"]
+    "alt": ["although", "though", "even though"]
   },
   "argument_style.let_alone": {
     "text": "let alone",
     "alt": ["not to mention"]
   },
   "argument_style.nonetheless": {
-    "text": "nonetheless"
+    "text": "nonetheless",
+    "alt": ["nevertheless", "even so", "still", "that being said"]
   },
   "argument_style.justify": {
     "text": "justify"
   },
   "argument_style.misconception": {
-    "text": "misconception"
+    "text": "misconception",
+    "alt": ["false belief", "wrong belief"]
   },
   "argument_style.as_far_as_i_am_concerned": {
     "text": "as far as I am concerned",
-    "alt": ["as far as I'm concerned"]
+    "alt": ["as far as I'm concerned", "in my opinion", "if you ask me"]
   },
   "argument_style.regardless": {
-    "text": "regardless"
+    "text": "regardless",
+    "alt": ["no matter what", "whatever happens"]
   },
   "argument_style.that_being_said": {
     "text": "that being said",
-    "alt": ["having said that"]
+    "alt": ["having said that", "nonetheless", "nevertheless", "even so"]
   },
   "argument_style.thereby": {
-    "text": "thereby"
+    "text": "thereby",
+    "alt": ["thus", "so", "in this way"]
   },
   "argument_style.overlook": {
-    "text": "overlook"
+    "text": "overlook",
+    "alt": ["miss"]
   },
   "argument_style.double_standard": {
     "text": "double standard"
   },
   "argument_style.with_regard_to": {
     "text": "with regard to",
-    "alt": ["regarding", "concerning"]
+    "alt": ["regarding", "concerning", "about", "with respect to"]
   },
   "argument_style.likewise": {
     "text": "likewise",
-    "alt": ["similarly"]
+    "alt": ["similarly", "in the same way"]
   },
   "idioms_3.play_it_by_ear": {
     "text": "play it by ear"
@@ -7667,7 +7746,8 @@
     "text": "bend over backwards"
   },
   "idioms_3.keep_someone_in_the_loop": {
-    "text": "keep someone in the loop"
+    "text": "keep someone in the loop",
+    "alt": ["keep in the loop"]
   },
   "idioms_3.read_between_the_lines": {
     "text": "read between the lines"
@@ -7689,10 +7769,8 @@
     "text": "a slippery slope"
   },
   "idioms_3.back_to_square_one": {
-    "text": "back to square one"
-  },
-  "idioms_3.be_in_the_same_boat": {
-    "text": "be in the same boat"
+    "text": "back to square one",
+    "alt": ["go back to square one", "be back to square one"]
   },
   "idioms_3.break_the_bank": {
     "text": "break the bank"
@@ -7708,10 +7786,12 @@
     "text": "call the shots"
   },
   "idioms_3.cross_that_bridge_when_you_come_to_it": {
-    "text": "cross that bridge when you come to it"
+    "text": "cross that bridge when you come to it",
+    "alt": ["cross that bridge when you get to it"]
   },
   "idioms_3.cut_to_the_chase": {
-    "text": "cut to the chase"
+    "text": "cut to the chase",
+    "alt": ["get to the point"]
   },
   "idioms_3.face_the_music": {
     "text": "face the music"
@@ -7748,7 +7828,8 @@
     "text": "off the record"
   },
   "idioms_3.on_the_same_page": {
-    "text": "on the same page"
+    "text": "on the same page",
+    "alt": ["be on the same page"]
   },
   "idioms_3.rock_the_boat": {
     "text": "rock the boat"
@@ -7760,36 +7841,39 @@
     "text": "the devil is in the details"
   },
   "idioms_3.the_writing_on_the_wall": {
-    "text": "the writing on the wall"
+    "text": "the writing on the wall",
+    "alt": ["the handwriting on the wall"]
   },
   "idioms_3.up_in_the_air": {
     "text": "up in the air"
   },
   "precise_adjectives.ubiquitous": {
     "text": "ubiquitous",
-    "alt": ["omnipresent"]
+    "alt": ["omnipresent", "widespread"]
   },
   "precise_adjectives.ephemeral": {
     "text": "ephemeral",
-    "alt": ["fleeting", "transient"]
+    "alt": ["fleeting", "transient", "temporary", "short-lived"]
   },
   "precise_adjectives.meager": {
     "text": "meager",
-    "alt": ["meagre", "scanty"]
+    "alt": ["meagre", "scanty", "scarce"]
   },
   "precise_adjectives.lucid": {
     "text": "lucid",
     "alt": ["clear"]
   },
   "precise_adjectives.obscure": {
-    "text": "obscure"
+    "text": "obscure",
+    "alt": ["little-known"]
   },
   "precise_adjectives.intricate": {
-    "text": "intricate"
+    "text": "intricate",
+    "alt": ["complex", "complicated"]
   },
   "precise_adjectives.candid": {
     "text": "candid",
-    "alt": ["forthright"]
+    "alt": ["forthright", "frank", "sincere"]
   },
   "precise_adjectives.gregarious": {
     "text": "gregarious",
@@ -7797,7 +7881,7 @@
   },
   "precise_adjectives.reticent": {
     "text": "reticent",
-    "alt": ["reserved"]
+    "alt": ["reserved", "tight-lipped", "taciturn"]
   },
   "precise_adjectives.frugal": {
     "text": "frugal",
@@ -7812,18 +7896,19 @@
   },
   "precise_adjectives.arduous": {
     "text": "arduous",
-    "alt": ["strenuous"]
+    "alt": ["strenuous", "laborious", "difficult"]
   },
   "precise_adjectives.tedious": {
     "text": "tedious",
-    "alt": ["monotonous"]
+    "alt": ["monotonous", "boring", "tiresome"]
   },
   "precise_adjectives.futile": {
     "text": "futile",
     "alt": ["pointless"]
   },
   "precise_adjectives.prolific": {
-    "text": "prolific"
+    "text": "prolific",
+    "alt": ["productive", "very productive"]
   },
   "precise_adjectives.versatile": {
     "text": "versatile"
@@ -7851,16 +7936,18 @@
   },
   "precise_adjectives.redundant": {
     "text": "redundant",
-    "alt": ["superfluous"]
+    "alt": ["superfluous", "unnecessary", "needless"]
   },
   "precise_adjectives.scathing": {
     "text": "scathing"
   },
   "precise_adjectives.seamless": {
-    "text": "seamless"
+    "text": "seamless",
+    "alt": ["smooth"]
   },
   "precise_adjectives.staunch": {
-    "text": "staunch"
+    "text": "staunch",
+    "alt": ["steadfast", "loyal"]
   },
   "precise_adjectives.superficial": {
     "text": "superficial",
@@ -7868,7 +7955,7 @@
   },
   "precise_adjectives.tacit": {
     "text": "tacit",
-    "alt": ["unspoken"]
+    "alt": ["unspoken", "implicit"]
   },
   "precise_adjectives.tangible": {
     "text": "tangible",
@@ -7879,21 +7966,24 @@
     "alt": ["provisional"]
   },
   "precise_adjectives.uncanny": {
-    "text": "uncanny"
+    "text": "uncanny",
+    "alt": ["eerie"]
   },
   "precise_adjectives.unassuming": {
-    "text": "unassuming"
+    "text": "unassuming",
+    "alt": ["modest"]
   },
   "precise_adjectives.verbose": {
     "text": "verbose",
     "alt": ["long-winded"]
   },
   "precise_adjectives.zealous": {
-    "text": "zealous"
+    "text": "zealous",
+    "alt": ["fervent", "ardent"]
   },
   "precise_adjectives.blatant": {
     "text": "blatant",
-    "alt": ["flagrant"]
+    "alt": ["flagrant", "obvious"]
   },
   "precise_adjectives.cumbersome": {
     "text": "cumbersome",
@@ -7904,24 +7994,26 @@
   },
   "precise_adjectives.impeccable": {
     "text": "impeccable",
-    "alt": ["flawless"]
+    "alt": ["flawless", "perfect"]
   },
   "precise_adjectives.poignant": {
-    "text": "poignant"
+    "text": "poignant",
+    "alt": ["touching", "moving"]
   },
   "arts_literature.protagonist": {
     "text": "protagonist",
-    "alt": ["main character"]
+    "alt": ["main character", "hero", "lead character"]
   },
   "arts_literature.narrator": {
     "text": "narrator"
   },
   "arts_literature.plot_twist": {
-    "text": "plot twist"
+    "text": "plot twist",
+    "alt": ["twist", "unexpected development"]
   },
   "arts_literature.depict": {
     "text": "depict",
-    "alt": ["portray"]
+    "alt": ["portray", "describe"]
   },
   "arts_literature.metaphor": {
     "text": "metaphor"
@@ -7942,7 +8034,8 @@
     "text": "motif"
   },
   "arts_literature.juxtapose": {
-    "text": "juxtapose"
+    "text": "juxtapose",
+    "alt": ["put side by side", "place side by side"]
   },
   "arts_literature.masterpiece": {
     "text": "masterpiece"
@@ -7951,7 +8044,8 @@
     "text": "prose"
   },
   "arts_literature.verse": {
-    "text": "verse"
+    "text": "verse",
+    "alt": ["poetry", "line"]
   },
   "arts_literature.stanza": {
     "text": "stanza"
@@ -7961,7 +8055,7 @@
   },
   "arts_literature.transcend": {
     "text": "transcend",
-    "alt": ["go beyond"]
+    "alt": ["go beyond", "surpass", "exceed"]
   },
   "arts_literature.memoir": {
     "text": "memoir"
@@ -7970,7 +8064,8 @@
     "text": "anthology"
   },
   "arts_literature.genre": {
-    "text": "genre"
+    "text": "genre",
+    "alt": ["literary genre", "type"]
   },
   "arts_literature.melancholic": {
     "text": "melancholic",
@@ -7981,11 +8076,11 @@
   },
   "arts_literature.excerpt": {
     "text": "excerpt",
-    "alt": ["extract", "passage"]
+    "alt": ["extract", "passage", "quotation", "quote"]
   },
   "arts_literature.captivate": {
     "text": "captivate",
-    "alt": ["enthrall"]
+    "alt": ["enthrall", "fascinate", "enchant"]
   },
   "arts_literature.aesthetics": {
     "text": "aesthetics"
@@ -8000,7 +8095,8 @@
     "text": "still life"
   },
   "arts_literature.sculpture": {
-    "text": "sculpture"
+    "text": "sculpture",
+    "alt": ["statue"]
   },
   "arts_literature.allude_to": {
     "text": "allude to",
@@ -8032,7 +8128,8 @@
     "alt": ["interpretation"]
   },
   "arts_literature.connoisseur": {
-    "text": "connoisseur"
+    "text": "connoisseur",
+    "alt": ["expert"]
   },
   "arts_literature.plagiarism": {
     "text": "plagiarism"
@@ -8044,7 +8141,8 @@
     "text": "autonomy"
   },
   "philosophy_ethics.condone": {
-    "text": "condone"
+    "text": "condone",
+    "alt": ["tolerate", "overlook"]
   },
   "philosophy_ethics.free_will": {
     "text": "free will"
@@ -8053,7 +8151,8 @@
     "text": "determinism"
   },
   "philosophy_ethics.morality": {
-    "text": "morality"
+    "text": "morality",
+    "alt": ["ethics", "morals"]
   },
   "philosophy_ethics.condemn": {
     "text": "condemn",
@@ -8067,7 +8166,8 @@
     "text": "virtue"
   },
   "philosophy_ethics.vice": {
-    "text": "vice"
+    "text": "vice",
+    "alt": ["bad habit", "immorality"]
   },
   "philosophy_ethics.conscience": {
     "text": "conscience"
@@ -8087,7 +8187,7 @@
   },
   "philosophy_ethics.infringe_on": {
     "text": "infringe on",
-    "alt": ["encroach on"]
+    "alt": ["encroach on", "violate", "breach", "infringe"]
   },
   "philosophy_ethics.skepticism": {
     "text": "skepticism",
@@ -8127,10 +8227,11 @@
   },
   "philosophy_ethics.quandary": {
     "text": "quandary",
-    "alt": ["predicament"]
+    "alt": ["predicament", "dilemma"]
   },
   "philosophy_ethics.uphold": {
-    "text": "uphold"
+    "text": "uphold",
+    "alt": ["support", "defend"]
   },
   "philosophy_ethics.repercussion": {
     "text": "repercussion",
@@ -8140,18 +8241,19 @@
     "text": "atonement"
   },
   "philosophy_ethics.retribution": {
-    "text": "retribution"
+    "text": "retribution",
+    "alt": ["deserved punishment", "punishment"]
   },
   "philosophy_ethics.abstain_from": {
     "text": "abstain from",
-    "alt": ["refrain from"]
+    "alt": ["refrain from", "avoid", "abstain"]
   },
   "philosophy_ethics.subjective": {
     "text": "subjective"
   },
   "philosophy_ethics.clemency": {
     "text": "clemency",
-    "alt": ["leniency"]
+    "alt": ["leniency", "mercy"]
   },
   "philosophy_ethics.impunity": {
     "text": "impunity"
@@ -8164,14 +8266,16 @@
     "alt": ["rationalise"]
   },
   "philosophy_ethics.loophole": {
-    "text": "loophole"
+    "text": "loophole",
+    "alt": ["legal loophole", "legal gap"]
   },
   "philosophy_ethics.culpability": {
-    "text": "culpability"
+    "text": "culpability",
+    "alt": ["guilt"]
   },
   "powerful_verbs.exacerbate": {
     "text": "exacerbate",
-    "alt": ["worsen", "aggravate"]
+    "alt": ["worsen", "aggravate", "make worse"]
   },
   "powerful_verbs.alleviate": {
     "text": "alleviate",
@@ -8183,19 +8287,19 @@
   },
   "powerful_verbs.bolster": {
     "text": "bolster",
-    "alt": ["strengthen", "boost"]
+    "alt": ["strengthen", "boost", "reinforce"]
   },
   "powerful_verbs.circumvent": {
     "text": "circumvent",
-    "alt": ["bypass"]
+    "alt": ["bypass", "get around", "go around"]
   },
   "powerful_verbs.coerce": {
     "text": "coerce",
-    "alt": ["compel"]
+    "alt": ["compel", "force"]
   },
   "powerful_verbs.corroborate": {
     "text": "corroborate",
-    "alt": ["confirm"]
+    "alt": ["confirm", "verify"]
   },
   "powerful_verbs.debunk": {
     "text": "debunk"
@@ -8216,7 +8320,8 @@
     "text": "elicit"
   },
   "powerful_verbs.embellish": {
-    "text": "embellish"
+    "text": "embellish",
+    "alt": ["decorate", "adorn"]
   },
   "powerful_verbs.epitomize": {
     "text": "epitomize",
@@ -8224,30 +8329,30 @@
   },
   "powerful_verbs.eradicate": {
     "text": "eradicate",
-    "alt": ["eliminate"]
+    "alt": ["eliminate", "wipe out"]
   },
   "powerful_verbs.exert": {
     "text": "exert"
   },
   "powerful_verbs.galvanize": {
     "text": "galvanize",
-    "alt": ["galvanise", "spur"]
+    "alt": ["galvanise", "spur", "mobilize", "motivate"]
   },
   "powerful_verbs.hamper": {
     "text": "hamper",
-    "alt": ["hinder", "impede"]
+    "alt": ["hinder", "impede", "prevent", "obstruct"]
   },
   "powerful_verbs.instigate": {
     "text": "instigate",
-    "alt": ["incite"]
+    "alt": ["incite", "provoke", "stir up"]
   },
   "powerful_verbs.mitigate": {
     "text": "mitigate",
-    "alt": ["lessen"]
+    "alt": ["lessen", "reduce", "alleviate"]
   },
   "powerful_verbs.obliterate": {
     "text": "obliterate",
-    "alt": ["wipe out"]
+    "alt": ["wipe out", "destroy completely"]
   },
   "powerful_verbs.permeate": {
     "text": "permeate",
@@ -8259,11 +8364,11 @@
   },
   "powerful_verbs.preclude": {
     "text": "preclude",
-    "alt": ["rule out"]
+    "alt": ["rule out", "make impossible"]
   },
   "powerful_verbs.procure": {
     "text": "procure",
-    "alt": ["obtain"]
+    "alt": ["obtain", "acquire", "supply"]
   },
   "powerful_verbs.proliferate": {
     "text": "proliferate",
@@ -8275,7 +8380,7 @@
   },
   "powerful_verbs.relinquish": {
     "text": "relinquish",
-    "alt": ["give up", "surrender"]
+    "alt": ["give up", "surrender", "waive", "renounce"]
   },
   "powerful_verbs.repudiate": {
     "text": "repudiate",
@@ -8291,15 +8396,15 @@
   },
   "powerful_verbs.stifle": {
     "text": "stifle",
-    "alt": ["smother"]
+    "alt": ["smother", "suppress", "choke", "suffocate", "strangle"]
   },
   "powerful_verbs.substantiate": {
     "text": "substantiate",
-    "alt": ["prove"]
+    "alt": ["prove", "corroborate", "back up"]
   },
   "powerful_verbs.supersede": {
     "text": "supersede",
-    "alt": ["supplant"]
+    "alt": ["supplant", "replace", "take the place of"]
   },
   "powerful_verbs.surmise": {
     "text": "surmise",
@@ -8317,10 +8422,15 @@
     "text": "underpin"
   },
   "powerful_verbs.vindicate": {
-    "text": "vindicate"
+    "text": "vindicate",
+    "alt": ["prove right", "justify"]
   },
   "powerful_verbs.yearn_for": {
     "text": "yearn for",
     "alt": ["long for"]
+  },
+  "idioms_3.pass_the_buck": {
+    "text": "pass the buck",
+    "alt": ["shift the blame"]
   }
 }

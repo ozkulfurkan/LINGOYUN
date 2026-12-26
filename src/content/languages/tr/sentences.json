@@ -7300,13 +7300,13 @@
     "text": "Zor bir dönemden geçerken iş arkadaşlarım bana çok destek oldu."
   },
   "relationships.s2_look_up_to": {
-    "text": "Çocuklar çoğu zaman anne babalarından çok büyük kuzenlerini örnek alır."
+    "text": "Çocuklar çoğu zaman anne babalarından ziyade büyük kuzenlerini örnek alır."
   },
   "relationships.s2_let_down": {
     "text": "Taşınmana yardım edeceğime söz verdim ve seni yüzüstü bırakmayacağım."
   },
   "relationships.s3_take_for_granted": {
-    "text": "En yakın arkadaşlarımızın çoğu zaman kıymetini bilmeyiz ve ne kadar önemli olduklarını ancak uzağa taşındıklarında fark ederiz."
+    "text": "Çoğu zaman en yakın arkadaşlarımızın kıymetini bilmeyiz ve ne kadar önemli olduklarını ancak uzağa taşındıklarında fark ederiz."
   },
   "relationships.s3_grow_apart": {
     "text": "Okulda en iyi arkadaş olmalarına rağmen, farklı şehirlere taşındıktan sonra zamanla uzaklaşmaya başladılar."
@@ -7354,7 +7354,7 @@
     "text": "Kalkış sırasında lütfen cihazınızı kapatın."
   },
   "digital_future.s2_outdated": {
-    "text": "Hastane hâlâ 2000'lerin başından kalma, modası geçmiş bir yazılım kullanıyor."
+    "text": "Hastane hâlâ 2000'lerin başından kalma, güncelliğini yitirmiş bir yazılım kullanıyor."
   },
   "digital_future.s2_data_breach": {
     "text": "Veri sızıntısından sonra milyonlarca müşteri şifresini değiştirmek zorunda kaldı."
@@ -7366,7 +7366,7 @@
     "text": "Yoğun bir otoyolda sürücüsüz bir arabada kendini güvende hisseder miydin?"
   },
   "digital_future.s2_algorithm": {
-    "text": "Ekranında bir sonraki hangi videoları göreceğine algoritma karar verir."
+    "text": "Ekranında bundan sonra hangi videoları göreceğine algoritma karar verir."
   },
   "digital_future.s2_track": {
     "text": "Bu saat uykunu, nabzını ve adımlarını takip edebilir."
@@ -7390,7 +7390,7 @@
     "text": "Otomasyon fabrikaları daha hızlı ve güvenli hâle getirdi, ama çalışanların ihtiyaç duyduğu becerileri de değiştirdi."
   },
   "digital_future.s3_encryption": {
-    "text": "Şifreleme sayesinde bu uygulamayla gönderdiğin mesajları gönderen ve alan dışında hiç kimse okuyamaz."
+    "text": "Şifreleme sayesinde bu uygulamayla gönderdiğin mesajları, gönderici ve alıcı dışında hiç kimse okuyamaz."
   },
   "digital_future.s3_virtual_reality": {
     "text": "Tıp öğrencileri artık gerçek bir hastaya dokunmadan önce zor ameliyatları sanal gerçeklikte çalışabiliyor."
@@ -7430,7 +7430,7 @@
     "text": "Afişi tasarlamadan önce hedef kitleni dikkatlice düşün."
   },
   "business_marketing.s2_competitor": {
-    "text": "En büyük rakibimiz tüm fiyatlarını yüzde on düşürdü."
+    "text": "En büyük rakibimiz kısa süre önce tüm fiyatlarını yüzde on düşürdü."
   },
   "business_marketing.s2_entrepreneur": {
     "text": "İyi bir girişimci, erken gelen başarıdan çok başarısızlıktan öğrenir."
@@ -7442,7 +7442,7 @@
     "text": "Elektrikli arabalara olan talep herkesin beklediğinden daha hızlı arttı."
   },
   "business_marketing.s2_break_even": {
-    "text": "Restoranın başa baş gelmesi neredeyse iki yıl sürdü."
+    "text": "Restoranın başa baş noktasına ulaşması neredeyse iki yıl sürdü."
   },
   "business_marketing.s2_warehouse": {
     "text": "Tüm ürünler teslim edilmeden önce depoda kontrol edilir."
@@ -7580,7 +7580,7 @@
     "text": "Kuram zarif, ama onu destekleyecek deneysel kanıt çok az."
   },
   "academic_language.s2_encompass": {
-    "text": "Terim hem örgün hem de yaygın eğitimi kapsayacak kadar geniş."
+    "text": "Terim, hem formal hem de informal eğitimi kapsayacak kadar geniş."
   },
   "academic_language.s2_coherent": {
     "text": "Denemenin daha tutarlı bir yapıya ve çok daha güçlü bir sonuca ihtiyacı var."
@@ -7589,7 +7589,7 @@
     "text": "Okul seçerken fiyat tek ölçüt olmamalı."
   },
   "academic_language.s2_imply": {
-    "text": "Bu sonuçlar, tedavinin genç hastalarda daha iyi işe yaradığını ima ediyor."
+    "text": "Bu sonuçlar, tedavinin daha genç hastalarda daha iyi işe yaradığına işaret ediyor."
   },
   "academic_language.s2_discrepancy": {
     "text": "İki veri seti arasındaki tutarsızlığı kimse açıklayamadı."
@@ -7625,7 +7625,7 @@
     "text": "Zorlukları hep abartıyorsun."
   },
   "character_nuance.s1_meticulous": {
-    "text": "Her şeyin titiz bir kaydını tutar."
+    "text": "Her şeyin kaydını titizlikle tutar."
   },
   "character_nuance.s1_flaw": {
     "text": "Onun tek gerçek kusuru gururudur."
@@ -7655,7 +7655,7 @@
     "text": "Çabuk sinirlenebilir ama kin tutmaz."
   },
   "character_nuance.s2_integrity": {
-    "text": "Dürüstlüğünü hiç kimse, en sert eleştirmenleri bile sorgulamadı."
+    "text": "Dürüstlüğünü hiç kimse, en sert eleştirmenleri bile, sorgulamadı."
   },
   "character_nuance.s2_outspoken": {
     "text": "Şehrin yönetilme biçimini her zaman sözünü sakınmadan eleştirdi."
@@ -7673,7 +7673,7 @@
     "text": "Seçmenleri en çok kızdıran şey, bizzat koydukları kuralları çiğneyen politikacıların ikiyüzlülüğü."
   },
   "character_nuance.s3_shrewd": {
-    "text": "Nazik gülümsemesinin ardında, masadan istediğini tam olarak almadan nadiren kalkan kurnaz ve zeki bir pazarlıkçı vardı."
+    "text": "Nazik gülümsemesinin ardında, masadan istediğini tam olarak almadan nadiren kalkan kurnaz ve zeki bir müzakereci vardı."
   },
   "character_nuance.s3_tenacious": {
     "text": "Başka kimsenin önemli bulmadığı bir haberin peşinde dört yıl geçirmek ancak azimli bir muhabirin işi olurdu."
@@ -7754,13 +7754,13 @@
     "text": "Eleştirenler, demiryollarını özelleştirme kararının daha yüksek ücretlere ve ücra bölgelerde daha az trene yol açtığını savunuyor."
   },
   "politics_economy.s3_accountability": {
-    "text": "Polisi soruşturan kişiler de polis olduğu sürece gerçek bir hesap verebilirlik olamaz."
+    "text": "Eleştirenler, polisi soruşturan kişiler de polis olduğu sürece gerçek bir hesap verebilirlik olamayacağını söylüyor."
   },
   "politics_economy.s3_diplomacy": {
     "text": "Aylar süren sessiz diplomasi, yıllarca süren tehditlerin ve nutukların hiç başaramadığını başardı."
   },
   "politics_economy.s3_sustainable": {
-    "text": "Giderek daha az çalışanın giderek daha çok emekliyi desteklediği bir emeklilik sistemi kesinlikle sürdürülebilir değildir."
+    "text": "Birçok ekonomist, giderek daha az çalışanın giderek daha çok emekliyi desteklediği bir emeklilik sisteminin sürdürülebilir olduğundan şüphe duyuyor."
   },
   "mind_behavior.s1_instinct": {
     "text": "İlk içgüdüm kaçmaktı."
@@ -7808,7 +7808,7 @@
     "text": "Bu albümdeki şarkılar çocukluğumun uzun ve ağır yazlarını çağrıştırıyor."
   },
   "mind_behavior.s2_stigma": {
-    "text": "Terapiyle ilgili damga, bir kuşak öncesine göre çok daha az."
+    "text": "Terapiye yönelik toplumsal damgalama, bir kuşak öncesine göre çok daha az."
   },
   "mind_behavior.s3_confirmation_bias": {
     "text": "Doğrulama yanlılığı yüzünden, yalnızca zaten inandığımız şeyi destekleyen gerçekleri fark etme eğilimindeyiz."
@@ -7829,7 +7829,7 @@
     "text": "Mizah, her ciddi konuşmadan kaçmak için kullanılmadığı sürece sağlıklı bir başa çıkma yöntemi olabilir."
   },
   "mind_behavior.s3_grief": {
-    "text": "Yas bir takvime uymaz ve kendini iyi hissetmen gereken doğru bir ay sayısı yoktur."
+    "text": "Yas bir takvime uymaz ve kaç ay sonra kendini iyi hissetmen gerektiğinin doğru bir cevabı yoktur."
   },
   "mind_behavior.s3_perceive": {
     "text": "Bir yabancıyı algılama biçimimiz, tek bir söz söylenmeden çok önce, ilk birkaç saniyede şekillenir."
@@ -7841,7 +7841,7 @@
     "text": "Ben sadece yardım etmeye çalışıyordum."
   },
   "argument_style.s1_digress": {
-    "text": "Konudan sapıyorum, o hâlde sorunuza dönelim."
+    "text": "Konudan saptım, sorunuza dönelim."
   },
   "argument_style.s1_stance": {
     "text": "Bu konudaki duruşun ne?"
@@ -7865,13 +7865,13 @@
     "text": "Fabrika, çalışanlarının güvenliği pahasına üretimi artırdı."
   },
   "argument_style.s2_common_ground": {
-    "text": "İki taraf neredeyse her konuda anlaşamıyor, ama bazı ortak noktalar buldular."
+    "text": "İki taraf neredeyse hiçbir konuda anlaşamıyor, ama bazı ortak noktalar buldular."
   },
   "argument_style.s2_allegedly": {
     "text": "İddiaya göre tablo, müzenin kendi güvenlik görevlilerinden biri tarafından çalındı."
   },
   "argument_style.s2_on_the_verge_of": {
-    "text": "Haberi sonunda duyduğunda gözyaşlarının eşiğindeydi."
+    "text": "Haberi sonunda duyduğunda ağlamanın eşiğindeydi."
   },
   "argument_style.s2_misconception": {
     "text": "Yarasaların tamamen kör olduğu yaygın bir yanlış kanıdır."
@@ -7988,7 +7988,7 @@
     "text": "Görgüsü tamamen kusursuzdu."
   },
   "precise_adjectives.s1_tedious": {
-    "text": "Evrak işleri bitmek bilmeyen, bıktırıcı bir işti."
+    "text": "Evrak işleri bitmek bilmiyordu ve bıktırıcıydı."
   },
   "precise_adjectives.s1_frugal": {
     "text": "Büyükannemle büyükbabam tutumlu bir hayat sürdü."
@@ -8003,7 +8003,7 @@
     "text": "Bu aleni bir yalandı."
   },
   "precise_adjectives.s2_ubiquitous": {
-    "text": "Akıllı telefonlar o kadar her yerde ki yalnızca yokluklarını fark ediyoruz."
+    "text": "Akıllı telefonlar hayatın her yanına o kadar yayıldı ki yalnızca yokluklarını fark ediyoruz."
   },
   "precise_adjectives.s2_oblivious": {
     "text": "Herkesin gittiğinin hiç farkında olmadan konuşmaya devam etti."
@@ -8039,7 +8039,7 @@
     "text": "Gecenin en dokunaklı anı, yaşlı müzisyenin sahneye enstrümanı olmadan çıktığı andı."
   },
   "precise_adjectives.s3_cumbersome": {
-    "text": "Başvuru süreci o kadar hantal ki yardım etmesi amaçlanan insanların çoğu pes ediyor."
+    "text": "Başvuru süreci o kadar hantal ki yardım etmesi beklenen insanların çoğu sonunda pes ediyor."
   },
   "precise_adjectives.s3_elusive": {
     "text": "Mutluluk, peşinden koşanlar için ele geçmez kalır, ama çoğu zaman başka bir şeyle meşgul olanları ziyaret eder."
@@ -8054,7 +8054,7 @@
     "text": "Eleştirmenler ona hemen başyapıt dedi."
   },
   "arts_literature.s1_narrator": {
-    "text": "Anlatıcı bize açıkça yalan söylüyor."
+    "text": "Anlatıcının bize yalan söylediği belli."
   },
   "arts_literature.s1_plot_twist": {
     "text": "O beklenmedik gelişmeyi kimse tahmin etmemişti."
@@ -8072,7 +8072,7 @@
     "text": "Bu salonun akustiği dikkate değer."
   },
   "arts_literature.s1_depict": {
-    "text": "Resimleri sıradan çalışan insanları betimler."
+    "text": "Resimleri sıradan emekçileri betimler."
   },
   "arts_literature.s2_protagonist": {
     "text": "Başkahraman, bütün roman boyunca hiç var olmamış bir mektubu arar."
@@ -8225,7 +8225,7 @@
     "text": "Çiçek hastalığının kökünü kazımak, onlarca yıl süren küresel bir çaba gerektirdi."
   },
   "powerful_verbs.s2_corroborate": {
-    "text": "İki bağımsız tanık, olayları onun anlattığı gibi doğrulayabildi."
+    "text": "İki bağımsız tanık, onun olaylarla ilgili anlattıklarını doğrulayabildi."
   },
   "powerful_verbs.s2_scrutinize": {
     "text": "Gazetecilerin, politikacıların verdiği sözleri didik didik inceleme görevi vardır."

@@ -4,11 +4,11 @@
 
 @words
 @kind word noun
-arts_literature.protagonist|protagonist|main character|başkahraman|ana karakter
+arts_literature.protagonist|protagonist|main character;hero;lead character|başkahraman|ana karakter
 arts_literature.narrator|narrator||anlatıcı|
-arts_literature.plot_twist|plot twist||beklenmedik gelişme|ters köşe
+arts_literature.plot_twist|plot twist|twist;unexpected development|beklenmedik gelişme|ters köşe
 @kind word verb
-arts_literature.depict|depict|portray|betimlemek|resmetmek
+arts_literature.depict|depict|portray;describe|betimlemek|resmetmek
 @kind word noun
 arts_literature.metaphor|metaphor||metafor|eğretileme
 arts_literature.irony|irony||ironi|
@@ -19,32 +19,32 @@ arts_literature.satire|satire||hiciv|yergi
 arts_literature.allegory|allegory||alegori|
 arts_literature.motif|motif||motif|
 @kind word verb
-arts_literature.juxtapose|juxtapose||yan yana koymak|
+arts_literature.juxtapose|juxtapose|put side by side;place side by side|yan yana koymak|
 @kind word noun
 arts_literature.masterpiece|masterpiece||başyapıt|şaheser
 arts_literature.prose|prose||düzyazı|nesir
-arts_literature.verse|verse||dize|manzume
-arts_literature.stanza|stanza||kıta|dörtlük
+arts_literature.verse|verse|poetry;line|nazım|dize;manzume;şiir;kıta
+arts_literature.stanza|stanza||şiir kıtası|kıta;dörtlük
 arts_literature.manuscript|manuscript||el yazması|müsvedde
 @kind word verb
-arts_literature.transcend|transcend|go beyond|aşmak|ötesine geçmek
+arts_literature.transcend|transcend|go beyond;surpass;exceed|aşmak|ötesine geçmek
 @kind word noun
 arts_literature.memoir|memoir||anı kitabı|hatırat
 arts_literature.anthology|anthology||antoloji|seçki
-arts_literature.genre|genre||tür|edebî tür
+arts_literature.genre|genre|literary genre;type|edebî tür|tür
 @kind word adjective
 arts_literature.melancholic|melancholic|melancholy|melankolik|hüzünlü
 @kind word noun
 arts_literature.canon|canon||edebiyat kanonu|
-arts_literature.excerpt|excerpt|extract;passage|alıntı|pasaj
+arts_literature.excerpt|excerpt|extract;passage;quotation;quote|pasaj|alıntı
 @kind word verb
-arts_literature.captivate|captivate|enthrall|büyülemek|
+arts_literature.captivate|captivate|enthrall;fascinate;enchant|büyülemek|
 @kind word noun
 arts_literature.aesthetics|aesthetics||estetik|
 arts_literature.composition|composition||kompozisyon|beste
 arts_literature.brushstroke|brushstroke||fırça darbesi|
 arts_literature.still_life|still life||natürmort|ölü doğa
-arts_literature.sculpture|sculpture||heykel|heykelcilik
+arts_literature.sculpture|sculpture|statue|heykel|heykelcilik
 @kind word verb
 arts_literature.allude_to|allude to|hint at|üstü kapalı değinmek|göndermede bulunmak
 @kind word noun
@@ -60,18 +60,18 @@ arts_literature.overture|overture||uvertür|
 arts_literature.foreshadow|foreshadow||önceden sezdirmek|
 @kind word noun
 arts_literature.rendition|rendition|interpretation|yorum|icra
-arts_literature.connoisseur|connoisseur||sanattan anlayan kişi|erbap;uzman
+arts_literature.connoisseur|connoisseur|expert|işin erbabı|sanattan anlayan kişi;erbap;uzman
 arts_literature.plagiarism|plagiarism||intihal|eser hırsızlığı
 
 @sentences 1
-arts_literature.s1_masterpiece|Critics immediately called it a masterpiece.||Eleştirmenler ona hemen başyapıt dedi.|
-arts_literature.s1_narrator|The narrator is clearly lying to us.||Anlatıcı bize açıkça yalan söylüyor.|
+arts_literature.s1_masterpiece|Critics immediately called it a masterpiece.|Critics called it a masterpiece immediately.|Eleştirmenler ona hemen başyapıt dedi.|
+arts_literature.s1_narrator|The narrator is clearly lying to us.||Anlatıcının bize yalan söylediği belli.|
 arts_literature.s1_plot_twist|Nobody saw that plot twist coming.||O beklenmedik gelişmeyi kimse tahmin etmemişti.|
 arts_literature.s1_sculpture|The sculpture is made of recycled glass.||Heykel geri dönüştürülmüş camdan yapılmış.|
 arts_literature.s1_plagiarism|The student was accused of plagiarism.||Öğrenci intihalle suçlandı.|
 arts_literature.s1_genre|Crime fiction is my favorite genre.|Crime fiction is my favourite genre.|Polisiye en sevdiğim türdür.|
 arts_literature.s1_acoustics|The acoustics in this hall are remarkable.|The acoustics of this hall are remarkable.|Bu salonun akustiği dikkate değer.|
-arts_literature.s1_depict|His paintings depict ordinary working people.||Resimleri sıradan çalışan insanları betimler.|
+arts_literature.s1_depict|His paintings depict ordinary working people.||Resimleri sıradan emekçileri betimler.|
 
 @sentences 2
 arts_literature.s2_protagonist|The protagonist spends the whole novel searching for a letter that never existed.||Başkahraman, bütün roman boyunca hiç var olmamış bir mektubu arar.|

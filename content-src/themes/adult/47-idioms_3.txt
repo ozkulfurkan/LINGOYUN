@@ -8,41 +8,41 @@ idioms_3.play_it_by_ear|play it by ear||duruma göre hareket etmek|
 idioms_3.sit_on_the_fence|sit on the fence||tarafsız kalmak|arada kalmak
 idioms_3.throw_in_the_towel|throw in the towel||havlu atmak|pes etmek
 idioms_3.add_fuel_to_the_fire|add fuel to the fire|add fuel to the flames|yangına körükle gitmek|
-idioms_3.go_the_extra_mile|go the extra mile||fazladan çaba göstermek|
+idioms_3.go_the_extra_mile|go the extra mile||fazladan çaba göstermek|elinden gelenin fazlasını yapmak
 idioms_3.get_cold_feet|get cold feet||son anda korkup vazgeçmek|
 idioms_3.turn_a_blind_eye|turn a blind eye||göz yummak|görmezden gelmek
-idioms_3.bend_over_backwards|bend over backwards||elinden geleni ardına koymamak|canla başla uğraşmak
-idioms_3.keep_someone_in_the_loop|keep someone in the loop||gelişmelerden haberdar etmek|
+idioms_3.bend_over_backwards|bend over backwards||canla başla uğraşmak|elinden gelenin fazlasını yapmak
+idioms_3.keep_someone_in_the_loop|keep someone in the loop|keep in the loop|gelişmelerden haberdar etmek|
 idioms_3.read_between_the_lines|read between the lines||satır aralarını okumak|
 idioms_3.steal_the_show|steal the show||bütün ilgiyi üstüne çekmek|
 idioms_3.take_it_with_a_grain_of_salt|take it with a grain of salt|take it with a pinch of salt|ihtiyatla karşılamak|
-idioms_3.the_elephant_in_the_room|the elephant in the room||herkesin görüp konuşmadığı sorun|
+idioms_3.the_elephant_in_the_room|the elephant in the room||herkesin bildiği ama konuşmadığı sorun|herkesin görüp konuşmadığı sorun
 idioms_3.a_double_edged_sword|a double-edged sword||iki ucu keskin bıçak|
 idioms_3.a_slippery_slope|a slippery slope||tehlikeli gidişat|kaygan zemin
-idioms_3.back_to_square_one|back to square one||başa dönmek|en başa dönmek
-idioms_3.be_in_the_same_boat|be in the same boat||aynı gemide olmak|
+idioms_3.back_to_square_one|back to square one|go back to square one;be back to square one|başa dönmek|en başa dönmek
+idioms_3.pass_the_buck|pass the buck|shift the blame|sorumluluğu başkasına atmak|topu başkasına atmak
 idioms_3.break_the_bank|break the bank||bütçeyi sarsmak|
 idioms_3.burn_bridges|burn bridges|burn your bridges|köprüleri yakmak|
 idioms_3.by_the_skin_of_your_teeth|by the skin of your teeth||kıl payı|
 idioms_3.call_the_shots|call the shots||kararları vermek|sözü geçmek
-idioms_3.cross_that_bridge_when_you_come_to_it|cross that bridge when you come to it||zamanı gelince düşünmek|
-idioms_3.cut_to_the_chase|cut to the chase||sadede gelmek|
+idioms_3.cross_that_bridge_when_you_come_to_it|cross that bridge when you come to it|cross that bridge when you get to it|zamanı gelince düşünmek|
+idioms_3.cut_to_the_chase|cut to the chase|get to the point|sadede gelmek|
 idioms_3.face_the_music|face the music||yaptığının sonucuna katlanmak|
 idioms_3.fall_on_deaf_ears|fall on deaf ears||duymazdan gelinmek|kulak ardı edilmek
 idioms_3.get_the_ball_rolling|get the ball rolling||işi başlatmak|
 idioms_3.go_down_in_flames|go down in flames||tam bir fiyaskoyla bitmek|
 idioms_3.have_an_axe_to_grind|have an axe to grind|have an ax to grind|kişisel bir çıkarı olmak|
-idioms_3.jump_on_the_bandwagon|jump on the bandwagon||modaya uymak|
+idioms_3.jump_on_the_bandwagon|jump on the bandwagon||akıma kapılmak|modaya uymak
 idioms_3.keep_a_low_profile|keep a low profile||göze batmamak|
 idioms_3.leave_no_stone_unturned|leave no stone unturned||bakmadık yer bırakmamak|
 idioms_3.lose_your_touch|lose your touch||eski becerisini yitirmek|
 idioms_3.move_the_goalposts|move the goalposts||oyunun ortasında kuralı değiştirmek|
 idioms_3.off_the_record|off the record||kayıt dışı|aramızda kalsın
-idioms_3.on_the_same_page|on the same page||aynı fikirde olmak|
+idioms_3.on_the_same_page|on the same page|be on the same page|aynı fikirde olmak|
 idioms_3.rock_the_boat|rock the boat||düzeni bozmak|
 idioms_3.rub_salt_in_the_wound|rub salt in the wound||yaraya tuz basmak|
 idioms_3.the_devil_is_in_the_details|the devil is in the details||şeytan ayrıntıda gizlidir|
-idioms_3.the_writing_on_the_wall|the writing on the wall||kötü sonun habercisi|
+idioms_3.the_writing_on_the_wall|the writing on the wall|the handwriting on the wall|kötü sonun habercisi|
 idioms_3.up_in_the_air|up in the air||henüz belli değil|belirsiz
 
 @sentences 1

@@ -6628,8 +6628,8 @@
     "text": "düşünceli"
   },
   "relationships.break_up_with": {
-    "text": "ayrılmak",
-    "alt": ["ilişkiyi bitirmek"]
+    "text": "sevgilisinden ayrılmak",
+    "alt": ["ayrılmak", "ilişkiyi bitirmek"]
   },
   "relationships.acquaintance": {
     "text": "tanıdık"
@@ -6704,7 +6704,7 @@
   },
   "relationships.look_up_to": {
     "text": "örnek almak",
-    "alt": ["saygı duymak"]
+    "alt": ["saygı duymak", "hayran olmak"]
   },
   "relationships.misunderstanding": {
     "text": "yanlış anlaşılma",
@@ -6742,15 +6742,16 @@
     "text": "ruh eşi"
   },
   "relationships.take_for_granted": {
-    "text": "kıymetini bilmemek"
+    "text": "kıymetini bilmemek",
+    "alt": ["değerini bilmemek", "doğal karşılamak"]
   },
   "digital_future.artificial_intelligence": {
     "text": "yapay zekâ",
     "alt": ["yapay zeka"]
   },
   "digital_future.install": {
-    "text": "kurmak",
-    "alt": ["yüklemek"]
+    "text": "program kurmak",
+    "alt": ["kurmak", "yüklemek"]
   },
   "digital_future.device": {
     "text": "cihaz",
@@ -6767,14 +6768,15 @@
     "text": "donanım"
   },
   "digital_future.crash": {
-    "text": "çökmek"
+    "text": "çökmek (bilgisayar)",
+    "alt": ["çökmek"]
   },
   "digital_future.security_update": {
     "text": "güvenlik güncellemesi"
   },
   "digital_future.backup": {
-    "text": "yedek",
-    "alt": ["yedekleme"]
+    "text": "yedek kopya",
+    "alt": ["yedek", "yedekleme"]
   },
   "digital_future.back_up": {
     "text": "yedeklemek",
@@ -6787,8 +6789,8 @@
     "text": "kullanıcı"
   },
   "digital_future.outdated": {
-    "text": "modası geçmiş",
-    "alt": ["eski", "güncelliğini yitirmiş"]
+    "text": "güncelliğini yitirmiş",
+    "alt": ["modası geçmiş", "eskimiş"]
   },
   "digital_future.data_breach": {
     "text": "veri sızıntısı",
@@ -6816,8 +6818,8 @@
     "alt": ["inovasyon"]
   },
   "digital_future.cutting_edge": {
-    "text": "en son teknoloji",
-    "alt": ["son teknoloji"]
+    "text": "son teknoloji ürünü",
+    "alt": ["en son teknoloji", "son teknoloji"]
   },
   "digital_future.invention": {
     "text": "icat",
@@ -6899,8 +6901,8 @@
     "text": "müşteri sadakati"
   },
   "business_marketing.expand": {
-    "text": "büyümek",
-    "alt": ["genişlemek"]
+    "text": "genişlemek",
+    "alt": ["büyümek"]
   },
   "business_marketing.market_share": {
     "text": "pazar payı"
@@ -6950,7 +6952,7 @@
   },
   "business_marketing.shareholder": {
     "text": "hissedar",
-    "alt": ["ortak"]
+    "alt": ["pay sahibi"]
   },
   "business_marketing.warehouse": {
     "text": "depo",
@@ -6958,7 +6960,7 @@
   },
   "business_marketing.outsource": {
     "text": "dışarıya yaptırmak",
-    "alt": ["taşerona vermek"]
+    "alt": ["taşerona vermek", "dış kaynak kullanmak"]
   },
   "business_marketing.wholesale": {
     "text": "toptan satış",
@@ -6969,8 +6971,8 @@
     "alt": ["perakende satış"]
   },
   "business_marketing.break_even": {
-    "text": "başa baş gelmek",
-    "alt": ["ne kâr ne zarar etmek"]
+    "text": "başa baş noktasına ulaşmak",
+    "alt": ["başa baş gelmek", "ne kâr ne zarar etmek"]
   },
   "business_marketing.warranty": {
     "text": "garanti"
@@ -6994,7 +6996,8 @@
     "text": "rekabetçi"
   },
   "business_marketing.franchise": {
-    "text": "bayilik"
+    "text": "bayilik",
+    "alt": ["franchise", "isim hakkı"]
   },
   "business_marketing.place_an_order": {
     "text": "sipariş vermek"
@@ -7024,7 +7027,7 @@
   },
   "phrasal_verbs.come_across": {
     "text": "tesadüfen rastlamak",
-    "alt": ["rastlamak"]
+    "alt": ["rastlamak", "tesadüfen karşılaşmak", "tesadüfen bulmak"]
   },
   "phrasal_verbs.put_off": {
     "text": "ertelemek"
@@ -7034,8 +7037,8 @@
     "alt": ["gerçekleştirmek"]
   },
   "phrasal_verbs.come_up_with": {
-    "text": "aklına gelmek",
-    "alt": ["bulmak"]
+    "text": "fikir bulmak",
+    "alt": ["bulmak", "akıl etmek"]
   },
   "phrasal_verbs.get_over": {
     "text": "atlatmak",
@@ -7058,24 +7061,24 @@
     "alt": ["incelemek"]
   },
   "phrasal_verbs.figure_out": {
-    "text": "anlamak",
-    "alt": ["çözmek"]
+    "text": "çözmek",
+    "alt": ["anlamak", "işin içinden çıkmak"]
   },
   "phrasal_verbs.end_up": {
-    "text": "kendini bulmak",
-    "alt": ["sonunda varmak"]
+    "text": "sonunda kendini bir durumda bulmak",
+    "alt": ["sonunda bir yere varmak"]
   },
   "phrasal_verbs.run_into": {
     "text": "tesadüfen karşılaşmak",
-    "alt": ["karşılaşmak"]
+    "alt": ["karşılaşmak", "tesadüfen rastlamak"]
   },
   "phrasal_verbs.give_in": {
     "text": "pes etmek",
     "alt": ["boyun eğmek"]
   },
   "phrasal_verbs.hold_on": {
-    "text": "beklemek",
-    "alt": ["hatta kalmak"]
+    "text": "biraz beklemek",
+    "alt": ["beklemek", "hatta beklemek"]
   },
   "phrasal_verbs.take_over": {
     "text": "devralmak",
@@ -7105,8 +7108,8 @@
     "alt": ["başından atmak"]
   },
   "phrasal_verbs.go_through": {
-    "text": "yaşamak",
-    "alt": ["başından geçmek"]
+    "text": "zor bir dönemden geçmek",
+    "alt": ["yaşamak"]
   },
   "phrasal_verbs.keep_up_with": {
     "text": "ayak uydurmak",
@@ -7142,11 +7145,11 @@
   },
   "phrasal_verbs.settle_down": {
     "text": "yerleşip düzen kurmak",
-    "alt": ["yuva kurmak"]
+    "alt": ["yuva kurmak", "sakinleşmek"]
   },
   "phrasal_verbs.sort_out": {
     "text": "halletmek",
-    "alt": ["yoluna koymak"]
+    "alt": ["yoluna koymak", "çözmek"]
   },
   "phrasal_verbs.stick_to": {
     "text": "bağlı kalmak",
@@ -7174,22 +7177,24 @@
     "text": "beklentiyi karşılamak"
   },
   "academic_language.hypothesis": {
-    "text": "hipotez"
+    "text": "hipotez",
+    "alt": ["varsayım"]
   },
   "academic_language.imply": {
-    "text": "ima etmek"
+    "text": "ima etmek",
+    "alt": ["işaret etmek", "anlamına gelmek"]
   },
   "academic_language.empirical": {
     "text": "deneye dayalı",
     "alt": ["ampirik", "deneysel"]
   },
   "academic_language.assumption": {
-    "text": "kabul",
-    "alt": ["ön kabul", "varsayım"]
+    "text": "varsayım",
+    "alt": ["kabul", "ön kabul"]
   },
   "academic_language.infer": {
     "text": "çıkarım yapmak",
-    "alt": ["çıkarsamak"]
+    "alt": ["çıkarsamak", "sonuç çıkarmak"]
   },
   "academic_language.findings": {
     "text": "bulgular"
@@ -7198,7 +7203,8 @@
     "text": "kapsamlı"
   },
   "academic_language.framework": {
-    "text": "çerçeve"
+    "text": "kavramsal çerçeve",
+    "alt": ["çerçeve"]
   },
   "academic_language.emphasize": {
     "text": "vurgulamak"
@@ -7220,8 +7226,8 @@
     "alt": ["ilişki"]
   },
   "academic_language.ambiguous": {
-    "text": "belirsiz",
-    "alt": ["muğlak"]
+    "text": "muğlak",
+    "alt": ["belirsiz"]
   },
   "academic_language.causation": {
     "text": "nedensellik"
@@ -7231,13 +7237,14 @@
   },
   "academic_language.implication": {
     "text": "olası sonuç",
-    "alt": ["çıkarım"]
+    "alt": ["muhtemel sonuç"]
   },
   "academic_language.coherent": {
     "text": "tutarlı"
   },
   "academic_language.acknowledge": {
-    "text": "kabul etmek"
+    "text": "kabul etmek",
+    "alt": ["doğruluğunu kabul etmek"]
   },
   "academic_language.limitation": {
     "text": "sınırlılık",
@@ -7268,7 +7275,7 @@
   },
   "academic_language.substantial": {
     "text": "hatırı sayılır",
-    "alt": ["önemli ölçüde"]
+    "alt": ["önemli", "kayda değer"]
   },
   "academic_language.criterion": {
     "text": "ölçüt",
@@ -7318,7 +7325,7 @@
   },
   "character_nuance.assertive": {
     "text": "kendinden emin ve kararlı",
-    "alt": ["girişken"]
+    "alt": ["hakkını savunan"]
   },
   "character_nuance.arrogant": {
     "text": "kibirli",
@@ -7333,12 +7340,12 @@
     "alt": ["dürüstlük"]
   },
   "character_nuance.resilient": {
-    "text": "dirençli",
-    "alt": ["zorluklara dayanıklı"]
+    "text": "zorluklara dayanıklı",
+    "alt": ["dirençli"]
   },
   "character_nuance.meticulous": {
     "text": "titiz",
-    "alt": ["kılı kırk yaran"]
+    "alt": ["kılı kırk yaran", "özenli"]
   },
   "character_nuance.exaggerate": {
     "text": "abartmak"
@@ -7378,12 +7385,12 @@
     "alt": ["faydacı"]
   },
   "character_nuance.temper": {
-    "text": "öfke eğilimi",
-    "alt": ["huy"]
+    "text": "sinirli mizaç",
+    "alt": ["huy", "öfke"]
   },
   "character_nuance.conscientious": {
     "text": "işini özenle yapan",
-    "alt": ["vicdanlı"]
+    "alt": ["vicdanlı", "titiz"]
   },
   "character_nuance.eccentric": {
     "text": "eksantrik",
@@ -7406,16 +7413,16 @@
     "alt": ["huysuz"]
   },
   "character_nuance.trait": {
-    "text": "özellik",
-    "alt": ["kişilik özelliği"]
+    "text": "kişilik özelliği",
+    "alt": ["özellik"]
   },
   "character_nuance.tenacious": {
     "text": "azimli",
     "alt": ["inatçı"]
   },
   "character_nuance.complacent": {
-    "text": "hâlinden fazla memnun",
-    "alt": ["rehavete kapılmış"]
+    "text": "rehavete kapılmış",
+    "alt": ["hâlinden fazla memnun"]
   },
   "character_nuance.vindictive": {
     "text": "kindar",
@@ -7458,16 +7465,16 @@
     "text": "ikiyüzlülük"
   },
   "character_nuance.easygoing": {
-    "text": "rahat",
-    "alt": ["uysal"]
+    "text": "rahat tavırlı",
+    "alt": ["rahat", "uysal"]
   },
   "character_nuance.level_headed": {
     "text": "aklı başında",
     "alt": ["soğukkanlı"]
   },
   "character_nuance.self_conscious": {
-    "text": "çekingen",
-    "alt": ["dikkat çekmekten rahatsız"]
+    "text": "dikkat çekmekten rahatsız",
+    "alt": ["çekingen", "sıkılgan"]
   },
   "politics_economy.legislation": {
     "text": "mevzuat",
@@ -7488,8 +7495,8 @@
     "text": "seçim bölgesi"
   },
   "politics_economy.enforce": {
-    "text": "yürürlüğe koyup uygulatmak",
-    "alt": ["uygulatmak"]
+    "text": "uygulanmasını sağlamak",
+    "alt": ["uygulatmak", "zorla uygulatmak"]
   },
   "politics_economy.coalition": {
     "text": "koalisyon"
@@ -7505,8 +7512,8 @@
     "text": "egemenlik"
   },
   "politics_economy.abolish": {
-    "text": "kaldırmak",
-    "alt": ["yürürlükten kaldırmak"]
+    "text": "yürürlükten kaldırmak",
+    "alt": ["kaldırmak"]
   },
   "politics_economy.diplomacy": {
     "text": "diplomasi"
@@ -7611,8 +7618,8 @@
     "text": "algı"
   },
   "mind_behavior.evoke": {
-    "text": "uyandırmak",
-    "alt": ["çağrıştırmak"]
+    "text": "çağrıştırmak",
+    "alt": ["uyandırmak", "akla getirmek"]
   },
   "mind_behavior.overwhelmed": {
     "text": "bunalmış",
@@ -7655,8 +7662,8 @@
     "alt": ["irrasyonel"]
   },
   "mind_behavior.stigma": {
-    "text": "damga",
-    "alt": ["toplumsal damga"]
+    "text": "toplumsal damga",
+    "alt": ["damga", "damgalanma"]
   },
   "mind_behavior.manipulate": {
     "text": "manipüle etmek",
@@ -7728,7 +7735,8 @@
     "alt": ["yerinde duramayan"]
   },
   "mind_behavior.confirmation_bias": {
-    "text": "doğrulama yanlılığı"
+    "text": "doğrulama yanlılığı",
+    "alt": ["onaylama yanlılığı", "teyit yanlılığı"]
   },
   "mind_behavior.perceive": {
     "text": "algılamak"
@@ -7767,7 +7775,7 @@
   },
   "argument_style.fallacy": {
     "text": "mantık hatası",
-    "alt": ["safsata"]
+    "alt": ["safsata", "yanlış kanı"]
   },
   "argument_style.allegedly": {
     "text": "iddiaya göre",
@@ -7786,8 +7794,8 @@
     "alt": ["hatırına"]
   },
   "argument_style.concede": {
-    "text": "doğru olduğunu teslim etmek",
-    "alt": ["kabullenmek"]
+    "text": "istemeyerek kabul etmek",
+    "alt": ["kabullenmek", "teslim etmek"]
   },
   "argument_style.premise": {
     "text": "öncül",
@@ -7857,8 +7865,8 @@
     "alt": ["ortak zemin"]
   },
   "argument_style.albeit": {
-    "text": "her ne kadar",
-    "alt": ["da olsa"]
+    "text": "her ne kadar ... olsa da",
+    "alt": ["her ne kadar", "da olsa"]
   },
   "argument_style.let_alone": {
     "text": "şöyle dursun",
@@ -7866,7 +7874,7 @@
   },
   "argument_style.nonetheless": {
     "text": "yine de",
-    "alt": ["bununla birlikte"]
+    "alt": ["bununla birlikte", "bununla beraber", "buna rağmen"]
   },
   "argument_style.justify": {
     "text": "haklı çıkarmak",
@@ -7886,7 +7894,7 @@
   },
   "argument_style.that_being_said": {
     "text": "bununla beraber",
-    "alt": ["bunu söylemişken"]
+    "alt": ["bununla birlikte", "yine de"]
   },
   "argument_style.thereby": {
     "text": "böylece",
@@ -7921,7 +7929,8 @@
     "text": "yangına körükle gitmek"
   },
   "idioms_3.go_the_extra_mile": {
-    "text": "fazladan çaba göstermek"
+    "text": "fazladan çaba göstermek",
+    "alt": ["elinden gelenin fazlasını yapmak"]
   },
   "idioms_3.get_cold_feet": {
     "text": "son anda korkup vazgeçmek"
@@ -7931,8 +7940,8 @@
     "alt": ["görmezden gelmek"]
   },
   "idioms_3.bend_over_backwards": {
-    "text": "elinden geleni ardına koymamak",
-    "alt": ["canla başla uğraşmak"]
+    "text": "canla başla uğraşmak",
+    "alt": ["elinden gelenin fazlasını yapmak"]
   },
   "idioms_3.keep_someone_in_the_loop": {
     "text": "gelişmelerden haberdar etmek"
@@ -7947,7 +7956,8 @@
     "text": "ihtiyatla karşılamak"
   },
   "idioms_3.the_elephant_in_the_room": {
-    "text": "herkesin görüp konuşmadığı sorun"
+    "text": "herkesin bildiği ama konuşmadığı sorun",
+    "alt": ["herkesin görüp konuşmadığı sorun"]
   },
   "idioms_3.a_double_edged_sword": {
     "text": "iki ucu keskin bıçak"
@@ -7959,9 +7969,6 @@
   "idioms_3.back_to_square_one": {
     "text": "başa dönmek",
     "alt": ["en başa dönmek"]
-  },
-  "idioms_3.be_in_the_same_boat": {
-    "text": "aynı gemide olmak"
   },
   "idioms_3.break_the_bank": {
     "text": "bütçeyi sarsmak"
@@ -7999,7 +8006,8 @@
     "text": "kişisel bir çıkarı olmak"
   },
   "idioms_3.jump_on_the_bandwagon": {
-    "text": "modaya uymak"
+    "text": "akıma kapılmak",
+    "alt": ["modaya uymak"]
   },
   "idioms_3.keep_a_low_profile": {
     "text": "göze batmamak"
@@ -8038,14 +8046,14 @@
   },
   "precise_adjectives.ubiquitous": {
     "text": "her yerde bulunan",
-    "alt": ["her yerde karşımıza çıkan"]
+    "alt": ["her yerde karşımıza çıkan", "her yere yayılmış"]
   },
   "precise_adjectives.ephemeral": {
     "text": "gelip geçici",
     "alt": ["kısa ömürlü"]
   },
   "precise_adjectives.meager": {
-    "text": "yetersiz derecede az",
+    "text": "çok az ve yetersiz",
     "alt": ["kıt"]
   },
   "precise_adjectives.lucid": {
@@ -8069,8 +8077,8 @@
     "alt": ["insan canlısı"]
   },
   "precise_adjectives.reticent": {
-    "text": "ağzı sıkı",
-    "alt": ["az konuşan"]
+    "text": "az konuşan",
+    "alt": ["ağzı sıkı"]
   },
   "precise_adjectives.frugal": {
     "text": "tutumlu"
@@ -8138,8 +8146,8 @@
     "text": "pürüzsüz"
   },
   "precise_adjectives.staunch": {
-    "text": "sıkı",
-    "alt": ["sarsılmaz"]
+    "text": "sadık ve sarsılmaz",
+    "alt": ["sıkı", "sarsılmaz"]
   },
   "precise_adjectives.superficial": {
     "text": "yüzeysel"
@@ -8162,15 +8170,15 @@
   },
   "precise_adjectives.unassuming": {
     "text": "gösterişsiz",
-    "alt": ["iddiasız"]
+    "alt": ["iddiasız", "mütevazı"]
   },
   "precise_adjectives.verbose": {
     "text": "lafı uzatan",
     "alt": ["gereksiz uzun"]
   },
   "precise_adjectives.zealous": {
-    "text": "gayretli",
-    "alt": ["ateşli"]
+    "text": "ateşli",
+    "alt": ["aşırı hevesli"]
   },
   "precise_adjectives.blatant": {
     "text": "aleni",
@@ -8239,12 +8247,12 @@
     "alt": ["nesir"]
   },
   "arts_literature.verse": {
-    "text": "dize",
-    "alt": ["manzume"]
+    "text": "nazım",
+    "alt": ["dize", "manzume", "şiir", "kıta"]
   },
   "arts_literature.stanza": {
-    "text": "kıta",
-    "alt": ["dörtlük"]
+    "text": "şiir kıtası",
+    "alt": ["kıta", "dörtlük"]
   },
   "arts_literature.manuscript": {
     "text": "el yazması",
@@ -8263,8 +8271,8 @@
     "alt": ["seçki"]
   },
   "arts_literature.genre": {
-    "text": "tür",
-    "alt": ["edebî tür"]
+    "text": "edebî tür",
+    "alt": ["tür"]
   },
   "arts_literature.melancholic": {
     "text": "melankolik",
@@ -8274,8 +8282,8 @@
     "text": "edebiyat kanonu"
   },
   "arts_literature.excerpt": {
-    "text": "alıntı",
-    "alt": ["pasaj"]
+    "text": "pasaj",
+    "alt": ["alıntı"]
   },
   "arts_literature.captivate": {
     "text": "büyülemek"
@@ -8331,8 +8339,8 @@
     "alt": ["icra"]
   },
   "arts_literature.connoisseur": {
-    "text": "sanattan anlayan kişi",
-    "alt": ["erbap", "uzman"]
+    "text": "işin erbabı",
+    "alt": ["sanattan anlayan kişi", "erbap", "uzman"]
   },
   "arts_literature.plagiarism": {
     "text": "intihal",
@@ -8369,8 +8377,8 @@
     "text": "erdem"
   },
   "philosophy_ethics.vice": {
-    "text": "kötü alışkanlık",
-    "alt": ["ahlaksızlık"]
+    "text": "erdemsizlik",
+    "alt": ["kötü alışkanlık", "ahlaksızlık"]
   },
   "philosophy_ethics.conscience": {
     "text": "vicdan"
@@ -8435,11 +8443,11 @@
   },
   "philosophy_ethics.quandary": {
     "text": "açmaz",
-    "alt": ["çıkmaz"]
+    "alt": ["çıkmaz", "ikilem"]
   },
   "philosophy_ethics.uphold": {
-    "text": "desteklemek",
-    "alt": ["korumak"]
+    "text": "savunup korumak",
+    "alt": ["desteklemek", "korumak"]
   },
   "philosophy_ethics.repercussion": {
     "text": "olumsuz yansıma",
@@ -8547,19 +8555,20 @@
     "text": "harekete geçirmek"
   },
   "powerful_verbs.hamper": {
-    "text": "engel olmak",
-    "alt": ["köstek olmak"]
+    "text": "köstek olmak",
+    "alt": ["engel olmak", "engellemek"]
   },
   "powerful_verbs.instigate": {
     "text": "kışkırtmak",
     "alt": ["başlatmak"]
   },
   "powerful_verbs.mitigate": {
-    "text": "etkisini azaltmak"
+    "text": "etkisini azaltmak",
+    "alt": ["hafifletmek"]
   },
   "powerful_verbs.obliterate": {
     "text": "tamamen silmek",
-    "alt": ["yerle bir etmek"]
+    "alt": ["yerle bir etmek", "yok etmek"]
   },
   "powerful_verbs.permeate": {
     "text": "içine işlemek",
@@ -8571,7 +8580,7 @@
   },
   "powerful_verbs.preclude": {
     "text": "olanaksız kılmak",
-    "alt": ["önüne geçmek"]
+    "alt": ["önüne geçmek", "engel olmak"]
   },
   "powerful_verbs.procure": {
     "text": "temin etmek",
@@ -8601,11 +8610,12 @@
     "alt": ["israf etmek"]
   },
   "powerful_verbs.stifle": {
-    "text": "boğmak"
+    "text": "boğmak",
+    "alt": ["bastırmak"]
   },
   "powerful_verbs.substantiate": {
     "text": "kanıtlarla desteklemek",
-    "alt": ["kanıtlamak"]
+    "alt": ["kanıtlamak", "doğrulamak"]
   },
   "powerful_verbs.supersede": {
     "text": "yerine geçmek",
@@ -8620,7 +8630,7 @@
   },
   "powerful_verbs.thwart": {
     "text": "suya düşürmek",
-    "alt": ["engellemek"]
+    "alt": ["engellemek", "engel olmak"]
   },
   "powerful_verbs.underpin": {
     "text": "temelini oluşturmak"
@@ -8632,5 +8642,9 @@
   "powerful_verbs.yearn_for": {
     "text": "hasretini çekmek",
     "alt": ["özlemini çekmek"]
+  },
+  "idioms_3.pass_the_buck": {
+    "text": "sorumluluğu başkasına atmak",
+    "alt": ["topu başkasına atmak"]
   }
 }

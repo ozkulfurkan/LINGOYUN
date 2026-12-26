@@ -18528,12 +18528,6 @@
     "ageGroups": ["adult"]
   },
   {
-    "id": "idioms_3.be_in_the_same_boat",
-    "topic": "idioms_3",
-    "kind": "idiom",
-    "ageGroups": ["adult"]
-  },
-  {
     "id": "idioms_3.break_the_bank",
     "topic": "idioms_3",
     "kind": "idiom",
@@ -20509,6 +20503,12 @@
     "id": "powerful_verbs.s3_elicit",
     "topic": "powerful_verbs",
     "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.pass_the_buck",
+    "topic": "idioms_3",
+    "kind": "idiom",
     "ageGroups": ["adult"]
   }
 ]

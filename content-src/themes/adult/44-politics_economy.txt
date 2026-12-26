@@ -12,7 +12,7 @@ politics_economy.policy|policy||politika|
 politics_economy.referendum|referendum||referandum|halk oylaması
 politics_economy.constituency|constituency|electoral district|seçim bölgesi|
 @kind word verb
-politics_economy.enforce|enforce||yürürlüğe koyup uygulatmak|uygulatmak
+politics_economy.enforce|enforce||uygulanmasını sağlamak|uygulatmak;zorla uygulatmak
 @kind word noun
 politics_economy.coalition|coalition||koalisyon|
 @kind word adjective
@@ -21,12 +21,12 @@ politics_economy.unprecedented|unprecedented||eşi görülmemiş|emsalsiz
 politics_economy.opposition|opposition||muhalefet|
 politics_economy.sovereignty|sovereignty||egemenlik|
 @kind word verb
-politics_economy.abolish|abolish||kaldırmak|yürürlükten kaldırmak
+politics_economy.abolish|abolish|repeal|yürürlükten kaldırmak|kaldırmak
 @kind word noun
 politics_economy.diplomacy|diplomacy||diplomasi|
 politics_economy.treaty|treaty||antlaşma|
 @kind word verb
-politics_economy.ratify|ratify||onaylamak|
+politics_economy.ratify|ratify|approve|onaylamak|
 @kind word noun
 politics_economy.sanction|sanction||yaptırım|
 politics_economy.ideology|ideology||ideoloji|
@@ -45,14 +45,14 @@ politics_economy.privatize|privatize|privatise|özelleştirmek|
 @kind word noun
 politics_economy.austerity|austerity||kemer sıkma|kemer sıkma politikası
 politics_economy.subsidy|subsidy||sübvansiyon|devlet desteği
-politics_economy.deficit|deficit||bütçe açığı|açık
+politics_economy.deficit|deficit|budget deficit|bütçe açığı|açık
 @kind word verb
 politics_economy.deregulate|deregulate||kuralları gevşetmek|serbestleştirmek
 @kind word noun
 politics_economy.unrest|unrest|turmoil|huzursuzluk|kargaşa
 politics_economy.inequality|inequality||eşitsizlik|
 @kind word verb
-politics_economy.advocate|advocate||savunmak|
+politics_economy.advocate|advocate|defend;support|savunmak|
 @kind word noun
 politics_economy.welfare|welfare||sosyal yardım|refah
 politics_economy.infrastructure|infrastructure||altyapı|
@@ -60,7 +60,7 @@ politics_economy.taxpayer|taxpayer||vergi mükellefi|
 @kind word adjective
 politics_economy.volatile|volatile|unstable|istikrarsız|değişken
 @kind word verb
-politics_economy.curb|curb|restrain|dizginlemek|sınırlamak
+politics_economy.curb|curb|restrain;rein in;limit|dizginlemek|sınırlamak
 @kind word noun
 politics_economy.monopoly|monopoly||tekel|
 politics_economy.lobbyist|lobbyist||lobici|
@@ -82,7 +82,7 @@ politics_economy.s1_infrastructure|The country needs better digital infrastructu
 
 @sentences 2
 politics_economy.s2_unprecedented|The government took unprecedented measures to protect small businesses during the crisis.||Hükümet, kriz sırasında küçük işletmeleri korumak için eşi görülmemiş önlemler aldı.|
-politics_economy.s2_allocate|Parliament voted to allocate more money to rural schools and clinics.||Meclis, kırsaldaki okul ve kliniklere daha fazla para ayrılması yönünde oy kullandı.|
+politics_economy.s2_allocate|Parliament voted to allocate more money to rural schools and clinics.||Meclis, kırsaldaki okul ve kliniklere daha fazla para ayrılması yönünde oy kullandı.||schools;clinics
 politics_economy.s2_enforce|It is one thing to pass a law and quite another to enforce it.|It's one thing to pass a law and quite another to enforce it.|Bir yasa çıkarmak başka, onu uygulatmak bambaşka bir şeydir.|
 politics_economy.s2_subsidy|Without the subsidy, many farmers would have had to sell their land.||Sübvansiyon olmasaydı birçok çiftçi toprağını satmak zorunda kalırdı.|
 politics_economy.s2_curb|The central bank raised interest rates in an attempt to curb inflation.||Merkez bankası, enflasyonu dizginlemek amacıyla faiz oranlarını artırdı.|
@@ -93,9 +93,9 @@ politics_economy.s2_transparency|Citizens are demanding greater transparency abo
 @sentences 3
 politics_economy.s3_recession|Economists warned that raising taxes too quickly could push the country into a recession that would last for years.|Economists warned that raising taxes too quickly could push the country into a recession lasting for years.|Ekonomistler, vergileri çok hızlı artırmanın ülkeyi yıllarca sürecek bir resesyona sürükleyebileceği konusunda uyardı.|
 politics_economy.s3_inequality|Unless we tackle inequality in education, no amount of economic growth will make society genuinely fair.||Eğitimdeki eşitsizlikle mücadele etmedikçe hiçbir ekonomik büyüme toplumu gerçekten adil yapmaz.|
-politics_economy.s3_impose|The neighboring states agreed to impose a sanction on any company that continued to trade in illegal weapons.|The neighbouring states agreed to impose a sanction on any company that continued to trade in illegal weapons.|Komşu devletler, yasa dışı silah ticaretine devam eden her şirkete yaptırım uygulama konusunda anlaştı.|
+politics_economy.s3_impose|The neighboring states agreed to impose sanctions on any company that continued to trade in illegal weapons.|The neighbouring states agreed to impose sanctions on any company that continued to trade in illegal weapons.|Komşu devletler, yasa dışı silah ticaretine devam eden her şirkete yaptırım uygulama konusunda anlaştı.|
 politics_economy.s3_grassroots_movement|What began as a small grassroots movement in one village has changed environmental policy across the whole continent.||Tek bir köyde küçük bir taban hareketi olarak başlayan şey, bütün kıtada çevre politikasını değiştirdi.|
-politics_economy.s3_privatize|Critics argue that the decision to privatize the railways led to higher fares and fewer trains in remote areas.||Eleştirenler, demiryollarını özelleştirme kararının daha yüksek ücretlere ve ücra bölgelerde daha az trene yol açtığını savunuyor.|
-politics_economy.s3_accountability|There can be no real accountability as long as the people who investigate the police are police officers themselves.||Polisi soruşturan kişiler de polis olduğu sürece gerçek bir hesap verebilirlik olamaz.|
+politics_economy.s3_privatize|Critics argue that the decision to privatize the railroads led to higher fares and fewer trains in remote areas.|Critics argue that the decision to privatize the railways led to higher fares and fewer trains in remote areas.|Eleştirenler, demiryollarını özelleştirme kararının daha yüksek ücretlere ve ücra bölgelerde daha az trene yol açtığını savunuyor.|
+politics_economy.s3_accountability|Critics say there can be no real accountability as long as the people who investigate the police are police officers themselves.||Eleştirenler, polisi soruşturan kişiler de polis olduğu sürece gerçek bir hesap verebilirlik olamayacağını söylüyor.|
 politics_economy.s3_diplomacy|Months of quiet diplomacy achieved what years of threats and public speeches had completely failed to do.||Aylar süren sessiz diplomasi, yıllarca süren tehditlerin ve nutukların hiç başaramadığını başardı.|
-politics_economy.s3_sustainable|A pension system in which ever fewer workers support ever more retired people is simply not sustainable.||Giderek daha az çalışanın giderek daha çok emekliyi desteklediği bir emeklilik sistemi kesinlikle sürdürülebilir değildir.|
+politics_economy.s3_sustainable|Many economists doubt that a pension system in which ever fewer workers support ever more retired people is sustainable.||Birçok ekonomist, giderek daha az çalışanın giderek daha çok emekliyi desteklediği bir emeklilik sisteminin sürdürülebilir olduğundan şüphe duyuyor.|

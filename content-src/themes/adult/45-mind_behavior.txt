@@ -6,7 +6,7 @@
 @kind word noun
 mind_behavior.perception|perception||algı|
 @kind word verb
-mind_behavior.evoke|evoke||uyandırmak|çağrıştırmak
+mind_behavior.evoke|evoke|call to mind;bring to mind|çağrıştırmak|uyandırmak;akla getirmek
 @kind word adjective
 mind_behavior.overwhelmed|overwhelmed||bunalmış|altında ezilmiş
 @kind word noun
@@ -15,7 +15,7 @@ mind_behavior.subconscious|subconscious||bilinçaltı|
 @kind word verb
 mind_behavior.reinforce|reinforce|strengthen|pekiştirmek|güçlendirmek
 @kind word noun
-mind_behavior.self_esteem|self-esteem||öz saygı|özgüven
+mind_behavior.self_esteem|self-esteem|self-respect|öz saygı|özgüven
 @kind word adjective
 mind_behavior.subtle|subtle||belli belirsiz|ince
 @kind word noun
@@ -24,11 +24,11 @@ mind_behavior.impulse|impulse|urge|dürtü|ani istek
 @kind word verb
 mind_behavior.suppress|suppress|repress|bastırmak|
 @kind word noun
-mind_behavior.coping_mechanism|coping mechanism||başa çıkma yöntemi|başa çıkma mekanizması
+mind_behavior.coping_mechanism|coping mechanism|coping strategy;coping method|başa çıkma yöntemi|başa çıkma mekanizması
 @kind word adjective
-mind_behavior.irrational|irrational||mantık dışı|irrasyonel
+mind_behavior.irrational|irrational|illogical|mantık dışı|irrasyonel
 @kind word noun
-mind_behavior.stigma|stigma||damga|toplumsal damga
+mind_behavior.stigma|stigma||toplumsal damga|damga;damgalanma
 @kind word verb
 mind_behavior.manipulate|manipulate||manipüle etmek|yönlendirmek
 @kind word noun
@@ -47,9 +47,9 @@ mind_behavior.dwell_on|dwell on||üzerinde fazla durmak|kafaya takmak
 mind_behavior.vulnerable|vulnerable||savunmasız|kırılgan
 @kind word noun
 mind_behavior.nostalgia|nostalgia||nostalji|geçmişe özlem
-mind_behavior.grief|grief|sorrow|yas|derin üzüntü
+mind_behavior.grief|grief|sorrow;mourning|yas|derin üzüntü
 @kind word verb
-mind_behavior.come_to_terms_with|come to terms with||kabullenmek|
+mind_behavior.come_to_terms_with|come to terms with|accept|kabullenmek|
 @kind word noun
 mind_behavior.resentment|resentment||içerleme|kırgınlık
 @kind word adjective
@@ -58,13 +58,13 @@ mind_behavior.numb|numb||hissiz|uyuşmuş
 mind_behavior.obsession|obsession||takıntı|saplantı
 mind_behavior.phobia|phobia||fobi|
 @kind word verb
-mind_behavior.overcome|overcome||üstesinden gelmek|aşmak
+mind_behavior.overcome|overcome|get over|üstesinden gelmek|aşmak
 @kind word noun
 mind_behavior.placebo_effect|placebo effect||plasebo etkisi|
 @kind word adjective
-mind_behavior.restless|restless||huzursuz|yerinde duramayan
+mind_behavior.restless|restless|uneasy|huzursuz|yerinde duramayan
 @kind word noun
-mind_behavior.confirmation_bias|confirmation bias||doğrulama yanlılığı|
+mind_behavior.confirmation_bias|confirmation bias||doğrulama yanlılığı|onaylama yanlılığı;teyit yanlılığı
 @kind word verb
 mind_behavior.perceive|perceive||algılamak|
 @kind word noun
@@ -88,14 +88,14 @@ mind_behavior.s1_trigger|Certain smells can trigger old memories.||Bazı kokular
 mind_behavior.s1_mindset|A positive mindset is not enough.|A positive mindset isn't enough.|Olumlu bir zihniyet yeterli değildir.|
 
 @sentences 2
-mind_behavior.s2_attention_span|Constant notifications are said to shorten our attention span considerably.||Sürekli gelen bildirimlerin dikkat süremizi önemli ölçüde kısalttığı söyleniyor.|
+mind_behavior.s2_attention_span|Constant notifications are said to shorten our attention span considerably.|Constant notifications are said to considerably shorten our attention span.|Sürekli gelen bildirimlerin dikkat süremizi önemli ölçüde kısalttığı söyleniyor.|
 mind_behavior.s2_suppress|If you suppress your feelings for too long, they will find another way out.|If you suppress your feelings for too long, they'll find another way out.|Duygularını çok uzun süre bastırırsan başka bir çıkış yolu bulurlar.|
 mind_behavior.s2_peer_pressure|Teenagers are not the only ones who suffer from peer pressure.||Akran baskısından muzdarip olanlar yalnızca ergenler değil.|
 mind_behavior.s2_come_to_terms_with|He never managed to come to terms with the loss of his brother.||Kardeşinin kaybını hiçbir zaman kabullenemedi.|
 mind_behavior.s2_irrational|I know that my fear of elevators is irrational, but I still take the stairs.||Asansör korkumun mantık dışı olduğunu biliyorum ama yine de merdiveni kullanıyorum.|
-mind_behavior.s2_self_esteem|Praise is only good for a child's self-esteem when it is honest.|Praise is only good for a child's self-esteem when it's honest.|Övgü, ancak dürüst olduğunda çocuğun öz saygısına iyi gelir.|
+mind_behavior.s2_self_esteem|Praise is only good for a child's self-esteem when it is honest.|Praise is only good for a child's self-esteem when it's honest.;Praise is good for a child's self-esteem only when it is honest.|Övgü, ancak dürüst olduğunda çocuğun öz saygısına iyi gelir.|
 mind_behavior.s2_evoke|The songs on this album evoke the long, slow summers of my childhood.||Bu albümdeki şarkılar çocukluğumun uzun ve ağır yazlarını çağrıştırıyor.|
-mind_behavior.s2_stigma|There is far less stigma around therapy than there was a generation ago.|There's far less stigma around therapy than there was a generation ago.|Terapiyle ilgili damga, bir kuşak öncesine göre çok daha az.|
+mind_behavior.s2_stigma|There is far less stigma around therapy than there was a generation ago.|There's far less stigma around therapy than there was a generation ago.|Terapiye yönelik toplumsal damgalama, bir kuşak öncesine göre çok daha az.|
 
 @sentences 3
 mind_behavior.s3_confirmation_bias|Because of confirmation bias, we tend to notice only the facts that support what we already believe.|Because of confirmation bias, we tend to only notice the facts that support what we already believe.|Doğrulama yanlılığı yüzünden, yalnızca zaten inandığımız şeyi destekleyen gerçekleri fark etme eğilimindeyiz.|
@@ -104,5 +104,5 @@ mind_behavior.s3_placebo_effect|The placebo effect is so powerful that some pati
 mind_behavior.s3_procrastination|Contrary to popular belief, procrastination has less to do with laziness than with the fear of doing something badly.||Yaygın inanışın aksine, erteleme alışkanlığının tembellikten çok bir şeyi kötü yapma korkusuyla ilgisi vardır.|
 mind_behavior.s3_vulnerable|It takes a great deal of courage to let yourself be vulnerable in front of people you hardly know.||Pek tanımadığın insanların önünde kendini savunmasız bırakmak büyük cesaret ister.|
 mind_behavior.s3_coping_mechanism|Humor can be a healthy coping mechanism, provided that it is not used to avoid every serious conversation.|Humour can be a healthy coping mechanism, provided that it is not used to avoid every serious conversation.;Humor can be a healthy coping mechanism, provided that it isn't used to avoid every serious conversation.;Humour can be a healthy coping mechanism, provided that it isn't used to avoid every serious conversation.|Mizah, her ciddi konuşmadan kaçmak için kullanılmadığı sürece sağlıklı bir başa çıkma yöntemi olabilir.|
-mind_behavior.s3_grief|Grief does not follow a schedule, and there is no correct number of months after which you should feel fine.|Grief doesn't follow a schedule, and there's no correct number of months after which you should feel fine.|Yas bir takvime uymaz ve kendini iyi hissetmen gereken doğru bir ay sayısı yoktur.|
+mind_behavior.s3_grief|Grief does not follow a schedule, and there is no correct number of months after which you should feel fine.|Grief doesn't follow a schedule, and there's no correct number of months after which you should feel fine.|Yas bir takvime uymaz ve kaç ay sonra kendini iyi hissetmen gerektiğinin doğru bir cevabı yoktur.|
 mind_behavior.s3_perceive|The way we perceive a stranger is shaped in the first few seconds, long before a word is spoken.||Bir yabancıyı algılama biçimimiz, tek bir söz söylenmeden çok önce, ilk birkaç saniyede şekillenir.|

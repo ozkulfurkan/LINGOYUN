@@ -477,7 +477,8 @@ Etiketler: **BULUT** (bulutta doğrulanabilir) · **CİHAZ** (gerçek cihaz test
   - ✅ Seviye testi C2'ye kadar çıkar. Başlangıç, kullanıcının beyanına bağlı kalır (A1/A2/B1/B2).
   - ✅ Ana sayfadaki harita uzun yolda şimdiki temanın iki üstünden başlar; öncekiler "Önceki temalar" düğmesiyle açılır. Dokunulan temanın kartı artık altta, hep görünür (önceden haritanın üstünde, ekran dışında kalabiliyordu).
   - ✅ Haritada tema adları ve seviye etiketleri taşların yanında (yer hatası düzeltildi: haritanın bittiği yerden sonra yazılıyordu).
-  - Kalan: çeviri editörü kontrolü (henüz yapılmadı); yeni kelime ve cümlelerin kayıtlı sesi yok, telefonun sesi okur (`npm run voices`).
+  - ✅ Çeviri editörü 896 satırın hepsini okudu (`docs/reviews/2026-12-27-b2-c2-themes.md`): 103 hata ve 172 iyileştirme işlendi. Tekrar eden "be in the same boat" yerine "pass the buck" geldi; iki siyasi görüş cümlesi tarafsız yazıldı.
+  - Kalan: yeni kelime ve cümlelerin kayıtlı sesi yok, telefonun sesi okur (`npm run voices`).
   - Cihazda nasıl test edilir:
     1. Ayarlar → Seviye → C1: harita "Akademik dil"de, C2: "Tam yerinde sıfatlar"da açılmalı.
     2. Bir C1 ve bir C2 teması oyna: çeviriler doğal mı, uzun cümlelerin kelimeleri ekrana sığıyor mu, telefon kelimeleri doğru okuyor mu?

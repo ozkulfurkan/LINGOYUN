@@ -8,13 +8,13 @@ business_marketing.target_audience|target audience||hedef kitle|
 @kind word verb
 business_marketing.advertise|advertise|promote|reklamını yapmak|reklam vermek
 @kind word noun
-business_marketing.competitor|competitor|rival|rakip|
+business_marketing.competitor|competitor|rival;opponent|rakip|
 business_marketing.customer_loyalty|customer loyalty||müşteri sadakati|
 @kind word verb
-business_marketing.expand|expand||büyümek|genişlemek
+business_marketing.expand|expand|grow|genişlemek|büyümek
 @kind word noun
 business_marketing.market_share|market share||pazar payı|
-business_marketing.demand|demand||talep|
+business_marketing.demand|demand|request|talep|
 @kind word verb
 business_marketing.import|import||ithal etmek|
 @kind word noun
@@ -32,44 +32,44 @@ business_marketing.partnership|partnership||ortaklık|
 @kind word verb
 business_marketing.manufacture|manufacture|produce|üretmek|imal etmek
 @kind word noun
-business_marketing.revenue|revenue|turnover|gelir|ciro
+business_marketing.revenue|revenue|turnover;income|gelir|ciro
 business_marketing.investor|investor||yatırımcı|
 @kind word verb
 business_marketing.merge|merge||birleşmek|
 @kind word noun
-business_marketing.shareholder|shareholder|stockholder|hissedar|ortak
-business_marketing.warehouse|warehouse||depo|ambar
+business_marketing.shareholder|shareholder|stockholder|hissedar|pay sahibi
+business_marketing.warehouse|warehouse|storehouse;depot|depo|ambar
 @kind word verb
-business_marketing.outsource|outsource||dışarıya yaptırmak|taşerona vermek
+business_marketing.outsource|outsource||dışarıya yaptırmak|taşerona vermek;dış kaynak kullanmak
 @kind word noun
 business_marketing.wholesale|wholesale||toptan satış|toptan
 business_marketing.retail|retail||perakende|perakende satış
 @kind word verb
-business_marketing.break_even|break even||başa baş gelmek|ne kâr ne zarar etmek
+business_marketing.break_even|break even||başa baş noktasına ulaşmak|başa baş gelmek;ne kâr ne zarar etmek
 @kind word noun
 business_marketing.warranty|warranty|guarantee|garanti|
 business_marketing.complaint|complaint||şikâyet|şikayet
 @kind word verb
-business_marketing.go_out_of_business|go out of business|close down|iflas edip kapanmak|kapanmak
+business_marketing.go_out_of_business|go out of business|close down;go bankrupt;shut down|iflas edip kapanmak|kapanmak
 @kind word noun
 business_marketing.headquarters|headquarters|head office|genel merkez|merkez ofis
 business_marketing.branch|branch||şube|
 @kind word adjective
 business_marketing.competitive|competitive||rekabetçi|
 @kind word noun
-business_marketing.franchise|franchise||bayilik|
+business_marketing.franchise|franchise|dealership|bayilik|franchise;isim hakkı
 @kind word verb
-business_marketing.place_an_order|place an order||sipariş vermek|
+business_marketing.place_an_order|place an order|order|sipariş vermek|
 @kind word noun
 business_marketing.slogan|slogan||slogan|
-business_marketing.sales_target|sales target||satış hedefi|
+business_marketing.sales_target|sales target|sales goal|satış hedefi|
 @kind word verb
-business_marketing.run_out_of|run out of||tükenmek|bitmek
+business_marketing.run_out_of|run out of|run out|tükenmek|bitmek
 @kind word noun
 business_marketing.quality_control|quality control||kalite kontrol|
 business_marketing.raw_material|raw material||ham madde|hammadde
 @kind word verb
-business_marketing.set_up_a_business|set up a business|start a business|iş kurmak|
+business_marketing.set_up_a_business|set up a business|start a business;start a company;establish a business|iş kurmak|
 @kind word noun
 business_marketing.supply_chain|supply chain||tedarik zinciri|
 
@@ -85,11 +85,11 @@ business_marketing.s1_run_out_of|We must not run out of paper.|We mustn't run ou
 
 @sentences 2
 business_marketing.s2_target_audience|Before you design the poster, think carefully about your target audience.||Afişi tasarlamadan önce hedef kitleni dikkatlice düşün.|
-business_marketing.s2_competitor|Our biggest competitor has just lowered all of its prices by ten percent.||En büyük rakibimiz tüm fiyatlarını yüzde on düşürdü.|
+business_marketing.s2_competitor|Our biggest competitor has just lowered all of its prices by ten percent.||En büyük rakibimiz kısa süre önce tüm fiyatlarını yüzde on düşürdü.|
 business_marketing.s2_entrepreneur|A good entrepreneur learns more from failure than from early success.||İyi bir girişimci, erken gelen başarıdan çok başarısızlıktan öğrenir.|
 business_marketing.s2_expand|The company is planning to expand into three new countries next year.|The company plans to expand into three new countries next year.|Şirket gelecek yıl üç yeni ülkeye açılarak büyümeyi planlıyor.|
 business_marketing.s2_demand|Demand for electric cars has grown faster than anyone expected.||Elektrikli arabalara olan talep herkesin beklediğinden daha hızlı arttı.|
-business_marketing.s2_break_even|It took the restaurant almost two years to break even.|It took the restaurant nearly two years to break even.|Restoranın başa baş gelmesi neredeyse iki yıl sürdü.|
+business_marketing.s2_break_even|It took the restaurant almost two years to break even.|It took the restaurant nearly two years to break even.|Restoranın başa baş noktasına ulaşması neredeyse iki yıl sürdü.|
 business_marketing.s2_warehouse|All the products are checked in the warehouse before they are delivered.||Tüm ürünler teslim edilmeden önce depoda kontrol edilir.|
 business_marketing.s2_investor|She is looking for an investor who believes in small local businesses.|She's looking for an investor who believes in small local businesses.|Küçük yerel işletmelere inanan bir yatırımcı arıyor.|
 
