@@ -136,7 +136,13 @@ export function lemmaCandidates(raw: string): string[] {
   ];
   for (const [pattern, ends] of rules) {
     if (!pattern.test(base)) continue;
-    for (const end of ends) add(base.replace(pattern, end));
+    for (const end of ends) {
+      const form = base.replace(pattern, end);
+      // What is left of the word must still have a vowel: "thing" is not "th" + -ing,
+      // so it must not become "the".
+      const stem = end.startsWith('$') ? form : form.slice(0, form.length - end.length);
+      if (/[aeiouy]/.test(stem)) add(form);
+    }
   }
   return out;
 }
@@ -157,6 +163,9 @@ export function lookupWord(
   return null;
 }
 
+/** Longest glossary phrase looked for around a tapped word. */
+export const MAX_PHRASE = 6;
+
 /**
  * A glossary phrase ("fell asleep") that covers the tapped word in this
  * sentence: its meaning is shown instead of the single word's.
@@ -169,8 +178,8 @@ export function phraseAt(
   const words = tokens.map((t, i) => ({ ...t, i })).filter((t) => t.word);
   const at = words.findIndex((w) => w.i === index);
   if (at < 0) return null;
-  // Longest first, up to four words, that includes the tapped one.
-  for (let len = 4; len >= 2; len--) {
+  // Longest first, up to MAX_PHRASE words ("slow and steady wins the race"), that includes the tapped one.
+  for (let len = MAX_PHRASE; len >= 2; len--) {
     for (let start = Math.max(0, at - len + 1); start <= at; start++) {
       const slice = words.slice(start, start + len);
       if (slice.length < len) continue;

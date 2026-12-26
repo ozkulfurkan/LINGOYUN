@@ -50,3 +50,21 @@ describe('story words', () => {
     expect(phraseAt(tokens, 0, { 'fell asleep': 'uyuyakaldı' })).toBeNull();
   });
 });
+
+describe('review fixes (2026-12-26)', () => {
+  it('does not read "thing" as "the" + -ing', () => {
+    expect(lemmaCandidates('thing')).not.toContain('the');
+    expect(lemmaCandidates('making')).toContain('make');
+    expect(lemmaCandidates('running')).toContain('run');
+  });
+
+  it('finds phrases of up to six words', () => {
+    const tokens = tokenize('Slow and steady wins the race.');
+    expect(
+      phraseAt(tokens, 0, { 'slow and steady wins the race': 'ağır ağır giden yol alır' }),
+    ).toEqual({
+      phrase: 'slow and steady wins the race',
+      meaning: 'ağır ağır giden yol alır',
+    });
+  });
+});
