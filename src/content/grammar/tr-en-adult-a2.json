@@ -22,7 +22,7 @@
               "native": "Çok naziktiler."
             },
             {
-              "target": "The film was boring.",
+              "target": "The movie was boring.",
               "native": "Film sıkıcıydı."
             }
           ]
@@ -75,7 +75,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "They ___ at the cinema last night.",
+            "prompt": "They ___ at the movies last night.",
             "options": ["were", "was", "are"],
             "answer": 0,
             "why": "They ile were."
@@ -112,7 +112,7 @@
         [
           {
             "kind": "gap",
-            "prompt": "She ___ at the party. She was ill.",
+            "prompt": "She ___ at the party. She was sick.",
             "options": ["wasn't", "weren't", "didn't"],
             "answer": 0,
             "why": "She → wasn't. Be ile didn't kullanılmaz."
@@ -133,10 +133,10 @@
           },
           {
             "kind": "gap",
-            "prompt": "The shops ___ open yesterday because it was a holiday.",
+            "prompt": "The stores ___ open yesterday because it was a holiday.",
             "options": ["weren't", "wasn't", "didn't"],
             "answer": 0,
-            "why": "The shops = they → weren't."
+            "why": "The stores = they → weren't."
           },
           {
             "kind": "gap",
@@ -204,9 +204,13 @@
           {
             "kind": "correct",
             "prompt": "",
-            "options": ["How was your holiday?", "How did your holiday?", "How were your holiday?"],
+            "options": [
+              "How was your vacation?",
+              "How did your vacation?",
+              "How were your vacation?"
+            ],
             "answer": 0,
-            "why": "Your holiday = it → How was…?"
+            "why": "Your vacation = it → How was…?"
           }
         ],
         [
@@ -224,7 +228,11 @@
           {
             "kind": "translate",
             "prompt": "Film güzel değildi.",
-            "options": ["The film wasn't good.", "The film didn't good.", "The film weren't good."],
+            "options": [
+              "The movie wasn't good.",
+              "The movie didn't good.",
+              "The movie weren't good."
+            ],
             "answer": 0,
             "why": "Sıfat (good) → be: wasn't."
           },
@@ -254,9 +262,9 @@
             "kind": "translate",
             "prompt": "Hafta sonu hava güzel miydi?",
             "options": [
-              "Was the weather nice at the weekend?",
-              "Were the weather nice at the weekend?",
-              "Did the weather nice at the weekend?"
+              "Was the weather nice on the weekend?",
+              "Were the weather nice on the weekend?",
+              "Did the weather nice on the weekend?"
             ],
             "answer": 0,
             "why": "The weather tekil → Was…?"
@@ -292,14 +300,14 @@
               "native": "Dün akşam beni aradı."
             },
             {
-              "target": "We watched a film.",
+              "target": "We watched a movie.",
               "native": "Bir film izledik."
             }
           ]
         },
         {
           "heading": "Yazım kuralları",
-          "body": "**-e** ile bitenlere yalnızca **-d**: live → **lived**. Ünsüz + **y** → **-ied**: study → **studied**, cry → **cried**; ünlü + y → **-ed**: play → **played**. Tek heceli, ünlü + ünsüzle bitenlerde son harf ikizlenir: stop → **stopped**, plan → **planned**.",
+          "body": "**-e** ile bitenlere yalnızca **-d**: live → **lived**. Ünsüz + **y** → **-ied**: study → **studied**, cry → **cried**; ünlü + y → **-ed**: play → **played**. Tek heceli ve **tek ünlü + tek ünsüzle** bitenlerde son harf ikizlenir: stop → **stopped**, plan → **planned** (ama rain → rained, fix → fixed).",
           "examples": [
             {
               "target": "They lived in Izmir.",
@@ -329,7 +337,7 @@
             },
             {
               "target": "She finished work at six.",
-              "native": "İşi altıda bitirdi."
+              "native": "Altıda işten çıktı."
             }
           ]
         }
@@ -345,7 +353,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "We ___ a great film last night.",
+            "prompt": "We ___ a great movie last night.",
             "options": ["watched", "watch", "watches"],
             "answer": 0,
             "why": "Last night → watched."
@@ -396,7 +404,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "We ___ football in the park yesterday.",
+            "prompt": "We ___ soccer in the park yesterday.",
             "options": ["played", "plaied", "playd"],
             "answer": 0,
             "why": "Ünlü + y → yalnızca -ed: played."
@@ -592,7 +600,7 @@
               "native": "Biraz çiçek getirdi."
             },
             {
-              "target": "The film began at nine.",
+              "target": "The movie began at nine.",
               "native": "Film dokuzda başladı."
             }
           ]
@@ -874,7 +882,7 @@
               "native": "Ne yedin?"
             },
             {
-              "target": "Where did they go on holiday?",
+              "target": "Where did they go on vacation?",
               "native": "Tatile nereye gittiler?"
             }
           ]
@@ -888,7 +896,7 @@
               "native": "Yorgun muydun? – Hayır, değildim."
             },
             {
-              "target": "Did you like the film? – Yes, I did.",
+              "target": "Did you like the movie? – Yes, I did.",
               "native": "Filmi beğendin mi? – Evet, beğendim."
             }
           ]
@@ -926,7 +934,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "We ___ watch the film. It was too late.",
+            "prompt": "We ___ watch the movie. It was too late.",
             "options": ["didn't", "weren't", "don't"],
             "answer": 0,
             "why": "Geçmişte olumsuz eylem: didn't watch."
@@ -956,7 +964,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "What time ___ the film start last night?",
+            "prompt": "What time ___ the movie start last night?",
             "options": ["did", "was", "does"],
             "answer": 0,
             "why": "Geçmiş soru: did … start."
@@ -1051,9 +1059,9 @@
             "kind": "translate",
             "prompt": "Hafta sonu ne yaptın?",
             "options": [
-              "What did you do at the weekend?",
-              "What did you at the weekend?",
-              "What you did at the weekend?"
+              "What did you do on the weekend?",
+              "What did you on the weekend?",
+              "What you did on the weekend?"
             ],
             "answer": 0,
             "why": "Did yardımcı, do ana fiil: What did you do?"
@@ -1084,9 +1092,9 @@
             "kind": "translate",
             "prompt": "Tatilde fotoğraf çektin mi?",
             "options": [
-              "Did you take photos on holiday?",
-              "Did you took photos on holiday?",
-              "Were you take photos on holiday?"
+              "Did you take photos on vacation?",
+              "Did you took photos on vacation?",
+              "Were you take photos on vacation?"
             ],
             "answer": 0,
             "why": "Fotoğraf çekmek: take photos; Did + take."
@@ -1095,12 +1103,12 @@
             "kind": "translate",
             "prompt": "Partiye gelmedi çünkü hastaydı.",
             "options": [
-              "She didn't come to the party because she was ill.",
-              "She didn't came to the party because she was ill.",
-              "She wasn't come to the party because she was ill."
+              "She didn't come to the party because she was sick.",
+              "She didn't came to the party because she was sick.",
+              "She wasn't come to the party because she was sick."
             ],
             "answer": 0,
-            "why": "Eylem: didn't come; durum: was ill."
+            "why": "Eylem: didn't come; durum: was sick."
           }
         ]
       ]
@@ -1193,7 +1201,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "We were ___ in the garden when it started to rain.",
+            "prompt": "We were ___ in the yard when it started to rain.",
             "options": ["sitting", "sit", "sat"],
             "answer": 0,
             "why": "were + -ing: sitting."
@@ -1230,7 +1238,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "The phone ___ while I was having a shower.",
+            "prompt": "The phone ___ while I was taking a shower.",
             "options": ["rang", "was ring", "ringing"],
             "answer": 0,
             "why": "Bölen kısa olay past simple: rang."
@@ -1326,9 +1334,9 @@
             "kind": "translate",
             "prompt": "Sen aradığında duş alıyordum.",
             "options": [
-              "I was having a shower when you called.",
-              "I having a shower when you called.",
-              "I was have a shower when you called."
+              "I was taking a shower when you called.",
+              "I taking a shower when you called.",
+              "I was take a shower when you called."
             ],
             "answer": 0,
             "why": "Süren iş: was having; bölen olay: called."
@@ -1431,7 +1439,7 @@
             },
             {
               "target": "We don't have many friends here.",
-              "native": "Burada çok arkadaşımız yok."
+              "native": "Burada pek arkadaşımız yok."
             }
           ]
         },
@@ -1701,7 +1709,7 @@
         },
         {
           "heading": "Uzun sıfatlar ve düzensizler",
-          "body": "İki ve daha çok heceli sıfatların çoğu **more** alır: **more expensive**, **more interesting**. Düzensizler: good → **better**, bad → **worse**, far → **further**. \"more better\", \"more cheap\", \"gooder\" yanlıştır.",
+          "body": "İki ve daha çok heceli sıfatların çoğu **more** alır: **more expensive**, **more interesting**. Düzensizler: good → **better**, bad → **worse**, far → **further / farther**. \"more better\", \"more cheap\", \"gooder\" yanlıştır.",
           "examples": [
             {
               "target": "This hotel is more expensive than that one.",
@@ -1754,7 +1762,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "This book is ___ than the film.",
+            "prompt": "This book is ___ than the movie.",
             "options": ["more interesting", "interestinger", "interesting"],
             "answer": 0,
             "why": "Uzun sıfat → more interesting."
@@ -1819,7 +1827,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "My new flat is a bit ___ than my old one.",
+            "prompt": "My new apartment is a bit ___ than my old one.",
             "options": ["bigger", "more big", "very big"],
             "answer": 0,
             "why": "a bit + bigger."
@@ -1987,7 +1995,7 @@
         },
         {
           "heading": "Uzun sıfatlar ve düzensizler",
-          "body": "Uzun sıfatlar **the most** alır: **the most beautiful**. Düzensizler: good → **the best**, bad → **the worst**, far → **the furthest**. \"the most best\" yanlıştır.",
+          "body": "Uzun sıfatlar **the most** alır: **the most beautiful**. Düzensizler: good → **the best**, bad → **the worst**, far → **the furthest / farthest**. \"the most best\" yanlıştır.",
           "examples": [
             {
               "target": "This is the most beautiful beach.",
@@ -1998,7 +2006,7 @@
               "native": "Hayatımın en güzel günüydü."
             },
             {
-              "target": "That was the worst film.",
+              "target": "That was the worst movie.",
               "native": "O en kötü filmdi."
             }
           ]
@@ -2091,7 +2099,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "She's one of the best ___ in our team.",
+            "prompt": "She's one of the best ___ on our team.",
             "options": ["players", "player", "playing"],
             "answer": 0,
             "why": "one of the + çoğul isim."
@@ -2105,7 +2113,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "This is ___ most expensive phone in the shop.",
+            "prompt": "This is ___ most expensive phone in the store.",
             "options": ["the", "a", "an"],
             "answer": 0,
             "why": "En üstünlükte the gerekir."
@@ -2160,9 +2168,9 @@
             "kind": "correct",
             "prompt": "",
             "options": [
-              "That was the worst film I've ever seen.",
-              "That was the baddest film I've ever seen.",
-              "That was the worse film I've ever seen."
+              "That was the worst movie I've ever seen.",
+              "That was the baddest movie I've ever seen.",
+              "That was the worse movie I've ever seen."
             ],
             "answer": 0,
             "why": "bad → the worst."
@@ -2195,9 +2203,9 @@
             "kind": "translate",
             "prompt": "Hayatımın en iyi tatiliydi.",
             "options": [
-              "It was the best holiday of my life.",
-              "It was the most good holiday of my life.",
-              "It was the better holiday of my life."
+              "It was the best vacation of my life.",
+              "It was the most good vacation of my life.",
+              "It was the better vacation of my life."
             ],
             "answer": 0,
             "why": "the best … of my life."
@@ -2206,9 +2214,9 @@
             "kind": "translate",
             "prompt": "O, takımın en hızlı oyuncusu.",
             "options": [
-              "He is the fastest player in the team.",
-              "He is the most fastest player in the team.",
-              "He is the most fast player in the team."
+              "He is the fastest player on the team.",
+              "He is the most fastest player on the team.",
+              "He is the most fast player on the team."
             ],
             "answer": 0,
             "why": "fast → the fastest."
@@ -2284,7 +2292,7 @@
               "native": "Ankara İstanbul kadar büyük değil."
             },
             {
-              "target": "The film wasn't as good as the book.",
+              "target": "The movie wasn't as good as the book.",
               "native": "Film kitap kadar iyi değildi."
             },
             {
@@ -2417,9 +2425,9 @@
             "kind": "correct",
             "prompt": "",
             "options": [
-              "This film isn't as good as the first one.",
-              "This film isn't as better as the first one.",
-              "This film isn't so good than the first one."
+              "This movie isn't as good as the first one.",
+              "This movie isn't as better as the first one.",
+              "This movie isn't so good than the first one."
             ],
             "answer": 0,
             "why": "not as good as."
@@ -2664,7 +2672,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "What ___ you going to do after university?",
+            "prompt": "What ___ you going to do after college?",
             "options": ["are", "do", "will"],
             "answer": 0,
             "why": "What are you going to do?"
@@ -2806,7 +2814,7 @@
           },
           {
             "kind": "translate",
-            "prompt": "Yeni bir ev mi alacaksınız?",
+            "prompt": "Yeni bir ev alacak mısınız?",
             "options": [
               "Are you going to buy a new house?",
               "Do you going to buy a new house?",
@@ -2868,7 +2876,7 @@
               "native": "Söz veriyorum, kimseye söylemeyeceğim."
             },
             {
-              "target": "I think you'll love this film.",
+              "target": "I think you'll love this movie.",
               "native": "Bence bu filmi çok seveceksin."
             }
           ]
@@ -3168,7 +3176,7 @@
               "native": "Saat beşte patronumla görüşüyorum."
             },
             {
-              "target": "The film starts at eight.",
+              "target": "The movie starts at eight.",
               "native": "Film sekizde başlıyor."
             }
           ]
@@ -3391,9 +3399,9 @@
             "kind": "translate",
             "prompt": "Hafta sonu bizde kalıyor musun?",
             "options": [
-              "Are you staying with us at the weekend?",
-              "You are stay with us at the weekend?",
-              "Are you stay with us at the weekend?"
+              "Are you staying with us on the weekend?",
+              "You are stay with us on the weekend?",
+              "Are you stay with us on the weekend?"
             ],
             "answer": 0,
             "why": "Are you staying…?"
@@ -3418,7 +3426,7 @@
               "native": "Daha önce Londra'ya gittim."
             },
             {
-              "target": "She has seen this film.",
+              "target": "She has seen this movie.",
               "native": "Bu filmi izlemiş."
             },
             {
@@ -3464,7 +3472,7 @@
         [
           {
             "kind": "gap",
-            "prompt": "I have ___ this film before.",
+            "prompt": "I have ___ this movie before.",
             "options": ["seen", "saw", "see"],
             "answer": 0,
             "why": "have + V3: seen."
@@ -3536,7 +3544,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "I saw that film ___.",
+            "prompt": "I saw that movie ___.",
             "options": ["last week", "ever", "never"],
             "answer": 0,
             "why": "Saw (past simple) belli bir zamanla gelir."
@@ -3651,9 +3659,9 @@
             "kind": "translate",
             "prompt": "O filmi geçen yıl izledim.",
             "options": [
-              "I watched that film last year.",
-              "I have watched that film last year.",
-              "I have watch that film last year."
+              "I watched that movie last year.",
+              "I have watched that movie last year.",
+              "I have watch that movie last year."
             ],
             "answer": 0,
             "why": "Last year → past simple."
@@ -3700,7 +3708,7 @@
               "native": "Az önce öğle yemeği yedim."
             },
             {
-              "target": "The film has just started.",
+              "target": "The movie has just started.",
               "native": "Film az önce başladı."
             },
             {
@@ -3736,7 +3744,7 @@
               "native": "\"Onu aradın mı?\" \"Hayır, daha değil.\""
             },
             {
-              "target": "\"Do you want to see this film?\" \"No, I've already seen it.\"",
+              "target": "\"Do you want to see this movie?\" \"No, I've already seen it.\"",
               "native": "\"Bu filmi izlemek ister misin?\" \"Hayır, zaten izledim.\""
             }
           ]
@@ -3869,9 +3877,9 @@
             "kind": "correct",
             "prompt": "",
             "options": [
-              "We've already seen this film.",
-              "We've yet seen this film.",
-              "We already have saw this film."
+              "We've already seen this movie.",
+              "We've yet seen this movie.",
+              "We already have saw this movie."
             ],
             "answer": 0,
             "why": "Olumlu + already + V3."
@@ -3899,7 +3907,7 @@
           {
             "kind": "translate",
             "prompt": "Az önce eve geldim.",
-            "options": ["I've just got home.", "I've yet got home.", "I've just get home."],
+            "options": ["I've just gotten home.", "I've yet gotten home.", "I've just get home."],
             "answer": 0,
             "why": "Az önce: have just + V3."
           },
@@ -3951,9 +3959,9 @@
             "kind": "translate",
             "prompt": "Film az önce başladı.",
             "options": [
-              "The film has just started.",
-              "The film has yet started.",
-              "The film has just start."
+              "The movie has just started.",
+              "The movie has yet started.",
+              "The movie has just start."
             ],
             "answer": 0,
             "why": "has just + V3."
@@ -4224,7 +4232,7 @@
           },
           {
             "kind": "translate",
-            "prompt": "Ceket almalı mıyım?",
+            "prompt": "Yanıma ceket almalı mıyım?",
             "options": [
               "Should I take a jacket?",
               "Do I should take a jacket?",
@@ -4314,7 +4322,7 @@
         [
           {
             "kind": "gap",
-            "prompt": "You ___ wear a helmet on a motorbike.",
+            "prompt": "You ___ wear a helmet on a motorcycle.",
             "options": ["must", "mustn't", "don't have to"],
             "answer": 0,
             "why": "Kural / zorunluluk: must."
@@ -4342,7 +4350,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "He ___ to stay at home yesterday because he was ill.",
+            "prompt": "He ___ to stay at home yesterday because he was sick.",
             "options": ["had", "has", "must"],
             "answer": 0,
             "why": "Geçmişte zorunluluk: had to."
@@ -4610,7 +4618,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "The children played ___ in the garden.",
+            "prompt": "The children played ___ in the yard.",
             "options": ["happily", "happy", "happyly"],
             "answer": 0,
             "why": "happy → happily."
@@ -4813,7 +4821,7 @@
       "sections": [
         {
           "heading": "Sevmek, hoşlanmak: + -ing",
-          "body": "Genel olarak sevdiğimiz şeyler için **like / love / hate + -ing**: \"Yüzmeyi severim\" = **I love swimming.** **enjoy** ve **don't mind** her zaman **-ing** alır: \"enjoy to swim\" yanlış.",
+          "body": "Genel olarak sevdiğimiz şeyler için **like / love / hate + -ing**: \"Yüzmeyi severim\" = **I love swimming.** (**to + V1** de doğrudur: I like to swim.) **enjoy** ve **don't mind** her zaman **-ing** alır: \"enjoy to swim\" yanlış.",
           "examples": [
             {
               "target": "I love cooking.",
@@ -4894,7 +4902,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "He loves ___ football on TV.",
+            "prompt": "He loves ___ soccer on TV.",
             "options": ["watching", "watch", "watched"],
             "answer": 0,
             "why": "love + -ing."
@@ -5038,9 +5046,9 @@
             "kind": "translate",
             "prompt": "Bizimle sinemaya gelmek ister misin?",
             "options": [
-              "Would you like to come to the cinema with us?",
-              "Do you like to come to the cinema with us?",
-              "Would you like coming to the cinema with us?"
+              "Would you like to come to the movies with us?",
+              "Do you like to come to the movies with us?",
+              "Would you like coming to the movies with us?"
             ],
             "answer": 0,
             "why": "Davet: Would you like to…?"
@@ -5049,7 +5057,7 @@
             "kind": "translate",
             "prompt": "Uzun yolculuklardan hoşlanmam.",
             "options": [
-              "I don't enjoy travelling long distances.",
+              "I don't enjoy traveling long distances.",
               "I don't enjoy to travel long distances.",
               "I don't enjoy travel long distances."
             ],
@@ -5273,9 +5281,9 @@
             "kind": "correct",
             "prompt": "",
             "options": [
-              "Which bus goes to the centre?",
-              "Which bus go to the centre?",
-              "Which bus does goes to the centre?"
+              "Which bus goes downtown?",
+              "Which bus go downtown?",
+              "Which bus does goes downtown?"
             ],
             "answer": 0,
             "why": "Özne sorusu: Which bus goes…?"

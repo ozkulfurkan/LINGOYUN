@@ -205,9 +205,9 @@
             "kind": "translate",
             "prompt": "Köpek bahçede.",
             "options": [
-              "The dog in the garden.",
-              "The dog is in the garden.",
-              "The dog are in the garden."
+              "The dog in the yard.",
+              "The dog is in the yard.",
+              "The dog are in the yard."
             ],
             "answer": 1,
             "why": "is unutulmaz."
@@ -297,14 +297,14 @@
         },
         {
           "heading": "Çok taneyken yok",
-          "body": "Birden çok şey için **a / an** koymayız: **two cats**, **three apples**. Meslekte de unutma: **My mum is a teacher.**",
+          "body": "Birden çok şey için **a / an** koymayız: **two cats**, **three apples**. Meslekte de unutma: **My mom is a teacher.**",
           "examples": [
             {
               "target": "I have two cats.",
               "native": "İki kedim var."
             },
             {
-              "target": "My mum is a teacher.",
+              "target": "My mom is a teacher.",
               "native": "Annem öğretmen."
             }
           ]
@@ -438,7 +438,7 @@
           {
             "kind": "correct",
             "prompt": "",
-            "options": ["My mum is teacher.", "My mum is an teacher.", "My mum is a teacher."],
+            "options": ["My mom is teacher.", "My mom is an teacher.", "My mom is a teacher."],
             "answer": 2,
             "why": "Meslekte de a deriz."
           }
@@ -709,9 +709,9 @@
             "kind": "translate",
             "prompt": "Çocuklar bahçede.",
             "options": [
-              "The childs are in the garden.",
-              "The children are in the garden.",
-              "The children is in the garden."
+              "The childs are in the yard.",
+              "The children are in the yard.",
+              "The children is in the yard."
             ],
             "answer": 1,
             "why": "children ile are."
@@ -1103,7 +1103,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "Mum, where is ___ phone? (anneme soruyorum)",
+            "prompt": "Mom, where is ___ phone? (anneme soruyorum)",
             "options": ["your", "her", "you"],
             "answer": 0,
             "why": "Anneme konuşuyorum → your."
@@ -1162,7 +1162,7 @@
           {
             "kind": "correct",
             "prompt": "",
-            "options": ["She mum is a doctor.", "Her mum are a doctor.", "Her mum is a doctor."],
+            "options": ["She mom is a doctor.", "Her mom are a doctor.", "Her mom is a doctor."],
             "answer": 2,
             "why": "Onun (kız) → her."
           }
@@ -1227,14 +1227,14 @@
       "sections": [
         {
           "heading": "Benim … var",
-          "body": "Türkçede \"Bir kedim var\" deriz. İngilizcede **I have got a cat** deriz. Kısa hâli: **I've got**.",
+          "body": "Türkçede \"Bir kedim var\" deriz. İngilizcede **I have got a cat** deriz. Kısa hâli: **I've got**. Amerika'da çoğu zaman sadece **I have a cat** denir.",
           "examples": [
             {
               "target": "I have got a bike.",
               "native": "Bir bisikletim var."
             },
             {
-              "target": "We've got a big garden.",
+              "target": "We've got a big yard.",
               "native": "Büyük bir bahçemiz var."
             },
             {
@@ -1771,10 +1771,10 @@
         },
         {
           "heading": "Dikkat: have değil",
-          "body": "\"Benim kedim var\" derken **I have got** deriz. Ama \"kutuda kedi var\" derken **there is** deriz.",
+          "body": "\"Benim kedim var\" derken **I have** (ya da **I have got**) deriz. Ama \"kutuda kedi var\" derken **there is** deriz.",
           "examples": [
             {
-              "target": "I have got a cat.",
+              "target": "I have a cat.",
               "native": "Bir kedim var."
             },
             {
@@ -1788,7 +1788,7 @@
         [
           {
             "kind": "gap",
-            "prompt": "There ___ a dog in the garden.",
+            "prompt": "There ___ a dog in the yard.",
             "options": ["is", "are", "am"],
             "answer": 0,
             "why": "Bir köpek → there is."
@@ -1914,9 +1914,9 @@
             "kind": "correct",
             "prompt": "",
             "options": [
-              "Is there cats in the garden?",
-              "Are there cats in the garden?",
-              "Have cats in the garden?"
+              "Is there cats in the yard?",
+              "Are there cats in the yard?",
+              "Have cats in the yard?"
             ],
             "answer": 1,
             "why": "Kediler → Are there…?"
@@ -1993,9 +1993,9 @@
             "kind": "translate",
             "prompt": "Bahçede bir köpek var mı?",
             "options": [
-              "Are there a dog in the garden?",
-              "Has a dog in the garden?",
-              "Is there a dog in the garden?"
+              "Are there a dog in the yard?",
+              "Has a dog in the yard?",
+              "Is there a dog in the yard?"
             ],
             "answer": 2,
             "why": "Bir köpek → Is there…?"
@@ -2106,10 +2106,10 @@
           },
           {
             "kind": "gap",
-            "prompt": "We are ___ the garden. (bahçede)",
+            "prompt": "We are ___ the yard. (bahçede)",
             "options": ["on", "under", "in"],
             "answer": 2,
-            "why": "Bahçede → in the garden."
+            "why": "Bahçede → in the yard."
           },
           {
             "kind": "gap",
@@ -2178,12 +2178,12 @@
             "kind": "correct",
             "prompt": "",
             "options": [
-              "The dog is the garden in.",
-              "The dog is in the garden.",
-              "The dog in is the garden."
+              "The dog is the yard in.",
+              "The dog is in the yard.",
+              "The dog in is the yard."
             ],
             "answer": 1,
-            "why": "in başa gelir: in the garden."
+            "why": "in başa gelir: in the yard."
           },
           {
             "kind": "correct",
@@ -2242,12 +2242,12 @@
             "kind": "translate",
             "prompt": "Köpek bahçede.",
             "options": [
-              "The dog is on the garden.",
-              "The dog is in the garden.",
-              "The dog is the garden in."
+              "The dog is on the yard.",
+              "The dog is in the yard.",
+              "The dog is the yard in."
             ],
             "answer": 1,
-            "why": "Bahçede → in the garden."
+            "why": "Bahçede → in the yard."
           },
           {
             "kind": "translate",
@@ -2273,7 +2273,7 @@
       "sections": [
         {
           "heading": "Her gün",
-          "body": "Hep yaptığımız şeyleri anlatırken fiili yalın kullanırız: **I play football.** **We go to school.**",
+          "body": "Hep yaptığımız şeyleri anlatırken fiili yalın kullanırız: **I play soccer.** **We go to school.**",
           "examples": [
             {
               "target": "I play with my cat.",
@@ -2320,7 +2320,7 @@
               "native": "Nehir televizyon izlemez."
             },
             {
-              "target": "Do you play football?",
+              "target": "Do you play soccer?",
               "native": "Futbol oynar mısın?"
             },
             {
@@ -2334,7 +2334,7 @@
         [
           {
             "kind": "gap",
-            "prompt": "I ___ football every day.",
+            "prompt": "I ___ soccer every day.",
             "options": ["play", "plays", "playing"],
             "answer": 0,
             "why": "I → yalın fiil."
@@ -2399,7 +2399,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "___ Kerem play football?",
+            "prompt": "___ Kerem play soccer?",
             "options": ["Does", "Do", "Is"],
             "answer": 0,
             "why": "Bir kişi → Does…?"
@@ -2500,11 +2500,7 @@
           {
             "kind": "translate",
             "prompt": "Futbol oynar mısın?",
-            "options": [
-              "Do you play football?",
-              "Does you play football?",
-              "Are you play football?"
-            ],
+            "options": ["Do you play soccer?", "Does you play soccer?", "Are you play soccer?"],
             "answer": 0,
             "why": "You → Do you…?"
           },
@@ -2631,7 +2627,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "They ___ playing in the garden.",
+            "prompt": "They ___ playing in the yard.",
             "options": ["is", "am", "are"],
             "answer": 2,
             "why": "They → are."
@@ -2810,7 +2806,7 @@
           "body": "Saymak için **How many** deriz. Ardından çoğul kelime gelir: **How many apples?**",
           "examples": [
             {
-              "target": "How many cats have you got?",
+              "target": "How many cats do you have?",
               "native": "Kaç kedin var?"
             },
             {
@@ -2825,7 +2821,7 @@
           "examples": [
             {
               "target": "What do you like?",
-              "native": "Neyi seversin?"
+              "native": "Ne seversin?"
             },
             {
               "target": "Where does Nehir live?",
@@ -2859,7 +2855,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "___ cats have you got? Two.",
+            "prompt": "___ cats do you have? Two.",
             "options": ["How many", "What", "Who"],
             "answer": 0,
             "why": "Sayı sorusu → How many."
@@ -2896,7 +2892,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "How many ___ have you got?",
+            "prompt": "How many ___ do you have?",
             "options": ["brother", "a brother", "brothers"],
             "answer": 2,
             "why": "How many + çoğul."
@@ -2935,9 +2931,9 @@
             "kind": "correct",
             "prompt": "",
             "options": [
-              "How many dog have you got?",
-              "How many dogs have you got?",
-              "How much dogs have you got?"
+              "How many dog do you have?",
+              "How many dogs do you have?",
+              "How much dogs do you have?"
             ],
             "answer": 1,
             "why": "How many + çoğul."
@@ -2982,7 +2978,7 @@
           {
             "kind": "translate",
             "prompt": "Annen nerede?",
-            "options": ["Who is your mum?", "Where is your mum?", "Your mum where is?"],
+            "options": ["Who is your mom?", "Where is your mom?", "Your mom where is?"],
             "answer": 1,
             "why": "Nerede → Where."
           },
@@ -2997,9 +2993,9 @@
             "kind": "translate",
             "prompt": "Kaç kalemin var?",
             "options": [
-              "How many pencils have you got?",
-              "How many pencil have you got?",
-              "What pencils have you got?"
+              "How many pencils do you have?",
+              "How many pencil do you have?",
+              "What pencils do you have?"
             ],
             "answer": 0,
             "why": "Kaç → How many + çoğul."
@@ -3142,7 +3138,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "___ play football!",
+            "prompt": "___ play soccer!",
             "options": ["Let", "Lets", "Let's"],
             "answer": 2,
             "why": "Hadi → Let's."
@@ -3395,7 +3391,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "Were the children in the garden? No, they ___.",
+            "prompt": "Were the children in the yard? No, they ___.",
             "options": ["wasn't", "didn't", "weren't"],
             "answer": 2,
             "why": "Kısa cevap: No, they weren't."
@@ -3438,9 +3434,9 @@
             "kind": "correct",
             "prompt": "",
             "options": [
-              "The dogs was in the garden.",
-              "The dogs were in the garden.",
-              "The dogs in the garden were."
+              "The dogs was in the yard.",
+              "The dogs were in the yard.",
+              "The dogs in the yard were."
             ],
             "answer": 1,
             "why": "Çok köpek → were."
@@ -3448,7 +3444,7 @@
           {
             "kind": "correct",
             "prompt": "",
-            "options": ["Were the film good?", "Did the film good?", "Was the film good?"],
+            "options": ["Were the movie good?", "Did the movie good?", "Was the movie good?"],
             "answer": 2,
             "why": "Bir film → Was…?"
           }
@@ -3501,9 +3497,9 @@
             "kind": "translate",
             "prompt": "Kedi bahçede miydi?",
             "options": [
-              "Were the cat in the garden?",
-              "Did the cat in the garden?",
-              "Was the cat in the garden?"
+              "Were the cat in the yard?",
+              "Did the cat in the yard?",
+              "Was the cat in the yard?"
             ],
             "answer": 2,
             "why": "Bir kedi → Was…?"
@@ -3524,11 +3520,11 @@
           "body": "Geçmişte olan şeyler için çoğu fiile **-ed** ekleriz: **play → played**, **watch → watched**. Herkes için aynıdır: **I played**, **she played**.",
           "examples": [
             {
-              "target": "I played football yesterday.",
+              "target": "I played soccer yesterday.",
               "native": "Dün futbol oynadım."
             },
             {
-              "target": "Zeynep watched a film.",
+              "target": "Zeynep watched a movie.",
               "native": "Zeynep bir film izledi."
             },
             {
@@ -3578,7 +3574,7 @@
         [
           {
             "kind": "gap",
-            "prompt": "I ___ football yesterday.",
+            "prompt": "I ___ soccer yesterday.",
             "options": ["played", "play", "plays"],
             "answer": 0,
             "why": "Dün → played."
@@ -3606,7 +3602,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "Zeynep ___ a cat in the garden yesterday.",
+            "prompt": "Zeynep ___ a cat in the yard yesterday.",
             "options": ["seed", "saw", "sees"],
             "answer": 1,
             "why": "see → saw."
@@ -3704,9 +3700,9 @@
             "kind": "correct",
             "prompt": "",
             "options": [
-              "Did Zeynep saw the film?",
-              "Did Zeynep see the film?",
-              "Was Zeynep see the film?"
+              "Did Zeynep saw the movie?",
+              "Did Zeynep see the movie?",
+              "Was Zeynep see the movie?"
             ],
             "answer": 1,
             "why": "Did + yalın fiil."
@@ -3742,9 +3738,9 @@
             "kind": "translate",
             "prompt": "Filmi izledin mi?",
             "options": [
-              "Did you watched the film?",
-              "Do you watched the film?",
-              "Did you watch the film?"
+              "Did you watched the movie?",
+              "Do you watched the movie?",
+              "Did you watch the movie?"
             ],
             "answer": 2,
             "why": "Did + yalın fiil."
@@ -3764,9 +3760,9 @@
             "kind": "translate",
             "prompt": "Bahçede bir kuş gördük.",
             "options": [
-              "We seed a bird in the garden.",
-              "We saw a bird in the garden.",
-              "We see a bird in the garden."
+              "We seed a bird in the yard.",
+              "We saw a bird in the yard.",
+              "We see a bird in the yard."
             ],
             "answer": 1,
             "why": "see → saw."
@@ -4170,7 +4166,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "We like ___ in the garden.",
+            "prompt": "We like ___ in the yard.",
             "options": ["play", "playing", "plays"],
             "answer": 1,
             "why": "like + fiil-ing."
@@ -4275,11 +4271,7 @@
           {
             "kind": "translate",
             "prompt": "Futbol oynamayı severim.",
-            "options": [
-              "I like playing football.",
-              "I like play football.",
-              "I like played football."
-            ],
+            "options": ["I like playing soccer.", "I like play soccer.", "I like played soccer."],
             "answer": 0,
             "why": "like + fiil-ing."
           },

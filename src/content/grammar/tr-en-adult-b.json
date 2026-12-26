@@ -7,7 +7,7 @@
       "band": "B1",
       "title": "Present Perfect mı, Past Simple mı?",
       "summary": "Türkçede ikisi de \"-dı\" ile söylenir; İngilizcede zamanın belli olup olmadığı seçtirir.",
-      "badge": "have",
+      "badge": "V2/V3",
       "sections": [
         {
           "heading": "Zaman belli mi?",
@@ -78,7 +78,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "We ___ the film last night.",
+            "prompt": "We ___ the movie last night.",
             "options": ["have watched", "watch", "watched"],
             "answer": 2,
             "why": "last night → Past Simple."
@@ -136,7 +136,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "She ___ in this company since 2020.",
+            "prompt": "She ___ for this company since 2020.",
             "options": ["worked", "has worked", "works"],
             "answer": 1,
             "why": "since + başlangıç noktası → Present Perfect."
@@ -154,9 +154,9 @@
             "kind": "correct",
             "prompt": "",
             "options": [
-              "I saw that film last week.",
-              "I have seen that film last week.",
-              "I have saw that film last week."
+              "I saw that movie last week.",
+              "I have seen that movie last week.",
+              "I have saw that movie last week."
             ],
             "answer": 0,
             "why": "last week varsa Present Perfect olmaz."
@@ -269,9 +269,9 @@
             "kind": "translate",
             "prompt": "Bu filmi daha önce izledim.",
             "options": [
-              "I've saw this film before.",
-              "I'm seen this film before.",
-              "I've seen this film before."
+              "I've saw this movie before.",
+              "I'm seen this movie before.",
+              "I've seen this movie before."
             ],
             "answer": 2,
             "why": "Zamanı belirsiz deneyim → have + seen."
@@ -325,7 +325,7 @@
           "examples": [
             {
               "target": "I've been writing emails all morning.",
-              "native": "Bütün sabah e-posta yazıyorum."
+              "native": "Sabahtan beri e-posta yazıyorum."
             },
             {
               "target": "I've written ten emails this morning.",
@@ -393,7 +393,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "He's been playing football ___ he was six.",
+            "prompt": "He's been playing soccer ___ he was six.",
             "options": ["for", "since", "ago"],
             "answer": 1,
             "why": "since + cümle (başladığı an)."
@@ -553,7 +553,7 @@
           },
           {
             "kind": "translate",
-            "prompt": "Yorgun görünüyorsun. Koşuyor muydun?",
+            "prompt": "Yorgun görünüyorsun. Koşu mu yaptın?",
             "options": [
               "You look tired. Have you been run?",
               "You look tired. Are you been running?",
@@ -575,10 +575,10 @@
       "sections": [
         {
           "heading": "Yapı ve anlam",
-          "body": "**had + V3**, her özneyle aynıdır. Geçmişteki bir andan **daha önce** olanı anlatır; Türkçedeki \"-mıştı\" eki gibidir. \"Geldiğimde film başlamıştı\" = **When I arrived, the film had started.**",
+          "body": "**had + V3**, her özneyle aynıdır. Geçmişteki bir andan **daha önce** olanı anlatır; Türkçedeki \"-mıştı\" eki gibidir. \"Geldiğimde film başlamıştı\" = **When I arrived, the movie had started.**",
           "examples": [
             {
-              "target": "When I arrived, the film had already started.",
+              "target": "When I arrived, the movie had already started.",
               "native": "Vardığımda film çoktan başlamıştı."
             },
             {
@@ -589,7 +589,7 @@
         },
         {
           "heading": "Sıra anlamı değiştirir",
-          "body": "\"When I arrived, the film **started**\" = ben geldim, sonra film başladı. \"When I arrived, the film **had started**\" = ben gelmeden başlamıştı. **by the time, already, before, never… before** ile sık kullanılır.",
+          "body": "\"When I arrived, the movie **started**\" = ben geldim, sonra film başladı. \"When I arrived, the movie **had started**\" = ben gelmeden başlamıştı. **by the time, already, before, never… before** ile sık kullanılır.",
           "examples": [
             {
               "target": "By the time the police came, the thief had escaped.",
@@ -603,7 +603,7 @@
         },
         {
           "heading": "Olumsuz, soru ve aşırı kullanım",
-          "body": "Olumsuz **hadn't + V3**, soru **Had you…?** Olaylar sırayla anlatılıyorsa Past Perfect gerekmez: **I got up, had a shower and left.** Sık hata: had + V2 (\"had went\"). Doğrusu **had gone**.",
+          "body": "Olumsuz **hadn't + V3**, soru **Had you…?** Olaylar sırayla anlatılıyorsa Past Perfect gerekmez: **I got up, took a shower and left.** Sık hata: had + V2 (\"had went\"). Doğrusu **had gone**.",
           "examples": [
             {
               "target": "I was hungry because I hadn't eaten all day.",
@@ -685,7 +685,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "I recognised her because I ___ her photo before.",
+            "prompt": "I recognized her because I ___ her photo before.",
             "options": ["had seen", "have seen", "had saw"],
             "answer": 0,
             "why": "had + V3: seen."
@@ -822,9 +822,9 @@
             "kind": "translate",
             "prompt": "Film başlamadan önce biletleri almış mıydınız?",
             "options": [
-              "Have you bought the tickets before the film started?",
-              "Had you bought the tickets before the film started?",
-              "Had you buy the tickets before the film started?"
+              "Have you bought the tickets before the movie started?",
+              "Had you bought the tickets before the movie started?",
+              "Had you buy the tickets before the movie started?"
             ],
             "answer": 1,
             "why": "Had + özne + V3?"
@@ -833,12 +833,12 @@
             "kind": "translate",
             "prompt": "Evlendiğini bilmiyordum.",
             "options": [
-              "I didn't know he has got married.",
+              "I didn't know he has gotten married.",
               "I didn't know he had get married.",
-              "I didn't know he had got married."
+              "I didn't know he had gotten married."
             ],
             "answer": 2,
-            "why": "Bilmediğim andan önce olmuş → had got married."
+            "why": "Bilmediğim andan önce olmuş → had gotten married."
           }
         ]
       ]
@@ -860,7 +860,7 @@
               "native": "Eskiden sigara içerdim ama bıraktım."
             },
             {
-              "target": "There used to be a cinema here.",
+              "target": "There used to be a movie theater here.",
               "native": "Burada eskiden bir sinema vardı."
             },
             {
@@ -909,7 +909,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "We used to ___ in a small flat.",
+            "prompt": "We used to ___ in a small apartment.",
             "options": ["living", "live", "lived"],
             "answer": 1,
             "why": "used to + V1 (yalın fiil)."
@@ -937,7 +937,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "There ___ to be a cinema here.",
+            "prompt": "There ___ to be a movie theater here.",
             "options": ["use", "was use", "used"],
             "answer": 2,
             "why": "There used to be… = eskiden … vardı."
@@ -1149,7 +1149,7 @@
         },
         {
           "heading": "get used to: alışmak",
-          "body": "**get used to** alışma sürecini anlatır: **I'm getting used to my new job** (yeni işime alışıyorum). Her zamanda kullanılır: You'll get used to it. I got used to it. I haven't got used to it yet.",
+          "body": "**get used to** alışma sürecini anlatır: **I'm getting used to my new job** (yeni işime alışıyorum). Her zamanda kullanılır: You'll get used to it. I got used to it. I haven't gotten used to it yet.",
           "examples": [
             {
               "target": "I'm getting used to driving on the left.",
@@ -1253,9 +1253,9 @@
           {
             "kind": "gap",
             "prompt": "Have you ___ used to the food here?",
-            "options": ["get", "got", "getting"],
+            "options": ["get", "gotten", "getting"],
             "answer": 1,
-            "why": "Present Perfect: have got used to."
+            "why": "Present Perfect: have gotten used to."
           },
           {
             "kind": "gap",
@@ -1358,7 +1358,7 @@
             "options": [
               "I still didn't use to the cold.",
               "I'm still not use to the cold.",
-              "I still haven't got used to the cold."
+              "I still haven't gotten used to the cold."
             ],
             "answer": 2,
             "why": "get used to, Present Perfect ile."
@@ -1570,9 +1570,9 @@
             "kind": "correct",
             "prompt": "",
             "options": [
-              "Unless you don't practise, you won't improve.",
-              "If you not practise, you won't improve.",
-              "Unless you practise, you won't improve."
+              "Unless you don't practice, you won't improve.",
+              "If you not practice, you won't improve.",
+              "Unless you practice, you won't improve."
             ],
             "answer": 2,
             "why": "unless + olumlu fiil."
@@ -1987,7 +1987,7 @@
         },
         {
           "heading": "by, olumsuz ve soru",
-          "body": "Yapanı söylemek istersek **by** kullanılır: **The film was directed by a woman.** Olumsuz: **isn't / wasn't + V3**. Soru: **Is it…? / Was it…?** — do / did kullanılmaz: \"Did the package delivered?\" yanlış, **Was the package delivered?** doğru.",
+          "body": "Yapanı söylemek istersek **by** kullanılır: **The movie was directed by a woman.** Olumsuz: **isn't / wasn't + V3**. Soru: **Is it…? / Was it…?** — do / did kullanılmaz: \"Did the package delivered?\" yanlış, **Was the package delivered?** doğru.",
           "examples": [
             {
               "target": "The thief was caught by the police.",
@@ -2141,9 +2141,9 @@
             "kind": "correct",
             "prompt": "",
             "options": [
-              "The film was directed by a woman.",
-              "The film was directed from a woman.",
-              "The film directed by a woman."
+              "The movie was directed by a woman.",
+              "The movie was directed from a woman.",
+              "The movie directed by a woman."
             ],
             "answer": 0,
             "why": "be + V3 + by."
@@ -2205,9 +2205,9 @@
             "kind": "translate",
             "prompt": "Toplantı iptal edildi mi?",
             "options": [
-              "Was the meeting cancelled?",
-              "Did the meeting cancelled?",
-              "Was cancelled the meeting?"
+              "Was the meeting canceled?",
+              "Did the meeting canceled?",
+              "Was canceled the meeting?"
             ],
             "answer": 0,
             "why": "Was + özne + V3?"
@@ -2282,7 +2282,7 @@
           "body": "Cümleciğin **nesnesi** ise who / which / that atılabilir: The book **(that)** I bought. **Öznesi** ise atılamaz: People **who** exercise live longer. Zamir tekrar edilmez: \"the book that I bought **it**\" yanlıştır.",
           "examples": [
             {
-              "target": "The film we saw yesterday was boring.",
+              "target": "The movie we saw yesterday was boring.",
               "native": "Dün izlediğimiz film sıkıcıydı."
             },
             {
@@ -2340,7 +2340,7 @@
         [
           {
             "kind": "gap",
-            "prompt": "The film ___ we saw yesterday was boring.",
+            "prompt": "The movie ___ we saw yesterday was boring.",
             "options": ["that", "who", "where"],
             "answer": 0,
             "why": "Şey, nesne → that (atılabilir de)."
@@ -2487,9 +2487,9 @@
             "kind": "translate",
             "prompt": "Arabası bozulan komşum bizimle geldi.",
             "options": [
-              "My neighbour whose car broke down came with us.",
-              "My neighbour who his car broke down came with us.",
-              "My neighbour which car broke down came with us."
+              "My neighbor whose car broke down came with us.",
+              "My neighbor who his car broke down came with us.",
+              "My neighbor which car broke down came with us."
             ],
             "answer": 0,
             "why": "\"-ı … olan\" sahiplik → whose."
@@ -2525,7 +2525,7 @@
       "band": "B1",
       "title": "-ing mi, to mu? (Gerund / Infinitive)",
       "summary": "enjoy doing, want to do: hangi fiilden sonra hangisi gelir?",
-      "badge": "-ing",
+      "badge": "ing/to",
       "sections": [
         {
           "heading": "-ing alan fiiller",
@@ -2554,7 +2554,7 @@
               "native": "Evde kalmaya karar verdik."
             },
             {
-              "target": "I went to the shop to buy some milk.",
+              "target": "I went to the store to buy some milk.",
               "native": "Süt almak için markete gittim."
             }
           ]
@@ -2633,7 +2633,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "I went to the shop ___ some milk.",
+            "prompt": "I went to the store ___ some milk.",
             "options": ["for buy", "to buy", "for buying"],
             "answer": 1,
             "why": "Amaç → to + V1."
@@ -2884,7 +2884,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "He may not ___ to the meeting; he's ill.",
+            "prompt": "He may not ___ to the meeting; he's sick.",
             "options": ["to come", "come", "comes"],
             "answer": 1,
             "why": "may not + V1."
@@ -2928,7 +2928,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "Where's Emre? — I don't know. He ___ be in the garden.",
+            "prompt": "Where's Emre? — I don't know. He ___ be in the yard.",
             "options": ["is may", "may", "may to"],
             "answer": 1,
             "why": "may + V1."
@@ -3098,7 +3098,7 @@
               "native": "\"Yüzebiliyorum.\" → Yüzebildiğini söyledi."
             },
             {
-              "target": "\"We saw the film.\" → They said they had seen the film.",
+              "target": "\"We saw the movie.\" → They said they had seen the movie.",
               "native": "\"Filmi izledik.\" → Filmi izlediklerini söylediler."
             }
           ]
@@ -3157,7 +3157,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "They told ___ that the shop was closed.",
+            "prompt": "They told ___ that the store was closed.",
             "options": ["to us", "for us", "us"],
             "answer": 2,
             "why": "tell + kişi (edatsız)."
@@ -3173,7 +3173,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "\"We saw the film.\" → They said they ___ the film.",
+            "prompt": "\"We saw the movie.\" → They said they ___ the movie.",
             "options": ["have seen", "had seen", "had saw"],
             "answer": 1,
             "why": "Past simple → past perfect: had seen."
@@ -3212,9 +3212,9 @@
             "kind": "correct",
             "prompt": "",
             "options": [
-              "He told me he was ill.",
-              "He said me he was ill.",
-              "He told that he was ill."
+              "He told me he was sick.",
+              "He said me he was sick.",
+              "He told that he was sick."
             ],
             "answer": 0,
             "why": "tell + kişi; say kişi almaz."
@@ -3289,7 +3289,7 @@
           },
           {
             "kind": "translate",
-            "prompt": "Ertesi gün arayacağını söyledi.",
+            "prompt": "Bana ertesi gün arayacağını söyledi.",
             "options": [
               "He said me he would call the next day.",
               "He told me he would call the next day.",
@@ -3644,7 +3644,7 @@
               "native": "O kadar soğuktu ki içeride kaldık."
             },
             {
-              "target": "It was such a good film!",
+              "target": "It was such a good movie!",
               "native": "Ne kadar güzel bir filmdi!"
             },
             {
@@ -3693,7 +3693,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "It was ___ a good film!",
+            "prompt": "It was ___ a good movie!",
             "options": ["so", "such", "too"],
             "answer": 1,
             "why": "a + sıfat + isim → such."
@@ -3809,9 +3809,9 @@
             "kind": "correct",
             "prompt": "",
             "options": [
-              "We haven't got enough chairs.",
-              "We haven't got enough of chairs.",
-              "We haven't got too chairs."
+              "We don't have enough chairs.",
+              "We don't have enough of chairs.",
+              "We don't have too chairs."
             ],
             "answer": 0,
             "why": "enough + isim."
@@ -3926,7 +3926,7 @@
               "native": "Yağmur yağmasına rağmen dışarı çıktık."
             },
             {
-              "target": "Even though he apologised, she was still angry.",
+              "target": "Even though he apologized, she was still angry.",
               "native": "Özür dilemesine rağmen hâlâ kızgındı."
             }
           ]
@@ -3940,7 +3940,7 @@
               "native": "Yağmura rağmen maç oynandı."
             },
             {
-              "target": "In spite of being ill, he went to work.",
+              "target": "In spite of being sick, he went to work.",
               "native": "Hasta olmasına rağmen işe gitti."
             }
           ]
@@ -3992,7 +3992,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "She went to work ___ she felt ill.",
+            "prompt": "She went to work ___ she felt sick.",
             "options": ["despite", "even though", "however"],
             "answer": 1,
             "why": "Arkada cümle → even though."
@@ -4087,9 +4087,9 @@
             "kind": "correct",
             "prompt": "",
             "options": [
-              "The film was long. However, it wasn't boring.",
-              "The film was long. Despite, it wasn't boring.",
-              "The film was long. In spite, it wasn't boring."
+              "The movie was long. However, it wasn't boring.",
+              "The movie was long. Despite, it wasn't boring.",
+              "The movie was long. In spite, it wasn't boring."
             ],
             "answer": 0,
             "why": "Tek başına \"yine de\" → however."
@@ -4098,9 +4098,9 @@
             "kind": "correct",
             "prompt": "",
             "options": [
-              "Even he apologised, she was still angry.",
-              "Even though he apologised, she was still angry.",
-              "Even though he apologised, but she was still angry."
+              "Even he apologized, she was still angry.",
+              "Even though he apologized, she was still angry.",
+              "Even though he apologized, but she was still angry."
             ],
             "answer": 1,
             "why": "even though + cümle, but yok."
@@ -4166,9 +4166,9 @@
             "kind": "translate",
             "prompt": "Hasta olmasına rağmen işe gitti.",
             "options": [
-              "In spite of he was ill, he went to work.",
-              "In spite of being ill, he went to work.",
-              "In spite being ill, he went to work."
+              "In spite of he was sick, he went to work.",
+              "In spite of being sick, he went to work.",
+              "In spite being sick, he went to work."
             ],
             "answer": 1,
             "why": "in spite of + -ing."
@@ -4389,7 +4389,7 @@
             "options": [
               "I might got the job if I had prepared better.",
               "I might have get the job if I had prepared better.",
-              "I might have got the job if I had prepared better."
+              "I might have gotten the job if I had prepared better."
             ],
             "answer": 2,
             "why": "might have + V3."
@@ -4492,7 +4492,7 @@
           "body": "Hep süren bir durumun (karakter, yetenek, gerçek) **geçmişteki** sonucu: **if + past simple, would have + V3**. \"Uçaktan korkmasaydım geçen yaz sizinle gelirdim\" = **If I weren't afraid of flying, I would have come with you last summer.**",
           "examples": [
             {
-              "target": "If she spoke English, she would have understood the film.",
+              "target": "If she spoke English, she would have understood the movie.",
               "native": "İngilizce bilse filmi anlardı."
             },
             {
@@ -4510,7 +4510,7 @@
               "native": "Zamanında çıksaydık şimdiye orada olurduk."
             },
             {
-              "target": "If I knew the way, I wouldn't have got lost.",
+              "target": "If I knew the way, I wouldn't have gotten lost.",
               "native": "Yolu bilsem kaybolmazdım."
             }
           ]
@@ -4571,7 +4571,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "If you ___ English, you would have understood the film.",
+            "prompt": "If you ___ English, you would have understood the movie.",
             "options": ["had speak", "spoke", "would speak"],
             "answer": 1,
             "why": "Süren durum (dil bilmek) → past simple."
@@ -4654,8 +4654,8 @@
             "kind": "correct",
             "prompt": "",
             "options": [
-              "If he would know the way, he wouldn't have got lost.",
-              "If he knew the way, he wouldn't have got lost.",
+              "If he would know the way, he wouldn't have gotten lost.",
+              "If he knew the way, he wouldn't have gotten lost.",
               "If he knew the way, he wouldn't have get lost."
             ],
             "answer": 1,
@@ -4711,12 +4711,12 @@
             "kind": "translate",
             "prompt": "Harita okumayı bilse kaybolmazdık.",
             "options": [
-              "If he could read a map, we wouldn't have got lost.",
-              "If he can read a map, we wouldn't have got lost.",
+              "If he could read a map, we wouldn't have gotten lost.",
+              "If he can read a map, we wouldn't have gotten lost.",
               "If he could read a map, we won't get lost."
             ],
             "answer": 0,
-            "why": "Yetenek (süren) → could; geçmiş sonuç → wouldn't have got lost."
+            "why": "Yetenek (süren) → could; geçmiş sonuç → wouldn't have gotten lost."
           },
           {
             "kind": "translate",
@@ -4792,7 +4792,7 @@
               "native": "Keşke yağmur dursa."
             },
             {
-              "target": "I hope you have a nice holiday.",
+              "target": "I hope you have a nice vacation.",
               "native": "Umarım iyi bir tatil geçirirsin."
             }
           ]
@@ -4881,7 +4881,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "I wish my neighbours ___ so loud every night.",
+            "prompt": "I wish my neighbors ___ so loud every night.",
             "options": ["aren't", "won't be", "wouldn't be"],
             "answer": 2,
             "why": "Başkalarının davranışından şikâyet → wouldn't."
@@ -4925,9 +4925,9 @@
             "kind": "correct",
             "prompt": "",
             "options": [
-              "I hope you have a nice holiday.",
-              "I wish you have a nice holiday.",
-              "I wish you would have a nice holiday."
+              "I hope you have a nice vacation.",
+              "I wish you have a nice vacation.",
+              "I wish you would have a nice vacation."
             ],
             "answer": 0,
             "why": "Gerçek dilek → hope."
@@ -5027,7 +5027,7 @@
       "band": "B2",
       "title": "Çıkarım: must be / can't be / might have been",
       "summary": "\"Yorgun olmalı\", \"o olamaz\", \"unutmuş olmalı\": kanıta dayalı tahmin.",
-      "badge": "must",
+      "badge": "guess",
       "sections": [
         {
           "heading": "Şimdi için çıkarım",
@@ -5056,8 +5056,8 @@
               "native": "Anahtarlarımı arabada unutmuş olmalıyım."
             },
             {
-              "target": "They might have got lost.",
-              "native": "Yolu kaybetmiş olabilirler."
+              "target": "They might have gotten lost.",
+              "native": "Kaybolmuş olabilirler."
             },
             {
               "target": "He can't have seen you; he was asleep.",
@@ -5156,7 +5156,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "He didn't come to work. He ___ have been ill.",
+            "prompt": "He didn't come to work. He ___ have been sick.",
             "options": ["can", "must", "mustn't"],
             "answer": 1,
             "why": "must have been."
@@ -5265,11 +5265,11 @@
           },
           {
             "kind": "translate",
-            "prompt": "Yolu kaybetmiş olabilirler.",
+            "prompt": "Kaybolmuş olabilirler.",
             "options": [
-              "They might have got lost.",
+              "They might have gotten lost.",
               "They might got lost.",
-              "They can have got lost."
+              "They can have gotten lost."
             ],
             "answer": 0,
             "why": "\"-mış olabilir\" → might have + V3."
@@ -5305,7 +5305,7 @@
       "band": "B2",
       "title": "should have / could have / needn't have",
       "summary": "\"Söylemeliydin\", \"arayabilirdin\", \"gerek yokmuş\": geçmişe dönük yorumlar.",
-      "badge": "should",
+      "badge": "regret",
       "sections": [
         {
           "heading": "should have: yapmalıydın",
@@ -5337,7 +5337,7 @@
         },
         {
           "heading": "needn't have: gerek yokmuş",
-          "body": "**needn't have + V3** = yaptın ama gerek yokmuş: **We needn't have hurried; the train was late.** **didn't need to + V1** ise genelde gerek olmadığı için yapılmadığını anlatır: We didn't need to hurry.",
+          "body": "**needn't have + V3** = yaptın ama gerek yokmuş: **We needn't have hurried; the train was late.** **didn't need to + V1** ise genelde gerek olmadığı için yapılmadığını anlatır: We didn't need to hurry. Amerikan İngilizcesinde needn't have az kullanılır; yerine çoğu zaman **didn't need to / didn't have to** denir ve anlam bağlamdan çıkar: **You didn't need to cook so much food.**",
           "examples": [
             {
               "target": "You needn't have cooked so much food.",
@@ -5362,7 +5362,7 @@
           {
             "kind": "gap",
             "prompt": "I'm sorry. I ___ have shouted at you.",
-            "options": ["couldn't", "shouldn't", "needn't"],
+            "options": ["couldn't", "shouldn't", "can't"],
             "answer": 1,
             "why": "Pişmanlık → shouldn't have."
           },
@@ -5427,7 +5427,7 @@
           {
             "kind": "gap",
             "prompt": "We ___ booked a table; the restaurant was empty.",
-            "options": ["shouldn't", "needn't have", "couldn't"],
+            "options": ["mustn't have", "needn't have", "can't have"],
             "answer": 1,
             "why": "Gerek yokmuş → needn't have + V3."
           },
@@ -5466,9 +5466,9 @@
             "kind": "correct",
             "prompt": "",
             "options": [
-              "We needn't hurried; the film started late.",
-              "We mustn't have hurried; the film started late.",
-              "We needn't have hurried; the film started late."
+              "We needn't hurried; the movie started late.",
+              "We mustn't have hurried; the movie started late.",
+              "We needn't have hurried; the movie started late."
             ],
             "answer": 2,
             "why": "needn't have + V3."
@@ -5608,7 +5608,7 @@
           "body": "**modal + be + V3**: must be done (yapılmalı), can be used (kullanılabilir), should be taken. Geçmiş: **modal + have been + V3**: He **should have been told** (ona söylenmeliydi).",
           "examples": [
             {
-              "target": "This form must be filled in.",
+              "target": "This form must be filled out.",
               "native": "Bu formun doldurulması gerekiyor."
             },
             {
@@ -5657,7 +5657,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "This form must be ___ in.",
+            "prompt": "This form must be ___ out.",
             "options": ["filled", "fill", "filling"],
             "answer": 0,
             "why": "must be + V3."
@@ -5901,7 +5901,7 @@
         },
         {
           "heading": "Bildirme fiilleri ve kalıpları",
-          "body": "**advise / warn / remind / invite + kişi + to**: advised me to rest. **promise / refuse / offer / agree + to**. **suggest + -ing** ya da **suggest that…** (\"suggest me to\" yanlış). **deny / admit + -ing**. **apologise for + -ing**.",
+          "body": "**advise / warn / remind / invite + kişi + to**: advised me to rest. **promise / refuse / offer / agree + to**. **suggest + -ing** ya da **suggest that…** (\"suggest me to\" yanlış). **deny / admit + -ing**. **apologize for + -ing**.",
           "examples": [
             {
               "target": "The doctor advised me to stop smoking.",
@@ -5950,7 +5950,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "They asked us what time the film ___.",
+            "prompt": "They asked us what time the movie ___.",
             "options": ["did start", "started", "does start"],
             "answer": 1,
             "why": "Düz sıra, did yok."
@@ -6155,7 +6155,7 @@
       "sections": [
         {
           "heading": "Ek bilgi, virgüllerle",
-          "body": "Kim ya da ne olduğunu zaten bildiğimiz bir isme **ek bilgi** ekler; çıkarılsa da cümle anlamlı kalır. **Virgüllerle** ayrılır: **My mother, who is a doctor, never gets ill.** Burada **that kullanılmaz** ve who / which **atılamaz**.",
+          "body": "Kim ya da ne olduğunu zaten bildiğimiz bir isme **ek bilgi** ekler; çıkarılsa da cümle anlamlı kalır. **Virgüllerle** ayrılır: **My mother, who is a doctor, never gets sick.** Burada **that kullanılmaz** ve who / which **atılamaz**.",
           "examples": [
             {
               "target": "My sister, who lives in Izmir, is a lawyer.",
@@ -6172,12 +6172,12 @@
           "body": "Sahiplik için **whose**, yer için **where**, zaman için **when** da kullanılır: My boss, **whose** wife is French, … · Ankara, **where** I studied, … · In 2010, **when** I lived in Spain, …",
           "examples": [
             {
-              "target": "My neighbour, whose dog barks all night, is moving.",
+              "target": "My neighbor, whose dog barks all night, is moving.",
               "native": "Köpeği bütün gece havlayan komşum taşınıyor."
             },
             {
               "target": "Ankara, where I studied, is the capital.",
-              "native": "Okuduğum Ankara başkenttir."
+              "native": "Üniversiteyi okuduğum Ankara başkenttir."
             }
           ]
         },
@@ -6235,7 +6235,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "Mr Brown, ___ I met yesterday, is very friendly.",
+            "prompt": "Mr. Brown, ___ I met yesterday, is very friendly.",
             "options": ["which", "where", "who"],
             "answer": 2,
             "why": "İnsan → who."
@@ -6279,7 +6279,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "The film, ___ I watched last night, was excellent.",
+            "prompt": "The movie, ___ I watched last night, was excellent.",
             "options": ["that", "what", "which"],
             "answer": 2,
             "why": "Virgüllü → which (that olmaz)."
@@ -6323,9 +6323,9 @@
             "kind": "correct",
             "prompt": "",
             "options": [
-              "My neighbour, whose dog barks all night, is moving.",
-              "My neighbour, who his dog barks all night, is moving.",
-              "My neighbour, which dog barks all night, is moving."
+              "My neighbor, whose dog barks all night, is moving.",
+              "My neighbor, who his dog barks all night, is moving.",
+              "My neighbor, which dog barks all night, is moving."
             ],
             "answer": 0,
             "why": "Sahiplik → whose."
@@ -6345,9 +6345,9 @@
             "kind": "correct",
             "prompt": "",
             "options": [
-              "The concert, which we had waited for it all year, was cancelled.",
-              "The concert, that we had waited for all year, was cancelled.",
-              "The concert, which we had waited for all year, was cancelled."
+              "The concert, which we had waited for it all year, was canceled.",
+              "The concert, that we had waited for all year, was canceled.",
+              "The concert, which we had waited for all year, was canceled."
             ],
             "answer": 2,
             "why": "which; nesne tekrarı yok, that yok."
@@ -6358,9 +6358,9 @@
             "kind": "translate",
             "prompt": "Doktor olan annem hiç hasta olmaz.",
             "options": [
-              "My mother, who is a doctor, never gets ill.",
-              "My mother, that is a doctor, never gets ill.",
-              "My mother, which is a doctor, never gets ill."
+              "My mother, who is a doctor, never gets sick.",
+              "My mother, that is a doctor, never gets sick.",
+              "My mother, which is a doctor, never gets sick."
             ],
             "answer": 0,
             "why": "Tek annen var → virgüllü, who."
@@ -6429,11 +6429,11 @@
       "band": "B2",
       "title": "Ettirgen: have / get something done",
       "summary": "\"Saçımı kestirdim\": işi başkasına yaptırmak.",
-      "badge": "have",
+      "badge": "done",
       "sections": [
         {
           "heading": "Yapı: have + nesne + V3",
-          "body": "Türkçedeki \"-tır / -dır\" (kestirmek, yaptırmak, boyatmak) İngilizcede **have / get + nesne + V3** ile söylenir. \"Saçımı kestirdim\" = **I had my hair cut.** \"I cut my hair\" demek, saçını kendin kestin demektir! **get** daha gündelik konuşmadır.",
+          "body": "Türkçedeki \"-tır / -dır\" (kestirmek, yaptırmak, boyatmak) İngilizcede **have / get + nesne + V3** ile söylenir. \"Saçımı kestirdim\" = **I had my hair cut.** \"I cut my hair\" dersen çoğu zaman saçını kendin kestiğin anlaşılır. **get** daha gündelik konuşmadır.",
           "examples": [
             {
               "target": "I had my hair cut yesterday.",
@@ -6645,7 +6645,7 @@
               "I had cut my hair yesterday."
             ],
             "answer": 0,
-            "why": "\"Kestirdim\" → had my hair cut. \"I cut my hair\" = kendim kestim."
+            "why": "\"Kestirdim\" → had my hair cut. \"I cut my hair\" çoğu zaman \"kendim kestim\" diye anlaşılır."
           },
           {
             "kind": "translate",
@@ -6711,7 +6711,7 @@
       "band": "B2",
       "title": "Future Continuous ve Future Perfect",
       "summary": "\"Uçuyor olacağım\", \"bitirmiş olacağım\": gelecekteki bir ana göre konuşmak.",
-      "badge": "will",
+      "badge": "future",
       "sections": [
         {
           "heading": "Future continuous: will be + -ing",
@@ -6733,11 +6733,11 @@
         },
         {
           "heading": "Future perfect: will have + V3",
-          "body": "Gelecekteki bir ana kadar **bitmiş olacak** eylem: **will have + V3**. \"-mış olacağım\": \"Cuma'ya kadar raporu bitirmiş olacağım\" = **I'll have finished the report by Friday.** Süre ile: By June I **will have worked** here for five years.",
+          "body": "Gelecekteki bir ana kadar **bitmiş olacak** eylem: **will have + V3**. \"-mış olacağım\": \"Cumaya kadar raporu bitirmiş olacağım\" = **I'll have finished the report by Friday.** Süre ile: By June I **will have worked** here for five years.",
           "examples": [
             {
               "target": "I'll have finished the report by Friday.",
-              "native": "Cuma'ya kadar raporu bitirmiş olacağım."
+              "native": "Cumaya kadar raporu bitirmiş olacağım."
             },
             {
               "target": "By 2030 they will have built the new airport.",
@@ -6822,7 +6822,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "By the time she ___, the film will have started.",
+            "prompt": "By the time she ___, the movie will have started.",
             "options": ["will arrive", "arrived", "arrives"],
             "answer": 2,
             "why": "by the time + present simple."
@@ -6876,9 +6876,9 @@
             "kind": "correct",
             "prompt": "",
             "options": [
-              "By the time we will get there, the shop will have closed.",
-              "By the time we get there, the shop will closed.",
-              "By the time we get there, the shop will have closed."
+              "By the time we will get there, the store will have closed.",
+              "By the time we get there, the store will closed.",
+              "By the time we get there, the store will have closed."
             ],
             "answer": 2,
             "why": "by the time + present; will have + V3."
@@ -6931,7 +6931,7 @@
           },
           {
             "kind": "translate",
-            "prompt": "Cuma'ya kadar raporu bitirmiş olacağım.",
+            "prompt": "Cumaya kadar raporu bitirmiş olacağım.",
             "options": [
               "I'll have finished the report until Friday.",
               "I'll have finished the report by Friday.",
@@ -6964,7 +6964,7 @@
           },
           {
             "kind": "translate",
-            "prompt": "Haziran'da burada beş yılımı doldurmuş olacağım.",
+            "prompt": "Haziranda burada beş yılımı doldurmuş olacağım.",
             "options": [
               "By June I will work here since five years.",
               "By June I will have worked here for five years.",
@@ -6990,7 +6990,7 @@
     {
       "id": "adult.inversion",
       "profileType": "adult",
-      "band": "B2",
+      "band": "C1",
       "title": "Vurgu için devrik yapı (Inversion)",
       "summary": "Never have I…, Not only… but also: resmî ve vurgulu anlatım.",
       "badge": "Never",
@@ -7015,14 +7015,14 @@
         },
         {
           "heading": "Not only… but also",
-          "body": "**Not only** başa gelince ilk kısım devrik olur, ikinci kısım normal sıradadır: **Not only is it cheap, but it is also fast.** **Not only did he apologise, but he also paid for the damage.**",
+          "body": "**Not only** başa gelince ilk kısım devrik olur, ikinci kısım normal sıradadır: **Not only is it cheap, but it is also fast.** **Not only did he apologize, but he also paid for the damage.**",
           "examples": [
             {
               "target": "Not only is she clever, but she is also kind.",
               "native": "Yalnızca zeki değil, aynı zamanda nazik."
             },
             {
-              "target": "Not only did he apologise, but he also paid for the damage.",
+              "target": "Not only did he apologize, but he also paid for the damage.",
               "native": "Sadece özür dilemekle kalmadı, zararı da ödedi."
             }
           ]
@@ -7032,7 +7032,7 @@
           "body": "\"-ır -maz\": **No sooner had I** arrived **than** it started to rain. **Hardly had I** sat down **when** the phone rang. Günlük konuşmada normal sıra yeterlidir: I had never seen such a view. Devrik yapı yalnızca vurgu içindir; kullanırsan soru sırasını unutma (\"Never I have seen\" yanlış).",
           "examples": [
             {
-              "target": "No sooner had I got home than the phone rang.",
+              "target": "No sooner had I gotten home than the phone rang.",
               "native": "Eve varır varmaz telefon çaldı."
             },
             {
@@ -7060,7 +7060,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "Rarely ___ we go to the cinema these days.",
+            "prompt": "Rarely ___ we go to the movies these days.",
             "options": ["are", "have", "do"],
             "answer": 2,
             "why": "Rarely + do + we + V1."
@@ -7068,7 +7068,7 @@
           {
             "kind": "gap",
             "prompt": "Not only is it cheap, but it is ___ fast.",
-            "options": ["also", "either", "so"],
+            "options": ["also", "either", "neither"],
             "answer": 0,
             "why": "Not only… but also."
           },
@@ -7147,9 +7147,9 @@
             "kind": "correct",
             "prompt": "",
             "options": [
-              "Not only he apologised, but he also paid for the damage.",
-              "Not only did he apologise, but he also paid for the damage.",
-              "Not only did he apologised, but he also paid for the damage."
+              "Not only he apologized, but he also paid for the damage.",
+              "Not only did he apologize, but he also paid for the damage.",
+              "Not only did he apologized, but he also paid for the damage."
             ],
             "answer": 1,
             "why": "did + V1."
@@ -7180,9 +7180,9 @@
             "kind": "correct",
             "prompt": "",
             "options": [
-              "Only later I realised my mistake.",
-              "Only later did I realise my mistake.",
-              "Only later did I realised my mistake."
+              "Only later I realized my mistake.",
+              "Only later did I realize my mistake.",
+              "Only later did I realized my mistake."
             ],
             "answer": 1,
             "why": "did + I + V1."
@@ -7237,9 +7237,9 @@
             "kind": "translate",
             "prompt": "Eve varır varmaz telefon çaldı.",
             "options": [
-              "No sooner had I got home than the phone rang.",
-              "No sooner I had got home than the phone rang.",
-              "No sooner had I got home that the phone rang."
+              "No sooner had I gotten home than the phone rang.",
+              "No sooner I had gotten home than the phone rang.",
+              "No sooner had I gotten home that the phone rang."
             ],
             "answer": 0,
             "why": "No sooner had … than."

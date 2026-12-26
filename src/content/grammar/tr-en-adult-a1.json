@@ -13,26 +13,50 @@
           "heading": "Hangi özneyle hangisi?",
           "body": "Türkçede \"-im, -sin, -dir\" ekleriyle söylediğimizi İngilizcede ayrı bir fiil söyler: **I am**, **he / she / it is**, **we / you / they are**. Bu fiil cümleden düşmez: \"Ben öğretmenim\" = **I am a teacher**, \"I teacher\" değil.",
           "examples": [
-            { "target": "I am tired.", "native": "Yorgunum." },
-            { "target": "She is a doctor.", "native": "O bir doktor." },
-            { "target": "They are at home.", "native": "Onlar evde." }
+            {
+              "target": "I am tired.",
+              "native": "Yorgunum."
+            },
+            {
+              "target": "She is a doctor.",
+              "native": "O bir doktor."
+            },
+            {
+              "target": "They are at home.",
+              "native": "Onlar evde."
+            }
           ]
         },
         {
           "heading": "Kısaltmalar",
           "body": "Konuşmada çoğunlukla kısaltılır: **I'm**, **you're**, **he's**, **it's**, **we're**, **they're**.",
           "examples": [
-            { "target": "I'm from Izmir.", "native": "İzmirliyim." },
-            { "target": "It's cold today.", "native": "Bugün hava soğuk." }
+            {
+              "target": "I'm from Izmir.",
+              "native": "İzmirliyim."
+            },
+            {
+              "target": "It's cold today.",
+              "native": "Bugün hava soğuk."
+            }
           ]
         },
         {
           "heading": "Olumsuz ve soru",
           "body": "Olumsuz için **not** eklenir: **I am not**, **is not (isn't)**, **are not (aren't)**. Soruda fiil öne geçer: **Are you ready?** **Is he here?**",
           "examples": [
-            { "target": "He isn't at work.", "native": "O işte değil." },
-            { "target": "Are you hungry?", "native": "Aç mısın?" },
-            { "target": "Is it expensive?", "native": "Pahalı mı?" }
+            {
+              "target": "He isn't at work.",
+              "native": "O işte değil."
+            },
+            {
+              "target": "Are you hungry?",
+              "native": "Aç mısın?"
+            },
+            {
+              "target": "Is it expensive?",
+              "native": "Pahalı mı?"
+            }
           ]
         }
       ],
@@ -119,10 +143,10 @@
           },
           {
             "kind": "gap",
-            "prompt": "___ the shops open on Sunday?",
+            "prompt": "___ the stores open on Sunday?",
             "options": ["Are", "Is", "Am"],
             "answer": 0,
-            "why": "The shops = they → Are…?"
+            "why": "The stores = they → Are…?"
           }
         ],
         [
@@ -243,30 +267,54 @@
           "heading": "a / an: bir tane, ilk kez",
           "body": "Türkçede \"bir\" çoğu zaman söylenmez, ama İngilizcede tekil ve sayılabilir bir isim tek başına durmaz: \"Öğretmenim\" = **I'm a teacher**, \"I'm teacher\" değil. Ünsüz **sesten** önce **a**, ünlü **sesten** önce **an** gelir. Önemli olan harf değil, ses: **an hour** (h okunmaz), **a university** (\"yu\" diye başlar).",
           "examples": [
-            { "target": "I have a car.", "native": "Arabam var." },
-            { "target": "She's an engineer.", "native": "O bir mühendis." },
-            { "target": "It's an hour from here.", "native": "Buraya bir saat uzaklıkta." }
+            {
+              "target": "I have a car.",
+              "native": "Arabam var."
+            },
+            {
+              "target": "She's an engineer.",
+              "native": "O bir mühendis."
+            },
+            {
+              "target": "It's an hour from here.",
+              "native": "Buraya bir saat uzaklıkta."
+            }
           ]
         },
         {
           "heading": "the: belli olan",
           "body": "Konuşan da dinleyen de hangisi olduğunu biliyorsa **the** gelir: daha önce bahsedilen şey, ortamda tek olan şey ya da dünyada tek olan şey (**the sun**, **the moon**). Türkçede bunu çoğu zaman \"-ı\" hal ekiyle söyleriz: \"Kapıyı kapat\" = **Close the door**.",
           "examples": [
-            { "target": "Can you close the door?", "native": "Kapıyı kapatır mısın?" },
+            {
+              "target": "Can you close the door?",
+              "native": "Kapıyı kapatır mısın?"
+            },
             {
               "target": "I have a dog. The dog is very small.",
               "native": "Bir köpeğim var. Köpek çok küçük."
             },
-            { "target": "The sun is very hot today.", "native": "Bugün güneş çok sıcak." }
+            {
+              "target": "The sun is very hot today.",
+              "native": "Bugün güneş çok sıcak."
+            }
           ]
         },
         {
           "heading": "Hiç tanımlık yok",
-          "body": "Bir şeyden **genel** olarak söz ederken çoğul ve sayılamaz isimler tanımlıksız kullanılır: **I like cats** (genel olarak kedileri severim), **Life is short**. Diller, öğünler ve sporlar da tanımlık almaz: **speak English**, **have lunch**, **play football**. Sık hata: \"The life is short\", \"I speak the English\".",
+          "body": "Bir şeyden **genel** olarak söz ederken çoğul ve sayılamaz isimler tanımlıksız kullanılır: **I like cats** (genel olarak kedileri severim), **Life is short**. Diller, öğünler ve sporlar da tanımlık almaz: **speak English**, **have lunch**, **play soccer**. Sık hata: \"The life is short\", \"I speak the English\".",
           "examples": [
-            { "target": "I like cats.", "native": "Kedileri severim." },
-            { "target": "Coffee is expensive here.", "native": "Burada kahve pahalı." },
-            { "target": "We have lunch at one.", "native": "Saat birde öğle yemeği yeriz." }
+            {
+              "target": "I like cats.",
+              "native": "Kedileri severim."
+            },
+            {
+              "target": "Coffee is expensive here.",
+              "native": "Burada kahve pahalı."
+            },
+            {
+              "target": "We have lunch at one.",
+              "native": "Saat birde öğle yemeği yeriz."
+            }
           ]
         }
       ],
@@ -481,26 +529,50 @@
           "heading": "Düzenli çoğul: -s, -es, -ies",
           "body": "Çoğu isim **-s** alır: book → **books**. Sonu -s, -sh, -ch, -x ile bitenler **-es** alır: bus → **buses**, box → **boxes**, watch → **watches**; bazı -o'lar da: potato → **potatoes**. Ünsüz + y → **-ies**: city → **cities**; ama ünlü + y → sadece -s: day → **days**. -f / -fe genelde **-ves** olur: knife → **knives**.",
           "examples": [
-            { "target": "I have two cats.", "native": "İki kedim var." },
-            { "target": "There are three boxes in the car.", "native": "Arabada üç kutu var." },
-            { "target": "I love big cities.", "native": "Büyük şehirleri severim." }
+            {
+              "target": "I have two cats.",
+              "native": "İki kedim var."
+            },
+            {
+              "target": "There are three boxes in the car.",
+              "native": "Arabada üç kutu var."
+            },
+            {
+              "target": "I love big cities.",
+              "native": "Büyük şehirleri severim."
+            }
           ]
         },
         {
           "heading": "Düzensiz çoğullar",
           "body": "Bazı sık kullanılan isimler kural dışıdır, ezberlemek gerekir: man → **men**, woman → **women**, child → **children**, person → **people**, foot → **feet**, tooth → **teeth**, mouse → **mice**. Bazıları hiç değişmez: **sheep**, **fish**. Bunlara bir de -s eklenmez: \"childrens\", \"peoples\" yanlış.",
           "examples": [
-            { "target": "The children are in the garden.", "native": "Çocuklar bahçede." },
-            { "target": "There are ten people in the room.", "native": "Odada on kişi var." },
-            { "target": "My feet are cold.", "native": "Ayaklarım soğuk." }
+            {
+              "target": "The children are in the yard.",
+              "native": "Çocuklar bahçede."
+            },
+            {
+              "target": "There are ten people in the room.",
+              "native": "Odada on kişi var."
+            },
+            {
+              "target": "My feet are cold.",
+              "native": "Ayaklarım üşüyor."
+            }
           ]
         },
         {
           "heading": "Sayıdan sonra da çoğul",
           "body": "Türkçede sayıdan sonra çoğul eki gelmez: \"iki kitap\". İngilizcede gelir: **two books**, \"two book\" değil. Ayrıca **people** zaten çoğuldur, fiili de çoğul olur: **People are** friendly here.",
           "examples": [
-            { "target": "I have two brothers.", "native": "İki erkek kardeşim var." },
-            { "target": "These people are very kind.", "native": "Bu insanlar çok nazik." }
+            {
+              "target": "I have two brothers.",
+              "native": "İki erkek kardeşim var."
+            },
+            {
+              "target": "These people are very kind.",
+              "native": "Bu insanlar çok nazik."
+            }
           ]
         }
       ],
@@ -670,7 +742,7 @@
           },
           {
             "kind": "translate",
-            "prompt": "Ayaklarım soğuk.",
+            "prompt": "Ayaklarım üşüyor.",
             "options": ["My foots are cold.", "My feet is cold.", "My feet are cold."],
             "answer": 2,
             "why": "Foot → feet, çoğul → are."
@@ -719,25 +791,46 @@
           "heading": "Yakın: this / these",
           "body": "Yakındaki tek bir şey için **this** (bu), yakındaki birden çok şey için **these** (bunlar / bu …-ler). Tanıştırırken ve telefonda da this kullanılır: **This is my friend.** **Hello, this is Murat.**",
           "examples": [
-            { "target": "This coffee is delicious.", "native": "Bu kahve çok lezzetli." },
-            { "target": "These shoes are new.", "native": "Bu ayakkabılar yeni." },
-            { "target": "This is my friend, Kemal.", "native": "Bu arkadaşım Kemal." }
+            {
+              "target": "This coffee is delicious.",
+              "native": "Bu kahve çok lezzetli."
+            },
+            {
+              "target": "These shoes are new.",
+              "native": "Bu ayakkabılar yeni."
+            },
+            {
+              "target": "This is my friend, Kemal.",
+              "native": "Bu arkadaşım Kemal."
+            }
           ]
         },
         {
           "heading": "Uzak: that / those",
           "body": "Uzaktaki tek bir şey için **that** (şu / o), uzaktaki birden çok şey için **those** (şunlar / şu …-ler).",
           "examples": [
-            { "target": "Who is that man?", "native": "Şu adam kim?" },
-            { "target": "Those houses are very old.", "native": "Şu evler çok eski." }
+            {
+              "target": "Who is that man?",
+              "native": "Şu adam kim?"
+            },
+            {
+              "target": "Those houses are very old.",
+              "native": "Şu evler çok eski."
+            }
           ]
         },
         {
           "heading": "Sık hata: \"this books\"",
           "body": "Türkçede \"bu\" hiç değişmez: bu kitap, bu kitaplar. İngilizcede isim çoğulsa kelime de değişir: **these books**, \"this books\" değil; **those cars**, \"that cars\" değil. Fiil de uyar: **This is…**, **These are…**",
           "examples": [
-            { "target": "These books are mine.", "native": "Bu kitaplar benim." },
-            { "target": "Are those your keys?", "native": "Şunlar senin anahtarların mı?" }
+            {
+              "target": "These books are mine.",
+              "native": "Bu kitaplar benim."
+            },
+            {
+              "target": "Are those your keys?",
+              "native": "Şunlar senin anahtarların mı?"
+            }
           ]
         }
       ],
@@ -952,24 +1045,42 @@
               "target": "My father is a doctor. He works in a hospital.",
               "native": "Babam doktor. Bir hastanede çalışıyor."
             },
-            { "target": "This is my mother. She is 60.", "native": "Bu annem. 60 yaşında." },
-            { "target": "It's late.", "native": "Geç oldu." }
+            {
+              "target": "This is my mother. She is 60.",
+              "native": "Bu annem. 60 yaşında."
+            },
+            {
+              "target": "It's late.",
+              "native": "Geç oldu."
+            }
           ]
         },
         {
           "heading": "Nesne zamirleri",
           "body": "Fiilden ve edattan (with, for, to, at) sonra nesne biçimi gelir: **me, you, him, her, it, us, them**. \"Beni ara\" = **Call me**; \"Bizimle gel\" = **Come with us**.",
           "examples": [
-            { "target": "Can you help me?", "native": "Bana yardım edebilir misin?" },
-            { "target": "I love her.", "native": "Onu seviyorum." },
-            { "target": "Come with us!", "native": "Bizimle gel!" }
+            {
+              "target": "Can you help me?",
+              "native": "Bana yardım edebilir misin?"
+            },
+            {
+              "target": "I love her.",
+              "native": "Onu seviyorum."
+            },
+            {
+              "target": "Come with us!",
+              "native": "Bizimle gel!"
+            }
           ]
         },
         {
           "heading": "Sık hatalar",
           "body": "Türkçede \"dinlemek\" doğrudan nesne alır (\"beni dinle\"), İngilizcede **listen to me** denir. İki kişi özne olduğunda kibarca kendini sona koy: **My sister and I** live in Bursa. Fiilden sonra özne biçimi kullanılmaz: \"I know he\" değil, **I know him**.",
           "examples": [
-            { "target": "Listen to me, please.", "native": "Beni dinle lütfen." },
+            {
+              "target": "Listen to me, please.",
+              "native": "Beni dinle lütfen."
+            },
             {
               "target": "My sister and I live in Bursa.",
               "native": "Kız kardeşim ve ben Bursa'da yaşıyoruz."
@@ -1046,7 +1157,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "Come with ___ to the cinema!",
+            "prompt": "Come with ___ to the movies!",
             "options": ["us", "we", "our"],
             "answer": 0,
             "why": "Edattan (with) sonra nesne biçimi → us."
@@ -1159,9 +1270,9 @@
             "kind": "translate",
             "prompt": "Onlar benim komşularım.",
             "options": [
-              "Their are my neighbours.",
-              "They are my neighbours.",
-              "Them are my neighbours."
+              "Their are my neighbors.",
+              "They are my neighbors.",
+              "Them are my neighbors."
             ],
             "answer": 1,
             "why": "Özne → they."
@@ -1188,26 +1299,50 @@
           "heading": "my, your, his, her…",
           "body": "Türkçede iyelik bir ektir (kitab**ım**), İngilizcede ismin önüne bir kelime gelir: **my, your, his, her, its, our, their**. \"O\"nun iki biçimi var: erkekse **his**, kadınsa **her**. Eşya ve hayvan için **its** — kesme işareti yok! **it's** = it is.",
           "examples": [
-            { "target": "My name is Deniz.", "native": "Benim adım Deniz." },
-            { "target": "Her husband is a pilot.", "native": "Kocası pilot." },
-            { "target": "Our house is near the sea.", "native": "Evimiz denize yakın." }
+            {
+              "target": "My name is Deniz.",
+              "native": "Benim adım Deniz."
+            },
+            {
+              "target": "Her husband is a pilot.",
+              "native": "Kocası pilot."
+            },
+            {
+              "target": "Our house is near the sea.",
+              "native": "Evimiz denize yakın."
+            }
           ]
         },
         {
           "heading": "'s ile: Ali's car",
           "body": "Bir kişinin bir şeyi için isme **'s** eklenir: **Ali's car** (Ali'nin arabası), **my mother's name** (annemin adı). Sonu -s ile biten çoğullarda yalnızca kesme işareti: **my parents' house**. Düzensiz çoğullarda yine 's: **the children's room**.",
           "examples": [
-            { "target": "This is Ali's car.", "native": "Bu Ali'nin arabası." },
-            { "target": "My mother's name is Ayten.", "native": "Annemin adı Ayten." },
-            { "target": "My parents' house is in Bursa.", "native": "Annemlerin evi Bursa'da." }
+            {
+              "target": "This is Ali's car.",
+              "native": "Bu Ali'nin arabası."
+            },
+            {
+              "target": "My mother's name is Ayten.",
+              "native": "Annemin adı Ayten."
+            },
+            {
+              "target": "My parents' house is in Bursa.",
+              "native": "Annemlerin evi Bursa'da."
+            }
           ]
         },
         {
           "heading": "Sık hatalar",
           "body": "Özne biçimini iyelik yerine kullanma: \"She name\" değil **her name**; \"we teacher\" değil **our teacher**. Sıraya dikkat: önce sahip, sonra sahip olunan: **my brother's car**. **Their** (onların), **there** (orada) ve **they're** (they are) aynı okunur ama farklıdır.",
           "examples": [
-            { "target": "Their car is red.", "native": "Onların arabası kırmızı." },
-            { "target": "The dog is eating its food.", "native": "Köpek mamasını yiyor." }
+            {
+              "target": "Their car is red.",
+              "native": "Onların arabası kırmızı."
+            },
+            {
+              "target": "The dog is eating its food.",
+              "native": "Köpek mamasını yiyor."
+            }
           ]
         }
       ],
@@ -1451,7 +1586,7 @@
               "native": "Ofisimin yakınında bir kafe var."
             },
             {
-              "target": "There are two bedrooms in the flat.",
+              "target": "There are two bedrooms in the apartment.",
               "native": "Dairede iki yatak odası var."
             },
             {
@@ -1464,9 +1599,18 @@
           "heading": "Yok ve soru",
           "body": "Olumsuz: **there isn't** / **there aren't (any)**. Soru: **Is there…? / Are there…?** Kısa cevap: **Yes, there is. / No, there aren't.** Kaç tane? **How many … are there?**",
           "examples": [
-            { "target": "There isn't a lift in the building.", "native": "Binada asansör yok." },
-            { "target": "Are there any eggs?", "native": "Hiç yumurta var mı?" },
-            { "target": "Is there a pharmacy near here?", "native": "Yakınlarda eczane var mı?" }
+            {
+              "target": "There isn't an elevator in the building.",
+              "native": "Binada asansör yok."
+            },
+            {
+              "target": "Are there any eggs?",
+              "native": "Hiç yumurta var mı?"
+            },
+            {
+              "target": "Is there a pharmacy near here?",
+              "native": "Yakınlarda eczane var mı?"
+            }
           ]
         },
         {
@@ -1474,10 +1618,13 @@
           "body": "Çoğulla is kullanma: \"There is two banks\" değil **There are two banks**. Yer cümlesini Türkçe sırayla kurma: \"On the table has a book\" değil **There's a book on the table.**",
           "examples": [
             {
-              "target": "There are many people in the street.",
+              "target": "There are many people on the street.",
               "native": "Sokakta çok insan var."
             },
-            { "target": "There's a book on the table.", "native": "Masada bir kitap var." }
+            {
+              "target": "There's a book on the table.",
+              "native": "Masada bir kitap var."
+            }
           ]
         }
       ],
@@ -1492,7 +1639,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "There ___ three bedrooms in the flat.",
+            "prompt": "There ___ three bedrooms in the apartment.",
             "options": ["have", "are", "is"],
             "answer": 1,
             "why": "Çoğul → there are."
@@ -1550,7 +1697,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "There ___ a lift in the building, so we take the stairs.",
+            "prompt": "There ___ an elevator in the building, so we take the stairs.",
             "options": ["isn't", "aren't", "hasn't"],
             "answer": 0,
             "why": "Tekil olumsuz → there isn't."
@@ -1597,9 +1744,9 @@
             "kind": "correct",
             "prompt": "",
             "options": [
-              "Are there a toilet here?",
-              "Has it a toilet here?",
-              "Is there a toilet here?"
+              "Are there a restroom here?",
+              "Has it a restroom here?",
+              "Is there a restroom here?"
             ],
             "answer": 2,
             "why": "Tekil soru → Is there…?"
@@ -1619,9 +1766,9 @@
             "kind": "correct",
             "prompt": "",
             "options": [
-              "There are many peoples in the street.",
-              "There are many people in the street.",
-              "There is many people in the street."
+              "There are many peoples on the street.",
+              "There are many people on the street.",
+              "There is many people on the street."
             ],
             "answer": 1,
             "why": "People çoğul → there are."
@@ -1720,27 +1867,54 @@
           "heading": "have / has",
           "body": "Türkçede \"arabam var\" deriz; İngilizcede sahip olan kişi öznedir: **I have a car.** He / she / it ile **has**: **She has two children.** Aile, eşya, görünüş ve hastalıklar için kullanılır: **He has blue eyes.** **I have a headache.**",
           "examples": [
-            { "target": "I have two sisters.", "native": "İki kız kardeşim var." },
-            { "target": "She has a new phone.", "native": "Yeni bir telefonu var." },
-            { "target": "Our flat has two balconies.", "native": "Dairemizin iki balkonu var." }
+            {
+              "target": "I have two sisters.",
+              "native": "İki kız kardeşim var."
+            },
+            {
+              "target": "She has a new phone.",
+              "native": "Yeni bir telefonu var."
+            },
+            {
+              "target": "Our apartment has two balconies.",
+              "native": "Dairemizin iki balkonu var."
+            }
           ]
         },
         {
           "heading": "have got",
-          "body": "Özellikle İngiliz İngilizcesinde konuşmada **have got / has got** çok kullanılır, anlam aynıdır: **I've got a car.** **She's got blue eyes.** Olumsuz ve soru got ile kolaydır: **I haven't got…**, **Have you got…?**, **Has he got…?**",
+          "body": "Özellikle İngiliz İngilizcesinde konuşmada **have got / has got** çok kullanılır, anlam aynıdır: **I've got a car.** **She's got blue eyes.** Olumsuz ve soru got ile kolaydır: **I haven't got…**, **Have you got…?**, **Has he got…?** Amerikan İngilizcesinde ise çoğu zaman yalnızca **have** denir: **I have a car.** **Do you have…?**",
           "examples": [
-            { "target": "We've got a big garden.", "native": "Büyük bir bahçemiz var." },
-            { "target": "Have you got a pen?", "native": "Kalemin var mı?" },
-            { "target": "He hasn't got much time.", "native": "Pek vakti yok." }
+            {
+              "target": "We've got a big yard.",
+              "native": "Büyük bir bahçemiz var."
+            },
+            {
+              "target": "Have you got a pen?",
+              "native": "Kalemin var mı?"
+            },
+            {
+              "target": "He hasn't got much time.",
+              "native": "Pek vakti yok."
+            }
           ]
         },
         {
           "heading": "have ile olumsuz ve soru: do / does",
           "body": "Got kullanmadan have'in olumsuzu ve sorusu **do / does** ile yapılır: **I don't have a car.** **Does she have any brothers?** İkisini karıştırma: \"Do you have got…?\" yanlış. Durum ve yaş için have değil be: \"I have 30 years\" değil **I'm 30.**",
           "examples": [
-            { "target": "I don't have a car.", "native": "Arabam yok." },
-            { "target": "Do you have a minute?", "native": "Bir dakikan var mı?" },
-            { "target": "She doesn't have any brothers.", "native": "Hiç erkek kardeşi yok." }
+            {
+              "target": "I don't have a car.",
+              "native": "Arabam yok."
+            },
+            {
+              "target": "Do you have a minute?",
+              "native": "Bir dakikan var mı?"
+            },
+            {
+              "target": "She doesn't have any brothers.",
+              "native": "Hiç erkek kardeşi yok."
+            }
           ]
         }
       ],
@@ -1762,7 +1936,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "We ___ got a big garden.",
+            "prompt": "We ___ got a big yard.",
             "options": ["has", "are", "have"],
             "answer": 2,
             "why": "We ile have got."
@@ -1776,7 +1950,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "My flat ___ two balconies.",
+            "prompt": "My apartment ___ two balconies.",
             "options": ["is", "has", "have"],
             "answer": 1,
             "why": "Tekil (it) → has."
@@ -1940,11 +2114,7 @@
           {
             "kind": "translate",
             "prompt": "Onların büyük bir bahçesi var.",
-            "options": [
-              "They has a big garden.",
-              "Their have a big garden.",
-              "They have a big garden."
-            ],
+            "options": ["They has a big yard.", "Their have a big yard.", "They have a big yard."],
             "answer": 2,
             "why": "They ile have."
           }
@@ -1963,17 +2133,32 @@
           "heading": "Ne zaman kullanılır?",
           "body": "Her zaman olan, alışkanlık hâline gelmiş şeyler ve genel gerçekler için: **I go to work by bus.** **Water boils at 100 degrees.** Dikkat: Türkçede bunları çoğu zaman \"-iyor\" ile söyleriz (\"Her gün işe gidiyorum\", \"Ablam Almanya'da yaşıyor\"), ama İngilizcede present simple gelir.",
           "examples": [
-            { "target": "I work in a bank.", "native": "Bankada çalışıyorum." },
-            { "target": "My sister lives in Germany.", "native": "Ablam Almanya'da yaşıyor." },
-            { "target": "The shop opens at nine.", "native": "Dükkan dokuzda açılır." }
+            {
+              "target": "I work in a bank.",
+              "native": "Bankada çalışıyorum."
+            },
+            {
+              "target": "My sister lives in Germany.",
+              "native": "Ablam Almanya'da yaşıyor."
+            },
+            {
+              "target": "The store opens at nine.",
+              "native": "Dükkân dokuzda açılır."
+            }
           ]
         },
         {
           "heading": "he / she / it → -s",
           "body": "Fiil yalın kalır, yalnızca **he / she / it** ile **-s** alır: I work → **she works**. -s, -sh, -ch, -x, -o ile bitenler **-es** alır: go → **goes**, watch → **watches**, do → **does**. Ünsüz + y → **-ies**: study → **studies**. Have → **has**.",
           "examples": [
-            { "target": "She drinks coffee every morning.", "native": "Her sabah kahve içer." },
-            { "target": "He goes to the gym after work.", "native": "İşten sonra spora gider." },
+            {
+              "target": "She drinks coffee every morning.",
+              "native": "Her sabah kahve içer."
+            },
+            {
+              "target": "He goes to the gym after work.",
+              "native": "İşten sonra spora gider."
+            },
             {
               "target": "My son watches TV every evening.",
               "native": "Oğlum her akşam televizyon izler."
@@ -1984,8 +2169,14 @@
           "heading": "Sık hatalar",
           "body": "-s'yi unutmak: \"She work\" değil **she works**. Be ile birlikte kullanmak: \"I am work\" değil **I work**. Çoğul öznede -s yok: **My kids love pizza**, \"loves\" değil.",
           "examples": [
-            { "target": "My father works a lot.", "native": "Babam çok çalışır." },
-            { "target": "My kids love pizza.", "native": "Çocuklarım pizzaya bayılır." }
+            {
+              "target": "My father works a lot.",
+              "native": "Babam çok çalışır."
+            },
+            {
+              "target": "My kids love pizza.",
+              "native": "Çocuklarım pizzaya bayılır."
+            }
           ]
         }
       ],
@@ -2028,7 +2219,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "The shop ___ at 9 a.m.",
+            "prompt": "The store ___ at 9 a.m.",
             "options": ["open", "opening", "opens"],
             "answer": 2,
             "why": "Tekil (it) → opens."
@@ -2044,7 +2235,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "She ___ medicine at university.",
+            "prompt": "She ___ biology in college.",
             "options": ["study", "studies", "studys"],
             "answer": 1,
             "why": "Ünsüz + y → -ies."
@@ -2192,11 +2383,11 @@
           },
           {
             "kind": "translate",
-            "prompt": "Dükkan saat dokuzda kapanır.",
+            "prompt": "Dükkân saat dokuzda kapanır.",
             "options": [
-              "The shop close at nine.",
-              "The shop is closes at nine.",
-              "The shop closes at nine."
+              "The store close at nine.",
+              "The store is closes at nine.",
+              "The store closes at nine."
             ],
             "answer": 2,
             "why": "Tekil → closes."
@@ -2216,30 +2407,54 @@
           "heading": "Olumsuz: don't / doesn't",
           "body": "I / you / we / they ile **don't**, he / she / it ile **doesn't** + yalın fiil. -s artık doesn't'ta olduğu için fiile eklenmez: **She doesn't work**, \"doesn't works\" değil.",
           "examples": [
-            { "target": "I don't like fish.", "native": "Balık sevmem." },
-            { "target": "He doesn't eat meat.", "native": "Et yemez." },
-            { "target": "We don't have a car.", "native": "Arabamız yok." }
+            {
+              "target": "I don't like fish.",
+              "native": "Balık sevmem."
+            },
+            {
+              "target": "He doesn't eat meat.",
+              "native": "Et yemez."
+            },
+            {
+              "target": "We don't have a car.",
+              "native": "Arabamız yok."
+            }
           ]
         },
         {
           "heading": "Soru: Do / Does",
           "body": "Soru **Do / Does** ile başlar, fiil yalın kalır: **Do you speak English?** **Does she work on Saturdays?** Kısa cevap: **Yes, I do. / No, she doesn't.** Soru kelimesi en başa gelir: **Where do you live? What does your wife do?**",
           "examples": [
-            { "target": "Do you speak English?", "native": "İngilizce konuşuyor musun?" },
+            {
+              "target": "Do you speak English?",
+              "native": "İngilizce konuşuyor musun?"
+            },
             {
               "target": "Does your brother smoke? — No, he doesn't.",
               "native": "Kardeşin sigara içer mi? — Hayır, içmez."
             },
-            { "target": "Where do you work?", "native": "Nerede çalışıyorsun?" }
+            {
+              "target": "Where do you work?",
+              "native": "Nerede çalışıyorsun?"
+            }
           ]
         },
         {
           "heading": "Sık hatalar",
           "body": "Türkçe gibi yalnızca \"not\" eklemek: \"I not understand\" değil **I don't understand**. Soruyu be ile kurmak: \"Are you like jazz?\" değil **Do you like jazz?** Soru kelimesinden sonra do'yu unutmak: \"Where you work?\" değil **Where do you work?**",
           "examples": [
-            { "target": "I don't understand.", "native": "Anlamıyorum." },
-            { "target": "Do you like jazz?", "native": "Caz sever misin?" },
-            { "target": "What time does the film start?", "native": "Film saat kaçta başlıyor?" }
+            {
+              "target": "I don't understand.",
+              "native": "Anlamıyorum."
+            },
+            {
+              "target": "Do you like jazz?",
+              "native": "Caz sever misin?"
+            },
+            {
+              "target": "What time does the movie start?",
+              "native": "Film saat kaçta başlıyor?"
+            }
           ]
         }
       ],
@@ -2373,9 +2588,9 @@
             "kind": "correct",
             "prompt": "",
             "options": [
-              "What time does the film starts?",
-              "What time does the film start?",
-              "What time the film starts?"
+              "What time does the movie starts?",
+              "What time does the movie start?",
+              "What time the movie starts?"
             ],
             "answer": 1,
             "why": "Soru kelimesi + does + özne + yalın fiil."
@@ -2432,9 +2647,9 @@
             "kind": "translate",
             "prompt": "Bu otobüs merkeze gidiyor mu?",
             "options": [
-              "Does this bus goes to the centre?",
-              "Is this bus go to the centre?",
-              "Does this bus go to the centre?"
+              "Does this bus goes downtown?",
+              "Is this bus go downtown?",
+              "Does this bus go downtown?"
             ],
             "answer": 2,
             "why": "Does + yalın fiil."
@@ -2458,16 +2673,28 @@
               "target": "I always drink coffee in the morning.",
               "native": "Sabahları her zaman kahve içerim."
             },
-            { "target": "We sometimes eat out.", "native": "Bazen dışarıda yeriz." },
-            { "target": "How often do you go swimming?", "native": "Ne sıklıkla yüzmeye gidersin?" }
+            {
+              "target": "We sometimes eat out.",
+              "native": "Bazen dışarıda yeriz."
+            },
+            {
+              "target": "How often do you go swimming?",
+              "native": "Ne sıklıkla yüzmeye gidersin?"
+            }
           ]
         },
         {
           "heading": "Cümledeki yeri",
           "body": "Bu zarflar **ana fiilden önce**, ama **be'den sonra** gelir: **I usually walk** to work. **She is always late.** Olumsuz ve soruda do'dan sonra: **I don't often eat fast food. Do you usually work on Saturdays?** Sometimes cümle başına da gelebilir.",
           "examples": [
-            { "target": "She is never late.", "native": "Asla geç kalmaz." },
-            { "target": "He often works late.", "native": "Sık sık geç saate kadar çalışır." },
+            {
+              "target": "She is never late.",
+              "native": "Asla geç kalmaz."
+            },
+            {
+              "target": "He often works late.",
+              "native": "Sık sık geç saate kadar çalışır."
+            },
             {
               "target": "Are you usually busy on Mondays?",
               "native": "Pazartesileri genelde yoğun musun?"
@@ -2478,9 +2705,12 @@
           "heading": "Sık hatalar",
           "body": "Zarfı fiilden sonraya koymak: \"I go always\" değil **I always go**. Never zaten olumsuzdur; Türkçedeki gibi ikinci bir olumsuzluk eklenmez: \"Asla içmem\" = **I never drink**, \"I don't never drink\" değil.",
           "examples": [
-            { "target": "I never drink alcohol.", "native": "Asla alkol içmem." },
             {
-              "target": "We rarely go out at weekends.",
+              "target": "I never drink alcohol.",
+              "native": "Asla alkol içmem."
+            },
+            {
+              "target": "We rarely go out on weekends.",
               "native": "Hafta sonları nadiren dışarı çıkarız."
             }
           ]
@@ -2504,7 +2734,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "We ___ go to the cinema, maybe once or twice a month.",
+            "prompt": "We ___ go to the movies, maybe once or twice a month.",
             "options": ["always", "never", "sometimes"],
             "answer": 2,
             "why": "Ayda bir iki kez → sometimes."
@@ -2691,9 +2921,9 @@
             "kind": "translate",
             "prompt": "Hafta sonları nadiren dışarı çıkarız.",
             "options": [
-              "We go rarely out at weekends.",
-              "We don't rarely go out at weekends.",
-              "We rarely go out at weekends."
+              "We go rarely out on weekends.",
+              "We don't rarely go out on weekends.",
+              "We rarely go out on weekends."
             ],
             "answer": 2,
             "why": "Rarely fiilden önce, zaten olumsuz anlamlı."
@@ -2713,34 +2943,64 @@
           "heading": "Biçim: am / is / are + -ing",
           "body": "Şu an, konuşma anında olan şeyler için **am / is / are + fiil-ing**: **I'm reading. She's cooking. They're playing.** Be düşmez: \"I reading\" değil **I'm reading**.",
           "examples": [
-            { "target": "I'm reading a book.", "native": "Kitap okuyorum." },
-            { "target": "Look! It's raining.", "native": "Bak! Yağmur yağıyor." },
-            { "target": "We're waiting for the bus.", "native": "Otobüsü bekliyoruz." }
+            {
+              "target": "I'm reading a book.",
+              "native": "Kitap okuyorum."
+            },
+            {
+              "target": "Look! It's raining.",
+              "native": "Bak! Yağmur yağıyor."
+            },
+            {
+              "target": "We're waiting for the bus.",
+              "native": "Otobüsü bekliyoruz."
+            }
           ]
         },
         {
           "heading": "-ing yazımı",
-          "body": "Sonu sessiz -e ile biten fiilde e düşer: make → **making**, come → **coming**. Tek heceli, ünlü + ünsüz ile biten fiilde son harf ikilenir: sit → **sitting**, run → **running**, swim → **swimming**. -ie → -ying: lie → **lying**.",
+          "body": "Sonu sessiz -e ile biten fiilde e düşer: make → **making**, come → **coming**. Tek heceli ve **tek ünlü + tek ünsüz** ile biten fiilde son harf ikilenir: sit → **sitting**, run → **running**, swim → **swimming** (ama rain → raining, eat → eating; w, x, y ikilenmez: fix → fixing). -ie → -ying: lie → **lying**.",
           "examples": [
-            { "target": "He's making a cake.", "native": "Pasta yapıyor." },
-            { "target": "I'm sitting on the sofa.", "native": "Kanepede oturuyorum." }
+            {
+              "target": "He's making a cake.",
+              "native": "Pasta yapıyor."
+            },
+            {
+              "target": "I'm sitting on the sofa.",
+              "native": "Kanepede oturuyorum."
+            }
           ]
         },
         {
           "heading": "Olumsuz ve soru",
           "body": "Olumsuz: **I'm not / isn't / aren't + -ing**. Soru: be öne geçer: **Are you listening? What is she doing?** Do kullanılmaz: \"Do you listening?\" yanlış.",
           "examples": [
-            { "target": "I'm not working today.", "native": "Bugün çalışmıyorum." },
-            { "target": "What are you doing?", "native": "Ne yapıyorsun?" },
-            { "target": "Is it raining?", "native": "Yağmur yağıyor mu?" }
+            {
+              "target": "I'm not working today.",
+              "native": "Bugün çalışmıyorum."
+            },
+            {
+              "target": "What are you doing?",
+              "native": "Ne yapıyorsun?"
+            },
+            {
+              "target": "Is it raining?",
+              "native": "Yağmur yağıyor mu?"
+            }
           ]
         },
         {
           "heading": "Her \"-iyor\" -ing değildir",
           "body": "**know, like, love, want, need, understand** gibi durum fiilleri -ing almaz: \"Seni anlıyorum\" = **I understand you**, \"I'm understanding\" değil. Kalıcı durumlar da present simple ister: \"Burada yaşıyorum\" = **I live here**.",
           "examples": [
-            { "target": "I understand you.", "native": "Seni anlıyorum." },
-            { "target": "I want a coffee.", "native": "Bir kahve istiyorum." }
+            {
+              "target": "I understand you.",
+              "native": "Seni anlıyorum."
+            },
+            {
+              "target": "I want a coffee.",
+              "native": "Bir kahve istiyorum."
+            }
           ]
         }
       ],
@@ -2762,7 +3022,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "They ___ playing football in the park.",
+            "prompt": "They ___ playing soccer in the park.",
             "options": ["is", "am", "are"],
             "answer": 2,
             "why": "They ile are."
@@ -2806,7 +3066,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "I'm not ___ now, I'm on holiday.",
+            "prompt": "I'm not ___ now, I'm on vacation.",
             "options": ["work", "works", "working"],
             "answer": 2,
             "why": "Am not + fiil-ing."
@@ -2881,9 +3141,9 @@
             "kind": "correct",
             "prompt": "",
             "options": [
-              "We don't watching the film.",
-              "We not watching the film.",
-              "We aren't watching the film."
+              "We don't watching the movie.",
+              "We not watching the movie.",
+              "We aren't watching the movie."
             ],
             "answer": 2,
             "why": "Olumsuz: aren't + -ing."
@@ -2959,16 +3219,28 @@
           "heading": "Genel mi, şu an mı?",
           "body": "**Present simple**: alışkanlık, rutin, kalıcı durum — every day, usually, on Mondays. **Present continuous**: şu an ya da bu aralar olan, geçici şey — now, right now, at the moment, today, this week, Look!",
           "examples": [
-            { "target": "I walk to work every day.", "native": "Her gün işe yürüyerek giderim." },
-            { "target": "Look! The bus is coming.", "native": "Bak! Otobüs geliyor." },
-            { "target": "He plays tennis every Saturday.", "native": "Her cumartesi tenis oynar." }
+            {
+              "target": "I walk to work every day.",
+              "native": "Her gün işe yürüyerek giderim."
+            },
+            {
+              "target": "Look! The bus is coming.",
+              "native": "Bak! Otobüs geliyor."
+            },
+            {
+              "target": "He plays tennis every Saturday.",
+              "native": "Her cumartesi tenis oynar."
+            }
           ]
         },
         {
           "heading": "Türkçedeki \"-iyor\" tuzağı",
           "body": "Türkçede ikisi için de çoğu zaman \"-iyor\" deriz. \"Ankara'da yaşıyorum\" kalıcıysa **I live in Ankara**; \"Bu ay annemde kalıyorum\" geçiciyse **I'm staying with my mother this month**. Kendine sor: genelde mi, şu an / bu aralar mı?",
           "examples": [
-            { "target": "I live in Ankara.", "native": "Ankara'da yaşıyorum." },
+            {
+              "target": "I live in Ankara.",
+              "native": "Ankara'da yaşıyorum."
+            },
             {
               "target": "This week I'm working from home.",
               "native": "Bu hafta evden çalışıyorum."
@@ -2983,9 +3255,18 @@
           "heading": "Durum fiilleri -ing almaz",
           "body": "**like, love, hate, want, need, know, understand, believe, think (fikir)** şu an için bile present simple ile kullanılır: **I want a coffee. Do you know his number? What do you think about this?**",
           "examples": [
-            { "target": "I need help right now.", "native": "Şu an yardıma ihtiyacım var." },
-            { "target": "I love you.", "native": "Seni seviyorum." },
-            { "target": "What do you think about this?", "native": "Bu konuda ne düşünüyorsun?" }
+            {
+              "target": "I need help right now.",
+              "native": "Şu an yardıma ihtiyacım var."
+            },
+            {
+              "target": "I love you.",
+              "native": "Seni seviyorum."
+            },
+            {
+              "target": "What do you think about this?",
+              "native": "Bu konuda ne düşünüyorsun?"
+            }
           ]
         }
       ],
@@ -3059,9 +3340,9 @@
           {
             "kind": "gap",
             "prompt": "Where's Elif? — She ___ a shower.",
-            "options": ["is having", "has", "have"],
+            "options": ["is taking", "takes", "take"],
             "answer": 0,
-            "why": "Şu an → is having."
+            "why": "Şu an → is taking."
           },
           {
             "kind": "gap",
@@ -3154,12 +3435,12 @@
             "kind": "translate",
             "prompt": "Kerem şu an duş alıyor.",
             "options": [
-              "Kerem is have a shower now.",
-              "Kerem is having a shower now.",
-              "Kerem has a shower now."
+              "Kerem is take a shower now.",
+              "Kerem is taking a shower now.",
+              "Kerem takes a shower now."
             ],
             "answer": 1,
-            "why": "Şu an → is having."
+            "why": "Şu an → is taking."
           },
           {
             "kind": "translate",
@@ -3216,8 +3497,14 @@
           "heading": "Yetenek: can / can't",
           "body": "**can + yalın fiil**: \"-ebilmek\". Bütün öznelerle aynıdır, -s almaz: **She can drive**, \"she cans\" değil. Arkasından to gelmez: \"I can to swim\" değil **I can swim**. Olumsuz: **can't (cannot)**.",
           "examples": [
-            { "target": "I can swim.", "native": "Yüzebilirim." },
-            { "target": "She can speak three languages.", "native": "Üç dil konuşabiliyor." },
+            {
+              "target": "I can swim.",
+              "native": "Yüzebilirim."
+            },
+            {
+              "target": "She can speak three languages.",
+              "native": "Üç dil konuşabiliyor."
+            },
             {
               "target": "My grandmother can't use a computer.",
               "native": "Büyükannem bilgisayar kullanamıyor."
@@ -3232,8 +3519,14 @@
               "target": "Can you help me, please?",
               "native": "Bana yardım edebilir misin lütfen?"
             },
-            { "target": "Can I pay by card?", "native": "Kartla ödeyebilir miyim?" },
-            { "target": "When can you come?", "native": "Ne zaman gelebilirsin?" }
+            {
+              "target": "Can I pay by card?",
+              "native": "Kartla ödeyebilir miyim?"
+            },
+            {
+              "target": "When can you come?",
+              "native": "Ne zaman gelebilirsin?"
+            }
           ]
         }
       ],
@@ -3444,26 +3737,50 @@
           "heading": "Emir ve talimat",
           "body": "Yalın fiille başlar, özne yoktur: **Open the window. Sit down. Come here.** Türkçedeki \"aç / açın\" farkı İngilizcede yok; ikisi de **open**. Kibarlık için **please** başa ya da sona: **Please sit down.**",
           "examples": [
-            { "target": "Close the door, please.", "native": "Kapıyı kapatın lütfen." },
-            { "target": "Turn left at the bank.", "native": "Bankadan sola dönün." },
-            { "target": "Wash your hands before dinner.", "native": "Yemekten önce ellerini yıka." }
+            {
+              "target": "Close the door, please.",
+              "native": "Kapıyı kapatın lütfen."
+            },
+            {
+              "target": "Turn left at the bank.",
+              "native": "Bankadan sola dönün."
+            },
+            {
+              "target": "Wash your hands before dinner.",
+              "native": "Yemekten önce ellerini yıka."
+            }
           ]
         },
         {
           "heading": "Olumsuz: Don't",
           "body": "Olumsuz emir **Don't + yalın fiil**: **Don't touch! Don't worry.** Sıfatlarla be gerekir: **Don't be late. Don't be sad.** \"Not be late\" ya da \"Don't late\" yanlış.",
           "examples": [
-            { "target": "Don't worry, it's OK.", "native": "Endişelenme, sorun yok." },
-            { "target": "Don't be late!", "native": "Geç kalma!" },
-            { "target": "Please be careful.", "native": "Lütfen dikkatli ol." }
+            {
+              "target": "Don't worry, it's OK.",
+              "native": "Endişelenme, sorun yok."
+            },
+            {
+              "target": "Don't be late!",
+              "native": "Geç kalma!"
+            },
+            {
+              "target": "Please be careful.",
+              "native": "Lütfen dikkatli ol."
+            }
           ]
         },
         {
           "heading": "Let's: hadi …-elim",
           "body": "Öneri için **Let's + yalın fiil**: **Let's go! Let's have a coffee.** Arkasından to gelmez: \"Let's to go\" değil.",
           "examples": [
-            { "target": "Let's go to the park!", "native": "Hadi parka gidelim!" },
-            { "target": "Let's take a taxi.", "native": "Taksiye binelim." }
+            {
+              "target": "Let's go to the park!",
+              "native": "Hadi parka gidelim!"
+            },
+            {
+              "target": "Let's take a taxi.",
+              "native": "Taksiye binelim."
+            }
           ]
         }
       ],
@@ -3536,7 +3853,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "Please ___ your phone in the cinema.",
+            "prompt": "Please ___ your phone in the movie theater.",
             "options": ["don't use", "not use", "no use"],
             "answer": 0,
             "why": "Olumsuz emir → don't + fiil."
@@ -3676,34 +3993,58 @@
       "sections": [
         {
           "heading": "at: saatler ve belirli anlar",
-          "body": "Saat ve belirli anlar için **at**: **at 7 o'clock, at noon, at night, at the weekend**.",
+          "body": "Saat ve belirli anlar için **at**: **at 7 o'clock, at noon, at night**.",
           "examples": [
-            { "target": "The meeting is at ten.", "native": "Toplantı saat onda." },
-            { "target": "I can't sleep at night.", "native": "Geceleri uyuyamıyorum." }
+            {
+              "target": "The meeting is at ten.",
+              "native": "Toplantı saat onda."
+            },
+            {
+              "target": "I can't sleep at night.",
+              "native": "Geceleri uyuyamıyorum."
+            }
           ]
         },
         {
           "heading": "on: günler ve tarihler",
-          "body": "Günler, tarihler ve özel günler için **on**: **on Monday, on 15 May, on my birthday, on Friday evening**.",
+          "body": "Günler, tarihler ve özel günler için **on**: **on Monday, on May 15, on my birthday, on Friday evening, on the weekend** (İngiltere'de: at the weekend).",
           "examples": [
-            { "target": "We don't work on Sundays.", "native": "Pazarları çalışmayız." },
-            { "target": "My birthday is on 3 March.", "native": "Doğum günüm 3 Mart'ta." }
+            {
+              "target": "We don't work on Sundays.",
+              "native": "Pazarları çalışmayız."
+            },
+            {
+              "target": "My birthday is on March 3.",
+              "native": "Doğum günüm 3 Mart'ta."
+            }
           ]
         },
         {
           "heading": "in: ay, yıl, mevsim, gün bölümü",
           "body": "Daha uzun dönemler için **in**: **in June, in 2025, in summer**; gün bölümleri: **in the morning, in the afternoon, in the evening** — ama **at night**!",
           "examples": [
-            { "target": "I drink coffee in the morning.", "native": "Sabahları kahve içerim." },
-            { "target": "We go on holiday in August.", "native": "Ağustosta tatile gideriz." }
+            {
+              "target": "I drink coffee in the morning.",
+              "native": "Sabahları kahve içerim."
+            },
+            {
+              "target": "We go on vacation in August.",
+              "native": "Ağustosta tatile gideriz."
+            }
           ]
         },
         {
           "heading": "Edat yok: next, last, every, this",
           "body": "**next, last, this, every, tomorrow, yesterday** önüne edat gelmez: **next week, every day, tomorrow morning**. \"On next Monday\", \"in every day\" yanlış.",
           "examples": [
-            { "target": "See you next week!", "native": "Haftaya görüşürüz!" },
-            { "target": "I go to the gym every day.", "native": "Her gün spora giderim." }
+            {
+              "target": "See you next week!",
+              "native": "Haftaya görüşürüz!"
+            },
+            {
+              "target": "I go to the gym every day.",
+              "native": "Her gün spora giderim."
+            }
           ]
         }
       ],
@@ -3762,14 +4103,14 @@
           },
           {
             "kind": "gap",
-            "prompt": "The shop is closed ___ Monday morning.",
+            "prompt": "The store is closed ___ Monday morning.",
             "options": ["at", "on", "in"],
             "answer": 1,
             "why": "Belli bir günün sabahı → on."
           },
           {
             "kind": "gap",
-            "prompt": "My exam is ___ 15 May.",
+            "prompt": "My exam is ___ May 15.",
             "options": ["in", "at", "on"],
             "answer": 2,
             "why": "Tarih → on."
@@ -3801,9 +4142,9 @@
             "kind": "correct",
             "prompt": "",
             "options": [
-              "The film starts at eight.",
-              "The film starts in eight.",
-              "The film starts on eight."
+              "The movie starts at eight.",
+              "The movie starts in eight.",
+              "The movie starts on eight."
             ],
             "answer": 0,
             "why": "Saat → at."
@@ -3819,9 +4160,9 @@
             "kind": "correct",
             "prompt": "",
             "options": [
-              "We go on holiday on August.",
-              "We go on holiday at August.",
-              "We go on holiday in August."
+              "We go on vacation on August.",
+              "We go on vacation at August.",
+              "We go on vacation in August."
             ],
             "answer": 2,
             "why": "Ay → in."
@@ -3912,9 +4253,9 @@
             "kind": "translate",
             "prompt": "Doğum günüm 3 Mart'ta.",
             "options": [
-              "My birthday is in 3 March.",
-              "My birthday is at 3 March.",
-              "My birthday is on 3 March."
+              "My birthday is in March 3.",
+              "My birthday is at March 3.",
+              "My birthday is on March 3."
             ],
             "answer": 2,
             "why": "Tarih → on."
@@ -3934,16 +4275,28 @@
           "heading": "in / on / under",
           "body": "**in** = içinde (in the box, in the kitchen, in Turkey). **on** = üstünde, yüzeye değerek (on the table, on the wall). **under** = altında. Türkçede bu sözcükler ismin arkasına gelir (\"masanın altında\"), İngilizcede önüne: **under the table**.",
           "examples": [
-            { "target": "The milk is in the fridge.", "native": "Süt buzdolabında." },
-            { "target": "The picture is on the wall.", "native": "Resim duvarda." },
-            { "target": "The cat is under the bed.", "native": "Kedi yatağın altında." }
+            {
+              "target": "The milk is in the fridge.",
+              "native": "Süt buzdolabında."
+            },
+            {
+              "target": "The picture is on the wall.",
+              "native": "Resim duvarda."
+            },
+            {
+              "target": "The cat is under the bed.",
+              "native": "Kedi yatağın altında."
+            }
           ]
         },
         {
           "heading": "next to, between, in front of, behind, opposite",
           "body": "**next to** (yanında), **between … and …** (arasında), **in front of** (önünde), **behind** (arkasında), **opposite** (karşısında). \"Next the bank\", \"in front the school\" gibi parçaları eksik bırakma.",
           "examples": [
-            { "target": "The pharmacy is next to the bank.", "native": "Eczane bankanın yanında." },
+            {
+              "target": "The pharmacy is next to the bank.",
+              "native": "Eczane bankanın yanında."
+            },
             {
               "target": "The park is between the school and the hospital.",
               "native": "Park okulla hastanenin arasında."
@@ -3958,9 +4311,18 @@
           "heading": "at: bir noktada",
           "body": "Bir yerde bulunmayı nokta gibi düşündüğümüzde **at**: **at home, at work, at school, at the bus stop**. \"In home\" değil **at home**. Şehir ve ülke için **in**: **in Antalya, in Germany**.",
           "examples": [
-            { "target": "I'm at home tonight.", "native": "Bu akşam evdeyim." },
-            { "target": "Let's meet at the bus stop.", "native": "Otobüs durağında buluşalım." },
-            { "target": "My parents live in Antalya.", "native": "Annemler Antalya'da yaşıyor." }
+            {
+              "target": "I'm at home tonight.",
+              "native": "Bu akşam evdeyim."
+            },
+            {
+              "target": "Let's meet at the bus stop.",
+              "native": "Otobüs durağında buluşalım."
+            },
+            {
+              "target": "My parents live in Antalya.",
+              "native": "Annemler Antalya'da yaşıyor."
+            }
           ]
         }
       ],
@@ -4193,10 +4555,16 @@
       "sections": [
         {
           "heading": "Soru kelimeleri",
-          "body": "**what** (ne), **where** (nerede, nereye), **when** (ne zaman), **who** (kim), **why** (neden), **how** (nasıl), **which** (hangi), **whose** (kimin). Cevap \"Because…\" ile verilir.",
+          "body": "**what** (ne), **where** (nerede, nereye), **when** (ne zaman), **who** (kim), **why** (neden), **how** (nasıl), **which** (hangi), **whose** (kimin). **why** sorusunun cevabı genelde **Because…** ile başlar.",
           "examples": [
-            { "target": "What is your name?", "native": "Adın ne?" },
-            { "target": "Where do you live?", "native": "Nerede yaşıyorsun?" },
+            {
+              "target": "What is your name?",
+              "native": "Adın ne?"
+            },
+            {
+              "target": "Where do you live?",
+              "native": "Nerede yaşıyorsun?"
+            },
             {
               "target": "Why are you late? — Because my car is broken.",
               "native": "Neden geç kaldın? — Çünkü arabam bozuk."
@@ -4207,18 +4575,36 @@
           "heading": "Kelime sırası",
           "body": "Türkçede soru kelimesi cümlenin ortasında durabilir (\"Sen nerede yaşıyorsun?\"), İngilizcede **en başa** gelir, sonra **be / do / can**, sonra özne: **Where do you live? When can you come? What is this?** Özneyi soruyorsan do gelmez: **Who lives here?**",
           "examples": [
-            { "target": "When does the shop open?", "native": "Dükkan ne zaman açılıyor?" },
-            { "target": "Who wants coffee?", "native": "Kim kahve ister?" },
-            { "target": "What does this word mean?", "native": "Bu kelime ne demek?" }
+            {
+              "target": "When does the store open?",
+              "native": "Dükkân ne zaman açılıyor?"
+            },
+            {
+              "target": "Who wants coffee?",
+              "native": "Kim kahve ister?"
+            },
+            {
+              "target": "What does this word mean?",
+              "native": "Bu kelime ne demek?"
+            }
           ]
         },
         {
           "heading": "how ile kalıplar",
           "body": "**How old** (kaç yaşında), **How much** (ne kadar — fiyat ve sayılamayanlar), **How many** (kaç tane — sayılabilir çoğul), **How often** (ne sıklıkla), **How long** (ne kadar süre).",
           "examples": [
-            { "target": "How much is this?", "native": "Bu ne kadar?" },
-            { "target": "How many children do you have?", "native": "Kaç çocuğun var?" },
-            { "target": "How old are you?", "native": "Kaç yaşındasın?" }
+            {
+              "target": "How much is this?",
+              "native": "Bu ne kadar?"
+            },
+            {
+              "target": "How many children do you have?",
+              "native": "Kaç çocuğun var?"
+            },
+            {
+              "target": "How old are you?",
+              "native": "Kaç yaşındasın?"
+            }
           ]
         }
       ],
@@ -4358,7 +4744,11 @@
           {
             "kind": "correct",
             "prompt": "",
-            "options": ["When opens the shop?", "When the shop opens?", "When does the shop open?"],
+            "options": [
+              "When opens the store?",
+              "When the store opens?",
+              "When does the store open?"
+            ],
             "answer": 2,
             "why": "When + does + özne + yalın fiil."
           }
@@ -4429,9 +4819,18 @@
           "heading": "Sayılabilir mi?",
           "body": "Sayılabilen isimler tekil ve çoğul olur: **an apple, two apples**. Sayılamayanlar a/an ve çoğul almaz: **water, milk, bread, money, rice, information, advice, furniture**. Türkçede \"bilgiler\", \"tavsiyeler\", \"mobilyalar\" deriz ama İngilizcede **information, advice, furniture** tekil kalır. Tek bir parça için: **a glass of water, a piece of advice**. Kaç tane? **How many apples?** Ne kadar? **How much money?**",
           "examples": [
-            { "target": "Can I have a glass of water?", "native": "Bir bardak su alabilir miyim?" },
-            { "target": "I need some information.", "native": "Biraz bilgiye ihtiyacım var." },
-            { "target": "How much money do you need?", "native": "Ne kadar paraya ihtiyacın var?" }
+            {
+              "target": "Can I have a glass of water?",
+              "native": "Bir bardak su alabilir miyim?"
+            },
+            {
+              "target": "I need some information.",
+              "native": "Biraz bilgiye ihtiyacım var."
+            },
+            {
+              "target": "How much money do you need?",
+              "native": "Ne kadar paraya ihtiyacın var?"
+            }
           ]
         },
         {
@@ -4442,15 +4841,24 @@
               "target": "There's some milk in the fridge.",
               "native": "Buzdolabında biraz süt var."
             },
-            { "target": "We don't have any bread.", "native": "Hiç ekmeğimiz yok." },
-            { "target": "Are there any eggs?", "native": "Hiç yumurta var mı?" }
+            {
+              "target": "We don't have any bread.",
+              "native": "Hiç ekmeğimiz yok."
+            },
+            {
+              "target": "Are there any eggs?",
+              "native": "Hiç yumurta var mı?"
+            }
           ]
         },
         {
           "heading": "Sık hatalar",
           "body": "\"An information\", \"advices\", \"furnitures\" yanlış. Sayılamayan isimle fiil tekildir: **The furniture is new.** Olumsuzda some değil any: \"I don't have some money\" değil **I don't have any money**.",
           "examples": [
-            { "target": "This information is very useful.", "native": "Bu bilgiler çok faydalı." },
+            {
+              "target": "This information is very useful.",
+              "native": "Bu bilgiler çok faydalı."
+            },
             {
               "target": "Can you give me some advice?",
               "native": "Bana biraz tavsiye verebilir misin?"
@@ -4497,7 +4905,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "There are ___ chairs in the garden.",
+            "prompt": "There are ___ chairs in the yard.",
             "options": ["a", "much", "some"],
             "answer": 2,
             "why": "Olumlu, çoğul → some."
@@ -4521,7 +4929,7 @@
           {
             "kind": "gap",
             "prompt": "Can I have ___ water, please?",
-            "options": ["a", "many", "some"],
+            "options": ["an", "many", "some"],
             "answer": 2,
             "why": "Ricada some."
           },
