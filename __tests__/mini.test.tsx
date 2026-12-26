@@ -11,7 +11,7 @@ import { content } from '@/content/bundle';
 import { SESSION_PLAN } from '@/features/games/mini';
 import { addProfile, deleteProfile, profilesStore } from '@/features/profiles';
 import i18n from '@/i18n';
-import { loadProgress } from '@/storage/progress';
+import { loadProgress, saveProgress } from '@/storage/progress';
 import { loadDeck } from '@/storage/srs';
 import { loadAlbum, saveAlbum } from '@/storage/stickers';
 import { clearTestAccess, startTestTrial } from '../test-support/access';
@@ -330,5 +330,13 @@ describe('ages 2–7: picture worlds (LNG-33)', () => {
     await press(right);
     expect(spoken()).toContain(i18n.t('mini.right'));
     expect(screen.getByLabelText(i18n.t('mini.next'))).toBeTruthy();
+  });
+
+  it('after the free session a locked family cannot open a world directly', async () => {
+    clearTestAccess();
+    const id = seedMini();
+    saveProgress(id, { ...loadProgress(id), stats: { ...loadProgress(id).stats, sessions: 1 } });
+    await renderRouter(ROUTES, { initialUrl: '/play/mini?world=animals' });
+    expect(await screen.findByText(i18n.t('lock.notStartedTitle'))).toBeTruthy();
   });
 });

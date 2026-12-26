@@ -53,6 +53,7 @@ import { learnedCount, localDay, recordAnswer, type Grade } from '@/features/srs
 import { playFeedback } from '@/lib/feedback';
 import { comboEvent, trailingRun } from '@/lib/feedbackEvents';
 import { clipFor, speakSequence, type CancelSpeech } from '@/lib/speech';
+import { currentAccess } from '@/lib/purchases';
 import { useAccess } from '@/lib/useAccess';
 import { loadProgress, saveProgress } from '@/storage/progress';
 import { loadDeck, saveDeck } from '@/storage/srs';
@@ -71,9 +72,14 @@ export default function MiniGameScreen() {
   const profile = useActiveProfile();
   const { world: worldId } = useLocalSearchParams<{ world?: string }>();
   const [round, setRound] = useState(0);
+  // Checked once on the way in (the stored state, offline too): a finished
+  // session's summary must not be taken away when the store answers later.
+  const [allowed] = useState(
+    () => !!profile && miniCanStart(currentAccess(), loadProgress(profile.id).stats.sessions),
+  );
   const world = worldId ? findWorld(content, profile?.courseId ?? 'tr-en', worldId) : undefined;
 
-  if (!profile || profile.type !== 'mini' || !world) return <Redirect href="/" />;
+  if (!profile || profile.type !== 'mini' || !world || !allowed) return <Redirect href="/" />;
   return (
     <Session
       key={round}
