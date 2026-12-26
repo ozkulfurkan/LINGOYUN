@@ -3,7 +3,9 @@
 # message contains "[testflight]", or by hand:
 # `eas workflow:run .eas/workflows/testflight.yml`.
 # Needs the GitHub repo linked in the Expo project's GitHub settings and the
-# App Store Connect API key set for the production profile (expo.dev).
+# App Store Connect API key assigned to the app on EAS (eas credentials -p ios →
+# production → "Set up your project to use an API Key for EAS Submit"); eas.json
+# must not point at a local .p8 file, which the EAS worker does not have.
 name: TestFlight
 
 on:
