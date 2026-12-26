@@ -150,7 +150,12 @@ async function solveJigsaw() {
 
 /** Labels of the picture buttons on screen, without the page's own buttons. */
 function pictureLabels(): string[] {
-  const chrome = [i18n.t('mini.exit'), i18n.t('mini.replay'), i18n.t('mini.next')];
+  const chrome = [
+    i18n.t('mini.exit'),
+    i18n.t('mini.replay'),
+    i18n.t('mini.next'),
+    i18n.t('mini.missingBush'),
+  ];
   return screen
     .getAllByRole('button')
     .map((b) => b.props.accessibilityLabel as string)
@@ -341,11 +346,10 @@ describe('ages 2–7: picture topics (LNG-33, LNG-58)', () => {
     for (const key of ['mini.basket', 'mini.memory'] as const) {
       expect(spoken().filter((text) => text === i18n.t(key))).toHaveLength(1);
     }
-    // "Which one?" starts listen, and shadow, balloon, missing and train until
-    // their own lines are recorded; fog and jigsaw show a moving hand instead.
-    expect(spoken().filter((text) => text === i18n.t('mini.listen'))).toHaveLength(5);
+    // Every game asks its own question, recorded or not (BUG-2).
+    expect(spoken().filter((text) => text === i18n.t('mini.listen'))).toHaveLength(1);
     for (const key of ['mini.fog', 'mini.jigsaw', 'mini.missing', 'mini.train'] as const) {
-      expect(spoken()).not.toContain(i18n.t(key));
+      expect(spoken()).toContain(i18n.t(key));
     }
   });
 
@@ -519,10 +523,28 @@ describe('ages 2–7: picture topics (LNG-33, LNG-58)', () => {
     expect(screen.getByTestId('missing-look')).toBeTruthy();
     const right = await lookAndHide();
     expect(screen.getByLabelText(i18n.t('mini.missingBush'))).toBeTruthy();
+    expect(spoken()).toContain(i18n.t('mini.missing'));
+    expect(screen.getAllByLabelText(right)).toHaveLength(1);
+
+    // Forgotten who hid: the bush moves aside for a moment, then comes back.
+    const bushBack = () =>
+      screen.findByLabelText(i18n.t('mini.missingBush'), {}, { timeout: 3000 });
+    await press(i18n.t('mini.missingBush'));
+    expect(screen.getAllByLabelText(right)).toHaveLength(2);
+    await bushBack();
+    jest.mocked(Speech.speak).mockClear();
+    await press(i18n.t('mini.replay'));
+    expect(spoken()).toEqual([i18n.t('mini.missing')]);
+    expect(screen.getAllByLabelText(right)).toHaveLength(2);
+    await bushBack();
+
     const wrong = pictureLabels().find((l) => l !== right && !stillShown(l))!;
     jest.mocked(Speech.speak).mockClear();
     await press(wrong);
     expect(spoken()).toEqual([i18n.t('mini.tryAgain')]);
+    // A miss shows who is there once more.
+    expect(screen.getAllByLabelText(right)).toHaveLength(2);
+    await bushBack();
     await press(right);
     expect(spoken()).toContain(i18n.t('mini.right'));
     expect(labelOf(lastSpoken())).toBe(right);

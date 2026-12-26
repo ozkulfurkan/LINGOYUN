@@ -71,7 +71,7 @@ import { learnedCount, localDay, recordAnswer, type Grade } from '@/features/srs
 import { playFeedback } from '@/lib/feedback';
 import { comboEvent, trailingRun } from '@/lib/feedbackEvents';
 import { goHome } from '@/lib/goHome';
-import { clipFor, speakSequence, type CancelSpeech } from '@/lib/speech';
+import { speakSequence, type CancelSpeech } from '@/lib/speech';
 import { currentAccess } from '@/lib/purchases';
 import { useAccess } from '@/lib/useAccess';
 import { loadProgress, saveProgress } from '@/storage/progress';
@@ -92,6 +92,8 @@ const WRITTEN_AFTER: readonly MiniKind[] = [
 
 /** How long a non-matching memory pair stays face up before turning back. */
 const MISMATCH_MS = 1000;
+/** How long the bush stays aside when the child looks behind it. */
+const PEEK_MS = 1500;
 
 function memoryFor(activity: MiniActivity | undefined): MemoryState | null {
   return activity?.kind === 'memory' ? startMemory(activity.pairs, seededRng(Date.now())) : null;
@@ -185,6 +187,10 @@ function Session({ profileId, courseId, reads, world, stage, onPlay }: SessionPr
   const [finished, setFinished] = useState(false);
   // "Who is hiding?": a picture has gone and the question may be asked.
   const [hiding, setHiding] = useState(false);
+  // "Who is hiding": the bush is aside, so the child can see who is behind it.
+  const [peeking, setPeeking] = useState(false);
+  const peekTimer = useRef<ReturnType<typeof setTimeout>>(undefined);
+  useEffect(() => () => clearTimeout(peekTimer.current), []);
   const access = useAccess();
 
   const activity = activities[index];
@@ -197,19 +203,14 @@ function Session({ profileId, courseId, reads, world, stage, onPlay }: SessionPr
   const inTarget = (id: string) => ({ text: word(id), language: course.targetLang });
 
   /**
-   * The spoken instruction of a game. A new game's own line is used once it is
-   * recorded (npm run voices); until then "Which one?" where that fits, or
-   * nothing where a moving hand shows what to do. So the children always hear
-   * the same recorded voice.
+   * The spoken instruction of a game. A line that is not recorded yet
+   * (npm run voices) is read by the phone's voice: another voice is better
+   * than the wrong question (BUG-2).
    */
   const instructionFor = (
     kind: Exclude<MiniKind, 'memory'>,
   ): { text: string; language: LanguageCode }[] => {
-    const own = t(`mini.${kind}`);
-    const recorded = ['listen', 'basket', 'read'].includes(kind) || clipFor(own, uiLang);
-    if (recorded) return [{ text: own, language: uiLang }];
-    if (kind === 'fog' || kind === 'jigsaw' || kind === 'spell') return [];
-    return [{ text: t('mini.listen'), language: uiLang }];
+    return [{ text: t(`mini.${kind}`), language: uiLang }];
   };
 
   /**
@@ -238,8 +239,14 @@ function Session({ profileId, courseId, reads, world, stage, onPlay }: SessionPr
 
   const askWhoHides = () => {
     setHiding(true);
-    const own = t('mini.missing');
-    speakSequence([{ text: clipFor(own, uiLang) ? own : t('mini.listen'), language: uiLang }]);
+    speakSequence(instructionFor('missing'));
+  };
+
+  /** Lets the child look behind the bush again for a moment, as often as needed. */
+  const peek = () => {
+    clearTimeout(peekTimer.current);
+    setPeeking(true);
+    peekTimer.current = setTimeout(() => setPeeking(false), PEEK_MS);
   };
 
   // Each activity is spoken when it comes up (the children cannot read yet).
@@ -312,6 +319,8 @@ function Session({ profileId, courseId, reads, world, stage, onPlay }: SessionPr
     } else if (!choice.wrong.includes(picked)) {
       setMisses((m) => m + 1);
       playFeedback('wrong');
+      // Forgotten who hid: look behind the bush again.
+      if (activity.kind === 'missing') peek();
       // Kerem encourages, then the word is said again (not in "find the word"
       // and "who is hiding": there the word is the answer).
       speakSequence([
@@ -389,6 +398,8 @@ function Session({ profileId, courseId, reads, world, stage, onPlay }: SessionPr
       setSelected(null);
       setFinished(false);
       setHiding(false);
+      clearTimeout(peekTimer.current);
+      setPeeking(false);
       return;
     }
     // Rewards only for a finished session; no level-up for ages 2–7.
@@ -431,7 +442,10 @@ function Session({ profileId, courseId, reads, world, stage, onPlay }: SessionPr
             label={t('mini.replay')}
             icon="listen"
             iconOnly={!reads}
-            onPress={() => ask(activity, true)}
+            onPress={() => {
+              ask(activity, true);
+              if (activity.kind === 'missing' && hiding) peek();
+            }}
           />
         )
       }
@@ -543,6 +557,8 @@ function Session({ profileId, courseId, reads, world, stage, onPlay }: SessionPr
             label={label}
             image={image}
             onLook={(id) => speakSequence([inTarget(id)])}
+            peeking={peeking}
+            onPeek={peek}
             onHidden={askWhoHides}
             onPick={answer}
           />

@@ -432,7 +432,7 @@
     "jigsawPiece": "Parça {{n}}",
     "jigsawPlace": "Yer {{n}}",
     "missing": "Kim saklandı?",
-    "missingBush": "Çalı",
+    "missingBush": "Çalı, arkasına bakmak için dokun",
     "train": "Sırayla trene bindir!",
     "trainLabel": "Tren: {{count}} / {{total}} dolu",
     "stages": {

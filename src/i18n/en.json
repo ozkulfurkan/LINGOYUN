@@ -432,7 +432,7 @@
     "jigsawPiece": "Piece {{n}}",
     "jigsawPlace": "Place {{n}}",
     "missing": "Who is hiding?",
-    "missingBush": "Bush",
+    "missingBush": "Bush, tap to look behind it",
     "train": "Put them on the train in order!",
     "trainLabel": "Train: {{count}} of {{total}} full",
     "stages": {

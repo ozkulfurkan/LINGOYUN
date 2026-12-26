@@ -6,6 +6,7 @@ import { Circle, Path } from 'react-native-svg';
 import { ClayCanvas, Gloss } from '@/components/art/clay';
 import { Bounce, Shake } from '@/components/Motion';
 import { PopIn } from '@/components/PopIn';
+import { PressScale } from '@/components/PressScale';
 import { showHint, type ChoiceState } from '@/features/games/mini';
 import { space, useTheme } from '@/theme';
 
@@ -24,6 +25,10 @@ type Props = {
   image: (id: string) => string | undefined;
   /** Says a picture's word while the child is still looking. */
   onLook: (id: string) => void;
+  /** The bush is aside for a moment: the hidden picture shows again. */
+  peeking: boolean;
+  /** The child taps the bush to look behind it. */
+  onPeek: () => void;
   /** One picture has hidden: time to ask which one. */
   onHidden: () => void;
   onPick: (id: string) => void;
@@ -32,7 +37,8 @@ type Props = {
 /**
  * Who is hiding? The child taps three pictures (each says its word); then a
  * bush covers one of them, and the child picks it below. The child decides
- * when looking is over by touching all three: no clock.
+ * when looking is over by touching all three: no clock. Whoever forgot can
+ * look behind the bush again: by tapping it, asking again or after a miss.
  */
 export function MissingGame({
   shown,
@@ -42,6 +48,8 @@ export function MissingGame({
   label,
   image,
   onLook,
+  peeking,
+  onPeek,
   onHidden,
   onPick,
 }: Props) {
@@ -74,12 +82,17 @@ export function MissingGame({
     <View style={styles.game} testID={hidden ? 'missing-ask' : 'missing-look'}>
       <View style={styles.row}>
         {shown.map((id) =>
-          hidden && id === target && !choice.solved ? (
-            <View key={id} accessible accessibilityLabel={t('mini.missingBush')}>
+          hidden && id === target && !choice.solved && !peeking ? (
+            <PressScale
+              key={id}
+              accessibilityRole="button"
+              accessibilityLabel={t('mini.missingBush')}
+              onPress={onPeek}
+            >
               <PopIn>
                 <Bush size={size} />
               </PopIn>
-            </View>
+            </PressScale>
           ) : (
             <Bounce key={id} trigger={choice.solved && id === target}>
               <PictureCard
