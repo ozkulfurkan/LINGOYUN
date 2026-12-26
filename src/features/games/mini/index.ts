@@ -7,3 +7,4 @@ export * from './stickers';
 export * from './fog';
 export * from './jigsaw';
 export * from './train';
+export * from './letters';

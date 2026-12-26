@@ -1,5 +1,5 @@
 import { Redirect, useLocalSearchParams } from 'expo-router';
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
   StyleSheet,
@@ -21,7 +21,6 @@ import { ThemedText } from '@/components/ThemedText';
 import { StoryStage } from '@/components/story/StoryStage';
 import { WordBubble } from '@/components/WordBubble';
 import { findStory, storyDictionary } from '@/content/stories';
-import { narrationOf } from '@/content/stories/audio';
 import { findCourse, type CourseId, type LanguageCode } from '@/features/languages';
 import { useActiveProfile } from '@/features/profiles';
 import {
@@ -32,13 +31,13 @@ import {
   sentenceSeconds,
   shotAt,
   STAGE_HEIGHT,
-  storySentences,
   tokenize,
   type Story,
 } from '@/features/stories';
 import { playFeedback } from '@/lib/feedback';
 import { levelName } from '@/lib/levelName';
-import { narrate, readAloud, SLOW_NARRATION, speak, stopSpeaking } from '@/lib/speech';
+import { SLOW_NARRATION, speak } from '@/lib/speech';
+import { useStoryPlayer } from '@/lib/useStoryPlayer';
 import { loadReadStories, saveReadStories } from '@/storage/stories';
 import { space, stroke, touchTarget, useTheme } from '@/theme';
 
@@ -70,21 +69,22 @@ function Reader({
   const { t } = useTranslation();
   const { colors, text, fonts } = useTheme();
   const target: LanguageCode = findCourse(courseId)!.targetLang;
-  const sentences = useMemo(() => storySentences(story), [story]);
-  const [current, setCurrent] = useState<number | null>(null);
-  const [playing, setPlaying] = useState(false);
   const [slow, setSlow] = useState(false);
-  const [finished, setFinished] = useState(false);
   const [bubble, setBubble] = useState<Bubble | null>(null);
   const scrollRef = useRef<ScrollViewInstance | null>(null);
   const paragraphY = useRef<number[]>([]);
   const dictionary = storyDictionary();
-  const narration = narrationOf(story.id);
   const scene = sceneOf(story.id);
   const { width, height } = useWindowDimensions();
-
-  // Leaving the screen stops the voice.
-  useEffect(() => stopSpeaking, []);
+  const { sentences, narration, current, playing, finished, play, pause } = useStoryPlayer(
+    story,
+    target,
+    () => {
+      const read = loadReadStories(profileId, courseId);
+      saveReadStories(profileId, courseId, markRead(read, story.id));
+      playFeedback('correct');
+    },
+  );
 
   // Keeps the paragraph being read in view.
   useEffect(() => {
@@ -93,38 +93,6 @@ function Reader({
     if (y !== undefined)
       scrollRef.current?.scrollTo({ y: Math.max(0, y - space.xl), animated: true });
   }, [current, sentences]);
-
-  const finish = () => {
-    setPlaying(false);
-    setCurrent(null);
-    setFinished(true);
-    saveReadStories(profileId, courseId, markRead(loadReadStories(profileId, courseId), story.id));
-    playFeedback('correct');
-  };
-
-  /** Read by the phone's own voice: stories without a recording, or when it cannot play. */
-  const playByPhone = (from: number, slowly: boolean) =>
-    readAloud(
-      sentences.slice(from).map((s) => ({ text: s.target, language: target })),
-      { slow: slowly, onPart: (i) => setCurrent(from + i), onDone: finish },
-    );
-
-  const play = (from: number, slowly = slow) => {
-    setPlaying(true);
-    setFinished(false);
-    if (!narration) return playByPhone(from, slowly);
-    narrate(narration, {
-      from,
-      slow: slowly,
-      onPart: setCurrent,
-      onDone: finish,
-      onFail: (i) => playByPhone(i, slowly),
-    });
-  };
-  const pause = () => {
-    stopSpeaking();
-    setPlaying(false);
-  };
 
   /**
    * Opens the bubble at the touch. The overlay covers the whole window from its
@@ -231,7 +199,7 @@ function Reader({
                     ? t('stories.again')
                     : t('stories.play')
             }
-            onPress={() => (playing ? pause() : play(current ?? 0))}
+            onPress={() => (playing ? pause() : play(current ?? 0, slow))}
           />
           <SecondaryButton
             label={slow ? t('stories.normal') : t('stories.slow')}

@@ -436,6 +436,23 @@ Etiketler: **BULUT** (bulutta doğrulanabilir) · **CİHAZ** (gerçek cihaz test
     2. Hikâye boyunca hareket akıcı mı, takılma var mı?
     3. Duraklat, devam et, "Yavaş"ı dene: sahne doğru cümlede kalmalı.
     4. Metni kaydırınca sahne yerinde kalmalı; kelimeye dokununca balon eskisi gibi açılmalı.
+- [~] **LNG-60** CİHAZ — Çocuk modunu okumaya göre ayır (Furkan, 2026-12-26: "okuma bilmeyen çocuklara kelime çıkmasının bir anlamı yok… veliye sorabiliriz"; üçlü ayrım onaylandı).
+  - ✅ Profil açılırken veliye yaş yerine "Çocuğun okuyabiliyor mu?" sorulur: Henüz okumuyor, Okumaya yeni başladı, Rahat okuyor (7–12 modu). Ayarlardan "Okuma durumu" ile değişir; hiçbir ilerleme silinmez.
+  - ✅ Henüz okumuyor: çocuğun ekranlarında hiç yazı yok. Düğmeler simge, başlıklar resim, aşamalar nokta; kelime bulma oyununun yerine dinleme oyunu geldi. Eski 2–7 profilleri bu gruptan başlar.
+  - ✅ Çizgi filmler: 12 hareketli hikâye 2–7 modunda da izlenir, kendiliğinden başlar. Yeni okuyana okunan cümle büyük yazılır.
+  - Furkan: `npm run voices` (yeni yönergeler: "Hangi harfle başlıyor?", "Harfleri sırala!", "Hangi çizgi filmi izleyelim?").
+  - Cihazda nasıl test edilir:
+    1. Var olan 2–7 profilini aç: ana sayfa, konu, oyun, albüm ve oturum sonunda hiç yazı görünmemeli.
+    2. Çocuk simgelerden (hoparlör, ok, ev) ne yapacağını anlıyor mu?
+    3. Ana sayfadaki televizyona dokun, bir çizgi film seç: kendiliğinden başlamalı; duraklat, devam et, sonuna kadar izle: listede yıldız çıkmalı.
+    4. Ayarlar → "Okuma durumu": "Okumaya yeni başladı"yı seç; yıldızlar ve çıkartmalar yerinde olmalı, resimlerin altında kelimeler yazmalı.
+    5. "Rahat okuyor"u seç, ana sayfaya dön: seviye sorusu gelmeli. Geri "Henüz okumuyor" yapınca eski konular durmalı.
+- [~] **LNG-61** CİHAZ — Okumaya yeni başlayanlara harf oyunları (LNG-60'ın ikinci parçası).
+  - ✅ "İlk harf" (3 harften eksik olanı seç) ve "Harfleri sırala" (3–5 harfli kelimeyi kur). Her aşamada, resimli oyunların arasında.
+  - Cihazda nasıl test edilir:
+    1. "Okumaya yeni başladı" profiliyle Hayvanlar → 1. aşama: ilk harf oyunu gelmeli, yanlış harf kelimeyi yeniden söyletmeli.
+    2. 2. veya 3. aşamada "Harfleri sırala": iki kez yanlış harfe bas, doğru harf parlamalı.
+    3. Harfler çocuğun parmağına yeterince büyük mü, kelimeler zor geliyor mu?
 
 ## Faz 7 — Yayın
 

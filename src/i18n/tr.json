@@ -48,15 +48,7 @@
     },
     "age": {
       "title": "{{nickname}} için hangisi?",
-      "body": "Oyunlar ve kelimeler buna göre seçilir.",
-      "mini": {
-        "title": "2–7 yaş",
-        "body": "Resimler ve seslerle oynar, okuma gerekmez."
-      },
-      "kid": {
-        "title": "7–12 yaş",
-        "body": "Oyunlarla sıfırdan başlar, adım adım ilerler."
-      },
+      "body": "Çocuklar için yaşı değil, okumayı seç. Oyunlar ve kelimeler buna göre gelir.",
       "adult": {
         "title": "Yetişkin",
         "body": "Başlangıçtan ileri seviyeye kadar."
@@ -205,11 +197,6 @@
     "confirmYes": "Evet, sil",
     "confirmNo": "Vazgeç",
     "close": "Kapat",
-    "type": {
-      "mini": "2–7 yaş",
-      "kid": "7–12 yaş",
-      "adult": "Yetişkin"
-    },
     "difficulty": {
       "1": "Kolay",
       "2": "Orta",
@@ -217,7 +204,8 @@
       "title": "Zorluk",
       "body": "Oynadıkça kendiliğinden ayarlanır; buradan da seçebilirsin."
     },
-    "addChild": "Çocuğum için profil oluştur"
+    "addChild": "Çocuğum için profil oluştur",
+    "adult": "Yetişkin"
   },
   "typing": {
     "hintWord": "{{language}} karşılığını yaz",
@@ -331,7 +319,6 @@
     "complete": "Yolun sonuna geldin! Yeni temalar yakında."
   },
   "child": {
-    "title": "Çocuğun kaç yaşında?",
     "nickname": "Çocuğunun takma adı",
     "create": "Profili oluştur",
     "ready": "{{nickname}} hazır!",
@@ -459,7 +446,14 @@
     "stageLocked": "{{label}}, kilitli",
     "nextStage": "Sonraki aşama",
     "stageFinished": "Yeni yıldız kazandın!",
-    "topicFinished": "Bütün yıldızlar senin!"
+    "topicFinished": "Bütün yıldızlar senin!",
+    "letter": "Hangi harfle başlıyor?",
+    "spell": "Harfleri sırala!",
+    "cartoons": "Çizgi filmler",
+    "cartoonsHello": "Hangi çizgi filmi izleyelim?",
+    "cartoonSeen": "{{title}}, izlendi",
+    "cartoonAgain": "Baştan izle",
+    "cartoonOther": "Başka çizgi film"
   },
   "match": {
     "title": "Eşleri bul",
@@ -723,5 +717,24 @@
     "reset": "Kendiliğinden açılsın",
     "stars": "{{total}} yıldızdan {{done}} tanesi",
     "back": "Ayarlara dön"
+  },
+  "reading": {
+    "title": "Çocuğun okuyabiliyor mu?",
+    "titleFor": "{{nickname}} okuyabiliyor mu?",
+    "hint": "Yaşına değil, okumasına göre seç. Bunu ayarlardan istediğin zaman değiştirebilirsin.",
+    "keep": "Değiştirince hiçbir şey silinmez: yıldızlar, çıkartmalar ve seviye olduğu gibi kalır.",
+    "open": "Okuma durumu: {{nickname}}",
+    "none": {
+      "title": "Henüz okumuyor",
+      "body": "Resim, ses ve dokunmayla oynar; okuması gereken bir şey çıkmaz. Yaklaşık 2–5 yaş."
+    },
+    "starting": {
+      "title": "Okumaya yeni başladı",
+      "body": "Resimlerin yanında kelimeler de yazar, harf oyunları eklenir. Yaklaşık 5–7 yaş."
+    },
+    "fluent": {
+      "title": "Rahat okuyor",
+      "body": "Kelime, cümle ve hikâye oyunlarıyla adım adım ilerler. Yaklaşık 7–12 yaş."
+    }
   }
 }

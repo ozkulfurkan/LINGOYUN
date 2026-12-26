@@ -33,9 +33,9 @@ const ROUTES = {
 };
 
 /** A 2–7 child who has finished `done` stages of every topic; after three, every game comes up. */
-function seedMini(done = 3): string {
+function seedMini(done = 3, reads = false): string {
   const added = profilesStore.update((s, d) =>
-    addProfile(s, { nickname: 'Deniz', type: 'mini', courseId: 'tr-en' }, d),
+    addProfile(s, { nickname: 'Deniz', type: 'mini', reads, courseId: 'tr-en' }, d),
   );
   if (!added.ok) throw new Error(added.error);
   const id = added.value.activeId!;
@@ -183,6 +183,24 @@ function trainWords(): string[] {
   return all.slice(from);
 }
 
+const tile = (letter: string) => i18n.t('letters.tile', { letter });
+
+/** Taps a tile with this letter that is still on the table. */
+async function pressFreeTile(letter: string) {
+  const free = screen
+    .getAllByLabelText(tile(letter))
+    .find((el) => !el.props.accessibilityState?.disabled)!;
+  await fireEvent.press(free);
+}
+
+/** Every text on screen but numbers (the gem count). */
+function writtenTexts(): string[] {
+  return screen
+    .queryAllByText(/\p{L}/u)
+    .map((el) => String(el.props.children))
+    .filter(Boolean);
+}
+
 /** Plays whatever activity is showing, answering right the first time. */
 async function solve() {
   switch (kindNow()) {
@@ -193,6 +211,15 @@ async function solve() {
       const word = englishWord(readTarget()!);
       await press(word);
       return press(word);
+    }
+    case 'letter': {
+      const id = String(screen.getByTestId(/^letter:/).props.testID);
+      return press(tile(id.slice('letter:'.length)));
+    }
+    case 'spell': {
+      const id = String(screen.getByTestId(/^spell:/).props.testID);
+      for (const letter of id.slice('spell:'.length)) await pressFreeTile(letter);
+      return;
     }
     case 'fog':
       return wipeWindow();
@@ -238,8 +265,8 @@ describe('ages 2–7: picture topics (LNG-33, LNG-58)', () => {
     for (const id of ['colors', 'numbers', 'animals', 'produce'])
       expect(await screen.findByLabelText(card(id, 0))).toBeTruthy();
     expect(screen.queryByLabelText(card('body', 0))).toBeNull();
-    // The screen shows the name; the spoken greeting is a recording without it.
-    expect(screen.getByText('Merhaba Deniz! Hangi dünyaya gidelim?')).toBeTruthy();
+    // Not written: the child cannot read. The recording says it without the name.
+    expect(screen.getByLabelText('Merhaba Deniz! Hangi dünyaya gidelim?')).toBeTruthy();
     expect(spoken()).toContain('Merhaba! Hangi dünyaya gidelim?');
   });
 
@@ -265,7 +292,7 @@ describe('ages 2–7: picture topics (LNG-33, LNG-58)', () => {
     const id = seedMini(0);
     await renderRouter(ROUTES, { initialUrl: '/play/mini?world=numbers&stage=1' });
     for (let i = 0; i < SESSION_LENGTH; i++) await playActivity();
-    expect(await screen.findByText(i18n.t('mini.stageFinished'))).toBeTruthy();
+    expect(await screen.findByLabelText(i18n.t('mini.stageFinished'))).toBeTruthy();
     expect(topicState(loadTopics(id, 'tr-en'), 'numbers').done).toBe(1);
     await press(i18n.t('mini.nextStage'));
     expect(kindNow()).toBe('listen');
@@ -305,13 +332,13 @@ describe('ages 2–7: picture topics (LNG-33, LNG-58)', () => {
     const id = seedMini();
     await renderRouter(ROUTES, { initialUrl: '/play/mini?world=animals' });
     for (let i = 0; i < SESSION_LENGTH; i++) await playActivity();
-    expect(await screen.findByText(i18n.t('mini.done'))).toBeTruthy();
+    expect(await screen.findByLabelText(i18n.t('mini.done'))).toBeTruthy();
     expect(spoken()).toContain(i18n.t('mini.done'));
     expect(loadProgress(id).stats.sessions).toBe(1);
     expect(Object.keys(loadDeck(id, 'tr-en')).length).toBeGreaterThan(0);
     expect(screen.getByLabelText(i18n.t('mini.again'))).toBeTruthy();
     // Each instruction once per session; later activities only say the word.
-    for (const key of ['mini.basket', 'mini.read', 'mini.memory'] as const) {
+    for (const key of ['mini.basket', 'mini.memory'] as const) {
       expect(spoken().filter((text) => text === i18n.t(key))).toHaveLength(1);
     }
     // "Which one?" starts listen, and shadow, balloon, missing and train until
@@ -324,7 +351,7 @@ describe('ages 2–7: picture topics (LNG-33, LNG-58)', () => {
 
   it('find the word: a tap reads a word, a second tap answers; a miss never says the answer', async () => {
     startTestTrial();
-    seedMini();
+    seedMini(3, true);
     await renderRouter(ROUTES, { initialUrl: '/play/mini?world=animals' });
     await playUntil('read');
     const target = readTarget()!;
@@ -384,7 +411,6 @@ describe('ages 2–7: picture topics (LNG-33, LNG-58)', () => {
     const owned = Object.keys(loadAlbum(id).owned);
     // Every activity was answered right the first time: two stickers plus one.
     expect(owned).toHaveLength(3);
-    expect(screen.getByText('3 yeni çıkartma!')).toBeTruthy();
     const tr = content.languages.tr.words;
     for (const concept of owned) expect(screen.getByLabelText(tr[concept].text)).toBeTruthy();
     expect(spoken()).toContain('3 yeni çıkartma!');
@@ -416,7 +442,7 @@ describe('ages 2–7: picture topics (LNG-33, LNG-58)', () => {
     const unit = content.courses[0].units.find((u) => u.id === 'mini.nature')!;
     saveAlbum(id, { owned: Object.fromEntries(unit.concepts.map((c) => [c, 1])) });
     await renderRouter(ROUTES, { initialUrl: '/album?world=nature' });
-    expect(screen.getByText(i18n.t('mini.pageFull'))).toBeTruthy();
+    expect(screen.getByLabelText(i18n.t('mini.pageFull'))).toBeTruthy();
     expect(screen.queryByLabelText(i18n.t('mini.emptySlot'))).toBeNull();
   });
 
@@ -526,5 +552,72 @@ describe('ages 2–7: picture topics (LNG-33, LNG-58)', () => {
     saveProgress(id, { ...loadProgress(id), stats: { ...loadProgress(id).stats, sessions: 1 } });
     await renderRouter(ROUTES, { initialUrl: '/play/mini?world=animals' });
     expect(await screen.findByText(i18n.t('lock.notStartedTitle'))).toBeTruthy();
+  });
+});
+
+describe('by how far a child reads (LNG-60, LNG-61)', () => {
+  beforeEach(async () => {
+    await i18n.changeLanguage('tr');
+    jest.mocked(Speech.speak).mockClear();
+    startTestTrial();
+  });
+
+  afterEach(() => {
+    profilesStore.getState().profiles.forEach((p) => deleteProfile(p.id));
+  });
+
+  it('not reading yet: nothing is written on any screen of a whole session', async () => {
+    seedMini();
+    await renderRouter(ROUTES, { initialUrl: '/' });
+    expect(writtenTexts()).toEqual([]);
+    await press(card('animals'));
+    expect(writtenTexts()).toEqual([]);
+    await press(stageLabel(4));
+    for (let i = 0; i < SESSION_LENGTH; i++) {
+      expect(['read', 'letter', 'spell']).not.toContain(kindNow());
+      await solve();
+      expect(writtenTexts()).toEqual([]);
+      await press(i18n.t('mini.next'));
+    }
+    expect(await screen.findByLabelText(i18n.t('mini.again'))).toBeTruthy();
+    expect(writtenTexts()).toEqual([]);
+  });
+
+  it.each([1, 2, 3, 4])(
+    'starting to read: stage %d plays through with written words',
+    async (n) => {
+      const id = seedMini(n - 1, true);
+      await renderRouter(ROUTES, { initialUrl: `/play/mini?world=animals&stage=${n}` });
+      const kinds: MiniKind[] = [];
+      for (let i = 0; i < SESSION_LENGTH; i++) {
+        kinds.push(kindNow());
+        await solve();
+        if (['fog', 'jigsaw', 'balloon', 'basket', 'missing', 'train'].includes(kindNow())) {
+          expect(screen.getByTestId('written-words')).toBeTruthy();
+        }
+        await press(i18n.t('mini.next'));
+      }
+      expect(kinds).toContain('letter');
+      expect(kinds).toContain('read');
+      expect(await screen.findByText(i18n.t('mini.done'))).toBeTruthy();
+      expect(loadProgress(id).stats.sessions).toBe(1);
+    },
+  );
+
+  it('a wrong letter asks again and says the word; the right one completes it', async () => {
+    seedMini(3, true);
+    await renderRouter(ROUTES, { initialUrl: '/play/mini?world=animals' });
+    await playUntil('letter');
+    const right = String(screen.getByTestId(/^letter:/).props.testID).slice('letter:'.length);
+    const prefix = tile('');
+    const wrong = screen
+      .getAllByRole('button')
+      .map((b) => String(b.props.accessibilityLabel))
+      .find((l) => l.includes(prefix.trim()) && l !== tile(right))!;
+    await press(wrong);
+    expect(spoken()).toContain(i18n.t('mini.tryAgain'));
+    expect(screen.queryByLabelText(i18n.t('mini.next'))).toBeNull();
+    await press(tile(right));
+    expect(screen.getByLabelText(i18n.t('mini.next'))).toBeTruthy();
   });
 });

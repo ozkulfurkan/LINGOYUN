@@ -48,15 +48,7 @@
     },
     "age": {
       "title": "Which one fits {{nickname}}?",
-      "body": "Games and words are chosen to match.",
-      "mini": {
-        "title": "Ages 2–7",
-        "body": "Plays with pictures and sounds, no reading needed."
-      },
-      "kid": {
-        "title": "Ages 7–12",
-        "body": "Starts from zero with games, step by step."
-      },
+      "body": "For children, choose by reading, not by age. Games and words are chosen to match.",
       "adult": {
         "title": "Adult",
         "body": "From beginner to advanced."
@@ -205,11 +197,6 @@
     "confirmYes": "Yes, delete",
     "confirmNo": "Cancel",
     "close": "Close",
-    "type": {
-      "mini": "Ages 2–7",
-      "kid": "Ages 7–12",
-      "adult": "Adult"
-    },
     "difficulty": {
       "1": "Easy",
       "2": "Medium",
@@ -217,7 +204,8 @@
       "title": "Difficulty",
       "body": "It adjusts as you play; you can also pick it here."
     },
-    "addChild": "Create a profile for my child"
+    "addChild": "Create a profile for my child",
+    "adult": "Adult"
   },
   "typing": {
     "hintWord": "Type it in {{language}}",
@@ -331,7 +319,6 @@
     "complete": "You reached the end of the path! New themes are coming."
   },
   "child": {
-    "title": "How old is your child?",
     "nickname": "Your child's nickname",
     "create": "Create profile",
     "ready": "{{nickname}} is ready!",
@@ -459,7 +446,14 @@
     "stageLocked": "{{label}}, locked",
     "nextStage": "Next stage",
     "stageFinished": "You got a new star!",
-    "topicFinished": "All the stars are yours!"
+    "topicFinished": "All the stars are yours!",
+    "letter": "Which letter does it start with?",
+    "spell": "Put the letters in order!",
+    "cartoons": "Cartoons",
+    "cartoonsHello": "Which cartoon shall we watch?",
+    "cartoonSeen": "{{title}}, watched",
+    "cartoonAgain": "Watch again",
+    "cartoonOther": "Another cartoon"
   },
   "match": {
     "title": "Find the pairs",
@@ -723,5 +717,24 @@
     "reset": "Open them automatically",
     "stars": "{{done}} of {{total}} stars",
     "back": "Back to settings"
+  },
+  "reading": {
+    "title": "Can your child read?",
+    "titleFor": "Can {{nickname}} read?",
+    "hint": "Choose by reading, not by age. You can change it in settings at any time.",
+    "keep": "Nothing is deleted when you change this: stars, stickers and the level stay as they are.",
+    "open": "Reading: {{nickname}}",
+    "none": {
+      "title": "Not reading yet",
+      "body": "Plays with pictures, sounds and touch; nothing has to be read. About ages 2–5."
+    },
+    "starting": {
+      "title": "Starting to read",
+      "body": "Words are written next to the pictures, and letter games join in. About ages 5–7."
+    },
+    "fluent": {
+      "title": "Reads well",
+      "body": "Moves up step by step with word, sentence and story games. About ages 7–12."
+    }
   }
 }

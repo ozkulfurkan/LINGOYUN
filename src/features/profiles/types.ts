@@ -7,7 +7,7 @@ export type ProfileType = (typeof PROFILE_TYPES)[number];
 
 /** Per-course state. Detailed progress (XP, streak…) arrives in LNG-11. */
 export type CourseProgress = {
-  /** Level from the placement test or self-assessment; null until placed. Always null for mini. */
+  /** Level from the placement test or self-assessment; null until placed. Unused while mini. */
   level: string | null;
 };
 
@@ -19,6 +19,8 @@ export type Profile = {
   id: string;
   nickname: string;
   type: ProfileType;
+  /** mini only: has started to read, so written words appear (LNG-60). See reading.ts. */
+  reads?: boolean;
   /** Course the profile is currently studying. */
   courseId: CourseId;
   courses: Partial<Record<CourseId, CourseProgress>>;

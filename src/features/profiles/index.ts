@@ -13,6 +13,7 @@ import type { Profile, ProfilesState } from './types';
 
 export * from './types';
 export * from './profiles';
+export * from './reading';
 export { createProfilesStore, type ProfilesStore } from './store';
 export * from './session';
 

@@ -1,7 +1,9 @@
+import type { LanguageCode } from '@/features/languages';
 import { planConcepts } from '@/features/games/multiple-choice/round';
 import { shuffle, type Rng } from '@/features/quiz/rng';
 import { learnedCount, type Deck, type Grade } from '@/features/srs';
 
+import { canSpell, letterOptions } from './letters';
 import { STAGE_COUNT, stagePool, type MiniWorld } from './worlds';
 
 /**
@@ -16,6 +18,10 @@ import { STAGE_COUNT, stagePool, type MiniWorld } from './worlds';
  * jigsaw: put a picture cut in four back together; its word is said.
  * missing: look at 3 pictures, one hides; pick it among 3.
  * train: hear 2-3 words in a row, put their pictures on the train in that order.
+ * letter: see a picture and its word without the first letter; pick it among 3.
+ * spell: put the letters of a short word in order.
+ *
+ * "read", "letter" and "spell" are only for children who have started to read.
  *
  * `intro` marks the first activity of its kind in a session: only then is
  * the instruction ("Which one?") spoken; later ones say just the word.
@@ -23,7 +29,8 @@ import { STAGE_COUNT, stagePool, type MiniWorld } from './worlds';
 export type ChoiceKind = 'listen' | 'read' | 'basket' | 'shadow' | 'balloon';
 export type MiniActivity =
   | { kind: ChoiceKind; target: string; options: string[]; intro: boolean }
-  | { kind: 'fog' | 'jigsaw'; target: string; intro: boolean }
+  | { kind: 'fog' | 'jigsaw' | 'spell'; target: string; intro: boolean }
+  | { kind: 'letter'; target: string; letters: string[]; intro: boolean }
   | { kind: 'missing'; target: string; shown: string[]; options: string[]; intro: boolean }
   | { kind: 'train'; order: string[]; options: string[]; intro: boolean }
   | { kind: 'memory'; pairs: string[]; intro: boolean };
@@ -52,19 +59,37 @@ export const NO_JIGSAW_WORLDS: readonly string[] = ['colors'];
  * 1 meet: windows and puzzles show a word, then listening asks for it.
  * 2 find: hear a word and find it, in balloons, a basket or shadows.
  * 3 remember: memory, the train and "who is hiding".
- * 4 master: every game once, with the written word.
+ * 4 master: every game once.
  * The order changes a little each time, so a child never knows what is behind
  * the next door. A looking game keeps following a word game.
  */
-export function planFor(world: Pick<MiniWorld, 'id'>, stage: number, rng: Rng): MiniKind[] {
+export function planFor(
+  world: Pick<MiniWorld, 'id'>,
+  stage: number,
+  rng: Rng,
+  reads = false,
+): MiniKind[] {
   const [look, puzzle] = shuffle(['fog', 'jigsaw'] as const, rng);
   const [grab, drop] = shuffle(['balloon', 'basket'] as const, rng);
-  const plans: MiniKind[][] = [
-    [look, puzzle, 'listen', look, puzzle, 'listen', look, 'listen', puzzle, 'listen'],
-    ['listen', 'shadow', grab, drop, 'shadow', grab, 'listen', drop, 'shadow', grab],
-    ['missing', 'listen', grab, 'memory', 'missing', 'train', drop, 'missing', 'memory', 'train'],
-    masterPlan(rng, [grab, drop]),
-  ];
+  const plans: MiniKind[][] = reads
+    ? readerPlans(rng, { look, puzzle, grab, drop })
+    : [
+        [look, puzzle, 'listen', look, puzzle, 'listen', look, 'listen', puzzle, 'listen'],
+        ['listen', 'shadow', grab, drop, 'shadow', grab, 'listen', drop, 'shadow', grab],
+        [
+          'missing',
+          'listen',
+          grab,
+          'memory',
+          'missing',
+          'train',
+          drop,
+          'missing',
+          'memory',
+          'train',
+        ],
+        masterPlan(rng, [grab, drop]),
+      ];
   return plans[stage - 1].map((kind) =>
     (kind === 'shadow' && NO_SHADOW_WORLDS.includes(world.id)) ||
     (kind === 'jigsaw' && NO_JIGSAW_WORLDS.includes(world.id))
@@ -76,10 +101,39 @@ export function planFor(world: Pick<MiniWorld, 'id'>, stage: number, rng: Rng): 
   );
 }
 
+/**
+ * The same four steps for a child who has started to read (LNG-61): letters
+ * from the first stage on, whole words to find, then words to build.
+ */
+function readerPlans(
+  rng: Rng,
+  { look, puzzle, grab, drop }: Record<'look' | 'puzzle' | 'grab' | 'drop', MiniKind>,
+): MiniKind[][] {
+  const looks = shuffle(LOOK_KINDS, rng);
+  const [middle, last] = shuffle([drop, 'train'] as const, rng);
+  return [
+    [look, puzzle, 'listen', 'letter', look, 'listen', 'letter', puzzle, 'read', 'letter'],
+    ['listen', 'letter', grab, 'shadow', 'read', 'letter', drop, 'spell', 'shadow', 'read'],
+    ['missing', 'letter', 'spell', 'memory', grab, 'read', 'train', 'letter', 'missing', drop],
+    ['listen', looks[0], 'letter', middle, 'spell', 'memory', looks[1], 'read', 'letter', last],
+  ];
+}
+
 function masterPlan(rng: Rng, [first, second]: readonly MiniKind[]): MiniKind[] {
   const looks = shuffle(LOOK_KINDS, rng);
   const [middle, last] = shuffle([second, 'train'] as const, rng);
-  return ['listen', looks[0], first, looks[1], middle, 'memory', looks[2], 'read', looks[3], last];
+  return [
+    'listen',
+    looks[0],
+    first,
+    looks[1],
+    middle,
+    'memory',
+    looks[2],
+    'listen',
+    looks[3],
+    last,
+  ];
 }
 
 /** Whether an activity's answer goes into the spaced-repetition deck. */
@@ -103,6 +157,8 @@ type BuildInput = {
   deck: Deck;
   today: number;
   rng: Rng;
+  /** For a child who has started to read: adds the letter and word games. */
+  written?: { word: (id: string) => string; language: LanguageCode };
 };
 
 /**
@@ -118,6 +174,7 @@ export function buildMiniSession({
   deck,
   today,
   rng,
+  written,
 }: BuildInput): MiniActivity[] {
   const own = world.stages[stage - 1];
   const pool = stagePool(world, stage);
@@ -127,6 +184,7 @@ export function buildMiniSession({
 
   const met: string[] = [];
   const asked: string[] = [];
+  const spelled: string[] = [];
   const seen = new Set<MiniKind>();
   /** Other pictures; of the same kind first ("blue" among colors, not next to a blue circle). */
   const others = (not: readonly string[], count: number) => {
@@ -152,7 +210,10 @@ export function buildMiniSession({
   const nextWord = () => leastUsed(queue, met);
   const metWord = () => (met.length > 0 ? leastUsed([...new Set(met)], asked) : nextWord());
 
-  return planFor(world, stage, rng).map((kind, i): MiniActivity => {
+  return planFor(world, stage, rng, !!written).map((planned, i): MiniActivity => {
+    const short = (written ? [...new Set(met)] : []).filter((id) => canSpell(written!.word(id)));
+    // No short word met yet: its first letter instead.
+    const kind = planned === 'spell' && short.length === 0 ? 'letter' : planned;
     const intro = !seen.has(kind);
     seen.add(kind);
     if (kind === 'memory') return { kind, intro, pairs: known(MEMORY_PAIRS) };
@@ -161,6 +222,11 @@ export function buildMiniSession({
       const order = known(long ? 3 : 2);
       return { kind, intro, order, options: shuffle([...order, ...others(order, 1)], rng) };
     }
+    if (kind === 'spell') {
+      const target = leastUsed(short, spelled);
+      spelled.push(target);
+      return { kind, intro, target };
+    }
     const target =
       kind === 'read' || (stage === 1 && kind === 'listen' && i < MEET_FIRST)
         ? metWord()
@@ -168,6 +234,11 @@ export function buildMiniSession({
     met.push(target);
     if (isGraded(kind)) asked.push(target);
     if (kind === 'fog' || kind === 'jigsaw') return { kind, intro, target };
+    if (kind === 'letter') {
+      const { word, language } = written!;
+      const letters = letterOptions(word(target), world.concepts.map(word), language, rng);
+      return { kind, intro, target, letters };
+    }
     if (kind === 'missing') {
       const extra = others([target], MISSING_SHOWN + 1);
       return {

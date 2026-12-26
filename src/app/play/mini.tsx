@@ -8,7 +8,9 @@ import { BlockProgress } from '@/components/BlockProgress';
 import { Confetti } from '@/components/Confetti';
 import { DraggableBlock, measureView, type Measurable } from '@/components/DraggableBlock';
 import { GemCount } from '@/components/GameChrome';
+import { LetterGame, SpellGame } from '@/components/mini/LetterGames';
 import {
+  WrittenWords,
   Basket,
   HoldToExit,
   MemoryCardView,
@@ -31,7 +33,9 @@ import { ThemedText } from '@/components/ThemedText';
 import { content } from '@/content/bundle';
 import { getEntry } from '@/content';
 import {
+  activityWords,
   buildMiniSession,
+  firstLetter,
   choiceGrade,
   closeOpen,
   currentStage,
@@ -76,6 +80,16 @@ import { loadAlbum, saveAlbum } from '@/storage/stickers';
 import { loadTopics, saveTopics } from '@/storage/topics';
 import { space, touchTarget, useTheme } from '@/theme';
 
+/** Games whose word appears only once they are solved; the others show it while playing. */
+const WRITTEN_AFTER: readonly MiniKind[] = [
+  'fog',
+  'jigsaw',
+  'balloon',
+  'basket',
+  'missing',
+  'train',
+];
+
 /** How long a non-matching memory pair stays face up before turning back. */
 const MISMATCH_MS = 1000;
 
@@ -111,6 +125,7 @@ export default function MiniGameScreen() {
       key={round}
       profileId={profile.id}
       courseId={profile.courseId}
+      reads={!!profile.reads}
       world={world}
       stage={stage}
       onPlay={(next) => {
@@ -124,13 +139,15 @@ export default function MiniGameScreen() {
 type SessionProps = {
   profileId: string;
   courseId: CourseId;
+  /** The child has started to read: words are written, letter games come up. */
+  reads: boolean;
   world: MiniWorld;
   stage: number;
   /** Starts a new session in this stage. */
   onPlay: (stage: number) => void;
 };
 
-function Session({ profileId, courseId, world, stage, onPlay }: SessionProps) {
+function Session({ profileId, courseId, reads, world, stage, onPlay }: SessionProps) {
   const { t, i18n } = useTranslation();
   const course = findCourse(courseId)!;
   // Instructions in the language the app is shown in; words in the target language.
@@ -145,6 +162,12 @@ function Session({ profileId, courseId, world, stage, onPlay }: SessionProps) {
       deck: loadDeck(profileId, courseId),
       today,
       rng: seededRng(Date.now()),
+      written: reads
+        ? {
+            word: (id) => getEntry(content, course.targetLang, id)?.text ?? '',
+            language: course.targetLang,
+          }
+        : undefined,
     });
   });
   const [stageDone, setStageDone] = useState(false);
@@ -167,6 +190,8 @@ function Session({ profileId, courseId, world, stage, onPlay }: SessionProps) {
   const activity = activities[index];
   const word = (id: string) => getEntry(content, course.targetLang, id)?.text ?? '';
   const label = (id: string) => getEntry(content, course.nativeLang, id)?.text ?? word(id);
+  /** The written word, only for a child who has started to read. */
+  const caption = reads ? word : undefined;
   const image = (id: string) => content.concepts.find((c) => c.id === id)?.image;
 
   const inTarget = (id: string) => ({ text: word(id), language: course.targetLang });
@@ -183,7 +208,7 @@ function Session({ profileId, courseId, world, stage, onPlay }: SessionProps) {
     const own = t(`mini.${kind}`);
     const recorded = ['listen', 'basket', 'read'].includes(kind) || clipFor(own, uiLang);
     if (recorded) return [{ text: own, language: uiLang }];
-    if (kind === 'fog' || kind === 'jigsaw') return [];
+    if (kind === 'fog' || kind === 'jigsaw' || kind === 'spell') return [];
     return [{ text: t('mini.listen'), language: uiLang }];
   };
 
@@ -245,15 +270,23 @@ function Session({ profileId, courseId, world, stage, onPlay }: SessionProps) {
         stage={stage}
         stageDone={stageDone}
         onPlay={onPlay}
+        reads={reads}
         uiLang={uiLang}
       />
     );
   }
   if (!activity) return <Redirect href="/" />;
 
+  /** A picture, a word or (in "letter") a letter was picked. */
   const answer = (picked: string) => {
-    if (!('options' in activity) || activity.kind === 'train') return;
-    const { state, right } = pickChoice(choice, activity.target, picked);
+    if (activity.kind !== 'letter' && (!('options' in activity) || activity.kind === 'train')) {
+      return;
+    }
+    const wanted =
+      activity.kind === 'letter'
+        ? firstLetter(word(activity.target), course.targetLang)
+        : activity.target;
+    const { state, right } = pickChoice(choice, wanted, picked);
     setChoice(state);
     if (right) {
       // Shape matching ("shadow") is praised but does not count as knowing the word.
@@ -300,6 +333,12 @@ function Session({ profileId, courseId, world, stage, onPlay }: SessionProps) {
     }
     playFeedback('correct');
     speakSequence([{ text: t('mini.right'), language: uiLang }, ...words.map(inTarget)]);
+  };
+
+  const spellMissed = (id: string) => {
+    setMisses((m) => m + 1);
+    playFeedback('wrong');
+    speakSequence([{ text: t('mini.tryAgain'), language: uiLang }, inTarget(id)]);
   };
 
   const trainMissed = (train: TrainState) => {
@@ -386,9 +425,14 @@ function Session({ profileId, courseId, world, stage, onPlay }: SessionProps) {
     <Screen
       footer={
         done ? (
-          <PrimaryButton label={t('mini.next')} onPress={next} />
+          <PrimaryButton label={t('mini.next')} icon="next" iconOnly={!reads} onPress={next} />
         ) : (
-          <SecondaryButton label={t('mini.replay')} onPress={() => ask(activity, true)} />
+          <SecondaryButton
+            label={t('mini.replay')}
+            icon="listen"
+            iconOnly={!reads}
+            onPress={() => ask(activity, true)}
+          />
         )
       }
     >
@@ -411,6 +455,7 @@ function Session({ profileId, courseId, world, stage, onPlay }: SessionProps) {
             choice={choice}
             label={label}
             image={image}
+            caption={caption}
             onPick={answer}
           />
         ) : activity.kind === 'read' ? (
@@ -430,6 +475,7 @@ function Session({ profileId, courseId, world, stage, onPlay }: SessionProps) {
             choice={choice}
             label={label}
             image={image}
+            caption={caption}
             onPick={answer}
           />
         ) : activity.kind === 'balloon' ? (
@@ -466,6 +512,27 @@ function Session({ profileId, courseId, world, stage, onPlay }: SessionProps) {
             solved={finished}
             onSolved={() => finishOwn([activity.target])}
           />
+        ) : activity.kind === 'letter' ? (
+          <LetterGame
+            word={word(activity.target)}
+            letters={activity.letters}
+            right={firstLetter(word(activity.target), course.targetLang)}
+            choice={choice}
+            image={image(activity.target)}
+            label={label(activity.target)}
+            onPick={answer}
+          />
+        ) : activity.kind === 'spell' ? (
+          <SpellGame
+            key={index}
+            word={word(activity.target)}
+            language={course.targetLang}
+            image={image(activity.target)}
+            label={label(activity.target)}
+            onPlaced={() => playFeedback('tap')}
+            onWrong={() => spellMissed(activity.target)}
+            onSolved={() => finishOwn([activity.target])}
+          />
         ) : activity.kind === 'missing' ? (
           <MissingGame
             key={index}
@@ -491,9 +558,12 @@ function Session({ profileId, courseId, world, stage, onPlay }: SessionProps) {
             onSolved={(grade) => finishOwn(activity.order, grade)}
           />
         ) : memory ? (
-          <Memory memory={memory} label={label} image={image} onFlip={flip} />
+          <Memory memory={memory} label={label} image={image} caption={caption} onFlip={flip} />
         ) : null}
       </View>
+      {reads && done && WRITTEN_AFTER.includes(activity.kind) ? (
+        <WrittenWords words={activityWords(activity).map(word)} />
+      ) : null}
     </Screen>
   );
 }
@@ -510,11 +580,13 @@ function Speaker({
   cheer: number;
 }) {
   const { Component } = CHARACTERS[id];
+  const { height } = useWindowDimensions();
   return (
     <View style={styles.speaker}>
       {cheer > 0 ? <Burst radius={120} seed={cheer} /> : null}
       <Bounce trigger={expression === 'happy'}>
-        <Component size={120} framing="portrait" expression={expression} />
+        {/* Smaller on a low phone, so the game fits without scrolling. */}
+        <Component size={Math.min(120, height * 0.14)} framing="portrait" expression={expression} />
       </Bounce>
     </View>
   );
@@ -526,6 +598,8 @@ type ChoiceProps = {
   choice: ChoiceState;
   label: (id: string) => string;
   image: (id: string) => string | undefined;
+  /** The written word of a picture, for children who have started to read. */
+  caption?: (id: string) => string;
   onPick: (id: string) => void;
 };
 
@@ -537,7 +611,7 @@ function pictureState(id: string, target: string, choice: ChoiceState) {
 }
 
 /** Hear a word, tap its picture: four big cards in two rows. */
-function Pictures({ options, target, choice, label, image, onPick }: ChoiceProps) {
+function Pictures({ options, target, choice, label, image, caption, onPick }: ChoiceProps) {
   const { width } = useWindowDimensions();
   const size = Math.min((width - space.xl * 2 - space.lg) / 2, 200);
   return (
@@ -548,6 +622,7 @@ function Pictures({ options, target, choice, label, image, onPick }: ChoiceProps
             <PictureCard
               image={image(id)}
               label={label(id)}
+              caption={caption?.(id)}
               size={size}
               state={pictureState(id, target, choice)}
               disabled={choice.solved}
@@ -612,7 +687,7 @@ function ReadGame({ options, target, choice, selected, word, image, onTap }: Rea
 }
 
 /** See a picture (its word is said), tap its shadow among three. */
-function ShadowGame({ options, target, choice, label, image, onPick }: ChoiceProps) {
+function ShadowGame({ options, target, choice, label, image, caption, onPick }: ChoiceProps) {
   const { width } = useWindowDimensions();
   const pictureSize = Math.min(width - space.xl * 2, 170);
   const size = Math.min((width - space.xl * 2 - space.md * 2) / 3, 130);
@@ -622,6 +697,7 @@ function ShadowGame({ options, target, choice, label, image, onPick }: ChoicePro
         <PictureCard
           image={image(target)}
           label={label(target)}
+          caption={caption?.(target)}
           size={pictureSize}
           state={choice.solved ? 'right' : 'idle'}
           disabled
@@ -742,11 +818,12 @@ type MemoryProps = {
   memory: MemoryState;
   label: (id: string) => string;
   image: (id: string) => string | undefined;
+  caption?: (id: string) => string;
   onFlip: (index: number) => void;
 };
 
 /** Six cards in two rows of three; find the three pairs. */
-function Memory({ memory, label, image, onFlip }: MemoryProps) {
+function Memory({ memory, label, image, caption, onFlip }: MemoryProps) {
   const { t } = useTranslation();
   const { width } = useWindowDimensions();
   const size = Math.min((width - space.xl * 2 - space.md * 2) / 3, 130);
@@ -758,6 +835,7 @@ function Memory({ memory, label, image, onFlip }: MemoryProps) {
           <MemoryCardView
             key={i}
             image={image(card.conceptId)}
+            caption={caption?.(card.conceptId)}
             faceUp={up}
             matched={memory.matched.includes(i)}
             label={up ? label(card.conceptId) : t('mini.cardBack', { n: i + 1 })}
@@ -778,6 +856,7 @@ type SummaryProps = {
   label: (id: string) => string;
   image: (id: string) => string | undefined;
   needsAccess: boolean;
+  reads: boolean;
   uiLang: LanguageCode;
   stage: number;
   /** This session finished the stage: a new star. */
@@ -793,6 +872,7 @@ function Summary({
   label,
   image,
   needsAccess,
+  reads,
   uiLang,
   stage,
   stageDone,
@@ -826,38 +906,65 @@ function Summary({
             ) : (
               <PrimaryButton
                 label={t(goesOn ? 'mini.nextStage' : 'mini.again')}
+                icon={goesOn ? 'next' : 'again'}
+                iconOnly={!reads}
                 onPress={() => onPlay(goesOn ? stage + 1 : stage)}
               />
             )}
-            <SecondaryButton label={t('mini.home')} onPress={() => goHome()} />
+            <SecondaryButton
+              label={t('mini.home')}
+              icon="home"
+              iconOnly={!reads}
+              onPress={() => goHome()}
+            />
           </View>
         }
       >
-        <View style={styles.cheer}>
+        <View
+          style={styles.cheer}
+          {...(reads
+            ? {}
+            : {
+                accessible: true,
+                accessibilityRole: 'header' as const,
+                accessibilityLabel: t('mini.done'),
+              })}
+        >
           {(['zeynep', 'nehir', 'kerem'] as const).map((id) => {
             const { Component } = CHARACTERS[id];
             // Three side by side must fit a small phone too.
             return <Component key={id} size={cheerSize} expression="happy" />;
           })}
         </View>
-        <ThemedText variant="title" accessibilityRole="header" style={styles.center}>
-          {t('mini.done')}
-        </ThemedText>
+        {/* Said out loud; written only for children who have started to read. */}
+        {reads ? (
+          <ThemedText variant="title" accessibilityRole="header" style={styles.center}>
+            {t('mini.done')}
+          </ThemedText>
+        ) : null}
         {stageDone ? (
           <Bounce trigger={1}>
-            <View style={styles.star}>
+            <View
+              style={styles.star}
+              accessible
+              accessibilityLabel={t(goesOn ? 'mini.stageFinished' : 'mini.topicFinished')}
+            >
               <StageStars done={stage} total={STAGE_COUNT} size={touchTarget.mini * 0.7} />
-              <ThemedText variant="option" color="accentText" style={styles.center}>
-                {t(goesOn ? 'mini.stageFinished' : 'mini.topicFinished')}
-              </ThemedText>
+              {reads ? (
+                <ThemedText variant="option" color="accentText" style={styles.center}>
+                  {t(goesOn ? 'mini.stageFinished' : 'mini.topicFinished')}
+                </ThemedText>
+              ) : null}
             </View>
           </Bounce>
         ) : null}
         {stickers.length > 0 ? (
           <View style={styles.stickers}>
-            <ThemedText color="textMuted" style={styles.center}>
-              {t('mini.newStickers', { count: stickers.length })}
-            </ThemedText>
+            {reads ? (
+              <ThemedText color="textMuted" style={styles.center}>
+                {t('mini.newStickers', { count: stickers.length })}
+              </ThemedText>
+            ) : null}
             <View style={styles.row}>
               {stickers.map((id, i) => (
                 <Bounce key={id} trigger={i + 1}>

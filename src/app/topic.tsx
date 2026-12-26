@@ -6,7 +6,7 @@ import { StyleSheet, useWindowDimensions, View } from 'react-native';
 import { WordPicture } from '@/components/art/words/WordPicture';
 import { CardFace } from '@/components/CardFace';
 import { CloseButton } from '@/components/GameChrome';
-import { StageLock, StageStars } from '@/components/mini/MiniParts';
+import { StageDots, StageLock, StageStars } from '@/components/mini/MiniParts';
 import { PressScale } from '@/components/PressScale';
 import { Screen } from '@/components/Screen';
 import { ThemedText } from '@/components/ThemedText';
@@ -56,9 +56,23 @@ function Stages({ profile, world }: { profile: Profile; world: MiniWorld }) {
     <Screen>
       <View style={styles.header}>
         <CloseButton />
-        <ThemedText variant="title" accessibilityRole="header" style={styles.grow}>
-          {name}
-        </ThemedText>
+        {profile.reads ? (
+          <ThemedText variant="title" accessibilityRole="header" style={styles.grow}>
+            {name}
+          </ThemedText>
+        ) : (
+          // The topic's picture instead of its name, which is said out loud.
+          <View
+            style={styles.picture}
+            accessible
+            accessibilityRole="header"
+            accessibilityLabel={name}
+          >
+            <WordPicture image={world.cover} size={touchTarget.mini * 1.6} />
+          </View>
+        )}
+        {/* As wide as the close button, so the picture stands in the middle. */}
+        {profile.reads ? null : <View style={styles.balance} />}
       </View>
       <View style={styles.center}>
         <StageStars done={done} total={STAGE_COUNT} size={touchTarget.mini * 0.6} />
@@ -70,6 +84,7 @@ function Stages({ profile, world }: { profile: Profile; world: MiniWorld }) {
             <StageCard
               key={stage}
               stage={stage}
+              reads={!!profile.reads}
               image={content.concepts.find((c) => c.id === words[0])?.image}
               state={stage <= done ? 'done' : stage === current ? 'current' : 'locked'}
               size={size}
@@ -86,6 +101,8 @@ function Stages({ profile, world }: { profile: Profile; world: MiniWorld }) {
 
 type StageCardProps = {
   stage: number;
+  /** Written name, or dots to count for a child who cannot read. */
+  reads: boolean;
   image: string | undefined;
   state: 'done' | 'current' | 'locked';
   size: number;
@@ -93,7 +110,7 @@ type StageCardProps = {
 };
 
 /** A stage: its first new word's picture; a star when done, a padlock when closed. */
-function StageCard({ stage, image, state, size, onPress }: StageCardProps) {
+function StageCard({ stage, reads, image, state, size, onPress }: StageCardProps) {
   const { t } = useTranslation();
   const { colors, radii, elevation } = useTheme();
   const name = t(`mini.stages.${stage}` as 'mini.stages.1');
@@ -125,14 +142,20 @@ function StageCard({ stage, image, state, size, onPress }: StageCardProps) {
       <View style={{ opacity: locked ? dimmedOpacity : 1 }}>
         <WordPicture image={image} size={size * 0.62} />
       </View>
-      <ThemedText
-        variant="option"
-        color={locked ? 'textMuted' : 'text'}
-        numberOfLines={1}
-        adjustsFontSizeToFit
-      >
-        {`${stage}. ${name}`}
-      </ThemedText>
+      {reads ? (
+        <ThemedText
+          variant="option"
+          color={locked ? 'textMuted' : 'text'}
+          numberOfLines={1}
+          adjustsFontSizeToFit
+        >
+          {`${stage}. ${name}`}
+        </ThemedText>
+      ) : (
+        <View style={{ opacity: locked ? dimmedOpacity : 1 }}>
+          <StageDots stage={stage} size={space.md} />
+        </View>
+      )}
       {state === 'current' ? null : (
         <View style={styles.mark}>
           {locked ? <StageLock size={mark} /> : <StageStars done={1} total={1} size={mark} />}
@@ -150,6 +173,13 @@ const styles = StyleSheet.create({
   },
   grow: {
     flex: 1,
+  },
+  picture: {
+    flex: 1,
+    alignItems: 'center',
+  },
+  balance: {
+    width: touchTarget.kid,
   },
   center: {
     alignItems: 'center',

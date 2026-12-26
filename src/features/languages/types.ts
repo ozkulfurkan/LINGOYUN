@@ -34,4 +34,6 @@ export type LanguageDef = {
    * "apple") and infinitive markers ("to eat" = "eat").
    */
   articles: readonly string[];
+  /** Letters that can start a word with the same sound, e.g. \"c\" and \"k\". */
+  soundAlikes: readonly string[];
 };

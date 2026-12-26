@@ -16,6 +16,7 @@ import {
   deleteProfile,
   MAX_PROFILES,
   profilesStore,
+  readingStage,
   setActiveProfile,
   useActiveProfile,
   useProfiles,
@@ -179,14 +180,22 @@ function ProfileRow({ profile, active }: { profile: Profile; active: boolean }) 
   const { t } = useTranslation();
   const { colors } = useTheme();
   const [confirming, setConfirming] = useState(false);
+  const stage = readingStage(profile);
+  const kind = stage ? t(`reading.${stage}.title`) : t('settings.adult');
   return (
     <View style={[styles.profile, { borderTopColor: colors.border }]}>
       <ThemedText variant="option">{profile.nickname}</ThemedText>
       <ThemedText color="textMuted">
-        {active
-          ? `${t(`settings.type.${profile.type}`)} · ${t('settings.active')}`
-          : t(`settings.type.${profile.type}`)}
+        {active ? `${kind} · ${t('settings.active')}` : kind}
       </ThemedText>
+      {stage && !confirming ? (
+        <SecondaryButton
+          label={t('reading.open', { nickname: profile.nickname })}
+          onPress={() =>
+            router.push({ pathname: '/child-reading', params: { profile: profile.id } })
+          }
+        />
+      ) : null}
       {profile.type === 'mini' && !confirming ? (
         <SecondaryButton
           label={t('topics.open', { nickname: profile.nickname })}

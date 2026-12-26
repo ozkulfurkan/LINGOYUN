@@ -156,3 +156,18 @@ Sesler `scripts/generate-sounds.mjs` ile sentezlenir. iOS'ta sessiz mod sesi kap
   - Çocuğa biten konular ve sıradaki 4 konu açıktır; veli `/child-topics` ekranında kendisi seçebilir (`topics.ts`).
   - Bakma oyunları (buğu, yapboz, saklanan, gölge), hafıza ve tren tekrar destesine yazılmaz; tren tek bir not olarak taş kazandırabilir.
 - **7–12 serbest oyunlar (`/games`):** kelime avı, taştan taşa, doğru mu, harf dizme, cümle kurma, balık tut, hazine sandığı, eşini bul, sırayı tekrarla, hangisi farklı. Kelimeler `arcadeWords` ile yoldan gelir; "Hangisi farklı?" yol henüz yeterli grup vermiyorsa kolay 2–7 kelimeleriyle tamamlar. "Eşini bul" desteyi değiştirmez (hafıza ölçer). Can ve süre yok; "Doğru mu?"da yalnızca yanlışlar desteye yazılır.
+
+## Okuma durumuna göre 2–7 modu (LNG-60, LNG-61)
+
+Konular, aşamalar, yıldızlar ve çıkartmalar iki grupta da aynıdır; yalnızca oturumdaki oyunlar değişir (`src/features/games/mini/session.ts`).
+
+| Aşama     | Henüz okumuyor                 | Okumaya yeni başladı                              |
+| --------- | ------------------------------ | ------------------------------------------------- |
+| 1 Tanış   | Buğu, yapboz, dinle-bul        | + ilk harf, kelimeyi bul                          |
+| 2 Bul     | Dinle-bul, gölge, balon, sepet | + ilk harf, kelimeyi bul, harfleri sırala         |
+| 3 Hatırla | Kim saklandı, hafıza, tren     | + ilk harf, kelimeyi bul, harfleri sırala         |
+| 4 Usta    | Yazısız oyunların hepsi        | Karışık: resimli oyunlar, harf ve kelime oyunları |
+
+- **İlk harf:** kelimenin ilk harfi eksik, 3 harften seçilir. Aynı sesi veren harfler (c/k, g/j…) birlikte sorulmaz; liste dil kaydındaki `soundAlikes`.
+- **Harfleri sırala:** 3–5 harfli, o oturumda görülmüş kelimeler. Yanlış harf yerinde kalır, 2 yanlıştan sonra doğru harf parlar.
+- İki harf oyunu da kelimenin **anlamını** ölçmez (resim ve ses verilir), bu yüzden tekrar kutusunu değiştirmez.

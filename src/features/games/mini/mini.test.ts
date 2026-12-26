@@ -20,6 +20,16 @@ import {
   tapWord,
   type MiniKind,
 } from './session';
+import {
+  canSpell,
+  firstLetter,
+  isSpelled,
+  LETTER_OPTIONS,
+  letterOptions,
+  spellHint,
+  startSpell,
+  tapLetter,
+} from './letters';
 import { board, isAboard, nextPassenger, startTrain, trainGrade, trainHint } from './train';
 import { sessionWords } from './stickers';
 import { finishStageSession, topicState, type Topics } from './topics';
@@ -70,10 +80,27 @@ describe('miniWorlds', () => {
   });
 });
 
+const english = (id: string) => content.languages.en.words[id].text;
+
 describe('buildMiniSession', () => {
   // The last stage plays every game.
-  const session = (seed = 1, deck = {}, world = animals, stage = STAGE_COUNT, met: string[] = []) =>
-    buildMiniSession({ world, stage, met, deck, today: 100, rng: seededRng(seed) });
+  const session = (
+    seed = 1,
+    deck = {},
+    world = animals,
+    stage = STAGE_COUNT,
+    met: string[] = [],
+    reads = false,
+  ) =>
+    buildMiniSession({
+      world,
+      stage,
+      met,
+      deck,
+      today: 100,
+      rng: seededRng(seed),
+      written: reads ? { word: english, language: 'en' } : undefined,
+    });
   const STAGES = [1, 2, 3, 4];
   const SEEDS = Array.from({ length: 30 }, (_, i) => i + 1);
   const ALL: MiniKind[] = [
@@ -84,18 +111,16 @@ describe('buildMiniSession', () => {
     'listen',
     'memory',
     'missing',
-    'read',
     'shadow',
     'train',
   ];
 
-  it('the last stage plays every game once, in an order that changes', () => {
+  it('the last stage plays every game, in an order that changes', () => {
     const orders = SEEDS.map((seed) => session(seed).map((a) => a.kind));
     for (const order of orders) {
       expect(order).toHaveLength(SESSION_LENGTH);
-      expect([...order].sort()).toEqual(ALL);
+      expect([...new Set(order)].sort()).toEqual(ALL);
       expect(order[0]).toBe('listen');
-      expect(order.indexOf('read')).toBeGreaterThan(SESSION_LENGTH / 2);
     }
     expect(new Set(orders.map(String)).size).toBeGreaterThan(10);
   });
@@ -111,7 +136,8 @@ describe('buildMiniSession', () => {
   });
 
   it('grades only the games that prove a word is known', () => {
-    expect(ALL.filter(isGraded)).toEqual(['balloon', 'basket', 'listen', 'read']);
+    const kinds: MiniKind[] = [...ALL, 'read', 'letter', 'spell'];
+    expect(kinds.filter(isGraded)).toEqual(['balloon', 'basket', 'listen', 'read']);
   });
 
   it('marks only the first activity of each kind for its spoken instruction', () => {
@@ -174,21 +200,59 @@ describe('buildMiniSession', () => {
     }
   });
 
-  it('a stage is finished after one or two sessions in every topic', () => {
+  it.each([false, true])(
+    'a stage is finished after one or two sessions in every topic (reads: %s)',
+    (reads) => {
+      for (const world of worlds) {
+        for (const stage of STAGES) {
+          for (const seed of SEEDS.slice(0, 8)) {
+            let topics: Topics = {
+              progress: { [world.id]: { done: stage - 1, met: [] } },
+              chosen: null,
+            };
+            let sessions = 0;
+            for (let stageDone = false; !stageDone; sessions++) {
+              const { met } = topicState(topics, world.id);
+              const words = sessionWords(session(seed + sessions, {}, world, stage, met, reads));
+              ({ topics, stageDone } = finishStageSession(topics, world, stage, words));
+              expect(sessions).toBeLessThan(2);
+            }
+          }
+        }
+      }
+    },
+  );
+
+  it('nobody who cannot read gets a written word; a starting reader does in every stage', () => {
     for (const world of worlds) {
       for (const stage of STAGES) {
         for (const seed of SEEDS.slice(0, 8)) {
-          let topics: Topics = {
-            progress: { [world.id]: { done: stage - 1, met: [] } },
-            chosen: null,
-          };
-          let sessions = 0;
-          for (let stageDone = false; !stageDone; sessions++) {
-            const { met } = topicState(topics, world.id);
-            const words = sessionWords(session(seed + sessions, {}, world, stage, met));
-            ({ topics, stageDone } = finishStageSession(topics, world, stage, words));
-            expect(sessions).toBeLessThan(2);
-          }
+          const kinds = (reads: boolean) =>
+            session(seed, {}, world, stage, [], reads).map((a) => a.kind);
+          for (const kind of ['read', 'letter', 'spell']) expect(kinds(false)).not.toContain(kind);
+          expect(kinds(true)).toHaveLength(SESSION_LENGTH);
+          expect(kinds(true)).toContain('read');
+          expect(kinds(true)).toContain('letter');
+        }
+      }
+    }
+  });
+
+  it('letter games: one right letter among three, and only short words met before to spell', () => {
+    for (const world of worlds) {
+      for (const stage of STAGES) {
+        for (const seed of SEEDS.slice(0, 8)) {
+          const s = session(seed, {}, world, stage, [], true);
+          s.forEach((a, i) => {
+            if (a.kind === 'letter') {
+              expect(new Set(a.letters).size).toBe(LETTER_OPTIONS);
+              expect(a.letters).toContain(firstLetter(english(a.target), 'en'));
+            }
+            if (a.kind === 'spell') {
+              expect(canSpell(english(a.target))).toBe(true);
+              expect(s.slice(0, i).flatMap(activityWords)).toContain(a.target);
+            }
+          });
         }
       }
     }
@@ -327,6 +391,41 @@ describe('word train', () => {
     s = board(s, 'cat').state;
     expect(trainHint(s)).toBeNull();
     expect(trainGrade(s)).toBe('again');
+  });
+});
+
+describe('letters', () => {
+  it('never offers a letter that sounds like the right one', () => {
+    const words = ['cat', 'kite', 'queen', 'sun', 'dog', 'ball'];
+    for (let seed = 1; seed <= 30; seed++) {
+      const letters = letterOptions('cat', words, 'en', seededRng(seed));
+      expect([...letters].sort()).toEqual(['b', 'c', 'd']);
+    }
+  });
+
+  it('spells short single words only', () => {
+    expect(['cat', 'apple'].every(canSpell)).toBe(true);
+    expect(['ox', 'banana', 'ice cream', 'T-shirt'].some(canSpell)).toBe(false);
+    expect(firstLetter('T-shirt', 'en')).toBe('t');
+  });
+
+  it('places letters in order; a wrong one stays, two misses show the way', () => {
+    let s = startSpell('egg', 'en', seededRng(4));
+    expect(s.tiles.map((t) => t.letter).join('')).not.toBe('egg');
+    const [g1, g2] = s.tiles.filter((t) => t.letter === 'g');
+    const e = s.tiles.find((t) => t.letter === 'e')!;
+    expect(tapLetter(s, g1.id).result).toBe('wrong');
+    s = tapLetter(s, g1.id).state;
+    expect(tapLetter(s, g1.id).result).toBe('ignored');
+    expect(spellHint(s)).toBeNull();
+    s = tapLetter(s, g2.id).state;
+    expect(spellHint(s)).toBe(e.id);
+    s = tapLetter(s, e.id).state;
+    // Either of two equal letters fits.
+    s = tapLetter(s, g2.id).state;
+    const end = tapLetter(s, g1.id);
+    expect(end.result).toBe('done');
+    expect(isSpelled(end.state)).toBe(true);
   });
 });
 

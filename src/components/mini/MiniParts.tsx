@@ -27,6 +27,8 @@ type PictureCardProps = {
   disabled?: boolean;
   /** Show only the picture's shadow shape ("find the shadow"). */
   silhouette?: boolean;
+  /** The written word under the picture, for children who have started to read. */
+  caption?: string;
   onPress: () => void;
 };
 
@@ -42,6 +44,7 @@ export function PictureCard({
   state = 'idle',
   disabled = false,
   silhouette = false,
+  caption,
   onPress,
 }: PictureCardProps) {
   const { colors, radii, elevation } = useTheme();
@@ -73,8 +76,23 @@ export function PictureCard({
           state === 'right' ? (elevation.correct ?? undefined) : (elevation.surface ?? undefined)
         }
       />
-      <WordPicture image={image} size={size * 0.8} silhouette={silhouette} />
+      <WordPicture image={image} size={size * (caption ? 0.64 : 0.8)} silhouette={silhouette} />
+      {caption ? <Caption text={caption} width={size - space.md} /> : null}
     </PressScale>
+  );
+}
+
+/** The written word under a picture. */
+function Caption({ text, width }: { text: string; width: number }) {
+  return (
+    <ThemedText
+      variant="option"
+      numberOfLines={1}
+      adjustsFontSizeToFit
+      style={[styles.caption, { maxWidth: width }]}
+    >
+      {text}
+    </ThemedText>
   );
 }
 
@@ -131,7 +149,13 @@ export function WordCard({
           state === 'right' ? (elevation.correct ?? undefined) : (elevation.surface ?? undefined)
         }
       />
-      <ThemedText variant="title" numberOfLines={2} adjustsFontSizeToFit style={styles.wordText}>
+      <ThemedText
+        variant="title"
+        // Two words may take two lines; one word gets smaller instead of breaking.
+        numberOfLines={word.includes(' ') ? 2 : 1}
+        adjustsFontSizeToFit
+        style={styles.wordText}
+      >
         {word}
       </ThemedText>
     </PressScale>
@@ -196,6 +220,8 @@ export function Basket({ size, children }: { size: number; children?: ReactNode 
 
 type MemoryCardProps = {
   image: string | undefined;
+  /** The written word, for children who have started to read. */
+  caption?: string;
   faceUp: boolean;
   matched: boolean;
   label: string;
@@ -204,7 +230,15 @@ type MemoryCardProps = {
 };
 
 /** A memory card: clay back with a star when face down, the picture when face up. */
-export function MemoryCardView({ image, faceUp, matched, label, size, onPress }: MemoryCardProps) {
+export function MemoryCardView({
+  image,
+  caption,
+  faceUp,
+  matched,
+  label,
+  size,
+  onPress,
+}: MemoryCardProps) {
   const { colors, radii, elevation } = useTheme();
   return (
     <PressScale
@@ -227,7 +261,10 @@ export function MemoryCardView({ image, faceUp, matched, label, size, onPress }:
       ]}
     >
       {faceUp ? (
-        <WordPicture image={image} size={size * 0.8} />
+        <>
+          <WordPicture image={image} size={size * (caption ? 0.62 : 0.8)} />
+          {caption ? <Caption text={caption} width={size - space.md} /> : null}
+        </>
       ) : (
         <Svg width={size * 0.4} height={size * 0.4} viewBox="0 0 24 24" accessible={false}>
           <Path
@@ -315,6 +352,35 @@ export function StickerSlot({ size, label }: { size: number; label: string }) {
         },
       ]}
     />
+  );
+}
+
+/** The number of a stage as dots to count, for children who cannot read. */
+export function StageDots({ stage, size }: { stage: number; size: number }) {
+  const { colors } = useTheme();
+  return (
+    <View style={styles.stars}>
+      {Array.from({ length: stage }, (_, i) => (
+        <View
+          key={i}
+          style={{
+            width: size,
+            height: size,
+            borderRadius: size / 2,
+            backgroundColor: colors.accentText,
+          }}
+        />
+      ))}
+    </View>
+  );
+}
+
+/** The words of a game just solved, written large for a child who starts to read. */
+export function WrittenWords({ words }: { words: string[] }) {
+  return (
+    <ThemedText variant="title" style={styles.wordText} testID="written-words">
+      {words.join(' · ')}
+    </ThemedText>
   );
 }
 
@@ -406,6 +472,9 @@ const styles = StyleSheet.create({
     minHeight: touchTarget.mini,
     alignItems: 'center',
     justifyContent: 'center',
+  },
+  caption: {
+    textAlign: 'center',
   },
   wordCard: {
     // kids-ux: at least 64 pt; a little taller so two lines still fit.

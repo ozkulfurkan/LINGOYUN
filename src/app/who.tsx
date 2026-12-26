@@ -1,7 +1,7 @@
 import { useTranslation } from 'react-i18next';
 import { StyleSheet } from 'react-native';
 
-import { AdultArt, KidArt, MiniArt } from '@/components/illustrations';
+import { AdultArt, KidArt, LettersArt, MiniArt } from '@/components/illustrations';
 import { PressScale } from '@/components/PressScale';
 import { Screen } from '@/components/Screen';
 import { ThemedText } from '@/components/ThemedText';
@@ -37,7 +37,7 @@ export default function WhoIsPlayingScreen() {
         {t('who.title')}
       </ThemedText>
       {profiles.map((profile) => {
-        const Art = ART[profile.type];
+        const Art = profile.reads ? LettersArt : ART[profile.type];
         const active = profile.id === activeId;
         return (
           <PressScale

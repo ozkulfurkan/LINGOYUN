@@ -6,7 +6,7 @@ import { StyleSheet, useWindowDimensions, View } from 'react-native';
 import { ArcadeArt } from '@/components/ArcadeArt';
 import { CHARACTERS } from '@/components/art/characters';
 import { WordPicture } from '@/components/art/words/WordPicture';
-import { HomeArt } from '@/components/art/HomeArt';
+import { CartoonArt, HomeArt } from '@/components/art/HomeArt';
 import { RiverHero, SettingsIcon } from '@/components/illustrations';
 import { AlbumIcon, StageStars } from '@/components/mini/MiniParts';
 import { PressScale } from '@/components/PressScale';
@@ -89,7 +89,7 @@ function ComingSoon({ nickname }: { nickname: string }) {
 
 /**
  * Ages 2–7: a big picture card per open topic with a star for each finished
- * stage, no text to read. Nehir greets the child out loud; the first session is free, then a trial or subscription is needed.
+ * stage. The greeting is only written once the child has started to read (LNG-60). Nehir greets the child out loud; the first session is free, then a trial or subscription is needed.
  */
 function MiniHome({ profile }: { profile: Profile }) {
   const { t, i18n } = useTranslation();
@@ -124,18 +124,22 @@ function MiniHome({ profile }: { profile: Profile }) {
   }
 
   const size = Math.min((width - space.xl * 2 - space.lg) / 2, 220);
+  const hello = t('mini.homeHello', { nickname: profile.nickname });
   return (
     <Screen>
       <View style={styles.header}>
         <AlbumButton />
         <View style={styles.grow}>
-          <NehirHello />
+          <NehirHello label={profile.reads ? undefined : hello} />
         </View>
         <SettingsButton />
       </View>
-      <ThemedText variant="title" accessibilityRole="header" style={styles.center}>
-        {t('mini.homeHello', { nickname: profile.nickname })}
-      </ThemedText>
+      {/* Said out loud; written only for a child who has started to read. */}
+      {profile.reads ? (
+        <ThemedText variant="title" accessibilityRole="header" style={styles.center}>
+          {hello}
+        </ThemedText>
+      ) : null}
       <View style={styles.worlds}>
         {openTopics(worlds, topics).map((world) => (
           <WorldCard
@@ -152,7 +156,34 @@ function MiniHome({ profile }: { profile: Profile }) {
           />
         ))}
       </View>
+      <CartoonsCard reads={!!profile.reads} width={size * 2 + space.lg} />
     </Screen>
+  );
+}
+
+/** Opens the cartoons (LNG-60): a television, wide enough to stand under the topics. */
+function CartoonsCard({ reads, width }: { reads: boolean; width: number }) {
+  const { t } = useTranslation();
+  const { colors, radii, elevation } = useTheme();
+  return (
+    <PressScale
+      accessibilityRole="button"
+      accessibilityLabel={t('mini.cartoons')}
+      onPress={() => router.push('/cartoons')}
+      style={[
+        styles.cartoons,
+        {
+          width,
+          backgroundColor: colors.surface,
+          borderColor: colors.border,
+          borderRadius: radii.lg,
+          boxShadow: elevation.surface ?? undefined,
+        },
+      ]}
+    >
+      <CartoonArt size={touchTarget.mini * 1.5} />
+      {reads ? <ThemedText variant="title">{t('mini.cartoons')}</ThemedText> : null}
+    </PressScale>
   );
 }
 
@@ -175,10 +206,20 @@ function AlbumButton() {
   );
 }
 
-function NehirHello() {
+/** Nehir greets; `label` gives screen readers the greeting when it is not written. */
+function NehirHello({ label }: { label?: string }) {
   const { Component } = CHARACTERS.nehir;
   return (
-    <View style={styles.hello}>
+    <View
+      style={styles.hello}
+      {...(label
+        ? {
+            accessible: true,
+            accessibilityRole: 'header' as const,
+            accessibilityLabel: label,
+          }
+        : {})}
+    >
       <Component size={140} framing="portrait" expression="talking" />
     </View>
   );
@@ -530,6 +571,15 @@ function SettingsButton() {
 }
 
 const styles = StyleSheet.create({
+  cartoons: {
+    alignSelf: 'center',
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: space.lg,
+    borderWidth: stroke.thin,
+    padding: space.md,
+  },
   mini: {
     flex: 1,
     alignItems: 'center',

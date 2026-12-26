@@ -52,7 +52,12 @@ export function validateNickname(
   return taken ? fail('nicknameTaken') : ok(nickname);
 }
 
-type NewProfile = { nickname: string; type: ProfileType; courseId: CourseId };
+type NewProfile = {
+  nickname: string;
+  type: ProfileType;
+  reads?: boolean;
+  courseId: CourseId;
+};
 
 /** Age groups a parent can add for a child (adults set up their own profile). */
 export const CHILD_TYPES = ['mini', 'kid'] as const satisfies readonly ProfileType[];
@@ -86,6 +91,7 @@ export function addProfile(
     id,
     nickname: nickname.value,
     type: input.type,
+    ...(input.reads === undefined ? {} : { reads: input.reads }),
     courseId: input.courseId,
     courses: { [input.courseId]: { level: null } },
     createdAt: now,
@@ -157,12 +163,19 @@ function replaceProfile(state: ProfilesState, profile: Profile): ProfilesState {
  */
 export function parseProfilesState(data: unknown): ProfilesState {
   if (!isRecord(data) || !Array.isArray(data.profiles)) return EMPTY_STATE;
-  const profiles = data.profiles.filter(isProfile);
+  const profiles = data.profiles.filter(isProfile).map(cleanReads);
   const activeId =
     typeof data.activeId === 'string' && profiles.some((p) => p.id === data.activeId)
       ? data.activeId
       : (profiles[0]?.id ?? null);
   return { profiles, activeId };
+}
+
+/** A damaged reading flag means "not reading yet"; the profile itself is kept. */
+function cleanReads(profile: Profile): Profile {
+  if (profile.reads === undefined || typeof profile.reads === 'boolean') return profile;
+  const { reads: _damaged, ...rest } = profile;
+  return rest;
 }
 
 function isRecord(v: unknown): v is Record<string, unknown> {

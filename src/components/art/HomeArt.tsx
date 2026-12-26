@@ -4,7 +4,7 @@ import { artPalette, type ArtToneName } from '@/theme/artPalette';
 
 import { ClayCanvas, type ClayFill, Gloss } from './clay';
 
-export type HomeArtKind = 'grammar' | 'stories' | 'exam';
+export type HomeArtKind = 'grammar' | 'stories' | 'exam' | 'cartoons';
 
 const T = artPalette.tones;
 const line = { fill: 'none', strokeLinecap: 'round', strokeLinejoin: 'round' } as const;
@@ -61,6 +61,34 @@ const ART: Record<
       </>
     ),
   },
+  // A little clay television showing the sea.
+  cartoons: {
+    tones: ['berry', 'sky', 'lemon', 'mint', 'cream', 'brown'],
+    draw: (f) => (
+      <>
+        <Path d="M36 6 L50 24 L66 4" stroke={T.brown.face} strokeWidth={4.5} {...line} />
+        <Circle cx={36} cy={6} r={4.5} fill={f('lemon')} />
+        <Circle cx={66} cy={5} r={4.5} fill={f('lemon')} />
+        <Path d="M26 84 L20 94 M74 84 L80 94" stroke={T.brown.face} strokeWidth={7} {...line} />
+        <Rect x={4} y={20} width={92} height={68} rx={18} fill={f('berry')} />
+        <Rect x={13} y={29} width={74} height={50} rx={12} fill={f('sky')} />
+        <Circle cx={72} cy={42} r={7} fill={f('lemon')} />
+        <Path
+          d="M13 66 C28 56 42 72 58 63 C70 57 80 60 87 65 V67 A12 12 0 0 1 75 79 H25 A12 12 0 0 1 13 67 Z"
+          fill={f('mint')}
+        />
+        <Circle cx={48} cy={54} r={16} fill={f('cream')} />
+        <Path
+          d="M44 46.5 L56 54 L44 61.5 Z"
+          fill={T.berry.face}
+          stroke={T.berry.face}
+          strokeWidth={3}
+          strokeLinejoin="round"
+        />
+        <Gloss cx={22} cy={25} rx={9} ry={2.4} rotate={-4} />
+      </>
+    ),
+  },
   // A certificate with a seal.
   exam: {
     tones: ['cream', 'terracotta', 'lemon', 'mint'],
@@ -89,6 +117,11 @@ const ART: Record<
     ),
   },
 };
+
+/** The television that stands for the cartoons of ages 2–7. */
+export function CartoonArt({ size }: { size: number }) {
+  return <HomeArt kind="cartoons" size={size} />;
+}
 
 /** The picture on a card of the home screen; the card carries the words. */
 export function HomeArt({ kind, size }: { kind: HomeArtKind; size: number }) {

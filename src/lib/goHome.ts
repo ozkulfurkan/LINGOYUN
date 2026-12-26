@@ -5,6 +5,6 @@ import { router } from 'expo-router';
  * second copy on top of it each time: memory grows and Android's back button
  * walks through old screens. Opened from a link, it simply shows the page.
  */
-export function goHome(page: '/' | '/games' = '/'): void {
+export function goHome(page: '/' | '/games' | '/cartoons' = '/'): void {
   router.dismissTo(page);
 }
