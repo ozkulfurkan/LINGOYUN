@@ -82,7 +82,8 @@
       "A2": "Elementary",
       "B1": "Intermediate",
       "B2": "Upper intermediate",
-      "C1": "Advanced"
+      "C1": "Advanced",
+      "C2": "Proficient"
     }
   },
   "placement": {
@@ -494,5 +495,67 @@
     "listenWord": "Listen to the word",
     "close": "Close",
     "finished": "You finished the story!"
+  },
+  "levelTest": {
+    "open": "Free level test",
+    "home": "Reading, listening and grammar · ~50 min",
+    "title": "Find your English level for free",
+    "body": "It works like the international exams: questions get harder or easier as you answer. At the end you see your level from A1 to C2 and a score for each section.",
+    "sections": {
+      "structure": "Grammar and vocabulary",
+      "reading": "Reading",
+      "listening": "Listening"
+    },
+    "plan": {
+      "structure": "{{count}} questions · {{minutes}} min",
+      "reading": "{{count}} texts · {{minutes}} min",
+      "listening": "{{count}} talks · {{minutes}} min"
+    },
+    "rules": {
+      "title": "Before you start",
+      "quiet": "Find a quiet place; headphones help with listening.",
+      "noBack": "You can't go back to a question once you move on.",
+      "dontKnow": "If you're not sure, choose \"I don't know\": random guesses spoil the result.",
+      "clock": "Each section has its own time; when it runs out, the next section starts.",
+      "free": "The test is free; no subscription or account needed."
+    },
+    "start": "Start the test",
+    "last": "Your last result: {{level}} · {{score}}/100",
+    "sectionIntro": "Section {{n}} of {{total}}",
+    "begin": "Start section",
+    "timeLeft": "Time left {{time}}",
+    "progress": "{{section}} · {{current}}/{{total}}",
+    "next": "Next",
+    "dontKnow": "I don't know",
+    "ask": {
+      "gap": "Choose the option that fits the gap.",
+      "question": "Answer the question."
+    },
+    "passage": "Text",
+    "listen": "Listen to the talk",
+    "listenAgain": "Listen once more",
+    "listening": "Listening…",
+    "listenFirst": "The questions open when the talk ends. You can listen at most twice.",
+    "speaker": "Speaker {{name}}",
+    "timeUp": "Time's up, moving to the next section.",
+    "result": {
+      "title": "Your level",
+      "score": "Total score {{score}}/100",
+      "sections": "Section results",
+      "can": {
+        "A1": "You understand simple everyday phrases and can introduce yourself briefly.",
+        "A2": "You understand short talks on familiar topics like shopping and directions.",
+        "B1": "You follow the main points on work, school and travel and can describe experiences.",
+        "B2": "You understand the main ideas of complex texts and talk with native speakers with ease.",
+        "C1": "You understand long, demanding texts and implied meaning, and use English flexibly.",
+        "C2": "You understand virtually everything you hear or read and catch fine shades of meaning."
+      },
+      "note": "This result is an estimate, not an official certificate. The margin of error is about half a level.",
+      "learn": "Start learning at this level",
+      "share": "Share the result",
+      "shareText": "I got {{level}} ({{name}}) with {{score}}/100 on the LINGOYUN English level test. Try it for free!",
+      "again": "Take the test again",
+      "home": "Back to home"
+    }
   }
 }

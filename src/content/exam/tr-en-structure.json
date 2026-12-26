@@ -1,0 +1,1070 @@
+{
+  "courseId": "tr-en",
+  "items": [
+    {
+      "id": "s.a1.01",
+      "level": "A1",
+      "skill": "be: present",
+      "prompt": "She ___ a teacher.",
+      "options": ["is", "am", "are", "be"],
+      "answer": 0,
+      "shift": -0.4
+    },
+    {
+      "id": "s.a1.02",
+      "level": "A1",
+      "skill": "there is / there are",
+      "prompt": "There ___ two cats in the garden.",
+      "options": ["is", "am", "be", "are"],
+      "answer": 3,
+      "shift": -0.2
+    },
+    {
+      "id": "s.a1.03",
+      "level": "A1",
+      "skill": "present simple",
+      "prompt": "I ___ coffee every morning.",
+      "options": ["drinks", "drinking", "drink", "am drink"],
+      "answer": 2,
+      "shift": -0.2
+    },
+    {
+      "id": "s.a1.04",
+      "level": "A1",
+      "skill": "present simple negative",
+      "prompt": "He ___ like fish.",
+      "options": ["don't", "doesn't", "isn't", "not"],
+      "answer": 1
+    },
+    {
+      "id": "s.a1.05",
+      "level": "A1",
+      "skill": "present simple question",
+      "prompt": "___ you speak English?",
+      "options": ["Does", "Do", "Are", "Is"],
+      "answer": 1
+    },
+    {
+      "id": "s.a1.06",
+      "level": "A1",
+      "skill": "possessive adjective",
+      "prompt": "Ali and Elif are here. ___ car is outside.",
+      "options": ["Their", "They", "There", "Them"],
+      "answer": 0,
+      "shift": 0.2
+    },
+    {
+      "id": "s.a1.07",
+      "level": "A1",
+      "skill": "preposition of place",
+      "prompt": "The book is ___ the table.",
+      "options": ["at", "to", "of", "on"],
+      "answer": 3,
+      "shift": -0.3
+    },
+    {
+      "id": "s.a1.08",
+      "level": "A1",
+      "skill": "preposition of time: at",
+      "prompt": "I get up ___ seven o'clock.",
+      "options": ["in", "on", "at", "to"],
+      "answer": 2
+    },
+    {
+      "id": "s.a1.09",
+      "level": "A1",
+      "skill": "present continuous",
+      "prompt": "Look! The baby ___.",
+      "options": ["sleeps", "sleep", "is sleeping", "sleeping"],
+      "answer": 2,
+      "shift": 0.2
+    },
+    {
+      "id": "s.a1.10",
+      "level": "A1",
+      "skill": "article a / an",
+      "prompt": "I have ___ apple.",
+      "options": ["a", "an", "much", "many"],
+      "answer": 1,
+      "shift": -0.1
+    },
+    {
+      "id": "s.a1.11",
+      "level": "A1",
+      "skill": "modal can + base form",
+      "prompt": "She can ___ the guitar.",
+      "options": ["play", "plays", "playing", "to play"],
+      "answer": 0,
+      "shift": 0.1
+    },
+    {
+      "id": "s.a1.12",
+      "level": "A1",
+      "skill": "dialogue: greeting",
+      "prompt": "A: How are you? B: ___",
+      "options": ["I'm twenty-five.", "I'm from Ankara.", "Yes, I am.", "I'm fine, thanks."],
+      "answer": 3,
+      "shift": -0.4
+    },
+    {
+      "id": "s.a1.13",
+      "level": "A1",
+      "skill": "vocabulary: clothes",
+      "prompt": "It's very cold today. Put on your ___.",
+      "options": ["sunglasses", "swimsuit", "sandals", "coat"],
+      "answer": 3,
+      "shift": -0.2
+    },
+    {
+      "id": "s.a1.14",
+      "level": "A1",
+      "skill": "vocabulary: family",
+      "prompt": "My mother's brother is my ___.",
+      "options": ["aunt", "cousin", "uncle", "grandfather"],
+      "answer": 2,
+      "shift": 0.2
+    },
+    {
+      "id": "s.a1.15",
+      "level": "A1",
+      "skill": "vocabulary: days of the week",
+      "prompt": "The day after Monday is ___.",
+      "options": ["Tuesday", "Sunday", "Wednesday"],
+      "answer": 0,
+      "shift": -0.5
+    },
+    {
+      "id": "s.a1.16",
+      "level": "A1",
+      "skill": "object pronoun",
+      "prompt": "I know Ayşe. I see ___ every day.",
+      "options": ["her", "she", "hers", "they"],
+      "answer": 0,
+      "shift": 0.1
+    },
+    {
+      "id": "s.a1.17",
+      "level": "A1",
+      "skill": "past of be",
+      "prompt": "We ___ at home yesterday.",
+      "options": ["were", "was", "are", "be"],
+      "answer": 0,
+      "shift": 0.3
+    },
+    {
+      "id": "s.a1.18",
+      "level": "A1",
+      "skill": "vocabulary: everyday verbs",
+      "prompt": "I'm hungry. Let's ___ something.",
+      "options": ["drink", "sleep", "wear", "eat"],
+      "answer": 3,
+      "shift": -0.3
+    },
+    {
+      "id": "s.a1.19",
+      "level": "A1",
+      "skill": "how many / how much",
+      "prompt": "___ brothers do you have?",
+      "options": ["How much", "How old", "How many", "How long"],
+      "answer": 2,
+      "shift": 0.3
+    },
+    {
+      "id": "s.a1.20",
+      "level": "A1",
+      "skill": "dialogue: telling the time",
+      "prompt": "A: What time is it? B: ___",
+      "options": ["It's Monday.", "It's half past three.", "It's three days.", "It's hot."],
+      "answer": 1,
+      "shift": 0.4
+    },
+    {
+      "id": "s.a2.01",
+      "level": "A2",
+      "skill": "past simple irregular",
+      "prompt": "Last summer we ___ to Italy.",
+      "options": ["go", "went", "gone", "goes"],
+      "answer": 1,
+      "shift": -0.4
+    },
+    {
+      "id": "s.a2.02",
+      "level": "A2",
+      "skill": "comparative: long adjective",
+      "prompt": "This chair is ___ than that one.",
+      "options": ["more comfortable", "comfortabler", "most comfortable", "comfortable"],
+      "answer": 0,
+      "shift": -0.1
+    },
+    {
+      "id": "s.a2.03",
+      "level": "A2",
+      "skill": "superlative",
+      "prompt": "Today is the ___ day of the year so far.",
+      "options": ["hotter", "most hot", "hot", "hottest"],
+      "answer": 3
+    },
+    {
+      "id": "s.a2.04",
+      "level": "A2",
+      "skill": "going to: prediction from evidence",
+      "prompt": "Look at those dark clouds! It ___ rain.",
+      "options": ["rains", "rained", "is going to", "was"],
+      "answer": 2,
+      "shift": 0.1
+    },
+    {
+      "id": "s.a2.05",
+      "level": "A2",
+      "skill": "past continuous",
+      "prompt": "I ___ TV when the phone rang.",
+      "options": ["am watching", "were watching", "was watching", "watching"],
+      "answer": 2,
+      "shift": 0.2
+    },
+    {
+      "id": "s.a2.06",
+      "level": "A2",
+      "skill": "present perfect: ever",
+      "prompt": "Have you ever ___ sushi?",
+      "options": ["ate", "eaten", "eat", "eating"],
+      "answer": 1
+    },
+    {
+      "id": "s.a2.07",
+      "level": "A2",
+      "skill": "much / many",
+      "prompt": "How ___ money do you have with you?",
+      "options": ["much", "many", "lot", "few"],
+      "answer": 0,
+      "shift": -0.2
+    },
+    {
+      "id": "s.a2.08",
+      "level": "A2",
+      "skill": "some / any",
+      "prompt": "There isn't ___ milk in the fridge.",
+      "options": ["some", "no", "a", "any"],
+      "answer": 3
+    },
+    {
+      "id": "s.a2.09",
+      "level": "A2",
+      "skill": "should for advice",
+      "prompt": "You look tired. You ___ go to bed early.",
+      "options": ["should to", "ought", "have", "should"],
+      "answer": 3,
+      "shift": -0.2
+    },
+    {
+      "id": "s.a2.10",
+      "level": "A2",
+      "skill": "adverb vs adjective",
+      "prompt": "She speaks English very ___.",
+      "options": ["good", "nice", "well", "better"],
+      "answer": 2,
+      "shift": 0.3
+    },
+    {
+      "id": "s.a2.11",
+      "level": "A2",
+      "skill": "verb + -ing: enjoy",
+      "prompt": "I enjoy ___ books in the evening.",
+      "options": ["to read", "reading", "read", "reads"],
+      "answer": 1,
+      "shift": 0.2
+    },
+    {
+      "id": "s.a2.12",
+      "level": "A2",
+      "skill": "collocation: take a photo",
+      "prompt": "I ___ a photo of the sea from my window.",
+      "options": ["took", "made", "did", "had"],
+      "answer": 0,
+      "shift": 0.1
+    },
+    {
+      "id": "s.a2.13",
+      "level": "A2",
+      "skill": "vocabulary: lend / borrow",
+      "prompt": "Can you ___ me your pen? I'll give it back in a minute.",
+      "options": ["lend", "borrow", "rent", "keep"],
+      "answer": 0,
+      "shift": 0.4
+    },
+    {
+      "id": "s.a2.14",
+      "level": "A2",
+      "skill": "vocabulary: time adjectives",
+      "prompt": "The train was ___, so we waited on the platform for an hour.",
+      "options": ["early", "quick", "near", "late"],
+      "answer": 3,
+      "shift": -0.3
+    },
+    {
+      "id": "s.a2.15",
+      "level": "A2",
+      "skill": "dialogue: offers",
+      "prompt": "A: Would you like some tea? B: ___",
+      "options": ["Yes, I would like.", "Yes, I like.", "Yes, please.", "Yes, I do."],
+      "answer": 2,
+      "shift": 0.3
+    },
+    {
+      "id": "s.a2.16",
+      "level": "A2",
+      "skill": "preposition of time: in + month",
+      "prompt": "My birthday is ___ May.",
+      "options": ["on", "in", "at", "to"],
+      "answer": 1,
+      "shift": -0.4
+    },
+    {
+      "id": "s.a2.17",
+      "level": "A2",
+      "skill": "will for offers",
+      "prompt": "A: This bag is really heavy. B: I ___ carry it for you.",
+      "options": ["am", "'ll", "going", "do"],
+      "answer": 1,
+      "shift": 0.1
+    },
+    {
+      "id": "s.a2.18",
+      "level": "A2",
+      "skill": "word form: -ed / -ing adjectives",
+      "prompt": "The film was very ___, so I fell asleep.",
+      "options": ["boring", "bored", "interesting", "excited"],
+      "answer": 0
+    },
+    {
+      "id": "s.a2.19",
+      "level": "A2",
+      "skill": "vocabulary: home",
+      "prompt": "My flat is on the fifth ___ of the building.",
+      "options": ["roof", "ground", "wall", "floor"],
+      "answer": 3,
+      "shift": -0.1
+    },
+    {
+      "id": "s.a2.20",
+      "level": "A2",
+      "skill": "possessive pronoun",
+      "prompt": "That's not your umbrella. It's ___.",
+      "options": ["my", "me", "mine", "I"],
+      "answer": 2,
+      "shift": 0.4
+    },
+    {
+      "id": "s.b1.01",
+      "level": "B1",
+      "skill": "present perfect with since",
+      "prompt": "She ___ here since 2019.",
+      "options": ["works", "worked", "has worked", "is working"],
+      "answer": 2
+    },
+    {
+      "id": "s.b1.02",
+      "level": "B1",
+      "skill": "first conditional",
+      "prompt": "If it ___ tomorrow, we'll stay at home.",
+      "options": ["will rain", "rains", "rained", "would rain"],
+      "answer": 1,
+      "shift": -0.3
+    },
+    {
+      "id": "s.b1.03",
+      "level": "B1",
+      "skill": "second conditional",
+      "prompt": "If I ___ more free time, I would learn to play the piano.",
+      "options": ["had", "have", "will have", "would have"],
+      "answer": 0,
+      "shift": 0.1
+    },
+    {
+      "id": "s.b1.04",
+      "level": "B1",
+      "skill": "passive: past simple",
+      "prompt": "This bridge ___ in 1890.",
+      "options": ["built", "is building", "has built", "was built"],
+      "answer": 3,
+      "shift": -0.1
+    },
+    {
+      "id": "s.b1.05",
+      "level": "B1",
+      "skill": "defining relative clause",
+      "prompt": "The woman ___ lives next door is a doctor.",
+      "options": ["which", "whose", "what", "who"],
+      "answer": 3,
+      "shift": -0.4
+    },
+    {
+      "id": "s.b1.06",
+      "level": "B1",
+      "skill": "used to",
+      "prompt": "I ___ play football every day when I was a child.",
+      "options": ["use to", "was used to", "used to", "am used to"],
+      "answer": 2,
+      "shift": 0.1
+    },
+    {
+      "id": "s.b1.07",
+      "level": "B1",
+      "skill": "indirect question word order",
+      "prompt": "Excuse me, can you tell me where ___?",
+      "options": ["is the station", "the station is", "does the station", "the station does"],
+      "answer": 1,
+      "shift": 0.4
+    },
+    {
+      "id": "s.b1.08",
+      "level": "B1",
+      "skill": "dependent preposition: interested in",
+      "prompt": "I'm really interested ___ photography.",
+      "options": ["in", "on", "at", "for"],
+      "answer": 0,
+      "shift": -0.3
+    },
+    {
+      "id": "s.b1.09",
+      "level": "B1",
+      "skill": "don't have to vs mustn't",
+      "prompt": "You ___ pay to get in; the museum is free today.",
+      "options": ["don't have to", "mustn't", "have to", "can't"],
+      "answer": 0,
+      "shift": 0.3
+    },
+    {
+      "id": "s.b1.10",
+      "level": "B1",
+      "skill": "enough",
+      "prompt": "He isn't old ___ to drive a car.",
+      "options": ["too", "very", "so", "enough"],
+      "answer": 3,
+      "shift": -0.2
+    },
+    {
+      "id": "s.b1.11",
+      "level": "B1",
+      "skill": "phrasal verb: take off",
+      "prompt": "Please ___ your shoes before you come in.",
+      "options": ["put on", "take out", "take off", "get off"],
+      "answer": 2,
+      "shift": -0.2
+    },
+    {
+      "id": "s.b1.12",
+      "level": "B1",
+      "skill": "collocation: do a favour",
+      "prompt": "Could you ___ me a favour and close the door?",
+      "options": ["make", "do", "give", "have"],
+      "answer": 1,
+      "shift": 0.1
+    },
+    {
+      "id": "s.b1.13",
+      "level": "B1",
+      "skill": "vocabulary: afford",
+      "prompt": "I can't ___ to buy a new car right now.",
+      "options": ["allow", "afford", "spend", "pay"],
+      "answer": 1,
+      "shift": 0.2
+    },
+    {
+      "id": "s.b1.14",
+      "level": "B1",
+      "skill": "word form: noun",
+      "prompt": "Her ___ to leave the company surprised everyone.",
+      "options": ["decision", "decide", "decisive", "decided"],
+      "answer": 0
+    },
+    {
+      "id": "s.b1.15",
+      "level": "B1",
+      "skill": "dialogue: asking permission",
+      "prompt": "A: Do you mind if I open the window? B: ___",
+      "options": ["Yes, I mind it.", "No, thanks.", "I don't open it.", "Not at all. Go ahead."],
+      "answer": 3,
+      "shift": 0.3
+    },
+    {
+      "id": "s.b1.16",
+      "level": "B1",
+      "skill": "phrasal verb: put off",
+      "prompt": "The meeting has been ___ until next week because the manager is ill.",
+      "options": ["put out", "put on", "put off", "put up"],
+      "answer": 2,
+      "shift": 0.5
+    },
+    {
+      "id": "s.b1.17",
+      "level": "B1",
+      "skill": "so / such",
+      "prompt": "It was ___ a nice day that we went to the beach.",
+      "options": ["so", "too", "such", "very"],
+      "answer": 2,
+      "shift": 0.2
+    },
+    {
+      "id": "s.b1.18",
+      "level": "B1",
+      "skill": "past perfect",
+      "prompt": "When we arrived at the cinema, the film ___ already started.",
+      "options": ["has", "had", "was", "did"],
+      "answer": 1,
+      "shift": 0.2
+    },
+    {
+      "id": "s.b1.19",
+      "level": "B1",
+      "skill": "vocabulary: lose / miss",
+      "prompt": "I've ___ my keys. Can you help me find them?",
+      "options": ["lost", "missed", "forgot", "failed"],
+      "answer": 0,
+      "shift": -0.3
+    },
+    {
+      "id": "s.b1.20",
+      "level": "B1",
+      "skill": "contrast linker: although",
+      "prompt": "___ it was raining, we went for a walk.",
+      "options": ["Despite", "However", "Because", "Although"],
+      "answer": 3
+    },
+    {
+      "id": "s.b2.01",
+      "level": "B2",
+      "skill": "third conditional",
+      "prompt": "If you had told me earlier, I ___ you.",
+      "options": ["would help", "had helped", "will have helped", "would have helped"],
+      "answer": 3,
+      "shift": -0.2
+    },
+    {
+      "id": "s.b2.02",
+      "level": "B2",
+      "skill": "modal of deduction: past",
+      "prompt": "She isn't answering. She ___ left her phone at home.",
+      "options": ["can have", "should", "must have", "must"],
+      "answer": 2,
+      "shift": 0.1
+    },
+    {
+      "id": "s.b2.03",
+      "level": "B2",
+      "skill": "wish + past perfect",
+      "prompt": "I wish I ___ to the party last night. Everyone says it was great.",
+      "options": ["went", "had gone", "would go", "have gone"],
+      "answer": 1
+    },
+    {
+      "id": "s.b2.04",
+      "level": "B2",
+      "skill": "passive: present perfect",
+      "prompt": "The exam results ___ announced yet.",
+      "options": ["haven't been", "haven't", "hasn't been", "didn't be"],
+      "answer": 0,
+      "shift": -0.1
+    },
+    {
+      "id": "s.b2.05",
+      "level": "B2",
+      "skill": "causative have",
+      "prompt": "I'm going to ___ my hair cut tomorrow.",
+      "options": ["have", "make", "let", "do"],
+      "answer": 0,
+      "shift": -0.3
+    },
+    {
+      "id": "s.b2.06",
+      "level": "B2",
+      "skill": "future perfect continuous",
+      "prompt": "By this time next week, we ___ in our new house for three days.",
+      "options": ["will live", "are living", "have lived", "will have been living"],
+      "answer": 3,
+      "shift": 0.4
+    },
+    {
+      "id": "s.b2.07",
+      "level": "B2",
+      "skill": "non-defining relative clause",
+      "prompt": "My grandfather, ___ is ninety, still walks five kilometres every day.",
+      "options": ["that", "which", "who", "whom"],
+      "answer": 2
+    },
+    {
+      "id": "s.b2.08",
+      "level": "B2",
+      "skill": "verb pattern: suggest",
+      "prompt": "She suggested ___ a taxi because it was getting late.",
+      "options": ["to take", "taking", "us to take", "take"],
+      "answer": 1,
+      "shift": 0.2
+    },
+    {
+      "id": "s.b2.09",
+      "level": "B2",
+      "skill": "contrast: despite + noun",
+      "prompt": "___ the heavy traffic, we arrived on time.",
+      "options": ["Although", "Despite", "However", "Even"],
+      "answer": 1,
+      "shift": -0.4
+    },
+    {
+      "id": "s.b2.10",
+      "level": "B2",
+      "skill": "be used to + -ing",
+      "prompt": "After two years in London, I'm used to ___ on the left.",
+      "options": ["driving", "drive", "drove", "have driven"],
+      "answer": 0,
+      "shift": 0.1
+    },
+    {
+      "id": "s.b2.11",
+      "level": "B2",
+      "skill": "collocation: make a profit",
+      "prompt": "The company ___ a profit for the first time last year.",
+      "options": ["did", "put", "held", "made"],
+      "answer": 3,
+      "shift": -0.2
+    },
+    {
+      "id": "s.b2.12",
+      "level": "B2",
+      "skill": "word form: adjective",
+      "prompt": "The new law had a ___ effect on small businesses.",
+      "options": ["significance", "signify", "significant", "significantly"],
+      "answer": 2
+    },
+    {
+      "id": "s.b2.13",
+      "level": "B2",
+      "skill": "phrasal verb: run out of",
+      "prompt": "We've ___ of milk. Could you buy some on your way home?",
+      "options": ["run over", "run into", "run out", "run off"],
+      "answer": 2,
+      "shift": -0.1
+    },
+    {
+      "id": "s.b2.14",
+      "level": "B2",
+      "skill": "vocabulary: cost / price",
+      "prompt": "The ___ of living in big cities keeps rising.",
+      "options": ["price", "cost", "value", "fee"],
+      "answer": 1,
+      "shift": 0.2
+    },
+    {
+      "id": "s.b2.15",
+      "level": "B2",
+      "skill": "collocation: pay attention",
+      "prompt": "She ___ a lot of attention to detail in her work.",
+      "options": ["pays", "gives", "makes", "takes"],
+      "answer": 0,
+      "shift": -0.2
+    },
+    {
+      "id": "s.b2.16",
+      "level": "B2",
+      "skill": "dialogue: responding to an apology",
+      "prompt": "A: I'm so sorry, I didn't mean to break your cup. B: ___",
+      "options": [
+        "You're welcome.",
+        "Never mind it.",
+        "It doesn't matter for me.",
+        "Don't worry, these things happen."
+      ],
+      "answer": 3,
+      "shift": 0.3
+    },
+    {
+      "id": "s.b2.17",
+      "level": "B2",
+      "skill": "verb + into + -ing",
+      "prompt": "The shop assistant ___ me into buying a more expensive phone.",
+      "options": ["said", "told", "spoke", "talked"],
+      "answer": 3,
+      "shift": 0.4
+    },
+    {
+      "id": "s.b2.18",
+      "level": "B2",
+      "skill": "word form: negative adjective",
+      "prompt": "Leaving the front door open all night was very ___ of you.",
+      "options": ["uncareful", "discareful", "careless", "carefulless"],
+      "answer": 2,
+      "shift": 0.1
+    },
+    {
+      "id": "s.b2.19",
+      "level": "B2",
+      "skill": "it's high time + past",
+      "prompt": "It's high time we ___ home; it's nearly midnight.",
+      "options": ["go", "went", "will go", "have gone"],
+      "answer": 1,
+      "shift": 0.5
+    },
+    {
+      "id": "s.b2.20",
+      "level": "B2",
+      "skill": "vocabulary: valid",
+      "prompt": "Make sure your passport is still ___ before you book the flight.",
+      "options": ["valid", "available", "legal", "correct"],
+      "answer": 0,
+      "shift": 0.3
+    },
+    {
+      "id": "s.c1.01",
+      "level": "C1",
+      "skill": "inversion after negative adverbial",
+      "prompt": "Never ___ such a beautiful sunset.",
+      "options": ["have I seen", "I have seen", "I saw", "did I saw"],
+      "answer": 0,
+      "shift": -0.2
+    },
+    {
+      "id": "s.c1.02",
+      "level": "C1",
+      "skill": "mixed conditional",
+      "prompt": "If I had accepted that job, I ___ in Paris now.",
+      "options": ["would have lived", "will live", "had lived", "would be living"],
+      "answer": 3,
+      "shift": 0.1
+    },
+    {
+      "id": "s.c1.03",
+      "level": "C1",
+      "skill": "inversion: not only",
+      "prompt": "Not only ___ late, but he also forgot the tickets.",
+      "options": ["he was", "he is", "was he", "did he be"],
+      "answer": 2
+    },
+    {
+      "id": "s.c1.04",
+      "level": "C1",
+      "skill": "perfect participle clause",
+      "prompt": "___ the report, she sent it to her manager.",
+      "options": ["Finished", "Having finished", "Being finished", "To have finished"],
+      "answer": 1
+    },
+    {
+      "id": "s.c1.05",
+      "level": "C1",
+      "skill": "verb pattern: deny + perfect gerund",
+      "prompt": "He denied ___ the money from the drawer.",
+      "options": ["to have taken", "having taken", "to take", "that took"],
+      "answer": 1,
+      "shift": -0.2
+    },
+    {
+      "id": "s.c1.06",
+      "level": "C1",
+      "skill": "cleft sentence with what",
+      "prompt": "___ I really need is a long holiday.",
+      "options": ["What", "That", "Which", "It"],
+      "answer": 0,
+      "shift": -0.3
+    },
+    {
+      "id": "s.c1.07",
+      "level": "C1",
+      "skill": "would rather + past",
+      "prompt": "I'd rather you ___ tell anyone about this yet.",
+      "options": ["don't", "won't", "not", "didn't"],
+      "answer": 3,
+      "shift": 0.2
+    },
+    {
+      "id": "s.c1.08",
+      "level": "C1",
+      "skill": "needn't have",
+      "prompt": "You ___ have bought milk; we already had plenty.",
+      "options": ["mustn't", "can't", "needn't", "wouldn't"],
+      "answer": 2,
+      "shift": 0.2
+    },
+    {
+      "id": "s.c1.09",
+      "level": "C1",
+      "skill": "conditional inversion: had",
+      "prompt": "___ about the delay, I would have taken a later train.",
+      "options": ["If I knew", "Did I know", "Had I known", "Would I know"],
+      "answer": 2,
+      "shift": 0.3
+    },
+    {
+      "id": "s.c1.10",
+      "level": "C1",
+      "skill": "no sooner ... than",
+      "prompt": "No sooner had we sat down to eat ___ the doorbell rang.",
+      "options": ["when", "than", "then", "that"],
+      "answer": 1,
+      "shift": 0.3
+    },
+    {
+      "id": "s.c1.11",
+      "level": "C1",
+      "skill": "collocation: take measures",
+      "prompt": "The government has ___ measures to reduce air pollution.",
+      "options": ["taken", "made", "done", "given"],
+      "answer": 0,
+      "shift": -0.3
+    },
+    {
+      "id": "s.c1.12",
+      "level": "C1",
+      "skill": "adverb–adjective collocation",
+      "prompt": "She was ___ aware of the risks before she signed the contract.",
+      "options": ["highly", "heavily", "strongly", "fully"],
+      "answer": 3
+    },
+    {
+      "id": "s.c1.13",
+      "level": "C1",
+      "skill": "word form: negative prefix",
+      "prompt": "The plan was criticised as ___ and far too expensive.",
+      "options": ["unreal", "irreal", "unrealistically", "unrealistic"],
+      "answer": 3,
+      "shift": -0.1
+    },
+    {
+      "id": "s.c1.14",
+      "level": "C1",
+      "skill": "vocabulary: confusable adjectives",
+      "prompt": "Her argument was so ___ that nobody in the room could disagree.",
+      "options": ["compulsory", "compulsive", "compelling", "competing"],
+      "answer": 2,
+      "shift": 0.3
+    },
+    {
+      "id": "s.c1.15",
+      "level": "C1",
+      "skill": "collocation: strike a balance",
+      "prompt": "Many parents find it hard to ___ a balance between work and family.",
+      "options": ["hit", "strike", "beat", "make"],
+      "answer": 1,
+      "shift": 0.1
+    },
+    {
+      "id": "s.c1.16",
+      "level": "C1",
+      "skill": "dialogue: preference",
+      "prompt": "A: Shall we go out tonight? B: To be honest, I'd ___ stay in.",
+      "options": ["rather", "prefer", "want", "like"],
+      "answer": 0,
+      "shift": -0.4
+    },
+    {
+      "id": "s.c1.17",
+      "level": "C1",
+      "skill": "collocation: cast doubt",
+      "prompt": "The new evidence ___ doubt on his version of events.",
+      "options": ["cast", "made", "put", "gave"],
+      "answer": 0,
+      "shift": 0.2
+    },
+    {
+      "id": "s.c1.18",
+      "level": "C1",
+      "skill": "vocabulary: hedging adverb",
+      "prompt": "The two events happened at the same time, but they are not ___ connected.",
+      "options": ["obligatorily", "needfully", "compulsorily", "necessarily"],
+      "answer": 3
+    },
+    {
+      "id": "s.c1.19",
+      "level": "C1",
+      "skill": "vocabulary: confusable adjectives",
+      "prompt": "His comments were ___ to the discussion; they had nothing to do with the topic.",
+      "options": ["irreverent", "indifferent", "irrelevant", "impartial"],
+      "answer": 2,
+      "shift": 0.1
+    },
+    {
+      "id": "s.c1.20",
+      "level": "C1",
+      "skill": "purpose: so as not to",
+      "prompt": "She spoke quietly ___ wake the baby.",
+      "options": ["in order not", "so as not to", "so that not", "for not to"],
+      "answer": 1,
+      "shift": -0.1
+    },
+    {
+      "id": "s.c2.01",
+      "level": "C2",
+      "skill": "conditional inversion: should",
+      "prompt": "___ you require further assistance, please contact a member of staff.",
+      "options": ["Would", "Should", "Were", "Had"],
+      "answer": 1,
+      "shift": -0.3
+    },
+    {
+      "id": "s.c2.02",
+      "level": "C2",
+      "skill": "had it not been for",
+      "prompt": "___ for her help, the project would have failed.",
+      "options": ["Had it not been", "Had not it been", "Hadn't it been", "Not had it been"],
+      "answer": 0,
+      "shift": 0.1
+    },
+    {
+      "id": "s.c2.03",
+      "level": "C2",
+      "skill": "inversion: little",
+      "prompt": "Little ___ that he was being watched.",
+      "options": ["he knew", "knew he", "he did know", "did he know"],
+      "answer": 3,
+      "shift": -0.2
+    },
+    {
+      "id": "s.c2.04",
+      "level": "C2",
+      "skill": "fixed formal phrase: suffice it to say",
+      "prompt": "___ it to say that the trip did not go as planned.",
+      "options": ["Sufficient", "Suffices", "Suffice", "Sufficing"],
+      "answer": 2,
+      "shift": 0.3
+    },
+    {
+      "id": "s.c2.05",
+      "level": "C2",
+      "skill": "concessive inversion: try as she might",
+      "prompt": "___ as she might, she couldn't get the old lid off the jar.",
+      "options": ["Trying", "Tried", "Try", "Tries"],
+      "answer": 2,
+      "shift": 0.4
+    },
+    {
+      "id": "s.c2.06",
+      "level": "C2",
+      "skill": "inversion: only when",
+      "prompt": "Only when the final figures came in ___ how close the result had been.",
+      "options": ["we realised", "did we realise", "we did realise", "realised we"],
+      "answer": 1
+    },
+    {
+      "id": "s.c2.07",
+      "level": "C2",
+      "skill": "unreal as though + were",
+      "prompt": "He talks about the company as though he ___ the owner, but he only joined last month.",
+      "options": ["were", "be", "being", "would"],
+      "answer": 0,
+      "shift": 0.2
+    },
+    {
+      "id": "s.c2.08",
+      "level": "C2",
+      "skill": "inversion: so + adjective",
+      "prompt": "So ___ was the storm that all flights were cancelled.",
+      "options": ["severely", "severity", "much severe", "severe"],
+      "answer": 3,
+      "shift": 0.1
+    },
+    {
+      "id": "s.c2.09",
+      "level": "C2",
+      "skill": "however + adjective/adverb",
+      "prompt": "___ hard he tried, he could never quite please his father.",
+      "options": ["Whatever", "Although", "Despite", "However"],
+      "answer": 3,
+      "shift": -0.4
+    },
+    {
+      "id": "s.c2.10",
+      "level": "C2",
+      "skill": "relative clause: whose with things",
+      "prompt": "The proposal, ___ merits were obvious to everyone, was nevertheless rejected.",
+      "options": ["which", "its", "whose", "of which"],
+      "answer": 2,
+      "shift": 0.2
+    },
+    {
+      "id": "s.c2.11",
+      "level": "C2",
+      "skill": "collocation: scathing criticism",
+      "prompt": "The decision was met with ___ criticism from experts.",
+      "options": ["scalding", "scathing", "scorching", "scolding"],
+      "answer": 1,
+      "shift": 0.3
+    },
+    {
+      "id": "s.c2.12",
+      "level": "C2",
+      "skill": "collocation: spark protest",
+      "prompt": "The minister's remarks ___ a wave of protest across the country.",
+      "options": ["sparked", "lit", "fired", "burned"],
+      "answer": 0,
+      "shift": -0.1
+    },
+    {
+      "id": "s.c2.13",
+      "level": "C2",
+      "skill": "word form: adverb with negative prefix",
+      "prompt": "The rules were applied ___, which caused a lot of resentment.",
+      "options": ["inconsistently", "inconsistent", "inconsistency", "unconsistently"],
+      "answer": 0,
+      "shift": -0.2
+    },
+    {
+      "id": "s.c2.14",
+      "level": "C2",
+      "skill": "fixed phrase: at odds with",
+      "prompt": "His account of events was ___ with the evidence, so the police doubted it.",
+      "options": ["at stake", "at length", "at large", "at odds"],
+      "answer": 3
+    },
+    {
+      "id": "s.c2.15",
+      "level": "C2",
+      "skill": "vocabulary: register / style",
+      "prompt": "The author's style is so ___ that a single sentence can run for a whole page.",
+      "options": ["terse", "succinct", "verbose", "laconic"],
+      "answer": 2,
+      "shift": 0.2
+    },
+    {
+      "id": "s.c2.16",
+      "level": "C2",
+      "skill": "dialogue: discourse marker",
+      "prompt": "A: Did the negotiations go well? B: ___ Neither side would give an inch.",
+      "options": ["By all means.", "Far from it.", "So to speak.", "All the same."],
+      "answer": 1
+    },
+    {
+      "id": "s.c2.17",
+      "level": "C2",
+      "skill": "vocabulary: loath / loathe",
+      "prompt": "She was ___ to admit she had been wrong, but in the end she apologised.",
+      "options": ["loathe", "loath", "lenient", "eager"],
+      "answer": 1,
+      "shift": 0.5
+    },
+    {
+      "id": "s.c2.18",
+      "level": "C2",
+      "skill": "collocation: overwhelming evidence",
+      "prompt": "The evidence against him was ___, and the jury reached a verdict within an hour.",
+      "options": ["overwhelming", "overflowing", "overbearing", "overriding"],
+      "answer": 0,
+      "shift": 0.1
+    },
+    {
+      "id": "s.c2.19",
+      "level": "C2",
+      "skill": "vocabulary: confusable verbs",
+      "prompt": "We need to ___ the root causes of the problem rather than just its symptoms.",
+      "options": ["adhere", "adapt", "adopt", "address"],
+      "answer": 3,
+      "shift": -0.3
+    },
+    {
+      "id": "s.c2.20",
+      "level": "C2",
+      "skill": "mandative subjunctive",
+      "prompt": "It is essential that every applicant ___ the form in person.",
+      "options": ["submits", "submitted", "submit", "will submit"],
+      "answer": 2,
+      "shift": 0.3
+    }
+  ]
+}

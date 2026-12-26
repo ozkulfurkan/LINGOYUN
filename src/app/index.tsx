@@ -311,6 +311,14 @@ function MapHome({ profile, profileType }: MapHomeProps) {
           icon={<GrammarBadge label="Abc" earned={false} passed={0} />}
           onPress={() => router.push('/stories')}
         />
+        {profileType === 'adult' ? (
+          <LinkCard
+            title={t('levelTest.open')}
+            detail={t('levelTest.home')}
+            icon={<GrammarBadge label="A–C" earned={false} passed={0} />}
+            onPress={() => router.push('/level-test')}
+          />
+        ) : null}
       </View>
       {selected !== null && themes[selected] ? (
         <ThemeCard

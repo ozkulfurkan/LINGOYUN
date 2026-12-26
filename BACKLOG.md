@@ -341,7 +341,15 @@ Etiketler: **BULUT** (bulutta doğrulanabilir) · **CİHAZ** (gerçek cihaz test
 
 - [ ] **LNG-51** FURKAN — Konuşma (speaking): `docs/learning-methods.md` bölüm 2. Aşama 1 (kaydet-dinle-karşılaştır) hemen yapılabilir; Aşama 2 için `expo-speech-recognition` paketi onayı, Aşama 3 için sunucu + Azure telaffuz bütçesi kararı gerekiyor.
 
-- [ ] **LNG-52** FURKAN — Gerçek seviye sınavı (TOEFL/IELTS benzeri, ücretsiz, kullanıcı çekmek için). Karar bekleyen sorular kullanıcıya soruldu: bölümler (konuşma/yazma puanlaması sunucu ister), adlandırma (TOEFL markası kullanılamaz), ücretsiz erişimin paywall ile ilişkisi.
+- [~] **LNG-52** CİHAZ — Ücretsiz İngilizce seviye sınavı (Furkan, 2026-12-26: "TOEFL vb. sınavlar gibi, gerçek seviyeyi bulsun, ücretsiz olsun, kullanıcı çekelim"; kararlar: okuma + dinleme + dil bilgisi; herkese açık, abonelik yok).
+  - Giriş: ilk açılış ekranında "Ücretsiz seviye sınavı" düğmesi (profil gerekmez) ve yetişkin ana sayfasında kart. Her zaman yetişkin teması.
+  - Yapı: 3 zamanlı bölüm — dil bilgisi ve kelime (20 soru, 15 dk), okuma (3 metin × 3–4 soru, 20 dk), dinleme (3 konuşma × 2–4 soru, 15 dk; metin gizli, en fazla 2 dinleme, sorular dinledikten sonra açılır). Cevaptan sonra doğru/yanlış gösterilmez; "Bilmiyorum" var; geri dönülmez; süre biterse kalan sorular yanlış sayılır.
+  - Ölçme: çok aşamalı uyarlamalı test (her soru/metin o ana kadarki tahmini yeteneğe en yakın zorlukta seçilir), Rasch modeli + tahmin payı, EAP yetenek tahmini → CEFR A1–C2 + 0–100 puan + bölüm puanları. Sanal öğrenci simülasyonu: %70–85 tam kendi seviyesinde, neredeyse hepsi ±1 seviye içinde (ölçüm hatası ≈ yarım seviye).
+  - Soru bankası (sıfırdan yazıldı, hiçbir sınavdan kopya yok, marka adı yok): 120 dil bilgisi/kelime sorusu, 18 okuma metni (69 soru), 18 dinleme metni (~56 soru); her seviyede eşit.
+  - Sonuç ekranı: seviye + "neler yapabilirsin" açıklaması, bölüm çubukları, "tahminidir, sertifika değildir" notu, paylaş, tekrar çöz, "bu seviyeden öğrenmeye başla". Son sonuç cihazda saklanır.
+  - Kod: `src/features/exam` (irt, session, record, validate + testler), `src/content/exam/*.json`, `src/app/level-test/*`, `src/storage/exam.ts`.
+  - Açık: (1) Ana dili İngilizce bir kişinin soru bankasını gözden geçirmesi (ajan raporundaki şüpheli maddeler). (2) Gerçek kullanıcı verisiyle soru zorluklarının kalibrasyonu (ileride, anonim cevap istatistiği gerekir; KVKK kararı). (3) Sonucun yetişkin profil oluşturulurken başlangıç seviyesi olarak önerilmesi (`courseBandFor` hazır). (4) Mağaza/ASO metni: "TOEFL" gibi markalar kullanılamaz; "uluslararası standartlarda (CEFR) seviye sınavı" denebilir.
+  - **Cihazda nasıl test edilir:** 1) Uygulamayı silip kur → ilk ekranda "Ücretsiz seviye sınavı" → Sınava başla. 2) Bölüm ekranı → Bölümü başlat: süre geri saymalı. 3) Bir seçeneğe dokun: seçili görünmeli, "Sonraki" ile geçmeli; "Bilmiyorum" da geçmeli. 4) Okuma: uzun metin kaydırılabilmeli. 5) Dinleme: "Konuşmayı dinle" → konuşma okunmalı, bitince sorular açılmalı; ikinci dinlemeden sonra düğme kaybolmalı. 6) Sonuç: seviye, puan, üç bölüm çubuğu; "Sonucu paylaş" paylaşım menüsünü açmalı. 7) Bir bölümde süreyi bitir (ör. 15 dk bekle): kendiliğinden sonraki bölüme geçmeli. 8) Bildiğin seviyede dürüstçe çöz: sonuç seni tanımlıyor mu? (geri bildirimini yaz).
 
 ## Faz 7 — Yayın
 

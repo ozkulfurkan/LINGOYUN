@@ -82,7 +82,8 @@
       "A2": "Temel",
       "B1": "Orta",
       "B2": "İleri orta",
-      "C1": "İleri"
+      "C1": "İleri",
+      "C2": "Ustalık"
     }
   },
   "placement": {
@@ -494,5 +495,67 @@
     "listenWord": "Kelimeyi dinle",
     "close": "Kapat",
     "finished": "Hikâyeyi bitirdin!"
+  },
+  "levelTest": {
+    "open": "Ücretsiz seviye sınavı",
+    "home": "Okuma, dinleme ve dil bilgisi · ~50 dk",
+    "title": "İngilizce seviyeni ücretsiz öğren",
+    "body": "Uluslararası sınavlar gibi çalışır: sorular cevaplarına göre zorlaşır ya da kolaylaşır. Sonunda A1–C2 arası seviyeni ve her bölümün puanını görürsün.",
+    "sections": {
+      "structure": "Dil bilgisi ve kelime",
+      "reading": "Okuma",
+      "listening": "Dinleme"
+    },
+    "plan": {
+      "structure": "{{count}} soru · {{minutes}} dk",
+      "reading": "{{count}} metin · {{minutes}} dk",
+      "listening": "{{count}} konuşma · {{minutes}} dk"
+    },
+    "rules": {
+      "title": "Başlamadan önce",
+      "quiet": "Sessiz bir yer bul; dinleme için kulaklık iyi olur.",
+      "noBack": "Bir soruyu geçince geri dönemezsin.",
+      "dontKnow": "Emin değilsen \"Bilmiyorum\" de: rastgele tahmin sonucu bozar.",
+      "clock": "Her bölümün kendi süresi var; süre biterse sıradaki bölüme geçilir.",
+      "free": "Sınav ücretsiz; abonelik ya da hesap gerekmez."
+    },
+    "start": "Sınava başla",
+    "last": "Son sonucun: {{level}} · {{score}}/100",
+    "sectionIntro": "Bölüm {{n}} / {{total}}",
+    "begin": "Bölümü başlat",
+    "timeLeft": "Kalan süre {{time}}",
+    "progress": "{{section}} · {{current}}/{{total}}",
+    "next": "Sonraki",
+    "dontKnow": "Bilmiyorum",
+    "ask": {
+      "gap": "Boşluğa uyan seçeneği seç.",
+      "question": "Soruyu cevapla."
+    },
+    "passage": "Metin",
+    "listen": "Konuşmayı dinle",
+    "listenAgain": "Bir kez daha dinle",
+    "listening": "Dinleniyor…",
+    "listenFirst": "Sorular konuşma bitince açılır. En fazla iki kez dinleyebilirsin.",
+    "speaker": "Konuşmacı {{name}}",
+    "timeUp": "Süre doldu, sıradaki bölüme geçiyoruz.",
+    "result": {
+      "title": "Seviyen",
+      "score": "Toplam puan {{score}}/100",
+      "sections": "Bölüm sonuçları",
+      "can": {
+        "A1": "Günlük basit ifadeleri anlar, kendini kısaca tanıtırsın.",
+        "A2": "Alışveriş, yol tarifi gibi tanıdık konularda kısa konuşmaları anlarsın.",
+        "B1": "İş, okul, seyahat gibi konularda ana fikri anlar, deneyimlerini anlatırsın.",
+        "B2": "Karmaşık metinlerin ana fikrini anlar, ana dili İngilizce olanlarla rahat konuşursun.",
+        "C1": "Uzun ve zor metinleri, ima edilen anlamları anlar; dili esnek kullanırsın.",
+        "C2": "Duyduğun ve okuduğun hemen her şeyi kolayca anlar, ince anlam farklarını ayırt edersin."
+      },
+      "note": "Bu sonuç tahminidir ve resmî bir sertifika değildir. Ölçüm hatası yaklaşık yarım seviyedir.",
+      "learn": "Bu seviyeden öğrenmeye başla",
+      "share": "Sonucu paylaş",
+      "shareText": "LINGOYUN İngilizce seviye sınavında {{level}} ({{name}}) çıktım, {{score}}/100. Sen de ücretsiz dene!",
+      "again": "Sınavı tekrar çöz",
+      "home": "Ana sayfaya dön"
+    }
   }
 }
