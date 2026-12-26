@@ -1,4 +1,3 @@
-import { router } from 'expo-router';
 import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Share, StyleSheet, View } from 'react-native';
@@ -33,6 +32,7 @@ import {
 import { findCourse, type LanguageCode } from '@/features/languages';
 import { defaultCourseId } from '@/features/onboarding/flow';
 import { seededRng } from '@/features/quiz/rng';
+import { goHome } from '@/lib/goHome';
 import { levelName } from '@/lib/levelName';
 import { readAloud, stopSpeaking } from '@/lib/speech';
 import { saveExamRecord } from '@/storage/exam';
@@ -327,7 +327,7 @@ function Result({ record, onAgain }: { record: ExamRecord; onAgain: () => void }
     <Screen
       footer={
         <View style={styles.footer}>
-          <PrimaryButton label={t('levelTest.result.learn')} onPress={() => router.replace('/')} />
+          <PrimaryButton label={t('levelTest.result.learn')} onPress={() => goHome()} />
           <SecondaryButton
             label={t('levelTest.result.share')}
             onPress={() =>

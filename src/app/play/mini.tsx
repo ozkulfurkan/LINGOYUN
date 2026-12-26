@@ -59,6 +59,7 @@ import { seededRng } from '@/features/quiz/rng';
 import { learnedCount, localDay, recordAnswer, type Grade } from '@/features/srs';
 import { playFeedback } from '@/lib/feedback';
 import { comboEvent, trailingRun } from '@/lib/feedbackEvents';
+import { goHome } from '@/lib/goHome';
 import { clipFor, speakSequence, type CancelSpeech } from '@/lib/speech';
 import { currentAccess } from '@/lib/purchases';
 import { useAccess } from '@/lib/useAccess';
@@ -357,7 +358,7 @@ function Session({ profileId, courseId, worldId, onPlayAgain }: SessionProps) {
       }
     >
       <View style={styles.header}>
-        <HoldToExit onExit={() => router.replace('/')} />
+        <HoldToExit onExit={() => goHome()} />
         <BlockProgress
           answered={index + (done ? 1 : 0)}
           blockSize={activities.length}
@@ -784,7 +785,7 @@ function Summary({
             ) : (
               <PrimaryButton label={t('mini.again')} onPress={onPlayAgain} />
             )}
-            <SecondaryButton label={t('mini.home')} onPress={() => router.replace('/')} />
+            <SecondaryButton label={t('mini.home')} onPress={() => goHome()} />
           </View>
         }
       >

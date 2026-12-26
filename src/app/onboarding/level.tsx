@@ -12,6 +12,7 @@ import { findCourse } from '@/features/languages';
 import { startAtLowestLevel } from '@/features/onboarding/flow';
 import { placeableLevels, SELF_ASSESSMENTS, type SelfAssessment } from '@/features/placement';
 import { profilesStore, useActiveProfile } from '@/features/profiles';
+import { goHome } from '@/lib/goHome';
 
 export default function SelfAssessmentScreen() {
   const { t } = useTranslation();
@@ -34,7 +35,7 @@ export default function SelfAssessmentScreen() {
       return;
     }
     const result = profilesStore.update((state) => startAtLowestLevel(state, profile.id));
-    if (result.ok) router.replace('/');
+    if (result.ok) goHome();
   };
 
   return (

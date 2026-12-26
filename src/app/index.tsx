@@ -6,7 +6,7 @@ import { StyleSheet, useWindowDimensions, View } from 'react-native';
 import { ArcadeArt } from '@/components/ArcadeArt';
 import { CHARACTERS } from '@/components/art/characters';
 import { WordPicture } from '@/components/art/words/WordPicture';
-import { GrammarBadge } from '@/components/GrammarBadge';
+import { HomeArt } from '@/components/art/HomeArt';
 import { RiverHero, SettingsIcon } from '@/components/illustrations';
 import { AlbumIcon } from '@/components/mini/MiniParts';
 import { PressScale } from '@/components/PressScale';
@@ -56,9 +56,10 @@ export default function HomeScreen() {
   if (!profile) return null;
 
   const level = profile.courses[profile.courseId]?.level;
-  if (profile.type === 'mini') return <MiniHome profile={profile} />;
+  // Keyed: the home screen stays mounted, and one child's data must never show for another.
+  if (profile.type === 'mini') return <MiniHome key={profile.id} profile={profile} />;
   if (!level) return <ComingSoon nickname={profile.nickname} />;
-  return <MapHome profile={profile} profileType={profile.type} level={level} />;
+  return <MapHome key={profile.id} profile={profile} profileType={profile.type} level={level} />;
 }
 
 /** A kid or adult profile without a level yet: nothing to play. */
@@ -309,22 +310,20 @@ function MapHome({ profile, profileType }: MapHomeProps) {
             count: data.badges,
             total: grammarTopics(profile.courseId, profileType).length,
           })}
-          icon={
-            <GrammarBadge label="Aa" earned={data.badges > 0} passed={Math.min(4, data.badges)} />
-          }
+          icon={<HomeArt kind="grammar" size={touchTarget.mini} />}
           onPress={() => router.push('/grammar')}
         />
         <LinkCard
           title={t('stories.open')}
           detail={t('stories.home')}
-          icon={<GrammarBadge label="Abc" earned={false} passed={0} />}
+          icon={<HomeArt kind="stories" size={touchTarget.mini} />}
           onPress={() => router.push('/stories')}
         />
         {profileType === 'adult' ? (
           <LinkCard
             title={t('levelTest.open')}
             detail={t('levelTest.home')}
-            icon={<GrammarBadge label="A–C" earned={false} passed={0} />}
+            icon={<HomeArt kind="exam" size={touchTarget.mini} />}
             onPress={() => router.push('/level-test')}
           />
         ) : null}
@@ -523,10 +522,6 @@ const styles = StyleSheet.create({
   },
   footer: {
     gap: space.sm,
-  },
-  row: {},
-  half: {
-    flex: 1,
   },
   header: {
     flexDirection: 'row',

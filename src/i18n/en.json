@@ -20,6 +20,12 @@
     "continue": "Continue",
     "selected": "Selected"
   },
+  "error": {
+    "title": "Something went wrong",
+    "body": "Your progress is saved, don't worry. Let's try again.",
+    "retry": "Try again",
+    "home": "Back to home"
+  },
   "languages": {
     "tr": "Turkish",
     "en": "English"
@@ -569,7 +575,7 @@
   },
   "arcade": {
     "open": "Games",
-    "home": "Word hunt, stepping stones and more",
+    "home": "Go fishing, open the treasure and more",
     "title": "Games",
     "intro": "Pick any game! The words come from your journey.",
     "games": {
@@ -592,6 +598,26 @@
       "sentence-builder": {
         "name": "Sentence building",
         "detail": "Line up the blocks to make a sentence"
+      },
+      "pairs": {
+        "name": "Find the pair",
+        "detail": "Turn the cards and bring word and meaning together"
+      },
+      "fishing": {
+        "name": "Go fishing",
+        "detail": "Listen to the word and catch the right fish"
+      },
+      "treasure": {
+        "name": "Treasure chest",
+        "detail": "Find the letters to open the chest"
+      },
+      "odd-one-out": {
+        "name": "Odd one out",
+        "detail": "Find the one that does not belong"
+      },
+      "echo": {
+        "name": "Repeat the row",
+        "detail": "Listen, remember, tap in the same order"
       }
     }
   },
@@ -621,5 +647,54 @@
     "truth": "{{word}} means {{meaning}}",
     "yes": "True",
     "no": "False"
+  },
+  "pairs": {
+    "ask": "Bring each word to its pair!",
+    "closed": "Closed card {{n}}",
+    "match": "{{word}}: {{meaning}}",
+    "miss": "Not a pair. Remember where they are!"
+  },
+  "fishing": {
+    "ask": "Catch the word you hear!",
+    "listen": "Listen to the word",
+    "fled": "That fish got away! The word: {{word}}",
+    "caught": "{{word}}: {{meaning}}",
+    "gone": "{{meaning}}, got away"
+  },
+  "treasure": {
+    "ask": {
+      "en": "Find the English word to open the chest!",
+      "tr": "Find the Turkish word to open the chest!"
+    },
+    "unknown": "empty",
+    "wrong": "There is no {{letter}} in this word",
+    "fits": "{{letter}} fits!",
+    "hint": "Try the glowing letter!",
+    "open": "The chest is open: {{word}}"
+  },
+  "odd": {
+    "ask": "Which one is different?",
+    "again": "That is one of them. Look again!",
+    "rest": {
+      "animals": "The others are animals!",
+      "food": "The others are food and drinks!",
+      "clothes": "The others are clothes!",
+      "body": "The others are parts of the body!",
+      "vehicles": "The others are vehicles!",
+      "toys": "The others are toys!",
+      "colors": "The others are colors!",
+      "numbers": "The others are numbers!",
+      "days": "The others are days!",
+      "months": "The others are months!",
+      "jobs": "The others are jobs!",
+      "sports": "The others are sports!"
+    }
+  },
+  "echo": {
+    "listen": "Listen now…",
+    "ask": "Your turn! Tap in the same order.",
+    "again": "Listen once more, you can do it!",
+    "grow": "Great! Now one more word is coming.",
+    "replay": "Listen again"
   }
 }

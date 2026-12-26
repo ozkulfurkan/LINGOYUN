@@ -6,7 +6,7 @@ import { space } from '@/theme';
 import { BlockProgress } from './BlockProgress';
 import { CloseButton, GemCount } from './GameChrome';
 
-/** Top row of a game: leave, progress, gems. */
+/** Top row of a free game: leave, progress, gems. */
 export function GameHeader({
   answered,
   total,
@@ -19,7 +19,7 @@ export function GameHeader({
   const { t } = useTranslation();
   return (
     <View style={styles.header}>
-      <CloseButton />
+      <CloseButton to="/games" />
       <BlockProgress
         answered={answered}
         blockSize={total}

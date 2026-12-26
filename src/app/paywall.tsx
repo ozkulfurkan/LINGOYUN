@@ -1,4 +1,4 @@
-import { Redirect, router } from 'expo-router';
+import { Redirect } from 'expo-router';
 import { useCallback, useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Linking, Platform, StyleSheet, View } from 'react-native';
@@ -12,6 +12,7 @@ import { SecondaryButton } from '@/components/SecondaryButton';
 import { ThemedText } from '@/components/ThemedText';
 import { closeGate } from '@/features/parental-gate';
 import { canPlay, yearlySavingPercent, type Plan } from '@/features/subscription';
+import { goHome } from '@/lib/goHome';
 import { privacyUrl, TERMS_URL } from '@/lib/links';
 import { useGateAllowed } from '@/lib/useGateAllowed';
 import {
@@ -65,7 +66,7 @@ function PaywallBody() {
 
   const leave = () => {
     closeGate();
-    router.replace('/');
+    goHome();
   };
 
   /** Runs a store action; on success with access the family goes home. */

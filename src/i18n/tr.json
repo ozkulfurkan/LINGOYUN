@@ -20,6 +20,12 @@
     "continue": "Devam",
     "selected": "Seçili"
   },
+  "error": {
+    "title": "Küçük bir sorun oldu",
+    "body": "İlerlemen kayıtlı, merak etme. Bir daha deneyelim.",
+    "retry": "Tekrar dene",
+    "home": "Ana sayfaya dön"
+  },
   "languages": {
     "tr": "Türkçe",
     "en": "İngilizce"
@@ -569,7 +575,7 @@
   },
   "arcade": {
     "open": "Oyunlar",
-    "home": "Kelime avı, taştan taşa ve dahası",
+    "home": "Balık tut, hazineyi aç ve dahası",
     "title": "Oyunlar",
     "intro": "İstediğini seç! Kelimeler yolculuğundan gelir.",
     "games": {
@@ -592,6 +598,26 @@
       "sentence-builder": {
         "name": "Cümle kurma",
         "detail": "Blokları dizip cümle kur"
+      },
+      "pairs": {
+        "name": "Eşini bul",
+        "detail": "Kartları çevir, kelimeyi eşiyle buluştur"
+      },
+      "fishing": {
+        "name": "Balık tut",
+        "detail": "Kelimeyi dinle, doğru balığı yakala"
+      },
+      "treasure": {
+        "name": "Hazine sandığı",
+        "detail": "Harfleri bul, sandığı aç"
+      },
+      "odd-one-out": {
+        "name": "Hangisi farklı?",
+        "detail": "Diğerlerine benzemeyeni bul"
+      },
+      "echo": {
+        "name": "Sırayı tekrarla",
+        "detail": "Dinle, aklında tut, sırayla dokun"
       }
     }
   },
@@ -621,5 +647,54 @@
     "truth": "{{word}}: {{meaning}} demek",
     "yes": "Doğru",
     "no": "Yanlış"
+  },
+  "pairs": {
+    "ask": "Kelimeyi eşiyle buluştur!",
+    "closed": "Kapalı kart {{n}}",
+    "match": "{{word}}: {{meaning}}",
+    "miss": "Eş değil, yerlerini aklında tut!"
+  },
+  "fishing": {
+    "ask": "Duyduğun kelimeyi yakala!",
+    "listen": "Kelimeyi dinle",
+    "fled": "O balık kaçtı! Kelime: {{word}}",
+    "caught": "{{word}}: {{meaning}}",
+    "gone": "{{meaning}}, kaçtı"
+  },
+  "treasure": {
+    "ask": {
+      "en": "İngilizcesini bul, sandığı aç!",
+      "tr": "Türkçesini bul, sandığı aç!"
+    },
+    "unknown": "boş",
+    "wrong": "{{letter}} bu kelimede yok",
+    "fits": "{{letter}} yerine oturdu!",
+    "hint": "Parlayan harfi dene!",
+    "open": "Sandık açıldı: {{word}}"
+  },
+  "odd": {
+    "ask": "Hangisi diğerlerinden farklı?",
+    "again": "O da onlardan biri. Bir daha bak!",
+    "rest": {
+      "animals": "Diğerleri hayvan!",
+      "food": "Diğerleri yiyecek ve içecek!",
+      "clothes": "Diğerleri giysi!",
+      "body": "Diğerleri vücudumuzdan!",
+      "vehicles": "Diğerleri taşıt!",
+      "toys": "Diğerleri oyuncak!",
+      "colors": "Diğerleri renk!",
+      "numbers": "Diğerleri sayı!",
+      "days": "Diğerleri gün!",
+      "months": "Diğerleri ay!",
+      "jobs": "Diğerleri meslek!",
+      "sports": "Diğerleri spor!"
+    }
+  },
+  "echo": {
+    "listen": "Şimdi dinle…",
+    "ask": "Sıra sende! Aynı sırayla dokun.",
+    "again": "Bir daha dinle, yapabilirsin!",
+    "grow": "Harika! Şimdi bir kelime daha geliyor.",
+    "replay": "Tekrar dinle"
   }
 }

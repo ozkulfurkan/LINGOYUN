@@ -71,6 +71,7 @@ import { buildQuestion } from '@/features/quiz/generate';
 import { seededRng, type Rng } from '@/features/quiz/rng';
 import { gradeFromVerdict, localDay, recordAnswer, type Grade } from '@/features/srs';
 import { playFeedback } from '@/lib/feedback';
+import { goHome } from '@/lib/goHome';
 import { speak, stopSpeaking } from '@/lib/speech';
 import { themeName } from '@/lib/themeName';
 import { loadPath } from '@/storage/path';
@@ -607,7 +608,7 @@ function OutOfHearts({ onRefill }: { onRefill: () => void }) {
       footer={
         <View style={styles.footer}>
           <PrimaryButton label={t('path.outOfHearts.refill')} onPress={onRefill} />
-          <SecondaryButton label={t('path.passed.home')} onPress={() => router.replace('/')} />
+          <SecondaryButton label={t('path.passed.home')} onPress={() => goHome()} />
         </View>
       }
     >
@@ -738,7 +739,7 @@ function Passed({ nickname, themes, themeIndex, stepIndex, reward, mistakes, exa
               }
             />
           ) : null}
-          <SecondaryButton label={t('path.passed.home')} onPress={() => router.replace('/')} />
+          <SecondaryButton label={t('path.passed.home')} onPress={() => goHome()} />
         </View>
       }
     >

@@ -1,4 +1,3 @@
-import { router } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 import { StyleSheet } from 'react-native';
 
@@ -12,6 +11,7 @@ import {
   setActiveProfile,
   useProfiles,
 } from '@/features/profiles';
+import { goHome } from '@/lib/goHome';
 import { space, stroke, touchTarget, useTheme } from '@/theme';
 
 const ART = { mini: MiniArt, kid: KidArt, adult: AdultArt } as const;
@@ -28,7 +28,7 @@ export default function WhoIsPlayingScreen() {
   const pick = (id: string) => {
     profilesStore.update((s) => setActiveProfile(s, id));
     markProfileChosen();
-    router.replace('/');
+    goHome();
   };
 
   return (

@@ -23,6 +23,7 @@ import {
   type Profile,
   type ProfileError,
 } from '@/features/profiles';
+import { goHome } from '@/lib/goHome';
 import { useGateAllowed } from '@/lib/useGateAllowed';
 import { space } from '@/theme';
 
@@ -113,7 +114,7 @@ function Ready({ child }: { child: Profile }) {
     markProfileChosen();
     closeGate();
     // Home sends a new 7–12 profile to self-assessment and the placement test.
-    router.replace('/');
+    goHome();
   };
 
   return (

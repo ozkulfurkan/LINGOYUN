@@ -3,6 +3,7 @@ import { useCallback, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { StyleSheet, View } from 'react-native';
 
+import { StoryArt } from '@/components/art/StoryArt';
 import { CloseButton } from '@/components/GameChrome';
 import { CheckMark } from '@/components/illustrations';
 import { PressScale } from '@/components/PressScale';
@@ -125,6 +126,7 @@ function StoryRow({ story, read }: { story: Story; read: boolean }) {
         },
       ]}
     >
+      <StoryArt id={story.id} size={touchTarget.mini * 1.35} />
       <View style={styles.grow}>
         <ThemedText variant="option">{story.title}</ThemedText>
         <ThemedText color="textMuted">{story.nativeTitle}</ThemedText>

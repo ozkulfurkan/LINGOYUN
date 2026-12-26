@@ -1,4 +1,4 @@
-import { Redirect, router, useLocalSearchParams } from 'expo-router';
+import { Redirect, useLocalSearchParams } from 'expo-router';
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 
@@ -17,6 +17,7 @@ import {
   type ProfileError,
   type ProfileType,
 } from '@/features/profiles';
+import { goHome } from '@/lib/goHome';
 
 const ART = { mini: MiniArt, kid: KidArt, adult: AdultArt } as const;
 
@@ -33,7 +34,7 @@ export default function AgeGroupScreen() {
     const result = profilesStore.update((state, deps) =>
       addProfile(state, { nickname, type, courseId: defaultCourseId(i18n.language) }, deps),
     );
-    if (result.ok) router.replace('/');
+    if (result.ok) goHome();
     else setError(result.error);
   };
 

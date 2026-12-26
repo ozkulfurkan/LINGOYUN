@@ -20,6 +20,7 @@ import {
   useProfiles,
   type Profile,
 } from '@/features/profiles';
+import { goHome } from '@/lib/goHome';
 import { manageSubscription } from '@/lib/purchases';
 import { useAccess } from '@/lib/useAccess';
 import { useGateAllowed } from '@/lib/useGateAllowed';
@@ -48,7 +49,7 @@ function SettingsBody() {
 
   const close = () => {
     closeGate();
-    router.replace('/');
+    goHome();
   };
 
   return (
