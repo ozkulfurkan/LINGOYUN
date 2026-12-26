@@ -9,7 +9,7 @@ export type AppearancePreference = 'system' | 'light' | 'dark';
 /**
  * Picks the theme for the active profile.
  * - mini / kid → kids theme ("Oyun Hamuru"), always light.
- * - adult → Sözlük light or Gece Nehri dark, following the preference or,
+ * - adult → Sırlı Çini light or dark, following the preference or,
  *   for "system", the device colour scheme (light when unknown).
  * - no profile yet (first launch) → kids theme.
  */

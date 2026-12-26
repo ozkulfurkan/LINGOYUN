@@ -305,6 +305,24 @@ Etiketler: **BULUT** (bulutta doğrulanabilir) · **CİHAZ** (gerçek cihaz test
     6. Deneme başlatılmamış yeni bir profille bir oturum bitir, ana ekrana dön: kilit ekranı görünmeli.
     7. Düşük seviye bir Android telefonda balonlar takılmadan süzülüyor mu, gölgeler doğru çiziliyor mu (SVG süzgeci)?
 
+- [~] **LNG-48** CİHAZ — 7–12 ve yetişkin modunda seviye dengesi, yeni etkinlikler, yetişkin teması v2 (Furkan, 2026-12-26: "seviyeler dengeli dağılmıyor… yeni etkinlikler… yetişkin modu çok kasvetli").
+  - **Seviye dengesi:** Cümle zorluğu artık temanın bandına bağlı. L1, L2, A1 ve A2'de en zor cümle 2. kademe (A1'e 16–23 kelimelik B1 cümleleri gelmiyordu artık). 3. kademe L3 ve B1+ için. Temanın kelimelerini kullanan cümleler önce soruluyor (selamlaşma adımında "Kızım her gün kitap okuyor" yerine selamlaşma cümleleri).
+  - **Yeni etkinlikler** (dil uygulamalarında yaygın türler, kendi tasarımımızla):
+    - **Eşleri bul:** 5 İngilizce kelime ile Türkçe anlamları iki sütunda. Yanlış eş tahtada 1 can götürür.
+    - **Boşluğu doldur:** Türkçe anlamı verilen İngilizce cümlede eksik kelimeyi 3 şıktan seç. Yanlış şıklar cümlede geçmeyen, aynı türden kelimeler.
+    - Adım hâlâ 18 soru: 10 kelime, 1 eşleştirme, 3 yazma, 2 dinleme, 1 boşluk + 1 cümle kurma. Sınavda 2 dinleme, 1 eşleştirme.
+  - **Mantıksız soru önlemi:** Eşleştirmede aynı anlamlı iki kelime ("he"/"she" → "o") aynı tahtaya konmaz. Boşlukta cümlede geçen ya da cevapla aynı yazılan şık çıkmaz.
+  - **Yetişkin teması v2 "Sırlı Çini"** (grafiker): bisküvi zemin, kiremit buton, İznik turkuazı doğru, kobalt ikincil; koyu mod parlak kobalt. Başlıklar Bricolage Grotesque. 3 yön önizlemesi: `docs/art-direction/adult-direction-{1,2,3}.png`. Furkan'ın onayı bekleniyor; 2 veya 3 seçilirse yalnızca tema token'ları değişir.
+  - Açık: seviye bantları hâlâ dengesiz (yetişkin B1'de 2 tema, B2/C1 yok; kid L3'te 5 tema). Yeni temalar için içerik partisi gerekiyor (oyun-muhendisi + ceviri-editoru), ayrı madde olarak önerildi.
+  - **Cihazda nasıl test edilir:**
+    1. Yeni font paketi eklendi: yeni development build al (`eas build --profile development`).
+    2. Yetişkin profiliyle bir adım oyna: 10 kelimeden sonra "Eşleri bul" tahtası gelmeli. Yanlış eşte kartlar sallanmalı, 1 can gitmeli; ikinci yanlış can götürmemeli.
+    3. Sona doğru "Boşluğu doldur": doğru şıkta boşluk dolmalı ve tam cümle sesli okunmalı.
+    4. Çocuk (7–12) profilinde aynısı; Türkçe yönergeler okunmalı, eşleştirmede ses kelimeyi söylemeli.
+    5. A1 profilinde zorluk yükselse bile cümleler 12 kelimeyi geçmemeli.
+    6. Ayarlardan açık/koyu modu değiştir: ana ekran, soru ekranı, ödeme ekranı okunaklı mı, gölge kenarları iOS ve Android'de düzgün mü?
+    7. VoiceOver/TalkBack: eşleştirme kartları "seçildi / eşi bulundu" demeli.
+
 ## Faz 7 — Yayın
 
 - [x] **LNG-35** BULUT — Gizlilik politikası taslağı (KVKK, COPPA, GDPR-K), mağaza metinleri TR + EN.

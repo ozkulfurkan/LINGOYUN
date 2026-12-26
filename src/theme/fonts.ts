@@ -14,6 +14,8 @@ export const FONT_ASSETS = {
   'Fraunces-SemiBoldItalic': require('@expo-google-fonts/fraunces/600SemiBold_Italic/Fraunces_600SemiBold_Italic.ttf'),
   'InterTight-Regular': require('@expo-google-fonts/inter-tight/400Regular/InterTight_400Regular.ttf'),
   'InterTight-Medium': require('@expo-google-fonts/inter-tight/500Medium/InterTight_500Medium.ttf'),
+  'BricolageGrotesque-Bold': require('@expo-google-fonts/bricolage-grotesque/700Bold/BricolageGrotesque_700Bold.ttf'),
+  'BricolageGrotesque-ExtraBold': require('@expo-google-fonts/bricolage-grotesque/800ExtraBold/BricolageGrotesque_800ExtraBold.ttf'),
   'InterTight-SemiBold': require('@expo-google-fonts/inter-tight/600SemiBold/InterTight_600SemiBold.ttf'),
 } as const;
 
