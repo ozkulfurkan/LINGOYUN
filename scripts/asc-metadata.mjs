@@ -40,6 +40,7 @@ const REVIEW = {
     'No account or sign-in. The app opens with profile creation: choose "Adult", answer the self-assessment and the short placement test; the family plans (paywall) appear after the result.',
     'Free trial: on iOS the 7-day free trial is the free non-consumable "7-Day Free Trial" (App Review Guideline 3.1.1). It never renews or charges; afterwards a monthly or yearly auto-renewable family subscription is offered.',
     'Parental gate: while a child profile (ages 2-7 or 7-12) is active, settings and purchases sit behind a multiplication question written in words (for example "yedi çarpı sekiz" = 56). The adult profile opens them directly.',
+    'Plans at any time: adult profile > Settings > Abonelik (Subscription) > Paketleri gör. The level exam ("Ücretsiz seviye sınavı") on the first screen is free and needs no profile or subscription.',
     'Child profiles are created from Settings > "Çocuğum için profil oluştur". All data stays on the device; no ads, no tracking.',
   ].join('\n\n'),
 };
@@ -62,12 +63,15 @@ const AGE_RATING = {
   violenceRealisticProlongedGraphicOrSadistic: 'NONE',
   advertising: false,
   ageAssurance: false,
+  datingAndRelationships: false,
   gambling: false,
   healthOrWellnessTopics: false,
   lootBox: false,
   messagingAndChat: false,
   parentalControls: true,
+  sharedLocation: false,
   socialMedia: false,
+  socialMediaAgeRestricted: false,
   unrestrictedWebAccess: false,
   userGeneratedContent: false,
 };
