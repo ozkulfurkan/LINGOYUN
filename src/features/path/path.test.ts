@@ -27,6 +27,10 @@ import {
   refillAnswer,
   SENTENCES_PER_STEP,
   setDifficulty,
+  bandAt,
+  moveToBand,
+  pathBands,
+  STEP_MIX,
   startPath,
   startRefill,
   startStepSession,
@@ -94,6 +98,33 @@ describe('buildStep', () => {
       expect(count(items, 'blank')).toBe(1);
     },
   );
+
+  it('asks to produce more as the difficulty rises, never more questions', () => {
+    for (const difficulty of [1, 2, 3] as const) {
+      for (const stepIndex of [0, 1, 2, 3]) {
+        const items = build({ difficulty, stepIndex });
+        const mix = STEP_MIX[difficulty];
+        expect(items).toHaveLength(QUESTIONS_PER_STEP);
+        expect(count(items, 'choice')).toBe(mix.choices);
+        expect(count(items, 'typing')).toBe(mix.typing);
+        expect(count(items, 'sentence', 'blank')).toBe(mix.sentences);
+        // Every word of the step is still asked on its own.
+        const asked = items
+          .filter((i) => i.kind === 'choice' || i.kind === 'typing')
+          .map((i) => i.conceptId);
+        expect(new Set(asked)).toEqual(new Set(stepWords(restaurant, stepIndex)));
+        // No sentence twice.
+        const sentences = items.filter((i) => i.kind === 'sentence' || i.kind === 'blank');
+        expect(new Set(sentences.map((i) => i.conceptId)).size).toBe(sentences.length);
+      }
+    }
+  });
+
+  it('asks for the English word in every choice at the hardest setting', () => {
+    for (const item of build({ difficulty: 3 })) {
+      if (item.kind === 'choice') expect(item.question.direction).toBe('nativeToTarget');
+    }
+  });
 
   it('types only words met earlier in the same step, in English', () => {
     const items = build({ stepIndex: 1 });
@@ -357,6 +388,36 @@ describe('path progress', () => {
     expect(adult[a2.themeIndex].band).toBe('A2');
     expect(adult[a2.themeIndex - 1].band).toBe('A1');
     expect(a2.difficulty).toBe(2);
+  });
+
+  it('starts above the top level at the beginning of the top level', () => {
+    const c1 = startPath(adult, scale.adult, 'C1');
+    expect(adult[c1.themeIndex].band).toBe(adult.at(-1)!.band);
+    expect(adult[c1.themeIndex - 1].band).not.toBe(adult.at(-1)!.band);
+  });
+
+  it('changes level, and comes back to where the level was left', () => {
+    const at = { ...start, themeIndex: 1, stepIndex: 3, difficulty: 3 as const };
+    const up = moveToBand(at, adult, scale.adult, 'B2');
+    expect(bandAt(adult, up.themeIndex)).toBe('B2');
+    expect(up).toMatchObject({ stepIndex: 0, difficulty: 3, lastMistakes: [] });
+    // Playing on and storing keep the bookmark.
+    const later = parsePathProgress(
+      JSON.parse(JSON.stringify(passStep(up, { mistakes: [], perfect: false }))),
+    )!;
+    const back = moveToBand(later, adult, scale.adult, 'A1');
+    expect(back).toMatchObject({ themeIndex: 1, stepIndex: 3 });
+    expect(moveToBand(back, adult, scale.adult, 'B2')).toMatchObject({
+      themeIndex: up.themeIndex,
+      stepIndex: 1,
+    });
+    expect(moveToBand(at, adult, scale.adult, 'A1')).toBe(at);
+    expect(pathBands(adult)).toEqual(['A1', 'A2', 'B1', 'B2']);
+  });
+
+  it('drops broken bookmarks', () => {
+    const p = parsePathProgress({ ...start, bookmarks: { A1: { themeIndex: -1 }, B1: 4 } });
+    expect(p).toEqual(start);
   });
 
   it('moves step by step, then to the next theme after the exam', () => {

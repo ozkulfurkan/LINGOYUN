@@ -1,3 +1,4 @@
+import { router } from 'expo-router';
 import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Share, StyleSheet, View } from 'react-native';
@@ -16,6 +17,7 @@ import { talkNarration } from '@/content/exam/audio';
 import {
   answerExam,
   beginSection,
+  courseBandFor,
   examProgress,
   examResult,
   GAP,
@@ -33,8 +35,9 @@ import {
 import { findCourse, type LanguageCode } from '@/features/languages';
 import { defaultCourseId } from '@/features/onboarding/flow';
 import { seededRng } from '@/features/quiz/rng';
+import { useActiveProfile } from '@/features/profiles';
+import { changeLevel } from '@/lib/changeLevel';
 import { goHome } from '@/lib/goHome';
-import { levelName } from '@/lib/levelName';
 import { narrate, readAloud, stopSpeaking } from '@/lib/speech';
 import { saveExamRecord } from '@/storage/exam';
 import { space, stroke, touchTarget, useTheme } from '@/theme';
@@ -79,7 +82,7 @@ function Run({ onAgain }: { onAgain: () => void }) {
     setState(nextState);
     if (nextState.done && !record) {
       const r = toRecord(examResult(nextState), Date.now());
-      saveExamRecord(r);
+      saveExamRecord(r, nextState.mistakes);
       setRecord(r);
     }
   };
@@ -95,7 +98,9 @@ function Run({ onAgain }: { onAgain: () => void }) {
   // Leaving the test stops a talk being read.
   useEffect(() => stopSpeaking, []);
 
-  if (record) return <Result record={record} onAgain={onAgain} />;
+  if (record) {
+    return <Result record={record} mistakes={state.mistakes.length} onAgain={onAgain} />;
+  }
   if (state.done || !state.current) return null;
 
   const section = SECTIONS[state.section];
@@ -326,15 +331,32 @@ function Question({
   );
 }
 
-function Result({ record, onAgain }: { record: ExamRecord; onAgain: () => void }) {
+function Result({
+  record,
+  mistakes,
+  onAgain,
+}: {
+  record: ExamRecord;
+  mistakes: number;
+  onAgain: () => void;
+}) {
   const { t } = useTranslation();
+  const profile = useActiveProfile();
   const { colors, radii } = useTheme();
   const name = t(`levels.cefr.${record.level}`);
+  /**
+   * A grown-up's path moves to this level. Without a profile, or while a child
+   * plays, nothing moves: onboarding offers the result to a new grown-up.
+   */
+  const learn = () => {
+    if (profile?.type === 'adult') changeLevel(profile, courseBandFor(record.level));
+    goHome();
+  };
   return (
     <Screen
       footer={
         <View style={styles.footer}>
-          <PrimaryButton label={t('levelTest.result.learn')} onPress={() => goHome()} />
+          <PrimaryButton label={t('levelTest.result.learn')} onPress={learn} />
           <SecondaryButton
             label={t('levelTest.result.share')}
             onPress={() =>
@@ -362,7 +384,10 @@ function Result({ record, onAgain }: { record: ExamRecord; onAgain: () => void }
           ]}
         >
           <ThemedText variant="word" color="onSurfaceInverse" accessibilityRole="header">
-            {levelName(t, record.level)}
+            {record.level}
+          </ThemedText>
+          <ThemedText variant="title" color="onSurfaceInverse" style={styles.centered}>
+            {name}
           </ThemedText>
           <ThemedText color="onSurfaceInverse">
             {t('levelTest.result.score', { score: record.score })}
@@ -398,6 +423,12 @@ function Result({ record, onAgain }: { record: ExamRecord; onAgain: () => void }
           </View>
         </View>
       ))}
+      {mistakes > 0 ? (
+        <SecondaryButton
+          label={t('levelTest.review.open', { count: mistakes })}
+          onPress={() => router.push('/level-test/review')}
+        />
+      ) : null}
       <ThemedText variant="caption" color="textMuted">
         {t('levelTest.result.note')}
       </ThemedText>
@@ -422,4 +453,5 @@ const styles = StyleSheet.create({
   track: { height: space.sm, overflow: 'hidden' },
   fill: { height: '100%' },
   grow: { flex: 1 },
+  centered: { textAlign: 'center' },
 });

@@ -5,10 +5,15 @@ import { renderRouter } from 'expo-router/testing-library';
 
 import LevelTestLayout from '@/app/level-test/_layout';
 import LevelTestIntro from '@/app/level-test/index';
+import LevelTestReview from '@/app/level-test/review';
 import LevelTestRun from '@/app/level-test/run';
 import { examBank } from '@/content/exam';
+import { pathOf } from '@/content';
+import { content } from '@/content/bundle';
+import { addProfile, profilesStore, setCourseLevel } from '@/features/profiles';
 import i18n from '@/i18n';
-import { loadExamRecord } from '@/storage/exam';
+import { loadExamMistakes, loadExamRecord } from '@/storage/exam';
+import { loadPath } from '@/storage/path';
 import { storage } from '@/storage/storage';
 
 jest.mock('expo-speech', () => ({
@@ -20,6 +25,8 @@ const ROUTES = {
   'level-test/_layout': LevelTestLayout,
   'level-test/index': LevelTestIntro,
   'level-test/run': LevelTestRun,
+  'level-test/review': LevelTestReview,
+  index: () => null,
 };
 const flush = () => act(() => Promise.resolve());
 
@@ -86,13 +93,42 @@ describe('free level test', () => {
   it('places a learner who knows nothing at A1 and saves the result', async () => {
     await renderRouter(ROUTES, { initialUrl: '/level-test/run' });
     await playThrough(false);
-    expect(screen.getByText('A1 · Başlangıç')).toBeTruthy();
+    expect(screen.getByText('A1')).toBeTruthy();
+    expect(screen.getByText('Başlangıç')).toBeTruthy();
     expect(loadExamRecord()?.level).toBe('A1');
+
+    // Every answer was wrong: the review lists them with the right ones.
+    const count = loadExamMistakes().length;
+    expect(count).toBeGreaterThan(20);
+    await fireEvent.press(screen.getByLabelText(`Yanlış cevaplarını gör (${count})`));
+    await flush();
+    expect(screen.getByText('Yanlış cevapların')).toBeTruthy();
+    expect(screen.getAllByText(/^✓ Doğrusu: /)).toHaveLength(count);
+    expect(screen.queryByLabelText('Metni gizle')).toBeNull();
+    await fireEvent.press(screen.getAllByLabelText('Metni göster')[0]);
+    expect(screen.getByLabelText('Metni gizle')).toBeTruthy();
+    await fireEvent.press(screen.getByLabelText('Geri dön'));
+    await flush();
+    expect(screen.getByLabelText('Bu seviyeden öğrenmeye başla')).toBeTruthy();
   });
 
-  it('places a learner who answers everything right at C1 or C2', async () => {
+  it('moves a grown-up on theme 2 to the level of the result', async () => {
+    const added = profilesStore.update((s, deps) =>
+      addProfile(s, { nickname: 'Deniz', type: 'adult', courseId: 'tr-en' }, deps),
+    );
+    if (!added.ok) throw new Error('no profile');
+    const id = added.value.activeId!;
+    profilesStore.update((s) => setCourseLevel(s, id, 'A1'));
     await renderRouter(ROUTES, { initialUrl: '/level-test/run' });
     await playThrough(true);
     expect(['C1', 'C2']).toContain(loadExamRecord()?.level);
+    expect(screen.queryByLabelText(/Yanlış cevap/)).toBeNull();
+    await fireEvent.press(screen.getByLabelText('Bu seviyeden öğrenmeye başla'));
+
+    const profile = profilesStore.getState().profiles.find((p) => p.id === id)!;
+    const themes = pathOf(content, 'tr-en', 'adult');
+    // The course's top level is B2 for now: its first theme.
+    expect(themes[loadPath(profile).themeIndex].id).toBe('adult.meetings');
+    expect(profile.courses['tr-en']?.level).toBe('B2');
   });
 });

@@ -46,6 +46,17 @@ export type ListeningPassage = {
   questions: ExamQuestion[];
 };
 
+/** A question answered wrong or left open; the texts stay in the bank. */
+export type ExamMistake = {
+  section: ExamSection;
+  /** Id of the single question, text or talk. */
+  unit: string;
+  /** Index of the question inside its text or talk; 0 for a single question. */
+  index: number;
+  /** The option picked, or null ("I don't know" or out of time). */
+  choice: string | null;
+};
+
 export type ExamBank = {
   structure: StructureItem[];
   reading: ReadingPassage[];

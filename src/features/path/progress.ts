@@ -12,16 +12,26 @@ export type PathProgress = {
   difficulty: Difficulty;
   /** Steps passed in a row without losing a heart. */
   perfectRun: number;
+  /** Where the learner left each other level, to go on there when coming back. */
+  bookmarks?: Readonly<Record<string, Bookmark>>;
 };
+
+export type Bookmark = { themeIndex: number; stepIndex: number };
 
 /** Perfect steps in a row that make the content harder. */
 export const PERFECT_STEPS_TO_HARDER = 2;
 
-/** The first theme of a band (or the first harder one); 0 when there is none. */
+/** The first theme of a band (or the first harder one, or of the hardest band there is). */
 export function firstThemeOfBand(themes: readonly Theme[], scale: readonly string[], band: string) {
   const want = scale.indexOf(band);
   const i = themes.findIndex((t) => scale.indexOf(t.band) >= want);
-  return i < 0 ? Math.max(0, themes.length - 1) : i;
+  if (i >= 0) return i;
+  // Above the course's top level: the start of that level, not its last theme.
+  const top = themes.at(-1)?.band;
+  return Math.max(
+    0,
+    themes.findIndex((t) => t.band === top),
+  );
 }
 
 /** Starting point for a placed learner: the first theme of the band. */
@@ -66,6 +76,46 @@ export function passStep(
     lastMistakes: examDone ? [] : [...mistakes],
     difficulty,
     perfectRun: harder ? 0 : perfectRun,
+    ...(p.bookmarks ? { bookmarks: p.bookmarks } : {}),
+  };
+}
+
+/** The band a position is in; a finished path counts as its last band. */
+export function bandAt(themes: readonly Theme[], themeIndex: number): string | undefined {
+  return themes[Math.min(themeIndex, themes.length - 1)]?.band;
+}
+
+/** The levels a path really has, easiest first. */
+export function pathBands(themes: readonly Theme[]): string[] {
+  return [...new Set(themes.map((t) => t.band))];
+}
+
+/**
+ * Moves the learner to another level (their own choice, or an exam result): to
+ * where they left it, else its first theme. The place left behind is kept.
+ */
+export function moveToBand(
+  p: PathProgress,
+  themes: readonly Theme[],
+  scale: readonly string[],
+  wanted: string,
+): PathProgress {
+  const first = firstThemeOfBand(themes, scale, wanted);
+  const band = themes[first]?.band;
+  const from = bandAt(themes, p.themeIndex);
+  if (!band || !from || band === from) return p;
+  const kept = p.bookmarks?.[band];
+  const back = kept && bandAt(themes, kept.themeIndex) === band ? kept : null;
+  return {
+    themeIndex: back?.themeIndex ?? first,
+    stepIndex: back?.stepIndex ?? 0,
+    lastMistakes: [],
+    difficulty: p.difficulty,
+    perfectRun: 0,
+    bookmarks: {
+      ...p.bookmarks,
+      [from]: { themeIndex: p.themeIndex, stepIndex: p.stepIndex },
+    },
   };
 }
 
@@ -103,5 +153,21 @@ export function parsePathProgress(data: unknown): PathProgress | null {
       : [],
     difficulty: d.difficulty as Difficulty,
     perfectRun: int(d.perfectRun) ? (d.perfectRun as number) : 0,
+    ...parseBookmarks(d.bookmarks),
   };
+}
+
+function parseBookmarks(data: unknown): Pick<PathProgress, 'bookmarks'> {
+  if (typeof data !== 'object' || data === null) return {};
+  const good = Object.entries(data).filter(
+    ([, b]) =>
+      typeof b === 'object' &&
+      b !== null &&
+      Number.isInteger(b.themeIndex) &&
+      b.themeIndex >= 0 &&
+      Number.isInteger(b.stepIndex) &&
+      b.stepIndex >= 0 &&
+      b.stepIndex <= EXAM_STEP,
+  );
+  return good.length > 0 ? { bookmarks: Object.fromEntries(good) } : {};
 }

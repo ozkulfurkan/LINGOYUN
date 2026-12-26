@@ -12,6 +12,7 @@ import {
 import type {
   Cefr,
   ExamBank,
+  ExamMistake,
   ExamQuestion,
   ExamSection,
   ListeningPassage,
@@ -49,6 +50,8 @@ export type ExamState = {
   /** Units (items or passages) finished in the current section. */
   units: number;
   responses: Record<ExamSection, Response[]>;
+  /** Shown to the learner after the exam, in the order asked. */
+  mistakes: ExamMistake[];
   used: string[];
   current: Shown | null;
   /** When the current section began (ms). */
@@ -114,11 +117,21 @@ function unitId(shown: Shown & { id?: string }): string {
   return shown.passage ? shown.passage.id : (shown.id ?? '');
 }
 
+function missed(shown: Shown, choice: number | null): ExamMistake {
+  return {
+    section: shown.section,
+    unit: unitId(shown),
+    index: shown.index,
+    choice: choice === null ? null : (shown.question.options[choice] ?? null),
+  };
+}
+
 export function startExam(bank: ExamBank, rng: Rng, now: number): ExamState {
   const state: ExamState = {
     section: 0,
     units: 0,
     responses: { structure: [], reading: [], listening: [] },
+    mistakes: [],
     used: [],
     current: null,
     sectionStart: now,
@@ -165,7 +178,8 @@ export function answerExam(
     ...state.responses,
     [shown.section]: [...state.responses[shown.section], response],
   };
-  const next = { ...state, responses };
+  const mistakes = response.right ? state.mistakes : [...state.mistakes, missed(shown, choice)];
+  const next = { ...state, responses, mistakes };
   const questions = shown.passage?.questions ?? [];
   if (shown.passage && shown.index + 1 < questions.length) {
     const index = shown.index + 1;
@@ -200,7 +214,9 @@ export function timeUp(state: ExamState, bank: ExamBank, rng: Rng, now: number):
     right: false,
   }));
   const responses = { ...state.responses, [section]: [...state.responses[section], ...wrong] };
-  return closeSection({ ...state, responses }, bank, rng, now);
+  // Only the question on screen was seen; the ones never reached are not listed.
+  const mistakes = shown ? [...state.mistakes, missed(shown, null)] : state.mistakes;
+  return closeSection({ ...state, responses, mistakes }, bank, rng, now);
 }
 
 export type Band = { theta: number; se: number; level: Cefr; score: number };

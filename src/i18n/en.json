@@ -69,7 +69,8 @@
         "some": "A few words and phrases",
         "mid": "I understand everyday conversations",
         "good": "I can speak comfortably"
-      }
+      },
+      "fromExam": "Start from my test result: {{level}}"
     }
   },
   "levels": {
@@ -202,10 +203,14 @@
       "2": "Medium",
       "3": "Hard",
       "title": "Difficulty",
-      "body": "It adjusts as you play; you can also pick it here."
+      "body": "Hard asks you to write more words and build longer sentences; easy gives more multiple choice. It also adjusts as you play."
     },
     "addChild": "Create a profile for my child",
-    "adult": "Adult"
+    "adult": "Adult",
+    "level": {
+      "title": "Level",
+      "body": "You can move to another level. Your place in this one is kept."
+    }
   },
   "typing": {
     "hintWord": "Type it in {{language}}",
@@ -583,6 +588,18 @@
       "shareText": "I got {{level}} ({{name}}) with {{score}}/100 on the LINGOYUN English level test. Try it for free!",
       "again": "Take the test again",
       "home": "Back to home"
+    },
+    "review": {
+      "open_one": "See your wrong answer ({{count}})",
+      "open_other": "See your wrong answers ({{count}})",
+      "title": "Your wrong answers",
+      "body": "Under each question you see your answer and the right one.",
+      "yours": "Your answer: {{answer}}",
+      "right": "Right answer: {{answer}}",
+      "skipped": "You did not answer this question.",
+      "showText": "Show the text",
+      "hideText": "Hide the text",
+      "back": "Go back"
     }
   },
   "arcade": {

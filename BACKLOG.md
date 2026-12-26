@@ -454,6 +454,20 @@ Etiketler: **BULUT** (bulutta doğrulanabilir) · **CİHAZ** (gerçek cihaz test
     2. 2. veya 3. aşamada "Harfleri sırala": iki kez yanlış harfe bas, doğru harf parlamalı.
     3. Harfler çocuğun parmağına yeterince büyük mü, kelimeler zor geliyor mu?
 
+- [~] **LNG-62** CİHAZ — Seviye sınavı ve zorluk (Furkan, 2026-12-27, dört istek).
+  - ✅ Boşluk doldurmada boşluk artık renkli çizgi (bkz. BUG-3); karşılıklı konuşmalarda A ve B ayrı satırda.
+  - ✅ Sınav sonunda "Yanlış cevaplarını gör": her soru, verilen cevap, doğrusu; okuma ve dinlemede metin açılabilir. Sınavın giriş sayfasından da açılır (yalnızca son sınav).
+  - ✅ "Bu seviyeden öğrenmeye başla" yetişkinin yolunu o seviyenin ilk temasına taşır (B2 → 34. tema). Önceden yalnızca ana sayfaya dönüyordu. C1 ve C2 için kursun en üst seviyesi (şimdilik B2). Profil yoksa sonuç, yeni yetişkin profilinde "Sınav sonucumla başla" kartı olarak çıkar.
+  - ✅ Ayarlar → "Seviye": A1–B2 arasında geçiş (çocukta seviyeler); bırakılan yer saklanır.
+  - ✅ "Zorluk" artık adımın yapısını değiştirir (18 soru sabit): kolay 10 seçmeli + 3 yazma + 2 cümle; orta 8 + 4 + 3; zor 5 + 6 + 4, seçmeliler hep Türkçe → İngilizce.
+  - Sonraki adım (Furkan karar verecek): C1 temaları ve yeni B2 temaları.
+  - Cihazda nasıl test edilir:
+    1. Sınavda boşluk doldurma sorusu: boşluk çizgi olarak görünmeli; satır başında ve sonunda da.
+    2. Sınavı bitir → "Yanlış cevaplarını gör" → bir okuma sorusunda "Metni göster" → "Geri dön" sonuca dönmeli.
+    3. "Bu seviyeden öğrenmeye başla" → harita sonucun seviyesinde açılmalı (B2 → 34. tema).
+    4. Ayarlar → Seviye: A1 seç, sonra yeniden B2: aynı yerden devam etmeli.
+    5. Zorluk "Zor": adımda daha çok yazma ve cümle kurma gelmeli.
+
 ## Faz 7 — Yayın
 
 - [x] **LNG-35** BULUT — Gizlilik politikası taslağı (KVKK, COPPA, GDPR-K), mağaza metinleri TR + EN.
@@ -473,6 +487,7 @@ Etiketler: **BULUT** (bulutta doğrulanabilir) · **CİHAZ** (gerçek cihaz test
 
 - BUG-1 (2026-11-13, ekran görüntülerinde görüldü): doğru cevaba dönen, dokunulmuş kartın yazısı iOS'ta pikselli (7–12 seçenek kartı, 2–7 kelime kartı). Olası sebep: kart basılıyken (küçülmüşken) gölgesi değişiyor ve iOS gölgeyi yazıyla birlikte düşük çözünürlükte yeniden çiziyor. Düzeltme denemesi: renk, kenar ve gölge yazının arkasında ayrı katmanda (`src/components/CardFace.tsx`; seçenek, resim ve kelime kartları). Cihazda (2026-11-13): 2–7 kelime kartı düzeldi; 7–12 seçenek kartı hâlâ bulanıktı. Fark: seçenekte doğru cevapta yazının rengi de değişiyor. Sebep büyük ihtimalle yazının animasyon sırasında yeniden çizilmesi; renk değişimi artık animasyon bitince (`src/lib/useSettled.ts`, `src/components/QuizOptions.tsx`). ✅ Furkan cihazda doğruladı (2026-11-13): yazılar net. Aynı düzeltmede seçenek yazısına iki yandan boşluk verildi, köşedeki ✓ işareti uzun kelimenin üstüne binmiyor.
 - BUG-2 (2026-12-26, Furkan cihazda gördü): "Kim saklandı?" oyununda yalnızca "Hangisi?" deniyor, cevap bulunamıyordu. Sebep: oyunun kendi sorusu henüz kaydedilmediği için yerine kayıtlı "Hangisi?" çalıyordu; neyin saklandığını kaçıran çocuk da yeniden bakamıyordu. Düzeltme: kaydı olmayan yönergeyi artık telefonun sesi okur (bütün 2–7 oyunları; `npm run voices` sonrası Emel'in sesi gelir). Çalıya ya da hoparlöre dokununca ve yanlış cevaptan sonra çalı 1,5 saniye çekilir, saklanan resim görünür. Cihazda doğrulanacak.
+- BUG-3 (2026-12-27, Furkan cihazda gördü): boşluk doldurma sorularında boşluk görünmüyordu (seviye sınavı, dil bilgisi, adımlar). Sebep: boşluk, altı çizili boşluk karakterleriydi; iOS bunların altını çizmiyor, satır sonunda da siliyor. Artık çizgi karakterleri (`src/components/GapSentence.tsx`). Cihazda doğrulanacak.
 - Commit öneki `LNG` olarak seçildi; değiştirmek istersen söyle.
 - Cihazda doğrulanacak (LNG-38): Hermes'te `\p{P}` düzenli ifadesi ve `String.normalize` çalışıyor mu? İlk cihaz derlemesinde, Türkçe ve İngilizce telefonda arayüz dilinin doğru seçildiği de kontrol edilecek.
 - Cihazda doğrulanacak (LNG-2): fontlar, kil gölgeleri ve koyu moda geçiş iPhone'da LNG-16 testiyle görüldü; Android'de bakılacak.

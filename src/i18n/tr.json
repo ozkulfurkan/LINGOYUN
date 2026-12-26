@@ -69,7 +69,8 @@
         "some": "Birkaç kelime ve kalıp biliyorum",
         "mid": "Günlük konuşmaları anlıyorum",
         "good": "Rahatça konuşabiliyorum"
-      }
+      },
+      "fromExam": "Sınav sonucumla başla: {{level}}"
     }
   },
   "levels": {
@@ -202,10 +203,14 @@
       "2": "Orta",
       "3": "Zor",
       "title": "Zorluk",
-      "body": "Oynadıkça kendiliğinden ayarlanır; buradan da seçebilirsin."
+      "body": "Zor seçince daha çok yazar, daha uzun cümle kurarsın; kolay seçince daha çok şık çıkar. Oynadıkça kendiliğinden de ayarlanır."
     },
     "addChild": "Çocuğum için profil oluştur",
-    "adult": "Yetişkin"
+    "adult": "Yetişkin",
+    "level": {
+      "title": "Seviye",
+      "body": "Başka bir seviyeye geçebilirsin. Bu seviyede kaldığın yer saklanır."
+    }
   },
   "typing": {
     "hintWord": "{{language}} karşılığını yaz",
@@ -583,6 +588,18 @@
       "shareText": "LINGOYUN İngilizce seviye sınavında {{level}} ({{name}}) çıktım, {{score}}/100. Sen de ücretsiz dene!",
       "again": "Sınavı tekrar çöz",
       "home": "Ana sayfaya dön"
+    },
+    "review": {
+      "open_one": "Yanlış cevabını gör ({{count}})",
+      "open_other": "Yanlış cevaplarını gör ({{count}})",
+      "title": "Yanlış cevapların",
+      "body": "Her sorunun altında senin cevabın ve doğrusu var.",
+      "yours": "Senin cevabın: {{answer}}",
+      "right": "Doğrusu: {{answer}}",
+      "skipped": "Bu soruyu cevaplamadın.",
+      "showText": "Metni göster",
+      "hideText": "Metni gizle",
+      "back": "Geri dön"
     }
   },
   "arcade": {

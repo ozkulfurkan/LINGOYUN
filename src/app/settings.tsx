@@ -10,7 +10,9 @@ import { SecondaryButton } from '@/components/SecondaryButton';
 import { ThemedText } from '@/components/ThemedText';
 import { ToggleRow } from '@/components/ToggleRow';
 import { closeGate } from '@/features/parental-gate';
-import { DIFFICULTIES, setDifficulty, type Difficulty } from '@/features/path';
+import { pathOf } from '@/content';
+import { content } from '@/content/bundle';
+import { bandAt, DIFFICULTIES, pathBands, setDifficulty, type Difficulty } from '@/features/path';
 import {
   canAddProfile,
   deleteProfile,
@@ -22,7 +24,9 @@ import {
   useProfiles,
   type Profile,
 } from '@/features/profiles';
+import { changeLevel } from '@/lib/changeLevel';
 import { goHome } from '@/lib/goHome';
+import { levelName } from '@/lib/levelName';
 import { manageSubscription } from '@/lib/purchases';
 import { useAccess } from '@/lib/useAccess';
 import { useGateAllowed } from '@/lib/useGateAllowed';
@@ -71,6 +75,8 @@ function SettingsBody() {
       />
 
       <SubscriptionPanel />
+
+      <LevelPicker />
 
       <DifficultyPicker />
 
@@ -140,6 +146,35 @@ function SubscriptionPanel() {
       ) : (
         <SecondaryButton label={t('subscription.plans')} onPress={() => router.push('/paywall')} />
       )}
+    </View>
+  );
+}
+
+/** The level the active profile learns at. Each level remembers where it was left. */
+function LevelPicker() {
+  const { t } = useTranslation();
+  const profile = useActiveProfile();
+  const themes =
+    profile && profile.type !== 'mini' ? pathOf(content, profile.courseId, profile.type) : [];
+  const [band, setBand] = useState(() =>
+    profile && themes.length > 0 ? bandAt(themes, loadPath(profile).themeIndex) : undefined,
+  );
+  if (!profile || !band) return null;
+
+  return (
+    <View style={styles.profile}>
+      <ThemedText variant="label" color="accentText">
+        {t('settings.level.title')}
+      </ThemedText>
+      <ThemedText color="textMuted">{t('settings.level.body')}</ThemedText>
+      {pathBands(themes).map((level) => (
+        <ChoiceCard
+          key={level}
+          title={levelName(t, level)}
+          selected={band === level}
+          onPress={() => setBand(changeLevel(profile, level) ?? band)}
+        />
+      ))}
     </View>
   );
 }

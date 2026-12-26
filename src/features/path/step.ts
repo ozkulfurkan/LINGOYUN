@@ -28,6 +28,21 @@ export const QUESTIONS_PER_STEP =
   WORDS_PER_STEP + TYPING_PER_STEP + LISTEN_PER_STEP + MATCH_PER_STEP + SENTENCES_PER_STEP;
 
 /**
+ * What a teaching step asks at each difficulty, always eighteen questions
+ * (LNG-62). Harder means less recognizing and more producing: fewer multiple
+ * choice, more words written and more sentences built. At 3 the choices are
+ * always asked Turkish → English. Each of the ten words is still asked: the
+ * ones without a choice question are met in the pairs, then written.
+ */
+export const STEP_MIX: Readonly<
+  Record<Difficulty, { choices: number; typing: number; sentences: number }>
+> = {
+  1: { choices: WORDS_PER_STEP, typing: TYPING_PER_STEP, sentences: SENTENCES_PER_STEP },
+  2: { choices: 8, typing: 4, sentences: 3 },
+  3: { choices: 5, typing: 6, sentences: 4 },
+};
+
+/**
  * The exam: 7 words (3 with letter tiles) + 5 typed + 2 listening + 1 pairs
  * board + 3 sentences = 18.
  */
@@ -153,6 +168,7 @@ export function buildStep(input: BuildInput): StepItem[] {
   const wrongWords = exam ? [] : mistakes.filter((id) => !isSentence(id));
   const wrongSentences = exam ? [] : mistakes.filter(isSentence);
 
+  const mix = STEP_MIX[difficulty];
   const taught = wordsUpTo(theme, stepIndex);
   let words: string[];
   let typed: string[];
@@ -170,11 +186,15 @@ export function buildStep(input: BuildInput): StepItem[] {
       rng,
     );
     words = [...words, ...filler].slice(0, WORDS_PER_STEP);
-    // Typed only after their multiple choice in this same step.
-    typed = shuffle(words, rng);
+    // Typed only after they were met in this same step: the words without a
+    // choice question first, so that every word is asked.
+    typed = [
+      ...shuffle(words.slice(mix.choices), rng),
+      ...shuffle(words.slice(0, mix.choices), rng),
+    ];
   }
-  const typingCount = exam ? EXAM_TYPING : TYPING_PER_STEP;
-  const sentenceCount = exam ? EXAM_SENTENCES : SENTENCES_PER_STEP;
+  const typingCount = exam ? EXAM_TYPING : mix.typing;
+  const sentenceCount = exam ? EXAM_SENTENCES : mix.sentences;
   // Wrong options come from the theme, so they share its subject.
   const distractors = theme.words;
 
@@ -184,7 +204,11 @@ export function buildStep(input: BuildInput): StepItem[] {
       courseId,
       conceptId,
       direction:
-        kind === 'listen' ? 'targetToNative' : rng() < 0.5 ? 'targetToNative' : 'nativeToTarget',
+        kind === 'listen'
+          ? 'targetToNative'
+          : difficulty < 3 && rng() < 0.5
+            ? 'targetToNative'
+            : 'nativeToTarget',
       distractorIds: distractors,
       rng,
     });
@@ -223,7 +247,7 @@ export function buildStep(input: BuildInput): StepItem[] {
   };
 
   const match = (ids: readonly string[]): StepItem | null => {
-    const board = buildMatch({ bundle, courseId, conceptIds: shuffle(ids, rng), rng });
+    const board = buildMatch({ bundle, courseId, conceptIds: ids, rng });
     return board ? { kind: 'match', conceptId: board.pairs[0].conceptId, board } : null;
   };
   const blank = (conceptId: string): StepItem | null => {
@@ -244,7 +268,7 @@ export function buildStep(input: BuildInput): StepItem[] {
 
   // 2. Words: the exam spells some of them with letter tiles.
   let tiles = exam ? EXAM_LETTER_QUESTIONS : 0;
-  for (const id of words) {
+  for (const id of exam ? words : words.slice(0, mix.choices)) {
     const tiled = tiles > 0 ? letters(id) : null;
     if (tiled) {
       tiles--;
@@ -253,7 +277,7 @@ export function buildStep(input: BuildInput): StepItem[] {
   }
 
   // 3. Pairs: the words just met, tapped with their meanings.
-  push(match(words));
+  push(match(exam ? shuffle(words, rng) : typed));
 
   // 4. Typing: words already met, written in English (letter tiles for kids).
   let typedSoFar = 0;
@@ -275,7 +299,8 @@ export function buildStep(input: BuildInput): StepItem[] {
 
   // 6. Sentences: the step's own, then any other of the theme's tier, then the band.
   // One of them is a gap to fill, in the first sentence that holds a taught word.
-  const ownStart = (exam ? Math.floor(rng() * 4) : stepIndex) * SENTENCES_PER_STEP;
+  const own = Math.max(1, themeSentences(theme, difficulty).length);
+  const ownStart = ((exam ? Math.floor(rng() * 4) : stepIndex) * mix.sentences) % own;
   const ordered = [
     ...sentencePool.slice(ownStart),
     ...shuffle(sentencePool.slice(0, ownStart), rng),

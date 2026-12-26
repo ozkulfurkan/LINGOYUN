@@ -5,9 +5,10 @@ import { StyleSheet, View } from 'react-native';
 import { CloseButton } from '@/components/GameChrome';
 import { PrimaryButton } from '@/components/PrimaryButton';
 import { Screen } from '@/components/Screen';
+import { SecondaryButton } from '@/components/SecondaryButton';
 import { ThemedText } from '@/components/ThemedText';
 import { PLAN, SECTIONS } from '@/features/exam';
-import { loadExamRecord } from '@/storage/exam';
+import { loadExamMistakes, loadExamRecord } from '@/storage/exam';
 import { space, stroke, useTheme } from '@/theme';
 
 /** Intro of the free proficiency test: what it has, how long, the rules (LNG-52). */
@@ -15,6 +16,7 @@ export default function LevelTestIntro() {
   const { t } = useTranslation();
   const { colors, radii } = useTheme();
   const last = loadExamRecord();
+  const mistakes = loadExamMistakes().length;
   return (
     <Screen
       footer={
@@ -67,6 +69,12 @@ export default function LevelTestIntro() {
         <ThemedText variant="label" color="accentText">
           {t('levelTest.last', { level: last.level, score: last.score })}
         </ThemedText>
+      ) : null}
+      {last && mistakes > 0 ? (
+        <SecondaryButton
+          label={t('levelTest.review.open', { count: mistakes })}
+          onPress={() => router.push('/level-test/review')}
+        />
       ) : null}
     </Screen>
   );
