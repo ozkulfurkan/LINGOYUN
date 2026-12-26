@@ -65,6 +65,8 @@ export type MotionTokens = {
   feedback: number;
   celebrate: number;
   screen: number;
+  /** One rise (or fall) of something floating, e.g. a balloon of the 2–7 games. */
+  float: number;
   spring: Spring;
 };
 

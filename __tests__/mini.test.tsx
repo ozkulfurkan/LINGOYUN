@@ -8,6 +8,7 @@ import AlbumScreen from '@/app/album';
 import HomeScreen from '@/app/index';
 import MiniGameScreen from '@/app/play/mini';
 import { content } from '@/content/bundle';
+import { SESSION_PLAN } from '@/features/games/mini';
 import { addProfile, deleteProfile, profilesStore } from '@/features/profiles';
 import i18n from '@/i18n';
 import { loadProgress } from '@/storage/progress';
@@ -117,10 +118,14 @@ async function playActivity() {
     await press(englishWord(target));
     await press(englishWord(target));
   } else {
-    await press(labelOf(lastSpoken()));
+    // The last match: in "find the shadow" the picture asked is shown on top too.
+    const matches = screen.getAllByLabelText(labelOf(lastSpoken()));
+    await fireEvent.press(matches[matches.length - 1]);
   }
   await press(i18n.t('mini.next'));
 }
+
+const SESSION_LENGTH = SESSION_PLAN.length;
 
 describe('ages 2–7: picture worlds (LNG-33)', () => {
   beforeEach(async () => {
@@ -178,23 +183,26 @@ describe('ages 2–7: picture worlds (LNG-33)', () => {
     startTestTrial();
     const id = seedMini();
     await renderRouter(ROUTES, { initialUrl: '/play/mini?world=animals' });
-    for (let i = 0; i < 8; i++) await playActivity();
+    for (let i = 0; i < SESSION_LENGTH; i++) await playActivity();
     expect(await screen.findByText(i18n.t('mini.done'))).toBeTruthy();
     expect(spoken()).toContain(i18n.t('mini.done'));
     expect(loadProgress(id).stats.sessions).toBe(1);
     expect(Object.keys(loadDeck(id, 'tr-en')).length).toBeGreaterThan(0);
     expect(screen.getByLabelText(i18n.t('mini.again'))).toBeTruthy();
     // Each instruction once per session; later activities only say the word.
-    for (const key of ['mini.listen', 'mini.basket', 'mini.read'] as const) {
+    for (const key of ['mini.basket', 'mini.read'] as const) {
       expect(spoken().filter((text) => text === i18n.t(key))).toHaveLength(1);
     }
+    // "Which one?" starts listen, shadow and balloon until their own lines are recorded.
+    expect(spoken().filter((text) => text === i18n.t('mini.listen'))).toHaveLength(3);
   });
 
   it('find the word: a tap reads a word, a second tap answers; a miss never says the answer', async () => {
     startTestTrial();
     seedMini();
     await renderRouter(ROUTES, { initialUrl: '/play/mini?world=animals' });
-    await playActivity(); // the session opens with "which one?"
+    // Picture games come first; the reading game is later in the session.
+    while (!readTarget()) await playActivity();
     const target = readTarget()!;
     expect(spoken()).toContain(i18n.t('mini.read'));
     const other = screen
@@ -223,7 +231,7 @@ describe('ages 2–7: picture worlds (LNG-33)', () => {
     seedMini();
     await renderRouter(ROUTES, { initialUrl: '/' });
     await press(i18n.t('mini.worldLabel', { world: i18n.t('mini.worlds.nature') }));
-    for (let i = 0; i < 8; i++) await playActivity();
+    for (let i = 0; i < SESSION_LENGTH; i++) await playActivity();
     expect(await screen.findByLabelText(i18n.t('lock.parent'))).toBeTruthy();
     expect(screen.queryByLabelText(i18n.t('mini.again'))).toBeNull();
     await press(i18n.t('mini.home'));
@@ -251,7 +259,7 @@ describe('ages 2–7: picture worlds (LNG-33)', () => {
     startTestTrial();
     const id = seedMini();
     await renderRouter(ROUTES, { initialUrl: '/play/mini?world=food' });
-    for (let i = 0; i < 8; i++) await playActivity();
+    for (let i = 0; i < SESSION_LENGTH; i++) await playActivity();
     const owned = Object.keys(loadAlbum(id).owned);
     // Every activity was answered right the first time: two stickers plus one.
     expect(owned).toHaveLength(3);
@@ -286,5 +294,41 @@ describe('ages 2–7: picture worlds (LNG-33)', () => {
     await renderRouter(ROUTES, { initialUrl: '/album?world=nature' });
     expect(screen.getByText(i18n.t('mini.pageFull'))).toBeTruthy();
     expect(screen.queryByLabelText(i18n.t('mini.emptySlot'))).toBeNull();
+  });
+
+  it('find the shadow: the picture on top, three shadows below; the right one shows its picture', async () => {
+    startTestTrial();
+    const id = seedMini();
+    await renderRouter(ROUTES, { initialUrl: '/play/mini?world=animals' });
+    await playActivity(); // listen
+    const word = lastSpoken();
+    const label = labelOf(word);
+    // The asked picture on top (disabled) and its shadow among the options.
+    expect(screen.getAllByLabelText(label)).toHaveLength(2);
+    const deckBefore = loadDeck(id, 'tr-en');
+    const matches = screen.getAllByLabelText(label);
+    await fireEvent.press(matches[1]);
+    expect(spoken()).toContain(i18n.t('mini.right'));
+    // Matching a shape does not count as knowing the word.
+    expect(loadDeck(id, 'tr-en')).toEqual(deckBefore);
+    expect(screen.getByLabelText(i18n.t('mini.next'))).toBeTruthy();
+  });
+
+  it('pop the balloon: hear a word, a wrong balloon asks again, the right one pops', async () => {
+    startTestTrial();
+    seedMini();
+    await renderRouter(ROUTES, { initialUrl: '/play/mini?world=food' });
+    await playActivity(); // listen
+    await playActivity(); // shadow
+    const right = labelOf(lastSpoken());
+    const wrong = screen
+      .getAllByRole('button')
+      .map((b) => b.props.accessibilityLabel as string | undefined)
+      .find((l) => l && l !== right && l !== i18n.t('mini.exit') && l !== i18n.t('mini.replay'))!;
+    await press(wrong);
+    expect(spoken()).toContain(i18n.t('mini.tryAgain'));
+    await press(right);
+    expect(spoken()).toContain(i18n.t('mini.right'));
+    expect(screen.getByLabelText(i18n.t('mini.next'))).toBeTruthy();
   });
 });

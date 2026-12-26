@@ -25,6 +25,8 @@ type PictureCardProps = {
   size: number;
   state?: PictureState;
   disabled?: boolean;
+  /** Show only the picture's shadow shape ("find the shadow"). */
+  silhouette?: boolean;
   onPress: () => void;
 };
 
@@ -39,6 +41,7 @@ export function PictureCard({
   size,
   state = 'idle',
   disabled = false,
+  silhouette = false,
   onPress,
 }: PictureCardProps) {
   const { colors, radii, elevation } = useTheme();
@@ -70,7 +73,7 @@ export function PictureCard({
           state === 'right' ? (elevation.correct ?? undefined) : (elevation.surface ?? undefined)
         }
       />
-      <WordPicture image={image} size={size * 0.8} />
+      <WordPicture image={image} size={size * 0.8} silhouette={silhouette} />
     </PressScale>
   );
 }

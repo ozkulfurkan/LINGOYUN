@@ -401,6 +401,8 @@
     "emptySlot": "Boş yer",
     "pageFull": "Sayfa doldu! Aferin!",
     "pageLabel": "{{world}} sayfası, {{count}} çıkartma",
-    "back": "Geri"
+    "back": "Geri",
+    "shadow": "Gölgesini bul!",
+    "balloon": "Balonu patlat!"
   }
 }
