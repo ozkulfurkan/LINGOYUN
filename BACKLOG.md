@@ -465,6 +465,7 @@ Etiketler: **BULUT** (bulutta doğrulanabilir) · **CİHAZ** (gerçek cihaz test
   - Kalan (cihaz): 6 ekran görüntüsünü TR ve EN telefonda almak — liste ve adımlar `store/README.md`. Play "feature graphic" (1024×500) henüz yok.
   - Cihazda nasıl test edilir: yeni derlemede ana ekrandaki ikon ve açılış ekranı yeni görselle mi; Android'de uzun basınca uyarlanabilir ikon dairede kesilmeden görünüyor mu; Android 13'te temalı ikon açıkken tek renkli ikon okunuyor mu.
 - [ ] **LNG-37** FURKAN — TestFlight + Play iç test, gönderim.
+  - 2026-12-26: ilk TestFlight denemesinde derleme başarılı, App Store Connect'e gönderme adımı hatalıydı (API anahtarı EAS'te tanımlı olmalı). LNG-61'e kadarki sürümle yeniden başlatıldı.
 
 ---
 
