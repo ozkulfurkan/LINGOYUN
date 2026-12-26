@@ -2913,6 +2913,12 @@
     "trap": "milyon",
     "note": "«Milyon» İngilizcede «million» olur; «billion» bin milyondur."
   },
+  "false_friend.patron": {
+    "text": "sanat hamisi",
+    "alt": ["hami"],
+    "trap": "patron",
+    "note": "Türkçedeki «patron» İngilizcede «boss» olur. «Patron» sanatçıyı parayla destekleyen kişidir."
+  },
   "restaurant.menu": {
     "text": "menü",
     "alt": ["yemek listesi"]
@@ -6877,8 +6883,8 @@
     "alt": ["bağımlılık yapıcı"]
   },
   "digital_future.drone": {
-    "text": "insansız hava aracı",
-    "alt": ["dron"]
+    "text": "dron",
+    "alt": ["insansız hava aracı", "İHA"]
   },
   "digital_future.speed_up": {
     "text": "hızlandırmak",
@@ -8312,10 +8318,6 @@
   },
   "arts_literature.curator": {
     "text": "küratör"
-  },
-  "arts_literature.patron": {
-    "text": "sanat hamisi",
-    "alt": ["hami"]
   },
   "arts_literature.avant_garde": {
     "text": "avangart",

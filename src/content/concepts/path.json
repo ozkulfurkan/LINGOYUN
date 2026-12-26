@@ -19451,13 +19451,6 @@
     "tags": ["noun"]
   },
   {
-    "id": "arts_literature.patron",
-    "topic": "arts_literature",
-    "kind": "word",
-    "ageGroups": ["adult"],
-    "tags": ["noun"]
-  },
-  {
     "id": "arts_literature.avant_garde",
     "topic": "arts_literature",
     "kind": "word",

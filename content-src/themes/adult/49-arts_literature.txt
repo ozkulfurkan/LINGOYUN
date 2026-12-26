@@ -49,7 +49,7 @@ arts_literature.sculpture|sculpture|statue|heykel|heykelcilik
 arts_literature.allude_to|allude to|hint at|üstü kapalı değinmek|göndermede bulunmak
 @kind word noun
 arts_literature.curator|curator||küratör|
-arts_literature.patron|patron||sanat hamisi|hami
+false_friend.patron # patron = sanat hamisi
 arts_literature.avant_garde|avant-garde||avangart|öncü sanat
 @kind word adjective
 arts_literature.whimsical|whimsical||tuhaf ve eğlenceli|muzip

@@ -69,7 +69,7 @@ digital_future.wearable_device|wearable device|wearable|giyilebilir cihaz|
 @kind word adjective
 digital_future.addictive|addictive||bağımlılık yapan|bağımlılık yapıcı
 @kind word noun
-digital_future.drone|drone||insansız hava aracı|dron
+digital_future.drone|drone||dron|insansız hava aracı;İHA
 @kind word verb
 digital_future.speed_up|speed up|accelerate|hızlandırmak|hızlanmak
 @kind word noun

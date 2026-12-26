@@ -478,6 +478,7 @@ Etiketler: **BULUT** (bulutta doğrulanabilir) · **CİHAZ** (gerçek cihaz test
   - ✅ Ana sayfadaki harita uzun yolda şimdiki temanın iki üstünden başlar; öncekiler "Önceki temalar" düğmesiyle açılır. Dokunulan temanın kartı artık altta, hep görünür (önceden haritanın üstünde, ekran dışında kalabiliyordu).
   - ✅ Haritada tema adları ve seviye etiketleri taşların yanında (yer hatası düzeltildi: haritanın bittiği yerden sonra yazılıyordu).
   - ✅ Çeviri editörü 896 satırın hepsini okudu (`docs/reviews/2026-12-27-b2-c2-themes.md`): 103 hata ve 172 iyileştirme işlendi. Tekrar eden "be in the same boat" yerine "pass the buck" geldi; iki siyasi görüş cümlesi tarafsız yazıldı.
+  - ✅ Kararlar (Furkan, 2026-12-27): `drone` = "dron" ("insansız hava aracı" da doğru); "If A, B" yerine "B if A" her zaman doğru; `patron` için "patron" tuzağı ve "boss" açıklaması eklendi; aynı Türkçeli eski kelime "başka kelime" uyarısı vermeye devam eder.
   - Kalan: yeni kelime ve cümlelerin kayıtlı sesi yok, telefonun sesi okur (`npm run voices`).
   - Cihazda nasıl test edilir:
     1. Ayarlar → Seviye → C1: harita "Akademik dil"de, C2: "Tam yerinde sıfatlar"da açılmalı.

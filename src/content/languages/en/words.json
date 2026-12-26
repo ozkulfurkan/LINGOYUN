@@ -2818,6 +2818,9 @@
   "false_friend.billion": {
     "text": "billion"
   },
+  "false_friend.patron": {
+    "text": "patron"
+  },
   "restaurant.menu": {
     "text": "menu"
   },
@@ -8104,9 +8107,6 @@
   },
   "arts_literature.curator": {
     "text": "curator"
-  },
-  "arts_literature.patron": {
-    "text": "patron"
   },
   "arts_literature.avant_garde": {
     "text": "avant-garde"

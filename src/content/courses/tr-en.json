@@ -2159,6 +2159,12 @@
       ]
     },
     {
+      "id": "adult.c2.false_friends",
+      "profileType": "adult",
+      "level": "C2",
+      "concepts": ["false_friend.patron"]
+    },
+    {
       "id": "adult.a2.false_friends",
       "profileType": "adult",
       "level": "A2",
@@ -6202,7 +6208,7 @@
           "arts_literature.sculpture",
           "arts_literature.allude_to",
           "arts_literature.curator",
-          "arts_literature.patron",
+          "false_friend.patron",
           "arts_literature.avant_garde",
           "arts_literature.whimsical",
           "arts_literature.acoustics",

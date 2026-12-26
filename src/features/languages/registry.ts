@@ -32,6 +32,7 @@ const ENGLISH: LanguageDef = {
   toUpper: (s) => s.toUpperCase(),
   foldMap: {},
   articles: ['a', 'an', 'the', 'to'],
+  conditionals: ['if'],
   // cat/kite/queen, sun/city, giraffe/jam, nose/knee, red/write, window/one, eye/ice, uncle/onion
   soundAlikes: ['ckq', 'csxz', 'gj', 'nk', 'rw', 'wo', 'ei', 'fp', 'uo'],
 };

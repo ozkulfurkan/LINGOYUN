@@ -34,6 +34,11 @@ export type LanguageDef = {
    * "apple") and infinitive markers ("to eat" = "eat").
    */
   articles: readonly string[];
+  /**
+   * Words that open a condition which may also stand last: "If A, B." means
+   * "B if A.", so both are accepted. Leave out for languages without them.
+   */
+  conditionals?: readonly string[];
   /** Letters that can start a word with the same sound, e.g. \"c\" and \"k\". */
   soundAlikes: readonly string[];
 };

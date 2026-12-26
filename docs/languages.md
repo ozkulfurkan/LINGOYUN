@@ -44,6 +44,7 @@ src/content/
 - Doğrulayıcının yakaladıkları: tekrar eden id, bozuk id, eksik çeviri, bilinmeyen kavram, yanlış dosyadaki cümle, boş/fazla boşluklu metin, yaş grubuna uymayan kavram, geçersiz seviye, boş ünite.
 
 - **Seviye kursa aittir**, kavrama değil. Bir kelime İngilizcede kolay, Almancada zor olabilir.
+- Koşul cümlesinin yeri serbesttir: "If A, B" için "B if A" kendiliğinden kabul edilir (dil kaydındaki `conditionals`); alternatif olarak yazmaya gerek yok.
 - Cümleler birebir çevrilmez; her dilde **kabul edilen cevaplar listesi** tutulur (`accepted: []`).
 - Bir kavramın bir dilde metni yoksa o kavram o kursta kullanılamaz. Bunu içerik doğrulama testi yakalar.
 

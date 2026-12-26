@@ -96,5 +96,12 @@
     "kind": "word",
     "ageGroups": ["adult"],
     "tags": ["false-friend"]
+  },
+  {
+    "id": "false_friend.patron",
+    "topic": "false_friend",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["false-friend"]
   }
 ]
