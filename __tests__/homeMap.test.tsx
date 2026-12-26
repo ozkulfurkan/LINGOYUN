@@ -1,4 +1,4 @@
-import '@/i18n';
+import i18n from '@/i18n';
 
 import { fireEvent, screen } from '@testing-library/react-native';
 import { renderRouter } from 'expo-router/testing-library';
@@ -17,7 +17,6 @@ import {
   type Profile,
   type ProfileType,
 } from '@/features/profiles';
-import i18n from '@/i18n';
 import { loadPath, savePath } from '@/storage/path';
 import { startTestTrial } from '../test-support/access';
 
@@ -73,6 +72,19 @@ describe('learning path home', () => {
     expect(screen.getByLabelText('1. basamak: tamamlandı')).toBeTruthy();
     expect(screen.getByLabelText('3. basamak: sıradaki')).toBeTruthy();
     expect(screen.getByLabelText('Sınav: kilitli')).toBeTruthy();
+  });
+
+  it('starts a long map just above the current theme, earlier ones on request', async () => {
+    const profile = seedProfile('adult', 'C1');
+    savePath(profile.id, 'tr-en', { ...loadPath(profile), themeIndex: 41 });
+    await renderRouter(ROUTES);
+    expect(screen.queryByLabelText(/^1\. Selamlaşma/)).toBeNull();
+    expect(screen.getByLabelText(/^40\. .*: tamamlandı/)).toBeTruthy();
+    await press(/^42\. Akademik dil: şu anki seviye/);
+    expect(screen.getByTestId('theme-card-name').props.children).toBe('42. Akademik dil');
+    await press('Önceki temalar (39)');
+    expect(screen.getByLabelText(/^1\. Selamlaşma/)).toBeTruthy();
+    expect(screen.getByTestId('theme-card-name').props.children).toBe('42. Akademik dil');
   });
 
   it('continues at the current step with three lives', async () => {

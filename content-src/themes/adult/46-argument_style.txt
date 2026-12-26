@@ -1,0 +1,115 @@
+@theme adult.argument_style
+@title argument_style
+@band C1
+
+@words
+@kind word adverb
+argument_style.presumably|presumably|probably|muhtemelen|sanırım
+@kind word phrase
+argument_style.in_light_of|in light of|in view of|ışığında|göz önüne alındığında
+@kind word verb
+argument_style.contend|contend|maintain|öne sürmek|iddia etmek
+@kind word noun
+argument_style.fallacy|fallacy||mantık hatası|safsata
+@kind word adverb
+argument_style.allegedly|allegedly|reportedly|iddiaya göre|sözde
+@kind word phrase
+argument_style.by_and_large|by and large|on the whole|genel olarak|genel itibarıyla
+@kind word adverb
+argument_style.inevitably|inevitably|unavoidably|kaçınılmaz olarak|ister istemez
+@kind word phrase
+argument_style.for_the_sake_of|for the sake of||uğruna|hatırına
+@kind word verb
+argument_style.concede|concede||doğru olduğunu teslim etmek|kabullenmek
+@kind word noun
+argument_style.premise|premise||öncül|dayanak
+@kind word adverb
+argument_style.merely|merely|only;simply|yalnızca|sadece
+@kind word phrase
+argument_style.in_the_long_run|in the long run|in the long term|uzun vadede|
+@kind word adverb
+argument_style.notably|notably|in particular|özellikle|dikkat çekici biçimde
+@kind word verb
+argument_style.dismiss|dismiss|disregard|ciddiye almamak|önemsememek
+@kind word noun
+argument_style.stance|stance|position|duruş|tutum
+@kind word phrase
+argument_style.on_the_verge_of|on the verge of|on the brink of|eşiğinde|
+@kind word adverb
+argument_style.predominantly|predominantly|mainly;mostly|ağırlıklı olarak|çoğunlukla
+@kind word phrase
+argument_style.at_the_expense_of|at the expense of||pahasına|
+@kind word adverb
+argument_style.seemingly|seemingly||görünüşe göre|görünürde
+@kind word verb
+argument_style.persuade|persuade||ikna etmek|
+@kind word noun
+argument_style.nuance|nuance||nüans|ince ayrım
+@kind word adverb
+argument_style.undoubtedly|undoubtedly|without a doubt|kuşkusuz|şüphesiz
+@kind word phrase
+argument_style.in_the_wake_of|in the wake of||ardından|hemen sonrasında
+@kind word adverb
+argument_style.virtually|virtually|practically|neredeyse|hemen hemen
+@kind word phrase
+argument_style.to_say_the_least|to say the least||en hafif deyimiyle|
+@kind word verb
+argument_style.digress|digress|go off topic|konudan sapmak|konu dışına çıkmak
+@kind word noun
+argument_style.common_ground|common ground||ortak nokta|ortak zemin
+@kind word adverb
+argument_style.albeit|albeit|although|her ne kadar|da olsa
+@kind word phrase
+argument_style.let_alone|let alone|not to mention|şöyle dursun|bırak
+@kind word adverb
+argument_style.nonetheless|nonetheless||yine de|bununla birlikte
+@kind word verb
+argument_style.justify|justify||haklı çıkarmak|gerekçelendirmek
+@kind word noun
+argument_style.misconception|misconception||yanlış kanı|yanlış inanış
+@kind word phrase
+argument_style.as_far_as_i_am_concerned|as far as I am concerned|as far as I'm concerned|bana kalırsa|bana göre
+@kind word adverb
+argument_style.regardless|regardless||ne olursa olsun|her şeye rağmen
+@kind word phrase
+argument_style.that_being_said|that being said|having said that|bununla beraber|bunu söylemişken
+@kind word adverb
+argument_style.thereby|thereby||böylece|bu suretle
+@kind word verb
+argument_style.overlook|overlook||gözden kaçırmak|
+@kind word noun
+argument_style.double_standard|double standard||çifte standart|
+@kind word phrase
+argument_style.with_regard_to|with regard to|regarding;concerning|ilişkin olarak|hakkında
+@kind word adverb
+argument_style.likewise|likewise|similarly|aynı şekilde|benzer biçimde
+
+@sentences 1
+argument_style.s1_overlook|It is easy to overlook small details.|It's easy to overlook small details.|Küçük ayrıntıları gözden kaçırmak kolaydır.|
+argument_style.s1_merely|I was merely trying to help.||Ben sadece yardım etmeye çalışıyordum.|
+argument_style.s1_digress|I digress, so back to your question.||Konudan sapıyorum, o hâlde sorunuza dönelim.|
+argument_style.s1_stance|What is your stance on this issue?|What's your stance on this issue?|Bu konudaki duruşun ne?|
+argument_style.s1_virtually|Virtually nobody reads the full contract.||Sözleşmenin tamamını neredeyse kimse okumaz.|
+argument_style.s1_to_say_the_least|The result was surprising, to say the least.||Sonuç, en hafif deyimiyle şaşırtıcıydı.|
+argument_style.s1_double_standard|That is a clear double standard.|That's a clear double standard.|Bu açık bir çifte standart.|
+argument_style.s1_in_the_long_run|Honesty always pays in the long run.||Dürüstlük uzun vadede her zaman kazandırır.|
+
+@sentences 2
+argument_style.s2_let_alone|He can barely boil an egg, let alone cook dinner for ten people.||On kişiye akşam yemeği pişirmek şöyle dursun, yumurta bile zor haşlar.|
+argument_style.s2_at_the_expense_of|The factory increased production at the expense of its workers' safety.||Fabrika, çalışanlarının güvenliği pahasına üretimi artırdı.|
+argument_style.s2_common_ground|The two sides disagree on almost everything, but they found some common ground.||İki taraf neredeyse her konuda anlaşamıyor, ama bazı ortak noktalar buldular.|
+argument_style.s2_allegedly|The painting was allegedly stolen by one of the museum's own guards.||İddiaya göre tablo, müzenin kendi güvenlik görevlilerinden biri tarafından çalındı.|
+argument_style.s2_on_the_verge_of|She was on the verge of tears when she finally heard the news.||Haberi sonunda duyduğunda gözyaşlarının eşiğindeydi.|
+argument_style.s2_misconception|It is a common misconception that bats are completely blind.|It's a common misconception that bats are completely blind.|Yarasaların tamamen kör olduğu yaygın bir yanlış kanıdır.|
+argument_style.s2_justify|Nothing can justify the way they treated those patients.||Hiçbir şey o hastalara davranış biçimlerini haklı çıkaramaz.|
+argument_style.s2_by_and_large|By and large, the residents are satisfied with the new bus routes.||Genel olarak, sakinler yeni otobüs hatlarından memnun.|
+
+@sentences 3
+argument_style.s3_concede|Even his strongest critics had to concede that the plan had saved thousands of jobs in the region.||En sert eleştirmenleri bile planın bölgede binlerce işi kurtardığını kabul etmek zorunda kaldı.|
+argument_style.s3_in_light_of|In light of the new evidence, the committee has decided to postpone its final report until the autumn.|In light of the new evidence, the committee has decided to postpone its final report until the fall.|Yeni kanıtların ışığında, komite nihai raporunu sonbahara ertelemeye karar verdi.|
+argument_style.s3_premise|Your argument is well written, but it rests on a premise that very few experts would accept.||Savın iyi yazılmış, ama çok az uzmanın kabul edeceği bir öncüle dayanıyor.|
+argument_style.s3_nuance|Social media rewards strong opinions and short sentences, which leaves very little room for doubt or nuance.||Sosyal medya güçlü görüşleri ve kısa cümleleri ödüllendirir, bu da şüpheye veya nüansa çok az yer bırakır.|
+argument_style.s3_inevitably|When a small town attracts so many tourists, rents will inevitably rise faster than local wages.||Küçük bir kasaba bu kadar çok turist çektiğinde kiralar kaçınılmaz olarak yerel ücretlerden daha hızlı artar.|
+argument_style.s3_dismiss|Before you dismiss the idea, consider how many great inventions were laughed at when they first appeared.||Bu fikri ciddiye almayıp geçmeden önce, kaç büyük icada ilk ortaya çıktığında gülündüğünü bir düşün.|
+argument_style.s3_for_the_sake_of|They agreed to stay polite to each other for the sake of the children, whatever the lawyers decided.||Avukatlar neye karar verirse versin, çocukların hatırına birbirlerine nazik davranma konusunda anlaştılar.|
+argument_style.s3_that_being_said|The film is far too long, but that being said, the final scene alone is worth the price of a ticket.||Film fazlasıyla uzun, bununla beraber tek başına son sahne bile bilet parasına değer.|

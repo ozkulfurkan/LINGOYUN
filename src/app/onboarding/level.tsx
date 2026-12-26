@@ -9,7 +9,6 @@ import { Screen } from '@/components/Screen';
 import { ThemedText } from '@/components/ThemedText';
 import { content } from '@/content/bundle';
 import { findCourse } from '@/features/languages';
-import { courseBandFor } from '@/features/exam';
 import { startAtLowestLevel } from '@/features/onboarding/flow';
 import { placeableLevels, SELF_ASSESSMENTS, type SelfAssessment } from '@/features/placement';
 import { profilesStore, useActiveProfile } from '@/features/profiles';
@@ -60,7 +59,7 @@ export default function SelfAssessmentScreen() {
           title={t('onboarding.level.fromExam', { level: levelName(t, exam.level) })}
           selected={false}
           onPress={() => {
-            if (changeLevel(profile, courseBandFor(exam.level))) goHome();
+            if (changeLevel(profile, exam.level)) goHome();
           }}
         />
       ) : null}

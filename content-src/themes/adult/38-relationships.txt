@@ -1,0 +1,114 @@
+@theme adult.relationships
+@title relationships
+@band B2
+
+@words
+@kind word verb
+relationships.get_along_with|get along with||iyi geçinmek|anlaşmak
+@kind word noun
+relationships.engagement|engagement||nişan|nişanlılık
+@kind word adjective
+relationships.supportive|supportive||destekleyici|destek olan
+@kind word verb
+relationships.fall_out_with|fall out with||arası bozulmak|küsmek
+@kind word noun
+relationships.fiance|fiancé|fiance|nişanlı (erkek)|erkek nişanlı
+@kind word adjective
+relationships.considerate|considerate|thoughtful|düşünceli|
+@kind word verb
+relationships.break_up_with|break up with|split up with|ayrılmak|ilişkiyi bitirmek
+@kind word noun
+relationships.acquaintance|acquaintance||tanıdık|
+@kind word verb
+relationships.make_up_with|make up with|reconcile with|barışmak|
+@kind word noun
+relationships.in_laws|in-laws||eşin ailesi|kayınvalide ve kayınpeder
+@kind word adjective
+relationships.stubborn|stubborn||inatçı|
+@kind word verb
+relationships.rely_on|rely on|depend on;count on|güvenmek|bel bağlamak
+@kind word noun
+relationships.sibling|sibling||kardeş|
+@kind word verb
+relationships.betray|betray||ihanet etmek|
+@kind word adjective
+relationships.loyal|loyal|faithful|sadık|vefalı
+@kind word noun
+relationships.stepmother|stepmother||üvey anne|
+@kind word verb
+relationships.confide_in|confide in||sırrını paylaşmak|içini dökmek
+@kind word adjective
+relationships.affectionate|affectionate|loving|sevecen|şefkatli
+@kind word noun
+relationships.only_child|only child||tek çocuk|
+@kind word verb
+relationships.apologize|apologize|apologise;say sorry|özür dilemek|
+relationships.admire|admire||hayran olmak|takdir etmek
+@kind word noun
+relationships.upbringing|upbringing||yetiştirilme|yetiştirilme tarzı
+@kind word adjective
+relationships.possessive|possessive||sahiplenici|
+@kind word verb
+relationships.argue|argue|quarrel|tartışmak|
+@kind word noun
+relationships.bond|bond|tie|bağ|
+@kind word adjective
+relationships.independent|independent||bağımsız|
+@kind word verb
+relationships.let_down|let down|disappoint|hayal kırıklığına uğratmak|yüzüstü bırakmak
+@kind word noun
+relationships.commitment|commitment|dedication|bağlılık|
+@kind word verb
+relationships.look_up_to|look up to||örnek almak|saygı duymak
+@kind word noun
+relationships.misunderstanding|misunderstanding||yanlış anlaşılma|yanlış anlama
+@kind word adjective
+relationships.divorced|divorced||boşanmış|
+@kind word verb
+relationships.stand_up_for|stand up for|defend|arkasında durmak|savunmak
+@kind word noun
+relationships.gossip|gossip||dedikodu|
+@kind word verb
+relationships.grow_apart|grow apart|drift apart|zamanla uzaklaşmak|birbirinden uzaklaşmak
+@kind word adjective
+relationships.sincere|sincere||samimi|içten
+@kind word noun
+relationships.respect|respect||saygı|
+@kind word verb
+relationships.lose_touch|lose touch|lose contact|bağlantıyı koparmak|irtibatı kaybetmek
+@kind word adjective
+relationships.mutual|mutual||karşılıklı|
+@kind word noun
+relationships.soulmate|soulmate|soul mate|ruh eşi|
+@kind word verb
+relationships.take_for_granted|take for granted||kıymetini bilmemek|
+
+@sentences 1
+relationships.s1_get_along_with|I get along with all my neighbors.||Bütün komşularımla iyi geçinirim.|Tüm komşularımla iyi anlaşırım.
+relationships.s1_stubborn|My father is stubborn but fair.||Babam inatçı ama adildir.|
+relationships.s1_only_child|I was an only child.||Tek çocuktum.|Ben tek çocuktum.
+relationships.s1_confide_in|I can always confide in my sister.||Sırrımı kız kardeşimle her zaman paylaşabilirim.|Sırlarımı ablamla her zaman paylaşabilirim.
+relationships.s1_lose_touch|I do not want to lose touch with you.|I don't want to lose touch with you.|Seninle bağlantıyı koparmak istemiyorum.|
+relationships.s1_gossip|She never listens to office gossip.|He never listens to office gossip.|Ofis dedikodularını asla dinlemez.|
+relationships.s1_rely_on|You can always rely on me.|You can always count on me.|Bana her zaman güvenebilirsin.|
+relationships.s1_loyal|A loyal friend is hard to find.|It is hard to find a loyal friend.;It's hard to find a loyal friend.|Sadık bir arkadaş bulmak zordur.|
+
+@sentences 2
+relationships.s2_fall_out_with|He used to fall out with his brother over the smallest things.||Eskiden en küçük şeyler yüzünden kardeşiyle arası bozulurdu.|
+relationships.s2_apologize|If you apologize now, she will probably forget the whole thing.|If you apologise now, she will probably forget the whole thing.|Şimdi özür dilersen muhtemelen bütün olanları unutur.|
+relationships.s2_upbringing|Her strict upbringing taught her to be careful with money.||Katı yetiştirilme tarzı ona parasını dikkatli kullanmayı öğretti.|
+relationships.s2_in_laws|We spend every New Year's Eve with my in-laws in Bursa.||Her yılbaşı gecesini eşimin ailesiyle Bursa'da geçiririz.|
+relationships.s2_misunderstanding|The argument started because of a simple misunderstanding about the dates.|The argument started because of a simple misunderstanding over the dates.|Tartışma, tarihlerle ilgili basit bir yanlış anlaşılma yüzünden başladı.|
+relationships.s2_supportive|My colleagues were very supportive when I was going through a hard time.|My colleagues were very supportive when I was going through a difficult time.|Zor bir dönemden geçerken iş arkadaşlarım bana çok destek oldu.|
+relationships.s2_look_up_to|Children often look up to their older cousins more than their parents.||Çocuklar çoğu zaman anne babalarından çok büyük kuzenlerini örnek alır.|
+relationships.s2_let_down|I promised to help you move, and I will not let you down.|I promised to help you move, and I won't let you down.|Taşınmana yardım edeceğime söz verdim ve seni yüzüstü bırakmayacağım.|
+
+@sentences 3
+relationships.s3_take_for_granted|We often take our closest friends for granted and only notice how much they matter when they move away.||En yakın arkadaşlarımızın çoğu zaman kıymetini bilmeyiz ve ne kadar önemli olduklarını ancak uzağa taşındıklarında fark ederiz.|
+relationships.s3_grow_apart|Although they had been best friends at school, they began to grow apart after moving to different cities.|Although they had been best friends in school, they began to grow apart after moving to different cities.|Okulda en iyi arkadaş olmalarına rağmen, farklı şehirlere taşındıktan sonra zamanla uzaklaşmaya başladılar.|
+relationships.s3_mutual|Their marriage has lasted for forty years because it is based on mutual respect and a good sense of humor.|Their marriage has lasted for forty years because it's based on mutual respect and a good sense of humor.|Evlilikleri kırk yıldır sürüyor çünkü karşılıklı saygıya ve iyi bir mizah anlayışına dayanıyor.|
+relationships.s3_stand_up_for|She was the only person in the room who was brave enough to stand up for the new employee.|She was the only person in the room brave enough to stand up for the new employee.|Odada yeni çalışanın arkasında duracak kadar cesur olan tek kişi oydu.|
+relationships.s3_commitment|Raising a child requires patience, energy and a commitment that lasts far longer than most people expect.||Çocuk büyütmek sabır, enerji ve çoğu insanın beklediğinden çok daha uzun süren bir bağlılık gerektirir.|
+relationships.s3_sibling|Having a sibling teaches you how to share, how to argue and, most importantly, how to make peace again.||Bir kardeşinin olması sana paylaşmayı, tartışmayı ve en önemlisi yeniden barışmayı öğretir.|
+relationships.s3_betray|He said that he would rather lose his job than betray the trust of the people who worked with him.|He said he would rather lose his job than betray the trust of the people who worked with him.|Birlikte çalıştığı insanların güvenine ihanet etmektense işini kaybetmeyi tercih edeceğini söyledi.|
+relationships.s3_considerate|It was very considerate of you to call my grandmother every day while I was working abroad.||Ben yurt dışında çalışırken büyükannemi her gün araman çok düşünceli bir davranıştı.|

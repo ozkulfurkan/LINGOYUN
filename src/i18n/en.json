@@ -285,7 +285,21 @@
       "meetings": "Meetings at work",
       "opinions": "Opinions and society",
       "science_health": "Science and medicine",
-      "law_official": "Law and paperwork"
+      "law_official": "Law and paperwork",
+      "relationships": "Relationships",
+      "digital_future": "The digital world",
+      "business_marketing": "Business and marketing",
+      "phrasal_verbs": "Phrasal verbs",
+      "academic_language": "Academic language",
+      "character_nuance": "Shades of character",
+      "politics_economy": "Politics and economy",
+      "mind_behavior": "Mind and behavior",
+      "argument_style": "Argument and persuasion",
+      "idioms_3": "Idioms 3",
+      "precise_adjectives": "Precise adjectives",
+      "arts_literature": "Arts and literature",
+      "philosophy_ethics": "Philosophy and ethics",
+      "powerful_verbs": "Powerful verbs"
     }
   },
   "path": {
@@ -293,6 +307,7 @@
     "heartsLabel_one": "{{count}} life left",
     "heartsLabel_other": "{{count}} lives left",
     "continue": "Continue",
+    "earlier": "Earlier themes ({{number}})",
     "open": "Open theme",
     "locked": "You haven't reached this theme yet.",
     "done": "Done",

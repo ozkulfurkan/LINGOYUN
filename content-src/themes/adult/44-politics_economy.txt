@@ -1,0 +1,101 @@
+@theme adult.politics_economy
+@title politics_economy
+@band C1
+
+@words
+@kind word noun
+politics_economy.legislation|legislation||mevzuat|yasama
+@kind word verb
+politics_economy.impose|impose||dayatmak|uygulamak
+@kind word noun
+politics_economy.policy|policy||politika|
+politics_economy.referendum|referendum||referandum|halk oylaması
+politics_economy.constituency|constituency|electoral district|seçim bölgesi|
+@kind word verb
+politics_economy.enforce|enforce||yürürlüğe koyup uygulatmak|uygulatmak
+@kind word noun
+politics_economy.coalition|coalition||koalisyon|
+@kind word adjective
+politics_economy.unprecedented|unprecedented||eşi görülmemiş|emsalsiz
+@kind word noun
+politics_economy.opposition|opposition||muhalefet|
+politics_economy.sovereignty|sovereignty||egemenlik|
+@kind word verb
+politics_economy.abolish|abolish||kaldırmak|yürürlükten kaldırmak
+@kind word noun
+politics_economy.diplomacy|diplomacy||diplomasi|
+politics_economy.treaty|treaty||antlaşma|
+@kind word verb
+politics_economy.ratify|ratify||onaylamak|
+@kind word noun
+politics_economy.sanction|sanction||yaptırım|
+politics_economy.ideology|ideology||ideoloji|
+politics_economy.corruption|corruption||yolsuzluk|
+@kind word verb
+politics_economy.allocate|allocate|earmark|tahsis etmek|ayırmak
+@kind word noun
+politics_economy.accountability|accountability||hesap verebilirlik|
+politics_economy.transparency|transparency||şeffaflık|saydamlık
+@kind word adjective
+politics_economy.sustainable|sustainable||sürdürülebilir|
+@kind word noun
+politics_economy.recession|recession||resesyon|ekonomik durgunluk
+@kind word verb
+politics_economy.privatize|privatize|privatise|özelleştirmek|
+@kind word noun
+politics_economy.austerity|austerity||kemer sıkma|kemer sıkma politikası
+politics_economy.subsidy|subsidy||sübvansiyon|devlet desteği
+politics_economy.deficit|deficit||bütçe açığı|açık
+@kind word verb
+politics_economy.deregulate|deregulate||kuralları gevşetmek|serbestleştirmek
+@kind word noun
+politics_economy.unrest|unrest|turmoil|huzursuzluk|kargaşa
+politics_economy.inequality|inequality||eşitsizlik|
+@kind word verb
+politics_economy.advocate|advocate||savunmak|
+@kind word noun
+politics_economy.welfare|welfare||sosyal yardım|refah
+politics_economy.infrastructure|infrastructure||altyapı|
+politics_economy.taxpayer|taxpayer||vergi mükellefi|
+@kind word adjective
+politics_economy.volatile|volatile|unstable|istikrarsız|değişken
+@kind word verb
+politics_economy.curb|curb|restrain|dizginlemek|sınırlamak
+@kind word noun
+politics_economy.monopoly|monopoly||tekel|
+politics_economy.lobbyist|lobbyist||lobici|
+politics_economy.turnout|turnout|voter turnout|seçime katılım|katılım oranı
+@kind word verb
+politics_economy.resign|resign|step down|istifa etmek|
+@kind word noun
+politics_economy.grassroots_movement|grassroots movement||taban hareketi|
+
+@sentences 1
+politics_economy.s1_resign|The minister refused to resign.||Bakan istifa etmeyi reddetti.|
+politics_economy.s1_turnout|Voter turnout was lower than expected.|Turnout was lower than expected.|Seçime katılım beklenenden düşüktü.|
+politics_economy.s1_abolish|They promised to abolish the tax.||Vergiyi kaldıracaklarına söz verdiler.|
+politics_economy.s1_volatile|The currency market remains extremely volatile.||Döviz piyasası son derece istikrarsız olmaya devam ediyor.|
+politics_economy.s1_corruption|Corruption weakens trust in public institutions.||Yolsuzluk, kamu kurumlarına olan güveni zayıflatır.|
+politics_economy.s1_coalition|The coalition collapsed within a year.||Koalisyon bir yıl içinde dağıldı.|
+politics_economy.s1_taxpayer|Every taxpayer deserves a clear answer.||Her vergi mükellefi açık bir cevabı hak eder.|
+politics_economy.s1_infrastructure|The country needs better digital infrastructure.||Ülkenin daha iyi bir dijital altyapıya ihtiyacı var.|
+
+@sentences 2
+politics_economy.s2_unprecedented|The government took unprecedented measures to protect small businesses during the crisis.||Hükümet, kriz sırasında küçük işletmeleri korumak için eşi görülmemiş önlemler aldı.|
+politics_economy.s2_allocate|Parliament voted to allocate more money to rural schools and clinics.||Meclis, kırsaldaki okul ve kliniklere daha fazla para ayrılması yönünde oy kullandı.|
+politics_economy.s2_enforce|It is one thing to pass a law and quite another to enforce it.|It's one thing to pass a law and quite another to enforce it.|Bir yasa çıkarmak başka, onu uygulatmak bambaşka bir şeydir.|
+politics_economy.s2_subsidy|Without the subsidy, many farmers would have had to sell their land.||Sübvansiyon olmasaydı birçok çiftçi toprağını satmak zorunda kalırdı.|
+politics_economy.s2_curb|The central bank raised interest rates in an attempt to curb inflation.||Merkez bankası, enflasyonu dizginlemek amacıyla faiz oranlarını artırdı.|
+politics_economy.s2_treaty|The treaty will come into force once all nine countries have signed it.||Antlaşma, dokuz ülkenin tamamı imzaladığında yürürlüğe girecek.|
+politics_economy.s2_opposition|The opposition accused the prime minister of hiding the true cost.||Muhalefet, başbakanı gerçek maliyeti gizlemekle suçladı.|
+politics_economy.s2_transparency|Citizens are demanding greater transparency about how decisions are made.|Citizens are demanding more transparency about how decisions are made.|Vatandaşlar, kararların nasıl alındığı konusunda daha fazla şeffaflık talep ediyor.|
+
+@sentences 3
+politics_economy.s3_recession|Economists warned that raising taxes too quickly could push the country into a recession that would last for years.|Economists warned that raising taxes too quickly could push the country into a recession lasting for years.|Ekonomistler, vergileri çok hızlı artırmanın ülkeyi yıllarca sürecek bir resesyona sürükleyebileceği konusunda uyardı.|
+politics_economy.s3_inequality|Unless we tackle inequality in education, no amount of economic growth will make society genuinely fair.||Eğitimdeki eşitsizlikle mücadele etmedikçe hiçbir ekonomik büyüme toplumu gerçekten adil yapmaz.|
+politics_economy.s3_impose|The neighboring states agreed to impose a sanction on any company that continued to trade in illegal weapons.|The neighbouring states agreed to impose a sanction on any company that continued to trade in illegal weapons.|Komşu devletler, yasa dışı silah ticaretine devam eden her şirkete yaptırım uygulama konusunda anlaştı.|
+politics_economy.s3_grassroots_movement|What began as a small grassroots movement in one village has changed environmental policy across the whole continent.||Tek bir köyde küçük bir taban hareketi olarak başlayan şey, bütün kıtada çevre politikasını değiştirdi.|
+politics_economy.s3_privatize|Critics argue that the decision to privatize the railways led to higher fares and fewer trains in remote areas.||Eleştirenler, demiryollarını özelleştirme kararının daha yüksek ücretlere ve ücra bölgelerde daha az trene yol açtığını savunuyor.|
+politics_economy.s3_accountability|There can be no real accountability as long as the people who investigate the police are police officers themselves.||Polisi soruşturan kişiler de polis olduğu sürece gerçek bir hesap verebilirlik olamaz.|
+politics_economy.s3_diplomacy|Months of quiet diplomacy achieved what years of threats and public speeches had completely failed to do.||Aylar süren sessiz diplomasi, yıllarca süren tehditlerin ve nutukların hiç başaramadığını başardı.|
+politics_economy.s3_sustainable|A pension system in which ever fewer workers support ever more retired people is simply not sustainable.||Giderek daha az çalışanın giderek daha çok emekliyi desteklediği bir emeklilik sistemi kesinlikle sürdürülebilir değildir.|

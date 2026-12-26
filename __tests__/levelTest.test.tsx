@@ -121,14 +121,15 @@ describe('free level test', () => {
     profilesStore.update((s) => setCourseLevel(s, id, 'A1'));
     await renderRouter(ROUTES, { initialUrl: '/level-test/run' });
     await playThrough(true);
-    expect(['C1', 'C2']).toContain(loadExamRecord()?.level);
+    const level = loadExamRecord()!.level;
+    expect(['C1', 'C2']).toContain(level);
     expect(screen.queryByLabelText(/Yanlış cevap/)).toBeNull();
     await fireEvent.press(screen.getByLabelText('Bu seviyeden öğrenmeye başla'));
 
     const profile = profilesStore.getState().profiles.find((p) => p.id === id)!;
     const themes = pathOf(content, 'tr-en', 'adult');
-    // The course's top level is B2 for now: its first theme.
-    expect(themes[loadPath(profile).themeIndex].id).toBe('adult.meetings');
-    expect(profile.courses['tr-en']?.level).toBe('B2');
+    // The first theme of the level the exam gave.
+    expect(loadPath(profile).themeIndex).toBe(themes.findIndex((t) => t.band === level));
+    expect(profile.courses['tr-en']?.level).toBe(level);
   });
 });

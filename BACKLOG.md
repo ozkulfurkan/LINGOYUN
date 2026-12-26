@@ -460,13 +460,29 @@ Etiketler: **BULUT** (bulutta doğrulanabilir) · **CİHAZ** (gerçek cihaz test
   - ✅ "Bu seviyeden öğrenmeye başla" yetişkinin yolunu o seviyenin ilk temasına taşır (B2 → 34. tema). Önceden yalnızca ana sayfaya dönüyordu. C1 ve C2 için kursun en üst seviyesi (şimdilik B2). Profil yoksa sonuç, yeni yetişkin profilinde "Sınav sonucumla başla" kartı olarak çıkar.
   - ✅ Ayarlar → "Seviye": A1–B2 arasında geçiş (çocukta seviyeler); bırakılan yer saklanır.
   - ✅ "Zorluk" artık adımın yapısını değiştirir (18 soru sabit): kolay 10 seçmeli + 3 yazma + 2 cümle; orta 8 + 4 + 3; zor 5 + 6 + 4, seçmeliler hep Türkçe → İngilizce.
-  - Sonraki adım (Furkan karar verecek): C1 temaları ve yeni B2 temaları.
+  - Sonraki adım: C1, C2 ve yeni B2 temaları → LNG-63.
   - Cihazda nasıl test edilir:
     1. Sınavda boşluk doldurma sorusu: boşluk çizgi olarak görünmeli; satır başında ve sonunda da.
     2. Sınavı bitir → "Yanlış cevaplarını gör" → bir okuma sorusunda "Metni göster" → "Geri dön" sonuca dönmeli.
     3. "Bu seviyeden öğrenmeye başla" → harita sonucun seviyesinde açılmalı (B2 → 34. tema).
     4. Ayarlar → Seviye: A1 seç, sonra yeniden B2: aynı yerden devam etmeli.
     5. Zorluk "Zor": adımda daha çok yazma ve cümle kurma gelmeli.
+
+- [~] **LNG-63** CİHAZ — B2, C1 ve C2 temaları (Furkan, 2026-12-27).
+  - ✅ 14 yeni yetişkin teması: 560 kelime, 336 cümle. Yol artık 51 tema: A1 13, A2 12, B1 8, B2 8, C1 6, C2 4.
+    - B2: İlişkiler, Dijital dünya, Ticaret ve pazarlama, Öbek fiiller.
+    - C1: Akademik dil, Karakter incelikleri, Siyaset ve ekonomi, Zihin ve davranış, Tartışma ve ikna, Deyimler 3.
+    - C2: Tam yerinde sıfatlar, Sanat ve edebiyat, Felsefe ve etik, Güçlü fiiller.
+  - ✅ Seviye sınavının C1 ve C2 sonuçları artık kendi seviyesinin ilk temasını açar (42. ve 48. tema); Ayarlar → "Seviye" C1 ve C2'yi de gösterir.
+  - ✅ Seviye testi C2'ye kadar çıkar. Başlangıç, kullanıcının beyanına bağlı kalır (A1/A2/B1/B2).
+  - ✅ Ana sayfadaki harita uzun yolda şimdiki temanın iki üstünden başlar; öncekiler "Önceki temalar" düğmesiyle açılır. Dokunulan temanın kartı artık altta, hep görünür (önceden haritanın üstünde, ekran dışında kalabiliyordu).
+  - ✅ Haritada tema adları ve seviye etiketleri taşların yanında (yer hatası düzeltildi: haritanın bittiği yerden sonra yazılıyordu).
+  - Kalan: çeviri editörü kontrolü (henüz yapılmadı); yeni kelime ve cümlelerin kayıtlı sesi yok, telefonun sesi okur (`npm run voices`).
+  - Cihazda nasıl test edilir:
+    1. Ayarlar → Seviye → C1: harita "Akademik dil"de, C2: "Tam yerinde sıfatlar"da açılmalı.
+    2. Bir C1 ve bir C2 teması oyna: çeviriler doğal mı, uzun cümlelerin kelimeleri ekrana sığıyor mu, telefon kelimeleri doğru okuyor mu?
+    3. B2'nin son teması bitince "Akademik dil" açılmalı.
+    4. Sınavda C1 veya C2 al → "Bu seviyeden öğrenmeye başla" → o seviyenin ilk teması açılmalı.
 
 ## Faz 7 — Yayın
 

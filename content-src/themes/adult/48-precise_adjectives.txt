@@ -1,0 +1,76 @@
+@theme adult.precise_adjectives
+@title precise_adjectives
+@band C2
+
+@words
+@kind word adjective
+precise_adjectives.ubiquitous|ubiquitous|omnipresent|her yerde bulunan|her yerde karşımıza çıkan
+precise_adjectives.ephemeral|ephemeral|fleeting;transient|gelip geçici|kısa ömürlü
+precise_adjectives.meager|meager|meagre;scanty|yetersiz derecede az|kıt
+precise_adjectives.lucid|lucid|clear|açık seçik|berrak
+precise_adjectives.obscure|obscure||az bilinen|anlaşılması güç
+precise_adjectives.intricate|intricate||girift|karmaşık ve ayrıntılı
+precise_adjectives.candid|candid|forthright|içten ve açık sözlü|samimi
+precise_adjectives.gregarious|gregarious|sociable|sokulgan|insan canlısı
+precise_adjectives.reticent|reticent|reserved|ağzı sıkı|az konuşan
+precise_adjectives.frugal|frugal|thrifty|tutumlu|
+precise_adjectives.lavish|lavish|extravagant|gösterişli ve bol|savurgan
+precise_adjectives.austere|austere||sade ve sert|yalın
+precise_adjectives.arduous|arduous|strenuous|meşakkatli|çok yorucu
+precise_adjectives.tedious|tedious|monotonous|bıktırıcı|sıkıcı
+precise_adjectives.futile|futile|pointless|beyhude|boşuna
+precise_adjectives.prolific|prolific||çok üretken|üretken
+precise_adjectives.versatile|versatile||çok yönlü|
+precise_adjectives.adamant|adamant||kararından dönmez|kesin kararlı
+precise_adjectives.ambivalent|ambivalent||karışık duygular içinde|kararsız
+precise_adjectives.oblivious|oblivious|unaware|farkında olmayan|habersiz
+precise_adjectives.negligible|negligible|insignificant|önemsiz denecek kadar az|ihmal edilebilir
+precise_adjectives.pervasive|pervasive|widespread|her yere yayılmış|yaygın
+precise_adjectives.precarious|precarious||pamuk ipliğine bağlı|güvencesiz
+precise_adjectives.redundant|redundant|superfluous|gereksiz|fazlalık
+precise_adjectives.scathing|scathing||iğneleyici ve çok sert|yerden yere vuran
+precise_adjectives.seamless|seamless||pürüzsüz|
+precise_adjectives.staunch|staunch||sıkı|sarsılmaz
+precise_adjectives.superficial|superficial|shallow|yüzeysel|
+precise_adjectives.tacit|tacit|unspoken|söze dökülmemiş|üstü kapalı
+precise_adjectives.tangible|tangible|concrete|elle tutulur|somut
+precise_adjectives.tentative|tentative|provisional|kesin olmayan|geçici
+precise_adjectives.uncanny|uncanny||tekinsiz|açıklanamayacak kadar tuhaf
+precise_adjectives.unassuming|unassuming||gösterişsiz|iddiasız
+precise_adjectives.verbose|verbose|long-winded|lafı uzatan|gereksiz uzun
+precise_adjectives.zealous|zealous||gayretli|ateşli
+precise_adjectives.blatant|blatant|flagrant|aleni|apaçık
+precise_adjectives.cumbersome|cumbersome|unwieldy|hantal|kullanışsız
+precise_adjectives.elusive|elusive||ele geçmez|yakalanması zor
+precise_adjectives.impeccable|impeccable|flawless|kusursuz|hatasız
+precise_adjectives.poignant|poignant||dokunaklı|
+
+@sentences 1
+precise_adjectives.s1_adamant|She was adamant about paying the bill.|He was adamant about paying the bill.|Hesabı ödeme konusunda kesin kararlıydı.|
+precise_adjectives.s1_futile|All further resistance would be futile.||Bundan sonraki her direniş beyhude olurdu.|
+precise_adjectives.s1_impeccable|His manners were absolutely impeccable.|Her manners were absolutely impeccable.|Görgüsü tamamen kusursuzdu.|
+precise_adjectives.s1_tedious|The paperwork was endless and tedious.||Evrak işleri bitmek bilmeyen, bıktırıcı bir işti.|
+precise_adjectives.s1_frugal|My grandparents led a frugal life.|My grandparents lived a frugal life.|Büyükannemle büyükbabam tutumlu bir hayat sürdü.|
+precise_adjectives.s1_negligible|The side effects are negligible.||Yan etkiler önemsiz denecek kadar az.|
+precise_adjectives.s1_superficial|Their knowledge of history is superficial.||Tarih bilgileri yüzeysel.|
+precise_adjectives.s1_blatant|That was a blatant lie.||Bu aleni bir yalandı.|
+
+@sentences 2
+precise_adjectives.s2_ubiquitous|Smartphones have become so ubiquitous that we notice only their absence.|Smartphones have become so ubiquitous that we only notice their absence.|Akıllı telefonlar o kadar her yerde ki yalnızca yokluklarını fark ediyoruz.|
+precise_adjectives.s2_oblivious|He kept talking, completely oblivious to the fact that everyone had left.||Herkesin gittiğinin hiç farkında olmadan konuşmaya devam etti.|
+precise_adjectives.s2_ambivalent|I feel deeply ambivalent about moving back to the town where I grew up.||Büyüdüğüm kasabaya geri taşınma konusunda çok karışık duygular içindeyim.|
+precise_adjectives.s2_versatile|She is a versatile actress, equally at home in comedy and tragedy.|She is a versatile actor, equally at home in comedy and tragedy.;She's a versatile actress, equally at home in comedy and tragedy.;She's a versatile actor, equally at home in comedy and tragedy.|Hem komedide hem trajedide aynı derecede rahat olan, çok yönlü bir oyuncu.|
+precise_adjectives.s2_tacit|There was a tacit agreement that nobody would mention the money.||Kimsenin paradan söz etmeyeceğine dair söze dökülmemiş bir anlaşma vardı.|
+precise_adjectives.s2_scathing|The restaurant closed only a month after a scathing review in the local paper.||Restoran, yerel gazetedeki çok sert bir eleştiriden sadece bir ay sonra kapandı.|
+precise_adjectives.s2_reticent|My grandfather was always reticent about what he had seen during the war.||Büyükbabam savaşta gördükleri hakkında her zaman az konuşurdu.|
+precise_adjectives.s2_tangible|Two years later, the project has yet to produce any tangible results.||Proje, iki yıl geçmesine rağmen hâlâ elle tutulur bir sonuç vermedi.|
+
+@sentences 3
+precise_adjectives.s3_ephemeral|Part of the beauty of cherry blossom is that it is ephemeral, gone almost as soon as we have noticed it.|Part of the beauty of cherry blossom is that it's ephemeral, gone almost as soon as we have noticed it.|Kiraz çiçeğinin güzelliğinin bir kısmı gelip geçici olmasında, neredeyse fark ettiğimiz anda yok olmasındadır.|
+precise_adjectives.s3_precarious|Freelance work may offer freedom, but for most people it also means a precarious income and no paid holidays.|Freelance work may offer freedom, but for most people it also means a precarious income and no paid vacation.|Serbest çalışmak özgürlük sunabilir, ama çoğu insan için aynı zamanda güvencesiz bir gelir ve ücretli iznin olmaması demektir.|
+precise_adjectives.s3_prolific|She was an astonishingly prolific writer, publishing more than sixty novels while raising four children on her own.||Şaşırtıcı derecede üretken bir yazardı; dört çocuğu tek başına büyütürken altmıştan fazla roman yayımladı.|
+precise_adjectives.s3_poignant|The most poignant moment of the evening came when the old musician walked on stage without his instrument.||Gecenin en dokunaklı anı, yaşlı müzisyenin sahneye enstrümanı olmadan çıktığı andı.|
+precise_adjectives.s3_cumbersome|The application process is so cumbersome that many of the people it was meant to help simply give up.||Başvuru süreci o kadar hantal ki yardım etmesi amaçlanan insanların çoğu pes ediyor.|
+precise_adjectives.s3_elusive|Happiness remains elusive for those who chase it, yet it often visits people who are busy with something else.||Mutluluk, peşinden koşanlar için ele geçmez kalır, ama çoğu zaman başka bir şeyle meşgul olanları ziyaret eder.|
+precise_adjectives.s3_seamless|The change from one manager to the next was so seamless that most of the staff did not even notice it.|The change from one manager to the next was so seamless that most of the staff didn't even notice it.|Bir müdürden diğerine geçiş o kadar pürüzsüzdü ki çalışanların çoğu fark etmedi bile.|
+precise_adjectives.s3_intricate|Under the microscope, even a grain of sand reveals an intricate pattern that no artist could ever have planned.||Mikroskop altında bir kum tanesi bile hiçbir sanatçının asla tasarlayamayacağı girift bir desen ortaya çıkarır.|

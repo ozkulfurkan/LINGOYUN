@@ -44,6 +44,7 @@ import { levelName } from '@/lib/levelName';
 import { themeLabel, themeName } from '@/lib/themeName';
 import { useAccess } from '@/lib/useAccess';
 import { loadGrammar } from '@/storage/grammar';
+import { mapStart } from '@/features/path';
 import { loadPath } from '@/storage/path';
 import { loadProgress } from '@/storage/progress';
 import { loadDeck } from '@/storage/srs';
@@ -296,6 +297,7 @@ function MapHome({ profile, profileType }: MapHomeProps) {
   }, [profile, profileType, themes, t]);
   const [data, setData] = useState(read);
   const [selected, setSelected] = useState<number | null>(null);
+  const [showAll, setShowAll] = useState(false);
   useFocusEffect(useCallback(() => setData(read()), [read]));
   const access = useAccess();
 
@@ -310,12 +312,21 @@ function MapHome({ profile, profileType }: MapHomeProps) {
   }
 
   const complete = data.path.themeIndex >= themes.length;
+  const hidden = showAll ? 0 : mapStart(data.path.themeIndex);
   const open = (index: number) => router.push({ pathname: '/play/theme', params: { index } });
 
   return (
     <Screen
       footer={
         <View style={styles.footer}>
+          {/* In the footer, so it is in view wherever on the map the stone is. */}
+          {selected !== null && themes[selected] ? (
+            <ThemeCard
+              name={themeName(t, themes[selected], selected + 1)}
+              state={data.nodes[selected].state}
+              onOpen={() => open(selected)}
+            />
+          ) : null}
           {complete ? (
             <ThemedText color="textMuted">{t('path.complete')}</ThemedText>
           ) : (
@@ -385,17 +396,16 @@ function MapHome({ profile, profileType }: MapHomeProps) {
           />
         ) : null}
       </View>
-      {selected !== null && themes[selected] ? (
-        <ThemeCard
-          name={themeName(t, themes[selected], selected + 1)}
-          state={data.nodes[selected].state}
-          onOpen={() => open(selected)}
+      {hidden > 0 ? (
+        <SecondaryButton
+          label={t('path.earlier', { number: hidden })}
+          onPress={() => setShowAll(true)}
         />
       ) : null}
       <RiverMap
-        nodes={data.nodes}
+        nodes={data.nodes.slice(hidden)}
         shortLabel={(l) => l}
-        onSelect={setSelected}
+        onSelect={(i) => setSelected(selected === i + hidden ? null : i + hidden)}
         bandLabel={(band) => levelName(t, band)}
       />
     </Screen>

@@ -49,11 +49,3 @@ export function parseExamRecord(raw: unknown): ExamRecord | null {
     r.at,
   );
 }
-
-/**
- * The adult course's starting band for an exam level. The course goes up to
- * C1, so C2 starts there too.
- */
-export function courseBandFor(level: Cefr): Exclude<Cefr, 'C2'> {
-  return level === 'C2' ? 'C1' : level;
-}

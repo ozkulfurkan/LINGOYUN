@@ -1,0 +1,104 @@
+@theme adult.business_marketing
+@title business_marketing
+@band B2
+
+@words
+@kind word noun
+business_marketing.target_audience|target audience||hedef kitle|
+@kind word verb
+business_marketing.advertise|advertise|promote|reklamını yapmak|reklam vermek
+@kind word noun
+business_marketing.competitor|competitor|rival|rakip|
+business_marketing.customer_loyalty|customer loyalty||müşteri sadakati|
+@kind word verb
+business_marketing.expand|expand||büyümek|genişlemek
+@kind word noun
+business_marketing.market_share|market share||pazar payı|
+business_marketing.demand|demand||talep|
+@kind word verb
+business_marketing.import|import||ithal etmek|
+@kind word noun
+business_marketing.supply|supply||arz|
+business_marketing.launch|launch||lansman|piyasaya sürme
+@kind word adjective
+business_marketing.profitable|profitable||kârlı|karlı;kazançlı
+@kind word noun
+business_marketing.entrepreneur|entrepreneur||girişimci|
+@kind word verb
+business_marketing.export|export||ihraç etmek|
+@kind word noun
+business_marketing.startup|startup|start-up|yeni girişim|
+business_marketing.partnership|partnership||ortaklık|
+@kind word verb
+business_marketing.manufacture|manufacture|produce|üretmek|imal etmek
+@kind word noun
+business_marketing.revenue|revenue|turnover|gelir|ciro
+business_marketing.investor|investor||yatırımcı|
+@kind word verb
+business_marketing.merge|merge||birleşmek|
+@kind word noun
+business_marketing.shareholder|shareholder|stockholder|hissedar|ortak
+business_marketing.warehouse|warehouse||depo|ambar
+@kind word verb
+business_marketing.outsource|outsource||dışarıya yaptırmak|taşerona vermek
+@kind word noun
+business_marketing.wholesale|wholesale||toptan satış|toptan
+business_marketing.retail|retail||perakende|perakende satış
+@kind word verb
+business_marketing.break_even|break even||başa baş gelmek|ne kâr ne zarar etmek
+@kind word noun
+business_marketing.warranty|warranty|guarantee|garanti|
+business_marketing.complaint|complaint||şikâyet|şikayet
+@kind word verb
+business_marketing.go_out_of_business|go out of business|close down|iflas edip kapanmak|kapanmak
+@kind word noun
+business_marketing.headquarters|headquarters|head office|genel merkez|merkez ofis
+business_marketing.branch|branch||şube|
+@kind word adjective
+business_marketing.competitive|competitive||rekabetçi|
+@kind word noun
+business_marketing.franchise|franchise||bayilik|
+@kind word verb
+business_marketing.place_an_order|place an order||sipariş vermek|
+@kind word noun
+business_marketing.slogan|slogan||slogan|
+business_marketing.sales_target|sales target||satış hedefi|
+@kind word verb
+business_marketing.run_out_of|run out of||tükenmek|bitmek
+@kind word noun
+business_marketing.quality_control|quality control||kalite kontrol|
+business_marketing.raw_material|raw material||ham madde|hammadde
+@kind word verb
+business_marketing.set_up_a_business|set up a business|start a business|iş kurmak|
+@kind word noun
+business_marketing.supply_chain|supply chain||tedarik zinciri|
+
+@sentences 1
+business_marketing.s1_competitive|Their prices are always very competitive.||Fiyatları her zaman çok rekabetçi.|
+business_marketing.s1_warranty|The warranty covers only two years.|The warranty only covers two years.|Garanti yalnızca iki yılı kapsıyor.|
+business_marketing.s1_place_an_order|I would like to place an order.|I'd like to place an order.|Bir sipariş vermek istiyorum.|Sipariş vermek istiyorum.
+business_marketing.s1_complaint|We received only one complaint this month.|We only received one complaint this month.|Bu ay sadece bir şikâyet aldık.|
+business_marketing.s1_export|They export olive oil to Japan.||Japonya'ya zeytinyağı ihraç ediyorlar.|
+business_marketing.s1_profitable|The business is finally profitable this year.||İşletme nihayet bu yıl kârlı.|
+business_marketing.s1_branch|Our new branch opens on Monday.||Yeni şubemiz pazartesi günü açılıyor.|
+business_marketing.s1_run_out_of|We must not run out of paper.|We mustn't run out of paper.|Kâğıdımız tükenmemeli.|
+
+@sentences 2
+business_marketing.s2_target_audience|Before you design the poster, think carefully about your target audience.||Afişi tasarlamadan önce hedef kitleni dikkatlice düşün.|
+business_marketing.s2_competitor|Our biggest competitor has just lowered all of its prices by ten percent.||En büyük rakibimiz tüm fiyatlarını yüzde on düşürdü.|
+business_marketing.s2_entrepreneur|A good entrepreneur learns more from failure than from early success.||İyi bir girişimci, erken gelen başarıdan çok başarısızlıktan öğrenir.|
+business_marketing.s2_expand|The company is planning to expand into three new countries next year.|The company plans to expand into three new countries next year.|Şirket gelecek yıl üç yeni ülkeye açılarak büyümeyi planlıyor.|
+business_marketing.s2_demand|Demand for electric cars has grown faster than anyone expected.||Elektrikli arabalara olan talep herkesin beklediğinden daha hızlı arttı.|
+business_marketing.s2_break_even|It took the restaurant almost two years to break even.|It took the restaurant nearly two years to break even.|Restoranın başa baş gelmesi neredeyse iki yıl sürdü.|
+business_marketing.s2_warehouse|All the products are checked in the warehouse before they are delivered.||Tüm ürünler teslim edilmeden önce depoda kontrol edilir.|
+business_marketing.s2_investor|She is looking for an investor who believes in small local businesses.|She's looking for an investor who believes in small local businesses.|Küçük yerel işletmelere inanan bir yatırımcı arıyor.|
+
+@sentences 3
+business_marketing.s3_customer_loyalty|Good service after the sale builds customer loyalty much more effectively than any discount or expensive campaign.||Satış sonrası iyi hizmet, müşteri sadakatini herhangi bir indirimden veya pahalı bir kampanyadan çok daha etkili biçimde oluşturur.|
+business_marketing.s3_supply_chain|A single accident at one port was enough to slow down the supply chain of the entire industry.||Tek bir limandaki tek bir kaza, bütün sektörün tedarik zincirini yavaşlatmaya yetti.|
+business_marketing.s3_market_share|By offering free delivery, the smaller store managed to double its market share in only six months.||Küçük mağaza, ücretsiz teslimat sunarak pazar payını yalnızca altı ayda ikiye katlamayı başardı.|
+business_marketing.s3_outsource|Many companies outsource their customer service because it is cheaper than training a team of their own.|Many companies outsource their customer service because it's cheaper than training a team of their own.|Birçok şirket müşteri hizmetlerini dışarıya yaptırıyor çünkü bu, kendi ekiplerini eğitmekten daha ucuz.|
+business_marketing.s3_go_out_of_business|If the bank refuses to give us another loan, we will probably go out of business before the summer.|If the bank refuses to give us another loan, we'll probably go out of business before the summer.|Banka bize yeni bir kredi vermeyi reddederse büyük ihtimalle yazdan önce iflas edip kapanacağız.|
+business_marketing.s3_merge|The two airlines decided to merge after they had both lost money for several years in a row.|The two airlines decided to merge after both had lost money for several years in a row.|İki havayolu şirketi, art arda birkaç yıl para kaybettikten sonra birleşmeye karar verdi.|
+business_marketing.s3_slogan|A good slogan should be short, easy to remember and honest about what the product can really do.||İyi bir slogan kısa, akılda kalıcı ve ürünün gerçekte ne yapabildiği konusunda dürüst olmalıdır.|
+business_marketing.s3_raw_material|When the price of a raw material goes up, customers usually notice the difference within a few weeks.||Bir ham maddenin fiyatı arttığında müşteriler farkı genellikle birkaç hafta içinde hisseder.|

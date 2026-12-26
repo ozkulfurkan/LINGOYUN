@@ -13,6 +13,15 @@ export const FAIL_SCORE = 1;
 // Where each self-assessment starts, as a share of the course's level scale.
 const START_SHARE: Record<SelfAssessment, number> = { none: 0, some: 0.25, mid: 0.5, good: 0.75 };
 
+// CEFR levels mean the same however long the scale is: "I follow everyday
+// conversations" is B1 whether the course ends at B2 or at C2.
+const START_CEFR: Record<SelfAssessment, string> = {
+  none: 'A1',
+  some: 'A2',
+  mid: 'B1',
+  good: 'B2',
+};
+
 export type Block = { levelIndex: number; correct: number };
 
 export type PlacementState = {
@@ -26,6 +35,8 @@ export type PlacementState = {
 };
 
 export function startingLevelIndex(scale: readonly string[], self: SelfAssessment): number {
+  const cefr = scale.indexOf(START_CEFR[self]);
+  if (cefr >= 0) return cefr;
   return Math.round(START_SHARE[self] * (scale.length - 1));
 }
 

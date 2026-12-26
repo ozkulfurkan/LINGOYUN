@@ -285,7 +285,21 @@
       "meetings": "İş toplantıları",
       "opinions": "Fikirler ve toplum",
       "science_health": "Bilim ve tıp",
-      "law_official": "Hukuk ve resmî işler"
+      "law_official": "Hukuk ve resmî işler",
+      "relationships": "İlişkiler",
+      "digital_future": "Dijital dünya",
+      "business_marketing": "Ticaret ve pazarlama",
+      "phrasal_verbs": "Öbek fiiller",
+      "academic_language": "Akademik dil",
+      "character_nuance": "Karakter incelikleri",
+      "politics_economy": "Siyaset ve ekonomi",
+      "mind_behavior": "Zihin ve davranış",
+      "argument_style": "Tartışma ve ikna",
+      "idioms_3": "Deyimler 3",
+      "precise_adjectives": "Tam yerinde sıfatlar",
+      "arts_literature": "Sanat ve edebiyat",
+      "philosophy_ethics": "Felsefe ve etik",
+      "powerful_verbs": "Güçlü fiiller"
     }
   },
   "path": {
@@ -293,6 +307,7 @@
     "heartsLabel_one": "{{count}} can kaldı",
     "heartsLabel_other": "{{count}} can kaldı",
     "continue": "Devam et",
+    "earlier": "Önceki temalar ({{number}})",
     "open": "Temayı aç",
     "locked": "Bu temaya henüz gelmedin.",
     "done": "Tamamlandı",

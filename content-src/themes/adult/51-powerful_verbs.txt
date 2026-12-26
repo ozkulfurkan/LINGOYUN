@@ -1,0 +1,76 @@
+@theme adult.powerful_verbs
+@title powerful_verbs
+@band C2
+
+@words
+@kind word verb
+powerful_verbs.exacerbate|exacerbate|worsen;aggravate|daha da kötüleştirmek|şiddetlendirmek
+powerful_verbs.alleviate|alleviate|relieve;ease|hafifletmek|dindirmek
+powerful_verbs.ameliorate|ameliorate|improve|iyileştirmek|düzeltmek
+powerful_verbs.bolster|bolster|strengthen;boost|takviye etmek|güçlendirmek
+powerful_verbs.circumvent|circumvent|bypass|etrafından dolanmak|kuralı delmek
+powerful_verbs.coerce|coerce|compel|zorla yaptırmak|baskıyla yaptırmak
+powerful_verbs.corroborate|corroborate|confirm|doğrulamak|teyit etmek
+powerful_verbs.debunk|debunk||asılsız olduğunu göstermek|çürütmek
+powerful_verbs.delineate|delineate|outline|sınırlarını çizmek|ana hatlarıyla belirtmek
+powerful_verbs.deter|deter|discourage|caydırmak|
+powerful_verbs.disseminate|disseminate|spread|bilgiyi yaymak|yaymak
+powerful_verbs.elicit|elicit||cevap veya tepki almak|ortaya çıkarmak
+powerful_verbs.embellish|embellish||süslemek|
+powerful_verbs.epitomize|epitomize|epitomise;exemplify|en iyi örneği olmak|simgelemek
+powerful_verbs.eradicate|eradicate|eliminate|kökünü kazımak|yok etmek
+powerful_verbs.exert|exert||güç veya etki uygulamak|sarf etmek
+powerful_verbs.galvanize|galvanize|galvanise;spur|harekete geçirmek|
+powerful_verbs.hamper|hamper|hinder;impede|engel olmak|köstek olmak
+powerful_verbs.instigate|instigate|incite|kışkırtmak|başlatmak
+powerful_verbs.mitigate|mitigate|lessen|etkisini azaltmak|
+powerful_verbs.obliterate|obliterate|wipe out|tamamen silmek|yerle bir etmek
+powerful_verbs.permeate|permeate|pervade|içine işlemek|her yanına yayılmak
+powerful_verbs.pinpoint|pinpoint|identify|tam yerini belirlemek|kesin olarak saptamak
+powerful_verbs.preclude|preclude|rule out|olanaksız kılmak|önüne geçmek
+powerful_verbs.procure|procure|obtain|temin etmek|tedarik etmek
+powerful_verbs.proliferate|proliferate|multiply|hızla çoğalmak|
+powerful_verbs.quell|quell|put down|bastırıp yatıştırmak|bastırmak
+powerful_verbs.relinquish|relinquish|give up;surrender|feragat etmek|bırakmak
+powerful_verbs.repudiate|repudiate|reject|kesin olarak reddetmek|tanımamak
+powerful_verbs.scrutinize|scrutinize|scrutinise;examine closely|didik didik incelemek|mercek altına almak
+powerful_verbs.squander|squander|waste|çarçur etmek|israf etmek
+powerful_verbs.stifle|stifle|smother|boğmak|
+powerful_verbs.substantiate|substantiate|prove|kanıtlarla desteklemek|kanıtlamak
+powerful_verbs.supersede|supersede|supplant|yerine geçmek|yerini almak
+powerful_verbs.surmise|surmise|guess|tahminde bulunmak|sanmak
+powerful_verbs.tarnish|tarnish|stain|lekelemek|
+powerful_verbs.thwart|thwart|foil;frustrate|suya düşürmek|engellemek
+powerful_verbs.underpin|underpin||temelini oluşturmak|
+powerful_verbs.vindicate|vindicate||haklı olduğunu ortaya koymak|haklı çıkarmak
+powerful_verbs.yearn_for|yearn for|long for|hasretini çekmek|özlemini çekmek
+
+@sentences 1
+powerful_verbs.s1_deter|High prices did not deter the tourists.|High prices didn't deter the tourists.|Yüksek fiyatlar turistleri caydırmadı.|
+powerful_verbs.s1_squander|Do not squander this opportunity.||Bu fırsatı çarçur etme.|
+powerful_verbs.s1_alleviate|This cream should alleviate the pain.||Bu krem ağrıyı hafifletmeli.|
+powerful_verbs.s1_pinpoint|We could not pinpoint the problem.|We couldn't pinpoint the problem.|Sorunun tam yerini belirleyemedik.|
+powerful_verbs.s1_hamper|Heavy rain may hamper the rescue work.||Şiddetli yağmur kurtarma çalışmalarına engel olabilir.|
+powerful_verbs.s1_yearn_for|I still yearn for the sea.||Hâlâ denizin hasretini çekiyorum.|
+powerful_verbs.s1_tarnish|One scandal can tarnish a whole career.||Tek bir skandal bütün bir kariyeri lekeleyebilir.|
+powerful_verbs.s1_embellish|He tends to embellish his travel stories.||Gezi hikâyelerini süslemeye meyillidir.|
+
+@sentences 2
+powerful_verbs.s2_exacerbate|Cutting the number of nurses will only exacerbate the crisis in our hospitals.||Hemşire sayısını azaltmak, hastanelerimizdeki krizi yalnızca daha da kötüleştirecek.|
+powerful_verbs.s2_eradicate|It took a global effort lasting decades to eradicate smallpox.||Çiçek hastalığının kökünü kazımak, onlarca yıl süren küresel bir çaba gerektirdi.|
+powerful_verbs.s2_corroborate|Two independent witnesses were able to corroborate her version of events.||İki bağımsız tanık, olayları onun anlattığı gibi doğrulayabildi.|
+powerful_verbs.s2_scrutinize|Journalists have a duty to scrutinize the promises that politicians make.|Journalists have a duty to scrutinise the promises that politicians make.|Gazetecilerin, politikacıların verdiği sözleri didik didik inceleme görevi vardır.|
+powerful_verbs.s2_stifle|Too many rules can stifle the creativity of even the best designers.||Çok fazla kural, en iyi tasarımcıların bile yaratıcılığını boğabilir.|
+powerful_verbs.s2_circumvent|Large companies often hire experts to circumvent the tax rules legally.||Büyük şirketler, vergi kurallarının etrafından yasal yollarla dolanmak için sık sık uzman tutar.|
+powerful_verbs.s2_mitigate|Planting trees along the streets helps to mitigate the effects of extreme heat.|Planting trees along the streets helps mitigate the effects of extreme heat.|Sokaklar boyunca ağaç dikmek, aşırı sıcağın etkisini azaltmaya yardımcı olur.|
+powerful_verbs.s2_substantiate|You will have to substantiate that claim with something more than rumors.|You will have to substantiate that claim with something more than rumours.;You'll have to substantiate that claim with something more than rumors.;You'll have to substantiate that claim with something more than rumours.|O iddiayı söylentilerden fazlasıyla desteklemen gerekecek.|
+
+@sentences 3
+powerful_verbs.s3_galvanize|The photograph of a single exhausted child did more to galvanize public opinion than any official report had ever done.||Bitkin düşmüş tek bir çocuğun fotoğrafı, kamuoyunu harekete geçirmekte bugüne kadarki bütün resmî raporlardan daha etkili oldu.|
+powerful_verbs.s3_relinquish|After thirty years at the top, he found it almost unbearable to relinquish control of the company he had built.||Zirvede geçen otuz yılın ardından, kurduğu şirketin yönetimini bırakmak ona neredeyse dayanılmaz geldi.|
+powerful_verbs.s3_underpin|The values that underpin a democracy are fragile, and each generation has to learn to defend them anew.||Bir demokrasinin temelini oluşturan değerler kırılgandır ve her kuşak onları yeniden savunmayı öğrenmek zorundadır.|
+powerful_verbs.s3_debunk|He has made a career out of patiently trying to debunk the medical myths that circulate on social media.||Sosyal medyada dolaşan tıbbi efsanelerin asılsız olduğunu sabırla göstermeye çalışmayı meslek hâline getirdi.|
+powerful_verbs.s3_vindicate|She was convinced that history would vindicate her, even if every newspaper in the country was against her now.||Şu an ülkedeki bütün gazeteler karşısında olsa bile, tarihin onu haklı çıkaracağından emindi.|
+powerful_verbs.s3_permeate|The smell of coffee and old books seemed to permeate every corner of the little shop by the harbor.|The smell of coffee and old books seemed to permeate every corner of the little shop by the harbour.|Kahve ve eski kitap kokusu, limanın yanındaki küçük dükkânın her köşesine işlemiş gibiydi.|
+powerful_verbs.s3_disseminate|The internet has made it easy to disseminate knowledge, but it has made it just as easy to disseminate lies.||İnternet bilgiyi yaymayı kolaylaştırdı, ama yalan yaymayı da aynı derecede kolaylaştırdı.|
+powerful_verbs.s3_elicit|A skilled interviewer knows that a long silence will often elicit a more honest answer than another question.||Usta bir görüşmeci, uzun bir sessizliğin çoğu zaman yeni bir sorudan daha dürüst bir cevap ortaya çıkaracağını bilir.|

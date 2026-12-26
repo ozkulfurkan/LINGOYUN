@@ -70,7 +70,7 @@ type LanguageDef = {
 
 - Cevap kontrolü (`src/features/answer-check`): `correct` / `nearMiss` (yalnız özel harf farkı) / `typo` (5+ harfte 1, 9+ harfte 2 hata; içerikte bilinen başka bir kelime asla typo sayılmaz) / `wrong`. Puan verip vermemek oyunun kararı.
 - `normalize.ts`: `normalizeAnswer` (küçük harf, noktalama ve fazla boşluk yok), `foldAnswer`, `isNearMiss` ("kisi" ↔ "kişi" → neredeyse doğru).
-- `courses.ts`: `CourseDef` (`tr-en`), seviye ölçekleri profil tipine göre: `kid` L1–L10, `adult` A1–C1.
+- `courses.ts`: `CourseDef` (`tr-en`), seviye ölçekleri profil tipine göre: `kid` L1–L10, `adult` A1–C2.
 - Arayüz dili (`src/i18n/pickUiLanguage.ts`): **telefonun ana dili** destekleniyorsa o dil, değilse **İngilizce**. Telefonun ikinci/üçüncü dilleri dikkate alınmaz. Yeni dil eklenince o dildeki telefonlarda uygulama kendiliğinden o dilde açılır (Furkan'ın kararı).
 
 ## Yeni dil ekleme kontrol listesi

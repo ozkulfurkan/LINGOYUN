@@ -6435,5 +6435,1892 @@
   },
   "kid_space.moonlight": {
     "text": "moonlight"
+  },
+  "relationships.get_along_with": {
+    "text": "get along with"
+  },
+  "relationships.engagement": {
+    "text": "engagement"
+  },
+  "relationships.supportive": {
+    "text": "supportive"
+  },
+  "relationships.fall_out_with": {
+    "text": "fall out with"
+  },
+  "relationships.fiance": {
+    "text": "fiancé",
+    "alt": ["fiance"]
+  },
+  "relationships.considerate": {
+    "text": "considerate",
+    "alt": ["thoughtful"]
+  },
+  "relationships.break_up_with": {
+    "text": "break up with",
+    "alt": ["split up with"]
+  },
+  "relationships.acquaintance": {
+    "text": "acquaintance"
+  },
+  "relationships.make_up_with": {
+    "text": "make up with",
+    "alt": ["reconcile with"]
+  },
+  "relationships.in_laws": {
+    "text": "in-laws"
+  },
+  "relationships.stubborn": {
+    "text": "stubborn"
+  },
+  "relationships.rely_on": {
+    "text": "rely on",
+    "alt": ["depend on", "count on"]
+  },
+  "relationships.sibling": {
+    "text": "sibling"
+  },
+  "relationships.betray": {
+    "text": "betray"
+  },
+  "relationships.loyal": {
+    "text": "loyal",
+    "alt": ["faithful"]
+  },
+  "relationships.stepmother": {
+    "text": "stepmother"
+  },
+  "relationships.confide_in": {
+    "text": "confide in"
+  },
+  "relationships.affectionate": {
+    "text": "affectionate",
+    "alt": ["loving"]
+  },
+  "relationships.only_child": {
+    "text": "only child"
+  },
+  "relationships.apologize": {
+    "text": "apologize",
+    "alt": ["apologise", "say sorry"]
+  },
+  "relationships.admire": {
+    "text": "admire"
+  },
+  "relationships.upbringing": {
+    "text": "upbringing"
+  },
+  "relationships.possessive": {
+    "text": "possessive"
+  },
+  "relationships.argue": {
+    "text": "argue",
+    "alt": ["quarrel"]
+  },
+  "relationships.bond": {
+    "text": "bond",
+    "alt": ["tie"]
+  },
+  "relationships.independent": {
+    "text": "independent"
+  },
+  "relationships.let_down": {
+    "text": "let down",
+    "alt": ["disappoint"]
+  },
+  "relationships.commitment": {
+    "text": "commitment",
+    "alt": ["dedication"]
+  },
+  "relationships.look_up_to": {
+    "text": "look up to"
+  },
+  "relationships.misunderstanding": {
+    "text": "misunderstanding"
+  },
+  "relationships.divorced": {
+    "text": "divorced"
+  },
+  "relationships.stand_up_for": {
+    "text": "stand up for",
+    "alt": ["defend"]
+  },
+  "relationships.gossip": {
+    "text": "gossip"
+  },
+  "relationships.grow_apart": {
+    "text": "grow apart",
+    "alt": ["drift apart"]
+  },
+  "relationships.sincere": {
+    "text": "sincere"
+  },
+  "relationships.respect": {
+    "text": "respect"
+  },
+  "relationships.lose_touch": {
+    "text": "lose touch",
+    "alt": ["lose contact"]
+  },
+  "relationships.mutual": {
+    "text": "mutual"
+  },
+  "relationships.soulmate": {
+    "text": "soulmate",
+    "alt": ["soul mate"]
+  },
+  "relationships.take_for_granted": {
+    "text": "take for granted"
+  },
+  "digital_future.artificial_intelligence": {
+    "text": "artificial intelligence",
+    "alt": ["AI"]
+  },
+  "digital_future.install": {
+    "text": "install"
+  },
+  "digital_future.device": {
+    "text": "device",
+    "alt": ["gadget"]
+  },
+  "digital_future.software": {
+    "text": "software"
+  },
+  "digital_future.user_friendly": {
+    "text": "user-friendly"
+  },
+  "digital_future.hardware": {
+    "text": "hardware"
+  },
+  "digital_future.crash": {
+    "text": "crash"
+  },
+  "digital_future.security_update": {
+    "text": "security update"
+  },
+  "digital_future.backup": {
+    "text": "backup"
+  },
+  "digital_future.back_up": {
+    "text": "back up"
+  },
+  "digital_future.search_engine": {
+    "text": "search engine"
+  },
+  "digital_future.user": {
+    "text": "user"
+  },
+  "digital_future.outdated": {
+    "text": "outdated",
+    "alt": ["out of date", "obsolete"]
+  },
+  "digital_future.data_breach": {
+    "text": "data breach",
+    "alt": ["data leak"]
+  },
+  "digital_future.log_out": {
+    "text": "log out",
+    "alt": ["sign out"]
+  },
+  "digital_future.encryption": {
+    "text": "encryption"
+  },
+  "digital_future.hacker": {
+    "text": "hacker"
+  },
+  "digital_future.scroll": {
+    "text": "scroll"
+  },
+  "digital_future.algorithm": {
+    "text": "algorithm"
+  },
+  "digital_future.innovation": {
+    "text": "innovation"
+  },
+  "digital_future.cutting_edge": {
+    "text": "cutting-edge",
+    "alt": ["state-of-the-art"]
+  },
+  "digital_future.invention": {
+    "text": "invention"
+  },
+  "digital_future.unplug": {
+    "text": "unplug"
+  },
+  "digital_future.breakthrough": {
+    "text": "breakthrough"
+  },
+  "digital_future.automation": {
+    "text": "automation"
+  },
+  "digital_future.replace": {
+    "text": "replace"
+  },
+  "digital_future.driverless_car": {
+    "text": "driverless car",
+    "alt": ["self-driving car"]
+  },
+  "digital_future.virtual_reality": {
+    "text": "virtual reality",
+    "alt": ["VR"]
+  },
+  "digital_future.wireless": {
+    "text": "wireless"
+  },
+  "digital_future.screen_time": {
+    "text": "screen time"
+  },
+  "digital_future.track": {
+    "text": "track"
+  },
+  "digital_future.digital_footprint": {
+    "text": "digital footprint"
+  },
+  "digital_future.bandwidth": {
+    "text": "bandwidth"
+  },
+  "digital_future.troubleshoot": {
+    "text": "troubleshoot"
+  },
+  "digital_future.compatibility": {
+    "text": "compatibility"
+  },
+  "digital_future.wearable_device": {
+    "text": "wearable device"
+  },
+  "digital_future.addictive": {
+    "text": "addictive"
+  },
+  "digital_future.drone": {
+    "text": "drone"
+  },
+  "digital_future.speed_up": {
+    "text": "speed up",
+    "alt": ["accelerate"]
+  },
+  "digital_future.satellite": {
+    "text": "satellite"
+  },
+  "business_marketing.target_audience": {
+    "text": "target audience"
+  },
+  "business_marketing.advertise": {
+    "text": "advertise",
+    "alt": ["promote"]
+  },
+  "business_marketing.competitor": {
+    "text": "competitor",
+    "alt": ["rival"]
+  },
+  "business_marketing.customer_loyalty": {
+    "text": "customer loyalty"
+  },
+  "business_marketing.expand": {
+    "text": "expand"
+  },
+  "business_marketing.market_share": {
+    "text": "market share"
+  },
+  "business_marketing.demand": {
+    "text": "demand"
+  },
+  "business_marketing.import": {
+    "text": "import"
+  },
+  "business_marketing.supply": {
+    "text": "supply"
+  },
+  "business_marketing.launch": {
+    "text": "launch"
+  },
+  "business_marketing.profitable": {
+    "text": "profitable"
+  },
+  "business_marketing.entrepreneur": {
+    "text": "entrepreneur"
+  },
+  "business_marketing.export": {
+    "text": "export"
+  },
+  "business_marketing.startup": {
+    "text": "startup",
+    "alt": ["start-up"]
+  },
+  "business_marketing.partnership": {
+    "text": "partnership"
+  },
+  "business_marketing.manufacture": {
+    "text": "manufacture",
+    "alt": ["produce"]
+  },
+  "business_marketing.revenue": {
+    "text": "revenue",
+    "alt": ["turnover"]
+  },
+  "business_marketing.investor": {
+    "text": "investor"
+  },
+  "business_marketing.merge": {
+    "text": "merge"
+  },
+  "business_marketing.shareholder": {
+    "text": "shareholder",
+    "alt": ["stockholder"]
+  },
+  "business_marketing.warehouse": {
+    "text": "warehouse"
+  },
+  "business_marketing.outsource": {
+    "text": "outsource"
+  },
+  "business_marketing.wholesale": {
+    "text": "wholesale"
+  },
+  "business_marketing.retail": {
+    "text": "retail"
+  },
+  "business_marketing.break_even": {
+    "text": "break even"
+  },
+  "business_marketing.warranty": {
+    "text": "warranty",
+    "alt": ["guarantee"]
+  },
+  "business_marketing.complaint": {
+    "text": "complaint"
+  },
+  "business_marketing.go_out_of_business": {
+    "text": "go out of business",
+    "alt": ["close down"]
+  },
+  "business_marketing.headquarters": {
+    "text": "headquarters",
+    "alt": ["head office"]
+  },
+  "business_marketing.branch": {
+    "text": "branch"
+  },
+  "business_marketing.competitive": {
+    "text": "competitive"
+  },
+  "business_marketing.franchise": {
+    "text": "franchise"
+  },
+  "business_marketing.place_an_order": {
+    "text": "place an order"
+  },
+  "business_marketing.slogan": {
+    "text": "slogan"
+  },
+  "business_marketing.sales_target": {
+    "text": "sales target"
+  },
+  "business_marketing.run_out_of": {
+    "text": "run out of"
+  },
+  "business_marketing.quality_control": {
+    "text": "quality control"
+  },
+  "business_marketing.raw_material": {
+    "text": "raw material"
+  },
+  "business_marketing.set_up_a_business": {
+    "text": "set up a business",
+    "alt": ["start a business"]
+  },
+  "business_marketing.supply_chain": {
+    "text": "supply chain"
+  },
+  "phrasal_verbs.come_across": {
+    "text": "come across"
+  },
+  "phrasal_verbs.put_off": {
+    "text": "put off"
+  },
+  "phrasal_verbs.carry_out": {
+    "text": "carry out",
+    "alt": ["conduct"]
+  },
+  "phrasal_verbs.come_up_with": {
+    "text": "come up with",
+    "alt": ["think of"]
+  },
+  "phrasal_verbs.get_over": {
+    "text": "get over",
+    "alt": ["recover from"]
+  },
+  "phrasal_verbs.put_up_with": {
+    "text": "put up with",
+    "alt": ["tolerate"]
+  },
+  "phrasal_verbs.turn_down": {
+    "text": "turn down"
+  },
+  "phrasal_verbs.bring_up": {
+    "text": "bring up",
+    "alt": ["mention"]
+  },
+  "phrasal_verbs.look_into": {
+    "text": "look into",
+    "alt": ["investigate"]
+  },
+  "phrasal_verbs.figure_out": {
+    "text": "figure out",
+    "alt": ["work out"]
+  },
+  "phrasal_verbs.end_up": {
+    "text": "end up"
+  },
+  "phrasal_verbs.run_into": {
+    "text": "run into",
+    "alt": ["bump into"]
+  },
+  "phrasal_verbs.give_in": {
+    "text": "give in"
+  },
+  "phrasal_verbs.hold_on": {
+    "text": "hold on",
+    "alt": ["hang on"]
+  },
+  "phrasal_verbs.take_over": {
+    "text": "take over"
+  },
+  "phrasal_verbs.turn_out": {
+    "text": "turn out"
+  },
+  "phrasal_verbs.show_off": {
+    "text": "show off"
+  },
+  "phrasal_verbs.calm_down": {
+    "text": "calm down"
+  },
+  "phrasal_verbs.cut_down_on": {
+    "text": "cut down on"
+  },
+  "phrasal_verbs.drop_out_of": {
+    "text": "drop out of"
+  },
+  "phrasal_verbs.get_rid_of": {
+    "text": "get rid of"
+  },
+  "phrasal_verbs.go_through": {
+    "text": "go through"
+  },
+  "phrasal_verbs.keep_up_with": {
+    "text": "keep up with"
+  },
+  "phrasal_verbs.look_forward_to": {
+    "text": "look forward to"
+  },
+  "phrasal_verbs.make_up": {
+    "text": "make up"
+  },
+  "phrasal_verbs.pass_away": {
+    "text": "pass away"
+  },
+  "phrasal_verbs.pass_out": {
+    "text": "pass out",
+    "alt": ["faint"]
+  },
+  "phrasal_verbs.pick_up_on": {
+    "text": "pick up on"
+  },
+  "phrasal_verbs.point_to": {
+    "text": "point to"
+  },
+  "phrasal_verbs.pull_over": {
+    "text": "pull over"
+  },
+  "phrasal_verbs.put_out": {
+    "text": "put out",
+    "alt": ["extinguish"]
+  },
+  "phrasal_verbs.settle_down": {
+    "text": "settle down"
+  },
+  "phrasal_verbs.sort_out": {
+    "text": "sort out"
+  },
+  "phrasal_verbs.stick_to": {
+    "text": "stick to"
+  },
+  "phrasal_verbs.take_up": {
+    "text": "take up"
+  },
+  "phrasal_verbs.tell_off": {
+    "text": "tell off",
+    "alt": ["scold"]
+  },
+  "phrasal_verbs.throw_up": {
+    "text": "throw up",
+    "alt": ["vomit"]
+  },
+  "phrasal_verbs.use_up": {
+    "text": "use up"
+  },
+  "phrasal_verbs.wear_out": {
+    "text": "wear out"
+  },
+  "phrasal_verbs.live_up_to": {
+    "text": "live up to"
+  },
+  "academic_language.hypothesis": {
+    "text": "hypothesis"
+  },
+  "academic_language.imply": {
+    "text": "imply",
+    "alt": ["suggest"]
+  },
+  "academic_language.empirical": {
+    "text": "empirical"
+  },
+  "academic_language.assumption": {
+    "text": "assumption"
+  },
+  "academic_language.infer": {
+    "text": "infer",
+    "alt": ["deduce"]
+  },
+  "academic_language.findings": {
+    "text": "findings",
+    "alt": ["results"]
+  },
+  "academic_language.comprehensive": {
+    "text": "comprehensive"
+  },
+  "academic_language.framework": {
+    "text": "framework"
+  },
+  "academic_language.emphasize": {
+    "text": "emphasize",
+    "alt": ["emphasise", "stress"]
+  },
+  "academic_language.perspective": {
+    "text": "perspective",
+    "alt": ["viewpoint"]
+  },
+  "academic_language.subsequently": {
+    "text": "subsequently",
+    "alt": ["afterwards"]
+  },
+  "academic_language.undermine": {
+    "text": "undermine",
+    "alt": ["weaken"]
+  },
+  "academic_language.correlation": {
+    "text": "correlation"
+  },
+  "academic_language.ambiguous": {
+    "text": "ambiguous"
+  },
+  "academic_language.causation": {
+    "text": "causation",
+    "alt": ["causality"]
+  },
+  "academic_language.refute": {
+    "text": "refute",
+    "alt": ["disprove"]
+  },
+  "academic_language.implication": {
+    "text": "implication"
+  },
+  "academic_language.coherent": {
+    "text": "coherent"
+  },
+  "academic_language.acknowledge": {
+    "text": "acknowledge",
+    "alt": ["admit"]
+  },
+  "academic_language.limitation": {
+    "text": "limitation"
+  },
+  "academic_language.phenomenon": {
+    "text": "phenomenon"
+  },
+  "academic_language.attribute": {
+    "text": "attribute",
+    "alt": ["ascribe"]
+  },
+  "academic_language.plausible": {
+    "text": "plausible",
+    "alt": ["reasonable"]
+  },
+  "academic_language.discrepancy": {
+    "text": "discrepancy",
+    "alt": ["inconsistency"]
+  },
+  "academic_language.derive": {
+    "text": "derive"
+  },
+  "academic_language.paradigm": {
+    "text": "paradigm"
+  },
+  "academic_language.substantial": {
+    "text": "substantial",
+    "alt": ["considerable"]
+  },
+  "academic_language.criterion": {
+    "text": "criterion"
+  },
+  "academic_language.encompass": {
+    "text": "encompass",
+    "alt": ["include"]
+  },
+  "academic_language.abstract": {
+    "text": "abstract"
+  },
+  "academic_language.arguably": {
+    "text": "arguably"
+  },
+  "academic_language.facilitate": {
+    "text": "facilitate"
+  },
+  "academic_language.citation": {
+    "text": "citation"
+  },
+  "academic_language.inherent": {
+    "text": "inherent",
+    "alt": ["intrinsic"]
+  },
+  "academic_language.peer_review": {
+    "text": "peer review"
+  },
+  "academic_language.yield": {
+    "text": "yield"
+  },
+  "academic_language.variable": {
+    "text": "variable"
+  },
+  "academic_language.preliminary": {
+    "text": "preliminary"
+  },
+  "academic_language.elaborate_on": {
+    "text": "elaborate on",
+    "alt": ["expand on"]
+  },
+  "academic_language.notion": {
+    "text": "notion",
+    "alt": ["concept"]
+  },
+  "character_nuance.assertive": {
+    "text": "assertive"
+  },
+  "character_nuance.arrogant": {
+    "text": "arrogant",
+    "alt": ["conceited"]
+  },
+  "character_nuance.humble": {
+    "text": "humble",
+    "alt": ["modest"]
+  },
+  "character_nuance.integrity": {
+    "text": "integrity"
+  },
+  "character_nuance.resilient": {
+    "text": "resilient"
+  },
+  "character_nuance.meticulous": {
+    "text": "meticulous",
+    "alt": ["painstaking"]
+  },
+  "character_nuance.exaggerate": {
+    "text": "exaggerate",
+    "alt": ["overstate"]
+  },
+  "character_nuance.impulsive": {
+    "text": "impulsive",
+    "alt": ["impetuous"]
+  },
+  "character_nuance.cynical": {
+    "text": "cynical"
+  },
+  "character_nuance.compassionate": {
+    "text": "compassionate"
+  },
+  "character_nuance.empathy": {
+    "text": "empathy"
+  },
+  "character_nuance.ruthless": {
+    "text": "ruthless",
+    "alt": ["merciless"]
+  },
+  "character_nuance.charismatic": {
+    "text": "charismatic"
+  },
+  "character_nuance.gullible": {
+    "text": "gullible",
+    "alt": ["naive"]
+  },
+  "character_nuance.shrewd": {
+    "text": "shrewd",
+    "alt": ["astute"]
+  },
+  "character_nuance.pragmatic": {
+    "text": "pragmatic",
+    "alt": ["practical"]
+  },
+  "character_nuance.temper": {
+    "text": "temper"
+  },
+  "character_nuance.conscientious": {
+    "text": "conscientious"
+  },
+  "character_nuance.eccentric": {
+    "text": "eccentric"
+  },
+  "character_nuance.aloof": {
+    "text": "aloof",
+    "alt": ["distant"]
+  },
+  "character_nuance.hold_a_grudge": {
+    "text": "hold a grudge",
+    "alt": ["bear a grudge"]
+  },
+  "character_nuance.outspoken": {
+    "text": "outspoken",
+    "alt": ["frank"]
+  },
+  "character_nuance.temperamental": {
+    "text": "temperamental",
+    "alt": ["moody"]
+  },
+  "character_nuance.trait": {
+    "text": "trait",
+    "alt": ["characteristic"]
+  },
+  "character_nuance.tenacious": {
+    "text": "tenacious",
+    "alt": ["persistent"]
+  },
+  "character_nuance.complacent": {
+    "text": "complacent"
+  },
+  "character_nuance.vindictive": {
+    "text": "vindictive",
+    "alt": ["vengeful"]
+  },
+  "character_nuance.apathetic": {
+    "text": "apathetic",
+    "alt": ["indifferent"]
+  },
+  "character_nuance.witty": {
+    "text": "witty"
+  },
+  "character_nuance.flaw": {
+    "text": "flaw",
+    "alt": ["defect"]
+  },
+  "character_nuance.stingy": {
+    "text": "stingy",
+    "alt": ["miserly"]
+  },
+  "character_nuance.generous_to_a_fault": {
+    "text": "generous to a fault"
+  },
+  "character_nuance.narrow_minded": {
+    "text": "narrow-minded"
+  },
+  "character_nuance.jump_to_conclusions": {
+    "text": "jump to conclusions"
+  },
+  "character_nuance.open_minded": {
+    "text": "open-minded"
+  },
+  "character_nuance.hot_tempered": {
+    "text": "hot-tempered",
+    "alt": ["short-tempered"]
+  },
+  "character_nuance.hypocrisy": {
+    "text": "hypocrisy"
+  },
+  "character_nuance.easygoing": {
+    "text": "easygoing",
+    "alt": ["easy-going", "laid-back"]
+  },
+  "character_nuance.level_headed": {
+    "text": "level-headed"
+  },
+  "character_nuance.self_conscious": {
+    "text": "self-conscious"
+  },
+  "politics_economy.legislation": {
+    "text": "legislation"
+  },
+  "politics_economy.impose": {
+    "text": "impose"
+  },
+  "politics_economy.policy": {
+    "text": "policy"
+  },
+  "politics_economy.referendum": {
+    "text": "referendum"
+  },
+  "politics_economy.constituency": {
+    "text": "constituency",
+    "alt": ["electoral district"]
+  },
+  "politics_economy.enforce": {
+    "text": "enforce"
+  },
+  "politics_economy.coalition": {
+    "text": "coalition"
+  },
+  "politics_economy.unprecedented": {
+    "text": "unprecedented"
+  },
+  "politics_economy.opposition": {
+    "text": "opposition"
+  },
+  "politics_economy.sovereignty": {
+    "text": "sovereignty"
+  },
+  "politics_economy.abolish": {
+    "text": "abolish"
+  },
+  "politics_economy.diplomacy": {
+    "text": "diplomacy"
+  },
+  "politics_economy.treaty": {
+    "text": "treaty"
+  },
+  "politics_economy.ratify": {
+    "text": "ratify"
+  },
+  "politics_economy.sanction": {
+    "text": "sanction"
+  },
+  "politics_economy.ideology": {
+    "text": "ideology"
+  },
+  "politics_economy.corruption": {
+    "text": "corruption"
+  },
+  "politics_economy.allocate": {
+    "text": "allocate",
+    "alt": ["earmark"]
+  },
+  "politics_economy.accountability": {
+    "text": "accountability"
+  },
+  "politics_economy.transparency": {
+    "text": "transparency"
+  },
+  "politics_economy.sustainable": {
+    "text": "sustainable"
+  },
+  "politics_economy.recession": {
+    "text": "recession"
+  },
+  "politics_economy.privatize": {
+    "text": "privatize",
+    "alt": ["privatise"]
+  },
+  "politics_economy.austerity": {
+    "text": "austerity"
+  },
+  "politics_economy.subsidy": {
+    "text": "subsidy"
+  },
+  "politics_economy.deficit": {
+    "text": "deficit"
+  },
+  "politics_economy.deregulate": {
+    "text": "deregulate"
+  },
+  "politics_economy.unrest": {
+    "text": "unrest",
+    "alt": ["turmoil"]
+  },
+  "politics_economy.inequality": {
+    "text": "inequality"
+  },
+  "politics_economy.advocate": {
+    "text": "advocate"
+  },
+  "politics_economy.welfare": {
+    "text": "welfare"
+  },
+  "politics_economy.infrastructure": {
+    "text": "infrastructure"
+  },
+  "politics_economy.taxpayer": {
+    "text": "taxpayer"
+  },
+  "politics_economy.volatile": {
+    "text": "volatile",
+    "alt": ["unstable"]
+  },
+  "politics_economy.curb": {
+    "text": "curb",
+    "alt": ["restrain"]
+  },
+  "politics_economy.monopoly": {
+    "text": "monopoly"
+  },
+  "politics_economy.lobbyist": {
+    "text": "lobbyist"
+  },
+  "politics_economy.turnout": {
+    "text": "turnout",
+    "alt": ["voter turnout"]
+  },
+  "politics_economy.resign": {
+    "text": "resign",
+    "alt": ["step down"]
+  },
+  "politics_economy.grassroots_movement": {
+    "text": "grassroots movement"
+  },
+  "mind_behavior.perception": {
+    "text": "perception"
+  },
+  "mind_behavior.evoke": {
+    "text": "evoke"
+  },
+  "mind_behavior.overwhelmed": {
+    "text": "overwhelmed"
+  },
+  "mind_behavior.cognition": {
+    "text": "cognition"
+  },
+  "mind_behavior.subconscious": {
+    "text": "subconscious"
+  },
+  "mind_behavior.reinforce": {
+    "text": "reinforce",
+    "alt": ["strengthen"]
+  },
+  "mind_behavior.self_esteem": {
+    "text": "self-esteem"
+  },
+  "mind_behavior.subtle": {
+    "text": "subtle"
+  },
+  "mind_behavior.instinct": {
+    "text": "instinct"
+  },
+  "mind_behavior.impulse": {
+    "text": "impulse",
+    "alt": ["urge"]
+  },
+  "mind_behavior.suppress": {
+    "text": "suppress",
+    "alt": ["repress"]
+  },
+  "mind_behavior.coping_mechanism": {
+    "text": "coping mechanism"
+  },
+  "mind_behavior.irrational": {
+    "text": "irrational"
+  },
+  "mind_behavior.stigma": {
+    "text": "stigma"
+  },
+  "mind_behavior.manipulate": {
+    "text": "manipulate"
+  },
+  "mind_behavior.burnout": {
+    "text": "burnout"
+  },
+  "mind_behavior.procrastination": {
+    "text": "procrastination"
+  },
+  "mind_behavior.innate": {
+    "text": "innate",
+    "alt": ["inborn"]
+  },
+  "mind_behavior.trigger": {
+    "text": "trigger",
+    "alt": ["set off"]
+  },
+  "mind_behavior.attention_span": {
+    "text": "attention span"
+  },
+  "mind_behavior.peer_pressure": {
+    "text": "peer pressure"
+  },
+  "mind_behavior.dwell_on": {
+    "text": "dwell on"
+  },
+  "mind_behavior.vulnerable": {
+    "text": "vulnerable"
+  },
+  "mind_behavior.nostalgia": {
+    "text": "nostalgia"
+  },
+  "mind_behavior.grief": {
+    "text": "grief",
+    "alt": ["sorrow"]
+  },
+  "mind_behavior.come_to_terms_with": {
+    "text": "come to terms with"
+  },
+  "mind_behavior.resentment": {
+    "text": "resentment"
+  },
+  "mind_behavior.numb": {
+    "text": "numb"
+  },
+  "mind_behavior.obsession": {
+    "text": "obsession"
+  },
+  "mind_behavior.phobia": {
+    "text": "phobia"
+  },
+  "mind_behavior.overcome": {
+    "text": "overcome"
+  },
+  "mind_behavior.placebo_effect": {
+    "text": "placebo effect"
+  },
+  "mind_behavior.restless": {
+    "text": "restless"
+  },
+  "mind_behavior.confirmation_bias": {
+    "text": "confirmation bias"
+  },
+  "mind_behavior.perceive": {
+    "text": "perceive"
+  },
+  "mind_behavior.mindset": {
+    "text": "mindset",
+    "alt": ["mentality"]
+  },
+  "mind_behavior.insight": {
+    "text": "insight"
+  },
+  "mind_behavior.preoccupied": {
+    "text": "preoccupied"
+  },
+  "mind_behavior.reminisce": {
+    "text": "reminisce"
+  },
+  "mind_behavior.well_being": {
+    "text": "well-being",
+    "alt": ["wellbeing"]
+  },
+  "argument_style.presumably": {
+    "text": "presumably",
+    "alt": ["probably"]
+  },
+  "argument_style.in_light_of": {
+    "text": "in light of",
+    "alt": ["in view of"]
+  },
+  "argument_style.contend": {
+    "text": "contend",
+    "alt": ["maintain"]
+  },
+  "argument_style.fallacy": {
+    "text": "fallacy"
+  },
+  "argument_style.allegedly": {
+    "text": "allegedly",
+    "alt": ["reportedly"]
+  },
+  "argument_style.by_and_large": {
+    "text": "by and large",
+    "alt": ["on the whole"]
+  },
+  "argument_style.inevitably": {
+    "text": "inevitably",
+    "alt": ["unavoidably"]
+  },
+  "argument_style.for_the_sake_of": {
+    "text": "for the sake of"
+  },
+  "argument_style.concede": {
+    "text": "concede"
+  },
+  "argument_style.premise": {
+    "text": "premise"
+  },
+  "argument_style.merely": {
+    "text": "merely",
+    "alt": ["only", "simply"]
+  },
+  "argument_style.in_the_long_run": {
+    "text": "in the long run",
+    "alt": ["in the long term"]
+  },
+  "argument_style.notably": {
+    "text": "notably",
+    "alt": ["in particular"]
+  },
+  "argument_style.dismiss": {
+    "text": "dismiss",
+    "alt": ["disregard"]
+  },
+  "argument_style.stance": {
+    "text": "stance",
+    "alt": ["position"]
+  },
+  "argument_style.on_the_verge_of": {
+    "text": "on the verge of",
+    "alt": ["on the brink of"]
+  },
+  "argument_style.predominantly": {
+    "text": "predominantly",
+    "alt": ["mainly", "mostly"]
+  },
+  "argument_style.at_the_expense_of": {
+    "text": "at the expense of"
+  },
+  "argument_style.seemingly": {
+    "text": "seemingly"
+  },
+  "argument_style.persuade": {
+    "text": "persuade"
+  },
+  "argument_style.nuance": {
+    "text": "nuance"
+  },
+  "argument_style.undoubtedly": {
+    "text": "undoubtedly",
+    "alt": ["without a doubt"]
+  },
+  "argument_style.in_the_wake_of": {
+    "text": "in the wake of"
+  },
+  "argument_style.virtually": {
+    "text": "virtually",
+    "alt": ["practically"]
+  },
+  "argument_style.to_say_the_least": {
+    "text": "to say the least"
+  },
+  "argument_style.digress": {
+    "text": "digress",
+    "alt": ["go off topic"]
+  },
+  "argument_style.common_ground": {
+    "text": "common ground"
+  },
+  "argument_style.albeit": {
+    "text": "albeit",
+    "alt": ["although"]
+  },
+  "argument_style.let_alone": {
+    "text": "let alone",
+    "alt": ["not to mention"]
+  },
+  "argument_style.nonetheless": {
+    "text": "nonetheless"
+  },
+  "argument_style.justify": {
+    "text": "justify"
+  },
+  "argument_style.misconception": {
+    "text": "misconception"
+  },
+  "argument_style.as_far_as_i_am_concerned": {
+    "text": "as far as I am concerned",
+    "alt": ["as far as I'm concerned"]
+  },
+  "argument_style.regardless": {
+    "text": "regardless"
+  },
+  "argument_style.that_being_said": {
+    "text": "that being said",
+    "alt": ["having said that"]
+  },
+  "argument_style.thereby": {
+    "text": "thereby"
+  },
+  "argument_style.overlook": {
+    "text": "overlook"
+  },
+  "argument_style.double_standard": {
+    "text": "double standard"
+  },
+  "argument_style.with_regard_to": {
+    "text": "with regard to",
+    "alt": ["regarding", "concerning"]
+  },
+  "argument_style.likewise": {
+    "text": "likewise",
+    "alt": ["similarly"]
+  },
+  "idioms_3.play_it_by_ear": {
+    "text": "play it by ear"
+  },
+  "idioms_3.sit_on_the_fence": {
+    "text": "sit on the fence"
+  },
+  "idioms_3.throw_in_the_towel": {
+    "text": "throw in the towel"
+  },
+  "idioms_3.add_fuel_to_the_fire": {
+    "text": "add fuel to the fire",
+    "alt": ["add fuel to the flames"]
+  },
+  "idioms_3.go_the_extra_mile": {
+    "text": "go the extra mile"
+  },
+  "idioms_3.get_cold_feet": {
+    "text": "get cold feet"
+  },
+  "idioms_3.turn_a_blind_eye": {
+    "text": "turn a blind eye"
+  },
+  "idioms_3.bend_over_backwards": {
+    "text": "bend over backwards"
+  },
+  "idioms_3.keep_someone_in_the_loop": {
+    "text": "keep someone in the loop"
+  },
+  "idioms_3.read_between_the_lines": {
+    "text": "read between the lines"
+  },
+  "idioms_3.steal_the_show": {
+    "text": "steal the show"
+  },
+  "idioms_3.take_it_with_a_grain_of_salt": {
+    "text": "take it with a grain of salt",
+    "alt": ["take it with a pinch of salt"]
+  },
+  "idioms_3.the_elephant_in_the_room": {
+    "text": "the elephant in the room"
+  },
+  "idioms_3.a_double_edged_sword": {
+    "text": "a double-edged sword"
+  },
+  "idioms_3.a_slippery_slope": {
+    "text": "a slippery slope"
+  },
+  "idioms_3.back_to_square_one": {
+    "text": "back to square one"
+  },
+  "idioms_3.be_in_the_same_boat": {
+    "text": "be in the same boat"
+  },
+  "idioms_3.break_the_bank": {
+    "text": "break the bank"
+  },
+  "idioms_3.burn_bridges": {
+    "text": "burn bridges",
+    "alt": ["burn your bridges"]
+  },
+  "idioms_3.by_the_skin_of_your_teeth": {
+    "text": "by the skin of your teeth"
+  },
+  "idioms_3.call_the_shots": {
+    "text": "call the shots"
+  },
+  "idioms_3.cross_that_bridge_when_you_come_to_it": {
+    "text": "cross that bridge when you come to it"
+  },
+  "idioms_3.cut_to_the_chase": {
+    "text": "cut to the chase"
+  },
+  "idioms_3.face_the_music": {
+    "text": "face the music"
+  },
+  "idioms_3.fall_on_deaf_ears": {
+    "text": "fall on deaf ears"
+  },
+  "idioms_3.get_the_ball_rolling": {
+    "text": "get the ball rolling"
+  },
+  "idioms_3.go_down_in_flames": {
+    "text": "go down in flames"
+  },
+  "idioms_3.have_an_axe_to_grind": {
+    "text": "have an axe to grind",
+    "alt": ["have an ax to grind"]
+  },
+  "idioms_3.jump_on_the_bandwagon": {
+    "text": "jump on the bandwagon"
+  },
+  "idioms_3.keep_a_low_profile": {
+    "text": "keep a low profile"
+  },
+  "idioms_3.leave_no_stone_unturned": {
+    "text": "leave no stone unturned"
+  },
+  "idioms_3.lose_your_touch": {
+    "text": "lose your touch"
+  },
+  "idioms_3.move_the_goalposts": {
+    "text": "move the goalposts"
+  },
+  "idioms_3.off_the_record": {
+    "text": "off the record"
+  },
+  "idioms_3.on_the_same_page": {
+    "text": "on the same page"
+  },
+  "idioms_3.rock_the_boat": {
+    "text": "rock the boat"
+  },
+  "idioms_3.rub_salt_in_the_wound": {
+    "text": "rub salt in the wound"
+  },
+  "idioms_3.the_devil_is_in_the_details": {
+    "text": "the devil is in the details"
+  },
+  "idioms_3.the_writing_on_the_wall": {
+    "text": "the writing on the wall"
+  },
+  "idioms_3.up_in_the_air": {
+    "text": "up in the air"
+  },
+  "precise_adjectives.ubiquitous": {
+    "text": "ubiquitous",
+    "alt": ["omnipresent"]
+  },
+  "precise_adjectives.ephemeral": {
+    "text": "ephemeral",
+    "alt": ["fleeting", "transient"]
+  },
+  "precise_adjectives.meager": {
+    "text": "meager",
+    "alt": ["meagre", "scanty"]
+  },
+  "precise_adjectives.lucid": {
+    "text": "lucid",
+    "alt": ["clear"]
+  },
+  "precise_adjectives.obscure": {
+    "text": "obscure"
+  },
+  "precise_adjectives.intricate": {
+    "text": "intricate"
+  },
+  "precise_adjectives.candid": {
+    "text": "candid",
+    "alt": ["forthright"]
+  },
+  "precise_adjectives.gregarious": {
+    "text": "gregarious",
+    "alt": ["sociable"]
+  },
+  "precise_adjectives.reticent": {
+    "text": "reticent",
+    "alt": ["reserved"]
+  },
+  "precise_adjectives.frugal": {
+    "text": "frugal",
+    "alt": ["thrifty"]
+  },
+  "precise_adjectives.lavish": {
+    "text": "lavish",
+    "alt": ["extravagant"]
+  },
+  "precise_adjectives.austere": {
+    "text": "austere"
+  },
+  "precise_adjectives.arduous": {
+    "text": "arduous",
+    "alt": ["strenuous"]
+  },
+  "precise_adjectives.tedious": {
+    "text": "tedious",
+    "alt": ["monotonous"]
+  },
+  "precise_adjectives.futile": {
+    "text": "futile",
+    "alt": ["pointless"]
+  },
+  "precise_adjectives.prolific": {
+    "text": "prolific"
+  },
+  "precise_adjectives.versatile": {
+    "text": "versatile"
+  },
+  "precise_adjectives.adamant": {
+    "text": "adamant"
+  },
+  "precise_adjectives.ambivalent": {
+    "text": "ambivalent"
+  },
+  "precise_adjectives.oblivious": {
+    "text": "oblivious",
+    "alt": ["unaware"]
+  },
+  "precise_adjectives.negligible": {
+    "text": "negligible",
+    "alt": ["insignificant"]
+  },
+  "precise_adjectives.pervasive": {
+    "text": "pervasive",
+    "alt": ["widespread"]
+  },
+  "precise_adjectives.precarious": {
+    "text": "precarious"
+  },
+  "precise_adjectives.redundant": {
+    "text": "redundant",
+    "alt": ["superfluous"]
+  },
+  "precise_adjectives.scathing": {
+    "text": "scathing"
+  },
+  "precise_adjectives.seamless": {
+    "text": "seamless"
+  },
+  "precise_adjectives.staunch": {
+    "text": "staunch"
+  },
+  "precise_adjectives.superficial": {
+    "text": "superficial",
+    "alt": ["shallow"]
+  },
+  "precise_adjectives.tacit": {
+    "text": "tacit",
+    "alt": ["unspoken"]
+  },
+  "precise_adjectives.tangible": {
+    "text": "tangible",
+    "alt": ["concrete"]
+  },
+  "precise_adjectives.tentative": {
+    "text": "tentative",
+    "alt": ["provisional"]
+  },
+  "precise_adjectives.uncanny": {
+    "text": "uncanny"
+  },
+  "precise_adjectives.unassuming": {
+    "text": "unassuming"
+  },
+  "precise_adjectives.verbose": {
+    "text": "verbose",
+    "alt": ["long-winded"]
+  },
+  "precise_adjectives.zealous": {
+    "text": "zealous"
+  },
+  "precise_adjectives.blatant": {
+    "text": "blatant",
+    "alt": ["flagrant"]
+  },
+  "precise_adjectives.cumbersome": {
+    "text": "cumbersome",
+    "alt": ["unwieldy"]
+  },
+  "precise_adjectives.elusive": {
+    "text": "elusive"
+  },
+  "precise_adjectives.impeccable": {
+    "text": "impeccable",
+    "alt": ["flawless"]
+  },
+  "precise_adjectives.poignant": {
+    "text": "poignant"
+  },
+  "arts_literature.protagonist": {
+    "text": "protagonist",
+    "alt": ["main character"]
+  },
+  "arts_literature.narrator": {
+    "text": "narrator"
+  },
+  "arts_literature.plot_twist": {
+    "text": "plot twist"
+  },
+  "arts_literature.depict": {
+    "text": "depict",
+    "alt": ["portray"]
+  },
+  "arts_literature.metaphor": {
+    "text": "metaphor"
+  },
+  "arts_literature.irony": {
+    "text": "irony"
+  },
+  "arts_literature.evocative": {
+    "text": "evocative"
+  },
+  "arts_literature.satire": {
+    "text": "satire"
+  },
+  "arts_literature.allegory": {
+    "text": "allegory"
+  },
+  "arts_literature.motif": {
+    "text": "motif"
+  },
+  "arts_literature.juxtapose": {
+    "text": "juxtapose"
+  },
+  "arts_literature.masterpiece": {
+    "text": "masterpiece"
+  },
+  "arts_literature.prose": {
+    "text": "prose"
+  },
+  "arts_literature.verse": {
+    "text": "verse"
+  },
+  "arts_literature.stanza": {
+    "text": "stanza"
+  },
+  "arts_literature.manuscript": {
+    "text": "manuscript"
+  },
+  "arts_literature.transcend": {
+    "text": "transcend",
+    "alt": ["go beyond"]
+  },
+  "arts_literature.memoir": {
+    "text": "memoir"
+  },
+  "arts_literature.anthology": {
+    "text": "anthology"
+  },
+  "arts_literature.genre": {
+    "text": "genre"
+  },
+  "arts_literature.melancholic": {
+    "text": "melancholic",
+    "alt": ["melancholy"]
+  },
+  "arts_literature.canon": {
+    "text": "canon"
+  },
+  "arts_literature.excerpt": {
+    "text": "excerpt",
+    "alt": ["extract", "passage"]
+  },
+  "arts_literature.captivate": {
+    "text": "captivate",
+    "alt": ["enthrall"]
+  },
+  "arts_literature.aesthetics": {
+    "text": "aesthetics"
+  },
+  "arts_literature.composition": {
+    "text": "composition"
+  },
+  "arts_literature.brushstroke": {
+    "text": "brushstroke"
+  },
+  "arts_literature.still_life": {
+    "text": "still life"
+  },
+  "arts_literature.sculpture": {
+    "text": "sculpture"
+  },
+  "arts_literature.allude_to": {
+    "text": "allude to",
+    "alt": ["hint at"]
+  },
+  "arts_literature.curator": {
+    "text": "curator"
+  },
+  "arts_literature.patron": {
+    "text": "patron"
+  },
+  "arts_literature.avant_garde": {
+    "text": "avant-garde"
+  },
+  "arts_literature.whimsical": {
+    "text": "whimsical"
+  },
+  "arts_literature.acoustics": {
+    "text": "acoustics"
+  },
+  "arts_literature.overture": {
+    "text": "overture"
+  },
+  "arts_literature.foreshadow": {
+    "text": "foreshadow"
+  },
+  "arts_literature.rendition": {
+    "text": "rendition",
+    "alt": ["interpretation"]
+  },
+  "arts_literature.connoisseur": {
+    "text": "connoisseur"
+  },
+  "arts_literature.plagiarism": {
+    "text": "plagiarism"
+  },
+  "philosophy_ethics.dilemma": {
+    "text": "dilemma"
+  },
+  "philosophy_ethics.autonomy": {
+    "text": "autonomy"
+  },
+  "philosophy_ethics.condone": {
+    "text": "condone"
+  },
+  "philosophy_ethics.free_will": {
+    "text": "free will"
+  },
+  "philosophy_ethics.determinism": {
+    "text": "determinism"
+  },
+  "philosophy_ethics.morality": {
+    "text": "morality"
+  },
+  "philosophy_ethics.condemn": {
+    "text": "condemn",
+    "alt": ["denounce"]
+  },
+  "philosophy_ethics.unethical": {
+    "text": "unethical",
+    "alt": ["immoral"]
+  },
+  "philosophy_ethics.virtue": {
+    "text": "virtue"
+  },
+  "philosophy_ethics.vice": {
+    "text": "vice"
+  },
+  "philosophy_ethics.conscience": {
+    "text": "conscience"
+  },
+  "philosophy_ethics.exonerate": {
+    "text": "exonerate",
+    "alt": ["acquit", "absolve"]
+  },
+  "philosophy_ethics.altruism": {
+    "text": "altruism"
+  },
+  "philosophy_ethics.utilitarianism": {
+    "text": "utilitarianism"
+  },
+  "philosophy_ethics.relativism": {
+    "text": "relativism"
+  },
+  "philosophy_ethics.infringe_on": {
+    "text": "infringe on",
+    "alt": ["encroach on"]
+  },
+  "philosophy_ethics.skepticism": {
+    "text": "skepticism",
+    "alt": ["scepticism"]
+  },
+  "philosophy_ethics.dogma": {
+    "text": "dogma"
+  },
+  "philosophy_ethics.paradox": {
+    "text": "paradox"
+  },
+  "philosophy_ethics.ponder": {
+    "text": "ponder",
+    "alt": ["contemplate"]
+  },
+  "philosophy_ethics.arbitrary": {
+    "text": "arbitrary"
+  },
+  "philosophy_ethics.fallibility": {
+    "text": "fallibility"
+  },
+  "philosophy_ethics.objectivity": {
+    "text": "objectivity"
+  },
+  "philosophy_ethics.consciousness": {
+    "text": "consciousness"
+  },
+  "philosophy_ethics.reconcile": {
+    "text": "reconcile"
+  },
+  "philosophy_ethics.mortality": {
+    "text": "mortality"
+  },
+  "philosophy_ethics.epiphany": {
+    "text": "epiphany",
+    "alt": ["revelation"]
+  },
+  "philosophy_ethics.quandary": {
+    "text": "quandary",
+    "alt": ["predicament"]
+  },
+  "philosophy_ethics.uphold": {
+    "text": "uphold"
+  },
+  "philosophy_ethics.repercussion": {
+    "text": "repercussion",
+    "alt": ["consequence"]
+  },
+  "philosophy_ethics.atonement": {
+    "text": "atonement"
+  },
+  "philosophy_ethics.retribution": {
+    "text": "retribution"
+  },
+  "philosophy_ethics.abstain_from": {
+    "text": "abstain from",
+    "alt": ["refrain from"]
+  },
+  "philosophy_ethics.subjective": {
+    "text": "subjective"
+  },
+  "philosophy_ethics.clemency": {
+    "text": "clemency",
+    "alt": ["leniency"]
+  },
+  "philosophy_ethics.impunity": {
+    "text": "impunity"
+  },
+  "philosophy_ethics.precedent": {
+    "text": "precedent"
+  },
+  "philosophy_ethics.rationalize": {
+    "text": "rationalize",
+    "alt": ["rationalise"]
+  },
+  "philosophy_ethics.loophole": {
+    "text": "loophole"
+  },
+  "philosophy_ethics.culpability": {
+    "text": "culpability"
+  },
+  "powerful_verbs.exacerbate": {
+    "text": "exacerbate",
+    "alt": ["worsen", "aggravate"]
+  },
+  "powerful_verbs.alleviate": {
+    "text": "alleviate",
+    "alt": ["relieve", "ease"]
+  },
+  "powerful_verbs.ameliorate": {
+    "text": "ameliorate",
+    "alt": ["improve"]
+  },
+  "powerful_verbs.bolster": {
+    "text": "bolster",
+    "alt": ["strengthen", "boost"]
+  },
+  "powerful_verbs.circumvent": {
+    "text": "circumvent",
+    "alt": ["bypass"]
+  },
+  "powerful_verbs.coerce": {
+    "text": "coerce",
+    "alt": ["compel"]
+  },
+  "powerful_verbs.corroborate": {
+    "text": "corroborate",
+    "alt": ["confirm"]
+  },
+  "powerful_verbs.debunk": {
+    "text": "debunk"
+  },
+  "powerful_verbs.delineate": {
+    "text": "delineate",
+    "alt": ["outline"]
+  },
+  "powerful_verbs.deter": {
+    "text": "deter",
+    "alt": ["discourage"]
+  },
+  "powerful_verbs.disseminate": {
+    "text": "disseminate",
+    "alt": ["spread"]
+  },
+  "powerful_verbs.elicit": {
+    "text": "elicit"
+  },
+  "powerful_verbs.embellish": {
+    "text": "embellish"
+  },
+  "powerful_verbs.epitomize": {
+    "text": "epitomize",
+    "alt": ["epitomise", "exemplify"]
+  },
+  "powerful_verbs.eradicate": {
+    "text": "eradicate",
+    "alt": ["eliminate"]
+  },
+  "powerful_verbs.exert": {
+    "text": "exert"
+  },
+  "powerful_verbs.galvanize": {
+    "text": "galvanize",
+    "alt": ["galvanise", "spur"]
+  },
+  "powerful_verbs.hamper": {
+    "text": "hamper",
+    "alt": ["hinder", "impede"]
+  },
+  "powerful_verbs.instigate": {
+    "text": "instigate",
+    "alt": ["incite"]
+  },
+  "powerful_verbs.mitigate": {
+    "text": "mitigate",
+    "alt": ["lessen"]
+  },
+  "powerful_verbs.obliterate": {
+    "text": "obliterate",
+    "alt": ["wipe out"]
+  },
+  "powerful_verbs.permeate": {
+    "text": "permeate",
+    "alt": ["pervade"]
+  },
+  "powerful_verbs.pinpoint": {
+    "text": "pinpoint",
+    "alt": ["identify"]
+  },
+  "powerful_verbs.preclude": {
+    "text": "preclude",
+    "alt": ["rule out"]
+  },
+  "powerful_verbs.procure": {
+    "text": "procure",
+    "alt": ["obtain"]
+  },
+  "powerful_verbs.proliferate": {
+    "text": "proliferate",
+    "alt": ["multiply"]
+  },
+  "powerful_verbs.quell": {
+    "text": "quell",
+    "alt": ["put down"]
+  },
+  "powerful_verbs.relinquish": {
+    "text": "relinquish",
+    "alt": ["give up", "surrender"]
+  },
+  "powerful_verbs.repudiate": {
+    "text": "repudiate",
+    "alt": ["reject"]
+  },
+  "powerful_verbs.scrutinize": {
+    "text": "scrutinize",
+    "alt": ["scrutinise", "examine closely"]
+  },
+  "powerful_verbs.squander": {
+    "text": "squander",
+    "alt": ["waste"]
+  },
+  "powerful_verbs.stifle": {
+    "text": "stifle",
+    "alt": ["smother"]
+  },
+  "powerful_verbs.substantiate": {
+    "text": "substantiate",
+    "alt": ["prove"]
+  },
+  "powerful_verbs.supersede": {
+    "text": "supersede",
+    "alt": ["supplant"]
+  },
+  "powerful_verbs.surmise": {
+    "text": "surmise",
+    "alt": ["guess"]
+  },
+  "powerful_verbs.tarnish": {
+    "text": "tarnish",
+    "alt": ["stain"]
+  },
+  "powerful_verbs.thwart": {
+    "text": "thwart",
+    "alt": ["foil", "frustrate"]
+  },
+  "powerful_verbs.underpin": {
+    "text": "underpin"
+  },
+  "powerful_verbs.vindicate": {
+    "text": "vindicate"
+  },
+  "powerful_verbs.yearn_for": {
+    "text": "yearn for",
+    "alt": ["long for"]
   }
 }

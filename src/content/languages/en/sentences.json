@@ -8996,5 +8996,1210 @@
       "During the spacewalk the astronaut fixes a broken part of the space station.",
       "During the spacewalk, the astronaut repairs a broken part of the space station."
     ]
+  },
+  "relationships.s1_get_along_with": {
+    "text": "I get along with all my neighbors."
+  },
+  "relationships.s1_stubborn": {
+    "text": "My father is stubborn but fair."
+  },
+  "relationships.s1_only_child": {
+    "text": "I was an only child."
+  },
+  "relationships.s1_confide_in": {
+    "text": "I can always confide in my sister."
+  },
+  "relationships.s1_lose_touch": {
+    "text": "I do not want to lose touch with you.",
+    "alt": ["I don't want to lose touch with you."]
+  },
+  "relationships.s1_gossip": {
+    "text": "She never listens to office gossip.",
+    "alt": ["He never listens to office gossip."]
+  },
+  "relationships.s1_rely_on": {
+    "text": "You can always rely on me.",
+    "alt": ["You can always count on me."]
+  },
+  "relationships.s1_loyal": {
+    "text": "A loyal friend is hard to find.",
+    "alt": ["It is hard to find a loyal friend.", "It's hard to find a loyal friend."]
+  },
+  "relationships.s2_fall_out_with": {
+    "text": "He used to fall out with his brother over the smallest things."
+  },
+  "relationships.s2_apologize": {
+    "text": "If you apologize now, she will probably forget the whole thing.",
+    "alt": ["If you apologise now, she will probably forget the whole thing."]
+  },
+  "relationships.s2_upbringing": {
+    "text": "Her strict upbringing taught her to be careful with money."
+  },
+  "relationships.s2_in_laws": {
+    "text": "We spend every New Year's Eve with my in-laws in Bursa."
+  },
+  "relationships.s2_misunderstanding": {
+    "text": "The argument started because of a simple misunderstanding about the dates.",
+    "alt": ["The argument started because of a simple misunderstanding over the dates."]
+  },
+  "relationships.s2_supportive": {
+    "text": "My colleagues were very supportive when I was going through a hard time.",
+    "alt": ["My colleagues were very supportive when I was going through a difficult time."]
+  },
+  "relationships.s2_look_up_to": {
+    "text": "Children often look up to their older cousins more than their parents."
+  },
+  "relationships.s2_let_down": {
+    "text": "I promised to help you move, and I will not let you down.",
+    "alt": ["I promised to help you move, and I won't let you down."]
+  },
+  "relationships.s3_take_for_granted": {
+    "text": "We often take our closest friends for granted and only notice how much they matter when they move away."
+  },
+  "relationships.s3_grow_apart": {
+    "text": "Although they had been best friends at school, they began to grow apart after moving to different cities.",
+    "alt": [
+      "Although they had been best friends in school, they began to grow apart after moving to different cities."
+    ]
+  },
+  "relationships.s3_mutual": {
+    "text": "Their marriage has lasted for forty years because it is based on mutual respect and a good sense of humor.",
+    "alt": [
+      "Their marriage has lasted for forty years because it's based on mutual respect and a good sense of humor."
+    ]
+  },
+  "relationships.s3_stand_up_for": {
+    "text": "She was the only person in the room who was brave enough to stand up for the new employee.",
+    "alt": ["She was the only person in the room brave enough to stand up for the new employee."]
+  },
+  "relationships.s3_commitment": {
+    "text": "Raising a child requires patience, energy and a commitment that lasts far longer than most people expect."
+  },
+  "relationships.s3_sibling": {
+    "text": "Having a sibling teaches you how to share, how to argue and, most importantly, how to make peace again."
+  },
+  "relationships.s3_betray": {
+    "text": "He said that he would rather lose his job than betray the trust of the people who worked with him.",
+    "alt": [
+      "He said he would rather lose his job than betray the trust of the people who worked with him."
+    ]
+  },
+  "relationships.s3_considerate": {
+    "text": "It was very considerate of you to call my grandmother every day while I was working abroad."
+  },
+  "digital_future.s1_crash": {
+    "text": "These old computers crash every day.",
+    "alt": ["Those old computers crash every day."]
+  },
+  "digital_future.s1_back_up": {
+    "text": "Back up your photos before the update."
+  },
+  "digital_future.s1_user_friendly": {
+    "text": "The new app is really user-friendly."
+  },
+  "digital_future.s1_addictive": {
+    "text": "Some mobile games are extremely addictive."
+  },
+  "digital_future.s1_wireless": {
+    "text": "The keyboard and the mouse are wireless."
+  },
+  "digital_future.s1_install": {
+    "text": "You need to install the latest version.",
+    "alt": ["You have to install the latest version."]
+  },
+  "digital_future.s1_screen_time": {
+    "text": "We should reduce our children's screen time."
+  },
+  "digital_future.s1_device": {
+    "text": "Please turn off your device during takeoff."
+  },
+  "digital_future.s2_outdated": {
+    "text": "The hospital is still using outdated software from the early 2000s."
+  },
+  "digital_future.s2_data_breach": {
+    "text": "After the data breach, millions of customers had to change their passwords."
+  },
+  "digital_future.s2_replace": {
+    "text": "Many people fear that robots will replace workers in the near future."
+  },
+  "digital_future.s2_driverless_car": {
+    "text": "Would you feel safe in a driverless car on a busy highway?"
+  },
+  "digital_future.s2_algorithm": {
+    "text": "The algorithm decides which videos you will see on your screen next.",
+    "alt": ["The algorithm decides which videos you'll see on your screen next."]
+  },
+  "digital_future.s2_track": {
+    "text": "This watch can track your sleep, your heart rate and your steps."
+  },
+  "digital_future.s2_unplug": {
+    "text": "If the machine makes a strange noise, unplug it and call us."
+  },
+  "digital_future.s2_innovation": {
+    "text": "The company spends a third of its budget on research and innovation.",
+    "alt": ["The company spends one third of its budget on research and innovation."]
+  },
+  "digital_future.s3_artificial_intelligence": {
+    "text": "Doctors are already using artificial intelligence to find diseases that the human eye can easily miss."
+  },
+  "digital_future.s3_digital_footprint": {
+    "text": "Everything you post online becomes part of your digital footprint, which future employers may look at one day."
+  },
+  "digital_future.s3_breakthrough": {
+    "text": "Scientists describe the new battery as a breakthrough because it can be fully charged in less than five minutes."
+  },
+  "digital_future.s3_automation": {
+    "text": "Automation has made factories faster and safer, but it has also changed the skills that workers need."
+  },
+  "digital_future.s3_encryption": {
+    "text": "Thanks to encryption, nobody except the sender and the receiver can read the messages you send with this app."
+  },
+  "digital_future.s3_virtual_reality": {
+    "text": "Medical students can now practice difficult operations in virtual reality before they ever touch a real patient.",
+    "alt": [
+      "Medical students can now practise difficult operations in virtual reality before they ever touch a real patient."
+    ]
+  },
+  "digital_future.s3_cutting_edge": {
+    "text": "Even the most cutting-edge technology is useless if the people who need it cannot afford to buy it.",
+    "alt": [
+      "Even the most cutting-edge technology is useless if the people who need it can't afford to buy it."
+    ]
+  },
+  "digital_future.s3_hacker": {
+    "text": "A hacker managed to break into the system by guessing that the manager's password was simply his birthday."
+  },
+  "business_marketing.s1_competitive": {
+    "text": "Their prices are always very competitive."
+  },
+  "business_marketing.s1_warranty": {
+    "text": "The warranty covers only two years.",
+    "alt": ["The warranty only covers two years."]
+  },
+  "business_marketing.s1_place_an_order": {
+    "text": "I would like to place an order.",
+    "alt": ["I'd like to place an order."]
+  },
+  "business_marketing.s1_complaint": {
+    "text": "We received only one complaint this month.",
+    "alt": ["We only received one complaint this month."]
+  },
+  "business_marketing.s1_export": {
+    "text": "They export olive oil to Japan."
+  },
+  "business_marketing.s1_profitable": {
+    "text": "The business is finally profitable this year."
+  },
+  "business_marketing.s1_branch": {
+    "text": "Our new branch opens on Monday."
+  },
+  "business_marketing.s1_run_out_of": {
+    "text": "We must not run out of paper.",
+    "alt": ["We mustn't run out of paper."]
+  },
+  "business_marketing.s2_target_audience": {
+    "text": "Before you design the poster, think carefully about your target audience."
+  },
+  "business_marketing.s2_competitor": {
+    "text": "Our biggest competitor has just lowered all of its prices by ten percent."
+  },
+  "business_marketing.s2_entrepreneur": {
+    "text": "A good entrepreneur learns more from failure than from early success."
+  },
+  "business_marketing.s2_expand": {
+    "text": "The company is planning to expand into three new countries next year.",
+    "alt": ["The company plans to expand into three new countries next year."]
+  },
+  "business_marketing.s2_demand": {
+    "text": "Demand for electric cars has grown faster than anyone expected."
+  },
+  "business_marketing.s2_break_even": {
+    "text": "It took the restaurant almost two years to break even.",
+    "alt": ["It took the restaurant nearly two years to break even."]
+  },
+  "business_marketing.s2_warehouse": {
+    "text": "All the products are checked in the warehouse before they are delivered."
+  },
+  "business_marketing.s2_investor": {
+    "text": "She is looking for an investor who believes in small local businesses.",
+    "alt": ["She's looking for an investor who believes in small local businesses."]
+  },
+  "business_marketing.s3_customer_loyalty": {
+    "text": "Good service after the sale builds customer loyalty much more effectively than any discount or expensive campaign."
+  },
+  "business_marketing.s3_supply_chain": {
+    "text": "A single accident at one port was enough to slow down the supply chain of the entire industry."
+  },
+  "business_marketing.s3_market_share": {
+    "text": "By offering free delivery, the smaller store managed to double its market share in only six months."
+  },
+  "business_marketing.s3_outsource": {
+    "text": "Many companies outsource their customer service because it is cheaper than training a team of their own.",
+    "alt": [
+      "Many companies outsource their customer service because it's cheaper than training a team of their own."
+    ]
+  },
+  "business_marketing.s3_go_out_of_business": {
+    "text": "If the bank refuses to give us another loan, we will probably go out of business before the summer.",
+    "alt": [
+      "If the bank refuses to give us another loan, we'll probably go out of business before the summer."
+    ]
+  },
+  "business_marketing.s3_merge": {
+    "text": "The two airlines decided to merge after they had both lost money for several years in a row.",
+    "alt": [
+      "The two airlines decided to merge after both had lost money for several years in a row."
+    ]
+  },
+  "business_marketing.s3_slogan": {
+    "text": "A good slogan should be short, easy to remember and honest about what the product can really do."
+  },
+  "business_marketing.s3_raw_material": {
+    "text": "When the price of a raw material goes up, customers usually notice the difference within a few weeks."
+  },
+  "phrasal_verbs.s1_hold_on": {
+    "text": "Hold on, I will be right back.",
+    "alt": ["Hold on, I'll be right back."]
+  },
+  "phrasal_verbs.s1_calm_down": {
+    "text": "Calm down and tell me everything."
+  },
+  "phrasal_verbs.s1_put_off": {
+    "text": "Do not put off your homework."
+  },
+  "phrasal_verbs.s1_get_rid_of": {
+    "text": "We should get rid of this sofa.",
+    "alt": ["We should get rid of this couch."]
+  },
+  "phrasal_verbs.s1_make_up": {
+    "text": "Did you make up that story?"
+  },
+  "phrasal_verbs.s1_show_off": {
+    "text": "He bought it just to show off.",
+    "alt": ["He only bought it to show off."]
+  },
+  "phrasal_verbs.s1_pull_over": {
+    "text": "The police told us to pull over."
+  },
+  "phrasal_verbs.s1_figure_out": {
+    "text": "I cannot figure out this map.",
+    "alt": [
+      "I cannot figure this map out.",
+      "I can't figure out this map.",
+      "I can't figure this map out."
+    ]
+  },
+  "phrasal_verbs.s2_put_up_with": {
+    "text": "I do not know how you put up with that noise all day.",
+    "alt": ["I don't know how you put up with that noise all day."]
+  },
+  "phrasal_verbs.s2_come_up_with": {
+    "text": "We need to come up with a better plan before the meeting tomorrow."
+  },
+  "phrasal_verbs.s2_run_into": {
+    "text": "I always run into someone I know when I am in a hurry.",
+    "alt": ["I always run into someone I know when I'm in a hurry."]
+  },
+  "phrasal_verbs.s2_turn_down": {
+    "text": "It would be a mistake to turn down such a generous offer.",
+    "alt": ["It would be a mistake to turn such a generous offer down."]
+  },
+  "phrasal_verbs.s2_cut_down_on": {
+    "text": "My doctor told me to cut down on salt and get more exercise."
+  },
+  "phrasal_verbs.s2_look_into": {
+    "text": "The manager promised to look into the problem and call us back."
+  },
+  "phrasal_verbs.s2_keep_up_with": {
+    "text": "The teacher speaks so fast that nobody can keep up with her.",
+    "alt": ["The teacher speaks so fast that nobody can keep up with him."]
+  },
+  "phrasal_verbs.s2_look_forward_to": {
+    "text": "I look forward to seeing you all at the wedding in June."
+  },
+  "phrasal_verbs.s3_end_up": {
+    "text": "If you keep spending money like this, you will end up borrowing from your parents again.",
+    "alt": [
+      "If you keep spending money like this, you'll end up borrowing from your parents again."
+    ]
+  },
+  "phrasal_verbs.s3_bring_up": {
+    "text": "It is never easy to bring up money with friends, especially when one of them owes you some.",
+    "alt": [
+      "It's never easy to bring up money with friends, especially when one of them owes you some."
+    ]
+  },
+  "phrasal_verbs.s3_get_over": {
+    "text": "It took her a long time to get over the accident, but now she enjoys driving again.",
+    "alt": ["It took her a long time to get over the accident, but she enjoys driving again now."]
+  },
+  "phrasal_verbs.s3_live_up_to": {
+    "text": "The hotel looked wonderful in the photos, but unfortunately it did not live up to our expectations.",
+    "alt": [
+      "The hotel looked wonderful in the photos, but unfortunately it didn't live up to our expectations."
+    ]
+  },
+  "phrasal_verbs.s3_take_over": {
+    "text": "When the owner retires next spring, his daughter will take over the bakery and open a second shop."
+  },
+  "phrasal_verbs.s3_drop_out_of": {
+    "text": "He decided to drop out of university because he wanted to spend all his time on his music."
+  },
+  "phrasal_verbs.s3_sort_out": {
+    "text": "We need to sort out the problems with the heating before the guests arrive on Friday evening.",
+    "alt": [
+      "We have to sort out the problems with the heating before the guests arrive on Friday evening."
+    ]
+  },
+  "phrasal_verbs.s3_stick_to": {
+    "text": "Making a plan is the easy part, but most people find it much harder to stick to it."
+  },
+  "academic_language.s1_hypothesis": {
+    "text": "The experiment did not support our hypothesis.",
+    "alt": ["The experiment didn't support our hypothesis."]
+  },
+  "academic_language.s1_ambiguous": {
+    "text": "The final question was deliberately ambiguous."
+  },
+  "academic_language.s1_plausible": {
+    "text": "Her explanation sounds perfectly plausible to me.",
+    "alt": ["His explanation sounds perfectly plausible to me."]
+  },
+  "academic_language.s1_infer": {
+    "text": "What can we infer from this graph?"
+  },
+  "academic_language.s1_acknowledge": {
+    "text": "The author does acknowledge this weakness."
+  },
+  "academic_language.s1_variable": {
+    "text": "Income is the most important variable here."
+  },
+  "academic_language.s1_findings": {
+    "text": "The findings were published in March."
+  },
+  "academic_language.s1_elaborate_on": {
+    "text": "Could you elaborate on your second point?"
+  },
+  "academic_language.s2_correlation": {
+    "text": "There is a strong correlation between sleep and memory, but not a perfect one.",
+    "alt": ["There's a strong correlation between sleep and memory, but not a perfect one."]
+  },
+  "academic_language.s2_undermine": {
+    "text": "A single careless mistake can undermine the credibility of an entire study."
+  },
+  "academic_language.s2_empirical": {
+    "text": "The theory is elegant, but there is little empirical evidence to support it.",
+    "alt": ["The theory is elegant, but there's little empirical evidence to support it."]
+  },
+  "academic_language.s2_encompass": {
+    "text": "The term is broad enough to encompass both formal and informal education."
+  },
+  "academic_language.s2_coherent": {
+    "text": "Your essay needs a more coherent structure and a much stronger conclusion."
+  },
+  "academic_language.s2_criterion": {
+    "text": "Price should not be the only criterion when you choose a school.",
+    "alt": [
+      "Price should not be the only criterion when choosing a school.",
+      "Price shouldn't be the only criterion when you choose a school.",
+      "Price shouldn't be the only criterion when choosing a school."
+    ]
+  },
+  "academic_language.s2_imply": {
+    "text": "These results imply that the treatment works better on younger patients."
+  },
+  "academic_language.s2_discrepancy": {
+    "text": "Nobody could explain the discrepancy between the two sets of figures."
+  },
+  "academic_language.s3_causation": {
+    "text": "Students are often reminded that correlation does not imply causation, yet newspapers continue to confuse the two every single day.",
+    "alt": [
+      "Students are often reminded that correlation doesn't imply causation, yet newspapers continue to confuse the two every single day."
+    ]
+  },
+  "academic_language.s3_refute": {
+    "text": "Rather than trying to refute her opponents' arguments, she calmly showed that they had misunderstood the original question."
+  },
+  "academic_language.s3_limitation": {
+    "text": "The most obvious limitation of the study is that all the participants came from the same university.",
+    "alt": [
+      "The most obvious limitation of the study is that all of the participants came from the same university."
+    ]
+  },
+  "academic_language.s3_attribute": {
+    "text": "Historians generally attribute the decline of the city to a combination of war, disease and poor leadership."
+  },
+  "academic_language.s3_comprehensive": {
+    "text": "What we need is a comprehensive review of the literature, not yet another survey with fifty volunteers."
+  },
+  "academic_language.s3_inherent": {
+    "text": "There is an inherent risk in any experiment that depends on people remembering their own behavior accurately.",
+    "alt": [
+      "There's an inherent risk in any experiment that depends on people remembering their own behavior accurately."
+    ]
+  },
+  "academic_language.s3_facilitate": {
+    "text": "The new database was designed to facilitate cooperation between researchers who work in different countries and speak different languages."
+  },
+  "academic_language.s3_subsequently": {
+    "text": "The article was subsequently withdrawn when it emerged that part of the data had been invented."
+  },
+  "character_nuance.s1_humble": {
+    "text": "He stayed humble despite his success.",
+    "alt": ["She stayed humble despite her success."]
+  },
+  "character_nuance.s1_exaggerate": {
+    "text": "You always exaggerate the difficulties."
+  },
+  "character_nuance.s1_meticulous": {
+    "text": "She keeps meticulous records of everything.",
+    "alt": ["He keeps meticulous records of everything."]
+  },
+  "character_nuance.s1_flaw": {
+    "text": "Pride is his only real flaw."
+  },
+  "character_nuance.s1_jump_to_conclusions": {
+    "text": "Please do not jump to conclusions.",
+    "alt": ["Please don't jump to conclusions."]
+  },
+  "character_nuance.s1_easygoing": {
+    "text": "My boss is surprisingly easygoing about deadlines.",
+    "alt": ["My boss is surprisingly easy-going about deadlines."]
+  },
+  "character_nuance.s1_gullible": {
+    "text": "I am not that gullible anymore.",
+    "alt": ["I'm not that gullible anymore."]
+  },
+  "character_nuance.s1_empathy": {
+    "text": "True leadership requires empathy and courage."
+  },
+  "character_nuance.s2_assertive": {
+    "text": "You can be assertive without being rude to the people around you."
+  },
+  "character_nuance.s2_resilient": {
+    "text": "Children are often more resilient than their parents give them credit for."
+  },
+  "character_nuance.s2_aloof": {
+    "text": "People think he is aloof, but in fact he is painfully shy.",
+    "alt": ["People think he's aloof, but in fact he's painfully shy."]
+  },
+  "character_nuance.s2_hold_a_grudge": {
+    "text": "She may get angry quickly, but she does not hold a grudge.",
+    "alt": ["She may get angry quickly, but she doesn't hold a grudge."]
+  },
+  "character_nuance.s2_integrity": {
+    "text": "Nobody has ever questioned her integrity, not even her fiercest critics."
+  },
+  "character_nuance.s2_outspoken": {
+    "text": "He has always been an outspoken critic of the way the city is run."
+  },
+  "character_nuance.s2_impulsive": {
+    "text": "It was an impulsive decision, and I have regretted it ever since."
+  },
+  "character_nuance.s2_conscientious": {
+    "text": "We are looking for a conscientious assistant who pays attention to detail.",
+    "alt": ["We're looking for a conscientious assistant who pays attention to detail."]
+  },
+  "character_nuance.s3_complacent": {
+    "text": "After winning three championships in a row, the team grew complacent and lost to a much weaker opponent."
+  },
+  "character_nuance.s3_hypocrisy": {
+    "text": "What annoys voters most is the hypocrisy of politicians who break the very rules that they themselves introduced."
+  },
+  "character_nuance.s3_shrewd": {
+    "text": "Behind her gentle smile was a shrewd negotiator who rarely left the table without getting exactly what she wanted."
+  },
+  "character_nuance.s3_tenacious": {
+    "text": "Only a tenacious reporter would have spent four years following a story that nobody else considered important."
+  },
+  "character_nuance.s3_cynical": {
+    "text": "Years of broken promises have made the villagers cynical about every official who arrives with a new plan."
+  },
+  "character_nuance.s3_level_headed": {
+    "text": "In a crisis, you need someone level-headed who can listen, think clearly and make decisions without panicking."
+  },
+  "character_nuance.s3_pragmatic": {
+    "text": "She took a pragmatic view of the situation and accepted the smaller office instead of waiting for a perfect one."
+  },
+  "character_nuance.s3_trait": {
+    "text": "The one trait that all of these inventors shared was an almost childlike curiosity about how things work."
+  },
+  "politics_economy.s1_resign": {
+    "text": "The minister refused to resign."
+  },
+  "politics_economy.s1_turnout": {
+    "text": "Voter turnout was lower than expected.",
+    "alt": ["Turnout was lower than expected."]
+  },
+  "politics_economy.s1_abolish": {
+    "text": "They promised to abolish the tax."
+  },
+  "politics_economy.s1_volatile": {
+    "text": "The currency market remains extremely volatile."
+  },
+  "politics_economy.s1_corruption": {
+    "text": "Corruption weakens trust in public institutions."
+  },
+  "politics_economy.s1_coalition": {
+    "text": "The coalition collapsed within a year."
+  },
+  "politics_economy.s1_taxpayer": {
+    "text": "Every taxpayer deserves a clear answer."
+  },
+  "politics_economy.s1_infrastructure": {
+    "text": "The country needs better digital infrastructure."
+  },
+  "politics_economy.s2_unprecedented": {
+    "text": "The government took unprecedented measures to protect small businesses during the crisis."
+  },
+  "politics_economy.s2_allocate": {
+    "text": "Parliament voted to allocate more money to rural schools and clinics."
+  },
+  "politics_economy.s2_enforce": {
+    "text": "It is one thing to pass a law and quite another to enforce it.",
+    "alt": ["It's one thing to pass a law and quite another to enforce it."]
+  },
+  "politics_economy.s2_subsidy": {
+    "text": "Without the subsidy, many farmers would have had to sell their land."
+  },
+  "politics_economy.s2_curb": {
+    "text": "The central bank raised interest rates in an attempt to curb inflation."
+  },
+  "politics_economy.s2_treaty": {
+    "text": "The treaty will come into force once all nine countries have signed it."
+  },
+  "politics_economy.s2_opposition": {
+    "text": "The opposition accused the prime minister of hiding the true cost."
+  },
+  "politics_economy.s2_transparency": {
+    "text": "Citizens are demanding greater transparency about how decisions are made.",
+    "alt": ["Citizens are demanding more transparency about how decisions are made."]
+  },
+  "politics_economy.s3_recession": {
+    "text": "Economists warned that raising taxes too quickly could push the country into a recession that would last for years.",
+    "alt": [
+      "Economists warned that raising taxes too quickly could push the country into a recession lasting for years."
+    ]
+  },
+  "politics_economy.s3_inequality": {
+    "text": "Unless we tackle inequality in education, no amount of economic growth will make society genuinely fair."
+  },
+  "politics_economy.s3_impose": {
+    "text": "The neighboring states agreed to impose a sanction on any company that continued to trade in illegal weapons.",
+    "alt": [
+      "The neighbouring states agreed to impose a sanction on any company that continued to trade in illegal weapons."
+    ]
+  },
+  "politics_economy.s3_grassroots_movement": {
+    "text": "What began as a small grassroots movement in one village has changed environmental policy across the whole continent."
+  },
+  "politics_economy.s3_privatize": {
+    "text": "Critics argue that the decision to privatize the railways led to higher fares and fewer trains in remote areas."
+  },
+  "politics_economy.s3_accountability": {
+    "text": "There can be no real accountability as long as the people who investigate the police are police officers themselves."
+  },
+  "politics_economy.s3_diplomacy": {
+    "text": "Months of quiet diplomacy achieved what years of threats and public speeches had completely failed to do."
+  },
+  "politics_economy.s3_sustainable": {
+    "text": "A pension system in which ever fewer workers support ever more retired people is simply not sustainable."
+  },
+  "mind_behavior.s1_instinct": {
+    "text": "My first instinct was to run."
+  },
+  "mind_behavior.s1_overwhelmed": {
+    "text": "She felt completely overwhelmed at work.",
+    "alt": ["She felt totally overwhelmed at work."]
+  },
+  "mind_behavior.s1_dwell_on": {
+    "text": "Try not to dwell on the past."
+  },
+  "mind_behavior.s1_overcome": {
+    "text": "How did you overcome your fear?"
+  },
+  "mind_behavior.s1_subtle": {
+    "text": "There is a subtle difference between them.",
+    "alt": ["There's a subtle difference between them."]
+  },
+  "mind_behavior.s1_restless": {
+    "text": "The children grew restless during the speech."
+  },
+  "mind_behavior.s1_trigger": {
+    "text": "Certain smells can trigger old memories."
+  },
+  "mind_behavior.s1_mindset": {
+    "text": "A positive mindset is not enough.",
+    "alt": ["A positive mindset isn't enough."]
+  },
+  "mind_behavior.s2_attention_span": {
+    "text": "Constant notifications are said to shorten our attention span considerably."
+  },
+  "mind_behavior.s2_suppress": {
+    "text": "If you suppress your feelings for too long, they will find another way out.",
+    "alt": ["If you suppress your feelings for too long, they'll find another way out."]
+  },
+  "mind_behavior.s2_peer_pressure": {
+    "text": "Teenagers are not the only ones who suffer from peer pressure."
+  },
+  "mind_behavior.s2_come_to_terms_with": {
+    "text": "He never managed to come to terms with the loss of his brother."
+  },
+  "mind_behavior.s2_irrational": {
+    "text": "I know that my fear of elevators is irrational, but I still take the stairs."
+  },
+  "mind_behavior.s2_self_esteem": {
+    "text": "Praise is only good for a child's self-esteem when it is honest.",
+    "alt": ["Praise is only good for a child's self-esteem when it's honest."]
+  },
+  "mind_behavior.s2_evoke": {
+    "text": "The songs on this album evoke the long, slow summers of my childhood."
+  },
+  "mind_behavior.s2_stigma": {
+    "text": "There is far less stigma around therapy than there was a generation ago.",
+    "alt": ["There's far less stigma around therapy than there was a generation ago."]
+  },
+  "mind_behavior.s3_confirmation_bias": {
+    "text": "Because of confirmation bias, we tend to notice only the facts that support what we already believe.",
+    "alt": [
+      "Because of confirmation bias, we tend to only notice the facts that support what we already believe."
+    ]
+  },
+  "mind_behavior.s3_burnout": {
+    "text": "Burnout rarely happens overnight, and it is usually the most dedicated employees who fail to see it coming.",
+    "alt": [
+      "Burnout rarely happens overnight, and it's usually the most dedicated employees who fail to see it coming."
+    ]
+  },
+  "mind_behavior.s3_placebo_effect": {
+    "text": "The placebo effect is so powerful that some patients feel better even when they know the pill contains nothing."
+  },
+  "mind_behavior.s3_procrastination": {
+    "text": "Contrary to popular belief, procrastination has less to do with laziness than with the fear of doing something badly."
+  },
+  "mind_behavior.s3_vulnerable": {
+    "text": "It takes a great deal of courage to let yourself be vulnerable in front of people you hardly know."
+  },
+  "mind_behavior.s3_coping_mechanism": {
+    "text": "Humor can be a healthy coping mechanism, provided that it is not used to avoid every serious conversation.",
+    "alt": [
+      "Humour can be a healthy coping mechanism, provided that it is not used to avoid every serious conversation.",
+      "Humor can be a healthy coping mechanism, provided that it isn't used to avoid every serious conversation.",
+      "Humour can be a healthy coping mechanism, provided that it isn't used to avoid every serious conversation."
+    ]
+  },
+  "mind_behavior.s3_grief": {
+    "text": "Grief does not follow a schedule, and there is no correct number of months after which you should feel fine.",
+    "alt": [
+      "Grief doesn't follow a schedule, and there's no correct number of months after which you should feel fine."
+    ]
+  },
+  "mind_behavior.s3_perceive": {
+    "text": "The way we perceive a stranger is shaped in the first few seconds, long before a word is spoken."
+  },
+  "argument_style.s1_overlook": {
+    "text": "It is easy to overlook small details.",
+    "alt": ["It's easy to overlook small details."]
+  },
+  "argument_style.s1_merely": {
+    "text": "I was merely trying to help."
+  },
+  "argument_style.s1_digress": {
+    "text": "I digress, so back to your question."
+  },
+  "argument_style.s1_stance": {
+    "text": "What is your stance on this issue?",
+    "alt": ["What's your stance on this issue?"]
+  },
+  "argument_style.s1_virtually": {
+    "text": "Virtually nobody reads the full contract."
+  },
+  "argument_style.s1_to_say_the_least": {
+    "text": "The result was surprising, to say the least."
+  },
+  "argument_style.s1_double_standard": {
+    "text": "That is a clear double standard.",
+    "alt": ["That's a clear double standard."]
+  },
+  "argument_style.s1_in_the_long_run": {
+    "text": "Honesty always pays in the long run."
+  },
+  "argument_style.s2_let_alone": {
+    "text": "He can barely boil an egg, let alone cook dinner for ten people."
+  },
+  "argument_style.s2_at_the_expense_of": {
+    "text": "The factory increased production at the expense of its workers' safety."
+  },
+  "argument_style.s2_common_ground": {
+    "text": "The two sides disagree on almost everything, but they found some common ground."
+  },
+  "argument_style.s2_allegedly": {
+    "text": "The painting was allegedly stolen by one of the museum's own guards."
+  },
+  "argument_style.s2_on_the_verge_of": {
+    "text": "She was on the verge of tears when she finally heard the news."
+  },
+  "argument_style.s2_misconception": {
+    "text": "It is a common misconception that bats are completely blind.",
+    "alt": ["It's a common misconception that bats are completely blind."]
+  },
+  "argument_style.s2_justify": {
+    "text": "Nothing can justify the way they treated those patients."
+  },
+  "argument_style.s2_by_and_large": {
+    "text": "By and large, the residents are satisfied with the new bus routes."
+  },
+  "argument_style.s3_concede": {
+    "text": "Even his strongest critics had to concede that the plan had saved thousands of jobs in the region."
+  },
+  "argument_style.s3_in_light_of": {
+    "text": "In light of the new evidence, the committee has decided to postpone its final report until the autumn.",
+    "alt": [
+      "In light of the new evidence, the committee has decided to postpone its final report until the fall."
+    ]
+  },
+  "argument_style.s3_premise": {
+    "text": "Your argument is well written, but it rests on a premise that very few experts would accept."
+  },
+  "argument_style.s3_nuance": {
+    "text": "Social media rewards strong opinions and short sentences, which leaves very little room for doubt or nuance."
+  },
+  "argument_style.s3_inevitably": {
+    "text": "When a small town attracts so many tourists, rents will inevitably rise faster than local wages."
+  },
+  "argument_style.s3_dismiss": {
+    "text": "Before you dismiss the idea, consider how many great inventions were laughed at when they first appeared."
+  },
+  "argument_style.s3_for_the_sake_of": {
+    "text": "They agreed to stay polite to each other for the sake of the children, whatever the lawyers decided."
+  },
+  "argument_style.s3_that_being_said": {
+    "text": "The film is far too long, but that being said, the final scene alone is worth the price of a ticket."
+  },
+  "idioms_3.s1_play_it_by_ear": {
+    "text": "Let's just play it by ear."
+  },
+  "idioms_3.s1_up_in_the_air": {
+    "text": "Our vacation plans are still up in the air.",
+    "alt": ["Our holiday plans are still up in the air."]
+  },
+  "idioms_3.s1_back_to_square_one": {
+    "text": "So we are back to square one.",
+    "alt": ["So we're back to square one."]
+  },
+  "idioms_3.s1_off_the_record": {
+    "text": "This conversation is strictly off the record."
+  },
+  "idioms_3.s1_on_the_same_page": {
+    "text": "Are we all on the same page?"
+  },
+  "idioms_3.s1_cut_to_the_chase": {
+    "text": "Please cut to the chase."
+  },
+  "idioms_3.s1_call_the_shots": {
+    "text": "In this company, investors call the shots."
+  },
+  "idioms_3.s1_throw_in_the_towel": {
+    "text": "It is too early to throw in the towel.",
+    "alt": ["It's too early to throw in the towel."]
+  },
+  "idioms_3.s2_get_cold_feet": {
+    "text": "Many people get cold feet a few days before their wedding."
+  },
+  "idioms_3.s2_turn_a_blind_eye": {
+    "text": "The teachers could no longer turn a blind eye to the bullying."
+  },
+  "idioms_3.s2_go_the_extra_mile": {
+    "text": "Good nurses always go the extra mile for patients who are alone."
+  },
+  "idioms_3.s2_add_fuel_to_the_fire": {
+    "text": "His angry email will only add fuel to the fire."
+  },
+  "idioms_3.s2_read_between_the_lines": {
+    "text": "If you read between the lines, she is not happy with the offer.",
+    "alt": ["If you read between the lines, she isn't happy with the offer."]
+  },
+  "idioms_3.s2_break_the_bank": {
+    "text": "You can eat very well in Lisbon without having to break the bank."
+  },
+  "idioms_3.s2_keep_a_low_profile": {
+    "text": "After the scandal, the actor decided to keep a low profile for a while."
+  },
+  "idioms_3.s2_leave_no_stone_unturned": {
+    "text": "The police have promised to leave no stone unturned in their search."
+  },
+  "idioms_3.s3_the_elephant_in_the_room": {
+    "text": "Everyone talked about the weather and the food, but nobody dared to mention the elephant in the room."
+  },
+  "idioms_3.s3_sit_on_the_fence": {
+    "text": "You cannot sit on the fence forever, because sooner or later you will have to decide which side you support.",
+    "alt": [
+      "You can't sit on the fence forever, because sooner or later you'll have to decide which side you support."
+    ]
+  },
+  "idioms_3.s3_a_double_edged_sword": {
+    "text": "Fame turned out to be a double-edged sword, because it brought her both great wealth and constant loneliness."
+  },
+  "idioms_3.s3_fall_on_deaf_ears": {
+    "text": "For years, the engineers' warnings about the old bridge seemed to fall on deaf ears at city hall."
+  },
+  "idioms_3.s3_burn_bridges": {
+    "text": "However badly they have treated you, it is never wise to burn bridges on your last day at work.",
+    "alt": [
+      "However badly they have treated you, it's never wise to burn bridges on your last day at work."
+    ]
+  },
+  "idioms_3.s3_move_the_goalposts": {
+    "text": "Every time we meet their conditions, they move the goalposts and ask for something completely different."
+  },
+  "idioms_3.s3_take_it_with_a_grain_of_salt": {
+    "text": "He is a wonderful storyteller, but whatever he tells you about his youth, take it with a grain of salt.",
+    "alt": [
+      "He's a wonderful storyteller, but whatever he tells you about his youth, take it with a grain of salt."
+    ]
+  },
+  "idioms_3.s3_bend_over_backwards": {
+    "text": "The hotel staff will bend over backwards to help you, even if you arrive in the middle of the night."
+  },
+  "precise_adjectives.s1_adamant": {
+    "text": "She was adamant about paying the bill.",
+    "alt": ["He was adamant about paying the bill."]
+  },
+  "precise_adjectives.s1_futile": {
+    "text": "All further resistance would be futile."
+  },
+  "precise_adjectives.s1_impeccable": {
+    "text": "His manners were absolutely impeccable.",
+    "alt": ["Her manners were absolutely impeccable."]
+  },
+  "precise_adjectives.s1_tedious": {
+    "text": "The paperwork was endless and tedious."
+  },
+  "precise_adjectives.s1_frugal": {
+    "text": "My grandparents led a frugal life.",
+    "alt": ["My grandparents lived a frugal life."]
+  },
+  "precise_adjectives.s1_negligible": {
+    "text": "The side effects are negligible."
+  },
+  "precise_adjectives.s1_superficial": {
+    "text": "Their knowledge of history is superficial."
+  },
+  "precise_adjectives.s1_blatant": {
+    "text": "That was a blatant lie."
+  },
+  "precise_adjectives.s2_ubiquitous": {
+    "text": "Smartphones have become so ubiquitous that we notice only their absence.",
+    "alt": ["Smartphones have become so ubiquitous that we only notice their absence."]
+  },
+  "precise_adjectives.s2_oblivious": {
+    "text": "He kept talking, completely oblivious to the fact that everyone had left."
+  },
+  "precise_adjectives.s2_ambivalent": {
+    "text": "I feel deeply ambivalent about moving back to the town where I grew up."
+  },
+  "precise_adjectives.s2_versatile": {
+    "text": "She is a versatile actress, equally at home in comedy and tragedy.",
+    "alt": [
+      "She is a versatile actor, equally at home in comedy and tragedy.",
+      "She's a versatile actress, equally at home in comedy and tragedy.",
+      "She's a versatile actor, equally at home in comedy and tragedy."
+    ]
+  },
+  "precise_adjectives.s2_tacit": {
+    "text": "There was a tacit agreement that nobody would mention the money."
+  },
+  "precise_adjectives.s2_scathing": {
+    "text": "The restaurant closed only a month after a scathing review in the local paper."
+  },
+  "precise_adjectives.s2_reticent": {
+    "text": "My grandfather was always reticent about what he had seen during the war."
+  },
+  "precise_adjectives.s2_tangible": {
+    "text": "Two years later, the project has yet to produce any tangible results."
+  },
+  "precise_adjectives.s3_ephemeral": {
+    "text": "Part of the beauty of cherry blossom is that it is ephemeral, gone almost as soon as we have noticed it.",
+    "alt": [
+      "Part of the beauty of cherry blossom is that it's ephemeral, gone almost as soon as we have noticed it."
+    ]
+  },
+  "precise_adjectives.s3_precarious": {
+    "text": "Freelance work may offer freedom, but for most people it also means a precarious income and no paid holidays.",
+    "alt": [
+      "Freelance work may offer freedom, but for most people it also means a precarious income and no paid vacation."
+    ]
+  },
+  "precise_adjectives.s3_prolific": {
+    "text": "She was an astonishingly prolific writer, publishing more than sixty novels while raising four children on her own."
+  },
+  "precise_adjectives.s3_poignant": {
+    "text": "The most poignant moment of the evening came when the old musician walked on stage without his instrument."
+  },
+  "precise_adjectives.s3_cumbersome": {
+    "text": "The application process is so cumbersome that many of the people it was meant to help simply give up."
+  },
+  "precise_adjectives.s3_elusive": {
+    "text": "Happiness remains elusive for those who chase it, yet it often visits people who are busy with something else."
+  },
+  "precise_adjectives.s3_seamless": {
+    "text": "The change from one manager to the next was so seamless that most of the staff did not even notice it.",
+    "alt": [
+      "The change from one manager to the next was so seamless that most of the staff didn't even notice it."
+    ]
+  },
+  "precise_adjectives.s3_intricate": {
+    "text": "Under the microscope, even a grain of sand reveals an intricate pattern that no artist could ever have planned."
+  },
+  "arts_literature.s1_masterpiece": {
+    "text": "Critics immediately called it a masterpiece."
+  },
+  "arts_literature.s1_narrator": {
+    "text": "The narrator is clearly lying to us."
+  },
+  "arts_literature.s1_plot_twist": {
+    "text": "Nobody saw that plot twist coming."
+  },
+  "arts_literature.s1_sculpture": {
+    "text": "The sculpture is made of recycled glass."
+  },
+  "arts_literature.s1_plagiarism": {
+    "text": "The student was accused of plagiarism."
+  },
+  "arts_literature.s1_genre": {
+    "text": "Crime fiction is my favorite genre.",
+    "alt": ["Crime fiction is my favourite genre."]
+  },
+  "arts_literature.s1_acoustics": {
+    "text": "The acoustics in this hall are remarkable.",
+    "alt": ["The acoustics of this hall are remarkable."]
+  },
+  "arts_literature.s1_depict": {
+    "text": "His paintings depict ordinary working people."
+  },
+  "arts_literature.s2_protagonist": {
+    "text": "The protagonist spends the whole novel searching for a letter that never existed."
+  },
+  "arts_literature.s2_metaphor": {
+    "text": "The locked garden is a metaphor for everything the family refuses to discuss."
+  },
+  "arts_literature.s2_satire": {
+    "text": "Good satire makes powerful people uncomfortable rather than merely making us laugh."
+  },
+  "arts_literature.s2_manuscript": {
+    "text": "The original manuscript was found in a shoebox under her sister's bed."
+  },
+  "arts_literature.s2_foreshadow": {
+    "text": "The storm in the opening chapter seems to foreshadow the disaster to come."
+  },
+  "arts_literature.s2_rendition": {
+    "text": "Her quiet rendition of the old folk song moved the entire audience."
+  },
+  "arts_literature.s2_allude_to": {
+    "text": "The poems often allude to myths that modern readers no longer recognize.",
+    "alt": ["The poems often allude to myths that modern readers no longer recognise."]
+  },
+  "arts_literature.s2_memoir": {
+    "text": "His memoir is less a confession than a carefully staged performance."
+  },
+  "arts_literature.s3_transcend": {
+    "text": "The greatest works of art transcend their own time and speak to people whom the artist could never have imagined."
+  },
+  "arts_literature.s3_irony": {
+    "text": "The irony is that the book he considered his greatest failure is the only one still read today."
+  },
+  "arts_literature.s3_curator": {
+    "text": "The curator chose to hang the two portraits side by side so that visitors could compare the hands."
+  },
+  "arts_literature.s3_prose": {
+    "text": "Her prose is so spare that a single adjective can change the mood of an entire page."
+  },
+  "arts_literature.s3_juxtapose": {
+    "text": "The director likes to juxtapose scenes of great luxury with images of the servants who make it possible."
+  },
+  "arts_literature.s3_captivate": {
+    "text": "It takes more than special effects to captivate an audience that has already seen everything a computer can draw."
+  },
+  "arts_literature.s3_excerpt": {
+    "text": "The magazine published a short excerpt from the novel, and within a week the first edition had sold out."
+  },
+  "arts_literature.s3_patron": {
+    "text": "Without a wealthy patron to pay for his paint and bread, the young artist would never have finished the ceiling."
+  },
+  "philosophy_ethics.s1_dilemma": {
+    "text": "It was a genuine moral dilemma."
+  },
+  "philosophy_ethics.s1_conscience": {
+    "text": "My conscience is completely clear.",
+    "alt": ["I have a completely clear conscience."]
+  },
+  "philosophy_ethics.s1_condone": {
+    "text": "We do not condone violence here.",
+    "alt": ["We don't condone violence here."]
+  },
+  "philosophy_ethics.s1_subjective": {
+    "text": "Beauty is notoriously subjective.",
+    "alt": ["Beauty isn'toriously subjective."]
+  },
+  "philosophy_ethics.s1_arbitrary": {
+    "text": "The age limit seems rather arbitrary."
+  },
+  "philosophy_ethics.s1_virtue": {
+    "text": "Patience is not my greatest virtue.",
+    "alt": ["Patience isn't my greatest virtue."]
+  },
+  "philosophy_ethics.s1_loophole": {
+    "text": "The lawyers soon found a loophole."
+  },
+  "philosophy_ethics.s1_ponder": {
+    "text": "We had little time to ponder the question."
+  },
+  "philosophy_ethics.s2_free_will": {
+    "text": "If everything has a cause, is there any room left for free will?"
+  },
+  "philosophy_ethics.s2_precedent": {
+    "text": "The court's decision set a precedent for hundreds of similar cases."
+  },
+  "philosophy_ethics.s2_impunity": {
+    "text": "For decades, the company polluted the river with complete impunity.",
+    "alt": ["For decades, the company polluted the river with total impunity."]
+  },
+  "philosophy_ethics.s2_rationalize": {
+    "text": "People can rationalize almost anything when their own interests are at stake.",
+    "alt": ["People can rationalise almost anything when their own interests are at stake."]
+  },
+  "philosophy_ethics.s2_exonerate": {
+    "text": "New DNA evidence helped to exonerate a man who had spent twenty years in prison.",
+    "alt": ["New DNA evidence helped exonerate a man who had spent twenty years in prison."]
+  },
+  "philosophy_ethics.s2_altruism": {
+    "text": "Is it still altruism if helping others makes you feel better?"
+  },
+  "philosophy_ethics.s2_autonomy": {
+    "text": "Doctors must respect the autonomy of a patient who refuses treatment."
+  },
+  "philosophy_ethics.s2_abstain_from": {
+    "text": "Three members chose to abstain from voting on such a sensitive matter."
+  },
+  "philosophy_ethics.s3_reconcile": {
+    "text": "Many scientists find it perfectly possible to reconcile their religious beliefs with the results of their research."
+  },
+  "philosophy_ethics.s3_paradox": {
+    "text": "It is a strange paradox that the more choices we are given, the less satisfied we tend to be.",
+    "alt": [
+      "It's a strange paradox that the more choices we're given, the less satisfied we tend to be."
+    ]
+  },
+  "philosophy_ethics.s3_consciousness": {
+    "text": "No one has yet explained how a kilogram of ordinary cells can produce something as extraordinary as consciousness."
+  },
+  "philosophy_ethics.s3_infringe_on": {
+    "text": "Any law that aims to protect the public should not infringe on the privacy of innocent citizens.",
+    "alt": [
+      "Any law aiming to protect the public should not infringe on the privacy of innocent citizens.",
+      "Any law that aims to protect the public shouldn't infringe on the privacy of innocent citizens.",
+      "Any law aiming to protect the public shouldn't infringe on the privacy of innocent citizens."
+    ]
+  },
+  "philosophy_ethics.s3_repercussion": {
+    "text": "She spoke out against the director, fully aware that every repercussion of her decision would fall on her family."
+  },
+  "philosophy_ethics.s3_skepticism": {
+    "text": "A healthy skepticism towards extraordinary claims is not the same thing as refusing to believe anything at all.",
+    "alt": [
+      "A healthy scepticism towards extraordinary claims is not the same thing as refusing to believe anything at all.",
+      "A healthy skepticism towards extraordinary claims isn't the same thing as refusing to believe anything at all.",
+      "A healthy scepticism towards extraordinary claims isn't the same thing as refusing to believe anything at all."
+    ]
+  },
+  "philosophy_ethics.s3_mortality": {
+    "text": "It was only after the accident that he began to think seriously about his own mortality."
+  },
+  "philosophy_ethics.s3_uphold": {
+    "text": "Judges are expected to uphold the law even in cases where they personally find the result deeply unfair."
+  },
+  "powerful_verbs.s1_deter": {
+    "text": "High prices did not deter the tourists.",
+    "alt": ["High prices didn't deter the tourists."]
+  },
+  "powerful_verbs.s1_squander": {
+    "text": "Do not squander this opportunity."
+  },
+  "powerful_verbs.s1_alleviate": {
+    "text": "This cream should alleviate the pain."
+  },
+  "powerful_verbs.s1_pinpoint": {
+    "text": "We could not pinpoint the problem.",
+    "alt": ["We couldn't pinpoint the problem."]
+  },
+  "powerful_verbs.s1_hamper": {
+    "text": "Heavy rain may hamper the rescue work."
+  },
+  "powerful_verbs.s1_yearn_for": {
+    "text": "I still yearn for the sea."
+  },
+  "powerful_verbs.s1_tarnish": {
+    "text": "One scandal can tarnish a whole career."
+  },
+  "powerful_verbs.s1_embellish": {
+    "text": "He tends to embellish his travel stories."
+  },
+  "powerful_verbs.s2_exacerbate": {
+    "text": "Cutting the number of nurses will only exacerbate the crisis in our hospitals."
+  },
+  "powerful_verbs.s2_eradicate": {
+    "text": "It took a global effort lasting decades to eradicate smallpox."
+  },
+  "powerful_verbs.s2_corroborate": {
+    "text": "Two independent witnesses were able to corroborate her version of events."
+  },
+  "powerful_verbs.s2_scrutinize": {
+    "text": "Journalists have a duty to scrutinize the promises that politicians make.",
+    "alt": ["Journalists have a duty to scrutinise the promises that politicians make."]
+  },
+  "powerful_verbs.s2_stifle": {
+    "text": "Too many rules can stifle the creativity of even the best designers."
+  },
+  "powerful_verbs.s2_circumvent": {
+    "text": "Large companies often hire experts to circumvent the tax rules legally."
+  },
+  "powerful_verbs.s2_mitigate": {
+    "text": "Planting trees along the streets helps to mitigate the effects of extreme heat.",
+    "alt": ["Planting trees along the streets helps mitigate the effects of extreme heat."]
+  },
+  "powerful_verbs.s2_substantiate": {
+    "text": "You will have to substantiate that claim with something more than rumors.",
+    "alt": [
+      "You will have to substantiate that claim with something more than rumours.",
+      "You'll have to substantiate that claim with something more than rumors.",
+      "You'll have to substantiate that claim with something more than rumours."
+    ]
+  },
+  "powerful_verbs.s3_galvanize": {
+    "text": "The photograph of a single exhausted child did more to galvanize public opinion than any official report had ever done."
+  },
+  "powerful_verbs.s3_relinquish": {
+    "text": "After thirty years at the top, he found it almost unbearable to relinquish control of the company he had built."
+  },
+  "powerful_verbs.s3_underpin": {
+    "text": "The values that underpin a democracy are fragile, and each generation has to learn to defend them anew."
+  },
+  "powerful_verbs.s3_debunk": {
+    "text": "He has made a career out of patiently trying to debunk the medical myths that circulate on social media."
+  },
+  "powerful_verbs.s3_vindicate": {
+    "text": "She was convinced that history would vindicate her, even if every newspaper in the country was against her now."
+  },
+  "powerful_verbs.s3_permeate": {
+    "text": "The smell of coffee and old books seemed to permeate every corner of the little shop by the harbor.",
+    "alt": [
+      "The smell of coffee and old books seemed to permeate every corner of the little shop by the harbour."
+    ]
+  },
+  "powerful_verbs.s3_disseminate": {
+    "text": "The internet has made it easy to disseminate knowledge, but it has made it just as easy to disseminate lies."
+  },
+  "powerful_verbs.s3_elicit": {
+    "text": "A skilled interviewer knows that a long silence will often elicit a more honest answer than another question."
   }
 }

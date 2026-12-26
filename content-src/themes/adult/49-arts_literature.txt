@@ -1,0 +1,94 @@
+@theme adult.arts_literature
+@title arts_literature
+@band C2
+
+@words
+@kind word noun
+arts_literature.protagonist|protagonist|main character|başkahraman|ana karakter
+arts_literature.narrator|narrator||anlatıcı|
+arts_literature.plot_twist|plot twist||beklenmedik gelişme|ters köşe
+@kind word verb
+arts_literature.depict|depict|portray|betimlemek|resmetmek
+@kind word noun
+arts_literature.metaphor|metaphor||metafor|eğretileme
+arts_literature.irony|irony||ironi|
+@kind word adjective
+arts_literature.evocative|evocative||duygu ve anı uyandıran|çağrışım gücü yüksek
+@kind word noun
+arts_literature.satire|satire||hiciv|yergi
+arts_literature.allegory|allegory||alegori|
+arts_literature.motif|motif||motif|
+@kind word verb
+arts_literature.juxtapose|juxtapose||yan yana koymak|
+@kind word noun
+arts_literature.masterpiece|masterpiece||başyapıt|şaheser
+arts_literature.prose|prose||düzyazı|nesir
+arts_literature.verse|verse||dize|manzume
+arts_literature.stanza|stanza||kıta|dörtlük
+arts_literature.manuscript|manuscript||el yazması|müsvedde
+@kind word verb
+arts_literature.transcend|transcend|go beyond|aşmak|ötesine geçmek
+@kind word noun
+arts_literature.memoir|memoir||anı kitabı|hatırat
+arts_literature.anthology|anthology||antoloji|seçki
+arts_literature.genre|genre||tür|edebî tür
+@kind word adjective
+arts_literature.melancholic|melancholic|melancholy|melankolik|hüzünlü
+@kind word noun
+arts_literature.canon|canon||edebiyat kanonu|
+arts_literature.excerpt|excerpt|extract;passage|alıntı|pasaj
+@kind word verb
+arts_literature.captivate|captivate|enthrall|büyülemek|
+@kind word noun
+arts_literature.aesthetics|aesthetics||estetik|
+arts_literature.composition|composition||kompozisyon|beste
+arts_literature.brushstroke|brushstroke||fırça darbesi|
+arts_literature.still_life|still life||natürmort|ölü doğa
+arts_literature.sculpture|sculpture||heykel|heykelcilik
+@kind word verb
+arts_literature.allude_to|allude to|hint at|üstü kapalı değinmek|göndermede bulunmak
+@kind word noun
+arts_literature.curator|curator||küratör|
+arts_literature.patron|patron||sanat hamisi|hami
+arts_literature.avant_garde|avant-garde||avangart|öncü sanat
+@kind word adjective
+arts_literature.whimsical|whimsical||tuhaf ve eğlenceli|muzip
+@kind word noun
+arts_literature.acoustics|acoustics||akustik|
+arts_literature.overture|overture||uvertür|
+@kind word verb
+arts_literature.foreshadow|foreshadow||önceden sezdirmek|
+@kind word noun
+arts_literature.rendition|rendition|interpretation|yorum|icra
+arts_literature.connoisseur|connoisseur||sanattan anlayan kişi|erbap;uzman
+arts_literature.plagiarism|plagiarism||intihal|eser hırsızlığı
+
+@sentences 1
+arts_literature.s1_masterpiece|Critics immediately called it a masterpiece.||Eleştirmenler ona hemen başyapıt dedi.|
+arts_literature.s1_narrator|The narrator is clearly lying to us.||Anlatıcı bize açıkça yalan söylüyor.|
+arts_literature.s1_plot_twist|Nobody saw that plot twist coming.||O beklenmedik gelişmeyi kimse tahmin etmemişti.|
+arts_literature.s1_sculpture|The sculpture is made of recycled glass.||Heykel geri dönüştürülmüş camdan yapılmış.|
+arts_literature.s1_plagiarism|The student was accused of plagiarism.||Öğrenci intihalle suçlandı.|
+arts_literature.s1_genre|Crime fiction is my favorite genre.|Crime fiction is my favourite genre.|Polisiye en sevdiğim türdür.|
+arts_literature.s1_acoustics|The acoustics in this hall are remarkable.|The acoustics of this hall are remarkable.|Bu salonun akustiği dikkate değer.|
+arts_literature.s1_depict|His paintings depict ordinary working people.||Resimleri sıradan çalışan insanları betimler.|
+
+@sentences 2
+arts_literature.s2_protagonist|The protagonist spends the whole novel searching for a letter that never existed.||Başkahraman, bütün roman boyunca hiç var olmamış bir mektubu arar.|
+arts_literature.s2_metaphor|The locked garden is a metaphor for everything the family refuses to discuss.||Kilitli bahçe, ailenin konuşmayı reddettiği her şeyin metaforudur.|
+arts_literature.s2_satire|Good satire makes powerful people uncomfortable rather than merely making us laugh.||İyi bir hiciv, bizi yalnızca güldürmek yerine güçlü insanları rahatsız eder.|
+arts_literature.s2_manuscript|The original manuscript was found in a shoebox under her sister's bed.||Özgün el yazması, kız kardeşinin yatağının altındaki bir ayakkabı kutusunda bulundu.|
+arts_literature.s2_foreshadow|The storm in the opening chapter seems to foreshadow the disaster to come.||İlk bölümdeki fırtına, yaklaşan felaketi önceden sezdiriyor gibi.|
+arts_literature.s2_rendition|Her quiet rendition of the old folk song moved the entire audience.||Eski halk türküsünü sakin yorumlayışı bütün izleyicileri duygulandırdı.|
+arts_literature.s2_allude_to|The poems often allude to myths that modern readers no longer recognize.|The poems often allude to myths that modern readers no longer recognise.|Şiirler sık sık günümüz okurlarının artık tanımadığı mitlere göndermede bulunur.|
+arts_literature.s2_memoir|His memoir is less a confession than a carefully staged performance.||Anı kitabı, bir itiraftan çok özenle sahnelenmiş bir gösteri.|
+
+@sentences 3
+arts_literature.s3_transcend|The greatest works of art transcend their own time and speak to people whom the artist could never have imagined.||En büyük sanat eserleri kendi zamanlarını aşar ve sanatçının asla hayal edemeyeceği insanlara seslenir.|
+arts_literature.s3_irony|The irony is that the book he considered his greatest failure is the only one still read today.||İşin ironisi şu ki en büyük başarısızlığı saydığı kitap, bugün hâlâ okunan tek kitabıdır.|
+arts_literature.s3_curator|The curator chose to hang the two portraits side by side so that visitors could compare the hands.||Küratör, ziyaretçiler elleri karşılaştırabilsin diye iki portreyi yan yana asmayı seçti.|
+arts_literature.s3_prose|Her prose is so spare that a single adjective can change the mood of an entire page.||Düzyazısı o kadar yalındır ki tek bir sıfat bütün bir sayfanın havasını değiştirebilir.|
+arts_literature.s3_juxtapose|The director likes to juxtapose scenes of great luxury with images of the servants who make it possible.||Yönetmen, büyük lüks sahnelerini bunu mümkün kılan hizmetçilerin görüntüleriyle yan yana koymayı sever.|
+arts_literature.s3_captivate|It takes more than special effects to captivate an audience that has already seen everything a computer can draw.||Bir bilgisayarın çizebileceği her şeyi zaten görmüş bir izleyiciyi büyülemek için özel efektlerden fazlası gerekir.|
+arts_literature.s3_excerpt|The magazine published a short excerpt from the novel, and within a week the first edition had sold out.||Dergi romandan kısa bir pasaj yayımladı ve bir hafta içinde ilk baskı tükendi.|
+arts_literature.s3_patron|Without a wealthy patron to pay for his paint and bread, the young artist would never have finished the ceiling.||Boyasının ve ekmeğinin parasını ödeyen zengin bir sanat hamisi olmasaydı genç sanatçı tavanı asla bitiremezdi.|

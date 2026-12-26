@@ -14614,5 +14614,5901 @@
     "topic": "kid_space",
     "kind": "sentence",
     "ageGroups": ["kid"]
+  },
+  {
+    "id": "relationships.get_along_with",
+    "topic": "relationships",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "relationships.engagement",
+    "topic": "relationships",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "relationships.supportive",
+    "topic": "relationships",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "relationships.fall_out_with",
+    "topic": "relationships",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "relationships.fiance",
+    "topic": "relationships",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "relationships.considerate",
+    "topic": "relationships",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "relationships.break_up_with",
+    "topic": "relationships",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "relationships.acquaintance",
+    "topic": "relationships",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "relationships.make_up_with",
+    "topic": "relationships",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "relationships.in_laws",
+    "topic": "relationships",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "relationships.stubborn",
+    "topic": "relationships",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "relationships.rely_on",
+    "topic": "relationships",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "relationships.sibling",
+    "topic": "relationships",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "relationships.betray",
+    "topic": "relationships",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "relationships.loyal",
+    "topic": "relationships",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "relationships.stepmother",
+    "topic": "relationships",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "relationships.confide_in",
+    "topic": "relationships",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "relationships.affectionate",
+    "topic": "relationships",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "relationships.only_child",
+    "topic": "relationships",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "relationships.apologize",
+    "topic": "relationships",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "relationships.admire",
+    "topic": "relationships",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "relationships.upbringing",
+    "topic": "relationships",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "relationships.possessive",
+    "topic": "relationships",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "relationships.argue",
+    "topic": "relationships",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "relationships.bond",
+    "topic": "relationships",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "relationships.independent",
+    "topic": "relationships",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "relationships.let_down",
+    "topic": "relationships",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "relationships.commitment",
+    "topic": "relationships",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "relationships.look_up_to",
+    "topic": "relationships",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "relationships.misunderstanding",
+    "topic": "relationships",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "relationships.divorced",
+    "topic": "relationships",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "relationships.stand_up_for",
+    "topic": "relationships",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "relationships.gossip",
+    "topic": "relationships",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "relationships.grow_apart",
+    "topic": "relationships",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "relationships.sincere",
+    "topic": "relationships",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "relationships.respect",
+    "topic": "relationships",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "relationships.lose_touch",
+    "topic": "relationships",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "relationships.mutual",
+    "topic": "relationships",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "relationships.soulmate",
+    "topic": "relationships",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "relationships.take_for_granted",
+    "topic": "relationships",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "relationships.s1_get_along_with",
+    "topic": "relationships",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "relationships.s1_stubborn",
+    "topic": "relationships",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "relationships.s1_only_child",
+    "topic": "relationships",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "relationships.s1_confide_in",
+    "topic": "relationships",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "relationships.s1_lose_touch",
+    "topic": "relationships",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "relationships.s1_gossip",
+    "topic": "relationships",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "relationships.s1_rely_on",
+    "topic": "relationships",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "relationships.s1_loyal",
+    "topic": "relationships",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "relationships.s2_fall_out_with",
+    "topic": "relationships",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "relationships.s2_apologize",
+    "topic": "relationships",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "relationships.s2_upbringing",
+    "topic": "relationships",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "relationships.s2_in_laws",
+    "topic": "relationships",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "relationships.s2_misunderstanding",
+    "topic": "relationships",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "relationships.s2_supportive",
+    "topic": "relationships",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "relationships.s2_look_up_to",
+    "topic": "relationships",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "relationships.s2_let_down",
+    "topic": "relationships",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "relationships.s3_take_for_granted",
+    "topic": "relationships",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "relationships.s3_grow_apart",
+    "topic": "relationships",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "relationships.s3_mutual",
+    "topic": "relationships",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "relationships.s3_stand_up_for",
+    "topic": "relationships",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "relationships.s3_commitment",
+    "topic": "relationships",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "relationships.s3_sibling",
+    "topic": "relationships",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "relationships.s3_betray",
+    "topic": "relationships",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "relationships.s3_considerate",
+    "topic": "relationships",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "digital_future.artificial_intelligence",
+    "topic": "digital_future",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "digital_future.install",
+    "topic": "digital_future",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "digital_future.device",
+    "topic": "digital_future",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "digital_future.software",
+    "topic": "digital_future",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "digital_future.user_friendly",
+    "topic": "digital_future",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "digital_future.hardware",
+    "topic": "digital_future",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "digital_future.crash",
+    "topic": "digital_future",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "digital_future.security_update",
+    "topic": "digital_future",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "digital_future.backup",
+    "topic": "digital_future",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "digital_future.back_up",
+    "topic": "digital_future",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "digital_future.search_engine",
+    "topic": "digital_future",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "digital_future.user",
+    "topic": "digital_future",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "digital_future.outdated",
+    "topic": "digital_future",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "digital_future.data_breach",
+    "topic": "digital_future",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "digital_future.log_out",
+    "topic": "digital_future",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "digital_future.encryption",
+    "topic": "digital_future",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "digital_future.hacker",
+    "topic": "digital_future",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "digital_future.scroll",
+    "topic": "digital_future",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "digital_future.algorithm",
+    "topic": "digital_future",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "digital_future.innovation",
+    "topic": "digital_future",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "digital_future.cutting_edge",
+    "topic": "digital_future",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "digital_future.invention",
+    "topic": "digital_future",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "digital_future.unplug",
+    "topic": "digital_future",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "digital_future.breakthrough",
+    "topic": "digital_future",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "digital_future.automation",
+    "topic": "digital_future",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "digital_future.replace",
+    "topic": "digital_future",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "digital_future.driverless_car",
+    "topic": "digital_future",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "digital_future.virtual_reality",
+    "topic": "digital_future",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "digital_future.wireless",
+    "topic": "digital_future",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "digital_future.screen_time",
+    "topic": "digital_future",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "digital_future.track",
+    "topic": "digital_future",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "digital_future.digital_footprint",
+    "topic": "digital_future",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "digital_future.bandwidth",
+    "topic": "digital_future",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "digital_future.troubleshoot",
+    "topic": "digital_future",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "digital_future.compatibility",
+    "topic": "digital_future",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "digital_future.wearable_device",
+    "topic": "digital_future",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "digital_future.addictive",
+    "topic": "digital_future",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "digital_future.drone",
+    "topic": "digital_future",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "digital_future.speed_up",
+    "topic": "digital_future",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "digital_future.satellite",
+    "topic": "digital_future",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "digital_future.s1_crash",
+    "topic": "digital_future",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "digital_future.s1_back_up",
+    "topic": "digital_future",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "digital_future.s1_user_friendly",
+    "topic": "digital_future",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "digital_future.s1_addictive",
+    "topic": "digital_future",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "digital_future.s1_wireless",
+    "topic": "digital_future",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "digital_future.s1_install",
+    "topic": "digital_future",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "digital_future.s1_screen_time",
+    "topic": "digital_future",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "digital_future.s1_device",
+    "topic": "digital_future",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "digital_future.s2_outdated",
+    "topic": "digital_future",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "digital_future.s2_data_breach",
+    "topic": "digital_future",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "digital_future.s2_replace",
+    "topic": "digital_future",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "digital_future.s2_driverless_car",
+    "topic": "digital_future",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "digital_future.s2_algorithm",
+    "topic": "digital_future",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "digital_future.s2_track",
+    "topic": "digital_future",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "digital_future.s2_unplug",
+    "topic": "digital_future",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "digital_future.s2_innovation",
+    "topic": "digital_future",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "digital_future.s3_artificial_intelligence",
+    "topic": "digital_future",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "digital_future.s3_digital_footprint",
+    "topic": "digital_future",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "digital_future.s3_breakthrough",
+    "topic": "digital_future",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "digital_future.s3_automation",
+    "topic": "digital_future",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "digital_future.s3_encryption",
+    "topic": "digital_future",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "digital_future.s3_virtual_reality",
+    "topic": "digital_future",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "digital_future.s3_cutting_edge",
+    "topic": "digital_future",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "digital_future.s3_hacker",
+    "topic": "digital_future",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "business_marketing.target_audience",
+    "topic": "business_marketing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "business_marketing.advertise",
+    "topic": "business_marketing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "business_marketing.competitor",
+    "topic": "business_marketing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "business_marketing.customer_loyalty",
+    "topic": "business_marketing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "business_marketing.expand",
+    "topic": "business_marketing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "business_marketing.market_share",
+    "topic": "business_marketing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "business_marketing.demand",
+    "topic": "business_marketing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "business_marketing.import",
+    "topic": "business_marketing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "business_marketing.supply",
+    "topic": "business_marketing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "business_marketing.launch",
+    "topic": "business_marketing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "business_marketing.profitable",
+    "topic": "business_marketing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "business_marketing.entrepreneur",
+    "topic": "business_marketing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "business_marketing.export",
+    "topic": "business_marketing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "business_marketing.startup",
+    "topic": "business_marketing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "business_marketing.partnership",
+    "topic": "business_marketing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "business_marketing.manufacture",
+    "topic": "business_marketing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "business_marketing.revenue",
+    "topic": "business_marketing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "business_marketing.investor",
+    "topic": "business_marketing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "business_marketing.merge",
+    "topic": "business_marketing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "business_marketing.shareholder",
+    "topic": "business_marketing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "business_marketing.warehouse",
+    "topic": "business_marketing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "business_marketing.outsource",
+    "topic": "business_marketing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "business_marketing.wholesale",
+    "topic": "business_marketing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "business_marketing.retail",
+    "topic": "business_marketing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "business_marketing.break_even",
+    "topic": "business_marketing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "business_marketing.warranty",
+    "topic": "business_marketing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "business_marketing.complaint",
+    "topic": "business_marketing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "business_marketing.go_out_of_business",
+    "topic": "business_marketing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "business_marketing.headquarters",
+    "topic": "business_marketing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "business_marketing.branch",
+    "topic": "business_marketing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "business_marketing.competitive",
+    "topic": "business_marketing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "business_marketing.franchise",
+    "topic": "business_marketing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "business_marketing.place_an_order",
+    "topic": "business_marketing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "business_marketing.slogan",
+    "topic": "business_marketing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "business_marketing.sales_target",
+    "topic": "business_marketing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "business_marketing.run_out_of",
+    "topic": "business_marketing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "business_marketing.quality_control",
+    "topic": "business_marketing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "business_marketing.raw_material",
+    "topic": "business_marketing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "business_marketing.set_up_a_business",
+    "topic": "business_marketing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "business_marketing.supply_chain",
+    "topic": "business_marketing",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "business_marketing.s1_competitive",
+    "topic": "business_marketing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "business_marketing.s1_warranty",
+    "topic": "business_marketing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "business_marketing.s1_place_an_order",
+    "topic": "business_marketing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "business_marketing.s1_complaint",
+    "topic": "business_marketing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "business_marketing.s1_export",
+    "topic": "business_marketing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "business_marketing.s1_profitable",
+    "topic": "business_marketing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "business_marketing.s1_branch",
+    "topic": "business_marketing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "business_marketing.s1_run_out_of",
+    "topic": "business_marketing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "business_marketing.s2_target_audience",
+    "topic": "business_marketing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "business_marketing.s2_competitor",
+    "topic": "business_marketing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "business_marketing.s2_entrepreneur",
+    "topic": "business_marketing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "business_marketing.s2_expand",
+    "topic": "business_marketing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "business_marketing.s2_demand",
+    "topic": "business_marketing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "business_marketing.s2_break_even",
+    "topic": "business_marketing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "business_marketing.s2_warehouse",
+    "topic": "business_marketing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "business_marketing.s2_investor",
+    "topic": "business_marketing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "business_marketing.s3_customer_loyalty",
+    "topic": "business_marketing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "business_marketing.s3_supply_chain",
+    "topic": "business_marketing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "business_marketing.s3_market_share",
+    "topic": "business_marketing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "business_marketing.s3_outsource",
+    "topic": "business_marketing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "business_marketing.s3_go_out_of_business",
+    "topic": "business_marketing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "business_marketing.s3_merge",
+    "topic": "business_marketing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "business_marketing.s3_slogan",
+    "topic": "business_marketing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "business_marketing.s3_raw_material",
+    "topic": "business_marketing",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "phrasal_verbs.come_across",
+    "topic": "phrasal_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "phrasal_verbs.put_off",
+    "topic": "phrasal_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "phrasal_verbs.carry_out",
+    "topic": "phrasal_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "phrasal_verbs.come_up_with",
+    "topic": "phrasal_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "phrasal_verbs.get_over",
+    "topic": "phrasal_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "phrasal_verbs.put_up_with",
+    "topic": "phrasal_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "phrasal_verbs.turn_down",
+    "topic": "phrasal_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "phrasal_verbs.bring_up",
+    "topic": "phrasal_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "phrasal_verbs.look_into",
+    "topic": "phrasal_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "phrasal_verbs.figure_out",
+    "topic": "phrasal_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "phrasal_verbs.end_up",
+    "topic": "phrasal_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "phrasal_verbs.run_into",
+    "topic": "phrasal_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "phrasal_verbs.give_in",
+    "topic": "phrasal_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "phrasal_verbs.hold_on",
+    "topic": "phrasal_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "phrasal_verbs.take_over",
+    "topic": "phrasal_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "phrasal_verbs.turn_out",
+    "topic": "phrasal_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "phrasal_verbs.show_off",
+    "topic": "phrasal_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "phrasal_verbs.calm_down",
+    "topic": "phrasal_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "phrasal_verbs.cut_down_on",
+    "topic": "phrasal_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "phrasal_verbs.drop_out_of",
+    "topic": "phrasal_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "phrasal_verbs.get_rid_of",
+    "topic": "phrasal_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "phrasal_verbs.go_through",
+    "topic": "phrasal_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "phrasal_verbs.keep_up_with",
+    "topic": "phrasal_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "phrasal_verbs.look_forward_to",
+    "topic": "phrasal_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "phrasal_verbs.make_up",
+    "topic": "phrasal_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "phrasal_verbs.pass_away",
+    "topic": "phrasal_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "phrasal_verbs.pass_out",
+    "topic": "phrasal_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "phrasal_verbs.pick_up_on",
+    "topic": "phrasal_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "phrasal_verbs.point_to",
+    "topic": "phrasal_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "phrasal_verbs.pull_over",
+    "topic": "phrasal_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "phrasal_verbs.put_out",
+    "topic": "phrasal_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "phrasal_verbs.settle_down",
+    "topic": "phrasal_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "phrasal_verbs.sort_out",
+    "topic": "phrasal_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "phrasal_verbs.stick_to",
+    "topic": "phrasal_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "phrasal_verbs.take_up",
+    "topic": "phrasal_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "phrasal_verbs.tell_off",
+    "topic": "phrasal_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "phrasal_verbs.throw_up",
+    "topic": "phrasal_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "phrasal_verbs.use_up",
+    "topic": "phrasal_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "phrasal_verbs.wear_out",
+    "topic": "phrasal_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "phrasal_verbs.live_up_to",
+    "topic": "phrasal_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "phrasal_verbs.s1_hold_on",
+    "topic": "phrasal_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "phrasal_verbs.s1_calm_down",
+    "topic": "phrasal_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "phrasal_verbs.s1_put_off",
+    "topic": "phrasal_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "phrasal_verbs.s1_get_rid_of",
+    "topic": "phrasal_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "phrasal_verbs.s1_make_up",
+    "topic": "phrasal_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "phrasal_verbs.s1_show_off",
+    "topic": "phrasal_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "phrasal_verbs.s1_pull_over",
+    "topic": "phrasal_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "phrasal_verbs.s1_figure_out",
+    "topic": "phrasal_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "phrasal_verbs.s2_put_up_with",
+    "topic": "phrasal_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "phrasal_verbs.s2_come_up_with",
+    "topic": "phrasal_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "phrasal_verbs.s2_run_into",
+    "topic": "phrasal_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "phrasal_verbs.s2_turn_down",
+    "topic": "phrasal_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "phrasal_verbs.s2_cut_down_on",
+    "topic": "phrasal_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "phrasal_verbs.s2_look_into",
+    "topic": "phrasal_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "phrasal_verbs.s2_keep_up_with",
+    "topic": "phrasal_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "phrasal_verbs.s2_look_forward_to",
+    "topic": "phrasal_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "phrasal_verbs.s3_end_up",
+    "topic": "phrasal_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "phrasal_verbs.s3_bring_up",
+    "topic": "phrasal_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "phrasal_verbs.s3_get_over",
+    "topic": "phrasal_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "phrasal_verbs.s3_live_up_to",
+    "topic": "phrasal_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "phrasal_verbs.s3_take_over",
+    "topic": "phrasal_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "phrasal_verbs.s3_drop_out_of",
+    "topic": "phrasal_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "phrasal_verbs.s3_sort_out",
+    "topic": "phrasal_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "phrasal_verbs.s3_stick_to",
+    "topic": "phrasal_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "academic_language.hypothesis",
+    "topic": "academic_language",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "academic_language.imply",
+    "topic": "academic_language",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "academic_language.empirical",
+    "topic": "academic_language",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "academic_language.assumption",
+    "topic": "academic_language",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "academic_language.infer",
+    "topic": "academic_language",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "academic_language.findings",
+    "topic": "academic_language",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "academic_language.comprehensive",
+    "topic": "academic_language",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "academic_language.framework",
+    "topic": "academic_language",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "academic_language.emphasize",
+    "topic": "academic_language",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "academic_language.perspective",
+    "topic": "academic_language",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "academic_language.subsequently",
+    "topic": "academic_language",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adverb"]
+  },
+  {
+    "id": "academic_language.undermine",
+    "topic": "academic_language",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "academic_language.correlation",
+    "topic": "academic_language",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "academic_language.ambiguous",
+    "topic": "academic_language",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "academic_language.causation",
+    "topic": "academic_language",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "academic_language.refute",
+    "topic": "academic_language",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "academic_language.implication",
+    "topic": "academic_language",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "academic_language.coherent",
+    "topic": "academic_language",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "academic_language.acknowledge",
+    "topic": "academic_language",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "academic_language.limitation",
+    "topic": "academic_language",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "academic_language.phenomenon",
+    "topic": "academic_language",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "academic_language.attribute",
+    "topic": "academic_language",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "academic_language.plausible",
+    "topic": "academic_language",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "academic_language.discrepancy",
+    "topic": "academic_language",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "academic_language.derive",
+    "topic": "academic_language",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "academic_language.paradigm",
+    "topic": "academic_language",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "academic_language.substantial",
+    "topic": "academic_language",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "academic_language.criterion",
+    "topic": "academic_language",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "academic_language.encompass",
+    "topic": "academic_language",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "academic_language.abstract",
+    "topic": "academic_language",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "academic_language.arguably",
+    "topic": "academic_language",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adverb"]
+  },
+  {
+    "id": "academic_language.facilitate",
+    "topic": "academic_language",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "academic_language.citation",
+    "topic": "academic_language",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "academic_language.inherent",
+    "topic": "academic_language",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "academic_language.peer_review",
+    "topic": "academic_language",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "academic_language.yield",
+    "topic": "academic_language",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "academic_language.variable",
+    "topic": "academic_language",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "academic_language.preliminary",
+    "topic": "academic_language",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "academic_language.elaborate_on",
+    "topic": "academic_language",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "academic_language.notion",
+    "topic": "academic_language",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "academic_language.s1_hypothesis",
+    "topic": "academic_language",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "academic_language.s1_ambiguous",
+    "topic": "academic_language",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "academic_language.s1_plausible",
+    "topic": "academic_language",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "academic_language.s1_infer",
+    "topic": "academic_language",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "academic_language.s1_acknowledge",
+    "topic": "academic_language",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "academic_language.s1_variable",
+    "topic": "academic_language",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "academic_language.s1_findings",
+    "topic": "academic_language",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "academic_language.s1_elaborate_on",
+    "topic": "academic_language",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "academic_language.s2_correlation",
+    "topic": "academic_language",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "academic_language.s2_undermine",
+    "topic": "academic_language",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "academic_language.s2_empirical",
+    "topic": "academic_language",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "academic_language.s2_encompass",
+    "topic": "academic_language",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "academic_language.s2_coherent",
+    "topic": "academic_language",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "academic_language.s2_criterion",
+    "topic": "academic_language",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "academic_language.s2_imply",
+    "topic": "academic_language",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "academic_language.s2_discrepancy",
+    "topic": "academic_language",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "academic_language.s3_causation",
+    "topic": "academic_language",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "academic_language.s3_refute",
+    "topic": "academic_language",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "academic_language.s3_limitation",
+    "topic": "academic_language",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "academic_language.s3_attribute",
+    "topic": "academic_language",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "academic_language.s3_comprehensive",
+    "topic": "academic_language",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "academic_language.s3_inherent",
+    "topic": "academic_language",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "academic_language.s3_facilitate",
+    "topic": "academic_language",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "academic_language.s3_subsequently",
+    "topic": "academic_language",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "character_nuance.assertive",
+    "topic": "character_nuance",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "character_nuance.arrogant",
+    "topic": "character_nuance",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "character_nuance.humble",
+    "topic": "character_nuance",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "character_nuance.integrity",
+    "topic": "character_nuance",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "character_nuance.resilient",
+    "topic": "character_nuance",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "character_nuance.meticulous",
+    "topic": "character_nuance",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "character_nuance.exaggerate",
+    "topic": "character_nuance",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "character_nuance.impulsive",
+    "topic": "character_nuance",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "character_nuance.cynical",
+    "topic": "character_nuance",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "character_nuance.compassionate",
+    "topic": "character_nuance",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "character_nuance.empathy",
+    "topic": "character_nuance",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "character_nuance.ruthless",
+    "topic": "character_nuance",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "character_nuance.charismatic",
+    "topic": "character_nuance",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "character_nuance.gullible",
+    "topic": "character_nuance",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "character_nuance.shrewd",
+    "topic": "character_nuance",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "character_nuance.pragmatic",
+    "topic": "character_nuance",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "character_nuance.temper",
+    "topic": "character_nuance",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "character_nuance.conscientious",
+    "topic": "character_nuance",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "character_nuance.eccentric",
+    "topic": "character_nuance",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "character_nuance.aloof",
+    "topic": "character_nuance",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "character_nuance.hold_a_grudge",
+    "topic": "character_nuance",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "character_nuance.outspoken",
+    "topic": "character_nuance",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "character_nuance.temperamental",
+    "topic": "character_nuance",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "character_nuance.trait",
+    "topic": "character_nuance",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "character_nuance.tenacious",
+    "topic": "character_nuance",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "character_nuance.complacent",
+    "topic": "character_nuance",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "character_nuance.vindictive",
+    "topic": "character_nuance",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "character_nuance.apathetic",
+    "topic": "character_nuance",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "character_nuance.witty",
+    "topic": "character_nuance",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "character_nuance.flaw",
+    "topic": "character_nuance",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "character_nuance.stingy",
+    "topic": "character_nuance",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "character_nuance.generous_to_a_fault",
+    "topic": "character_nuance",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "character_nuance.narrow_minded",
+    "topic": "character_nuance",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "character_nuance.jump_to_conclusions",
+    "topic": "character_nuance",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "character_nuance.open_minded",
+    "topic": "character_nuance",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "character_nuance.hot_tempered",
+    "topic": "character_nuance",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "character_nuance.hypocrisy",
+    "topic": "character_nuance",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "character_nuance.easygoing",
+    "topic": "character_nuance",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "character_nuance.level_headed",
+    "topic": "character_nuance",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "character_nuance.self_conscious",
+    "topic": "character_nuance",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "character_nuance.s1_humble",
+    "topic": "character_nuance",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "character_nuance.s1_exaggerate",
+    "topic": "character_nuance",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "character_nuance.s1_meticulous",
+    "topic": "character_nuance",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "character_nuance.s1_flaw",
+    "topic": "character_nuance",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "character_nuance.s1_jump_to_conclusions",
+    "topic": "character_nuance",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "character_nuance.s1_easygoing",
+    "topic": "character_nuance",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "character_nuance.s1_gullible",
+    "topic": "character_nuance",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "character_nuance.s1_empathy",
+    "topic": "character_nuance",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "character_nuance.s2_assertive",
+    "topic": "character_nuance",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "character_nuance.s2_resilient",
+    "topic": "character_nuance",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "character_nuance.s2_aloof",
+    "topic": "character_nuance",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "character_nuance.s2_hold_a_grudge",
+    "topic": "character_nuance",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "character_nuance.s2_integrity",
+    "topic": "character_nuance",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "character_nuance.s2_outspoken",
+    "topic": "character_nuance",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "character_nuance.s2_impulsive",
+    "topic": "character_nuance",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "character_nuance.s2_conscientious",
+    "topic": "character_nuance",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "character_nuance.s3_complacent",
+    "topic": "character_nuance",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "character_nuance.s3_hypocrisy",
+    "topic": "character_nuance",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "character_nuance.s3_shrewd",
+    "topic": "character_nuance",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "character_nuance.s3_tenacious",
+    "topic": "character_nuance",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "character_nuance.s3_cynical",
+    "topic": "character_nuance",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "character_nuance.s3_level_headed",
+    "topic": "character_nuance",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "character_nuance.s3_pragmatic",
+    "topic": "character_nuance",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "character_nuance.s3_trait",
+    "topic": "character_nuance",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "politics_economy.legislation",
+    "topic": "politics_economy",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "politics_economy.impose",
+    "topic": "politics_economy",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "politics_economy.policy",
+    "topic": "politics_economy",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "politics_economy.referendum",
+    "topic": "politics_economy",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "politics_economy.constituency",
+    "topic": "politics_economy",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "politics_economy.enforce",
+    "topic": "politics_economy",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "politics_economy.coalition",
+    "topic": "politics_economy",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "politics_economy.unprecedented",
+    "topic": "politics_economy",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "politics_economy.opposition",
+    "topic": "politics_economy",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "politics_economy.sovereignty",
+    "topic": "politics_economy",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "politics_economy.abolish",
+    "topic": "politics_economy",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "politics_economy.diplomacy",
+    "topic": "politics_economy",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "politics_economy.treaty",
+    "topic": "politics_economy",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "politics_economy.ratify",
+    "topic": "politics_economy",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "politics_economy.sanction",
+    "topic": "politics_economy",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "politics_economy.ideology",
+    "topic": "politics_economy",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "politics_economy.corruption",
+    "topic": "politics_economy",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "politics_economy.allocate",
+    "topic": "politics_economy",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "politics_economy.accountability",
+    "topic": "politics_economy",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "politics_economy.transparency",
+    "topic": "politics_economy",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "politics_economy.sustainable",
+    "topic": "politics_economy",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "politics_economy.recession",
+    "topic": "politics_economy",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "politics_economy.privatize",
+    "topic": "politics_economy",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "politics_economy.austerity",
+    "topic": "politics_economy",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "politics_economy.subsidy",
+    "topic": "politics_economy",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "politics_economy.deficit",
+    "topic": "politics_economy",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "politics_economy.deregulate",
+    "topic": "politics_economy",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "politics_economy.unrest",
+    "topic": "politics_economy",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "politics_economy.inequality",
+    "topic": "politics_economy",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "politics_economy.advocate",
+    "topic": "politics_economy",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "politics_economy.welfare",
+    "topic": "politics_economy",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "politics_economy.infrastructure",
+    "topic": "politics_economy",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "politics_economy.taxpayer",
+    "topic": "politics_economy",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "politics_economy.volatile",
+    "topic": "politics_economy",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "politics_economy.curb",
+    "topic": "politics_economy",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "politics_economy.monopoly",
+    "topic": "politics_economy",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "politics_economy.lobbyist",
+    "topic": "politics_economy",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "politics_economy.turnout",
+    "topic": "politics_economy",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "politics_economy.resign",
+    "topic": "politics_economy",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "politics_economy.grassroots_movement",
+    "topic": "politics_economy",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "politics_economy.s1_resign",
+    "topic": "politics_economy",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "politics_economy.s1_turnout",
+    "topic": "politics_economy",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "politics_economy.s1_abolish",
+    "topic": "politics_economy",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "politics_economy.s1_volatile",
+    "topic": "politics_economy",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "politics_economy.s1_corruption",
+    "topic": "politics_economy",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "politics_economy.s1_coalition",
+    "topic": "politics_economy",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "politics_economy.s1_taxpayer",
+    "topic": "politics_economy",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "politics_economy.s1_infrastructure",
+    "topic": "politics_economy",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "politics_economy.s2_unprecedented",
+    "topic": "politics_economy",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "politics_economy.s2_allocate",
+    "topic": "politics_economy",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "politics_economy.s2_enforce",
+    "topic": "politics_economy",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "politics_economy.s2_subsidy",
+    "topic": "politics_economy",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "politics_economy.s2_curb",
+    "topic": "politics_economy",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "politics_economy.s2_treaty",
+    "topic": "politics_economy",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "politics_economy.s2_opposition",
+    "topic": "politics_economy",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "politics_economy.s2_transparency",
+    "topic": "politics_economy",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "politics_economy.s3_recession",
+    "topic": "politics_economy",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "politics_economy.s3_inequality",
+    "topic": "politics_economy",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "politics_economy.s3_impose",
+    "topic": "politics_economy",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "politics_economy.s3_grassroots_movement",
+    "topic": "politics_economy",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "politics_economy.s3_privatize",
+    "topic": "politics_economy",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "politics_economy.s3_accountability",
+    "topic": "politics_economy",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "politics_economy.s3_diplomacy",
+    "topic": "politics_economy",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "politics_economy.s3_sustainable",
+    "topic": "politics_economy",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "mind_behavior.perception",
+    "topic": "mind_behavior",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "mind_behavior.evoke",
+    "topic": "mind_behavior",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "mind_behavior.overwhelmed",
+    "topic": "mind_behavior",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "mind_behavior.cognition",
+    "topic": "mind_behavior",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "mind_behavior.subconscious",
+    "topic": "mind_behavior",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "mind_behavior.reinforce",
+    "topic": "mind_behavior",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "mind_behavior.self_esteem",
+    "topic": "mind_behavior",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "mind_behavior.subtle",
+    "topic": "mind_behavior",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "mind_behavior.instinct",
+    "topic": "mind_behavior",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "mind_behavior.impulse",
+    "topic": "mind_behavior",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "mind_behavior.suppress",
+    "topic": "mind_behavior",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "mind_behavior.coping_mechanism",
+    "topic": "mind_behavior",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "mind_behavior.irrational",
+    "topic": "mind_behavior",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "mind_behavior.stigma",
+    "topic": "mind_behavior",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "mind_behavior.manipulate",
+    "topic": "mind_behavior",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "mind_behavior.burnout",
+    "topic": "mind_behavior",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "mind_behavior.procrastination",
+    "topic": "mind_behavior",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "mind_behavior.innate",
+    "topic": "mind_behavior",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "mind_behavior.trigger",
+    "topic": "mind_behavior",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "mind_behavior.attention_span",
+    "topic": "mind_behavior",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "mind_behavior.peer_pressure",
+    "topic": "mind_behavior",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "mind_behavior.dwell_on",
+    "topic": "mind_behavior",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "mind_behavior.vulnerable",
+    "topic": "mind_behavior",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "mind_behavior.nostalgia",
+    "topic": "mind_behavior",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "mind_behavior.grief",
+    "topic": "mind_behavior",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "mind_behavior.come_to_terms_with",
+    "topic": "mind_behavior",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "mind_behavior.resentment",
+    "topic": "mind_behavior",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "mind_behavior.numb",
+    "topic": "mind_behavior",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "mind_behavior.obsession",
+    "topic": "mind_behavior",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "mind_behavior.phobia",
+    "topic": "mind_behavior",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "mind_behavior.overcome",
+    "topic": "mind_behavior",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "mind_behavior.placebo_effect",
+    "topic": "mind_behavior",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "mind_behavior.restless",
+    "topic": "mind_behavior",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "mind_behavior.confirmation_bias",
+    "topic": "mind_behavior",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "mind_behavior.perceive",
+    "topic": "mind_behavior",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "mind_behavior.mindset",
+    "topic": "mind_behavior",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "mind_behavior.insight",
+    "topic": "mind_behavior",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "mind_behavior.preoccupied",
+    "topic": "mind_behavior",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "mind_behavior.reminisce",
+    "topic": "mind_behavior",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "mind_behavior.well_being",
+    "topic": "mind_behavior",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "mind_behavior.s1_instinct",
+    "topic": "mind_behavior",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "mind_behavior.s1_overwhelmed",
+    "topic": "mind_behavior",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "mind_behavior.s1_dwell_on",
+    "topic": "mind_behavior",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "mind_behavior.s1_overcome",
+    "topic": "mind_behavior",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "mind_behavior.s1_subtle",
+    "topic": "mind_behavior",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "mind_behavior.s1_restless",
+    "topic": "mind_behavior",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "mind_behavior.s1_trigger",
+    "topic": "mind_behavior",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "mind_behavior.s1_mindset",
+    "topic": "mind_behavior",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "mind_behavior.s2_attention_span",
+    "topic": "mind_behavior",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "mind_behavior.s2_suppress",
+    "topic": "mind_behavior",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "mind_behavior.s2_peer_pressure",
+    "topic": "mind_behavior",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "mind_behavior.s2_come_to_terms_with",
+    "topic": "mind_behavior",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "mind_behavior.s2_irrational",
+    "topic": "mind_behavior",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "mind_behavior.s2_self_esteem",
+    "topic": "mind_behavior",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "mind_behavior.s2_evoke",
+    "topic": "mind_behavior",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "mind_behavior.s2_stigma",
+    "topic": "mind_behavior",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "mind_behavior.s3_confirmation_bias",
+    "topic": "mind_behavior",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "mind_behavior.s3_burnout",
+    "topic": "mind_behavior",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "mind_behavior.s3_placebo_effect",
+    "topic": "mind_behavior",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "mind_behavior.s3_procrastination",
+    "topic": "mind_behavior",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "mind_behavior.s3_vulnerable",
+    "topic": "mind_behavior",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "mind_behavior.s3_coping_mechanism",
+    "topic": "mind_behavior",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "mind_behavior.s3_grief",
+    "topic": "mind_behavior",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "mind_behavior.s3_perceive",
+    "topic": "mind_behavior",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "argument_style.presumably",
+    "topic": "argument_style",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adverb"]
+  },
+  {
+    "id": "argument_style.in_light_of",
+    "topic": "argument_style",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "argument_style.contend",
+    "topic": "argument_style",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "argument_style.fallacy",
+    "topic": "argument_style",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "argument_style.allegedly",
+    "topic": "argument_style",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adverb"]
+  },
+  {
+    "id": "argument_style.by_and_large",
+    "topic": "argument_style",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "argument_style.inevitably",
+    "topic": "argument_style",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adverb"]
+  },
+  {
+    "id": "argument_style.for_the_sake_of",
+    "topic": "argument_style",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "argument_style.concede",
+    "topic": "argument_style",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "argument_style.premise",
+    "topic": "argument_style",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "argument_style.merely",
+    "topic": "argument_style",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adverb"]
+  },
+  {
+    "id": "argument_style.in_the_long_run",
+    "topic": "argument_style",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "argument_style.notably",
+    "topic": "argument_style",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adverb"]
+  },
+  {
+    "id": "argument_style.dismiss",
+    "topic": "argument_style",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "argument_style.stance",
+    "topic": "argument_style",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "argument_style.on_the_verge_of",
+    "topic": "argument_style",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "argument_style.predominantly",
+    "topic": "argument_style",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adverb"]
+  },
+  {
+    "id": "argument_style.at_the_expense_of",
+    "topic": "argument_style",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "argument_style.seemingly",
+    "topic": "argument_style",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adverb"]
+  },
+  {
+    "id": "argument_style.persuade",
+    "topic": "argument_style",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "argument_style.nuance",
+    "topic": "argument_style",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "argument_style.undoubtedly",
+    "topic": "argument_style",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adverb"]
+  },
+  {
+    "id": "argument_style.in_the_wake_of",
+    "topic": "argument_style",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "argument_style.virtually",
+    "topic": "argument_style",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adverb"]
+  },
+  {
+    "id": "argument_style.to_say_the_least",
+    "topic": "argument_style",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "argument_style.digress",
+    "topic": "argument_style",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "argument_style.common_ground",
+    "topic": "argument_style",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "argument_style.albeit",
+    "topic": "argument_style",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adverb"]
+  },
+  {
+    "id": "argument_style.let_alone",
+    "topic": "argument_style",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "argument_style.nonetheless",
+    "topic": "argument_style",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adverb"]
+  },
+  {
+    "id": "argument_style.justify",
+    "topic": "argument_style",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "argument_style.misconception",
+    "topic": "argument_style",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "argument_style.as_far_as_i_am_concerned",
+    "topic": "argument_style",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "argument_style.regardless",
+    "topic": "argument_style",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adverb"]
+  },
+  {
+    "id": "argument_style.that_being_said",
+    "topic": "argument_style",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "argument_style.thereby",
+    "topic": "argument_style",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adverb"]
+  },
+  {
+    "id": "argument_style.overlook",
+    "topic": "argument_style",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "argument_style.double_standard",
+    "topic": "argument_style",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "argument_style.with_regard_to",
+    "topic": "argument_style",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["phrase"]
+  },
+  {
+    "id": "argument_style.likewise",
+    "topic": "argument_style",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adverb"]
+  },
+  {
+    "id": "argument_style.s1_overlook",
+    "topic": "argument_style",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "argument_style.s1_merely",
+    "topic": "argument_style",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "argument_style.s1_digress",
+    "topic": "argument_style",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "argument_style.s1_stance",
+    "topic": "argument_style",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "argument_style.s1_virtually",
+    "topic": "argument_style",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "argument_style.s1_to_say_the_least",
+    "topic": "argument_style",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "argument_style.s1_double_standard",
+    "topic": "argument_style",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "argument_style.s1_in_the_long_run",
+    "topic": "argument_style",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "argument_style.s2_let_alone",
+    "topic": "argument_style",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "argument_style.s2_at_the_expense_of",
+    "topic": "argument_style",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "argument_style.s2_common_ground",
+    "topic": "argument_style",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "argument_style.s2_allegedly",
+    "topic": "argument_style",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "argument_style.s2_on_the_verge_of",
+    "topic": "argument_style",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "argument_style.s2_misconception",
+    "topic": "argument_style",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "argument_style.s2_justify",
+    "topic": "argument_style",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "argument_style.s2_by_and_large",
+    "topic": "argument_style",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "argument_style.s3_concede",
+    "topic": "argument_style",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "argument_style.s3_in_light_of",
+    "topic": "argument_style",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "argument_style.s3_premise",
+    "topic": "argument_style",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "argument_style.s3_nuance",
+    "topic": "argument_style",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "argument_style.s3_inevitably",
+    "topic": "argument_style",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "argument_style.s3_dismiss",
+    "topic": "argument_style",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "argument_style.s3_for_the_sake_of",
+    "topic": "argument_style",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "argument_style.s3_that_being_said",
+    "topic": "argument_style",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.play_it_by_ear",
+    "topic": "idioms_3",
+    "kind": "idiom",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.sit_on_the_fence",
+    "topic": "idioms_3",
+    "kind": "idiom",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.throw_in_the_towel",
+    "topic": "idioms_3",
+    "kind": "idiom",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.add_fuel_to_the_fire",
+    "topic": "idioms_3",
+    "kind": "idiom",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.go_the_extra_mile",
+    "topic": "idioms_3",
+    "kind": "idiom",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.get_cold_feet",
+    "topic": "idioms_3",
+    "kind": "idiom",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.turn_a_blind_eye",
+    "topic": "idioms_3",
+    "kind": "idiom",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.bend_over_backwards",
+    "topic": "idioms_3",
+    "kind": "idiom",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.keep_someone_in_the_loop",
+    "topic": "idioms_3",
+    "kind": "idiom",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.read_between_the_lines",
+    "topic": "idioms_3",
+    "kind": "idiom",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.steal_the_show",
+    "topic": "idioms_3",
+    "kind": "idiom",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.take_it_with_a_grain_of_salt",
+    "topic": "idioms_3",
+    "kind": "idiom",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.the_elephant_in_the_room",
+    "topic": "idioms_3",
+    "kind": "idiom",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.a_double_edged_sword",
+    "topic": "idioms_3",
+    "kind": "idiom",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.a_slippery_slope",
+    "topic": "idioms_3",
+    "kind": "idiom",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.back_to_square_one",
+    "topic": "idioms_3",
+    "kind": "idiom",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.be_in_the_same_boat",
+    "topic": "idioms_3",
+    "kind": "idiom",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.break_the_bank",
+    "topic": "idioms_3",
+    "kind": "idiom",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.burn_bridges",
+    "topic": "idioms_3",
+    "kind": "idiom",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.by_the_skin_of_your_teeth",
+    "topic": "idioms_3",
+    "kind": "idiom",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.call_the_shots",
+    "topic": "idioms_3",
+    "kind": "idiom",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.cross_that_bridge_when_you_come_to_it",
+    "topic": "idioms_3",
+    "kind": "idiom",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.cut_to_the_chase",
+    "topic": "idioms_3",
+    "kind": "idiom",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.face_the_music",
+    "topic": "idioms_3",
+    "kind": "idiom",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.fall_on_deaf_ears",
+    "topic": "idioms_3",
+    "kind": "idiom",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.get_the_ball_rolling",
+    "topic": "idioms_3",
+    "kind": "idiom",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.go_down_in_flames",
+    "topic": "idioms_3",
+    "kind": "idiom",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.have_an_axe_to_grind",
+    "topic": "idioms_3",
+    "kind": "idiom",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.jump_on_the_bandwagon",
+    "topic": "idioms_3",
+    "kind": "idiom",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.keep_a_low_profile",
+    "topic": "idioms_3",
+    "kind": "idiom",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.leave_no_stone_unturned",
+    "topic": "idioms_3",
+    "kind": "idiom",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.lose_your_touch",
+    "topic": "idioms_3",
+    "kind": "idiom",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.move_the_goalposts",
+    "topic": "idioms_3",
+    "kind": "idiom",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.off_the_record",
+    "topic": "idioms_3",
+    "kind": "idiom",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.on_the_same_page",
+    "topic": "idioms_3",
+    "kind": "idiom",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.rock_the_boat",
+    "topic": "idioms_3",
+    "kind": "idiom",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.rub_salt_in_the_wound",
+    "topic": "idioms_3",
+    "kind": "idiom",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.the_devil_is_in_the_details",
+    "topic": "idioms_3",
+    "kind": "idiom",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.the_writing_on_the_wall",
+    "topic": "idioms_3",
+    "kind": "idiom",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.up_in_the_air",
+    "topic": "idioms_3",
+    "kind": "idiom",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.s1_play_it_by_ear",
+    "topic": "idioms_3",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.s1_up_in_the_air",
+    "topic": "idioms_3",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.s1_back_to_square_one",
+    "topic": "idioms_3",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.s1_off_the_record",
+    "topic": "idioms_3",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.s1_on_the_same_page",
+    "topic": "idioms_3",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.s1_cut_to_the_chase",
+    "topic": "idioms_3",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.s1_call_the_shots",
+    "topic": "idioms_3",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.s1_throw_in_the_towel",
+    "topic": "idioms_3",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.s2_get_cold_feet",
+    "topic": "idioms_3",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.s2_turn_a_blind_eye",
+    "topic": "idioms_3",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.s2_go_the_extra_mile",
+    "topic": "idioms_3",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.s2_add_fuel_to_the_fire",
+    "topic": "idioms_3",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.s2_read_between_the_lines",
+    "topic": "idioms_3",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.s2_break_the_bank",
+    "topic": "idioms_3",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.s2_keep_a_low_profile",
+    "topic": "idioms_3",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.s2_leave_no_stone_unturned",
+    "topic": "idioms_3",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.s3_the_elephant_in_the_room",
+    "topic": "idioms_3",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.s3_sit_on_the_fence",
+    "topic": "idioms_3",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.s3_a_double_edged_sword",
+    "topic": "idioms_3",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.s3_fall_on_deaf_ears",
+    "topic": "idioms_3",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.s3_burn_bridges",
+    "topic": "idioms_3",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.s3_move_the_goalposts",
+    "topic": "idioms_3",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.s3_take_it_with_a_grain_of_salt",
+    "topic": "idioms_3",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "idioms_3.s3_bend_over_backwards",
+    "topic": "idioms_3",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "precise_adjectives.ubiquitous",
+    "topic": "precise_adjectives",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "precise_adjectives.ephemeral",
+    "topic": "precise_adjectives",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "precise_adjectives.meager",
+    "topic": "precise_adjectives",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "precise_adjectives.lucid",
+    "topic": "precise_adjectives",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "precise_adjectives.obscure",
+    "topic": "precise_adjectives",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "precise_adjectives.intricate",
+    "topic": "precise_adjectives",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "precise_adjectives.candid",
+    "topic": "precise_adjectives",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "precise_adjectives.gregarious",
+    "topic": "precise_adjectives",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "precise_adjectives.reticent",
+    "topic": "precise_adjectives",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "precise_adjectives.frugal",
+    "topic": "precise_adjectives",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "precise_adjectives.lavish",
+    "topic": "precise_adjectives",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "precise_adjectives.austere",
+    "topic": "precise_adjectives",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "precise_adjectives.arduous",
+    "topic": "precise_adjectives",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "precise_adjectives.tedious",
+    "topic": "precise_adjectives",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "precise_adjectives.futile",
+    "topic": "precise_adjectives",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "precise_adjectives.prolific",
+    "topic": "precise_adjectives",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "precise_adjectives.versatile",
+    "topic": "precise_adjectives",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "precise_adjectives.adamant",
+    "topic": "precise_adjectives",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "precise_adjectives.ambivalent",
+    "topic": "precise_adjectives",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "precise_adjectives.oblivious",
+    "topic": "precise_adjectives",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "precise_adjectives.negligible",
+    "topic": "precise_adjectives",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "precise_adjectives.pervasive",
+    "topic": "precise_adjectives",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "precise_adjectives.precarious",
+    "topic": "precise_adjectives",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "precise_adjectives.redundant",
+    "topic": "precise_adjectives",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "precise_adjectives.scathing",
+    "topic": "precise_adjectives",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "precise_adjectives.seamless",
+    "topic": "precise_adjectives",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "precise_adjectives.staunch",
+    "topic": "precise_adjectives",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "precise_adjectives.superficial",
+    "topic": "precise_adjectives",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "precise_adjectives.tacit",
+    "topic": "precise_adjectives",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "precise_adjectives.tangible",
+    "topic": "precise_adjectives",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "precise_adjectives.tentative",
+    "topic": "precise_adjectives",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "precise_adjectives.uncanny",
+    "topic": "precise_adjectives",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "precise_adjectives.unassuming",
+    "topic": "precise_adjectives",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "precise_adjectives.verbose",
+    "topic": "precise_adjectives",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "precise_adjectives.zealous",
+    "topic": "precise_adjectives",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "precise_adjectives.blatant",
+    "topic": "precise_adjectives",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "precise_adjectives.cumbersome",
+    "topic": "precise_adjectives",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "precise_adjectives.elusive",
+    "topic": "precise_adjectives",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "precise_adjectives.impeccable",
+    "topic": "precise_adjectives",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "precise_adjectives.poignant",
+    "topic": "precise_adjectives",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "precise_adjectives.s1_adamant",
+    "topic": "precise_adjectives",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "precise_adjectives.s1_futile",
+    "topic": "precise_adjectives",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "precise_adjectives.s1_impeccable",
+    "topic": "precise_adjectives",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "precise_adjectives.s1_tedious",
+    "topic": "precise_adjectives",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "precise_adjectives.s1_frugal",
+    "topic": "precise_adjectives",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "precise_adjectives.s1_negligible",
+    "topic": "precise_adjectives",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "precise_adjectives.s1_superficial",
+    "topic": "precise_adjectives",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "precise_adjectives.s1_blatant",
+    "topic": "precise_adjectives",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "precise_adjectives.s2_ubiquitous",
+    "topic": "precise_adjectives",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "precise_adjectives.s2_oblivious",
+    "topic": "precise_adjectives",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "precise_adjectives.s2_ambivalent",
+    "topic": "precise_adjectives",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "precise_adjectives.s2_versatile",
+    "topic": "precise_adjectives",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "precise_adjectives.s2_tacit",
+    "topic": "precise_adjectives",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "precise_adjectives.s2_scathing",
+    "topic": "precise_adjectives",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "precise_adjectives.s2_reticent",
+    "topic": "precise_adjectives",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "precise_adjectives.s2_tangible",
+    "topic": "precise_adjectives",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "precise_adjectives.s3_ephemeral",
+    "topic": "precise_adjectives",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "precise_adjectives.s3_precarious",
+    "topic": "precise_adjectives",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "precise_adjectives.s3_prolific",
+    "topic": "precise_adjectives",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "precise_adjectives.s3_poignant",
+    "topic": "precise_adjectives",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "precise_adjectives.s3_cumbersome",
+    "topic": "precise_adjectives",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "precise_adjectives.s3_elusive",
+    "topic": "precise_adjectives",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "precise_adjectives.s3_seamless",
+    "topic": "precise_adjectives",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "precise_adjectives.s3_intricate",
+    "topic": "precise_adjectives",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "arts_literature.protagonist",
+    "topic": "arts_literature",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "arts_literature.narrator",
+    "topic": "arts_literature",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "arts_literature.plot_twist",
+    "topic": "arts_literature",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "arts_literature.depict",
+    "topic": "arts_literature",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "arts_literature.metaphor",
+    "topic": "arts_literature",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "arts_literature.irony",
+    "topic": "arts_literature",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "arts_literature.evocative",
+    "topic": "arts_literature",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "arts_literature.satire",
+    "topic": "arts_literature",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "arts_literature.allegory",
+    "topic": "arts_literature",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "arts_literature.motif",
+    "topic": "arts_literature",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "arts_literature.juxtapose",
+    "topic": "arts_literature",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "arts_literature.masterpiece",
+    "topic": "arts_literature",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "arts_literature.prose",
+    "topic": "arts_literature",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "arts_literature.verse",
+    "topic": "arts_literature",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "arts_literature.stanza",
+    "topic": "arts_literature",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "arts_literature.manuscript",
+    "topic": "arts_literature",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "arts_literature.transcend",
+    "topic": "arts_literature",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "arts_literature.memoir",
+    "topic": "arts_literature",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "arts_literature.anthology",
+    "topic": "arts_literature",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "arts_literature.genre",
+    "topic": "arts_literature",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "arts_literature.melancholic",
+    "topic": "arts_literature",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "arts_literature.canon",
+    "topic": "arts_literature",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "arts_literature.excerpt",
+    "topic": "arts_literature",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "arts_literature.captivate",
+    "topic": "arts_literature",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "arts_literature.aesthetics",
+    "topic": "arts_literature",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "arts_literature.composition",
+    "topic": "arts_literature",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "arts_literature.brushstroke",
+    "topic": "arts_literature",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "arts_literature.still_life",
+    "topic": "arts_literature",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "arts_literature.sculpture",
+    "topic": "arts_literature",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "arts_literature.allude_to",
+    "topic": "arts_literature",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "arts_literature.curator",
+    "topic": "arts_literature",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "arts_literature.patron",
+    "topic": "arts_literature",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "arts_literature.avant_garde",
+    "topic": "arts_literature",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "arts_literature.whimsical",
+    "topic": "arts_literature",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "arts_literature.acoustics",
+    "topic": "arts_literature",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "arts_literature.overture",
+    "topic": "arts_literature",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "arts_literature.foreshadow",
+    "topic": "arts_literature",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "arts_literature.rendition",
+    "topic": "arts_literature",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "arts_literature.connoisseur",
+    "topic": "arts_literature",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "arts_literature.plagiarism",
+    "topic": "arts_literature",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "arts_literature.s1_masterpiece",
+    "topic": "arts_literature",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "arts_literature.s1_narrator",
+    "topic": "arts_literature",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "arts_literature.s1_plot_twist",
+    "topic": "arts_literature",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "arts_literature.s1_sculpture",
+    "topic": "arts_literature",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "arts_literature.s1_plagiarism",
+    "topic": "arts_literature",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "arts_literature.s1_genre",
+    "topic": "arts_literature",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "arts_literature.s1_acoustics",
+    "topic": "arts_literature",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "arts_literature.s1_depict",
+    "topic": "arts_literature",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "arts_literature.s2_protagonist",
+    "topic": "arts_literature",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "arts_literature.s2_metaphor",
+    "topic": "arts_literature",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "arts_literature.s2_satire",
+    "topic": "arts_literature",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "arts_literature.s2_manuscript",
+    "topic": "arts_literature",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "arts_literature.s2_foreshadow",
+    "topic": "arts_literature",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "arts_literature.s2_rendition",
+    "topic": "arts_literature",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "arts_literature.s2_allude_to",
+    "topic": "arts_literature",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "arts_literature.s2_memoir",
+    "topic": "arts_literature",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "arts_literature.s3_transcend",
+    "topic": "arts_literature",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "arts_literature.s3_irony",
+    "topic": "arts_literature",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "arts_literature.s3_curator",
+    "topic": "arts_literature",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "arts_literature.s3_prose",
+    "topic": "arts_literature",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "arts_literature.s3_juxtapose",
+    "topic": "arts_literature",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "arts_literature.s3_captivate",
+    "topic": "arts_literature",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "arts_literature.s3_excerpt",
+    "topic": "arts_literature",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "arts_literature.s3_patron",
+    "topic": "arts_literature",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "philosophy_ethics.dilemma",
+    "topic": "philosophy_ethics",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "philosophy_ethics.autonomy",
+    "topic": "philosophy_ethics",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "philosophy_ethics.condone",
+    "topic": "philosophy_ethics",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "philosophy_ethics.free_will",
+    "topic": "philosophy_ethics",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "philosophy_ethics.determinism",
+    "topic": "philosophy_ethics",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "philosophy_ethics.morality",
+    "topic": "philosophy_ethics",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "philosophy_ethics.condemn",
+    "topic": "philosophy_ethics",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "philosophy_ethics.unethical",
+    "topic": "philosophy_ethics",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "philosophy_ethics.virtue",
+    "topic": "philosophy_ethics",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "philosophy_ethics.vice",
+    "topic": "philosophy_ethics",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "philosophy_ethics.conscience",
+    "topic": "philosophy_ethics",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "philosophy_ethics.exonerate",
+    "topic": "philosophy_ethics",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "philosophy_ethics.altruism",
+    "topic": "philosophy_ethics",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "philosophy_ethics.utilitarianism",
+    "topic": "philosophy_ethics",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "philosophy_ethics.relativism",
+    "topic": "philosophy_ethics",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "philosophy_ethics.infringe_on",
+    "topic": "philosophy_ethics",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "philosophy_ethics.skepticism",
+    "topic": "philosophy_ethics",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "philosophy_ethics.dogma",
+    "topic": "philosophy_ethics",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "philosophy_ethics.paradox",
+    "topic": "philosophy_ethics",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "philosophy_ethics.ponder",
+    "topic": "philosophy_ethics",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "philosophy_ethics.arbitrary",
+    "topic": "philosophy_ethics",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "philosophy_ethics.fallibility",
+    "topic": "philosophy_ethics",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "philosophy_ethics.objectivity",
+    "topic": "philosophy_ethics",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "philosophy_ethics.consciousness",
+    "topic": "philosophy_ethics",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "philosophy_ethics.reconcile",
+    "topic": "philosophy_ethics",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "philosophy_ethics.mortality",
+    "topic": "philosophy_ethics",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "philosophy_ethics.epiphany",
+    "topic": "philosophy_ethics",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "philosophy_ethics.quandary",
+    "topic": "philosophy_ethics",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "philosophy_ethics.uphold",
+    "topic": "philosophy_ethics",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "philosophy_ethics.repercussion",
+    "topic": "philosophy_ethics",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "philosophy_ethics.atonement",
+    "topic": "philosophy_ethics",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "philosophy_ethics.retribution",
+    "topic": "philosophy_ethics",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "philosophy_ethics.abstain_from",
+    "topic": "philosophy_ethics",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "philosophy_ethics.subjective",
+    "topic": "philosophy_ethics",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "philosophy_ethics.clemency",
+    "topic": "philosophy_ethics",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "philosophy_ethics.impunity",
+    "topic": "philosophy_ethics",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "philosophy_ethics.precedent",
+    "topic": "philosophy_ethics",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "philosophy_ethics.rationalize",
+    "topic": "philosophy_ethics",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "philosophy_ethics.loophole",
+    "topic": "philosophy_ethics",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "philosophy_ethics.culpability",
+    "topic": "philosophy_ethics",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "philosophy_ethics.s1_dilemma",
+    "topic": "philosophy_ethics",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "philosophy_ethics.s1_conscience",
+    "topic": "philosophy_ethics",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "philosophy_ethics.s1_condone",
+    "topic": "philosophy_ethics",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "philosophy_ethics.s1_subjective",
+    "topic": "philosophy_ethics",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "philosophy_ethics.s1_arbitrary",
+    "topic": "philosophy_ethics",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "philosophy_ethics.s1_virtue",
+    "topic": "philosophy_ethics",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "philosophy_ethics.s1_loophole",
+    "topic": "philosophy_ethics",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "philosophy_ethics.s1_ponder",
+    "topic": "philosophy_ethics",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "philosophy_ethics.s2_free_will",
+    "topic": "philosophy_ethics",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "philosophy_ethics.s2_precedent",
+    "topic": "philosophy_ethics",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "philosophy_ethics.s2_impunity",
+    "topic": "philosophy_ethics",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "philosophy_ethics.s2_rationalize",
+    "topic": "philosophy_ethics",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "philosophy_ethics.s2_exonerate",
+    "topic": "philosophy_ethics",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "philosophy_ethics.s2_altruism",
+    "topic": "philosophy_ethics",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "philosophy_ethics.s2_autonomy",
+    "topic": "philosophy_ethics",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "philosophy_ethics.s2_abstain_from",
+    "topic": "philosophy_ethics",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "philosophy_ethics.s3_reconcile",
+    "topic": "philosophy_ethics",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "philosophy_ethics.s3_paradox",
+    "topic": "philosophy_ethics",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "philosophy_ethics.s3_consciousness",
+    "topic": "philosophy_ethics",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "philosophy_ethics.s3_infringe_on",
+    "topic": "philosophy_ethics",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "philosophy_ethics.s3_repercussion",
+    "topic": "philosophy_ethics",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "philosophy_ethics.s3_skepticism",
+    "topic": "philosophy_ethics",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "philosophy_ethics.s3_mortality",
+    "topic": "philosophy_ethics",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "philosophy_ethics.s3_uphold",
+    "topic": "philosophy_ethics",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "powerful_verbs.exacerbate",
+    "topic": "powerful_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "powerful_verbs.alleviate",
+    "topic": "powerful_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "powerful_verbs.ameliorate",
+    "topic": "powerful_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "powerful_verbs.bolster",
+    "topic": "powerful_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "powerful_verbs.circumvent",
+    "topic": "powerful_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "powerful_verbs.coerce",
+    "topic": "powerful_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "powerful_verbs.corroborate",
+    "topic": "powerful_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "powerful_verbs.debunk",
+    "topic": "powerful_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "powerful_verbs.delineate",
+    "topic": "powerful_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "powerful_verbs.deter",
+    "topic": "powerful_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "powerful_verbs.disseminate",
+    "topic": "powerful_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "powerful_verbs.elicit",
+    "topic": "powerful_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "powerful_verbs.embellish",
+    "topic": "powerful_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "powerful_verbs.epitomize",
+    "topic": "powerful_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "powerful_verbs.eradicate",
+    "topic": "powerful_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "powerful_verbs.exert",
+    "topic": "powerful_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "powerful_verbs.galvanize",
+    "topic": "powerful_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "powerful_verbs.hamper",
+    "topic": "powerful_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "powerful_verbs.instigate",
+    "topic": "powerful_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "powerful_verbs.mitigate",
+    "topic": "powerful_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "powerful_verbs.obliterate",
+    "topic": "powerful_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "powerful_verbs.permeate",
+    "topic": "powerful_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "powerful_verbs.pinpoint",
+    "topic": "powerful_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "powerful_verbs.preclude",
+    "topic": "powerful_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "powerful_verbs.procure",
+    "topic": "powerful_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "powerful_verbs.proliferate",
+    "topic": "powerful_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "powerful_verbs.quell",
+    "topic": "powerful_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "powerful_verbs.relinquish",
+    "topic": "powerful_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "powerful_verbs.repudiate",
+    "topic": "powerful_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "powerful_verbs.scrutinize",
+    "topic": "powerful_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "powerful_verbs.squander",
+    "topic": "powerful_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "powerful_verbs.stifle",
+    "topic": "powerful_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "powerful_verbs.substantiate",
+    "topic": "powerful_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "powerful_verbs.supersede",
+    "topic": "powerful_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "powerful_verbs.surmise",
+    "topic": "powerful_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "powerful_verbs.tarnish",
+    "topic": "powerful_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "powerful_verbs.thwart",
+    "topic": "powerful_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "powerful_verbs.underpin",
+    "topic": "powerful_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "powerful_verbs.vindicate",
+    "topic": "powerful_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "powerful_verbs.yearn_for",
+    "topic": "powerful_verbs",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "powerful_verbs.s1_deter",
+    "topic": "powerful_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "powerful_verbs.s1_squander",
+    "topic": "powerful_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "powerful_verbs.s1_alleviate",
+    "topic": "powerful_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "powerful_verbs.s1_pinpoint",
+    "topic": "powerful_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "powerful_verbs.s1_hamper",
+    "topic": "powerful_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "powerful_verbs.s1_yearn_for",
+    "topic": "powerful_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "powerful_verbs.s1_tarnish",
+    "topic": "powerful_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "powerful_verbs.s1_embellish",
+    "topic": "powerful_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "powerful_verbs.s2_exacerbate",
+    "topic": "powerful_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "powerful_verbs.s2_eradicate",
+    "topic": "powerful_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "powerful_verbs.s2_corroborate",
+    "topic": "powerful_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "powerful_verbs.s2_scrutinize",
+    "topic": "powerful_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "powerful_verbs.s2_stifle",
+    "topic": "powerful_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "powerful_verbs.s2_circumvent",
+    "topic": "powerful_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "powerful_verbs.s2_mitigate",
+    "topic": "powerful_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "powerful_verbs.s2_substantiate",
+    "topic": "powerful_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "powerful_verbs.s3_galvanize",
+    "topic": "powerful_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "powerful_verbs.s3_relinquish",
+    "topic": "powerful_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "powerful_verbs.s3_underpin",
+    "topic": "powerful_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "powerful_verbs.s3_debunk",
+    "topic": "powerful_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "powerful_verbs.s3_vindicate",
+    "topic": "powerful_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "powerful_verbs.s3_permeate",
+    "topic": "powerful_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "powerful_verbs.s3_disseminate",
+    "topic": "powerful_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
+  },
+  {
+    "id": "powerful_verbs.s3_elicit",
+    "topic": "powerful_verbs",
+    "kind": "sentence",
+    "ageGroups": ["adult"]
   }
 ]

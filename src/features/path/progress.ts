@@ -171,3 +171,14 @@ function parseBookmarks(data: unknown): Pick<PathProgress, 'bookmarks'> {
   );
   return good.length > 0 ? { bookmarks: Object.fromEntries(good) } : {};
 }
+
+/** Finished themes the home map keeps above the current one. */
+const FINISHED_SHOWN = 2;
+
+/**
+ * Index of the first theme on the home map. A long path starts just above the
+ * current theme, so a learner on theme 42 does not scroll past 41 others.
+ */
+export function mapStart(themeIndex: number): number {
+  return themeIndex > FINISHED_SHOWN * 2 ? themeIndex - FINISHED_SHOWN : 0;
+}

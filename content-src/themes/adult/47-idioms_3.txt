@@ -1,0 +1,76 @@
+@theme adult.idioms_3
+@title idioms_3
+@band C1
+
+@words
+@kind idiom
+idioms_3.play_it_by_ear|play it by ear||duruma göre hareket etmek|
+idioms_3.sit_on_the_fence|sit on the fence||tarafsız kalmak|arada kalmak
+idioms_3.throw_in_the_towel|throw in the towel||havlu atmak|pes etmek
+idioms_3.add_fuel_to_the_fire|add fuel to the fire|add fuel to the flames|yangına körükle gitmek|
+idioms_3.go_the_extra_mile|go the extra mile||fazladan çaba göstermek|
+idioms_3.get_cold_feet|get cold feet||son anda korkup vazgeçmek|
+idioms_3.turn_a_blind_eye|turn a blind eye||göz yummak|görmezden gelmek
+idioms_3.bend_over_backwards|bend over backwards||elinden geleni ardına koymamak|canla başla uğraşmak
+idioms_3.keep_someone_in_the_loop|keep someone in the loop||gelişmelerden haberdar etmek|
+idioms_3.read_between_the_lines|read between the lines||satır aralarını okumak|
+idioms_3.steal_the_show|steal the show||bütün ilgiyi üstüne çekmek|
+idioms_3.take_it_with_a_grain_of_salt|take it with a grain of salt|take it with a pinch of salt|ihtiyatla karşılamak|
+idioms_3.the_elephant_in_the_room|the elephant in the room||herkesin görüp konuşmadığı sorun|
+idioms_3.a_double_edged_sword|a double-edged sword||iki ucu keskin bıçak|
+idioms_3.a_slippery_slope|a slippery slope||tehlikeli gidişat|kaygan zemin
+idioms_3.back_to_square_one|back to square one||başa dönmek|en başa dönmek
+idioms_3.be_in_the_same_boat|be in the same boat||aynı gemide olmak|
+idioms_3.break_the_bank|break the bank||bütçeyi sarsmak|
+idioms_3.burn_bridges|burn bridges|burn your bridges|köprüleri yakmak|
+idioms_3.by_the_skin_of_your_teeth|by the skin of your teeth||kıl payı|
+idioms_3.call_the_shots|call the shots||kararları vermek|sözü geçmek
+idioms_3.cross_that_bridge_when_you_come_to_it|cross that bridge when you come to it||zamanı gelince düşünmek|
+idioms_3.cut_to_the_chase|cut to the chase||sadede gelmek|
+idioms_3.face_the_music|face the music||yaptığının sonucuna katlanmak|
+idioms_3.fall_on_deaf_ears|fall on deaf ears||duymazdan gelinmek|kulak ardı edilmek
+idioms_3.get_the_ball_rolling|get the ball rolling||işi başlatmak|
+idioms_3.go_down_in_flames|go down in flames||tam bir fiyaskoyla bitmek|
+idioms_3.have_an_axe_to_grind|have an axe to grind|have an ax to grind|kişisel bir çıkarı olmak|
+idioms_3.jump_on_the_bandwagon|jump on the bandwagon||modaya uymak|
+idioms_3.keep_a_low_profile|keep a low profile||göze batmamak|
+idioms_3.leave_no_stone_unturned|leave no stone unturned||bakmadık yer bırakmamak|
+idioms_3.lose_your_touch|lose your touch||eski becerisini yitirmek|
+idioms_3.move_the_goalposts|move the goalposts||oyunun ortasında kuralı değiştirmek|
+idioms_3.off_the_record|off the record||kayıt dışı|aramızda kalsın
+idioms_3.on_the_same_page|on the same page||aynı fikirde olmak|
+idioms_3.rock_the_boat|rock the boat||düzeni bozmak|
+idioms_3.rub_salt_in_the_wound|rub salt in the wound||yaraya tuz basmak|
+idioms_3.the_devil_is_in_the_details|the devil is in the details||şeytan ayrıntıda gizlidir|
+idioms_3.the_writing_on_the_wall|the writing on the wall||kötü sonun habercisi|
+idioms_3.up_in_the_air|up in the air||henüz belli değil|belirsiz
+
+@sentences 1
+idioms_3.s1_play_it_by_ear|Let's just play it by ear.||Hadi duruma göre hareket edelim.|
+idioms_3.s1_up_in_the_air|Our vacation plans are still up in the air.|Our holiday plans are still up in the air.|Tatil planlarımız henüz belli değil.|
+idioms_3.s1_back_to_square_one|So we are back to square one.|So we're back to square one.|Yani en başa döndük.|
+idioms_3.s1_off_the_record|This conversation is strictly off the record.||Bu konuşma kesinlikle kayıt dışı.|
+idioms_3.s1_on_the_same_page|Are we all on the same page?||Hepimiz aynı fikirde miyiz?|
+idioms_3.s1_cut_to_the_chase|Please cut to the chase.||Lütfen sadede gel.|
+idioms_3.s1_call_the_shots|In this company, investors call the shots.||Bu şirkette kararları yatırımcılar verir.|
+idioms_3.s1_throw_in_the_towel|It is too early to throw in the towel.|It's too early to throw in the towel.|Havlu atmak için henüz çok erken.|
+
+@sentences 2
+idioms_3.s2_get_cold_feet|Many people get cold feet a few days before their wedding.||Birçok insan düğününden birkaç gün önce korkuya kapılıp vazgeçmeyi düşünür.|
+idioms_3.s2_turn_a_blind_eye|The teachers could no longer turn a blind eye to the bullying.||Öğretmenler zorbalığa artık göz yumamazdı.|
+idioms_3.s2_go_the_extra_mile|Good nurses always go the extra mile for patients who are alone.||İyi hemşireler, yalnız olan hastalar için her zaman fazladan çaba gösterir.|
+idioms_3.s2_add_fuel_to_the_fire|His angry email will only add fuel to the fire.||Öfkeli e-postası yangına körükle gitmekten başka bir işe yaramayacak.|
+idioms_3.s2_read_between_the_lines|If you read between the lines, she is not happy with the offer.|If you read between the lines, she isn't happy with the offer.|Satır aralarını okursan, tekliften memnun olmadığını anlarsın.|
+idioms_3.s2_break_the_bank|You can eat very well in Lisbon without having to break the bank.||Lizbon'da bütçeni sarsmadan çok iyi yemek yiyebilirsin.|
+idioms_3.s2_keep_a_low_profile|After the scandal, the actor decided to keep a low profile for a while.||Skandaldan sonra oyuncu bir süre göze batmamaya karar verdi.|
+idioms_3.s2_leave_no_stone_unturned|The police have promised to leave no stone unturned in their search.||Polis, aramada bakmadık yer bırakmayacağına söz verdi.|
+
+@sentences 3
+idioms_3.s3_the_elephant_in_the_room|Everyone talked about the weather and the food, but nobody dared to mention the elephant in the room.||Herkes havadan ve yemekten bahsetti, ama kimse herkesin görüp konuşmadığı o sorunu dile getirmeye cesaret edemedi.|
+idioms_3.s3_sit_on_the_fence|You cannot sit on the fence forever, because sooner or later you will have to decide which side you support.|You can't sit on the fence forever, because sooner or later you'll have to decide which side you support.|Sonsuza kadar tarafsız kalamazsın, çünkü er ya da geç hangi tarafı desteklediğine karar vermen gerekecek.|
+idioms_3.s3_a_double_edged_sword|Fame turned out to be a double-edged sword, because it brought her both great wealth and constant loneliness.||Şöhretin iki ucu keskin bir bıçak olduğu ortaya çıktı, çünkü ona hem büyük servet hem de sürekli bir yalnızlık getirdi.|
+idioms_3.s3_fall_on_deaf_ears|For years, the engineers' warnings about the old bridge seemed to fall on deaf ears at city hall.||Mühendislerin eski köprüyle ilgili uyarıları belediyede yıllarca duymazdan gelindi.|
+idioms_3.s3_burn_bridges|However badly they have treated you, it is never wise to burn bridges on your last day at work.|However badly they have treated you, it's never wise to burn bridges on your last day at work.|Sana ne kadar kötü davranmış olurlarsa olsunlar, işteki son gününde köprüleri yakmak asla akıllıca değildir.|
+idioms_3.s3_move_the_goalposts|Every time we meet their conditions, they move the goalposts and ask for something completely different.||Ne zaman şartlarını karşılasak, kuralları değiştirip bambaşka bir şey istiyorlar.|
+idioms_3.s3_take_it_with_a_grain_of_salt|He is a wonderful storyteller, but whatever he tells you about his youth, take it with a grain of salt.|He's a wonderful storyteller, but whatever he tells you about his youth, take it with a grain of salt.|Harika bir hikâye anlatıcısıdır, ama gençliği hakkında sana ne anlatırsa anlatsın, onu ihtiyatla karşıla.|
+idioms_3.s3_bend_over_backwards|The hotel staff will bend over backwards to help you, even if you arrive in the middle of the night.||Gecenin bir yarısında gelseniz bile otel çalışanları size yardım etmek için canla başla uğraşır.|

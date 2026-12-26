@@ -6603,5 +6603,2034 @@
   },
   "kid_space.moonlight": {
     "text": "ay ışığı"
+  },
+  "relationships.get_along_with": {
+    "text": "iyi geçinmek",
+    "alt": ["anlaşmak"]
+  },
+  "relationships.engagement": {
+    "text": "nişan",
+    "alt": ["nişanlılık"]
+  },
+  "relationships.supportive": {
+    "text": "destekleyici",
+    "alt": ["destek olan"]
+  },
+  "relationships.fall_out_with": {
+    "text": "arası bozulmak",
+    "alt": ["küsmek"]
+  },
+  "relationships.fiance": {
+    "text": "nişanlı (erkek)",
+    "alt": ["erkek nişanlı"]
+  },
+  "relationships.considerate": {
+    "text": "düşünceli"
+  },
+  "relationships.break_up_with": {
+    "text": "ayrılmak",
+    "alt": ["ilişkiyi bitirmek"]
+  },
+  "relationships.acquaintance": {
+    "text": "tanıdık"
+  },
+  "relationships.make_up_with": {
+    "text": "barışmak"
+  },
+  "relationships.in_laws": {
+    "text": "eşin ailesi",
+    "alt": ["kayınvalide ve kayınpeder"]
+  },
+  "relationships.stubborn": {
+    "text": "inatçı"
+  },
+  "relationships.rely_on": {
+    "text": "güvenmek",
+    "alt": ["bel bağlamak"]
+  },
+  "relationships.sibling": {
+    "text": "kardeş"
+  },
+  "relationships.betray": {
+    "text": "ihanet etmek"
+  },
+  "relationships.loyal": {
+    "text": "sadık",
+    "alt": ["vefalı"]
+  },
+  "relationships.stepmother": {
+    "text": "üvey anne"
+  },
+  "relationships.confide_in": {
+    "text": "sırrını paylaşmak",
+    "alt": ["içini dökmek"]
+  },
+  "relationships.affectionate": {
+    "text": "sevecen",
+    "alt": ["şefkatli"]
+  },
+  "relationships.only_child": {
+    "text": "tek çocuk"
+  },
+  "relationships.apologize": {
+    "text": "özür dilemek"
+  },
+  "relationships.admire": {
+    "text": "hayran olmak",
+    "alt": ["takdir etmek"]
+  },
+  "relationships.upbringing": {
+    "text": "yetiştirilme",
+    "alt": ["yetiştirilme tarzı"]
+  },
+  "relationships.possessive": {
+    "text": "sahiplenici"
+  },
+  "relationships.argue": {
+    "text": "tartışmak"
+  },
+  "relationships.bond": {
+    "text": "bağ"
+  },
+  "relationships.independent": {
+    "text": "bağımsız"
+  },
+  "relationships.let_down": {
+    "text": "hayal kırıklığına uğratmak",
+    "alt": ["yüzüstü bırakmak"]
+  },
+  "relationships.commitment": {
+    "text": "bağlılık"
+  },
+  "relationships.look_up_to": {
+    "text": "örnek almak",
+    "alt": ["saygı duymak"]
+  },
+  "relationships.misunderstanding": {
+    "text": "yanlış anlaşılma",
+    "alt": ["yanlış anlama"]
+  },
+  "relationships.divorced": {
+    "text": "boşanmış"
+  },
+  "relationships.stand_up_for": {
+    "text": "arkasında durmak",
+    "alt": ["savunmak"]
+  },
+  "relationships.gossip": {
+    "text": "dedikodu"
+  },
+  "relationships.grow_apart": {
+    "text": "zamanla uzaklaşmak",
+    "alt": ["birbirinden uzaklaşmak"]
+  },
+  "relationships.sincere": {
+    "text": "samimi",
+    "alt": ["içten"]
+  },
+  "relationships.respect": {
+    "text": "saygı"
+  },
+  "relationships.lose_touch": {
+    "text": "bağlantıyı koparmak",
+    "alt": ["irtibatı kaybetmek"]
+  },
+  "relationships.mutual": {
+    "text": "karşılıklı"
+  },
+  "relationships.soulmate": {
+    "text": "ruh eşi"
+  },
+  "relationships.take_for_granted": {
+    "text": "kıymetini bilmemek"
+  },
+  "digital_future.artificial_intelligence": {
+    "text": "yapay zekâ",
+    "alt": ["yapay zeka"]
+  },
+  "digital_future.install": {
+    "text": "kurmak",
+    "alt": ["yüklemek"]
+  },
+  "digital_future.device": {
+    "text": "cihaz",
+    "alt": ["aygıt"]
+  },
+  "digital_future.software": {
+    "text": "yazılım"
+  },
+  "digital_future.user_friendly": {
+    "text": "kullanımı kolay",
+    "alt": ["kullanıcı dostu"]
+  },
+  "digital_future.hardware": {
+    "text": "donanım"
+  },
+  "digital_future.crash": {
+    "text": "çökmek"
+  },
+  "digital_future.security_update": {
+    "text": "güvenlik güncellemesi"
+  },
+  "digital_future.backup": {
+    "text": "yedek",
+    "alt": ["yedekleme"]
+  },
+  "digital_future.back_up": {
+    "text": "yedeklemek",
+    "alt": ["yedek almak"]
+  },
+  "digital_future.search_engine": {
+    "text": "arama motoru"
+  },
+  "digital_future.user": {
+    "text": "kullanıcı"
+  },
+  "digital_future.outdated": {
+    "text": "modası geçmiş",
+    "alt": ["eski", "güncelliğini yitirmiş"]
+  },
+  "digital_future.data_breach": {
+    "text": "veri sızıntısı",
+    "alt": ["veri ihlali"]
+  },
+  "digital_future.log_out": {
+    "text": "çıkış yapmak",
+    "alt": ["oturumu kapatmak"]
+  },
+  "digital_future.encryption": {
+    "text": "şifreleme"
+  },
+  "digital_future.hacker": {
+    "text": "bilgisayar korsanı"
+  },
+  "digital_future.scroll": {
+    "text": "ekranı kaydırmak",
+    "alt": ["kaydırmak"]
+  },
+  "digital_future.algorithm": {
+    "text": "algoritma"
+  },
+  "digital_future.innovation": {
+    "text": "yenilik",
+    "alt": ["inovasyon"]
+  },
+  "digital_future.cutting_edge": {
+    "text": "en son teknoloji",
+    "alt": ["son teknoloji"]
+  },
+  "digital_future.invention": {
+    "text": "icat",
+    "alt": ["buluş"]
+  },
+  "digital_future.unplug": {
+    "text": "fişini çekmek",
+    "alt": ["fişten çekmek"]
+  },
+  "digital_future.breakthrough": {
+    "text": "çığır açan gelişme",
+    "alt": ["büyük buluş"]
+  },
+  "digital_future.automation": {
+    "text": "otomasyon"
+  },
+  "digital_future.replace": {
+    "text": "yerini almak",
+    "alt": ["değiştirmek"]
+  },
+  "digital_future.driverless_car": {
+    "text": "sürücüsüz araba"
+  },
+  "digital_future.virtual_reality": {
+    "text": "sanal gerçeklik"
+  },
+  "digital_future.wireless": {
+    "text": "kablosuz"
+  },
+  "digital_future.screen_time": {
+    "text": "ekran süresi"
+  },
+  "digital_future.track": {
+    "text": "takip etmek",
+    "alt": ["izlemek"]
+  },
+  "digital_future.digital_footprint": {
+    "text": "dijital ayak izi"
+  },
+  "digital_future.bandwidth": {
+    "text": "bant genişliği"
+  },
+  "digital_future.troubleshoot": {
+    "text": "sorunu bulup gidermek",
+    "alt": ["arıza gidermek"]
+  },
+  "digital_future.compatibility": {
+    "text": "uyumluluk"
+  },
+  "digital_future.wearable_device": {
+    "text": "giyilebilir cihaz"
+  },
+  "digital_future.addictive": {
+    "text": "bağımlılık yapan",
+    "alt": ["bağımlılık yapıcı"]
+  },
+  "digital_future.drone": {
+    "text": "insansız hava aracı",
+    "alt": ["dron"]
+  },
+  "digital_future.speed_up": {
+    "text": "hızlandırmak",
+    "alt": ["hızlanmak"]
+  },
+  "digital_future.satellite": {
+    "text": "uydu"
+  },
+  "business_marketing.target_audience": {
+    "text": "hedef kitle"
+  },
+  "business_marketing.advertise": {
+    "text": "reklamını yapmak",
+    "alt": ["reklam vermek"]
+  },
+  "business_marketing.competitor": {
+    "text": "rakip"
+  },
+  "business_marketing.customer_loyalty": {
+    "text": "müşteri sadakati"
+  },
+  "business_marketing.expand": {
+    "text": "büyümek",
+    "alt": ["genişlemek"]
+  },
+  "business_marketing.market_share": {
+    "text": "pazar payı"
+  },
+  "business_marketing.demand": {
+    "text": "talep"
+  },
+  "business_marketing.import": {
+    "text": "ithal etmek"
+  },
+  "business_marketing.supply": {
+    "text": "arz"
+  },
+  "business_marketing.launch": {
+    "text": "lansman",
+    "alt": ["piyasaya sürme"]
+  },
+  "business_marketing.profitable": {
+    "text": "kârlı",
+    "alt": ["karlı", "kazançlı"]
+  },
+  "business_marketing.entrepreneur": {
+    "text": "girişimci"
+  },
+  "business_marketing.export": {
+    "text": "ihraç etmek"
+  },
+  "business_marketing.startup": {
+    "text": "yeni girişim"
+  },
+  "business_marketing.partnership": {
+    "text": "ortaklık"
+  },
+  "business_marketing.manufacture": {
+    "text": "üretmek",
+    "alt": ["imal etmek"]
+  },
+  "business_marketing.revenue": {
+    "text": "gelir",
+    "alt": ["ciro"]
+  },
+  "business_marketing.investor": {
+    "text": "yatırımcı"
+  },
+  "business_marketing.merge": {
+    "text": "birleşmek"
+  },
+  "business_marketing.shareholder": {
+    "text": "hissedar",
+    "alt": ["ortak"]
+  },
+  "business_marketing.warehouse": {
+    "text": "depo",
+    "alt": ["ambar"]
+  },
+  "business_marketing.outsource": {
+    "text": "dışarıya yaptırmak",
+    "alt": ["taşerona vermek"]
+  },
+  "business_marketing.wholesale": {
+    "text": "toptan satış",
+    "alt": ["toptan"]
+  },
+  "business_marketing.retail": {
+    "text": "perakende",
+    "alt": ["perakende satış"]
+  },
+  "business_marketing.break_even": {
+    "text": "başa baş gelmek",
+    "alt": ["ne kâr ne zarar etmek"]
+  },
+  "business_marketing.warranty": {
+    "text": "garanti"
+  },
+  "business_marketing.complaint": {
+    "text": "şikâyet",
+    "alt": ["şikayet"]
+  },
+  "business_marketing.go_out_of_business": {
+    "text": "iflas edip kapanmak",
+    "alt": ["kapanmak"]
+  },
+  "business_marketing.headquarters": {
+    "text": "genel merkez",
+    "alt": ["merkez ofis"]
+  },
+  "business_marketing.branch": {
+    "text": "şube"
+  },
+  "business_marketing.competitive": {
+    "text": "rekabetçi"
+  },
+  "business_marketing.franchise": {
+    "text": "bayilik"
+  },
+  "business_marketing.place_an_order": {
+    "text": "sipariş vermek"
+  },
+  "business_marketing.slogan": {
+    "text": "slogan"
+  },
+  "business_marketing.sales_target": {
+    "text": "satış hedefi"
+  },
+  "business_marketing.run_out_of": {
+    "text": "tükenmek",
+    "alt": ["bitmek"]
+  },
+  "business_marketing.quality_control": {
+    "text": "kalite kontrol"
+  },
+  "business_marketing.raw_material": {
+    "text": "ham madde",
+    "alt": ["hammadde"]
+  },
+  "business_marketing.set_up_a_business": {
+    "text": "iş kurmak"
+  },
+  "business_marketing.supply_chain": {
+    "text": "tedarik zinciri"
+  },
+  "phrasal_verbs.come_across": {
+    "text": "tesadüfen rastlamak",
+    "alt": ["rastlamak"]
+  },
+  "phrasal_verbs.put_off": {
+    "text": "ertelemek"
+  },
+  "phrasal_verbs.carry_out": {
+    "text": "yürütmek",
+    "alt": ["gerçekleştirmek"]
+  },
+  "phrasal_verbs.come_up_with": {
+    "text": "aklına gelmek",
+    "alt": ["bulmak"]
+  },
+  "phrasal_verbs.get_over": {
+    "text": "atlatmak",
+    "alt": ["üstesinden gelmek"]
+  },
+  "phrasal_verbs.put_up_with": {
+    "text": "katlanmak",
+    "alt": ["tahammül etmek"]
+  },
+  "phrasal_verbs.turn_down": {
+    "text": "geri çevirmek",
+    "alt": ["reddetmek"]
+  },
+  "phrasal_verbs.bring_up": {
+    "text": "konuyu açmak",
+    "alt": ["gündeme getirmek"]
+  },
+  "phrasal_verbs.look_into": {
+    "text": "araştırmak",
+    "alt": ["incelemek"]
+  },
+  "phrasal_verbs.figure_out": {
+    "text": "anlamak",
+    "alt": ["çözmek"]
+  },
+  "phrasal_verbs.end_up": {
+    "text": "kendini bulmak",
+    "alt": ["sonunda varmak"]
+  },
+  "phrasal_verbs.run_into": {
+    "text": "tesadüfen karşılaşmak",
+    "alt": ["karşılaşmak"]
+  },
+  "phrasal_verbs.give_in": {
+    "text": "pes etmek",
+    "alt": ["boyun eğmek"]
+  },
+  "phrasal_verbs.hold_on": {
+    "text": "beklemek",
+    "alt": ["hatta kalmak"]
+  },
+  "phrasal_verbs.take_over": {
+    "text": "devralmak",
+    "alt": ["yönetimi ele almak"]
+  },
+  "phrasal_verbs.turn_out": {
+    "text": "sonradan anlaşılmak",
+    "alt": ["ortaya çıkmak"]
+  },
+  "phrasal_verbs.show_off": {
+    "text": "gösteriş yapmak",
+    "alt": ["hava atmak"]
+  },
+  "phrasal_verbs.calm_down": {
+    "text": "sakinleşmek"
+  },
+  "phrasal_verbs.cut_down_on": {
+    "text": "tüketimini azaltmak",
+    "alt": ["azaltmak"]
+  },
+  "phrasal_verbs.drop_out_of": {
+    "text": "yarıda bırakmak",
+    "alt": ["terk etmek"]
+  },
+  "phrasal_verbs.get_rid_of": {
+    "text": "kurtulmak",
+    "alt": ["başından atmak"]
+  },
+  "phrasal_verbs.go_through": {
+    "text": "yaşamak",
+    "alt": ["başından geçmek"]
+  },
+  "phrasal_verbs.keep_up_with": {
+    "text": "ayak uydurmak",
+    "alt": ["yetişmek"]
+  },
+  "phrasal_verbs.look_forward_to": {
+    "text": "dört gözle beklemek",
+    "alt": ["sabırsızlıkla beklemek"]
+  },
+  "phrasal_verbs.make_up": {
+    "text": "uydurmak"
+  },
+  "phrasal_verbs.pass_away": {
+    "text": "vefat etmek"
+  },
+  "phrasal_verbs.pass_out": {
+    "text": "bayılmak"
+  },
+  "phrasal_verbs.pick_up_on": {
+    "text": "fark etmek",
+    "alt": ["sezmek"]
+  },
+  "phrasal_verbs.point_to": {
+    "text": "işaret etmek",
+    "alt": ["göstermek"]
+  },
+  "phrasal_verbs.pull_over": {
+    "text": "kenara çekmek",
+    "alt": ["sağa çekmek"]
+  },
+  "phrasal_verbs.put_out": {
+    "text": "söndürmek"
+  },
+  "phrasal_verbs.settle_down": {
+    "text": "yerleşip düzen kurmak",
+    "alt": ["yuva kurmak"]
+  },
+  "phrasal_verbs.sort_out": {
+    "text": "halletmek",
+    "alt": ["yoluna koymak"]
+  },
+  "phrasal_verbs.stick_to": {
+    "text": "bağlı kalmak",
+    "alt": ["sadık kalmak"]
+  },
+  "phrasal_verbs.take_up": {
+    "text": "yeni bir uğraşa başlamak",
+    "alt": ["başlamak"]
+  },
+  "phrasal_verbs.tell_off": {
+    "text": "azarlamak"
+  },
+  "phrasal_verbs.throw_up": {
+    "text": "kusmak"
+  },
+  "phrasal_verbs.use_up": {
+    "text": "kullanıp bitirmek",
+    "alt": ["tüketmek"]
+  },
+  "phrasal_verbs.wear_out": {
+    "text": "yıpratmak",
+    "alt": ["aşındırmak", "eskitmek"]
+  },
+  "phrasal_verbs.live_up_to": {
+    "text": "beklentiyi karşılamak"
+  },
+  "academic_language.hypothesis": {
+    "text": "hipotez"
+  },
+  "academic_language.imply": {
+    "text": "ima etmek"
+  },
+  "academic_language.empirical": {
+    "text": "deneye dayalı",
+    "alt": ["ampirik", "deneysel"]
+  },
+  "academic_language.assumption": {
+    "text": "kabul",
+    "alt": ["ön kabul", "varsayım"]
+  },
+  "academic_language.infer": {
+    "text": "çıkarım yapmak",
+    "alt": ["çıkarsamak"]
+  },
+  "academic_language.findings": {
+    "text": "bulgular"
+  },
+  "academic_language.comprehensive": {
+    "text": "kapsamlı"
+  },
+  "academic_language.framework": {
+    "text": "çerçeve"
+  },
+  "academic_language.emphasize": {
+    "text": "vurgulamak"
+  },
+  "academic_language.perspective": {
+    "text": "bakış açısı",
+    "alt": ["perspektif"]
+  },
+  "academic_language.subsequently": {
+    "text": "sonradan",
+    "alt": ["daha sonra"]
+  },
+  "academic_language.undermine": {
+    "text": "zayıflatmak",
+    "alt": ["baltalamak"]
+  },
+  "academic_language.correlation": {
+    "text": "korelasyon",
+    "alt": ["ilişki"]
+  },
+  "academic_language.ambiguous": {
+    "text": "belirsiz",
+    "alt": ["muğlak"]
+  },
+  "academic_language.causation": {
+    "text": "nedensellik"
+  },
+  "academic_language.refute": {
+    "text": "çürütmek"
+  },
+  "academic_language.implication": {
+    "text": "olası sonuç",
+    "alt": ["çıkarım"]
+  },
+  "academic_language.coherent": {
+    "text": "tutarlı"
+  },
+  "academic_language.acknowledge": {
+    "text": "kabul etmek"
+  },
+  "academic_language.limitation": {
+    "text": "sınırlılık",
+    "alt": ["kısıtlama"]
+  },
+  "academic_language.phenomenon": {
+    "text": "olgu",
+    "alt": ["fenomen"]
+  },
+  "academic_language.attribute": {
+    "text": "atfetmek",
+    "alt": ["bağlamak"]
+  },
+  "academic_language.plausible": {
+    "text": "akla yatkın",
+    "alt": ["makul"]
+  },
+  "academic_language.discrepancy": {
+    "text": "tutarsızlık",
+    "alt": ["uyuşmazlık"]
+  },
+  "academic_language.derive": {
+    "text": "türetmek",
+    "alt": ["elde etmek"]
+  },
+  "academic_language.paradigm": {
+    "text": "paradigma"
+  },
+  "academic_language.substantial": {
+    "text": "hatırı sayılır",
+    "alt": ["önemli ölçüde"]
+  },
+  "academic_language.criterion": {
+    "text": "ölçüt",
+    "alt": ["kriter"]
+  },
+  "academic_language.encompass": {
+    "text": "kapsamak",
+    "alt": ["içermek"]
+  },
+  "academic_language.abstract": {
+    "text": "özet"
+  },
+  "academic_language.arguably": {
+    "text": "denebilir ki",
+    "alt": ["tartışmaya açık olsa da"]
+  },
+  "academic_language.facilitate": {
+    "text": "kolaylaştırmak"
+  },
+  "academic_language.citation": {
+    "text": "atıf",
+    "alt": ["alıntı"]
+  },
+  "academic_language.inherent": {
+    "text": "doğasında olan",
+    "alt": ["özünde olan"]
+  },
+  "academic_language.peer_review": {
+    "text": "hakem değerlendirmesi"
+  },
+  "academic_language.yield": {
+    "text": "sonuç vermek"
+  },
+  "academic_language.variable": {
+    "text": "değişken"
+  },
+  "academic_language.preliminary": {
+    "text": "ön hazırlık niteliğinde",
+    "alt": ["ön"]
+  },
+  "academic_language.elaborate_on": {
+    "text": "ayrıntılandırmak",
+    "alt": ["detaylandırmak"]
+  },
+  "academic_language.notion": {
+    "text": "kavram"
+  },
+  "character_nuance.assertive": {
+    "text": "kendinden emin ve kararlı",
+    "alt": ["girişken"]
+  },
+  "character_nuance.arrogant": {
+    "text": "kibirli",
+    "alt": ["kendini beğenmiş"]
+  },
+  "character_nuance.humble": {
+    "text": "alçak gönüllü",
+    "alt": ["mütevazı"]
+  },
+  "character_nuance.integrity": {
+    "text": "dürüstlük ve ilkelilik",
+    "alt": ["dürüstlük"]
+  },
+  "character_nuance.resilient": {
+    "text": "dirençli",
+    "alt": ["zorluklara dayanıklı"]
+  },
+  "character_nuance.meticulous": {
+    "text": "titiz",
+    "alt": ["kılı kırk yaran"]
+  },
+  "character_nuance.exaggerate": {
+    "text": "abartmak"
+  },
+  "character_nuance.impulsive": {
+    "text": "düşünmeden hareket eden",
+    "alt": ["dürtüsel"]
+  },
+  "character_nuance.cynical": {
+    "text": "kötümser ve şüpheci",
+    "alt": ["sinik"]
+  },
+  "character_nuance.compassionate": {
+    "text": "merhametli",
+    "alt": ["şefkatli"]
+  },
+  "character_nuance.empathy": {
+    "text": "empati",
+    "alt": ["duygudaşlık"]
+  },
+  "character_nuance.ruthless": {
+    "text": "acımasız"
+  },
+  "character_nuance.charismatic": {
+    "text": "karizmatik"
+  },
+  "character_nuance.gullible": {
+    "text": "kolay kandırılan",
+    "alt": ["saf"]
+  },
+  "character_nuance.shrewd": {
+    "text": "kurnaz ve zeki",
+    "alt": ["açıkgöz"]
+  },
+  "character_nuance.pragmatic": {
+    "text": "pragmatik",
+    "alt": ["faydacı"]
+  },
+  "character_nuance.temper": {
+    "text": "öfke eğilimi",
+    "alt": ["huy"]
+  },
+  "character_nuance.conscientious": {
+    "text": "işini özenle yapan",
+    "alt": ["vicdanlı"]
+  },
+  "character_nuance.eccentric": {
+    "text": "eksantrik",
+    "alt": ["tuhaf"]
+  },
+  "character_nuance.aloof": {
+    "text": "mesafeli",
+    "alt": ["soğuk"]
+  },
+  "character_nuance.hold_a_grudge": {
+    "text": "kin tutmak",
+    "alt": ["kin beslemek"]
+  },
+  "character_nuance.outspoken": {
+    "text": "sözünü sakınmayan",
+    "alt": ["açık sözlü"]
+  },
+  "character_nuance.temperamental": {
+    "text": "değişken mizaçlı",
+    "alt": ["huysuz"]
+  },
+  "character_nuance.trait": {
+    "text": "özellik",
+    "alt": ["kişilik özelliği"]
+  },
+  "character_nuance.tenacious": {
+    "text": "azimli",
+    "alt": ["inatçı"]
+  },
+  "character_nuance.complacent": {
+    "text": "hâlinden fazla memnun",
+    "alt": ["rehavete kapılmış"]
+  },
+  "character_nuance.vindictive": {
+    "text": "kindar",
+    "alt": ["intikamcı"]
+  },
+  "character_nuance.apathetic": {
+    "text": "ilgisiz",
+    "alt": ["kayıtsız"]
+  },
+  "character_nuance.witty": {
+    "text": "nüktedan",
+    "alt": ["esprili"]
+  },
+  "character_nuance.flaw": {
+    "text": "kusur"
+  },
+  "character_nuance.stingy": {
+    "text": "cimri",
+    "alt": ["eli sıkı"]
+  },
+  "character_nuance.generous_to_a_fault": {
+    "text": "aşırı cömert"
+  },
+  "character_nuance.narrow_minded": {
+    "text": "dar görüşlü",
+    "alt": ["dar kafalı"]
+  },
+  "character_nuance.jump_to_conclusions": {
+    "text": "hemen hüküm vermek",
+    "alt": ["acele karar vermek"]
+  },
+  "character_nuance.open_minded": {
+    "text": "açık fikirli"
+  },
+  "character_nuance.hot_tempered": {
+    "text": "çabuk sinirlenen",
+    "alt": ["çabuk öfkelenen"]
+  },
+  "character_nuance.hypocrisy": {
+    "text": "ikiyüzlülük"
+  },
+  "character_nuance.easygoing": {
+    "text": "rahat",
+    "alt": ["uysal"]
+  },
+  "character_nuance.level_headed": {
+    "text": "aklı başında",
+    "alt": ["soğukkanlı"]
+  },
+  "character_nuance.self_conscious": {
+    "text": "çekingen",
+    "alt": ["dikkat çekmekten rahatsız"]
+  },
+  "politics_economy.legislation": {
+    "text": "mevzuat",
+    "alt": ["yasama"]
+  },
+  "politics_economy.impose": {
+    "text": "dayatmak",
+    "alt": ["uygulamak"]
+  },
+  "politics_economy.policy": {
+    "text": "politika"
+  },
+  "politics_economy.referendum": {
+    "text": "referandum",
+    "alt": ["halk oylaması"]
+  },
+  "politics_economy.constituency": {
+    "text": "seçim bölgesi"
+  },
+  "politics_economy.enforce": {
+    "text": "yürürlüğe koyup uygulatmak",
+    "alt": ["uygulatmak"]
+  },
+  "politics_economy.coalition": {
+    "text": "koalisyon"
+  },
+  "politics_economy.unprecedented": {
+    "text": "eşi görülmemiş",
+    "alt": ["emsalsiz"]
+  },
+  "politics_economy.opposition": {
+    "text": "muhalefet"
+  },
+  "politics_economy.sovereignty": {
+    "text": "egemenlik"
+  },
+  "politics_economy.abolish": {
+    "text": "kaldırmak",
+    "alt": ["yürürlükten kaldırmak"]
+  },
+  "politics_economy.diplomacy": {
+    "text": "diplomasi"
+  },
+  "politics_economy.treaty": {
+    "text": "antlaşma"
+  },
+  "politics_economy.ratify": {
+    "text": "onaylamak"
+  },
+  "politics_economy.sanction": {
+    "text": "yaptırım"
+  },
+  "politics_economy.ideology": {
+    "text": "ideoloji"
+  },
+  "politics_economy.corruption": {
+    "text": "yolsuzluk"
+  },
+  "politics_economy.allocate": {
+    "text": "tahsis etmek",
+    "alt": ["ayırmak"]
+  },
+  "politics_economy.accountability": {
+    "text": "hesap verebilirlik"
+  },
+  "politics_economy.transparency": {
+    "text": "şeffaflık",
+    "alt": ["saydamlık"]
+  },
+  "politics_economy.sustainable": {
+    "text": "sürdürülebilir"
+  },
+  "politics_economy.recession": {
+    "text": "resesyon",
+    "alt": ["ekonomik durgunluk"]
+  },
+  "politics_economy.privatize": {
+    "text": "özelleştirmek"
+  },
+  "politics_economy.austerity": {
+    "text": "kemer sıkma",
+    "alt": ["kemer sıkma politikası"]
+  },
+  "politics_economy.subsidy": {
+    "text": "sübvansiyon",
+    "alt": ["devlet desteği"]
+  },
+  "politics_economy.deficit": {
+    "text": "bütçe açığı",
+    "alt": ["açık"]
+  },
+  "politics_economy.deregulate": {
+    "text": "kuralları gevşetmek",
+    "alt": ["serbestleştirmek"]
+  },
+  "politics_economy.unrest": {
+    "text": "huzursuzluk",
+    "alt": ["kargaşa"]
+  },
+  "politics_economy.inequality": {
+    "text": "eşitsizlik"
+  },
+  "politics_economy.advocate": {
+    "text": "savunmak"
+  },
+  "politics_economy.welfare": {
+    "text": "sosyal yardım",
+    "alt": ["refah"]
+  },
+  "politics_economy.infrastructure": {
+    "text": "altyapı"
+  },
+  "politics_economy.taxpayer": {
+    "text": "vergi mükellefi"
+  },
+  "politics_economy.volatile": {
+    "text": "istikrarsız",
+    "alt": ["değişken"]
+  },
+  "politics_economy.curb": {
+    "text": "dizginlemek",
+    "alt": ["sınırlamak"]
+  },
+  "politics_economy.monopoly": {
+    "text": "tekel"
+  },
+  "politics_economy.lobbyist": {
+    "text": "lobici"
+  },
+  "politics_economy.turnout": {
+    "text": "seçime katılım",
+    "alt": ["katılım oranı"]
+  },
+  "politics_economy.resign": {
+    "text": "istifa etmek"
+  },
+  "politics_economy.grassroots_movement": {
+    "text": "taban hareketi"
+  },
+  "mind_behavior.perception": {
+    "text": "algı"
+  },
+  "mind_behavior.evoke": {
+    "text": "uyandırmak",
+    "alt": ["çağrıştırmak"]
+  },
+  "mind_behavior.overwhelmed": {
+    "text": "bunalmış",
+    "alt": ["altında ezilmiş"]
+  },
+  "mind_behavior.cognition": {
+    "text": "biliş"
+  },
+  "mind_behavior.subconscious": {
+    "text": "bilinçaltı"
+  },
+  "mind_behavior.reinforce": {
+    "text": "pekiştirmek",
+    "alt": ["güçlendirmek"]
+  },
+  "mind_behavior.self_esteem": {
+    "text": "öz saygı",
+    "alt": ["özgüven"]
+  },
+  "mind_behavior.subtle": {
+    "text": "belli belirsiz",
+    "alt": ["ince"]
+  },
+  "mind_behavior.instinct": {
+    "text": "içgüdü"
+  },
+  "mind_behavior.impulse": {
+    "text": "dürtü",
+    "alt": ["ani istek"]
+  },
+  "mind_behavior.suppress": {
+    "text": "bastırmak"
+  },
+  "mind_behavior.coping_mechanism": {
+    "text": "başa çıkma yöntemi",
+    "alt": ["başa çıkma mekanizması"]
+  },
+  "mind_behavior.irrational": {
+    "text": "mantık dışı",
+    "alt": ["irrasyonel"]
+  },
+  "mind_behavior.stigma": {
+    "text": "damga",
+    "alt": ["toplumsal damga"]
+  },
+  "mind_behavior.manipulate": {
+    "text": "manipüle etmek",
+    "alt": ["yönlendirmek"]
+  },
+  "mind_behavior.burnout": {
+    "text": "tükenmişlik",
+    "alt": ["tükenmişlik sendromu"]
+  },
+  "mind_behavior.procrastination": {
+    "text": "erteleme alışkanlığı",
+    "alt": ["sürekli erteleme"]
+  },
+  "mind_behavior.innate": {
+    "text": "doğuştan gelen"
+  },
+  "mind_behavior.trigger": {
+    "text": "tetiklemek"
+  },
+  "mind_behavior.attention_span": {
+    "text": "dikkat süresi"
+  },
+  "mind_behavior.peer_pressure": {
+    "text": "akran baskısı"
+  },
+  "mind_behavior.dwell_on": {
+    "text": "üzerinde fazla durmak",
+    "alt": ["kafaya takmak"]
+  },
+  "mind_behavior.vulnerable": {
+    "text": "savunmasız",
+    "alt": ["kırılgan"]
+  },
+  "mind_behavior.nostalgia": {
+    "text": "nostalji",
+    "alt": ["geçmişe özlem"]
+  },
+  "mind_behavior.grief": {
+    "text": "yas",
+    "alt": ["derin üzüntü"]
+  },
+  "mind_behavior.come_to_terms_with": {
+    "text": "kabullenmek"
+  },
+  "mind_behavior.resentment": {
+    "text": "içerleme",
+    "alt": ["kırgınlık"]
+  },
+  "mind_behavior.numb": {
+    "text": "hissiz",
+    "alt": ["uyuşmuş"]
+  },
+  "mind_behavior.obsession": {
+    "text": "takıntı",
+    "alt": ["saplantı"]
+  },
+  "mind_behavior.phobia": {
+    "text": "fobi"
+  },
+  "mind_behavior.overcome": {
+    "text": "üstesinden gelmek",
+    "alt": ["aşmak"]
+  },
+  "mind_behavior.placebo_effect": {
+    "text": "plasebo etkisi"
+  },
+  "mind_behavior.restless": {
+    "text": "huzursuz",
+    "alt": ["yerinde duramayan"]
+  },
+  "mind_behavior.confirmation_bias": {
+    "text": "doğrulama yanlılığı"
+  },
+  "mind_behavior.perceive": {
+    "text": "algılamak"
+  },
+  "mind_behavior.mindset": {
+    "text": "zihniyet",
+    "alt": ["düşünce yapısı"]
+  },
+  "mind_behavior.insight": {
+    "text": "içgörü",
+    "alt": ["kavrayış"]
+  },
+  "mind_behavior.preoccupied": {
+    "text": "kafası meşgul",
+    "alt": ["zihni meşgul"]
+  },
+  "mind_behavior.reminisce": {
+    "text": "eski günleri yâd etmek",
+    "alt": ["geçmişi anmak"]
+  },
+  "mind_behavior.well_being": {
+    "text": "esenlik",
+    "alt": ["iyi olma hâli"]
+  },
+  "argument_style.presumably": {
+    "text": "muhtemelen",
+    "alt": ["sanırım"]
+  },
+  "argument_style.in_light_of": {
+    "text": "ışığında",
+    "alt": ["göz önüne alındığında"]
+  },
+  "argument_style.contend": {
+    "text": "öne sürmek",
+    "alt": ["iddia etmek"]
+  },
+  "argument_style.fallacy": {
+    "text": "mantık hatası",
+    "alt": ["safsata"]
+  },
+  "argument_style.allegedly": {
+    "text": "iddiaya göre",
+    "alt": ["sözde"]
+  },
+  "argument_style.by_and_large": {
+    "text": "genel olarak",
+    "alt": ["genel itibarıyla"]
+  },
+  "argument_style.inevitably": {
+    "text": "kaçınılmaz olarak",
+    "alt": ["ister istemez"]
+  },
+  "argument_style.for_the_sake_of": {
+    "text": "uğruna",
+    "alt": ["hatırına"]
+  },
+  "argument_style.concede": {
+    "text": "doğru olduğunu teslim etmek",
+    "alt": ["kabullenmek"]
+  },
+  "argument_style.premise": {
+    "text": "öncül",
+    "alt": ["dayanak"]
+  },
+  "argument_style.merely": {
+    "text": "yalnızca",
+    "alt": ["sadece"]
+  },
+  "argument_style.in_the_long_run": {
+    "text": "uzun vadede"
+  },
+  "argument_style.notably": {
+    "text": "özellikle",
+    "alt": ["dikkat çekici biçimde"]
+  },
+  "argument_style.dismiss": {
+    "text": "ciddiye almamak",
+    "alt": ["önemsememek"]
+  },
+  "argument_style.stance": {
+    "text": "duruş",
+    "alt": ["tutum"]
+  },
+  "argument_style.on_the_verge_of": {
+    "text": "eşiğinde"
+  },
+  "argument_style.predominantly": {
+    "text": "ağırlıklı olarak",
+    "alt": ["çoğunlukla"]
+  },
+  "argument_style.at_the_expense_of": {
+    "text": "pahasına"
+  },
+  "argument_style.seemingly": {
+    "text": "görünüşe göre",
+    "alt": ["görünürde"]
+  },
+  "argument_style.persuade": {
+    "text": "ikna etmek"
+  },
+  "argument_style.nuance": {
+    "text": "nüans",
+    "alt": ["ince ayrım"]
+  },
+  "argument_style.undoubtedly": {
+    "text": "kuşkusuz",
+    "alt": ["şüphesiz"]
+  },
+  "argument_style.in_the_wake_of": {
+    "text": "ardından",
+    "alt": ["hemen sonrasında"]
+  },
+  "argument_style.virtually": {
+    "text": "neredeyse",
+    "alt": ["hemen hemen"]
+  },
+  "argument_style.to_say_the_least": {
+    "text": "en hafif deyimiyle"
+  },
+  "argument_style.digress": {
+    "text": "konudan sapmak",
+    "alt": ["konu dışına çıkmak"]
+  },
+  "argument_style.common_ground": {
+    "text": "ortak nokta",
+    "alt": ["ortak zemin"]
+  },
+  "argument_style.albeit": {
+    "text": "her ne kadar",
+    "alt": ["da olsa"]
+  },
+  "argument_style.let_alone": {
+    "text": "şöyle dursun",
+    "alt": ["bırak"]
+  },
+  "argument_style.nonetheless": {
+    "text": "yine de",
+    "alt": ["bununla birlikte"]
+  },
+  "argument_style.justify": {
+    "text": "haklı çıkarmak",
+    "alt": ["gerekçelendirmek"]
+  },
+  "argument_style.misconception": {
+    "text": "yanlış kanı",
+    "alt": ["yanlış inanış"]
+  },
+  "argument_style.as_far_as_i_am_concerned": {
+    "text": "bana kalırsa",
+    "alt": ["bana göre"]
+  },
+  "argument_style.regardless": {
+    "text": "ne olursa olsun",
+    "alt": ["her şeye rağmen"]
+  },
+  "argument_style.that_being_said": {
+    "text": "bununla beraber",
+    "alt": ["bunu söylemişken"]
+  },
+  "argument_style.thereby": {
+    "text": "böylece",
+    "alt": ["bu suretle"]
+  },
+  "argument_style.overlook": {
+    "text": "gözden kaçırmak"
+  },
+  "argument_style.double_standard": {
+    "text": "çifte standart"
+  },
+  "argument_style.with_regard_to": {
+    "text": "ilişkin olarak",
+    "alt": ["hakkında"]
+  },
+  "argument_style.likewise": {
+    "text": "aynı şekilde",
+    "alt": ["benzer biçimde"]
+  },
+  "idioms_3.play_it_by_ear": {
+    "text": "duruma göre hareket etmek"
+  },
+  "idioms_3.sit_on_the_fence": {
+    "text": "tarafsız kalmak",
+    "alt": ["arada kalmak"]
+  },
+  "idioms_3.throw_in_the_towel": {
+    "text": "havlu atmak",
+    "alt": ["pes etmek"]
+  },
+  "idioms_3.add_fuel_to_the_fire": {
+    "text": "yangına körükle gitmek"
+  },
+  "idioms_3.go_the_extra_mile": {
+    "text": "fazladan çaba göstermek"
+  },
+  "idioms_3.get_cold_feet": {
+    "text": "son anda korkup vazgeçmek"
+  },
+  "idioms_3.turn_a_blind_eye": {
+    "text": "göz yummak",
+    "alt": ["görmezden gelmek"]
+  },
+  "idioms_3.bend_over_backwards": {
+    "text": "elinden geleni ardına koymamak",
+    "alt": ["canla başla uğraşmak"]
+  },
+  "idioms_3.keep_someone_in_the_loop": {
+    "text": "gelişmelerden haberdar etmek"
+  },
+  "idioms_3.read_between_the_lines": {
+    "text": "satır aralarını okumak"
+  },
+  "idioms_3.steal_the_show": {
+    "text": "bütün ilgiyi üstüne çekmek"
+  },
+  "idioms_3.take_it_with_a_grain_of_salt": {
+    "text": "ihtiyatla karşılamak"
+  },
+  "idioms_3.the_elephant_in_the_room": {
+    "text": "herkesin görüp konuşmadığı sorun"
+  },
+  "idioms_3.a_double_edged_sword": {
+    "text": "iki ucu keskin bıçak"
+  },
+  "idioms_3.a_slippery_slope": {
+    "text": "tehlikeli gidişat",
+    "alt": ["kaygan zemin"]
+  },
+  "idioms_3.back_to_square_one": {
+    "text": "başa dönmek",
+    "alt": ["en başa dönmek"]
+  },
+  "idioms_3.be_in_the_same_boat": {
+    "text": "aynı gemide olmak"
+  },
+  "idioms_3.break_the_bank": {
+    "text": "bütçeyi sarsmak"
+  },
+  "idioms_3.burn_bridges": {
+    "text": "köprüleri yakmak"
+  },
+  "idioms_3.by_the_skin_of_your_teeth": {
+    "text": "kıl payı"
+  },
+  "idioms_3.call_the_shots": {
+    "text": "kararları vermek",
+    "alt": ["sözü geçmek"]
+  },
+  "idioms_3.cross_that_bridge_when_you_come_to_it": {
+    "text": "zamanı gelince düşünmek"
+  },
+  "idioms_3.cut_to_the_chase": {
+    "text": "sadede gelmek"
+  },
+  "idioms_3.face_the_music": {
+    "text": "yaptığının sonucuna katlanmak"
+  },
+  "idioms_3.fall_on_deaf_ears": {
+    "text": "duymazdan gelinmek",
+    "alt": ["kulak ardı edilmek"]
+  },
+  "idioms_3.get_the_ball_rolling": {
+    "text": "işi başlatmak"
+  },
+  "idioms_3.go_down_in_flames": {
+    "text": "tam bir fiyaskoyla bitmek"
+  },
+  "idioms_3.have_an_axe_to_grind": {
+    "text": "kişisel bir çıkarı olmak"
+  },
+  "idioms_3.jump_on_the_bandwagon": {
+    "text": "modaya uymak"
+  },
+  "idioms_3.keep_a_low_profile": {
+    "text": "göze batmamak"
+  },
+  "idioms_3.leave_no_stone_unturned": {
+    "text": "bakmadık yer bırakmamak"
+  },
+  "idioms_3.lose_your_touch": {
+    "text": "eski becerisini yitirmek"
+  },
+  "idioms_3.move_the_goalposts": {
+    "text": "oyunun ortasında kuralı değiştirmek"
+  },
+  "idioms_3.off_the_record": {
+    "text": "kayıt dışı",
+    "alt": ["aramızda kalsın"]
+  },
+  "idioms_3.on_the_same_page": {
+    "text": "aynı fikirde olmak"
+  },
+  "idioms_3.rock_the_boat": {
+    "text": "düzeni bozmak"
+  },
+  "idioms_3.rub_salt_in_the_wound": {
+    "text": "yaraya tuz basmak"
+  },
+  "idioms_3.the_devil_is_in_the_details": {
+    "text": "şeytan ayrıntıda gizlidir"
+  },
+  "idioms_3.the_writing_on_the_wall": {
+    "text": "kötü sonun habercisi"
+  },
+  "idioms_3.up_in_the_air": {
+    "text": "henüz belli değil",
+    "alt": ["belirsiz"]
+  },
+  "precise_adjectives.ubiquitous": {
+    "text": "her yerde bulunan",
+    "alt": ["her yerde karşımıza çıkan"]
+  },
+  "precise_adjectives.ephemeral": {
+    "text": "gelip geçici",
+    "alt": ["kısa ömürlü"]
+  },
+  "precise_adjectives.meager": {
+    "text": "yetersiz derecede az",
+    "alt": ["kıt"]
+  },
+  "precise_adjectives.lucid": {
+    "text": "açık seçik",
+    "alt": ["berrak"]
+  },
+  "precise_adjectives.obscure": {
+    "text": "az bilinen",
+    "alt": ["anlaşılması güç"]
+  },
+  "precise_adjectives.intricate": {
+    "text": "girift",
+    "alt": ["karmaşık ve ayrıntılı"]
+  },
+  "precise_adjectives.candid": {
+    "text": "içten ve açık sözlü",
+    "alt": ["samimi"]
+  },
+  "precise_adjectives.gregarious": {
+    "text": "sokulgan",
+    "alt": ["insan canlısı"]
+  },
+  "precise_adjectives.reticent": {
+    "text": "ağzı sıkı",
+    "alt": ["az konuşan"]
+  },
+  "precise_adjectives.frugal": {
+    "text": "tutumlu"
+  },
+  "precise_adjectives.lavish": {
+    "text": "gösterişli ve bol",
+    "alt": ["savurgan"]
+  },
+  "precise_adjectives.austere": {
+    "text": "sade ve sert",
+    "alt": ["yalın"]
+  },
+  "precise_adjectives.arduous": {
+    "text": "meşakkatli",
+    "alt": ["çok yorucu"]
+  },
+  "precise_adjectives.tedious": {
+    "text": "bıktırıcı",
+    "alt": ["sıkıcı"]
+  },
+  "precise_adjectives.futile": {
+    "text": "beyhude",
+    "alt": ["boşuna"]
+  },
+  "precise_adjectives.prolific": {
+    "text": "çok üretken",
+    "alt": ["üretken"]
+  },
+  "precise_adjectives.versatile": {
+    "text": "çok yönlü"
+  },
+  "precise_adjectives.adamant": {
+    "text": "kararından dönmez",
+    "alt": ["kesin kararlı"]
+  },
+  "precise_adjectives.ambivalent": {
+    "text": "karışık duygular içinde",
+    "alt": ["kararsız"]
+  },
+  "precise_adjectives.oblivious": {
+    "text": "farkında olmayan",
+    "alt": ["habersiz"]
+  },
+  "precise_adjectives.negligible": {
+    "text": "önemsiz denecek kadar az",
+    "alt": ["ihmal edilebilir"]
+  },
+  "precise_adjectives.pervasive": {
+    "text": "her yere yayılmış",
+    "alt": ["yaygın"]
+  },
+  "precise_adjectives.precarious": {
+    "text": "pamuk ipliğine bağlı",
+    "alt": ["güvencesiz"]
+  },
+  "precise_adjectives.redundant": {
+    "text": "gereksiz",
+    "alt": ["fazlalık"]
+  },
+  "precise_adjectives.scathing": {
+    "text": "iğneleyici ve çok sert",
+    "alt": ["yerden yere vuran"]
+  },
+  "precise_adjectives.seamless": {
+    "text": "pürüzsüz"
+  },
+  "precise_adjectives.staunch": {
+    "text": "sıkı",
+    "alt": ["sarsılmaz"]
+  },
+  "precise_adjectives.superficial": {
+    "text": "yüzeysel"
+  },
+  "precise_adjectives.tacit": {
+    "text": "söze dökülmemiş",
+    "alt": ["üstü kapalı"]
+  },
+  "precise_adjectives.tangible": {
+    "text": "elle tutulur",
+    "alt": ["somut"]
+  },
+  "precise_adjectives.tentative": {
+    "text": "kesin olmayan",
+    "alt": ["geçici"]
+  },
+  "precise_adjectives.uncanny": {
+    "text": "tekinsiz",
+    "alt": ["açıklanamayacak kadar tuhaf"]
+  },
+  "precise_adjectives.unassuming": {
+    "text": "gösterişsiz",
+    "alt": ["iddiasız"]
+  },
+  "precise_adjectives.verbose": {
+    "text": "lafı uzatan",
+    "alt": ["gereksiz uzun"]
+  },
+  "precise_adjectives.zealous": {
+    "text": "gayretli",
+    "alt": ["ateşli"]
+  },
+  "precise_adjectives.blatant": {
+    "text": "aleni",
+    "alt": ["apaçık"]
+  },
+  "precise_adjectives.cumbersome": {
+    "text": "hantal",
+    "alt": ["kullanışsız"]
+  },
+  "precise_adjectives.elusive": {
+    "text": "ele geçmez",
+    "alt": ["yakalanması zor"]
+  },
+  "precise_adjectives.impeccable": {
+    "text": "kusursuz",
+    "alt": ["hatasız"]
+  },
+  "precise_adjectives.poignant": {
+    "text": "dokunaklı"
+  },
+  "arts_literature.protagonist": {
+    "text": "başkahraman",
+    "alt": ["ana karakter"]
+  },
+  "arts_literature.narrator": {
+    "text": "anlatıcı"
+  },
+  "arts_literature.plot_twist": {
+    "text": "beklenmedik gelişme",
+    "alt": ["ters köşe"]
+  },
+  "arts_literature.depict": {
+    "text": "betimlemek",
+    "alt": ["resmetmek"]
+  },
+  "arts_literature.metaphor": {
+    "text": "metafor",
+    "alt": ["eğretileme"]
+  },
+  "arts_literature.irony": {
+    "text": "ironi"
+  },
+  "arts_literature.evocative": {
+    "text": "duygu ve anı uyandıran",
+    "alt": ["çağrışım gücü yüksek"]
+  },
+  "arts_literature.satire": {
+    "text": "hiciv",
+    "alt": ["yergi"]
+  },
+  "arts_literature.allegory": {
+    "text": "alegori"
+  },
+  "arts_literature.motif": {
+    "text": "motif"
+  },
+  "arts_literature.juxtapose": {
+    "text": "yan yana koymak"
+  },
+  "arts_literature.masterpiece": {
+    "text": "başyapıt",
+    "alt": ["şaheser"]
+  },
+  "arts_literature.prose": {
+    "text": "düzyazı",
+    "alt": ["nesir"]
+  },
+  "arts_literature.verse": {
+    "text": "dize",
+    "alt": ["manzume"]
+  },
+  "arts_literature.stanza": {
+    "text": "kıta",
+    "alt": ["dörtlük"]
+  },
+  "arts_literature.manuscript": {
+    "text": "el yazması",
+    "alt": ["müsvedde"]
+  },
+  "arts_literature.transcend": {
+    "text": "aşmak",
+    "alt": ["ötesine geçmek"]
+  },
+  "arts_literature.memoir": {
+    "text": "anı kitabı",
+    "alt": ["hatırat"]
+  },
+  "arts_literature.anthology": {
+    "text": "antoloji",
+    "alt": ["seçki"]
+  },
+  "arts_literature.genre": {
+    "text": "tür",
+    "alt": ["edebî tür"]
+  },
+  "arts_literature.melancholic": {
+    "text": "melankolik",
+    "alt": ["hüzünlü"]
+  },
+  "arts_literature.canon": {
+    "text": "edebiyat kanonu"
+  },
+  "arts_literature.excerpt": {
+    "text": "alıntı",
+    "alt": ["pasaj"]
+  },
+  "arts_literature.captivate": {
+    "text": "büyülemek"
+  },
+  "arts_literature.aesthetics": {
+    "text": "estetik"
+  },
+  "arts_literature.composition": {
+    "text": "kompozisyon",
+    "alt": ["beste"]
+  },
+  "arts_literature.brushstroke": {
+    "text": "fırça darbesi"
+  },
+  "arts_literature.still_life": {
+    "text": "natürmort",
+    "alt": ["ölü doğa"]
+  },
+  "arts_literature.sculpture": {
+    "text": "heykel",
+    "alt": ["heykelcilik"]
+  },
+  "arts_literature.allude_to": {
+    "text": "üstü kapalı değinmek",
+    "alt": ["göndermede bulunmak"]
+  },
+  "arts_literature.curator": {
+    "text": "küratör"
+  },
+  "arts_literature.patron": {
+    "text": "sanat hamisi",
+    "alt": ["hami"]
+  },
+  "arts_literature.avant_garde": {
+    "text": "avangart",
+    "alt": ["öncü sanat"]
+  },
+  "arts_literature.whimsical": {
+    "text": "tuhaf ve eğlenceli",
+    "alt": ["muzip"]
+  },
+  "arts_literature.acoustics": {
+    "text": "akustik"
+  },
+  "arts_literature.overture": {
+    "text": "uvertür"
+  },
+  "arts_literature.foreshadow": {
+    "text": "önceden sezdirmek"
+  },
+  "arts_literature.rendition": {
+    "text": "yorum",
+    "alt": ["icra"]
+  },
+  "arts_literature.connoisseur": {
+    "text": "sanattan anlayan kişi",
+    "alt": ["erbap", "uzman"]
+  },
+  "arts_literature.plagiarism": {
+    "text": "intihal",
+    "alt": ["eser hırsızlığı"]
+  },
+  "philosophy_ethics.dilemma": {
+    "text": "ikilem"
+  },
+  "philosophy_ethics.autonomy": {
+    "text": "özerklik"
+  },
+  "philosophy_ethics.condone": {
+    "text": "hoş görmek",
+    "alt": ["göz yummak"]
+  },
+  "philosophy_ethics.free_will": {
+    "text": "özgür irade"
+  },
+  "philosophy_ethics.determinism": {
+    "text": "determinizm",
+    "alt": ["belirlenimcilik"]
+  },
+  "philosophy_ethics.morality": {
+    "text": "ahlak"
+  },
+  "philosophy_ethics.condemn": {
+    "text": "kınamak"
+  },
+  "philosophy_ethics.unethical": {
+    "text": "etik dışı",
+    "alt": ["ahlak dışı"]
+  },
+  "philosophy_ethics.virtue": {
+    "text": "erdem"
+  },
+  "philosophy_ethics.vice": {
+    "text": "kötü alışkanlık",
+    "alt": ["ahlaksızlık"]
+  },
+  "philosophy_ethics.conscience": {
+    "text": "vicdan"
+  },
+  "philosophy_ethics.exonerate": {
+    "text": "aklamak",
+    "alt": ["temize çıkarmak"]
+  },
+  "philosophy_ethics.altruism": {
+    "text": "özgecilik",
+    "alt": ["diğerkâmlık"]
+  },
+  "philosophy_ethics.utilitarianism": {
+    "text": "faydacılık"
+  },
+  "philosophy_ethics.relativism": {
+    "text": "görecilik",
+    "alt": ["rölativizm"]
+  },
+  "philosophy_ethics.infringe_on": {
+    "text": "ihlal etmek",
+    "alt": ["çiğnemek"]
+  },
+  "philosophy_ethics.skepticism": {
+    "text": "şüphecilik",
+    "alt": ["kuşkuculuk"]
+  },
+  "philosophy_ethics.dogma": {
+    "text": "dogma"
+  },
+  "philosophy_ethics.paradox": {
+    "text": "paradoks",
+    "alt": ["çelişki"]
+  },
+  "philosophy_ethics.ponder": {
+    "text": "enine boyuna düşünmek",
+    "alt": ["derin düşünmek"]
+  },
+  "philosophy_ethics.arbitrary": {
+    "text": "keyfî",
+    "alt": ["keyfi", "rastgele"]
+  },
+  "philosophy_ethics.fallibility": {
+    "text": "yanılabilirlik"
+  },
+  "philosophy_ethics.objectivity": {
+    "text": "nesnellik",
+    "alt": ["tarafsızlık"]
+  },
+  "philosophy_ethics.consciousness": {
+    "text": "bilinç"
+  },
+  "philosophy_ethics.reconcile": {
+    "text": "bağdaştırmak",
+    "alt": ["uzlaştırmak"]
+  },
+  "philosophy_ethics.mortality": {
+    "text": "ölümlülük"
+  },
+  "philosophy_ethics.epiphany": {
+    "text": "aydınlanma anı"
+  },
+  "philosophy_ethics.quandary": {
+    "text": "açmaz",
+    "alt": ["çıkmaz"]
+  },
+  "philosophy_ethics.uphold": {
+    "text": "desteklemek",
+    "alt": ["korumak"]
+  },
+  "philosophy_ethics.repercussion": {
+    "text": "olumsuz yansıma",
+    "alt": ["yankı"]
+  },
+  "philosophy_ethics.atonement": {
+    "text": "kefaret"
+  },
+  "philosophy_ethics.retribution": {
+    "text": "hak edilen ceza"
+  },
+  "philosophy_ethics.abstain_from": {
+    "text": "kaçınmak",
+    "alt": ["uzak durmak"]
+  },
+  "philosophy_ethics.subjective": {
+    "text": "öznel"
+  },
+  "philosophy_ethics.clemency": {
+    "text": "merhamet",
+    "alt": ["af"]
+  },
+  "philosophy_ethics.impunity": {
+    "text": "cezasızlık",
+    "alt": ["cezasız kalma"]
+  },
+  "philosophy_ethics.precedent": {
+    "text": "emsal"
+  },
+  "philosophy_ethics.rationalize": {
+    "text": "kendine mantıklı göstermek",
+    "alt": ["mantığa bürümek"]
+  },
+  "philosophy_ethics.loophole": {
+    "text": "yasal boşluk",
+    "alt": ["açık kapı"]
+  },
+  "philosophy_ethics.culpability": {
+    "text": "suçluluk",
+    "alt": ["kusurlu olma"]
+  },
+  "powerful_verbs.exacerbate": {
+    "text": "daha da kötüleştirmek",
+    "alt": ["şiddetlendirmek"]
+  },
+  "powerful_verbs.alleviate": {
+    "text": "hafifletmek",
+    "alt": ["dindirmek"]
+  },
+  "powerful_verbs.ameliorate": {
+    "text": "iyileştirmek",
+    "alt": ["düzeltmek"]
+  },
+  "powerful_verbs.bolster": {
+    "text": "takviye etmek",
+    "alt": ["güçlendirmek"]
+  },
+  "powerful_verbs.circumvent": {
+    "text": "etrafından dolanmak",
+    "alt": ["kuralı delmek"]
+  },
+  "powerful_verbs.coerce": {
+    "text": "zorla yaptırmak",
+    "alt": ["baskıyla yaptırmak"]
+  },
+  "powerful_verbs.corroborate": {
+    "text": "doğrulamak",
+    "alt": ["teyit etmek"]
+  },
+  "powerful_verbs.debunk": {
+    "text": "asılsız olduğunu göstermek",
+    "alt": ["çürütmek"]
+  },
+  "powerful_verbs.delineate": {
+    "text": "sınırlarını çizmek",
+    "alt": ["ana hatlarıyla belirtmek"]
+  },
+  "powerful_verbs.deter": {
+    "text": "caydırmak"
+  },
+  "powerful_verbs.disseminate": {
+    "text": "bilgiyi yaymak",
+    "alt": ["yaymak"]
+  },
+  "powerful_verbs.elicit": {
+    "text": "cevap veya tepki almak",
+    "alt": ["ortaya çıkarmak"]
+  },
+  "powerful_verbs.embellish": {
+    "text": "süslemek"
+  },
+  "powerful_verbs.epitomize": {
+    "text": "en iyi örneği olmak",
+    "alt": ["simgelemek"]
+  },
+  "powerful_verbs.eradicate": {
+    "text": "kökünü kazımak",
+    "alt": ["yok etmek"]
+  },
+  "powerful_verbs.exert": {
+    "text": "güç veya etki uygulamak",
+    "alt": ["sarf etmek"]
+  },
+  "powerful_verbs.galvanize": {
+    "text": "harekete geçirmek"
+  },
+  "powerful_verbs.hamper": {
+    "text": "engel olmak",
+    "alt": ["köstek olmak"]
+  },
+  "powerful_verbs.instigate": {
+    "text": "kışkırtmak",
+    "alt": ["başlatmak"]
+  },
+  "powerful_verbs.mitigate": {
+    "text": "etkisini azaltmak"
+  },
+  "powerful_verbs.obliterate": {
+    "text": "tamamen silmek",
+    "alt": ["yerle bir etmek"]
+  },
+  "powerful_verbs.permeate": {
+    "text": "içine işlemek",
+    "alt": ["her yanına yayılmak"]
+  },
+  "powerful_verbs.pinpoint": {
+    "text": "tam yerini belirlemek",
+    "alt": ["kesin olarak saptamak"]
+  },
+  "powerful_verbs.preclude": {
+    "text": "olanaksız kılmak",
+    "alt": ["önüne geçmek"]
+  },
+  "powerful_verbs.procure": {
+    "text": "temin etmek",
+    "alt": ["tedarik etmek"]
+  },
+  "powerful_verbs.proliferate": {
+    "text": "hızla çoğalmak"
+  },
+  "powerful_verbs.quell": {
+    "text": "bastırıp yatıştırmak",
+    "alt": ["bastırmak"]
+  },
+  "powerful_verbs.relinquish": {
+    "text": "feragat etmek",
+    "alt": ["bırakmak"]
+  },
+  "powerful_verbs.repudiate": {
+    "text": "kesin olarak reddetmek",
+    "alt": ["tanımamak"]
+  },
+  "powerful_verbs.scrutinize": {
+    "text": "didik didik incelemek",
+    "alt": ["mercek altına almak"]
+  },
+  "powerful_verbs.squander": {
+    "text": "çarçur etmek",
+    "alt": ["israf etmek"]
+  },
+  "powerful_verbs.stifle": {
+    "text": "boğmak"
+  },
+  "powerful_verbs.substantiate": {
+    "text": "kanıtlarla desteklemek",
+    "alt": ["kanıtlamak"]
+  },
+  "powerful_verbs.supersede": {
+    "text": "yerine geçmek",
+    "alt": ["yerini almak"]
+  },
+  "powerful_verbs.surmise": {
+    "text": "tahminde bulunmak",
+    "alt": ["sanmak"]
+  },
+  "powerful_verbs.tarnish": {
+    "text": "lekelemek"
+  },
+  "powerful_verbs.thwart": {
+    "text": "suya düşürmek",
+    "alt": ["engellemek"]
+  },
+  "powerful_verbs.underpin": {
+    "text": "temelini oluşturmak"
+  },
+  "powerful_verbs.vindicate": {
+    "text": "haklı olduğunu ortaya koymak",
+    "alt": ["haklı çıkarmak"]
+  },
+  "powerful_verbs.yearn_for": {
+    "text": "hasretini çekmek",
+    "alt": ["özlemini çekmek"]
   }
 }

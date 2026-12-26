@@ -17,7 +17,6 @@ import { talkNarration } from '@/content/exam/audio';
 import {
   answerExam,
   beginSection,
-  courseBandFor,
   examProgress,
   examResult,
   GAP,
@@ -349,7 +348,7 @@ function Result({
    * plays, nothing moves: onboarding offers the result to a new grown-up.
    */
   const learn = () => {
-    if (profile?.type === 'adult') changeLevel(profile, courseBandFor(record.level));
+    if (profile?.type === 'adult') changeLevel(profile, record.level);
     goHome();
   };
   return (

@@ -1,8 +1,10 @@
+import { pathOf } from '@/content';
+import { content } from '@/content/bundle';
+import { pathBands } from '@/features/path';
 import { seededRng } from '@/features/quiz/rng';
 
 import {
   CEFR,
-  courseBandFor,
   parseExamRecord,
   toRecord,
   LEVEL_DIFFICULTY,
@@ -195,9 +197,8 @@ describe('exam record', () => {
     expect(parseExamRecord(null)).toBeNull();
   });
 
-  it('starts C2 learners at the top course band', () => {
-    expect(courseBandFor('C2')).toBe('C1');
-    expect(courseBandFor('A2')).toBe('A2');
+  it('gives only levels the adult path has themes for', () => {
+    expect(pathBands(pathOf(content, 'tr-en', 'adult'))).toEqual([...CEFR]);
   });
 });
 

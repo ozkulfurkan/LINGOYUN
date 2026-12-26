@@ -1,0 +1,94 @@
+@theme adult.character_nuance
+@title character_nuance
+@band C1
+
+@words
+@kind word adjective
+character_nuance.assertive|assertive||kendinden emin ve kararlı|girişken
+character_nuance.arrogant|arrogant|conceited|kibirli|kendini beğenmiş
+character_nuance.humble|humble|modest|alçak gönüllü|mütevazı
+@kind word noun
+character_nuance.integrity|integrity||dürüstlük ve ilkelilik|dürüstlük
+@kind word adjective
+character_nuance.resilient|resilient||dirençli|zorluklara dayanıklı
+character_nuance.meticulous|meticulous|painstaking|titiz|kılı kırk yaran
+@kind word verb
+character_nuance.exaggerate|exaggerate|overstate|abartmak|
+@kind word adjective
+character_nuance.impulsive|impulsive|impetuous|düşünmeden hareket eden|dürtüsel
+character_nuance.cynical|cynical||kötümser ve şüpheci|sinik
+character_nuance.compassionate|compassionate||merhametli|şefkatli
+@kind word noun
+character_nuance.empathy|empathy||empati|duygudaşlık
+@kind word adjective
+character_nuance.ruthless|ruthless|merciless|acımasız|
+character_nuance.charismatic|charismatic||karizmatik|
+character_nuance.gullible|gullible|naive|kolay kandırılan|saf
+character_nuance.shrewd|shrewd|astute|kurnaz ve zeki|açıkgöz
+character_nuance.pragmatic|pragmatic|practical|pragmatik|faydacı
+@kind word noun
+character_nuance.temper|temper||öfke eğilimi|huy
+@kind word adjective
+character_nuance.conscientious|conscientious||işini özenle yapan|vicdanlı
+character_nuance.eccentric|eccentric||eksantrik|tuhaf
+character_nuance.aloof|aloof|distant|mesafeli|soğuk
+@kind word verb
+character_nuance.hold_a_grudge|hold a grudge|bear a grudge|kin tutmak|kin beslemek
+@kind word adjective
+character_nuance.outspoken|outspoken|frank|sözünü sakınmayan|açık sözlü
+character_nuance.temperamental|temperamental|moody|değişken mizaçlı|huysuz
+@kind word noun
+character_nuance.trait|trait|characteristic|özellik|kişilik özelliği
+@kind word adjective
+character_nuance.tenacious|tenacious|persistent|azimli|inatçı
+character_nuance.complacent|complacent||hâlinden fazla memnun|rehavete kapılmış
+character_nuance.vindictive|vindictive|vengeful|kindar|intikamcı
+character_nuance.apathetic|apathetic|indifferent|ilgisiz|kayıtsız
+character_nuance.witty|witty||nüktedan|esprili
+@kind word noun
+character_nuance.flaw|flaw|defect|kusur|
+@kind word adjective
+character_nuance.stingy|stingy|miserly|cimri|eli sıkı
+character_nuance.generous_to_a_fault|generous to a fault||aşırı cömert|
+character_nuance.narrow_minded|narrow-minded||dar görüşlü|dar kafalı
+@kind word verb
+character_nuance.jump_to_conclusions|jump to conclusions||hemen hüküm vermek|acele karar vermek
+@kind word adjective
+character_nuance.open_minded|open-minded||açık fikirli|
+character_nuance.hot_tempered|hot-tempered|short-tempered|çabuk sinirlenen|çabuk öfkelenen
+@kind word noun
+character_nuance.hypocrisy|hypocrisy||ikiyüzlülük|
+@kind word adjective
+character_nuance.easygoing|easygoing|easy-going;laid-back|rahat|uysal
+character_nuance.level_headed|level-headed||aklı başında|soğukkanlı
+character_nuance.self_conscious|self-conscious||çekingen|dikkat çekmekten rahatsız
+
+@sentences 1
+character_nuance.s1_humble|He stayed humble despite his success.|She stayed humble despite her success.|Başarısına rağmen alçak gönüllü kaldı.|
+character_nuance.s1_exaggerate|You always exaggerate the difficulties.||Zorlukları hep abartıyorsun.|
+character_nuance.s1_meticulous|She keeps meticulous records of everything.|He keeps meticulous records of everything.|Her şeyin titiz bir kaydını tutar.|
+character_nuance.s1_flaw|Pride is his only real flaw.||Onun tek gerçek kusuru gururudur.|
+character_nuance.s1_jump_to_conclusions|Please do not jump to conclusions.|Please don't jump to conclusions.|Lütfen hemen hüküm verme.|
+character_nuance.s1_easygoing|My boss is surprisingly easygoing about deadlines.|My boss is surprisingly easy-going about deadlines.|Patronum teslim tarihleri konusunda şaşırtıcı derecede rahattır.|
+character_nuance.s1_gullible|I am not that gullible anymore.|I'm not that gullible anymore.|Artık o kadar kolay kandırılan biri değilim.|
+character_nuance.s1_empathy|True leadership requires empathy and courage.||Gerçek liderlik empati ve cesaret gerektirir.|
+
+@sentences 2
+character_nuance.s2_assertive|You can be assertive without being rude to the people around you.||Çevrendeki insanlara kaba davranmadan da kendinden emin ve kararlı olabilirsin.|
+character_nuance.s2_resilient|Children are often more resilient than their parents give them credit for.||Çocuklar çoğu zaman anne babalarının sandığından daha dirençlidir.|
+character_nuance.s2_aloof|People think he is aloof, but in fact he is painfully shy.|People think he's aloof, but in fact he's painfully shy.|İnsanlar onu mesafeli sanıyor, oysa aslında aşırı derecede utangaç.|
+character_nuance.s2_hold_a_grudge|She may get angry quickly, but she does not hold a grudge.|She may get angry quickly, but she doesn't hold a grudge.|Çabuk sinirlenebilir ama kin tutmaz.|
+character_nuance.s2_integrity|Nobody has ever questioned her integrity, not even her fiercest critics.||Dürüstlüğünü hiç kimse, en sert eleştirmenleri bile sorgulamadı.|
+character_nuance.s2_outspoken|He has always been an outspoken critic of the way the city is run.||Şehrin yönetilme biçimini her zaman sözünü sakınmadan eleştirdi.|
+character_nuance.s2_impulsive|It was an impulsive decision, and I have regretted it ever since.||Düşünmeden verilmiş bir karardı ve o zamandan beri pişmanım.|
+character_nuance.s2_conscientious|We are looking for a conscientious assistant who pays attention to detail.|We're looking for a conscientious assistant who pays attention to detail.|Ayrıntılara dikkat eden, işini özenle yapan bir asistan arıyoruz.|
+
+@sentences 3
+character_nuance.s3_complacent|After winning three championships in a row, the team grew complacent and lost to a much weaker opponent.||Takım, art arda üç şampiyonluk kazandıktan sonra rehavete kapıldı ve çok daha zayıf bir rakibe yenildi.|
+character_nuance.s3_hypocrisy|What annoys voters most is the hypocrisy of politicians who break the very rules that they themselves introduced.||Seçmenleri en çok kızdıran şey, bizzat koydukları kuralları çiğneyen politikacıların ikiyüzlülüğü.|
+character_nuance.s3_shrewd|Behind her gentle smile was a shrewd negotiator who rarely left the table without getting exactly what she wanted.||Nazik gülümsemesinin ardında, masadan istediğini tam olarak almadan nadiren kalkan kurnaz ve zeki bir pazarlıkçı vardı.|
+character_nuance.s3_tenacious|Only a tenacious reporter would have spent four years following a story that nobody else considered important.||Başka kimsenin önemli bulmadığı bir haberin peşinde dört yıl geçirmek ancak azimli bir muhabirin işi olurdu.|
+character_nuance.s3_cynical|Years of broken promises have made the villagers cynical about every official who arrives with a new plan.||Yıllarca tutulmayan sözler, köylüleri yeni bir planla gelen her yetkiliye karşı kötümser ve şüpheci yaptı.|
+character_nuance.s3_level_headed|In a crisis, you need someone level-headed who can listen, think clearly and make decisions without panicking.||Kriz anında dinleyebilen, net düşünebilen ve paniğe kapılmadan karar verebilen aklı başında birine ihtiyacın var.|
+character_nuance.s3_pragmatic|She took a pragmatic view of the situation and accepted the smaller office instead of waiting for a perfect one.||Duruma pragmatik yaklaştı ve kusursuz bir ofis beklemek yerine küçük olanı kabul etti.|
+character_nuance.s3_trait|The one trait that all of these inventors shared was an almost childlike curiosity about how things work.||Bu mucitlerin hepsinin paylaştığı tek özellik, nesnelerin nasıl çalıştığına duydukları neredeyse çocuksu meraktı.|

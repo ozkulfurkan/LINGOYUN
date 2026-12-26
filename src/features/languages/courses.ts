@@ -29,7 +29,7 @@ const TR_EN: CourseDef = {
   targetLang: 'en',
   levels: {
     kid: ['L1', 'L2', 'L3', 'L4', 'L5', 'L6', 'L7', 'L8', 'L9', 'L10'],
-    adult: ['A1', 'A2', 'B1', 'B2', 'C1'],
+    adult: ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'],
   },
 };
 

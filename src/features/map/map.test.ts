@@ -89,7 +89,7 @@ describe('levelUpTarget', () => {
     const L3 = levelConcepts(content, 'tr-en', 'kid', 'L3');
     expect(levelConcepts(content, 'tr-en', 'kid', 'L4')).toEqual([]);
     expect(levelUpTarget(content, 'tr-en', 'kid', deckWith(L3, 3), 'L3')).toBeNull();
-    expect(levelUpTarget(content, 'tr-en', 'adult', {}, 'C1')).toBeNull();
+    expect(levelUpTarget(content, 'tr-en', 'adult', {}, 'C2')).toBeNull();
     expect(levelUpTarget(content, 'tr-en', 'adult', {}, 'Z9')).toBeNull();
   });
 });

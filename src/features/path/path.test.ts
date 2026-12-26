@@ -28,6 +28,7 @@ import {
   SENTENCES_PER_STEP,
   setDifficulty,
   bandAt,
+  mapStart,
   moveToBand,
   pathBands,
   STEP_MIX,
@@ -391,9 +392,10 @@ describe('path progress', () => {
   });
 
   it('starts above the top level at the beginning of the top level', () => {
-    const c1 = startPath(adult, scale.adult, 'C1');
-    expect(adult[c1.themeIndex].band).toBe(adult.at(-1)!.band);
-    expect(adult[c1.themeIndex - 1].band).not.toBe(adult.at(-1)!.band);
+    const shorter = adult.filter((t) => t.band !== 'C2');
+    const c2 = startPath(shorter, scale.adult, 'C2');
+    expect(shorter[c2.themeIndex].band).toBe('C1');
+    expect(shorter[c2.themeIndex - 1].band).toBe('B2');
   });
 
   it('changes level, and comes back to where the level was left', () => {
@@ -412,7 +414,11 @@ describe('path progress', () => {
       stepIndex: 1,
     });
     expect(moveToBand(at, adult, scale.adult, 'A1')).toBe(at);
-    expect(pathBands(adult)).toEqual(['A1', 'A2', 'B1', 'B2']);
+    expect(pathBands(adult)).toEqual(['A1', 'A2', 'B1', 'B2', 'C1', 'C2']);
+  });
+
+  it('starts the map two finished themes above the current one', () => {
+    expect([0, 1, 4, 5, 41].map(mapStart)).toEqual([0, 0, 0, 3, 39]);
   });
 
   it('drops broken bookmarks', () => {

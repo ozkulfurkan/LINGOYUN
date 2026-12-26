@@ -129,6 +129,8 @@ export function RiverMap({ nodes, shortLabel, onSelect, bandLabel }: Props) {
           <View
             key={`label:${node.level}`}
             pointerEvents="none"
+            // Over the drawing: in the normal flow it would start below the river.
+            style={StyleSheet.absoluteFill}
             accessible={false}
             importantForAccessibility="no-hide-descendants"
           >
