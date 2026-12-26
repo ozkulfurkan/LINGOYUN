@@ -147,3 +147,15 @@ describe('readAloud', () => {
     expect(done).not.toHaveBeenCalled();
   });
 });
+
+describe('readAloud pitch', () => {
+  it("passes a part's pitch to the voice", async () => {
+    const done = jest.fn();
+    readAloud([{ text: 'Hello there.', language: 'en', pitch: 0.75 }], { onDone: done });
+    for (let i = 0; i < 10; i++) await Promise.resolve();
+    expect(jest.mocked(Speech.speak)).toHaveBeenCalledWith(
+      'Hello there.',
+      expect.objectContaining({ pitch: 0.75 }),
+    );
+  });
+});

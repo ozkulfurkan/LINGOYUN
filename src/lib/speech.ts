@@ -10,7 +10,12 @@ export const SLOW_RATE = 0.5;
 /** A clip that never reports its end must not block what comes after it. */
 const CLIP_TIMEOUT_MS = 8_000;
 
-export type SpokenPart = { text: string; language: LanguageCode };
+export type SpokenPart = {
+  text: string;
+  language: LanguageCode;
+  /** Voice pitch (1 = normal), so two speakers of a dialogue sound apart. Forces TTS. */
+  pitch?: number;
+};
 
 /** The recorded clip for a text (scripts/voices.mjs), or null to use the phone's speech. */
 export function clipFor(
@@ -153,7 +158,7 @@ export function readAloud(
       if (run !== generation) return;
       if (!part.text.trim()) continue;
       onPart?.(i);
-      const clip = slow ? null : clipFor(part.text, part.language);
+      const clip = slow || part.pitch !== undefined ? null : clipFor(part.text, part.language);
       if (clip !== null && (await playClip(clip, run))) continue;
       if (run !== generation) return;
       await say(part, slow);
@@ -163,11 +168,12 @@ export function readAloud(
   return cancelFor(run);
 }
 
-function say({ text, language }: SpokenPart, slow = false): Promise<void> {
+function say({ text, language, pitch }: SpokenPart, slow = false): Promise<void> {
   return new Promise((resolve) => {
     Speech.speak(text, {
       language: getLanguage(language).ttsVoice,
       ...(slow ? { rate: SLOW_RATE } : {}),
+      ...(pitch !== undefined ? { pitch } : {}),
       onDone: () => resolve(),
       onStopped: () => resolve(),
       onError: () => resolve(),

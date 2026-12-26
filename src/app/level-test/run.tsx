@@ -38,6 +38,17 @@ import { readAloud, stopSpeaking } from '@/lib/speech';
 import { saveExamRecord } from '@/storage/exam';
 import { space, stroke, touchTarget, useTheme } from '@/theme';
 
+/**
+ * Pitches of a talk's speakers in order of first line: the phone has one
+ * voice, so the second speaker is read lower to tell them apart.
+ */
+const SPEAKER_PITCHES = [1.1, 0.75] as const;
+
+function speakerPitch(passage: ListeningPassage, speaker: string): number {
+  const order = [...new Set(passage.lines.map((l) => l.speaker))];
+  return SPEAKER_PITCHES[Math.min(order.indexOf(speaker), SPEAKER_PITCHES.length - 1)];
+}
+
 /** Plays of a talk allowed. */
 const MAX_PLAYS = 2;
 
@@ -223,7 +234,11 @@ function Talk({
     setPlaying(true);
     setPlays((n) => n + 1);
     readAloud(
-      passage.lines.map((l) => ({ text: l.text, language: target })),
+      passage.lines.map((l) => ({
+        text: l.text,
+        language: target,
+        pitch: speakerPitch(passage, l.speaker),
+      })),
       { onDone: () => setPlaying(false) },
     );
   };

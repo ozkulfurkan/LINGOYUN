@@ -6,7 +6,10 @@ const PUNCTUATION = /[\p{P}\p{S}]/gu;
 
 /** Canonical form of an answer in a given language. */
 export function normalizeAnswer(lang: LanguageDef, input: string): string {
-  return lang.toLower(input.normalize('NFC')).replace(PUNCTUATION, '').replace(/\s+/g, ' ').trim();
+  const lower = lang.toLower(input.normalize('NFC'));
+  const marks = lang.optionalMarks;
+  const plain = marks ? [...lower].map((ch) => marks[ch] ?? ch).join('') : lower;
+  return plain.replace(PUNCTUATION, '').replace(/\s+/g, ' ').trim();
 }
 
 /** Normalized form with special letters folded (ş → s), for near-miss checks. */

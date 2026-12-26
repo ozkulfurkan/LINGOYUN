@@ -16,6 +16,7 @@ const TURKISH: LanguageDef = {
   toLower: turkishLower,
   toUpper: turkishUpper,
   foldMap: { ç: 'c', ğ: 'g', ı: 'i', ö: 'o', ş: 's', ü: 'u' },
+  optionalMarks: { â: 'a', î: 'i', û: 'u' },
   articles: [],
 };
 

@@ -46,3 +46,11 @@ describe('isNearMiss', () => {
     expect(isNearMiss(en, 'apple', 'aple')).toBe(false);
   });
 });
+
+describe('optional Turkish circumflex', () => {
+  it('treats hâlâ and hala, dâhil and dahil as the same answer', () => {
+    expect(normalizeAnswer(tr, 'Hâlâ')).toBe(normalizeAnswer(tr, 'hala'));
+    expect(normalizeAnswer(tr, 'dâhil')).toBe('dahil');
+    expect(isNearMiss(tr, 'dahil', 'dâhil')).toBe(false);
+  });
+});

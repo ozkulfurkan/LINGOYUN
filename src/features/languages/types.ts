@@ -22,6 +22,12 @@ export type LanguageDef = {
   toLower: (s: string) => string;
   toUpper: (s: string) => string;
   /** Maps letters a learner may type without the keyboard's special keys (ş → s). */
+  /**
+   * Marks the spelling rules treat as optional (Turkish circumflex: "hâlâ" and
+   * "hala" are both written). Removed before answers are compared, so either
+   * form is simply right.
+   */
+  optionalMarks?: Readonly<Record<string, string>>;
   foldMap: Readonly<Record<string, string>>;
   /**
    * Leading words that may be added or left out in answers: articles ("an apple" =
