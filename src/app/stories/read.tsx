@@ -29,6 +29,7 @@ import {
   markRead,
   phraseAt,
   sceneOf,
+  sentenceSeconds,
   shotAt,
   STAGE_HEIGHT,
   storySentences,
@@ -37,7 +38,7 @@ import {
 } from '@/features/stories';
 import { playFeedback } from '@/lib/feedback';
 import { levelName } from '@/lib/levelName';
-import { narrate, readAloud, speak, stopSpeaking } from '@/lib/speech';
+import { narrate, readAloud, SLOW_NARRATION, speak, stopSpeaking } from '@/lib/speech';
 import { loadReadStories, saveReadStories } from '@/storage/stories';
 import { space, stroke, touchTarget, useTheme } from '@/theme';
 
@@ -164,10 +165,14 @@ function Reader({
           // Stays in view while the text scrolls; on a low screen it is narrower.
           <View style={styles.stage}>
             <StoryStage
-              storyId={story.id}
               scene={scene}
               shot={shotAt(scene, current, finished)}
               playing={playing}
+              seconds={
+                narration
+                  ? sentenceSeconds(narration.starts, current ?? 0, slow ? SLOW_NARRATION : 1)
+                  : undefined
+              }
               width={Math.min(width, (height * STAGE_SHARE * 100) / STAGE_HEIGHT)}
             />
             <View style={styles.closeOnStage}>

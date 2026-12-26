@@ -81,6 +81,9 @@ export function Gloss({
  */
 export const SilhouetteContext = createContext(false);
 
+/** Inside this provider pictures hang in the air: no shadow on the ground. */
+export const NoGroundContext = createContext(false);
+
 /** `feColorMatrix` values that paint every pixel one colour and keep its alpha. */
 export function silhouetteMatrix(hex: string): string {
   const n = parseInt(hex.replace('#', '').slice(0, 6), 16);
@@ -110,6 +113,7 @@ type CanvasProps = {
 export function ClayCanvas({ box, height, crop, tones, shadow, children }: CanvasProps) {
   const prefix = `c${useId().replace(/[^a-zA-Z0-9]/g, '')}`;
   const silhouette = useContext(SilhouetteContext);
+  const inAir = useContext(NoGroundContext);
   const fill: ClayFill = (tone) => `url(#${prefix}-${tone})`;
   const view = crop ?? { x: 0, y: 0, ...box };
   return (
@@ -133,7 +137,7 @@ export function ClayCanvas({ box, height, crop, tones, shadow, children }: Canva
         <G filter={`url(#${prefix}-sil)`}>{children(fill)}</G>
       ) : (
         <>
-          {shadow ? <ClayShadow {...shadow} /> : null}
+          {shadow && !inAir ? <ClayShadow {...shadow} /> : null}
           {children(fill)}
         </>
       )}

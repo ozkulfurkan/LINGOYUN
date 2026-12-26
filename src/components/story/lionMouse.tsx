@@ -1,11 +1,12 @@
 import type { ReactNode } from 'react';
+import { StyleSheet, View } from 'react-native';
 import { Circle, ClipPath, Defs, Ellipse, G, Path } from 'react-native-svg';
 
 import { artPalette } from '@/theme/artPalette';
 
 import { Gloss } from '../art/clay';
 import { Cheeks, Eye, flat, Limb, SIT_BODY, WildCanvas } from '../art/words/animals-wild';
-import type { StoryDrawing } from './StoryStage';
+import type { StoryDrawing } from './drawing';
 
 // Actors of "The Lion and the Mouse": the lion and the mouse children know from
 // the word pictures, with faces that change. The lion's head is a drawing of
@@ -14,7 +15,15 @@ import type { StoryDrawing } from './StoryStage';
 const { ink, mouth, tongue, cheek } = artPalette;
 const T = artPalette.tones;
 
-function Line({ d, width = 1.6, color = ink }: { d: string; width?: number; color?: string }) {
+export function Line({
+  d,
+  width = 1.6,
+  color = ink,
+}: {
+  d: string;
+  width?: number;
+  color?: string;
+}) {
   return (
     <Path
       d={d}
@@ -264,91 +273,43 @@ function Paw({ size }: { size: number }) {
   );
 }
 
-function Sun({ size, look }: { size: number; look: string }) {
+/** The mouse of the town wears a top hat, the one of the country a headscarf. */
+function DressedMouse({ size, look, town }: { size: number; look: string; town: boolean }) {
   return (
-    <WildCanvas size={size} tones={['lemon', 'cream']} shadowWidth={0}>
-      {(fill) =>
-        look === 'moon' ? (
-          <Path d="M62 8 A44 44 0 1 0 92 70 A36 36 0 0 1 62 8 Z" fill={fill('cream')} />
-        ) : (
-          <Circle cx={50} cy={50} r={40} fill={fill('lemon')} />
-        )
-      }
-    </WildCanvas>
+    <View>
+      <Mouse size={size} look={look} />
+      <View style={StyleSheet.absoluteFill}>
+        <WildCanvas size={size} tones={[]} shadowWidth={0}>
+          {() =>
+            town ? (
+              <G transform="rotate(-14 30 46)">
+                <Path d="M20 48 V28 H40 V48 Z" fill={T.charcoal.face} />
+                <Path d="M20 42 H40 V48 H20 Z" fill={T.berry.face} />
+                <Ellipse cx={30} cy={48.5} rx={16} ry={3} fill={T.charcoal.face} />
+              </G>
+            ) : (
+              <>
+                <Path d="M22 56 C24 42 40 40 47 52 L42 62 Q32 50 22 56 Z" fill={T.berry.face} />
+                <Circle cx={30} cy={50} r={1.8} fill={T.cream.light} />
+                <Circle cx={38} cy={50} r={1.8} fill={T.cream.light} />
+              </>
+            )
+          }
+        </WildCanvas>
+      </View>
+    </View>
   );
 }
 
-function Zzz({ size }: { size: number }) {
-  return (
-    <WildCanvas size={size} tones={[]} shadowWidth={0}>
-      {() => (
-        <Line
-          d="M10 66 H34 L10 90 H34 M44 38 H62 L44 58 H62 M72 14 H86 L72 30 H86"
-          width={6}
-          color={T.plum.face}
-        />
-      )}
-    </WildCanvas>
-  );
-}
+const LION_LOOKS = ['asleep', 'awake', 'laugh', 'happy', 'sad', 'roar'];
+const MOUSE_LOOKS = ['calm', 'happy', 'scared', 'talk', 'bite'];
 
-/** Sound coming from the right. */
-function Waves({ size }: { size: number }) {
-  return (
-    <WildCanvas size={size} tones={[]} shadowWidth={0}>
-      {() => (
-        <Line
-          d="M84 32 Q72 50 84 68 M62 20 Q42 50 62 80 M40 8 Q12 50 40 92"
-          width={7}
-          color={T.berry.face}
-        />
-      )}
-    </WildCanvas>
-  );
-}
-
-const STAR = 'l3 7 l7 1 l-5 5 l1.4 7.4 l-6.4 -3.6 l-6.4 3.6 l1.4 -7.4 l-5 -5 l7 -1 Z';
-
-function Sparkles({ size }: { size: number }) {
-  return (
-    <WildCanvas size={size} tones={['lemon', 'berry', 'sky']} shadowWidth={0}>
-      {(fill) => (
-        <>
-          <Path d={`M12 34 ${STAR}`} fill={fill('lemon')} />
-          <Path d={`M34 6 ${STAR}`} fill={fill('berry')} />
-          <Path d={`M30 48 ${STAR}`} fill={fill('sky')} />
-        </>
-      )}
-    </WildCanvas>
-  );
-}
-
-function Heart({ size }: { size: number }) {
-  return (
-    <WildCanvas size={size} tones={['berry']} shadowWidth={0}>
-      {(fill) => (
-        <>
-          <Path
-            d="M50 88 C10 58 6 38 14 26 C24 12 44 14 50 32 C56 14 76 12 86 26 C94 38 90 58 50 88 Z"
-            fill={fill('berry')}
-          />
-          <Gloss cx={28} cy={32} rx={8} ry={5} />
-        </>
-      )}
-    </WildCanvas>
-  );
-}
-
-export const lionMouseCast: Readonly<Record<string, StoryDrawing>> = {
-  sun: { Body: Sun },
-  moon: { Body: Sun },
-  heap: { Body: Heap },
-  lion: { Body: LionBody, Head: LionHead },
-  net: { Body: Net },
-  mouse: { Body: Mouse },
-  paw: { Body: Paw },
-  waves: { Body: Waves },
-  zzz: { Body: Zzz },
-  sparkles: { Body: Sparkles },
-  heart: { Body: Heart },
-};
+export const lionMouse = {
+  heap: { Body: Heap, looks: ['heap'] },
+  lion: { Body: LionBody, Head: LionHead, looks: LION_LOOKS },
+  net: { Body: Net, looks: ['whole', 'bitten'] },
+  mouse: { Body: Mouse, looks: MOUSE_LOOKS },
+  countryMouse: { Body: (p) => <DressedMouse {...p} town={false} />, looks: MOUSE_LOOKS },
+  townMouse: { Body: (p) => <DressedMouse {...p} town />, looks: MOUSE_LOOKS },
+  paw: { Body: Paw, looks: ['paw'] },
+} satisfies Record<string, StoryDrawing>;
