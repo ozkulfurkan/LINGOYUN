@@ -31,6 +31,8 @@ import {
   startStepSession,
   stepWords,
   themeSentences,
+  sentenceTier,
+  relatedFirst,
   TYPING_PER_STEP,
   type PathProgress,
   type StepItem,
@@ -172,6 +174,53 @@ describe('buildStep', () => {
     const easy = Math.max(...words(build({ difficulty: 1 })));
     const hard = Math.min(...words(build({ difficulty: 3 })));
     expect(hard).toBeGreaterThan(easy);
+  });
+
+  it('keeps the lower bands to tier 2 sentences, however well they placed (LNG-48)', () => {
+    expect(sentenceTier('A1', 3)).toBe(2);
+    expect(sentenceTier('A2', 3)).toBe(2);
+    expect(sentenceTier('L1', 3)).toBe(2);
+    expect(sentenceTier('L3', 3)).toBe(3);
+    expect(sentenceTier('B1', 3)).toBe(3);
+    expect(sentenceTier('A1', 1)).toBe(1);
+    const a1 = adult.find((t) => t.band === 'A1')!;
+    expect(themeSentences(a1, 3)).toEqual(a1.sentences['2']);
+    const b1 = adult.find((t) => t.band === 'B1')!;
+    expect(themeSentences(b1, 3)).toEqual(b1.sentences['3']);
+  });
+
+  it('never gives an A1 or L1 learner a sentence of more than a dozen words', () => {
+    for (const theme of [...adult, ...kid].filter((t) => ['A1', 'L1'].includes(t.band))) {
+      for (let seed = 1; seed <= 3; seed++) {
+        const items = buildStep({
+          bundle: content,
+          courseId: 'tr-en',
+          profileType: theme.id.startsWith('kid.') ? 'kid' : 'adult',
+          theme,
+          stepIndex: 0,
+          difficulty: 3,
+          mistakes: [],
+          rng: seededRng(seed),
+        });
+        for (const item of items) {
+          if (item.kind === 'sentence') {
+            expect(item.puzzle.words.length).toBeLessThanOrEqual(12);
+          }
+        }
+      }
+    }
+  });
+
+  it('practises sentences that use the theme words first', () => {
+    const greetings = adult[0];
+    const ordered = relatedFirst(content, 'tr-en', greetings, greetings.sentences['1']!);
+    expect(new Set(ordered)).toEqual(new Set(greetings.sentences['1']));
+    const en = content.languages.en.sentences;
+    // "How are you?" style sentences come before "My daughter reads a book every day."
+    expect(ordered.indexOf('sentence.a1_daughter_reads')).toBeGreaterThan(
+      ordered.indexOf('sentence.a1_sorry_late'),
+    );
+    expect(en['sentence.a1_sorry_late'].text.toLowerCase()).toContain('sorry');
   });
 
   it('falls back to an easier tier, then to other themes of the band', () => {

@@ -1,5 +1,6 @@
 import type { ContentBundle, Theme, ThemeTier } from '@/content';
-import type { CourseId } from '@/features/languages';
+import { getEntry } from '@/content/query';
+import { findCourse, type CourseId } from '@/features/languages';
 import { buildTypingItem, type TypingItem } from '@/features/games/free-typing/round';
 import { buildPuzzle, type Puzzle } from '@/features/games/letter-order/puzzle';
 import { DECOYS } from '@/features/games/sentence-builder/round';
@@ -55,20 +56,59 @@ export function wordsUpTo(theme: Theme, stepIndex: number): string[] {
 }
 
 /**
- * Sentences for a difficulty: that tier, else the nearest easier one, else the
- * nearest harder one, so a theme with any sentences always has some.
+ * The hardest sentence tier a band may see. Tiers are written the same way in
+ * every band (tier 3 is 10–12 words for kids, 16–23 for adults, with linked
+ * clauses), so the lower bands stop at tier 2: an A1 learner who did well in
+ * placement gets longer simple sentences, not B1 grammar (LNG-48). Bands not
+ * listed (L3, B1 and up) use every tier.
+ */
+export const MAX_SENTENCE_TIER: Readonly<Record<string, Difficulty>> = {
+  L1: 2,
+  L2: 2,
+  A1: 2,
+  A2: 2,
+};
+
+export function sentenceTier(band: string, difficulty: Difficulty): Difficulty {
+  return Math.min(difficulty, MAX_SENTENCE_TIER[band] ?? 3) as Difficulty;
+}
+
+/**
+ * Sentences for a difficulty (capped by the theme's band): that tier, else the
+ * nearest easier one, else the nearest harder one, so a theme with any
+ * sentences always has some.
  */
 export function themeSentences(theme: Theme, difficulty: Difficulty): string[] {
-  const order = [
-    difficulty,
-    ...[3, 2, 1].filter((t) => t < difficulty),
-    ...[1, 2, 3].filter((t) => t > difficulty),
-  ];
+  const tier = sentenceTier(theme.band, difficulty);
+  const order = [tier, ...[3, 2, 1].filter((t) => t < tier), ...[1, 2, 3].filter((t) => t > tier)];
   for (const tier of order) {
     const list = theme.sentences[String(tier) as ThemeTier] ?? [];
     if (list.length > 0) return list;
   }
   return [];
+}
+
+/**
+ * Sentences that use a word of the theme first, the rest after (order kept
+ * within each group): a greetings step should practise greetings, not "My
+ * daughter reads a book every day".
+ */
+export function relatedFirst(
+  bundle: ContentBundle,
+  courseId: CourseId,
+  theme: Theme,
+  sentences: readonly string[],
+): string[] {
+  const lang = findCourse(courseId)?.targetLang;
+  if (!lang) return [...sentences];
+  const words = theme.words
+    .map((id) => getEntry(bundle, lang, id)?.text.toLowerCase().trim())
+    .filter((w): w is string => !!w);
+  const uses = (id: string) => {
+    const text = ` ${(getEntry(bundle, lang, id)?.text ?? '').toLowerCase().replace(/[^\p{L}\p{N}' ]+/gu, ' ')} `;
+    return words.some((w) => text.includes(` ${w} `));
+  };
+  return [...sentences.filter(uses), ...sentences.filter((id) => !uses(id))];
 }
 
 type BuildInput = {
@@ -153,7 +193,10 @@ export function buildStep(input: BuildInput): StepItem[] {
   };
 
   const sentencePool = [
-    ...new Set([...themeSentences(theme, difficulty), ...(input.extraSentences ?? [])]),
+    ...new Set([
+      ...relatedFirst(bundle, courseId, theme, themeSentences(theme, difficulty)),
+      ...(input.extraSentences ?? []),
+    ]),
   ];
   const sentence = (conceptId: string): StepItem | null => {
     const puzzle = buildSentencePuzzle({
