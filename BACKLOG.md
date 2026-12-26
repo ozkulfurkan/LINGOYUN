@@ -370,16 +370,19 @@ Etiketler: **BULUT** (bulutta doğrulanabilir) · **CİHAZ** (gerçek cihaz test
     8. Doğru mu?: doğru cevapta kendiliğinden geçmeli, yanlışta gerçek anlamı gösterip beklemeli.
     9. Hareketi Azalt açıkken ve düşük seviye bir Android'de hepsini bir kez dene: takılma var mı?
 
-- [~] **LNG-54** CİHAZ — Yetişkin hikâyelerine gerçekçi insan sesi (Furkan, 2026-12-26: "şu anki ses gerçekçi ve akıcı değil").
-  - ✅ 16 yetişkin hikâyesi telefonun sesi yerine açık lisanslı (Apache 2.0) Kokoro-82M modeliyle önceden kaydedildi: masallar `af_heart`, makaleler `af_bella`. Hikâye başına tek ve kesintisiz dosya, toplam yaklaşık 6,4 MB. Uygulamanın içinde: internet, anahtar ya da kullanım ücreti yok. Yeniden üretmek: `scripts/story-voices.py`.
+- [~] **LNG-54** CİHAZ — Hikâyelere ve seviye sınavına gerçekçi insan sesi (Furkan, 2026-12-26: "şu anki ses gerçekçi ve akıcı değil"; çocuk hikâyeleri ve sınav için: "Onları da kaydet").
+  - ✅ 16 yetişkin hikâyesi telefonun sesi yerine açık lisanslı (Apache 2.0) Kokoro-82M modeliyle önceden kaydedildi: masallar `af_heart`, makaleler `af_bella`. Hikâye başına tek ve kesintisiz dosya; çocuk hikâyeleri ve sınavla birlikte toplam yaklaşık 13 MB. Uygulamanın içinde: internet, anahtar ya da kullanım ücreti yok. Yeniden üretmek: `scripts/story-voices.py`.
   - ✅ Okunan cümle kayıtla birlikte işaretlenir (`src/content/stories/timings.json`); "Yavaş" kaydı 0,75 hızda çalar; kelimeye dokununca yine telefonun sesi. Kayıt çalmazsa telefonun sesine geçer.
-  - ✅ Kayıtlar bağımsız bir konuşma tanıyıcıyla metne karşı denetlendi; Hodja, Türkiye, cezve, Cai Lun okunuşları düzeltildi. Hikâye metni değişirse `audio.test.ts` uyarır.
-  - Çocuklar hep aynı (Azure) sesi duyar; bu sesler yalnız yetişkin hikâyelerinde. İstenirse çocuk hikâyeleri ve seviye sınavının dinleme bölümü de aynı yolla kaydedilebilir.
+  - ✅ Kayıtlar bağımsız bir konuşma tanıyıcıyla metne karşı denetlendi; Hodja, Türkiye, cezve, Cai Lun okunuşları düzeltildi. Modele kendi ses işaretleri veriliyor (önceki kayıtlarda "boy", "bye" gibi duyuluyordu). Hikâye metni değişirse `audio.test.ts` uyarır.
+  - ✅ 12 çocuk hikâyesi de kaydedildi (yetişkinlerden daha yavaş). Tek kelimeler, yönergeler ve 2–7 modu Azure sesiyle kalır; hikâyenin içinde kelimeye dokununca da o ses ya da telefonun sesi duyulur.
+  - ✅ Seviye sınavının 21 konuşması kaydedildi: iki kadın ve iki erkek sesi, karşılıklı konuşmada herkes kendi sesiyle. Kayıt çalmazsa telefon okur (`__tests__/levelTestTalk.test.tsx`).
   - Cihazda nasıl test edilir:
     1. Telefonun sessiz anahtarını kapat (sessizdeyken kayıt duyulmaz). Yetişkin profili → Hikâyeler → "The Golden Goose" → Dinle: ses doğal mı, cümle işareti sesle birlikte mi ilerliyor?
     2. Duraklat → Devam et: aynı cümleden sürmeli. Okurken "Yavaş": ses bozulmadan yavaşlamalı.
     3. Uçak modunda dene: ses yine çalmalı. Okurken ekrandan çık: ses kesilmeli.
     4. "The Pot That Had a Baby" ve "Volcanoes": Hodja ve Türkiye kulağa doğru geliyor mu?
+    5. 7–12 profili → Hikâyeler → "The Lion and the Mouse": hız çocuk için uygun mu?
+    6. Ücretsiz seviye sınavı → Dinleme: iki kişi iki ayrı sesle konuşmalı, soru konuşma bitince açılmalı, en çok iki kez dinlenebilmeli.
 
 - [~] **LNG-55** CİHAZ — 7–12 "Oyunlar" sayfasına 5 oyun daha (Furkan, 2026-12-26).
   - ✅ **Balık tut** (kelimeyi dinle, 4 balıktan doğrusunu yakala; yazısı ilk yanlıştan sonra çıkar), **Hazine sandığı** (harfleri bul; 3 yanlıştan sonra bir harf parlar), **Eşini bul** (6 çift hafıza kartı), **Sırayı tekrarla** (2'den 6 kelimeye büyüyen sıra), **Hangisi farklı?** (4 İngilizce kelimeden gruba uymayanı bul; resimler çözünce açılır, neden farklı olduğu söylenir). Süre ve ceza yok.

@@ -1,0 +1,267 @@
+{
+  "l.A1.2": {
+    "duration": 12.02,
+    "starts": [0.0, 1.54, 3.04, 6.78, 8.26, 10.39],
+    "texts": [
+      "What time is it now?",
+      "It's five o'clock.",
+      "The movie starts at seven. Let's meet at six thirty.",
+      "OK. Where?",
+      "At the bus stop near my house.",
+      "Great. See you later!"
+    ]
+  },
+  "l.A1.1": {
+    "duration": 13.24,
+    "starts": [0.0, 3.33, 6.24, 8.73, 11.02],
+    "texts": [
+      "Hello. Can I have two bottles of water, please?",
+      "Yes, of course. Small or big?",
+      "Small, please. And one apple.",
+      "Here you are. Anything else?",
+      "No, thank you. Goodbye."
+    ]
+  },
+  "l.A1.3": {
+    "duration": 13.13,
+    "starts": [0.0, 2.88, 6.18, 7.96, 11.42],
+    "texts": [
+      "Excuse me, where is the post office?",
+      "Go straight ahead and turn left at the bank.",
+      "Turn left at the bank?",
+      "Yes. The post office is next to the park.",
+      "Thank you very much."
+    ]
+  },
+  "l.A2.1": {
+    "duration": 22.71,
+    "starts": [0.0, 2.82, 5.83, 8.12, 14.96, 19.26, 21.42],
+    "texts": [
+      "Hi Sam. Did you have a nice weekend?",
+      "Yes, thanks. I went to the mountains with my sister.",
+      "Oh, nice. Was the weather good?",
+      "On Saturday it was sunny, but on Sunday it rained all day, so we stayed in the hotel and played cards.",
+      "That sounds fun anyway. I just stayed home and cleaned the apartment.",
+      "Well, next time you should come with us.",
+      "I'd love to."
+    ]
+  },
+  "l.A2.2": {
+    "duration": 26.68,
+    "starts": [0.0, 4.18, 8.71, 10.89, 14.17, 18.25, 20.62, 25.25],
+    "texts": [
+      "Good evening, Rosa's Kitchen. This is Anna. How can I help you?",
+      "Hello. I'd like to reserve a table for Friday evening, please.",
+      "Certainly. For how many people?",
+      "Four people. At eight o'clock, if possible.",
+      "I'm sorry, we're full at eight. We have a table at eight thirty.",
+      "That's fine. Can we sit outside?",
+      "Yes, it should be warm, so I'll put you on the patio. What's your name, please?",
+      "Peter Park."
+    ]
+  },
+  "l.A2.3": {
+    "duration": 24.84,
+    "starts": [0.0, 5.0, 9.88, 14.29, 17.98, 22.02],
+    "texts": [
+      "Good morning, everyone. My name is Maria. Welcome to the city tour.",
+      "First, we're going to walk to the old market. It's about ten minutes from here.",
+      "You'll have thirty minutes there to look around and buy something to eat.",
+      "After that, we'll take the boat along the river to the castle.",
+      "Please don't forget your tickets, because you need them on the boat.",
+      "We'll come back here at about one o'clock."
+    ]
+  },
+  "l.B1.1": {
+    "duration": 39.47,
+    "starts": [0.0, 2.71, 7.68, 11.17, 16.72, 22.56, 25.2, 31.17, 35.81],
+    "texts": [
+      "So, have you decided where to go this summer?",
+      "Not yet. I was thinking about the beach, but it gets so crowded in August.",
+      "Why don't you go in June instead? It's quieter and cheaper.",
+      "I can't. My manager has already said I have to take my vacation in August.",
+      "In that case, what about the lakes up north? I went there last year and there were hardly any tourists.",
+      "Really? Is there much to do there, though?",
+      "Well, there's hiking, biking, and you can rent a boat. There isn't much nightlife, if that's what you want.",
+      "No, honestly, I just want some peace and quiet after this year.",
+      "Then it's perfect. I'll send you the name of the place I stayed."
+    ]
+  },
+  "l.B1.2": {
+    "duration": 36.11,
+    "starts": [0.0, 5.52, 10.66, 15.31, 24.15, 28.52, 31.14, 34.4],
+    "texts": [
+      "Attention, please. This is an announcement for passengers traveling to Northbridge.",
+      "The ten fifteen train to Northbridge will now leave from track six, not track two.",
+      "Because of repair work on the line, this train will be about twenty minutes late.",
+      "Passengers who need to change at Elmford for trains to the coast should speak to a station employee, as connecting trains may not wait.",
+      "Free hot drinks are available in the waiting room next to track one.",
+      "Please keep your bags with you at all times.",
+      "We apologize for any inconvenience this may cause.",
+      "Thank you for your patience."
+    ]
+  },
+  "l.B1.3": {
+    "duration": 40.62,
+    "starts": [0.0, 3.69, 10.92, 14.46, 17.1, 22.44, 26.33, 33.55, 35.38, 37.76],
+    "texts": [
+      "Hello, customer service, this is Amy. How can I help?",
+      "Hi. I ordered a jacket from your website two weeks ago. It arrived yesterday, but it's the wrong size.",
+      "I'm sorry about that. Can I have your order number, please?",
+      "Yes, it's four, seven, two, nine, one.",
+      "Thank you. I can see you ordered a medium, but we sent a large. That was our mistake.",
+      "So what should I do? I don't really want to pay to send it back.",
+      "You won't have to. I'll email you a free return label today, and we'll send the medium as soon as we receive the large one.",
+      "How long will that take?",
+      "Usually about five business days.",
+      "OK, that's fine. Thanks for your help."
+    ]
+  },
+  "l.B2.1": {
+    "duration": 54.75,
+    "starts": [0.0, 5.12, 8.17, 13.3, 22.12, 29.17, 37.17, 41.98, 48.59, 53.21],
+    "texts": [
+      "Have you heard that management wants to introduce flexible hours starting next month?",
+      "I have, and to be honest, I have mixed feelings about it.",
+      "Really? I thought you'd be delighted. You're always complaining about the morning traffic.",
+      "Oh, I'd certainly appreciate starting later. My concern is that meetings will be impossible to schedule if everyone's working different hours.",
+      "I think they've thought about that. Apparently there'll be core hours between ten and three, when everyone has to be available.",
+      "Well, that would solve part of the problem. But what about people with clients abroad? They'll end up working longer days, not shorter ones.",
+      "That's a fair point. Maybe they could work something out separately with their team leaders.",
+      "Maybe. I just hope it's not one of those ideas that sounds great on paper and then nobody actually follows.",
+      "We'll see. There's a meeting about it on Thursday, so you could bring it up there.",
+      "I might just do that."
+    ]
+  },
+  "l.B2.2": {
+    "duration": 51.51,
+    "starts": [0.0, 5.57, 11.06, 17.78, 23.5, 26.73, 32.78, 39.55, 43.43],
+    "texts": [
+      "Most of us know we should sleep more, but fewer people realize how much the timing of sleep matters.",
+      "Our bodies follow an internal clock that runs on a cycle of roughly twenty-four hours.",
+      "Light is the main signal that keeps this clock on time, which is why bright screens late at night can be a problem.",
+      "They tell the brain that it's still daytime, so we feel alert just when we should be getting ready for sleep.",
+      "Interestingly, the clock isn't the same for everyone.",
+      "Some people are naturally early risers, while others genuinely function better later in the day.",
+      "Teenagers, for example, tend to shift toward later sleep times, and that's biological, not simply laziness.",
+      "So if you want to improve your sleep, the advice is fairly simple.",
+      "Get plenty of daylight in the morning, keep your evenings dim, and try to go to bed at roughly the same time every night, even on weekends."
+    ]
+  },
+  "l.B2.3": {
+    "duration": 44.09,
+    "starts": [0.0, 2.85, 6.55, 8.84, 15.42, 18.5, 23.71, 30.25, 36.0, 39.73],
+    "texts": [
+      "So, are you still thinking of buying an apartment?",
+      "I was, but I'm starting to wonder whether it's worth it right now.",
+      "Why? You've been saving for years.",
+      "I know, but if I buy, I'll be tied to this city, and there's a chance my company will move me abroad next year.",
+      "Couldn't you just rent the apartment out if that happened?",
+      "In theory, yes. But dealing with tenants from another country sounds like a nightmare.",
+      "Fair enough. Although renting isn't exactly cheap either. You're basically paying someone else's mortgage.",
+      "That's what my parents keep telling me. Still, I'd rather wait until I know where I'll be living.",
+      "Makes sense. There's no point rushing into something that big.",
+      "Exactly. If the move doesn't happen, I'll start looking again in the spring."
+    ]
+  },
+  "l.C1.1": {
+    "duration": 71.11,
+    "starts": [0.0, 6.38, 11.91, 19.22, 25.53, 28.98, 34.2, 41.91, 47.53, 52.35, 59.16, 64.53],
+    "texts": [
+      "Last week we looked at how memories are formed, so today I want to turn to the question of why we forget.",
+      "The traditional view was that memories simply fade over time, rather like ink on old paper.",
+      "That idea, sometimes called decay theory, has a certain intuitive appeal, but it's surprisingly difficult to test.",
+      "After all, if you wait a month before recalling something, a great many other things have happened in that month as well.",
+      "Which brings us to the main alternative: interference.",
+      "The idea here is that memories don't so much disappear as compete with one another.",
+      "New information can make older information harder to retrieve, and, equally, old habits can get in the way of new learning.",
+      "Anyone who has changed their phone number and kept typing the old one will know exactly what I mean.",
+      "Now, I should stress that these two explanations aren't mutually exclusive.",
+      "Most researchers today would argue that both play a role, alongside factors such as stress and lack of sleep.",
+      "What has become clear, though, is that forgetting isn't necessarily a failure of the system.",
+      "In many ways, it's what allows us to focus on what's relevant, rather than being overwhelmed by detail."
+    ]
+  },
+  "l.C1.2": {
+    "duration": 72.46,
+    "starts": [0.0, 11.24, 17.72, 19.33, 32.47, 39.8, 48.96, 54.3, 64.98, 68.21],
+    "texts": [
+      "I'll be honest: I think the case for car-free city centers is overwhelming. Air quality improves, streets become safer, and people actually spend more time in local stores.",
+      "I don't dispute the air quality figures. What concerns me is who these plans are really designed for.",
+      "Meaning what, exactly?",
+      "Meaning that it's all very well for people who live downtown and can walk everywhere. But for someone who's elderly, or who lives on the edge of the city with poor public transportation, a ban can effectively cut them off.",
+      "That's precisely why any ban has to go hand in hand with better buses and exemptions for disabled drivers.",
+      "In principle, I'd agree. In practice, the restrictions tend to arrive first, and the improvements to transportation arrive years later, if at all.",
+      "So your objection is really to the way it's carried out, rather than to the idea itself.",
+      "I suppose that's a fair summary. I'm not defending traffic jams. I'm just wary of policies that look progressive but quietly push the costs onto the people with the least say.",
+      "Well, I think on that point we're closer than it might seem.",
+      "Perhaps, though I suspect we'd still disagree about how fast to move."
+    ]
+  },
+  "l.C1.3": {
+    "duration": 55.87,
+    "starts": [0.0, 5.8, 10.14, 14.73, 19.49, 25.3, 30.9, 37.85, 42.41, 49.83, 53.44],
+    "texts": [
+      "Right, thanks for coming, everyone. I know this isn't the most enjoyable meeting to be called to.",
+      "As you're all aware, we've decided not to continue with the new booking app.",
+      "I want to be clear from the outset that this is not about finding someone to blame.",
+      "The team worked incredibly hard, and a lot of what was built is genuinely good.",
+      "The problem, frankly, was that we never properly checked whether customers wanted what we were building.",
+      "We spent eight months on features that, when we finally tested them, people simply didn't use.",
+      "So what I'd like to do today is go through the timeline together and identify the points where we could have caught that earlier.",
+      "Not to dwell on it, but so that the next project doesn't fall into the same trap.",
+      "And I'd encourage you to be candid. If you raised concerns at the time and felt they weren't listened to, I want to hear that too.",
+      "Including if those concerns were about decisions I made.",
+      "Right, let's start with the planning stage."
+    ]
+  },
+  "l.C2.1": {
+    "duration": 48.79,
+    "starts": [0.0, 3.48, 9.49, 15.08, 23.84, 25.69, 34.63, 37.39, 42.35, 44.76],
+    "texts": [
+      "So, how's life on the other side? Do you miss the courtroom?",
+      "Miss it? I'd sooner have my teeth pulled. Though I'll admit the first few months were a baptism of fire.",
+      "I can imagine. Going from law to running a bakery isn't exactly a sideways step.",
+      "No. I'd assumed the baking would be the hard part. Turns out that's the easy part. It's the suppliers and the paperwork that drive me up the wall.",
+      "Out of the frying pan, then?",
+      "Not quite. The hours are punishing, but at least they're my hours. When things go wrong now, I've only got myself to blame, which is oddly liberating.",
+      "And financially? I don't want to pry, but...",
+      "Let's just say I won't be retiring early. But money was never really the point.",
+      "Well, you certainly look happier for it.",
+      "Ask me again after the summer rush, and you might get a different answer."
+    ]
+  },
+  "l.C2.2": {
+    "duration": 76.05,
+    "starts": [0.0, 8.74, 16.22, 21.24, 32.8, 43.72, 48.62, 55.33, 64.39, 70.08],
+    "texts": [
+      "There's a well-worn observation that people are terrible at judging risk, and, like most well-worn observations, it's about half true.",
+      "Yes, we fret about shark attacks and think nothing of driving to the beach, which is statistically far more dangerous.",
+      "But to put that down to plain stupidity is to miss what's actually going on.",
+      "Our sense of danger isn't a calculator. It's tuned to how vivid a threat is, how much control we feel we have, and whether the harm would be sudden or spread out over time.",
+      "Driving feels manageable because we're the ones holding the wheel. A shark, by contrast, is the stuff of nightmares precisely because there's nothing you can do about it.",
+      "None of which is to say our instincts are a reliable guide. They're not.",
+      "The point is that if you want to change how people behave, bombarding them with figures rarely cuts it.",
+      "Campaigns that simply quote statistics tend to fall flat, whereas a single, well-told story can shift behavior almost overnight.",
+      "That's uncomfortable for those of us who'd like to believe that good data speaks for itself.",
+      "It doesn't. It needs an interpreter, and more often than not, that interpreter is a story."
+    ]
+  },
+  "l.C2.3": {
+    "duration": 49.87,
+    "starts": [0.0, 2.88, 8.15, 9.23, 19.2, 23.09, 26.88, 34.23, 38.54, 41.83, 48.66],
+    "texts": [
+      "Have you had a chance to look at Daniel's report yet?",
+      "I've skimmed it. Well, I tried to. I got as far as the summary and needed to lie down.",
+      "That bad?",
+      "It's not that it's wrong, exactly. He's just taken forty pages to say what could have been said in four, and buried the one really useful finding on page thirty-one.",
+      "The part about customer complaints doubling after the system change?",
+      "That's the one. Which, frankly, should have been the headline, not a footnote.",
+      "To be fair to him, I think he was told to keep it low-key. Nobody upstairs wants to admit the new system was a mistake.",
+      "Ah. So it's less a case of poor writing and more a case of strategic burial.",
+      "I wouldn't put it quite like that in the meeting, if I were you.",
+      "Don't worry, I'll be the soul of diplomacy. I'll merely suggest we might want to move page thirty-one up a bit.",
+      "Very subtle."
+    ]
+  }
+}

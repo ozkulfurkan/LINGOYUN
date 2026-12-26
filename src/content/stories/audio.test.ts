@@ -7,11 +7,11 @@ import { narrationOf } from './audio';
 import { storiesFor } from './index';
 import timings from './timings.json';
 
-const adult = storiesFor('tr-en', 'adult');
+const stories = [...storiesFor('tr-en', 'adult'), ...storiesFor('tr-en', 'kid')];
 const FOLDER = path.join(__dirname, '../../../assets/audio/stories');
 
 describe('recorded stories', () => {
-  it.each(adult.map((s) => [s.id, s] as const))(
+  it.each(stories.map((s) => [s.id, s] as const))(
     '%s says exactly its text (else run scripts/story-voices.py again)',
     (id, story) => {
       const { texts, starts, duration } = timings[id as keyof typeof timings];
@@ -25,11 +25,11 @@ describe('recorded stories', () => {
   );
 
   it('ships a file for every story and nothing else', () => {
-    expect(fs.readdirSync(FOLDER).sort()).toEqual(adult.map((s) => `${s.id}.m4a`).sort());
+    expect(fs.readdirSync(FOLDER).sort()).toEqual(stories.map((s) => `${s.id}.m4a`).sort());
   });
 
-  it('has none for a story the phone reads', () => {
-    expect(narrationOf('kid.tortoise_hare')).toBeNull();
+  it('has none for an unknown story: the phone reads it', () => {
+    expect(narrationOf('kid.not_there')).toBeNull();
     expect(narrationOf('toString')).toBeNull();
   });
 });

@@ -12,6 +12,7 @@ import { Screen } from '@/components/Screen';
 import { SecondaryButton } from '@/components/SecondaryButton';
 import { ThemedText } from '@/components/ThemedText';
 import { examBank } from '@/content/exam';
+import { talkNarration } from '@/content/exam/audio';
 import {
   answerExam,
   beginSection,
@@ -34,13 +35,13 @@ import { defaultCourseId } from '@/features/onboarding/flow';
 import { seededRng } from '@/features/quiz/rng';
 import { goHome } from '@/lib/goHome';
 import { levelName } from '@/lib/levelName';
-import { readAloud, stopSpeaking } from '@/lib/speech';
+import { narrate, readAloud, stopSpeaking } from '@/lib/speech';
 import { saveExamRecord } from '@/storage/exam';
 import { space, stroke, touchTarget, useTheme } from '@/theme';
 
 /**
- * Pitches of a talk's speakers in order of first line: the phone has one
- * voice, so the second speaker is read lower to tell them apart.
+ * Pitches of a talk's speakers in order of first line, for when the recording
+ * cannot play: the phone has one voice, so the second speaker is read lower.
  */
 const SPEAKER_PITCHES = [1.1, 0.75] as const;
 
@@ -233,14 +234,20 @@ function Talk({
   const play = () => {
     setPlaying(true);
     setPlays((n) => n + 1);
-    readAloud(
-      passage.lines.map((l) => ({
-        text: l.text,
-        language: target,
-        pitch: speakerPitch(passage, l.speaker),
-      })),
-      { onDone: () => setPlaying(false) },
-    );
+    const onDone = () => setPlaying(false);
+    /** Read by the phone: a talk without a recording, or when it cannot play. */
+    const playByPhone = (from: number) =>
+      readAloud(
+        passage.lines.slice(from).map((l) => ({
+          text: l.text,
+          language: target,
+          pitch: speakerPitch(passage, l.speaker),
+        })),
+        { onDone },
+      );
+    const narration = talkNarration(passage.id);
+    if (narration) narrate(narration, { onDone, onFail: playByPhone });
+    else playByPhone(0);
   };
   return (
     <>
