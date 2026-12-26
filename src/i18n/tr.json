@@ -404,5 +404,18 @@
     "back": "Geri",
     "shadow": "Gölgesini bul!",
     "balloon": "Balonu patlat!"
+  },
+  "match": {
+    "title": "Eşleri bul",
+    "selected": "Seçildi",
+    "done": "Eşi bulundu",
+    "tryAgain": "Bu ikisi eş değil, tekrar dene."
+  },
+  "blank": {
+    "hint": {
+      "en": "Boşluğa İngilizce hangi kelime gelir?",
+      "tr": "Boşluğa Türkçe hangi kelime gelir?"
+    },
+    "gap": " boşluk "
   }
 }

@@ -1,7 +1,9 @@
 import type { ContentBundle, Theme, ThemeTier } from '@/content';
 import { getEntry } from '@/content/query';
 import { findCourse, type CourseId } from '@/features/languages';
+import { buildBlank, type BlankItem } from '@/features/games/blank';
 import { buildTypingItem, type TypingItem } from '@/features/games/free-typing/round';
+import { buildMatch, type MatchBoard } from '@/features/games/match';
 import { buildPuzzle, type Puzzle } from '@/features/games/letter-order/puzzle';
 import { DECOYS } from '@/features/games/sentence-builder/round';
 import { buildSentencePuzzle, type SentencePuzzle } from '@/features/games/sentence-builder/puzzle';
@@ -16,13 +18,19 @@ export const EXAM_STEP = STEP_COUNT - 1;
 export const WORDS_PER_STEP = 10;
 /** Words of the step typed in English after their multiple choice (letters for kids). */
 export const TYPING_PER_STEP = 3;
-export const LISTEN_PER_STEP = 3;
+export const LISTEN_PER_STEP = 2;
+/** One board of tap-the-pairs after the words (LNG-48). */
+export const MATCH_PER_STEP = 1;
+/** Sentence slots: one gap to fill (when a sentence has a taught word), the rest built from blocks. */
 export const SENTENCES_PER_STEP = 2;
-/** 10 + 3 + 3 + 2. */
+/** 10 + 3 + 2 + 1 + 2. */
 export const QUESTIONS_PER_STEP =
-  WORDS_PER_STEP + TYPING_PER_STEP + LISTEN_PER_STEP + SENTENCES_PER_STEP;
+  WORDS_PER_STEP + TYPING_PER_STEP + LISTEN_PER_STEP + MATCH_PER_STEP + SENTENCES_PER_STEP;
 
-/** The exam: 7 words (3 with letter tiles) + 5 typed + 3 listening + 3 sentences = 18. */
+/**
+ * The exam: 7 words (3 with letter tiles) + 5 typed + 2 listening + 1 pairs
+ * board + 3 sentences = 18.
+ */
 export const EXAM_WORDS = 7;
 export const EXAM_LETTER_QUESTIONS = 3;
 export const EXAM_TYPING = 5;
@@ -36,13 +44,17 @@ export const DIFFICULTIES: readonly Difficulty[] = [1, 2, 3];
  * heard (text hidden), options in Turkish. letters: spell the word with tiles.
  * typing: write the English word for the Turkish prompt (adults).
  * sentence: rebuild the English sentence from word blocks.
+ * match: tap English words and their Turkish meanings in pairs.
+ * blank: pick the word missing from an English sentence.
  */
 export type StepItem =
   | { kind: 'choice'; conceptId: string; question: Question }
   | { kind: 'listen'; conceptId: string; question: Question }
   | { kind: 'letters'; conceptId: string; puzzle: Puzzle }
   | { kind: 'typing'; conceptId: string; item: TypingItem }
-  | { kind: 'sentence'; conceptId: string; puzzle: SentencePuzzle };
+  | { kind: 'sentence'; conceptId: string; puzzle: SentencePuzzle }
+  | { kind: 'match'; conceptId: string; board: MatchBoard }
+  | { kind: 'blank'; conceptId: string; item: BlankItem };
 
 /** The ten new words of a teaching step (fewer when the theme is short). */
 export function stepWords(theme: Theme, stepIndex: number): string[] {
@@ -210,6 +222,15 @@ export function buildStep(input: BuildInput): StepItem[] {
     return puzzle ? { kind: 'sentence', conceptId, puzzle } : null;
   };
 
+  const match = (ids: readonly string[]): StepItem | null => {
+    const board = buildMatch({ bundle, courseId, conceptIds: shuffle(ids, rng), rng });
+    return board ? { kind: 'match', conceptId: board.pairs[0].conceptId, board } : null;
+  };
+  const blank = (conceptId: string): StepItem | null => {
+    const item = buildBlank({ bundle, courseId, sentenceId: conceptId, wordIds: taught, rng });
+    return item ? { kind: 'blank', conceptId, item } : null;
+  };
+
   const items: StepItem[] = [];
   const push = (item: StepItem | null) => item && items.push(item);
   const count = (...kinds: StepItem['kind'][]) =>
@@ -231,7 +252,10 @@ export function buildStep(input: BuildInput): StepItem[] {
     } else push(choice(id, 'choice'));
   }
 
-  // 3. Typing: words already met, written in English (letter tiles for kids).
+  // 3. Pairs: the words just met, tapped with their meanings.
+  push(match(words));
+
+  // 4. Typing: words already met, written in English (letter tiles for kids).
   let typedSoFar = 0;
   for (const id of typed) {
     if (typedSoFar >= typingCount) break;
@@ -242,22 +266,29 @@ export function buildStep(input: BuildInput): StepItem[] {
     }
   }
 
-  // 4. Listening: words of the step again, heard only.
+  // 5. Listening: words of the step again, heard only.
   const listenCount = LISTEN_PER_STEP - reviewWords;
   for (const id of shuffle(words, rng)) {
     if (count('listen') >= listenCount) break;
     push(choice(id, 'listen'));
   }
 
-  // 5. Sentences: the step's own, then any other of the theme's tier, then the band.
+  // 6. Sentences: the step's own, then any other of the theme's tier, then the band.
+  // One of them is a gap to fill, in the first sentence that holds a taught word.
   const ownStart = (exam ? Math.floor(rng() * 4) : stepIndex) * SENTENCES_PER_STEP;
   const ordered = [
     ...sentencePool.slice(ownStart),
     ...shuffle(sentencePool.slice(0, ownStart), rng),
   ].filter((id) => !wrongSentences.includes(id));
+  if (count('sentence') < sentenceCount) {
+    for (const id of ordered) {
+      if (push(blank(id))) break;
+    }
+  }
+  const gapId = items.find((i) => i.kind === 'blank')?.conceptId;
   for (const id of ordered) {
-    if (count('sentence') >= sentenceCount) break;
-    push(sentence(id));
+    if (count('sentence', 'blank') >= sentenceCount) break;
+    if (id !== gapId) push(sentence(id));
   }
 
   return items.slice(0, QUESTIONS_PER_STEP);

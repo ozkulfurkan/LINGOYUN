@@ -18,6 +18,7 @@ import {
   isRefilled,
   isStepPassed,
   LISTEN_PER_STEP,
+  MATCH_PER_STEP,
   missCurrent,
   nextQuestion,
   parsePathProgress,
@@ -61,8 +62,8 @@ const build = (overrides: Partial<Parameters<typeof buildStep>[0]> = {}) =>
     rng: seededRng(1),
     ...overrides,
   });
-const count = (items: StepItem[], kind: StepItem['kind']) =>
-  items.filter((i) => i.kind === kind).length;
+const count = (items: StepItem[], ...kinds: StepItem['kind'][]) =>
+  items.filter((i) => kinds.includes(i.kind)).length;
 
 describe('learning path content', () => {
   it('orders themes from easy to hard, starting with greetings', () => {
@@ -80,7 +81,7 @@ describe('learning path content', () => {
 
 describe('buildStep', () => {
   it.each([0, 1, 2, 3])(
-    'step %i has 18 questions: 10 words, 3 typed, 3 listening, 2 sentences',
+    'step %i has 18 questions: 10 words, 3 typed, 1 pairs board, 2 listening, 2 sentences',
     (step) => {
       const items = build({ stepIndex: step });
       expect(items).toHaveLength(QUESTIONS_PER_STEP);
@@ -88,7 +89,9 @@ describe('buildStep', () => {
       expect(count(items, 'choice')).toBe(10);
       expect(count(items, 'typing')).toBe(TYPING_PER_STEP);
       expect(count(items, 'listen')).toBe(LISTEN_PER_STEP);
-      expect(count(items, 'sentence')).toBe(SENTENCES_PER_STEP);
+      expect(count(items, 'match')).toBe(MATCH_PER_STEP);
+      expect(count(items, 'sentence', 'blank')).toBe(SENTENCES_PER_STEP);
+      expect(count(items, 'blank')).toBe(1);
     },
   );
 
@@ -140,7 +143,7 @@ describe('buildStep', () => {
     expect(items).toHaveLength(QUESTIONS_PER_STEP);
     // The missed word takes a listening slot, the missed sentence a sentence slot.
     expect(count(items, 'listen')).toBe(LISTEN_PER_STEP - 1);
-    expect(count(items, 'sentence')).toBe(SENTENCES_PER_STEP);
+    expect(count(items, 'sentence', 'blank')).toBe(SENTENCES_PER_STEP);
   });
 
   it('builds an exam from every taught word, with letter tiles and typing', () => {
@@ -148,9 +151,10 @@ describe('buildStep', () => {
     expect(items).toHaveLength(QUESTIONS_PER_STEP);
     expect(count(items, 'letters')).toBeGreaterThan(0);
     expect(count(items, 'typing')).toBe(EXAM_TYPING);
-    expect(count(items, 'sentence')).toBe(EXAM_SENTENCES);
+    expect(count(items, 'sentence', 'blank')).toBe(EXAM_SENTENCES);
+    expect(count(items, 'match')).toBe(MATCH_PER_STEP);
     const taught = new Set(restaurant.words);
-    for (const i of items.filter((x) => x.kind !== 'sentence')) {
+    for (const i of items.filter((x) => x.kind !== 'sentence' && x.kind !== 'blank')) {
       expect(taught.has(i.conceptId)).toBe(true);
     }
   });
@@ -207,6 +211,26 @@ describe('buildStep', () => {
             expect(item.puzzle.words.length).toBeLessThanOrEqual(12);
           }
         }
+      }
+    }
+  });
+
+  it('puts a pairs board of the step words right after them', () => {
+    const items = build({ stepIndex: 1 });
+    const at = items.findIndex((i) => i.kind === 'match');
+    const words = new Set(stepWords(restaurant, 1));
+    const item = items[at];
+    if (item?.kind !== 'match') throw new Error('no pairs board');
+    expect(items.slice(0, at).every((i) => i.kind === 'choice')).toBe(true);
+    for (const p of item.board.pairs) expect(words.has(p.conceptId)).toBe(true);
+  });
+
+  it('fills a gap with a word taught in the theme so far', () => {
+    for (let seed = 1; seed <= 5; seed++) {
+      const items = build({ stepIndex: 1, rng: seededRng(seed) });
+      const taught = new Set(restaurant.words.slice(0, 20));
+      for (const i of items) {
+        if (i.kind === 'blank') expect(taught.has(i.item.wordId)).toBe(true);
       }
     }
   });

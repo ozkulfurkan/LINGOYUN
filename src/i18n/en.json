@@ -404,5 +404,18 @@
     "back": "Back",
     "shadow": "Find its shadow!",
     "balloon": "Pop the balloon!"
+  },
+  "match": {
+    "title": "Find the pairs",
+    "selected": "Selected",
+    "done": "Pair found",
+    "tryAgain": "Those two are not a pair, try again."
+  },
+  "blank": {
+    "hint": {
+      "en": "Which English word fills the gap?",
+      "tr": "Which Turkish word fills the gap?"
+    },
+    "gap": " blank "
   }
 }
