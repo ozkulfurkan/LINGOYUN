@@ -1,25 +1,2 @@
-# name|family|route|appearance|seconds|tap (accessibility text, optional)
-01-kid-map|kid||light|6|
-02-adult-map|adult||light|6|
-03-adult-map-dark|adult||dark|6|
-04-mini-home|mini||light|6|
-05-mini-game|mini|/play/mini?world=animals|light|7|
-06-mini-game-b|mini|/play/mini?world=produce|light|7|
-07-reader-game|reader|/play/mini?world=animals|light|7|
-08-album|mini|/album?world=animals|light|6|
-09-kid-story|kid|/stories/read?id=kid.tortoise_hare|light|6|Dinle
-10-kid-stories|kid|/stories|light|6|
-11-adult-story|adult|/stories/read?id=adult.crow_pitcher|light|6|Dinle
-12-kid-games|kid|/games|light|6|
-13-fishing|kid|/play/fishing|light|6|
-14-stones|kid|/play/stepping-stones|light|6|
-15-treasure|kid|/play/treasure|light|6|
-16-kid-step|kid|/play/step?theme=5&step=1|light|6|
-17-adult-step|adult|/play/step?theme=5&step=1|light|6|
-18-adult-step-dark|adult|/play/step?theme=5&step=2|dark|6|
-19-grammar|adult|/grammar|light|6|
-20-grammar-topic|adult|/grammar/topic?id=adult.to_be|light|6|
-21-level-test|adult|/level-test|light|6|
-22-paywall|fresh|/paywall|light|20|
-23-sentence|kid|/play/sentence-builder|light|6|
-24-kid-map-low|kid||light|6|
+# name|family|route|appearance|seconds|tap (accessibility text) or SWIPE, optional
+22-paywall|fresh|/paywall|light|20|SWIPE
