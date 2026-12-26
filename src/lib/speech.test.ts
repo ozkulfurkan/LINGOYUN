@@ -1,6 +1,6 @@
 import * as Speech from 'expo-speech';
 
-import { clipFor, speakSequence, stopSpeaking } from './speech';
+import { clipFor, readAloud, speakSequence, stopSpeaking } from './speech';
 
 jest.mock('expo-speech', () => ({
   speak: jest.fn((_text: string, options?: { onDone?: () => void }) => options?.onDone?.()),
@@ -114,5 +114,36 @@ describe('speakSequence', () => {
     players[0].listener?.({ didJustFinish: true });
     await flush();
     expect(spoken()).toEqual([]);
+  });
+});
+
+describe('readAloud', () => {
+  it('reports each part as it starts, then the end', async () => {
+    const started: number[] = [];
+    const done = jest.fn();
+    readAloud(
+      [
+        { text: 'One.', language: 'en' },
+        { text: 'Two.', language: 'en' },
+      ],
+      { onPart: (i) => started.push(i), onDone: done },
+    );
+    await flush();
+    await flush();
+    expect(started).toEqual([0, 1]);
+    expect(spoken()).toEqual(['One.', 'Two.']);
+    expect(done).toHaveBeenCalledTimes(1);
+  });
+
+  it('reads slowly through the phone, and stopping skips the end', async () => {
+    jest.mocked(Speech.speak).mockImplementationOnce(() => undefined);
+    const done = jest.fn();
+    readAloud([{ text: 'apple', language: 'en' }], { slow: true, onDone: done });
+    await flush();
+    expect(jest.mocked(Speech.speak).mock.calls[0][1]).toMatchObject({ rate: 0.5 });
+    expect(played).toEqual([]);
+    stopSpeaking();
+    await flush();
+    expect(done).not.toHaveBeenCalled();
   });
 });

@@ -1,5 +1,11 @@
-import type { ReactNode } from 'react';
-import { KeyboardAvoidingView, ScrollView, StyleSheet, View } from 'react-native';
+import type { ReactNode, RefObject } from 'react';
+import {
+  KeyboardAvoidingView,
+  ScrollView,
+  StyleSheet,
+  View,
+  type ScrollViewInstance,
+} from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { space, useTheme } from '@/theme';
@@ -11,11 +17,15 @@ type Props = {
   footer?: ReactNode;
   /** Runs edge to edge above the scrolling content. */
   hero?: ReactNode;
+  /** Drawn over the whole screen, e.g. a word bubble; touches pass through empty space. */
+  overlay?: ReactNode;
+  /** Lets a screen scroll its body, e.g. to the sentence being read. */
+  scrollRef?: RefObject<ScrollViewInstance | null>;
   children: ReactNode;
 };
 
 /** Page frame: themed background, safe areas, scrolling body, fixed footer. */
-export function Screen({ footer, hero, children }: Props) {
+export function Screen({ footer, hero, overlay, scrollRef, children }: Props) {
   const { colors } = useTheme();
   return (
     <View style={[styles.fill, { backgroundColor: colors.background }]}>
@@ -27,6 +37,7 @@ export function Screen({ footer, hero, children }: Props) {
             resize for the keyboard on Android either: padding works on both. */}
         <KeyboardAvoidingView behavior="padding" style={styles.fill}>
           <ScrollView
+            ref={scrollRef}
             style={styles.fill}
             contentContainerStyle={styles.content}
             keyboardShouldPersistTaps="handled"
@@ -37,6 +48,11 @@ export function Screen({ footer, hero, children }: Props) {
           {footer ? <View style={styles.footer}>{footer}</View> : null}
         </KeyboardAvoidingView>
       </SafeAreaView>
+      {overlay ? (
+        <View style={StyleSheet.absoluteFill} pointerEvents="box-none">
+          {overlay}
+        </View>
+      ) : null}
     </View>
   );
 }

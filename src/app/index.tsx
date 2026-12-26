@@ -1,10 +1,11 @@
 import { Redirect, router, useFocusEffect } from 'expo-router';
-import { useCallback, useState } from 'react';
+import { useCallback, useState, type ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 import { StyleSheet, useWindowDimensions, View } from 'react-native';
 
 import { CHARACTERS } from '@/components/art/characters';
 import { WordPicture } from '@/components/art/words/WordPicture';
+import { GrammarBadge } from '@/components/GrammarBadge';
 import { RiverHero, SettingsIcon } from '@/components/illustrations';
 import { AlbumIcon } from '@/components/mini/MiniParts';
 import { PressScale } from '@/components/PressScale';
@@ -15,10 +16,12 @@ import { SecondaryButton } from '@/components/SecondaryButton';
 import { ThemedText } from '@/components/ThemedText';
 import { pathOf } from '@/content';
 import { content } from '@/content/bundle';
+import { grammarTopics } from '@/content/grammar';
 import { miniCanStart, miniWorlds } from '@/features/games/mini';
 import { dailyReviewConcepts } from '@/features/games/multiple-choice/round';
 import { findCourse, isLanguageCode } from '@/features/languages';
 import { themeNodes } from '@/features/map';
+import { badgeCount } from '@/features/grammar';
 import { onboardingStep } from '@/features/onboarding/flow';
 import {
   getActiveProfile,
@@ -30,8 +33,10 @@ import { visibleStreak } from '@/features/progress';
 import { localDay } from '@/features/srs';
 import { canPlay } from '@/features/subscription';
 import { speakSequence } from '@/lib/speech';
-import { themeName } from '@/lib/themeName';
+import { levelName } from '@/lib/levelName';
+import { themeLabel, themeName } from '@/lib/themeName';
 import { useAccess } from '@/lib/useAccess';
+import { loadGrammar } from '@/storage/grammar';
 import { loadPath } from '@/storage/path';
 import { loadProgress } from '@/storage/progress';
 import { loadDeck } from '@/storage/srs';
@@ -214,12 +219,22 @@ function MapHome({ profile, profileType }: MapHomeProps) {
     const today = localDay(new Date());
     return {
       path,
-      nodes: themeNodes(themes, path.themeIndex, deck, (theme, n) => themeName(t, theme, n)),
+      nodes: themeNodes(
+        themes,
+        path.themeIndex,
+        deck,
+        (theme, n) => themeName(t, theme, n),
+        (theme) => themeLabel(t, theme),
+      ),
       gems: progress.gems,
       streak: visibleStreak(progress.streak, today),
       reviews: dailyReviewConcepts(content, deck, today).length,
+      badges: badgeCount(
+        loadGrammar(profile.id, profile.courseId),
+        grammarTopics(profile.courseId, profileType),
+      ),
     };
-  }, [profile, themes, t]);
+  }, [profile, profileType, themes, t]);
   const [data, setData] = useState(read);
   const [selected, setSelected] = useState<number | null>(null);
   useFocusEffect(useCallback(() => setData(read()), [read]));
@@ -278,6 +293,25 @@ function MapHome({ profile, profileType }: MapHomeProps) {
         <SettingsButton />
       </View>
       <ReviewCard count={data.reviews} />
+      <View style={styles.links}>
+        <LinkCard
+          title={t('grammar.open')}
+          detail={t('grammar.badges', {
+            count: data.badges,
+            total: grammarTopics(profile.courseId, profileType).length,
+          })}
+          icon={
+            <GrammarBadge label="Aa" earned={data.badges > 0} passed={Math.min(4, data.badges)} />
+          }
+          onPress={() => router.push('/grammar')}
+        />
+        <LinkCard
+          title={t('stories.open')}
+          detail={t('stories.home')}
+          icon={<GrammarBadge label="Abc" earned={false} passed={0} />}
+          onPress={() => router.push('/stories')}
+        />
+      </View>
       {selected !== null && themes[selected] ? (
         <ThemeCard
           name={themeName(t, themes[selected], selected + 1)}
@@ -285,7 +319,12 @@ function MapHome({ profile, profileType }: MapHomeProps) {
           onOpen={() => open(selected)}
         />
       ) : null}
-      <RiverMap nodes={data.nodes} shortLabel={(l) => l} onSelect={setSelected} />
+      <RiverMap
+        nodes={data.nodes}
+        shortLabel={(l) => l}
+        onSelect={setSelected}
+        bandLabel={(band) => levelName(t, band)}
+      />
     </Screen>
   );
 }
@@ -400,6 +439,44 @@ function ReviewCard({ count }: { count: number }) {
   );
 }
 
+/** A card on the home screen that opens another part of the app. */
+function LinkCard({
+  title,
+  detail,
+  icon,
+  onPress,
+}: {
+  title: string;
+  detail: string;
+  icon: ReactNode;
+  onPress: () => void;
+}) {
+  const { colors, radii, elevation } = useTheme();
+  return (
+    <PressScale
+      accessibilityRole="button"
+      accessibilityLabel={`${title}, ${detail}`}
+      onPress={onPress}
+      style={[
+        styles.review,
+        styles.grammar,
+        {
+          backgroundColor: colors.surface,
+          borderColor: colors.border,
+          borderRadius: radii.md,
+          boxShadow: elevation.surface ?? undefined,
+        },
+      ]}
+    >
+      {icon}
+      <View style={styles.grow}>
+        <ThemedText variant="option">{title}</ThemedText>
+        <ThemedText color="textMuted">{detail}</ThemedText>
+      </View>
+    </PressScale>
+  );
+}
+
 /** Opens settings through the parental gate (kids-ux skill). */
 function SettingsButton() {
   const { t } = useTranslation();
@@ -448,6 +525,14 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
     borderWidth: stroke.thin,
+  },
+  links: {
+    gap: space.md,
+  },
+  grammar: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: space.md,
   },
   review: {
     gap: space.sm,

@@ -75,7 +75,15 @@
     }
   },
   "levels": {
-    "numbered": "Seviye {{number}}"
+    "numbered": "Seviye {{number}}",
+    "named": "{{band}} · {{name}}",
+    "cefr": {
+      "A1": "Başlangıç",
+      "A2": "Temel",
+      "B1": "Orta",
+      "B2": "İleri orta",
+      "C1": "İleri"
+    }
   },
   "placement": {
     "progress": "{{current}} / {{total}}",
@@ -431,5 +439,60 @@
       "tr": "Boşluğa Türkçe hangi kelime gelir?"
     },
     "gap": " boşluk "
+  },
+  "grammar": {
+    "open": "Gramer",
+    "title": "Gramer",
+    "badges": "{{count}} / {{total}} rozet",
+    "new": "Yeni",
+    "started": "{{passed}} / 4 kademe",
+    "badge": "Rozet kazanıldı",
+    "lesson": "Konu anlatımı",
+    "exams": "Sınavlar",
+    "level": "{{n}}. kademe",
+    "levelDone": "{{n}}. kademe: geçildi",
+    "levelOpen": "{{n}}. kademe: başla",
+    "levelLocked": "{{n}}. kademe: kilitli",
+    "examples": "Örnekler",
+    "listen": "Örneği dinle",
+    "progress": "Soru {{current}} / {{total}}",
+    "ask": {
+      "gap": "Boşluğa hangisi gelir?",
+      "correct": "Hangi cümle doğru?",
+      "translate": "Doğru çevirisi hangisi?"
+    },
+    "result": {
+      "passed": "Kademeyi geçtin!",
+      "failed": "Biraz daha çalışalım",
+      "score": "{{right}} / {{total}} doğru",
+      "need": "Geçmek için {{count}} doğru gerekiyor.",
+      "badge": "Yeni rozet: {{title}}",
+      "next": "Sonraki kademe",
+      "retry": "Tekrar dene",
+      "back": "Konuya dön"
+    },
+    "home": "Gramer konuları ve rozetler"
+  },
+  "stories": {
+    "open": "Hikâyeler",
+    "title": "Hikâyeler",
+    "home": "Dinle, oku, dokun: anlamı çıksın",
+    "tales": "Masallar",
+    "articles": "Makaleler",
+    "all": "Hepsi",
+    "read": "Okundu",
+    "sentences": "{{count}} cümle",
+    "play": "Dinle",
+    "pause": "Durdur",
+    "resume": "Devam et",
+    "again": "Baştan dinle",
+    "slow": "Yavaş",
+    "normal": "Normal hız",
+    "tapHint": "Bir kelimeye dokun, anlamını gör. Cümleye basılı tut, çevirisini gör.",
+    "translation": "Çevirisi",
+    "noMeaning": "Bu kelime için anlam yok.",
+    "listenWord": "Kelimeyi dinle",
+    "close": "Kapat",
+    "finished": "Hikâyeyi bitirdin!"
   }
 }

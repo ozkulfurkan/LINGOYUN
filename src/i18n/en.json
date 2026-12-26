@@ -75,7 +75,15 @@
     }
   },
   "levels": {
-    "numbered": "Level {{number}}"
+    "numbered": "Level {{number}}",
+    "named": "{{band}} · {{name}}",
+    "cefr": {
+      "A1": "Beginner",
+      "A2": "Elementary",
+      "B1": "Intermediate",
+      "B2": "Upper intermediate",
+      "C1": "Advanced"
+    }
   },
   "placement": {
     "progress": "{{current}} / {{total}}",
@@ -431,5 +439,60 @@
       "tr": "Which Turkish word fills the gap?"
     },
     "gap": " blank "
+  },
+  "grammar": {
+    "open": "Grammar",
+    "title": "Grammar",
+    "badges": "{{count}} / {{total}} badges",
+    "new": "New",
+    "started": "{{passed}} / 4 levels",
+    "badge": "Badge earned",
+    "lesson": "Lesson",
+    "exams": "Exams",
+    "level": "Level {{n}}",
+    "levelDone": "Level {{n}}: passed",
+    "levelOpen": "Level {{n}}: start",
+    "levelLocked": "Level {{n}}: locked",
+    "examples": "Examples",
+    "listen": "Listen to the example",
+    "progress": "Question {{current}} of {{total}}",
+    "ask": {
+      "gap": "Which one fills the gap?",
+      "correct": "Which sentence is correct?",
+      "translate": "Which is the right translation?"
+    },
+    "result": {
+      "passed": "Level passed!",
+      "failed": "Let’s practise a bit more",
+      "score": "{{right}} / {{total}} right",
+      "need": "You need {{count}} right answers to pass.",
+      "badge": "New badge: {{title}}",
+      "next": "Next level",
+      "retry": "Try again",
+      "back": "Back to the lesson"
+    },
+    "home": "Grammar topics and badges"
+  },
+  "stories": {
+    "open": "Stories",
+    "title": "Stories",
+    "home": "Listen, read, tap a word to see its meaning",
+    "tales": "Tales",
+    "articles": "Articles",
+    "all": "All",
+    "read": "Read",
+    "sentences": "{{count}} sentences",
+    "play": "Listen",
+    "pause": "Pause",
+    "resume": "Resume",
+    "again": "Listen again",
+    "slow": "Slow",
+    "normal": "Normal speed",
+    "tapHint": "Tap a word to see its meaning. Long-press a sentence to see its translation.",
+    "translation": "Translation",
+    "noMeaning": "No meaning for this word.",
+    "listenWord": "Listen to the word",
+    "close": "Close",
+    "finished": "You finished the story!"
   }
 }

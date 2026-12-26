@@ -129,10 +129,45 @@ function playClip(clip: number, run: number): Promise<boolean> {
   });
 }
 
-function say({ text, language }: SpokenPart): Promise<void> {
+type ReadAloudOptions = {
+  slow?: boolean;
+  /** Called as each part starts, with its index (story mode highlights it). */
+  onPart?: (index: number) => void;
+  /** Called once after the last part, unless stopped first. */
+  onDone?: () => void;
+};
+
+/**
+ * Reads parts one by one and reports which one is playing, e.g. the sentences
+ * of a story. Unlike speakSequence it always waits for each part, so the
+ * callbacks follow the voice; stopSpeaking() ends it without onDone.
+ */
+export function readAloud(
+  parts: readonly SpokenPart[],
+  { slow = false, onPart, onDone }: ReadAloudOptions = {},
+): CancelSpeech {
+  stopSpeaking();
+  const run = generation;
+  void (async () => {
+    for (const [i, part] of parts.entries()) {
+      if (run !== generation) return;
+      if (!part.text.trim()) continue;
+      onPart?.(i);
+      const clip = slow ? null : clipFor(part.text, part.language);
+      if (clip !== null && (await playClip(clip, run))) continue;
+      if (run !== generation) return;
+      await say(part, slow);
+    }
+    if (run === generation) onDone?.();
+  })();
+  return cancelFor(run);
+}
+
+function say({ text, language }: SpokenPart, slow = false): Promise<void> {
   return new Promise((resolve) => {
     Speech.speak(text, {
       language: getLanguage(language).ttsVoice,
+      ...(slow ? { rate: SLOW_RATE } : {}),
       onDone: () => resolve(),
       onStopped: () => resolve(),
       onError: () => resolve(),

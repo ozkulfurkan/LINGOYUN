@@ -1,5 +1,7 @@
 import { loadProfiles, saveProfiles } from '@/storage/profiles';
+import { removeGrammar } from '@/storage/grammar';
 import { removePaths } from '@/storage/path';
+import { removeStories } from '@/storage/stories';
 import { removeProgress } from '@/storage/progress';
 import { removeDecks } from '@/storage/srs';
 import { removeAlbum } from '@/storage/stickers';
@@ -30,5 +32,7 @@ export function deleteProfile(id: string): void {
   removeDecks(id);
   removeProgress(id);
   removePaths(id);
+  removeGrammar(id);
+  removeStories(id);
   removeAlbum(id);
 }
