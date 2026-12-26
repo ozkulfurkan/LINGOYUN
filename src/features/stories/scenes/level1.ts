@@ -152,56 +152,56 @@ export const lionMouse: StoryScene = {
   ],
 };
 
-// --- The Tortoise and the Hare ------------------------------------------------
+// --- The Turtle and the Rabbit ------------------------------------------------
 
 const SHADE = on(80, 'nature.tree', undefined, { y: 55 });
 const FLAG = on(88, 'flag', undefined, { y: 58 });
 const sleeper = on(80, 'asleep', 'breathe', { y: 58 });
 const Z = on(94, 'zzz', 'float', { y: 34 });
 
-export const tortoiseHare: StoryScene = {
+export const turtleRabbit: StoryScene = {
   place: 'meadow',
   cast: [
     ['sun', 13],
     ['tree', 56, 'picture'],
     ['finish', 40],
-    ['hare', 40],
-    ['runner', 36, 'hareRun'],
-    ['tortoise', 32],
+    ['rabbit', 40],
+    ['runner', 36, 'rabbitRun'],
+    ['turtle', 32],
     ['bubble', 26],
     ['zzz', 14],
     ['sparkles', 50],
   ],
   shots: [
-    // This is a hare.
-    shot({ sun: SUN, hare: on(54, 'happy', 'sway') }),
-    // The hare is very fast.
+    // This is a rabbit.
+    shot({ sun: SUN, rabbit: on(54, 'happy', 'sway') }),
+    // The rabbit is very fast.
     shot({ sun: SUN, runner: on(118, 'happy', 'hop', { fromX: -20, flip, slow: true }) }),
-    // This is a tortoise.
-    shot({ sun: SUN, tortoise: on(54, 'happy', 'breathe', { flip, scale: 1.2 }) }),
-    // The tortoise is very slow.
+    // This is a turtle.
+    shot({ sun: SUN, turtle: on(54, 'happy', 'breathe', { flip, scale: 1.2 }) }),
+    // The turtle is very slow.
     shot({
       sun: SUN,
-      tortoise: on(62, 'calm', 'sway', { fromX: 50, flip, slow: true, scale: 1.2 }),
+      turtle: on(62, 'calm', 'sway', { fromX: 50, flip, slow: true, scale: 1.2 }),
     }),
-    // "Let's have a race!" says the tortoise.
+    // "Let's have a race!" says the turtle.
     shot({
       sun: SUN,
-      tortoise: on(34, 'talk', 'talk', { flip }),
-      hare: on(74, 'calm', 'breathe'),
+      turtle: on(34, 'talk', 'talk', { flip }),
+      rabbit: on(74, 'calm', 'breathe'),
       bubble: on(56, 'vehicle.road', undefined, { y: 28 }),
     }),
-    // The hare laughs.
+    // The rabbit laughs.
     shot({
       sun: SUN,
-      tortoise: on(34, 'calm', undefined, { flip }),
-      hare: on(74, 'laugh', 'laugh'),
+      turtle: on(34, 'calm', undefined, { flip }),
+      rabbit: on(74, 'laugh', 'laugh'),
     }),
     // "You are so slow!"
     shot({
       sun: SUN,
-      tortoise: on(34, 'sad', undefined, { flip }),
-      hare: on(74, 'talk', 'talk'),
+      turtle: on(34, 'sad', undefined, { flip }),
+      rabbit: on(74, 'talk', 'talk'),
       bubble: on(54, 'animal.snail', undefined, { y: 28 }),
     }),
     // The race starts.
@@ -209,43 +209,43 @@ export const tortoiseHare: StoryScene = {
       sun: SUN,
       finish: on(14, 'flag', 'shiver'),
       runner: on(66, 'happy', 'hop', { fromX: 32, y: 52, flip }),
-      tortoise: on(38, 'happy', 'sway', { fromX: 30, y: 60, flip, slow: true }),
+      turtle: on(38, 'happy', 'sway', { fromX: 30, y: 60, flip, slow: true }),
     }),
-    // The hare runs and runs.
+    // The rabbit runs and runs.
     shot({ sun: SUN, runner: on(118, 'happy', 'hop', { fromX: -20, flip, slow: true }) }),
     // He is tired, so he sleeps under a tree.
-    shot({ sun: SUN, tree: SHADE, hare: sleeper, zzz: Z }),
-    // The tortoise walks and walks.
+    shot({ sun: SUN, tree: SHADE, rabbit: sleeper, zzz: Z }),
+    // The turtle walks and walks.
     shot({
       sun: SUN,
       tree: SHADE,
-      hare: sleeper,
+      rabbit: sleeper,
       zzz: Z,
-      tortoise: on(30, 'calm', 'sway', { fromX: -16, y: 60, flip, slow: true }),
+      turtle: on(30, 'calm', 'sway', { fromX: -16, y: 60, flip, slow: true }),
     }),
     // She does not stop.
     shot({
       sun: SUN,
       tree: SHADE,
-      hare: sleeper,
+      rabbit: sleeper,
       zzz: Z,
-      tortoise: on(118, 'happy', 'sway', { y: 60, flip, slow: true }),
+      turtle: on(118, 'happy', 'sway', { y: 60, flip, slow: true }),
     }),
-    // The hare wakes up.
-    shot({ sun: SUN, tree: SHADE, hare: on(80, 'shock', 'hop', { y: 58 }) }),
-    // Oh no! The tortoise is at the finish line!
+    // The rabbit wakes up.
+    shot({ sun: SUN, tree: SHADE, rabbit: on(80, 'shock', 'hop', { y: 58 }) }),
+    // Oh no! The turtle is at the finish line!
     shot({
       sun: SUN,
       finish: FLAG,
-      tortoise: on(74, 'laugh', 'cheer', { fromX: 60, y: 59, flip }),
+      turtle: on(74, 'laugh', 'cheer', { fromX: 60, y: 59, flip }),
       runner: on(24, 'shock', 'hop', { fromX: -20, flip }),
     }),
     // Slow and steady wins the race.
     shot({
       sun: SUN,
       finish: FLAG,
-      hare: on(24, 'happy', 'nod'),
-      tortoise: on(62, 'happy', 'cheer', { y: 59, flip, scale: 1.2 }),
+      rabbit: on(24, 'happy', 'nod'),
+      turtle: on(62, 'happy', 'cheer', { y: 59, flip, scale: 1.2 }),
       sparkles: on(68, 'sparkles', 'pulse', { y: 46 }),
     }),
   ],

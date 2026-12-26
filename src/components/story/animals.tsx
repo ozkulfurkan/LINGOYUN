@@ -12,8 +12,8 @@ import type { DrawingProps, StoryDrawing } from './drawing';
 const T = artPalette.tones;
 const { ink, tongue, cheek } = artPalette;
 
-/** The hare at full speed, seen from the side; runs to the left. */
-function HareRun({ size, look }: DrawingProps) {
+/** The rabbit at full speed, seen from the side; runs to the left. */
+function RabbitRun({ size, look }: DrawingProps) {
   return (
     <WildCanvas size={size} tones={['tan', 'pink', 'cream']} shadowWidth={34}>
       {(fill) => (
@@ -263,9 +263,9 @@ function Egg({ size, look }: DrawingProps) {
 }
 
 export const animals = {
-  hare: { Body: (p: DrawingProps) => <Rabbit {...p} coat="tan" />, mood: true },
-  hareRun: { Body: HareRun, mood: true },
-  tortoise: { Body: Turtle, mood: true },
+  rabbit: { Body: (p: DrawingProps) => <Rabbit {...p} coat="tan" />, mood: true },
+  rabbitRun: { Body: RabbitRun, mood: true },
+  turtle: { Body: Turtle, mood: true },
   fox: { Body: Fox, mood: true },
   wolf: { Body: (p: DrawingProps) => <Fox {...p} coat="grey" />, mood: true },
   cat: { Body: Cat, mood: true },

@@ -6,35 +6,35 @@
       "profileType": "kid",
       "band": "L1",
       "kind": "tale",
-      "title": "The Tortoise and the Hare",
+      "title": "The Turtle and the Rabbit",
       "nativeTitle": "Kaplumbağa ile Tavşan",
       "summary": "Ezop masalı",
       "paragraphs": [
         [
           {
-            "target": "This is a hare.",
+            "target": "This is a rabbit.",
             "native": "Bu bir tavşan."
           },
           {
-            "target": "The hare is very fast.",
+            "target": "The rabbit is very fast.",
             "native": "Tavşan çok hızlı."
           },
           {
-            "target": "This is a tortoise.",
+            "target": "This is a turtle.",
             "native": "Bu bir kaplumbağa."
           },
           {
-            "target": "The tortoise is very slow.",
+            "target": "The turtle is very slow.",
             "native": "Kaplumbağa çok yavaş."
           }
         ],
         [
           {
-            "target": "\"Let's have a race!\" says the tortoise.",
+            "target": "\"Let's have a race!\" says the turtle.",
             "native": "\"Hadi yarışalım!\" der kaplumbağa."
           },
           {
-            "target": "The hare laughs.",
+            "target": "The rabbit laughs.",
             "native": "Tavşan güler."
           },
           {
@@ -48,7 +48,7 @@
             "native": "Yarış başlar."
           },
           {
-            "target": "The hare runs and runs.",
+            "target": "The rabbit runs and runs.",
             "native": "Tavşan koşar da koşar."
           },
           {
@@ -56,7 +56,7 @@
             "native": "Yorulur, bu yüzden bir ağacın altında uyur."
           },
           {
-            "target": "The tortoise walks and walks.",
+            "target": "The turtle walks and walks.",
             "native": "Kaplumbağa yürür de yürür."
           },
           {
@@ -66,11 +66,11 @@
         ],
         [
           {
-            "target": "The hare wakes up.",
+            "target": "The rabbit wakes up.",
             "native": "Tavşan uyanır."
           },
           {
-            "target": "Oh no! The tortoise is at the finish line!",
+            "target": "Oh no! The turtle is at the finish line!",
             "native": "Eyvah! Kaplumbağa bitiş çizgisinde!"
           },
           {
@@ -80,8 +80,8 @@
         ]
       ],
       "glossary": {
-        "hare": "tavşan",
-        "tortoise": "kaplumbağa",
+        "rabbit": "tavşan",
+        "turtle": "kaplumbağa",
         "race": "yarış",
         "let's": "hadi …-elim",
         "have a race": "yarışmak",

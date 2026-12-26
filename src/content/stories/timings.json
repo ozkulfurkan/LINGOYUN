@@ -460,25 +460,26 @@
     ]
   },
   "kid.tortoise_hare": {
-    "duration": 34.59,
+    "duration": 34.97,
     "starts": [
-      0.0, 1.59, 3.72, 5.57, 8.41, 11.39, 12.99, 15.2, 16.79, 18.94, 22.05, 24.37, 26.6, 28.3, 31.66
+      0.0, 1.79, 4.11, 5.85, 8.57, 11.44, 13.17, 15.37, 16.97, 19.26, 22.37, 24.64, 26.88, 28.77,
+      32.04
     ],
     "texts": [
-      "This is a hare.",
-      "The hare is very fast.",
-      "This is a tortoise.",
-      "The tortoise is very slow.",
-      "\"Let's have a race!\" says the tortoise.",
-      "The hare laughs.",
+      "This is a rabbit.",
+      "The rabbit is very fast.",
+      "This is a turtle.",
+      "The turtle is very slow.",
+      "\"Let's have a race!\" says the turtle.",
+      "The rabbit laughs.",
       "\"You are so slow!\"",
       "The race starts.",
-      "The hare runs and runs.",
+      "The rabbit runs and runs.",
       "He is tired, so he sleeps under a tree.",
-      "The tortoise walks and walks.",
+      "The turtle walks and walks.",
       "She does not stop.",
-      "The hare wakes up.",
-      "Oh no! The tortoise is at the finish line!",
+      "The rabbit wakes up.",
+      "Oh no! The turtle is at the finish line!",
       "Slow and steady wins the race."
     ]
   },

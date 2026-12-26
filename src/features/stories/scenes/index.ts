@@ -1,4 +1,4 @@
-import { foxGrapes, lionMouse, pandas, tortoiseHare } from './level1';
+import { foxGrapes, lionMouse, pandas, turtleRabbit } from './level1';
 import { antGrasshopper, boyWolf, theMoon, townCountryMouse } from './level2';
 import { elvesShoemaker, hocaCoat, ourTeeth, uglyDuckling } from './level3';
 import type { Shot, StoryScene } from './types';
@@ -6,7 +6,7 @@ import type { Shot, StoryScene } from './types';
 export * from './types';
 
 const SCENES: Readonly<Record<string, StoryScene>> = {
-  'kid.tortoise_hare': tortoiseHare,
+  'kid.tortoise_hare': turtleRabbit,
   'kid.lion_mouse': lionMouse,
   'kid.fox_grapes': foxGrapes,
   'kid.pandas': pandas,

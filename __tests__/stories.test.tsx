@@ -79,7 +79,7 @@ describe('story mode', () => {
   it('shows a word’s meaning in a bubble', async () => {
     seedKid();
     await renderRouter(ROUTES, { initialUrl: `/stories/read?id=${STORY.id}` });
-    await fireEvent.press(screen.getAllByText('hare')[0], {
+    await fireEvent.press(screen.getAllByText('rabbit')[0], {
       nativeEvent: { pageX: 100, pageY: 300 },
     });
     expect(screen.getByText('tavşan')).toBeTruthy();

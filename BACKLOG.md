@@ -430,6 +430,7 @@ Etiketler: **BULUT** (bulutta doğrulanabilir) · **CİHAZ** (gerçek cihaz test
 - [~] **LNG-59** CİHAZ — Çocuk hikâyeleri hareketli olsun (Furkan, 2026-12-26: "çocuk hikâyelerini animasyon haline getirelim").
   - ✅ 12 çocuk hikâyesinin hepsi hareketli (örneği Furkan onayladı, 2026-12-26). Her cümleye bir sahne; sahne, ses o cümleye gelince başlar. Uzun yürüyüşler cümle kadar sürer, "Yavaş"ta da.
   - ✅ Ortak motor: sahne verisi `src/features/stories/scenes/`, çizimler `src/components/story/`. Yeni hikâye = yeni sahne listesi; kelime resimleri eşya olarak kullanılır. Test, her cümlenin sahnesini ve her çizim adını denetler.
+  - ✅ "The Tortoise and the Hare" artık "The Turtle and the Rabbit": Seviye 1 için yaygın kelimeler, uygulamadaki kelime resimleriyle aynı (Furkan, 2026-12-26). Sesi yeniden kaydedildi.
   - Cihazda nasıl test edilir:
     1. 7–12 profilinde her seviyeden bir hikâye aç (ör. "The Lion and the Mouse", "The Moon", "The Elves and the Shoemaker"), "Dinle"ye bas: sahneler sesle aynı anda değişmeli.
     2. Hikâye boyunca hareket akıcı mı, takılma var mı?
