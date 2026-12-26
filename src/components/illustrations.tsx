@@ -258,18 +258,20 @@ export function CheckMark() {
 }
 
 /** Speaker symbol for the read-aloud button. */
-export function SpeakerIcon() {
+export function SpeakerIcon({ on = 'info' }: { on?: 'info' | 'surface' }) {
   const { colors } = useTheme();
+  // On a plain card the ink of the blue button would vanish into the paper (BUG-4).
+  const ink = on === 'info' ? colors.onInfo : colors.accentText;
   return (
     <Svg width={28} height={28} viewBox="0 0 28 28" accessible={false}>
       <Path
         d="M4 11 C 4 10 5 9 6 9 L 10 9 L 15 4 C 16 3 17 4 17 5 L 17 23 C 17 24 16 25 15 24 L 10 19 L 6 19 C 5 19 4 18 4 17 Z"
-        fill={colors.onInfo}
+        fill={ink}
       />
       <Path
         d="M21 10 C 23 12 23 16 21 18"
         fill="none"
-        stroke={colors.onInfo}
+        stroke={ink}
         strokeWidth={3}
         strokeLinecap="round"
       />

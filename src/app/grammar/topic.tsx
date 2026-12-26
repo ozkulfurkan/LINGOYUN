@@ -136,7 +136,7 @@ function Section({
           onPress={() => onSpeak(example)}
           style={[styles.example, { borderColor: colors.border, borderRadius: radii.md }]}
         >
-          <SpeakerIcon />
+          <SpeakerIcon on="surface" />
           <View style={styles.grow}>
             <ThemedText variant="option">{example.target}</ThemedText>
             <ThemedText color="textMuted">{example.native}</ThemedText>

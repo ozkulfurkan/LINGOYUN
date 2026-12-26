@@ -165,7 +165,7 @@ function Reader({
                       onPress={() => speak(bubble.word, target, { slow: true })}
                       style={styles.speaker}
                     >
-                      <SpeakerIcon />
+                      <SpeakerIcon on="surface" />
                     </PressScale>
                   </View>
                   <ThemedText>{bubble.meaning ?? t('stories.noMeaning')}</ThemedText>
