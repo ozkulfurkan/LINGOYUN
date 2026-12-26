@@ -5029,8 +5029,15 @@
     "alt": ["household appliance", "home appliance"]
   },
   "housing.caretaker": {
-    "text": "caretaker",
-    "alt": ["janitor", "superintendent", "building manager"]
+    "text": "superintendent",
+    "alt": [
+      "super",
+      "building superintendent",
+      "janitor",
+      "building manager",
+      "caretaker",
+      "doorman"
+    ]
   },
   "housing.noise": {
     "text": "noise"

@@ -5227,7 +5227,8 @@
     "text": "abone olmak"
   },
   "media_news.publish": {
-    "text": "yayımlamak"
+    "text": "yayımlamak",
+    "alt": ["yayınlamak"]
   },
   "media_news.broadcast": {
     "text": "yayınlamak",

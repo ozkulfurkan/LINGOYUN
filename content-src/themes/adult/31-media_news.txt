@@ -22,7 +22,7 @@ media_news.episode|episode||bölüm|
 media_news.presenter|presenter|TV presenter|sunucu|
 @kind word verb
 media_news.subscribe|subscribe||abone olmak|
-media_news.publish|publish||yayımlamak|
+media_news.publish|publish||yayımlamak|yayınlamak
 media_news.broadcast|broadcast||yayınlamak|yayın yapmak
 @kind word noun
 media_news.breaking_news|breaking news||son dakika haberi|son dakika

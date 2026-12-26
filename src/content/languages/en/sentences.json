@@ -7418,11 +7418,13 @@
     ]
   },
   "housing.s2_caretaker": {
-    "text": "The caretaker collects the garbage from every floor each evening.",
+    "text": "The superintendent collects the garbage from every floor each evening.",
     "alt": [
-      "The caretaker collects the trash from every floor each evening.",
-      "The caretaker collects the rubbish from every floor each evening.",
-      "Every evening the caretaker collects the garbage from every floor."
+      "The superintendent collects the trash from every floor each evening.",
+      "The super collects the garbage from every floor each evening.",
+      "The caretaker collects the garbage from every floor each evening.",
+      "The janitor collects the garbage from every floor each evening.",
+      "Every evening the superintendent collects the garbage from every floor."
     ]
   },
   "housing.s3_suburbs": {

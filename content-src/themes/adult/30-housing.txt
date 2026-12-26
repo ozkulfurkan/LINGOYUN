@@ -48,7 +48,7 @@ housing.apartment_building|apartment building|block of flats;apartment block|apa
 housing.damp|damp||rutubetli|nemli
 @kind word noun
 housing.appliance|appliance|household appliance;home appliance|ev aleti|beyaz eşya;elektrikli ev aleti
-housing.caretaker|caretaker|janitor;superintendent;building manager|kapıcı|
+housing.caretaker|superintendent|super;building superintendent;janitor;building manager;caretaker;doorman|kapıcı|
 housing.noise|noise||gürültü|ses
 housing.parking_space|parking space|parking spot;parking place|park yeri|otopark yeri
 housing.boiler|boiler|combi boiler|kombi|kazan
@@ -72,7 +72,7 @@ housing.s2_utility_bills|Our rent is low, but the utility bills are quite high i
 housing.s2_lease|Please read the whole lease carefully before you sign it.|Please read the whole lease carefully before signing it.|Lütfen imzalamadan önce kira sözleşmesinin tamamını dikkatlice okuyun.|Lütfen kira sözleşmesini imzalamadan önce baştan sona dikkatlice okuyun.
 housing.s2_attic|We keep our winter clothes and old toys in the attic.|We keep our winter clothes and our old toys in the attic.|Kışlık kıyafetlerimizi ve eski oyuncaklarımızı tavan arasında saklıyoruz.|Kışlık kıyafetlerimizi ve eski oyuncaklarımızı çatı katında tutuyoruz.;Kışlık kıyafetlerimizi ve eski oyuncakları tavan arasında saklıyoruz.
 housing.s2_real_estate_agent|The real estate agent showed us five apartments in one afternoon.|The estate agent showed us five flats in one afternoon.;The real estate agent showed us five apartments in a single afternoon.|Emlakçı bize tek bir öğleden sonrada beş daire gösterdi.|Emlakçı bir öğleden sonra içinde bize beş daire gösterdi.
-housing.s2_caretaker|The caretaker collects the garbage from every floor each evening.|The caretaker collects the trash from every floor each evening.;The caretaker collects the rubbish from every floor each evening.;Every evening the caretaker collects the garbage from every floor.|Kapıcı her akşam her kattan çöpleri topluyor.|Kapıcı her akşam bütün katlardaki çöpleri topluyor.
+housing.s2_caretaker|The superintendent collects the garbage from every floor each evening.|The superintendent collects the trash from every floor each evening.;The super collects the garbage from every floor each evening.;The caretaker collects the garbage from every floor each evening.;The janitor collects the garbage from every floor each evening.;Every evening the superintendent collects the garbage from every floor.|Kapıcı her akşam her kattan çöpleri topluyor.|Kapıcı her akşam bütün katlardaki çöpleri topluyor.
 
 @sentences 3
 housing.s3_suburbs|We moved to the suburbs because houses there are cheaper and the children have more space to play.|We moved to the suburbs because the houses there are cheaper and the children have more space to play.;We moved to the suburbs because houses there are cheaper and the kids have more space to play.|Banliyöye taşındık çünkü oradaki evler daha ucuz ve çocukların oynayacak daha çok alanı var.|Şehir dışına taşındık, çünkü oradaki evler daha ucuz ve çocukların oynayacak daha fazla yeri var.
