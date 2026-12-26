@@ -108,9 +108,11 @@ type ActorProps = {
   playing: boolean;
   /** Time for a long way, in ms. */
   walk: number;
+  /** Stand in the new spot at once. */
+  cut: boolean;
 };
 
-function Actor({ drawing: { Body, Head }, pose, size, unit, playing, walk }: ActorProps) {
+function Actor({ drawing: { Body, Head }, pose, size, unit, playing, walk, cut }: ActorProps) {
   const { motion } = useTheme();
   const reducedMotion = useReducedMotion();
   const [startX, startY] = (playing && pose.from) || pose.at;
@@ -139,17 +141,18 @@ function Actor({ drawing: { Body, Head }, pose, size, unit, playing, walk }: Act
       duration: time / stops.length,
       easing: long ? Easing.linear : Easing.inOut(Easing.quad),
     };
+    const from = pose.from ?? (cut ? pose.at : undefined);
     const go = (axis: 0 | 1) => {
       const legs = stops.map((p) => withTiming(p[axis], step));
-      return pose.from
-        ? withSequence(withTiming(pose.from[axis], { duration: 0 }), ...legs)
+      return from
+        ? withSequence(withTiming(from[axis], { duration: 0 }), ...legs)
         : withSequence(...legs);
     };
     x.set(go(0));
     y.set(go(1));
     if (pose.fromScale !== undefined) scale.set(pose.fromScale);
     scale.set(withTiming(endScale, { duration: time }));
-  }, [pose, x, y, scale, endScale, playing, walk, reducedMotion, motion.celebrate]);
+  }, [pose, x, y, scale, endScale, playing, walk, cut, reducedMotion, motion.celebrate]);
 
   const place = useAnimatedStyle(() => ({
     transform: [
@@ -240,6 +243,7 @@ export function StoryStage({ scene, shot, playing, seconds, width }: Props) {
             unit={unit}
             playing={playing}
             walk={walk}
+            cut={!!shot.cut}
           />
         ) : null;
       })}

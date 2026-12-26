@@ -332,18 +332,24 @@ export const townCountryMouse: StoryScene = {
     // She eats seeds, corn and apples.
     shot({ ...PANTRY, country: on(36, 'bite', 'nod', { flip }) }),
     // One day, her cousin visits her.
-    shot({
-      country: on(30, 'happy', 'hop', { flip }),
-      town: on(68, 'happy', 'breathe', { fromX: 116 }),
-    }),
+    shot(
+      {
+        country: on(30, 'happy', 'hop', { flip }),
+        town: on(68, 'happy', 'breathe', { fromX: 116 }),
+      },
+      { cut: true },
+    ),
     // He is the town mouse.
-    shot({ town: on(50, 'happy', 'sway', { scale: 1.5 }) }),
+    shot({ town: on(50, 'happy', 'sway', { scale: 1.5 }) }, { cut: true }),
     // "This food is boring," says the town mouse.
-    shot({
-      ...PANTRY,
-      country: on(20, 'calm', undefined, { flip }),
-      town: on(41, 'talk', 'talk', { flip }),
-    }),
+    shot(
+      {
+        ...PANTRY,
+        country: on(20, 'calm', undefined, { flip }),
+        town: on(41, 'talk', 'talk', { flip }),
+      },
+      { cut: true },
+    ),
     // "Come to the town with me!"
     shot({
       country: on(24, 'calm', 'breathe', { flip }),
@@ -434,11 +440,14 @@ export const townCountryMouse: StoryScene = {
       { place: 'meadow' },
     ),
     // A simple, safe life is better.
-    shot({
-      ...PANTRY,
-      country: on(34, 'happy', 'sway', { flip, scale: 1.2 }),
-      heart: on(34, 'heart', 'pulse', { y: 24 }),
-    }),
+    shot(
+      {
+        ...PANTRY,
+        country: on(34, 'happy', 'sway', { flip, scale: 1.2 }),
+        heart: on(34, 'heart', 'pulse', { y: 24 }),
+      },
+      { cut: true },
+    ),
   ],
 };
 
@@ -506,16 +515,19 @@ export const theMoon: StoryScene = {
       moon: on(78, 'half', undefined, { y: 48, scale: 0.8, flip }),
     }),
     // That is why the Moon looks bright.
-    shot({ moon: on(50, 'full', 'pulse', { ...MID, scale: 0.9 }) }),
+    shot({ moon: on(50, 'full', 'pulse', { ...MID, scale: 0.9 }) }, { cut: true }),
     // The Moon seems to change its shape.
-    shot({ moon: on(50, 'half', 'breathe', MID) }),
+    shot({ moon: on(50, 'half', 'breathe', MID) }, { cut: true }),
     // Sometimes it is round and full.
     shot({ moon: on(50, 'full', 'breathe', MID) }),
     // Sometimes it is thin like a banana.
-    shot({
-      moon: on(32, 'thin', 'breathe', MID),
-      banana: on(80, 'fruit.banana', 'sway', { y: 44 }),
-    }),
+    shot(
+      {
+        moon: on(32, 'thin', 'breathe', MID),
+        banana: on(80, 'fruit.banana', 'sway', { y: 44 }),
+      },
+      { cut: true },
+    ),
     // Some nights, we can't see it at all.
     shot({ nehir: on(38, 'sad', 'breathe'), kerem: on(62, 'idle', 'breathe') }, { place: 'night' }),
     // There is no air on the Moon.
@@ -543,7 +555,7 @@ export const theMoon: StoryScene = {
         astronaut: on(34, 'happy/wave', 'float'),
         friend: on(60, 'happy', 'float'),
       },
-      { place: 'moonGround' },
+      { cut: true, place: 'moonGround' },
     ),
     // Their footprints are still there today!
     shot(

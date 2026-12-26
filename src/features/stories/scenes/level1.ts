@@ -373,11 +373,14 @@ export const pandas: StoryScene = {
       { place: 'mountains' },
     ),
     // A panda eats a lot.
-    shot({
-      stalks: on(12, 'bamboo', 'sway'),
-      panda: on(38, 'eat', 'nod'),
-      friend: on(74, 'eat', 'nod'),
-    }),
+    shot(
+      {
+        stalks: on(12, 'bamboo', 'sway'),
+        panda: on(38, 'eat', 'nod'),
+        friend: on(74, 'eat', 'nod'),
+      },
+      { cut: true },
+    ),
     // They sleep a lot, too.
     shot({ panda: on(48, 'asleep', 'breathe'), zzz: on(74, 'zzz', 'float', { y: 26 }) }),
     // Pandas climb trees.
@@ -397,23 +400,35 @@ export const pandas: StoryScene = {
       { place: 'lake' },
     ),
     // A baby panda is very small.
-    shot({ panda: on(40, 'happy', 'breathe'), friend: on(72, 'happy', 'hop', { scale: 0.42 }) }),
+    shot(
+      { panda: on(40, 'happy', 'breathe'), friend: on(72, 'happy', 'hop', { scale: 0.42 }) },
+      { cut: true },
+    ),
     // At first, it is pink.
-    shot({
-      panda: on(40, 'calm', 'breathe'),
-      pinkCub: on(76, 'asleep', 'breathe'),
-      heart: on(76, 'heart', 'pulse', { y: 32 }),
-    }),
+    shot(
+      {
+        panda: on(40, 'calm', 'breathe'),
+        pinkCub: on(76, 'asleep', 'breathe'),
+        heart: on(76, 'heart', 'pulse', { y: 32 }),
+      },
+      { cut: true },
+    ),
     // Then it grows big.
-    shot({ panda: on(52, 'happy', 'breathe', { fromScale: 0.35 }) }),
+    shot({ panda: on(52, 'happy', 'breathe', { fromScale: 0.35 }) }, { cut: true }),
     // Pandas are bears.
-    shot({ panda: on(32, 'happy', 'breathe'), bear: on(70, 'animal.bear', 'breathe') }),
+    shot(
+      { panda: on(32, 'happy', 'breathe'), bear: on(70, 'animal.bear', 'breathe') },
+      { cut: true },
+    ),
     // People love pandas.
-    shot({
-      panda: on(50, 'happy', 'sway'),
-      zeynep: on(16, 'happy', 'cheer'),
-      kerem: on(84, 'happy', 'cheer'),
-      heart: on(70, 'heart', 'pulse', { y: 15 }),
-    }),
+    shot(
+      {
+        panda: on(50, 'happy', 'sway'),
+        zeynep: on(16, 'happy', 'cheer'),
+        kerem: on(84, 'happy', 'cheer'),
+        heart: on(70, 'heart', 'pulse', { y: 15 }),
+      },
+      { cut: true },
+    ),
   ],
 };

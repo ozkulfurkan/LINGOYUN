@@ -227,12 +227,7 @@ function person(c: Costume): StoryDrawing {
               // A wide sleeve hanging down over the hand.
               <>
                 <Path d="M26 40 L13 40 L10 50 L23 50 L31 54 Z" fill={flat(c.top, 'shade')} />
-                <Path
-                  d="M10.5 50 H22"
-                  stroke={T.tan.light}
-                  strokeWidth={5}
-                  strokeLinecap="round"
-                />
+                <Path d="M10.5 50 H22" stroke={T.tan.light} strokeWidth={5} strokeLinecap="round" />
               </>
             ) : null}
             {c.hat === 'elf' ? (

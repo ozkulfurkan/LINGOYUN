@@ -136,7 +136,7 @@ export const uglyDuckling: StoryScene = {
         swan: on(50, 'shock', undefined, { y: 45, scale: 0.62 }),
         reflection: on(50, 'swan', undefined, { y: 60.5, scale: 0.62 }),
       },
-      { place: 'lake' },
+      { cut: true, place: 'lake' },
     ),
     // He was not a gray, ugly duckling anymore!
     shot(
@@ -144,7 +144,7 @@ export const uglyDuckling: StoryScene = {
         gray: on(24, 'sad', undefined, { y: 58, scale: 0.7 }),
         swan: on(64, 'happy', 'cheer', { y: 60, scale: 1.2 }),
       },
-      { place: 'lake' },
+      { cut: true, place: 'lake' },
     ),
     // He was a beautiful white swan.
     shot(
@@ -152,7 +152,7 @@ export const uglyDuckling: StoryScene = {
         swan: on(52, 'happy', 'drift', { y: 60, scale: 1.35 }),
         sparkles: on(100, 'sparkles', 'pulse', { y: 48 }),
       },
-      { place: 'lake' },
+      { cut: true, place: 'lake' },
     ),
     // The other swans swam around him happily.
     shot(
@@ -161,7 +161,7 @@ export const uglyDuckling: StoryScene = {
         swan2: on(20, 'happy', 'drift', { fromX: -16, y: 55, flip, slow: true }),
         swan3: on(82, 'happy', 'drift', { fromX: 116, y: 55, slow: true }),
       },
-      { place: 'lake' },
+      { cut: true, place: 'lake' },
     ),
     // "Look at the new swan!" said the children.
     shot(
@@ -170,7 +170,7 @@ export const uglyDuckling: StoryScene = {
         kerem: on(88, 'happy', 'cheer', { y: 45 }),
         swan: on(34, 'happy', 'drift', FLOAT),
       },
-      { place: 'lake' },
+      { cut: true, place: 'lake' },
     ),
     // "He is the most beautiful of all!"
     shot(
@@ -188,7 +188,7 @@ export const uglyDuckling: StoryScene = {
         swan: on(46, 'happy', 'sway', { y: 60, scale: 1.3 }),
         heart: on(74, 'heart', 'pulse', { y: 28 }),
       },
-      { place: 'lake' },
+      { cut: true, place: 'lake' },
     ),
   ],
 };
@@ -240,11 +240,14 @@ export const elvesShoemaker: StoryScene = {
     // Once upon a time, there was a poor shoemaker.
     shot({ shoemaker: on(54, 'calm', 'breathe') }),
     // He worked hard, but he had very little money.
-    shot({
-      shoemaker: on(36, 'sad/hold', 'nod'),
-      bench: BENCH,
-      coins: on(66, 'one', undefined, { y: TOP }),
-    }),
+    shot(
+      {
+        shoemaker: on(36, 'sad/hold', 'nod'),
+        bench: BENCH,
+        coins: on(66, 'one', undefined, { y: TOP }),
+      },
+      { cut: true },
+    ),
     // One evening, he had leather for only one pair of shoes.
     shot(
       {
@@ -271,34 +274,46 @@ export const elvesShoemaker: StoryScene = {
     // In the morning, he could not believe his eyes.
     shot({ shoemaker: on(54, 'shock/up', 'cheer') }),
     // There was a beautiful pair of shoes on the table!
-    shot({
-      shoemaker: on(28, 'happy', 'breathe'),
-      bench: BENCH,
-      shoes: on(66, 'berry', 'pulse', { y: TOP, scale: 1.4 }),
-    }),
+    shot(
+      {
+        shoemaker: on(28, 'happy', 'breathe'),
+        bench: BENCH,
+        shoes: on(66, 'berry', 'pulse', { y: TOP, scale: 1.4 }),
+      },
+      { cut: true },
+    ),
     // A rich man bought them for a good price.
-    shot({
-      shoemaker: on(26, 'happy/hold', 'nod'),
-      richMan: on(72, 'happy/hold', 'breathe', { fromX: 122 }),
-      coins: on(48, 'many', 'pulse', { y: 42 }),
-    }),
+    shot(
+      {
+        shoemaker: on(26, 'happy/hold', 'nod'),
+        richMan: on(72, 'happy/hold', 'breathe', { fromX: 122 }),
+        coins: on(48, 'many', 'pulse', { y: 42 }),
+      },
+      { cut: true },
+    ),
     // With the money, the shoemaker bought leather for two pairs.
-    shot({
-      shoemaker: on(28, 'happy', 'breathe'),
-      bench: BENCH,
-      leather: on(56, 'leather', undefined, { y: TOP }),
-      leather2: on(77, 'leather', undefined, { y: TOP }),
-    }),
+    shot(
+      {
+        shoemaker: on(28, 'happy', 'breathe'),
+        bench: BENCH,
+        leather: on(56, 'leather', undefined, { y: TOP }),
+        leather2: on(77, 'leather', undefined, { y: TOP }),
+      },
+      { cut: true },
+    ),
     // The next morning, there were two new pairs of shoes!
     shot({ shoemaker: on(28, 'shock/up', 'cheer'), bench: BENCH, ...pairs(2) }),
     // This happened again and again.
     shot({ bench: BENCH, ...pairs(3), shoemaker: on(28, 'laugh', 'cheer') }, { daysPass: true }),
     // Soon, the shoemaker and his wife were not poor anymore.
-    shot({
-      shoemaker: on(32, 'happy', 'sway'),
-      wife: on(56, 'happy', 'sway'),
-      coins: on(82, 'many', undefined, { y: 58, scale: 1.4 }),
-    }),
+    shot(
+      {
+        shoemaker: on(32, 'happy', 'sway'),
+        wife: on(56, 'happy', 'sway'),
+        coins: on(82, 'many', undefined, { y: 58, scale: 1.4 }),
+      },
+      { cut: true },
+    ),
     // One night, they hid behind a curtain and waited.
     shot(
       {
@@ -323,16 +338,22 @@ export const elvesShoemaker: StoryScene = {
         elf: on(38, 'sad', 'breathe', { y: 59, scale: 1.5 }),
         elf2: on(68, 'sad', 'breathe', { y: 59, scale: 1.5 }),
       },
-      { place: 'roomNight' },
+      { cut: true, place: 'roomNight' },
     ),
     // But they worked fast and made shoes all night.
-    shot({ bench: BENCH, ...pairs(3), ...elves('happy/hold', 'nod') }, { place: 'roomNight' }),
+    shot(
+      { bench: BENCH, ...pairs(3), ...elves('happy/hold', 'nod') },
+      { cut: true, place: 'roomNight' },
+    ),
     // "The elves helped us," said the wife.
-    shot({
-      shoemaker: on(28, 'happy', 'breathe'),
-      wife: on(56, 'talk', 'talk'),
-      heart: on(42, 'heart', 'pulse', { y: 20 }),
-    }),
+    shot(
+      {
+        shoemaker: on(28, 'happy', 'breathe'),
+        wife: on(56, 'talk', 'talk'),
+        heart: on(42, 'heart', 'pulse', { y: 20 }),
+      },
+      { cut: true },
+    ),
     // "Let's make them some warm clothes."
     shot({
       shoemaker: on(26, 'happy', 'nod'),
@@ -340,13 +361,16 @@ export const elvesShoemaker: StoryScene = {
       bubble: on(80, 'clothes.shirt', undefined, { y: 34 }),
     }),
     // She made tiny shirts and coats, and he made tiny shoes.
-    shot({
-      wife: on(16, 'happy/hold', 'nod'),
-      shoemaker: on(38, 'happy/hold', 'nod'),
-      bench: BENCH,
-      tinyClothes: on(62, 'clothes', 'pulse', { y: TOP }),
-      tinyShoes: on(82, 'tiny', 'pulse', { y: TOP }),
-    }),
+    shot(
+      {
+        wife: on(16, 'happy/hold', 'nod'),
+        shoemaker: on(38, 'happy/hold', 'nod'),
+        bench: BENCH,
+        tinyClothes: on(62, 'clothes', 'pulse', { y: TOP }),
+        tinyShoes: on(82, 'tiny', 'pulse', { y: TOP }),
+      },
+      { cut: true },
+    ),
     // That night, they put the presents on the table.
     shot(
       {
@@ -356,7 +380,7 @@ export const elvesShoemaker: StoryScene = {
         tinyClothes: on(62, 'clothes', undefined, { y: TOP }),
         tinyShoes: on(82, 'tiny', undefined, { y: TOP }),
       },
-      { place: 'roomNight' },
+      { cut: true, place: 'roomNight' },
     ),
     // The elves found the clothes and put them on.
     shot(
@@ -374,7 +398,7 @@ export const elvesShoemaker: StoryScene = {
         newElf2: on(66, 'laugh/up', 'cheer', { y: 59, scale: 1.3 }),
         notes: on(51, 'notes', 'float', { y: 24 }),
       },
-      { place: 'roomNight' },
+      { cut: true, place: 'roomNight' },
     ),
     // Then they danced out of the door.
     shot(
@@ -388,11 +412,14 @@ export const elvesShoemaker: StoryScene = {
     // The elves never came back.
     shot({ bench: BENCH, shoemaker: on(30, 'calm', 'breathe') }),
     // But the shoemaker and his wife were happy all their lives.
-    shot({
-      shoemaker: on(38, 'happy', 'sway'),
-      wife: on(64, 'happy', 'sway'),
-      heart: on(51, 'heart', 'pulse', { y: 18 }),
-    }),
+    shot(
+      {
+        shoemaker: on(38, 'happy', 'sway'),
+        wife: on(64, 'happy', 'sway'),
+        heart: on(51, 'heart', 'pulse', { y: 18 }),
+      },
+      { cut: true },
+    ),
   ],
 };
 
@@ -445,9 +472,12 @@ export const hocaCoat: StoryScene = {
     // At the door, nobody said hello to him.
     shot({ old: on(24, 'calm/wave', 'breathe'), ...guests('calm') }),
     // Nobody gave him a seat or any food.
-    shot({ old: on(24, 'sad', 'breathe'), ...guests('happy', 'talk'), dinner: DINNER }),
+    shot(
+      { old: on(24, 'sad', 'breathe'), ...guests('happy', 'talk'), dinner: DINNER },
+      { cut: true },
+    ),
     // The Hodja waited for a long time.
-    shot({ old: on(48, 'sad/hold', 'breathe') }),
+    shot({ old: on(48, 'sad/hold', 'breathe') }, { cut: true }),
     // Then he went home quietly.
     shot({ old: on(-20, 'sad', 'sway', { fromX: 60, slow: true }) }, { place: 'evening' }),
     // He put on his best coat, a beautiful fur coat.
@@ -466,14 +496,17 @@ export const hocaCoat: StoryScene = {
     // This time, everybody smiled at him.
     shot({ fine: on(24, 'happy', 'breathe'), ...guests('happy', 'nod') }),
     // "Welcome, Hodja! Please sit here!" they said.
-    shot({
-      fine: on(20, 'happy', 'breathe'),
-      cushion: on(42, 'cushion', undefined, { y: 60 }),
-      guest: on(64, 'talk/wave', 'talk', { y: 55 }),
-      guestTall: on(86, 'happy', 'nod', { y: 55 }),
-    }),
+    shot(
+      {
+        fine: on(20, 'happy', 'breathe'),
+        cushion: on(42, 'cushion', undefined, { y: 60 }),
+        guest: on(64, 'talk/wave', 'talk', { y: 55 }),
+        guestTall: on(86, 'happy', 'nod', { y: 55 }),
+      },
+      { cut: true },
+    ),
     // They gave him the best seat and a hot bowl of soup.
-    shot({ fine: seated('happy', 'breathe'), ...guests('happy'), ...table }),
+    shot({ fine: seated('happy', 'breathe'), ...guests('happy'), ...table }, { cut: true }),
     // The Hodja took the sleeve of his coat.
     shot({ fine: seated('calm/hold', 'breathe'), ...guests('calm'), ...table }),
     // He put it into the soup.
@@ -489,38 +522,53 @@ export const hocaCoat: StoryScene = {
       ...table,
     }),
     // Everybody looked at him in surprise.
-    shot({
-      guest: on(24, 'shock', 'breathe'),
-      guestWoman: on(50, 'shock', 'breathe'),
-      guestTall: on(76, 'shock', 'breathe'),
-    }),
+    shot(
+      {
+        guest: on(24, 'shock', 'breathe'),
+        guestWoman: on(50, 'shock', 'breathe'),
+        guestTall: on(76, 'shock', 'breathe'),
+      },
+      { cut: true },
+    ),
     // "Hodja, what are you doing?" asked a man.
-    shot({
-      fine: seated('calm'),
-      ...guests('shock', 'still'),
-      guest: on(62, 'talk/up', 'talk', { y: 55 }),
-      ...table,
-    }),
+    shot(
+      {
+        fine: seated('calm'),
+        ...guests('shock', 'still'),
+        guest: on(62, 'talk/up', 'talk', { y: 55 }),
+        ...table,
+      },
+      { cut: true },
+    ),
     // The Hodja smiled.
-    shot({ fine: on(50, 'happy', 'breathe', { scale: 1.15 }) }),
+    shot({ fine: on(50, 'happy', 'breathe', { scale: 1.15 }) }, { cut: true }),
     // "When I came in old clothes, nobody gave me food."
-    shot({
-      fine: on(28, 'talk', 'talk'),
-      old: on(74, 'sad', undefined, { scale: 0.8 }),
-      bubble: on(52, 'no:food.soup', undefined, { y: 32 }),
-    }),
+    shot(
+      {
+        fine: on(28, 'talk', 'talk'),
+        old: on(74, 'sad', undefined, { scale: 0.8 }),
+        bubble: on(52, 'no:food.soup', undefined, { y: 32 }),
+      },
+      { cut: true },
+    ),
     // "Now I have a fine coat, and you give me soup."
-    shot({ fine: on(34, 'talk/wave', 'talk'), bubble: on(66, 'food.soup', undefined, { y: 34 }) }),
+    shot(
+      { fine: on(34, 'talk/wave', 'talk'), bubble: on(66, 'food.soup', undefined, { y: 34 }) },
+      { cut: true },
+    ),
     // "So the soup is for my coat, not for me!"
-    shot({ fine: seated('talk/wave', 'talk'), ...guests('sad', 'still'), ...table }),
+    shot({ fine: seated('talk/wave', 'talk'), ...guests('sad', 'still'), ...table }, { cut: true }),
     // The people were quiet, and their faces turned red.
-    shot({
-      guest: on(24, 'blush', 'breathe'),
-      guestWoman: on(50, 'blush', 'breathe'),
-      guestTall: on(76, 'blush', 'breathe'),
-    }),
+    shot(
+      {
+        guest: on(24, 'blush', 'breathe'),
+        guestWoman: on(50, 'blush', 'breathe'),
+        guestTall: on(76, 'blush', 'breathe'),
+      },
+      { cut: true },
+    ),
     // We should not judge people by their clothes.
-    shot({ old: on(32, 'happy', 'sway'), fine: on(70, 'happy', 'sway') }),
+    shot({ old: on(32, 'happy', 'sway'), fine: on(70, 'happy', 'sway') }, { cut: true }),
   ],
 };
 
@@ -561,14 +609,20 @@ export const ourTeeth: StoryScene = {
     // Can you see your teeth?
     shot({ mouth: on(50, 'milk', 'breathe', MOUTH) }),
     // Teeth help us bite and chew our food.
-    shot({ mouth: on(40, 'milk', 'talk', MOUTH), apple: on(84, 'fruit.apple', 'nod', { y: 44 }) }),
+    shot(
+      { mouth: on(40, 'milk', 'talk', MOUTH), apple: on(84, 'fruit.apple', 'nod', { y: 44 }) },
+      { cut: true },
+    ),
     // They also help us speak clearly.
     shot({ kerem: on(30, 'talking', 'talk'), nehir: on(72, 'happy', 'nod') }),
     // Babies usually have no teeth.
-    shot({
-      baby: on(28, 'laugh', 'laugh'),
-      mouth: on(72, 'gums', 'breathe', { y: 54, scale: 0.75 }),
-    }),
+    shot(
+      {
+        baby: on(28, 'laugh', 'laugh'),
+        mouth: on(72, 'gums', 'breathe', { y: 54, scale: 0.75 }),
+      },
+      { cut: true },
+    ),
     // Their first teeth come in when they are about six months old.
     shot({
       baby: on(28, 'happy', 'breathe'),
@@ -580,28 +634,37 @@ export const ourTeeth: StoryScene = {
       bubble: on(70, 'drink.milk', undefined, { y: 40 }),
     }),
     // Children have twenty baby teeth.
-    shot({ mouth: on(50, 'milk', 'breathe', MOUTH) }),
+    shot({ mouth: on(50, 'milk', 'breathe', MOUTH) }, { cut: true }),
     // At about six years old, baby teeth start to fall out.
-    shot({
-      mouth: on(50, 'gap', undefined, MOUTH),
-      small: {
-        ...on(56, 'shock', undefined, { slow: true, scale: 0.7 }),
-        from: [54, 36],
-        at: [80, 56],
+    shot(
+      {
+        mouth: on(50, 'gap', undefined, MOUTH),
+        small: {
+          ...on(56, 'shock', undefined, { slow: true, scale: 0.7 }),
+          from: [54, 36],
+          at: [80, 56],
+        },
       },
-    }),
+      { cut: true },
+    ),
     // New, bigger teeth grow in their place.
     shot({ mouth: on(50, 'new', 'breathe', MOUTH) }),
     // Adults usually have thirty-two teeth.
-    shot({
-      grownUp: on(20, 'happy', 'breathe'),
-      mouth: on(68, 'grown', 'breathe', { y: 56, scale: 0.95 }),
-    }),
+    shot(
+      {
+        grownUp: on(20, 'happy', 'breathe'),
+        mouth: on(68, 'grown', 'breathe', { y: 56, scale: 0.95 }),
+      },
+      { cut: true },
+    ),
     // These teeth must last for the rest of our lives.
-    shot({
-      tooth: on(50, 'happy/shine', 'sway'),
-      heart: on(84, 'heart', 'pulse', { y: 32 }),
-    }),
+    shot(
+      {
+        tooth: on(50, 'happy/shine', 'sway'),
+        heart: on(84, 'heart', 'pulse', { y: 32 }),
+      },
+      { cut: true },
+    ),
     // The outside of a tooth is called enamel.
     shot({ tooth: on(50, 'calm/strong', 'pulse') }),
     // Enamel is the hardest part of the human body.
@@ -621,18 +684,24 @@ export const ourTeeth: StoryScene = {
       bubble: on(66, 'body.tooth', undefined, { y: 38 }),
     }),
     // Brush your teeth twice a day, in the morning and at night.
-    shot({
-      sun: on(18, 'sun', 'pulse', { y: 22 }),
-      moon: on(84, 'moon', 'pulse', { y: 22 }),
-      tooth: on(48, 'happy/shine', 'breathe'),
-      brush: on(66, 'home.toothbrush', 'shake', { y: 46 }),
-    }),
+    shot(
+      {
+        sun: on(18, 'sun', 'pulse', { y: 22 }),
+        moon: on(84, 'moon', 'pulse', { y: 22 }),
+        tooth: on(48, 'happy/shine', 'breathe'),
+        brush: on(66, 'home.toothbrush', 'shake', { y: 46 }),
+      },
+      { cut: true },
+    ),
     // Brush for two minutes every time.
-    shot({
-      tooth: on(34, 'happy/shine', 'breathe'),
-      brush: on(52, 'home.toothbrush', 'shake', { y: 46 }),
-      clock: on(82, 'home.clock', 'shiver', { y: 48 }),
-    }),
+    shot(
+      {
+        tooth: on(34, 'happy/shine', 'breathe'),
+        brush: on(52, 'home.toothbrush', 'shake', { y: 46 }),
+        clock: on(82, 'home.clock', 'shiver', { y: 48 }),
+      },
+      { cut: true },
+    ),
     // Eat less candy and drink water instead of sugary drinks.
     shot({
       nehir: on(26, 'happy', 'breathe'),
@@ -640,16 +709,22 @@ export const ourTeeth: StoryScene = {
       water: on(82, 'drink.water', 'pulse', { y: 54 }),
     }),
     // Visit the dentist regularly.
-    shot({
-      dentist: on(34, 'happy/wave', 'breathe'),
-      zeynep: on(70, 'happy', 'breathe', { fromX: 116 }),
-    }),
+    shot(
+      {
+        dentist: on(34, 'happy/wave', 'breathe'),
+        zeynep: on(70, 'happy', 'breathe', { fromX: 116 }),
+      },
+      { cut: true },
+    ),
     // Take care of your teeth, and they will take care of you!
-    shot({
-      zeynep: on(18, 'happy', 'cheer'),
-      tooth: on(50, 'happy/shine', 'sway'),
-      kerem: on(82, 'happy', 'cheer'),
-      heart: on(50, 'heart', 'pulse', { y: 14 }),
-    }),
+    shot(
+      {
+        zeynep: on(18, 'happy', 'cheer'),
+        tooth: on(50, 'happy/shine', 'sway'),
+        kerem: on(82, 'happy', 'cheer'),
+        heart: on(50, 'heart', 'pulse', { y: 14 }),
+      },
+      { cut: true },
+    ),
   ],
 };

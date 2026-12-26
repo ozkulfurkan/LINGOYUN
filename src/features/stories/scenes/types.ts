@@ -69,6 +69,8 @@ export type Shot = {
   actors: Readonly<Record<string, Pose>>;
   /** Another place than the story's own. */
   place?: Place;
+  /** A new view of the same place: actors stand there at once, nobody slides over. */
+  cut?: boolean;
   /** The sky goes dark and light again: days go by. */
   daysPass?: boolean;
 };
