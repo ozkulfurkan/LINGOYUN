@@ -1,4 +1,4 @@
-import '@/i18n';
+import i18n from '@/i18n';
 
 import { act, fireEvent, screen } from '@testing-library/react-native';
 import * as Speech from 'expo-speech';
@@ -11,7 +11,6 @@ import TopicScreen from '@/app/topic';
 import { content } from '@/content/bundle';
 import { miniWorlds, SESSION_LENGTH, topicState, type MiniKind } from '@/features/games/mini';
 import { addProfile, deleteProfile, profilesStore } from '@/features/profiles';
-import i18n from '@/i18n';
 import { loadProgress, saveProgress } from '@/storage/progress';
 import { loadDeck } from '@/storage/srs';
 import { loadAlbum, saveAlbum } from '@/storage/stickers';

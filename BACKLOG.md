@@ -497,6 +497,17 @@ Etiketler: **BULUT** (bulutta doğrulanabilir) · **CİHAZ** (gerçek cihaz test
     4. "Profili sil" önce onay sormalı; "Vazgeç" hiçbir şeyi silmemeli.
     5. Telefonun yazı boyutunu büyüt: kutulardaki yazılar taşmamalı.
 
+- [~] **LNG-65** CİHAZ — Yeni harita (Furkan, 2026-12-27: "çok basit duruyor, birden fazla seviye gözüksün, dolambaçlı olsun").
+  - ✅ Yol sırada üç temayla sağa sola kıvrılır; telefonda bir ekranda yaklaşık 12 tema görünür (önceden 5).
+  - ✅ 75 temanın her birinin kendi resmi var. Biten yol turkuaz akar, gelecek yol soluk; şu anki tema büyük ve hafifçe parlar.
+  - ✅ Her seviyenin başında tabela: yetişkinde İznik lalesi ve karanfili, çocukta güneş ve çiçek.
+  - ✅ Ana sayfadaki Gramer, Hikâyeler, Sınav (çocukta Oyunlar) yan yana üç kutu oldu; harita ilk ekranda görünür.
+  - Cihazda nasıl test edilir:
+    1. Ana sayfayı yetişkin (açık ve koyu mod) ve 7–12 profiliyle aç: adlar taşların altında, üst üste binmemeli.
+    2. Haritayı hızlıca aşağı kaydır: takılma olmamalı (özellikle eski bir Android telefonda).
+    3. Bir taşa dokun: kart altta çıkmalı; aynı taşa yeniden dokununca kapanmalı.
+    4. Telefonda "Hareketi azalt" açıkken şu anki temanın parıltısı durmalı.
+
 ## Faz 7 — Yayın
 
 - [x] **LNG-35** BULUT — Gizlilik politikası taslağı (KVKK, COPPA, GDPR-K), mağaza metinleri TR + EN.

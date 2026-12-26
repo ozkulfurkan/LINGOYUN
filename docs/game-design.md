@@ -50,7 +50,7 @@ Rozet kimlikleri kayda geçer; asla yeniden adlandırılmaz.
 
 ## Öğrenme yolu (`src/features/path`, LNG-43)
 
-Ekranda seviye adı (A1, L2…) hiç görünmez. Yol **1'den başlayan numaralı temalardır**: Selamlaşma, Kişiler ve aile, Sayılar… (yetişkin 51, 7–12 yaş 24 tema). Sıra `src/content/courses/tr-en.json` içindeki `paths` alanındadır. Her temanın gizli bir **bandı** (A1…C2 / L1…L10) vardır; yalnızca seviye testi ve içerik planlaması için kullanılır.
+Ekranda seviye adı (A1, L2…) hiç görünmez. Yol **1'den başlayan numaralı temalardır**: Selamlaşma, Kişiler ve aile, Sayılar… (yetişkin 51, 7–12 yaş 24 tema). Sıra `src/content/courses/tr-en.json` içindeki `paths` alanındadır. Harita (LNG-65) nehir gibi kıvrılır: bir sırada üç tema, her temanın kendi resmi (`src/features/map/themePictures.ts`), her seviyenin başında tabela. Yeni tema eklerken resmini de ekle. Her temanın gizli bir **bandı** (A1…C2 / L1…L10) vardır; yalnızca seviye testi ve içerik planlaması için kullanılır.
 
 **Her tema 5 basamak (18 soru, Furkan'ın kararı, LNG-45):**
 

@@ -1,4 +1,4 @@
-import '@/i18n';
+import i18n from '@/i18n';
 
 import { fireEvent, screen } from '@testing-library/react-native';
 import { renderRouter } from 'expo-router/testing-library';
@@ -9,7 +9,6 @@ import { content } from '@/content/bundle';
 import { dailyReviewConcepts } from '@/features/games/multiple-choice/round';
 import { addProfile, deleteProfile, profilesStore, setCourseLevel } from '@/features/profiles';
 import { localDay, recordAnswer, type Deck } from '@/features/srs';
-import i18n from '@/i18n';
 import { saveDeck } from '@/storage/srs';
 import { startTestTrial } from '../test-support/access';
 

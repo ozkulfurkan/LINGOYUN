@@ -417,8 +417,8 @@ describe('path progress', () => {
     expect(pathBands(adult)).toEqual(['A1', 'A2', 'B1', 'B2', 'C1', 'C2']);
   });
 
-  it('starts the map two finished themes above the current one', () => {
-    expect([0, 1, 4, 5, 41].map(mapStart)).toEqual([0, 0, 0, 3, 39]);
+  it('starts the map three finished themes above the current one', () => {
+    expect([0, 1, 6, 7, 41].map(mapStart)).toEqual([0, 0, 0, 4, 38]);
   });
 
   it('drops broken bookmarks', () => {

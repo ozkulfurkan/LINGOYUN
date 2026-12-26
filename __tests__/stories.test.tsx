@@ -1,4 +1,4 @@
-import '@/i18n';
+import i18n from '@/i18n';
 
 import { act, fireEvent, screen } from '@testing-library/react-native';
 import * as Speech from 'expo-speech';
@@ -15,7 +15,6 @@ import {
   setCourseLevel,
   type Profile,
 } from '@/features/profiles';
-import i18n from '@/i18n';
 import { loadReadStories } from '@/storage/stories';
 
 jest.mock('expo-speech', () => ({

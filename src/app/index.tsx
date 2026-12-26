@@ -265,6 +265,9 @@ function WorldCard({
   );
 }
 
+/** Picture on a tile of the home screen. */
+const TILE_ART = 48;
+
 type MapHomeProps = { profile: Profile; profileType: 'kid' | 'adult'; level: string };
 
 function MapHome({ profile, profileType }: MapHomeProps) {
@@ -362,13 +365,17 @@ function MapHome({ profile, profileType }: MapHomeProps) {
         </View>
         <SettingsButton />
       </View>
-      <ReviewCard count={data.reviews} />
+      {data.reviews > 0 ? (
+        <ReviewCard count={data.reviews} />
+      ) : (
+        <ThemedText color="textMuted">{t('home.noReviews')}</ThemedText>
+      )}
       <View style={styles.links}>
         {profileType === 'kid' ? (
           <LinkCard
             title={t('arcade.open')}
             detail={t('arcade.home')}
-            icon={<ArcadeArt game="stepping-stones" size={touchTarget.mini} />}
+            icon={<ArcadeArt game="stepping-stones" size={TILE_ART} />}
             onPress={() => router.push('/games')}
           />
         ) : null}
@@ -378,20 +385,20 @@ function MapHome({ profile, profileType }: MapHomeProps) {
             count: data.badges,
             total: grammarTopics(profile.courseId, profileType).length,
           })}
-          icon={<HomeArt kind="grammar" size={touchTarget.mini} />}
+          icon={<HomeArt kind="grammar" size={TILE_ART} />}
           onPress={() => router.push('/grammar')}
         />
         <LinkCard
           title={t('stories.open')}
           detail={t('stories.home')}
-          icon={<HomeArt kind="stories" size={touchTarget.mini} />}
+          icon={<HomeArt kind="stories" size={TILE_ART} />}
           onPress={() => router.push('/stories')}
         />
         {profileType === 'adult' ? (
           <LinkCard
             title={t('levelTest.open')}
             detail={t('levelTest.home')}
-            icon={<HomeArt kind="exam" size={touchTarget.mini} />}
+            icon={<HomeArt kind="exam" size={TILE_ART} />}
             onPress={() => router.push('/level-test')}
           />
         ) : null}
@@ -404,7 +411,6 @@ function MapHome({ profile, profileType }: MapHomeProps) {
       ) : null}
       <RiverMap
         nodes={data.nodes.slice(hidden)}
-        shortLabel={(l) => l}
         onSelect={(i) => setSelected(selected === i + hidden ? null : i + hidden)}
         bandLabel={(band) => levelName(t, band)}
       />
@@ -509,20 +515,16 @@ function ReviewCard({ count }: { count: number }) {
         },
       ]}
     >
-      <ThemedText variant="option">
-        {count > 0 ? t('home.reviewsDue', { count }) : t('home.noReviews')}
-      </ThemedText>
-      {count > 0 ? (
-        <SecondaryButton
-          label={t('home.review')}
-          onPress={() => router.push('/play/multiple-choice?mode=review')}
-        />
-      ) : null}
+      <ThemedText variant="option">{t('home.reviewsDue', { count })}</ThemedText>
+      <SecondaryButton
+        label={t('home.review')}
+        onPress={() => router.push('/play/multiple-choice?mode=review')}
+      />
     </View>
   );
 }
 
-/** A card on the home screen that opens another part of the app. */
+/** A tile on the home screen that opens another part of the app; three stand side by side. */
 function LinkCard({
   title,
   detail,
@@ -530,6 +532,7 @@ function LinkCard({
   onPress,
 }: {
   title: string;
+  /** Read by screen readers; the tile itself is too small for it. */
   detail: string;
   icon: ReactNode;
   onPress: () => void;
@@ -541,8 +544,7 @@ function LinkCard({
       accessibilityLabel={`${title}, ${detail}`}
       onPress={onPress}
       style={[
-        styles.review,
-        styles.grammar,
+        styles.tile,
         {
           backgroundColor: colors.surface,
           borderColor: colors.border,
@@ -552,10 +554,9 @@ function LinkCard({
       ]}
     >
       {icon}
-      <View style={styles.grow}>
-        <ThemedText variant="option">{title}</ThemedText>
-        <ThemedText color="textMuted">{detail}</ThemedText>
-      </View>
+      <ThemedText style={styles.center} numberOfLines={2}>
+        {title}
+      </ThemedText>
     </PressScale>
   );
 }
@@ -615,12 +616,17 @@ const styles = StyleSheet.create({
     borderWidth: stroke.thin,
   },
   links: {
-    gap: space.md,
-  },
-  grammar: {
     flexDirection: 'row',
+    gap: space.sm,
+  },
+  tile: {
+    flex: 1,
     alignItems: 'center',
-    gap: space.md,
+    gap: space.xs,
+    paddingHorizontal: space.xs,
+    paddingTop: space.sm,
+    paddingBottom: space.md,
+    borderWidth: stroke.thin,
   },
   review: {
     gap: space.sm,

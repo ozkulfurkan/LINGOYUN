@@ -1,4 +1,4 @@
-import '@/i18n';
+import i18n from '@/i18n';
 
 import { act, fireEvent, screen } from '@testing-library/react-native';
 import { renderRouter } from 'expo-router/testing-library';
@@ -11,7 +11,6 @@ import { examBank } from '@/content/exam';
 import { pathOf } from '@/content';
 import { content } from '@/content/bundle';
 import { addProfile, profilesStore, setCourseLevel } from '@/features/profiles';
-import i18n from '@/i18n';
 import { loadExamMistakes, loadExamRecord } from '@/storage/exam';
 import { loadPath } from '@/storage/path';
 import { storage } from '@/storage/storage';

@@ -82,7 +82,7 @@ describe('learning path home', () => {
     expect(screen.getByLabelText(/^40\. .*: tamamlandı/)).toBeTruthy();
     await press(/^42\. Akademik dil: şu anki seviye/);
     expect(screen.getByTestId('theme-card-name').props.children).toBe('42. Akademik dil');
-    await press('Önceki temalar (39)');
+    await press('Önceki temalar (38)');
     expect(screen.getByLabelText(/^1\. Selamlaşma/)).toBeTruthy();
     expect(screen.getByTestId('theme-card-name').props.children).toBe('42. Akademik dil');
   });

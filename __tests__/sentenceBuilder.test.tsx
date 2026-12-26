@@ -1,4 +1,4 @@
-import '@/i18n';
+import i18n from '@/i18n';
 
 import { fireEvent, screen } from '@testing-library/react-native';
 import * as Speech from 'expo-speech';
@@ -15,7 +15,6 @@ import {
   setCourseLevel,
   type ProfileType,
 } from '@/features/profiles';
-import i18n from '@/i18n';
 import { loadProgress } from '@/storage/progress';
 import { loadDeck } from '@/storage/srs';
 

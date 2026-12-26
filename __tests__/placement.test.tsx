@@ -1,4 +1,4 @@
-import '@/i18n';
+import i18n from '@/i18n';
 
 import { fireEvent, screen } from '@testing-library/react-native';
 import * as Speech from 'expo-speech';
@@ -10,7 +10,6 @@ import PlacementScreen from '@/app/placement/index';
 import PlacementResultScreen from '@/app/placement/result';
 import { content } from '@/content/bundle';
 import { addProfile, deleteProfile, profilesStore, type ProfileType } from '@/features/profiles';
-import i18n from '@/i18n';
 import { startTestTrial } from '../test-support/access';
 
 jest.mock('expo-speech', () => ({

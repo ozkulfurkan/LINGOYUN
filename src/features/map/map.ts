@@ -3,6 +3,8 @@ import { findCourse, type CourseId } from '@/features/languages';
 import { MIN_LEVEL_CONCEPTS } from '@/features/placement/session';
 import { masteryOf, type Deck } from '@/features/srs';
 
+import { THEME_PICTURES } from './themePictures';
+
 /** Share of a level's concepts in review box 3+ that opens the next level. */
 export const LEVEL_DONE_MASTERY = 0.8;
 
@@ -24,6 +26,8 @@ export type LevelNode = {
   name?: string;
   /** Short name drawn under the stone, e.g. "Numbers" (LNG-48). */
   caption?: string;
+  /** Id of the picture on the stop (src/components/art/words). */
+  picture?: string;
   /** Hidden level of a theme (A1, L2…), set on the first theme of each band. */
   bandStart?: string;
 };
@@ -103,6 +107,7 @@ export function themeNodes(
     level: String(i + 1),
     name: name(theme, i + 1),
     ...(caption ? { caption: caption(theme) } : {}),
+    picture: THEME_PICTURES[theme.title],
     ...(i === 0 || themes[i - 1].band !== theme.band ? { bandStart: theme.band } : {}),
     conceptCount: theme.words.length,
     playable: theme.words.length > 0,
@@ -113,40 +118,81 @@ export function themeNodes(
 
 export type Point = { x: number; y: number };
 
-type LayoutOptions = {
+/** Stops side by side in one bend of the trail. */
+export const TRAIL_COLUMNS = 3;
+
+type TrailOptions = {
   width: number;
-  /** Vertical distance between two stops. */
-  step: number;
-  /** Space above the first and below the last stop. */
+  /** Vertical distance between two rows of stops. */
+  row: number;
+  /** Extra height above a row that opens a new level, for its sign. */
+  sign: number;
+  /** Space above the first and below the last row. */
   padding: number;
+  /** How near the river comes to the edge of the map in a bend. */
+  margin: number;
 };
 
-/**
- * Stops along a river winding down the screen, first level at the top. The
- * river is a smooth path through the stops, swinging left and right.
- */
-export function riverLayout(
-  count: number,
-  { width, step, padding }: LayoutOptions,
-): { points: Point[]; path: string; height: number } {
-  const swing = [0.28, 0.72];
-  const points = Array.from({ length: count }, (_, i) => ({
-    x: Math.round(width * swing[i % 2]),
-    y: padding + i * step,
-  }));
-  const height = count === 0 ? 0 : padding * 2 + (count - 1) * step;
-  if (points.length === 0) return { points, path: '', height };
+export type Trail = {
+  points: Point[];
+  /** River from stop i to stop i + 1. */
+  segments: string[];
+  /** Middle of the sign of each new level, with the stop it stands before. */
+  signs: { index: number; y: number }[];
+  /** Free places in rows that are not full, for ornaments. */
+  free: Point[];
+  height: number;
+};
 
-  // Enter from above and leave below so the river runs edge to edge.
-  const start = { x: points[0].x, y: 0 };
-  const end = { x: points[points.length - 1].x, y: height };
-  const stops = [start, ...points, end];
-  let path = `M ${start.x} ${start.y}`;
-  for (let i = 1; i < stops.length; i++) {
-    const a = stops[i - 1];
-    const b = stops[i];
-    const midY = (a.y + b.y) / 2;
-    path += ` C ${a.x} ${midY} ${b.x} ${midY} ${b.x} ${b.y}`;
-  }
-  return { points, path, height };
+const COLUMN_X = [0.2, 0.5, 0.8];
+
+/**
+ * Stops along a river that winds down the screen: three to a row, then a bend
+ * and three back the other way. A new level (`starts`) opens a new row with
+ * room for its sign. The middle stop hangs a little lower, so rows are waves.
+ */
+export function trailLayout(
+  starts: readonly boolean[],
+  { width, row, sign, padding, margin }: TrailOptions,
+): Trail {
+  const trail: Trail = { points: [], segments: [], signs: [], free: [], height: 0 };
+  if (starts.length === 0) return trail;
+  let direction = 1;
+  let filled = 0;
+  let y = padding;
+  const place = (column: number): Point => {
+    const c = direction > 0 ? column : TRAIL_COLUMNS - 1 - column;
+    return { x: Math.round(width * COLUMN_X[c]), y: c === 1 ? y + Math.round(row * 0.1) : y };
+  };
+  const closeRow = () => {
+    for (let c = filled; c < TRAIL_COLUMNS; c++) trail.free.push(place(c));
+  };
+
+  starts.forEach((start, i) => {
+    const bend = i > 0 && (start || filled === TRAIL_COLUMNS);
+    const side = direction > 0 ? width - margin : margin;
+    if (bend) {
+      closeRow();
+      y += row;
+      direction = -direction;
+      filled = 0;
+    }
+    if (start) {
+      y += sign;
+      trail.signs.push({ index: i, y: y - Math.round(row * 0.6) });
+    }
+    const b = place(filled++);
+    const a = trail.points.at(-1);
+    trail.points.push(b);
+    if (!a) return;
+    // In a bend both control points lie beyond the edge, so that the curve
+    // itself (a quarter short of them) turns exactly at the margin.
+    const out = Math.round((side - (a.x + b.x) / 8) / 0.75);
+    const half = Math.round((a.x + b.x) / 2);
+    const [x1, x2] = bend ? [out, out] : [half, half];
+    trail.segments.push(`M ${a.x} ${a.y} C ${x1} ${a.y} ${x2} ${b.y} ${b.x} ${b.y}`);
+  });
+  closeRow();
+  trail.height = y + padding;
+  return trail;
 }

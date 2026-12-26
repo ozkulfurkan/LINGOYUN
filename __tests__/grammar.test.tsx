@@ -1,4 +1,4 @@
-import '@/i18n';
+import i18n from '@/i18n';
 
 import { fireEvent, screen } from '@testing-library/react-native';
 import { renderRouter } from 'expo-router/testing-library';
@@ -16,7 +16,6 @@ import {
   setCourseLevel,
   type Profile,
 } from '@/features/profiles';
-import i18n from '@/i18n';
 import { loadGrammar, saveGrammar } from '@/storage/grammar';
 
 jest.mock('expo-speech', () => ({ speak: jest.fn(), stop: jest.fn(() => Promise.resolve()) }));

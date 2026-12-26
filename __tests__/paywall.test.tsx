@@ -1,4 +1,4 @@
-import '@/i18n';
+import i18n from '@/i18n';
 
 import { fireEvent, screen } from '@testing-library/react-native';
 import { renderRouter } from 'expo-router/testing-library';
@@ -16,7 +16,6 @@ import {
 } from '@/features/profiles';
 import { closeGate } from '@/features/parental-gate';
 import { PRODUCT_IDS } from '@/features/subscription';
-import i18n from '@/i18n';
 import tr from '@/i18n/tr.json';
 import { clearTestAccess, startTestTrial } from '../test-support/access';
 

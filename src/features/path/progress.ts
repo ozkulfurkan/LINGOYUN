@@ -173,7 +173,7 @@ function parseBookmarks(data: unknown): Pick<PathProgress, 'bookmarks'> {
 }
 
 /** Finished themes the home map keeps above the current one. */
-const FINISHED_SHOWN = 2;
+const FINISHED_SHOWN = 3;
 
 /**
  * Index of the first theme on the home map. A long path starts just above the

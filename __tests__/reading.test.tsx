@@ -1,4 +1,4 @@
-import '@/i18n';
+import i18n from '@/i18n';
 
 import { act, fireEvent, screen } from '@testing-library/react-native';
 import { renderRouter } from 'expo-router/testing-library';
@@ -11,7 +11,6 @@ import { findStory, storiesFor } from '@/content/stories';
 import { closeGate, markGatePassed } from '@/features/parental-gate';
 import { addProfile, deleteProfile, profilesStore, readingStage } from '@/features/profiles';
 import { storySentences } from '@/features/stories';
-import i18n from '@/i18n';
 import { narrate, stopSpeaking } from '@/lib/speech';
 import { saveProgress, loadProgress } from '@/storage/progress';
 import { loadReadStories } from '@/storage/stories';

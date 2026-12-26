@@ -4,7 +4,7 @@ import { recordAnswer, type Deck } from '@/features/srs';
 
 import { MIN_LEVEL_CONCEPTS } from '@/features/placement/session';
 
-import { LEVEL_DONE_MASTERY, levelConcepts, levelNodes, levelUpTarget, riverLayout } from './map';
+import { LEVEL_DONE_MASTERY, levelConcepts, levelNodes, levelUpTarget, trailLayout } from './map';
 
 /** A deck where the given concepts sit in box `box`. */
 function deckWith(ids: string[], box: number): Deck {
@@ -94,26 +94,50 @@ describe('levelUpTarget', () => {
   });
 });
 
-describe('riverLayout', () => {
-  it('places stops top to bottom, swinging left and right', () => {
-    const { points, height, path } = riverLayout(3, { width: 300, step: 100, padding: 60 });
-    expect(points).toEqual([
-      { x: 84, y: 60 },
-      { x: 216, y: 160 },
-      { x: 84, y: 260 },
+describe('trailLayout', () => {
+  const options = { width: 400, row: 100, sign: 60, padding: 50, margin: 10 };
+  const trail = (starts: number[], count: number) =>
+    trailLayout(
+      Array.from({ length: count }, (_, i) => starts.includes(i)),
+      options,
+    );
+
+  it('winds: three stops to a row, then back the other way', () => {
+    const { points, segments, height, free } = trail([], 6);
+    expect(points.map((p) => p.x)).toEqual([80, 200, 320, 320, 200, 80]);
+    // The middle stop hangs lower than its neighbours.
+    expect(points.map((p) => p.y)).toEqual([50, 60, 50, 150, 160, 150]);
+    expect(segments).toHaveLength(5);
+    expect(height).toBe(200);
+    expect(free).toEqual([]);
+  });
+
+  it('opens a new row with a sign for each level and leaves room for ornaments', () => {
+    const { points, signs, free } = trail([0, 4], 5);
+    expect(points[0].y).toBe(110);
+    // Stop 4 is alone in its row; stop 5 starts the next level.
+    expect(points[3]).toEqual({ x: 320, y: 210 });
+    expect(points[4]).toEqual({ x: 80, y: 370 });
+    expect(signs).toEqual([
+      { index: 0, y: 50 },
+      { index: 4, y: 310 },
     ]);
-    expect(height).toBe(320);
-    expect(path.startsWith('M 84 0 C')).toBe(true);
-    expect(path.endsWith('84 320')).toBe(true);
-    // One curve per gap: top → stop 1 → stop 2 → stop 3 → bottom.
-    expect(path.match(/C/g)).toHaveLength(4);
+    expect(free).toHaveLength(4);
+  });
+
+  it('turns inside the map at every width', () => {
+    for (const width of [312, 390, 768]) {
+      const { segments, points } = trailLayout(Array(7).fill(false), { ...options, width });
+      for (const [i, s] of segments.entries()) {
+        const c = Number(/C (-?\d+)/.exec(s)![1]);
+        const middle = (points[i].x + points[i + 1].x) / 8 + 0.75 * c;
+        expect(middle).toBeGreaterThanOrEqual(options.margin - 1);
+        expect(middle).toBeLessThanOrEqual(width - options.margin + 1);
+      }
+    }
   });
 
   it('handles an empty map', () => {
-    expect(riverLayout(0, { width: 300, step: 100, padding: 60 })).toEqual({
-      points: [],
-      path: '',
-      height: 0,
-    });
+    expect(trail([], 0)).toEqual({ points: [], segments: [], signs: [], free: [], height: 0 });
   });
 });

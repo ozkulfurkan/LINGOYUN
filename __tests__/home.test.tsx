@@ -1,11 +1,10 @@
-import '@/i18n';
+import i18n from '@/i18n';
 
 import { screen } from '@testing-library/react-native';
 import { renderRouter } from 'expo-router/testing-library';
 
 import HomeScreen from '@/app/index';
 import { addProfile, deleteProfile, profilesStore } from '@/features/profiles';
-import i18n from '@/i18n';
 
 jest.mock('expo-speech', () => ({
   speak: jest.fn(),
