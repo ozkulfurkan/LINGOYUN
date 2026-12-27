@@ -523,6 +523,7 @@ Etiketler: **BULUT** (bulutta doğrulanabilir) · **CİHAZ** (gerçek cihaz test
   - 2026-12-26: ilk TestFlight denemesinde derleme başarılı, App Store Connect'e gönderme adımı hatalıydı (API anahtarı EAS'te tanımlı olmalı). LNG-61'e kadarki sürümle yeniden başlatıldı.
   - 2026-12-27: yeni harita (LNG-65), sade ayarlar (LNG-64), B2–C2 temaları (LNG-63) ve BUG-2/3 düzeltmeleriyle yeni sürüm derlendi (a560a92), ama App Store Connect'e yükleme adımı yine hata verdi. Hazır derleme Furkan'ın bilgisayarından gönderilecek: `eas submit -p ios --profile production --latest`.
   - 2026-12-27: BUG-4 düzeltmesi ve LNG-63 cevap düzeltmesiyle yayın adayı derleme başlatıldı.
+  - 2026-12-27: derleme 8 TestFlight'ta. Yetişkin içeriğindeki sigara ve alkol cümleleri değiştirildi (yaş sınırı 12+ olmasın diye; `false_friend.smoking` yerine `false_friend.toast`). Derleme 9, Furkan derleme 8'i deneyince alınacak (Expo hakkı: 8 Ocak 2027'ye kadar 3 iOS derlemesi). Derleme 9 mağaza sayfasına bağlanınca `scripts/asc-metadata.mjs` içindeki alkol/tütün cevabı yeniden `NONE` yapılacak.
 
 ---
 

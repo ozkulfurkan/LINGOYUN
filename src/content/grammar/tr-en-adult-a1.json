@@ -2430,8 +2430,8 @@
               "native": "İngilizce konuşuyor musun?"
             },
             {
-              "target": "Does your brother smoke? — No, he doesn't.",
-              "native": "Kardeşin sigara içer mi? — Hayır, içmez."
+              "target": "Does your brother drink coffee? — No, he doesn't.",
+              "native": "Kardeşin kahve içer mi? — Hayır, içmez."
             },
             {
               "target": "Where do you work?",
@@ -2541,7 +2541,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "Does he smoke? — No, he ___.",
+            "prompt": "Does he drink tea? — No, he ___.",
             "options": ["don't", "isn't", "doesn't"],
             "answer": 2,
             "why": "Kısa cevap: No, he doesn't."
@@ -2624,10 +2624,14 @@
           },
           {
             "kind": "translate",
-            "prompt": "Sigara içiyor musun?",
-            "options": ["Are you smoke?", "Does you smoke?", "Do you smoke?"],
+            "prompt": "Her gün süt içer misin?",
+            "options": [
+              "Are you drink milk every day?",
+              "Does you drink milk every day?",
+              "Do you drink milk every day?"
+            ],
             "answer": 2,
-            "why": "Alışkanlık sorusu: Do you smoke?"
+            "why": "Alışkanlık sorusu: Do you drink milk every day?"
           },
           {
             "kind": "translate",
@@ -2706,8 +2710,8 @@
           "body": "Zarfı fiilden sonraya koymak: \"I go always\" değil **I always go**. Never zaten olumsuzdur; Türkçedeki gibi ikinci bir olumsuzluk eklenmez: \"Asla içmem\" = **I never drink**, \"I don't never drink\" değil.",
           "examples": [
             {
-              "target": "I never drink alcohol.",
-              "native": "Asla alkol içmem."
+              "target": "I never watch TV.",
+              "native": "Asla televizyon izlemem."
             },
             {
               "target": "We rarely go out on weekends.",
@@ -2827,11 +2831,7 @@
           {
             "kind": "correct",
             "prompt": "",
-            "options": [
-              "I don't never drink alcohol.",
-              "I never don't drink alcohol.",
-              "I never drink alcohol."
-            ],
+            "options": ["I don't never watch TV.", "I never don't watch TV.", "I never watch TV."],
             "answer": 2,
             "why": "Never tek başına olumsuzdur."
           },

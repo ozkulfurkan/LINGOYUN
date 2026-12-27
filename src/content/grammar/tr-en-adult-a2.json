@@ -4050,7 +4050,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "He ___ smoke. It's bad for him.",
+            "prompt": "He ___ work so much. It's bad for him.",
             "options": ["shouldn't", "should", "doesn't should"],
             "answer": 0,
             "why": "Olumsuz tavsiye: shouldn't."
@@ -4286,8 +4286,8 @@
           "body": "Olumsuzda anlam tamamen değişir! **mustn't** = yasak, yapma. **don't have to** = zorunda değilsin, gerek yok (istersen yaparsın).",
           "examples": [
             {
-              "target": "You mustn't smoke here.",
-              "native": "Burada sigara içmek yasak."
+              "target": "You mustn't take photos here.",
+              "native": "Burada fotoğraf çekmek yasak."
             },
             {
               "target": "You don't have to come.",

@@ -853,11 +853,11 @@
       "sections": [
         {
           "heading": "used to + fiil",
-          "body": "Geçmişte olup artık olmayan alışkanlık ve durumlar **used to + V1** ile söylenir; Türkçedeki \"eskiden …-ardı\" gibi. Her özneyle aynıdır: **I used to smoke.** Olumsuz ve soruda **d düşer**: **didn't use to**, **Did you use to…?**",
+          "body": "Geçmişte olup artık olmayan alışkanlık ve durumlar **used to + V1** ile söylenir; Türkçedeki \"eskiden …-ardı\" gibi. Her özneyle aynıdır: **I used to play tennis.** Olumsuz ve soruda **d düşer**: **didn't use to**, **Did you use to…?**",
           "examples": [
             {
-              "target": "I used to smoke, but I stopped.",
-              "native": "Eskiden sigara içerdim ama bıraktım."
+              "target": "I used to play the piano, but I stopped.",
+              "native": "Eskiden piyano çalardım ama bıraktım."
             },
             {
               "target": "There used to be a movie theater here.",
@@ -953,7 +953,7 @@
           },
           {
             "kind": "gap",
-            "prompt": "He ___ smoke, but he gave up last year.",
+            "prompt": "He ___ play soccer, but he gave up last year.",
             "options": ["uses to", "used to", "is used to"],
             "answer": 1,
             "why": "Eskiden yapardı, artık yok → used to + V1."
@@ -992,9 +992,9 @@
             "kind": "correct",
             "prompt": "",
             "options": [
-              "I used to smoke, but I stopped.",
-              "I was used to smoke, but I stopped.",
-              "I use to smoke, but I stopped."
+              "I used to play the piano, but I stopped.",
+              "I was used to play the piano, but I stopped.",
+              "I use to play the piano, but I stopped."
             ],
             "answer": 0,
             "why": "Geçmiş alışkanlık: used to + V1."
@@ -2564,8 +2564,8 @@
           "body": "**stop doing** = bırakmak / **stop to do** = yapmak için durmak. **remember doing** = yaptığını hatırlamak / **remember to do** = yapmayı unutmamak. **try doing** = deneme olarak yapmak / **try to do** = yapmaya çabalamak. like, love, start, begin ikisiyle de olur.",
           "examples": [
             {
-              "target": "I stopped smoking two years ago.",
-              "native": "İki yıl önce sigarayı bıraktım."
+              "target": "I stopped eating sugar two years ago.",
+              "native": "İki yıl önce şeker yemeyi bıraktım."
             },
             {
               "target": "We stopped to have a coffee.",
@@ -2705,9 +2705,9 @@
             "kind": "correct",
             "prompt": "",
             "options": [
-              "Smoking is bad for you.",
-              "To smoking is bad for you.",
-              "Smoke cigarettes is bad for you."
+              "Eating vegetables is good for you.",
+              "To eating vegetables is good for you.",
+              "Eat vegetables is good for you."
             ],
             "answer": 0,
             "why": "Özne olarak -ing."
@@ -2734,10 +2734,14 @@
         [
           {
             "kind": "translate",
-            "prompt": "Sigarayı bıraktım.",
-            "options": ["I stopped smoking.", "I stopped to smoke.", "I stopped smoke."],
+            "prompt": "Kahve içmeyi bıraktım.",
+            "options": [
+              "I stopped drinking coffee.",
+              "I stopped to drink coffee.",
+              "I stopped drink coffee."
+            ],
             "answer": 0,
-            "why": "Bırakmak → stop + -ing. \"stopped to smoke\" = sigara içmek için durdum."
+            "why": "Bırakmak → stop + -ing. \"stopped to drink coffee\" = kahve içmek için durdum."
           },
           {
             "kind": "translate",
@@ -3372,8 +3376,8 @@
           "body": "Cümlede be, have, can, will gibi bir yardımcı yoksa **do / does / did** kullanılır: **You like coffee, don't you?** **He went home, didn't he?** Özne zamir olur: Your sister lives here, doesn't **she**? \"isn't it?\" her şeye uymaz.",
           "examples": [
             {
-              "target": "You smoke, don't you?",
-              "native": "Sigara içiyorsun, değil mi?"
+              "target": "You play the guitar, don't you?",
+              "native": "Gitar çalıyorsun, değil mi?"
             },
             {
               "target": "She went home, didn't she?",
@@ -3571,11 +3575,11 @@
           },
           {
             "kind": "translate",
-            "prompt": "Sigara içmiyorsun, değil mi?",
+            "prompt": "Araba kullanmıyorsun, değil mi?",
             "options": [
-              "You don't smoke, don't you?",
-              "You don't smoke, do you?",
-              "You don't smoke, isn't it?"
+              "You don't drive, don't you?",
+              "You don't drive, do you?",
+              "You don't drive, isn't it?"
             ],
             "answer": 1,
             "why": "Olumsuz → do you?"
@@ -4785,7 +4789,7 @@
         },
         {
           "heading": "wish + would ve hope",
-          "body": "Başkasının davranışından şikâyet ya da değişmesini istemek için **wish + would**: **I wish you would stop smoking.** Kendin için kullanılmaz (\"I wish I would\"). Gelecekle ilgili gerçek bir dilek için wish değil **hope**: **I hope you pass your exam.**",
+          "body": "Başkasının davranışından şikâyet ya da değişmesini istemek için **wish + would**: **I wish you would stop shouting.** Kendin için kullanılmaz (\"I wish I would\"). Gelecekle ilgili gerçek bir dilek için wish değil **hope**: **I hope you pass your exam.**",
           "examples": [
             {
               "target": "I wish it would stop raining.",
@@ -5316,8 +5320,8 @@
               "native": "Bana daha önce söylemeliydin."
             },
             {
-              "target": "I shouldn't have drunk so much.",
-              "native": "O kadar çok içmemeliydim."
+              "target": "I shouldn't have eaten so much.",
+              "native": "O kadar çok yememeliydim."
             }
           ]
         },
@@ -5543,14 +5547,14 @@
           },
           {
             "kind": "translate",
-            "prompt": "O kadar çok içmemeliydim.",
+            "prompt": "O kadar çok yememeliydim.",
             "options": [
-              "I shouldn't have drunk so much.",
-              "I shouldn't have drank so much.",
-              "I mustn't have drunk so much."
+              "I shouldn't have eaten so much.",
+              "I shouldn't have ate so much.",
+              "I mustn't have eaten so much."
             ],
             "answer": 0,
-            "why": "shouldn't have + V3 (drunk)."
+            "why": "shouldn't have + V3 (eaten)."
           },
           {
             "kind": "translate",
@@ -5904,8 +5908,8 @@
           "body": "**advise / warn / remind / invite + kişi + to**: advised me to rest. **promise / refuse / offer / agree + to**. **suggest + -ing** ya da **suggest that…** (\"suggest me to\" yanlış). **deny / admit + -ing**. **apologize for + -ing**.",
           "examples": [
             {
-              "target": "The doctor advised me to stop smoking.",
-              "native": "Doktor sigarayı bırakmamı tavsiye etti."
+              "target": "The doctor advised me to sleep more.",
+              "native": "Doktor daha çok uyumamı tavsiye etti."
             },
             {
               "target": "He suggested leaving early.",
@@ -6089,11 +6093,11 @@
           },
           {
             "kind": "translate",
-            "prompt": "Doktor sigarayı bırakmamı tavsiye etti.",
+            "prompt": "Doktor daha çok uyumamı tavsiye etti.",
             "options": [
-              "The doctor advised me stop smoking.",
-              "The doctor advised me to stop smoking.",
-              "The doctor suggested me to stop smoking."
+              "The doctor advised me sleep more.",
+              "The doctor advised me to sleep more.",
+              "The doctor suggested me to sleep more."
             ],
             "answer": 1,
             "why": "advise + kişi + to; suggest kişi + to almaz."

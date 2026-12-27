@@ -2173,7 +2173,7 @@
         "false_friend.fabric",
         "false_friend.magazine",
         "false_friend.agenda",
-        "false_friend.smoking",
+        "false_friend.toast",
         "false_friend.nervous",
         "false_friend.recipe",
         "false_friend.billion"
@@ -4299,7 +4299,7 @@
           "false_friend.fabric",
           "false_friend.magazine",
           "false_friend.agenda",
-          "false_friend.smoking",
+          "false_friend.toast",
           "false_friend.nervous",
           "false_friend.recipe",
           "false_friend.billion",

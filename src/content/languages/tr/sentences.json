@@ -6516,8 +6516,8 @@
     "alt": ["Ellerini düzenli yıkamak pek çok enfeksiyonu önlemenin en kolay yolu."]
   },
   "science_health.s2_lungs": {
-    "text": "Günde yalnızca birkaç sigara içsen bile sigara akciğerlerine zarar verir.",
-    "alt": ["Günde sadece birkaç sigara içsen bile sigara akciğerlerine zarar verir."]
+    "text": "Büyük bir şehirden uzakta yaşasan bile hava kirliliği akciğerlerine zarar verebilir.",
+    "alt": ["Hava kirliliği, büyük bir şehirden uzakta yaşasan bile akciğerlerine zarar verebilir."]
   },
   "science_health.s2_measure": {
     "text": "Bilim insanları nehir suyundaki kirlilik seviyesini her ay ölçüyor.",

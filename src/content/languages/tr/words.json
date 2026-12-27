@@ -2878,11 +2878,10 @@
     "trap": "pansiyon",
     "note": "«Pansiyon» İngilizcede «guesthouse» olur."
   },
-  "false_friend.smoking": {
-    "text": "sigara içme",
-    "alt": ["sigara içmek"],
-    "trap": "smokin",
-    "note": "«Smokin» İngilizcede «tuxedo» olur."
+  "false_friend.toast": {
+    "text": "kızarmış ekmek",
+    "trap": "tost",
+    "note": "«Tost» İngilizcede «grilled cheese sandwich» olur."
   },
   "false_friend.parole": {
     "text": "şartlı tahliye",

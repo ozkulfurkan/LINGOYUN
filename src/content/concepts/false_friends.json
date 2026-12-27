@@ -56,7 +56,7 @@
     "tags": ["false-friend"]
   },
   {
-    "id": "false_friend.smoking",
+    "id": "false_friend.toast",
     "topic": "false_friend",
     "kind": "word",
     "ageGroups": ["adult"],

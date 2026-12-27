@@ -8305,8 +8305,8 @@
     "alt": ["Washing your hands regularly is the easiest way to prevent many infections."]
   },
   "science_health.s2_lungs": {
-    "text": "Smoking damages your lungs even if you only have a few cigarettes a day.",
-    "alt": ["Smoking damages your lungs even if you only smoke a few cigarettes a day."]
+    "text": "Air pollution can damage your lungs even if you live far from a big city.",
+    "alt": ["Air pollution can harm your lungs even if you live far from a big city."]
   },
   "science_health.s2_measure": {
     "text": "Scientists measure the level of pollution in the river water every month.",
