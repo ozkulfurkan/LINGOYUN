@@ -6,11 +6,14 @@ import { CloseButton } from '@/components/GameChrome';
 import { CheckMark } from '@/components/illustrations';
 import { PressScale } from '@/components/PressScale';
 import { Screen } from '@/components/Screen';
+import { SettingsGroup } from '@/components/settings/SettingsGroup';
 import { ThemedText } from '@/components/ThemedText';
+import { WordRow } from '@/components/WordRow';
 import { pathOf } from '@/content';
 import { content } from '@/content/bundle';
-import { EXAM_STEP, STEP_COUNT } from '@/features/path';
-import { useActiveProfile } from '@/features/profiles';
+import { EXAM_STEP, STEP_COUNT, WORDS_PER_STEP } from '@/features/path';
+import { useActiveProfile, type Profile } from '@/features/profiles';
+import { wordCards } from '@/lib/savedWords';
 import { themeName } from '@/lib/themeName';
 import { loadPath } from '@/storage/path';
 import { dimmedOpacity, space, stroke, touchTarget, useTheme } from '@/theme';
@@ -61,7 +64,32 @@ export default function ThemeScreen() {
           />
         );
       })}
+      {profile.type === 'adult' ? (
+        <ThemeWords
+          profile={profile}
+          conceptIds={theme.words.slice(
+            0,
+            index < progress.themeIndex ? undefined : (progress.stepIndex + 1) * WORDS_PER_STEP,
+          )}
+        />
+      ) : null}
     </Screen>
+  );
+}
+
+/** The words met so far in this theme, to look up and to mark (LNG-66). */
+function ThemeWords({ profile, conceptIds }: { profile: Profile; conceptIds: readonly string[] }) {
+  const { t } = useTranslation();
+  const cards = wordCards(
+    profile.courseId,
+    conceptIds.map((conceptId) => ({ conceptId })),
+  );
+  return (
+    <SettingsGroup title={t('words.theme')}>
+      {cards.map((card) => (
+        <WordRow key={card.key} profile={profile} card={card} saved={{ conceptId: card.key }} />
+      ))}
+    </SettingsGroup>
   );
 }
 

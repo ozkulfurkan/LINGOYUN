@@ -776,5 +776,27 @@
       "title": "Reads well",
       "body": "Moves up step by step with word, sentence and story games. About ages 7–12."
     }
+  },
+  "words": {
+    "open": "My words",
+    "home": "The words you marked",
+    "title": "My words",
+    "count_one": "{{count}} word marked",
+    "count_other": "{{count}} words marked",
+    "mark": "{{word}}: mark",
+    "unmark": "{{word}}: remove mark",
+    "listen": "{{word}}: listen",
+    "theme": "Words of this theme",
+    "empty": "You have not marked any words yet.",
+    "emptyHint": "Tap the mark after an answer in a game, on a word you tapped in a story, or next to a word on a theme page. The word then shows up here.",
+    "undoHint": "Tap the mark of a word you have learned to take it off the list.",
+    "widget": {
+      "open": "Add to the lock screen",
+      "detail": "Let your words turn on the lock screen",
+      "lock": "Lock screen: Touch and hold the lock screen, tap Customize, then tap the lock screen. Tap the box below the time and choose LINGOYUN from the list.",
+      "homeScreen": "Home screen: Touch and hold an empty spot, tap Edit, then Add Widget, and search for LINGOYUN.",
+      "turns": "Each word shows its meaning first, then a sentence. The card changes about every 15 minutes. If you do not open the app for more than a week, the cards stop.",
+      "empty": "Mark a word in the app to see it here."
+    }
   }
 }

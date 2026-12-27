@@ -9,6 +9,7 @@ import { space, stroke, touchTarget, useTheme } from '@/theme';
 
 import { Confetti } from './Confetti';
 import { CloseIcon, GemIcon, LevelMedal } from './illustrations';
+import { MarkConcept } from './MarkButton';
 import { Pulse } from './Motion';
 import { PopIn } from './PopIn';
 import { PressScale } from './PressScale';
@@ -55,17 +56,26 @@ export function GemCount({ gems }: { gems: number }) {
   );
 }
 
-/** The verdict above the continue button, announced to screen readers. */
-export function GameFeedback({ text }: { text: string }) {
+/**
+ * The verdict above the continue button, announced to screen readers. With
+ * `conceptId`, a grown-up can mark the word that was asked (LNG-66).
+ */
+export function GameFeedback({ text, conceptId }: { text: string; conceptId?: string }) {
   const { colors, radii } = useTheme();
   return (
     <View
       accessibilityLiveRegion="polite"
       style={[styles.feedback, { backgroundColor: colors.surfaceInverse, borderRadius: radii.md }]}
     >
-      <ThemedText variant="option" color="onSurfaceInverse" accessibilityRole="alert">
+      <ThemedText
+        variant="option"
+        color="onSurfaceInverse"
+        accessibilityRole="alert"
+        style={styles.feedbackText}
+      >
         {text}
       </ThemedText>
+      {conceptId ? <MarkConcept conceptId={conceptId} /> : null}
     </View>
   );
 }
@@ -158,8 +168,14 @@ const styles = StyleSheet.create({
     gap: space.xs,
   },
   feedback: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: space.md,
     paddingHorizontal: space.lg,
     paddingVertical: space.md,
+  },
+  feedbackText: {
+    flex: 1,
   },
   footer: {
     gap: space.md,

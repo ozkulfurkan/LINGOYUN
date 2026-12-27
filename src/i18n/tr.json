@@ -776,5 +776,27 @@
       "title": "Rahat okuyor",
       "body": "Kelime, cümle ve hikâye oyunlarıyla adım adım ilerler. Yaklaşık 7–12 yaş."
     }
+  },
+  "words": {
+    "open": "Kelimelerim",
+    "home": "İşaretlediğin kelimeler",
+    "title": "Kelimelerim",
+    "count_one": "{{count}} kelime işaretli",
+    "count_other": "{{count}} kelime işaretli",
+    "mark": "{{word}}: işaretle",
+    "unmark": "{{word}}: işareti kaldır",
+    "listen": "{{word}}: dinle",
+    "theme": "Bu temanın kelimeleri",
+    "empty": "Henüz kelime işaretlemedin.",
+    "emptyHint": "Bir oyunda cevap verdikten sonra, hikâyede bir kelimeye dokununca ya da tema sayfasında kelimenin yanındaki işarete dokun. Kelime buraya gelir.",
+    "undoHint": "Öğrendiğin kelimenin işaretine dokun, listeden çıkar.",
+    "widget": {
+      "open": "Kilit ekranına ekle",
+      "detail": "Kelimelerin kilit ekranında dönsün",
+      "lock": "Kilit ekranı: Kilit ekranına uzun bas, Özelleştir'e, sonra kilit ekranına dokun. Saatin altındaki kutuya dokun ve listeden LINGOYUN'u seç.",
+      "homeScreen": "Ana ekran: Boş bir yere uzun bas, Düzenle'ye, sonra Araç Takımı Ekle'ye dokun ve LINGOYUN'u ara.",
+      "turns": "Her kelimenin önce anlamı, sonra bir cümlesi gelir. Kart yaklaşık 15 dakikada bir değişir. Uygulamayı bir haftadan uzun açmazsan kartlar durur.",
+      "empty": "Uygulamada bir kelime işaretle, burada görünsün."
+    }
   }
 }

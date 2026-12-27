@@ -16,6 +16,9 @@ export type ButtonIconName =
   | 'swap'
   | 'trash'
   | 'add'
+  | 'mark'
+  | 'marked'
+  | 'phone'
   | 'right'
   | 'down'
   | 'up';
@@ -92,6 +95,10 @@ export function ButtonIcon({
       />
     ),
     add: <Path d="M20 7 V33 M7 20 H33" {...stroke} strokeWidth={5} />,
+    mark: <Path d="M11 6 H29 V34 L20 26 L11 34 Z" {...stroke} />,
+    marked: <Path d="M11 6 H29 V34 L20 26 L11 34 Z" {...stroke} fill={c} />,
+    // A phone with a card on its lock screen.
+    phone: <Path d="M10 4 H30 V36 H10 Z M15 17 H25 M15 23 H22" {...stroke} />,
     right: <Path d="M15 9 L26 20 L15 31" {...stroke} strokeWidth={5} />,
     down: <Path d="M9 15 L20 26 L31 15" {...stroke} strokeWidth={5} />,
     up: <Path d="M9 25 L20 14 L31 25" {...stroke} strokeWidth={5} />,

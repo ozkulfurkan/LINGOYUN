@@ -1,3 +1,4 @@
+import { removeSavedWords } from '@/storage/savedWords';
 import { loadProfiles, saveProfiles } from '@/storage/profiles';
 import { removeGrammar } from '@/storage/grammar';
 import { removePaths } from '@/storage/path';
@@ -36,6 +37,7 @@ export function deleteProfile(id: string): void {
   removePaths(id);
   removeGrammar(id);
   removeStories(id);
+  removeSavedWords(id);
   removeAlbum(id);
   removeTopics(id);
 }

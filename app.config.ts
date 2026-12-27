@@ -50,6 +50,24 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
         imageWidth: 200,
       },
     ],
+    [
+      'expo-widgets',
+      {
+        // Shared storage of the app and its widget. Never change it once in a store.
+        groupIdentifier: `group.${BUNDLE_ID}`,
+        bundleIdentifier: `${BUNDLE_ID}.widgets`,
+        // Android stays off: its widgets cannot turn cards by themselves yet (LNG-66).
+        widgets: [
+          {
+            name: 'WordWidget',
+            // Shown in the iPhone's widget gallery.
+            displayName: 'Kelimelerim',
+            description: 'İşaretlediğin kelimeler sırayla döner: anlamı ve bir cümlesi.',
+            ios: { supportedFamilies: ['accessoryRectangular', 'systemSmall', 'systemMedium'] },
+          },
+        ],
+      },
+    ],
   ],
   experiments: {
     typedRoutes: true,

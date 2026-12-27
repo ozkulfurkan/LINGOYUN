@@ -402,7 +402,9 @@ function Step(props: StepProps) {
     <Screen
       footer={
         <View style={styles.footer}>
-          {feedback ? <GameFeedback text={feedback} /> : null}
+          {feedback ? (
+            <GameFeedback text={feedback} conceptId={answered ? askedWord(item) : undefined} />
+          ) : null}
           {answered ? (
             <PrimaryButton label={t('common.continue')} onPress={onContinue} />
           ) : item.kind === 'typing' ? (
@@ -561,6 +563,13 @@ function Step(props: StepProps) {
 }
 
 type T = ReturnType<typeof useTranslation>['t'];
+
+/** The single word a question asked for; pairs and whole sentences have none. */
+function askedWord(item: StepItem): string | undefined {
+  if (item.kind === 'match' || item.kind === 'sentence') return undefined;
+  if (item.kind === 'blank') return item.item.options[item.item.correctIndex].conceptId;
+  return item.conceptId;
+}
 
 function feedbackText(
   t: T,

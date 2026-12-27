@@ -509,6 +509,21 @@ Etiketler: **BULUT** (bulutta doğrulanabilir) · **CİHAZ** (gerçek cihaz test
     3. Bir taşa dokun: kart altta çıkmalı; aynı taşa yeniden dokununca kapanmalı.
     4. Telefonda "Hareketi azalt" açıkken şu anki temanın parıltısı durmalı.
 
+- [~] **LNG-66** CİHAZ — Kelime işaretleme ve iPhone kilit ekranı widget'ı (Furkan, 2026-12-27). Sürüm 1.1 için, ayrı dal: `lng-66-word-widget`.
+  - ✅ Yetişkin profilinde kelime işareti: oyunda cevaptan sonra, hikâyede dokunulan kelimede, tema sayfasındaki yeni kelime listesinde.
+  - ✅ "Kelimelerim" sayfası: anlam, örnek cümle, dinleme, işareti kaldırma (sayfadan çıkana kadar geri alınabilir), widget'ı ekleme adımları.
+  - ✅ Widget: kilit ekranında kelime + anlam, sonra cümle; ana ekranda (küçük, orta) hepsi birlikte. Kart ilk gün 15 dakikada bir, sonra saatte bir değişir; bir hafta uygulama açılmazsa son kartta kalır.
+  - ✅ Örnek cümleler `src/content/examples/tr-en.json`: 80 karakteri geçmeyen, kelimeyi öğretilen anlamıyla kullanan cümleler (yetişkin yolundaki 2.040 kelimenin 1.165'i). Kalanlar yalnız anlamıyla döner; cümleleri sonra yazılacak.
+  - Sınır: Android'de işaret ve liste var, widget yok (Android widget'ı kartları kendi çeviremiyor). `expo-widgets` ve `@expo/ui` 58.0.27'ye sabit: yenileri daha yeni bir Expo ile geliyor; Expo güncellenince birlikte yükseltilecek.
+  - Derlemeden önce (bir kez, Furkan): yeni uygulama kimliği `com.ozkulfurkan.lingoyun.widgets` ve ortak grup `group.com.ozkulfurkan.lingoyun` için bilgisayarda `npx eas-cli@latest build -p ios --profile production` çalıştırıp Apple hesabıyla giriş yapmak.
+  - Cihazda nasıl test edilir (yeni derleme gerekir):
+    1. Bir oyunda cevap ver, alttaki şeritte işarete dokun; hikâyede bir kelimeye dokunup balondaki işarete dokun; tema sayfasından da bir kelime işaretle. Üçü de "Kelimelerim"de olmalı.
+    2. Kelimelerim → "Kilit ekranına ekle" adımlarını izle: adımlar telefondaki menü adlarıyla aynı mı?
+    3. Kilit ekranında kelime ve anlam okunuyor mu, uzun cümle kesiliyor mu? 15–30 dakika sonra kart değişmeli.
+    4. Ana ekrana küçük ve orta boyu ekle; açık ve koyu modda bak.
+    5. Widget'a dokun: "Kelimelerim" açılmalı. Çocuk profili açıkken ana sayfa açılmalı.
+    6. Bütün işaretleri kaldır: widget "Uygulamada bir kelime işaretle" yazmalı.
+
 ## Faz 7 — Yayın
 
 - [x] **LNG-35** BULUT — Gizlilik politikası taslağı (KVKK, COPPA, GDPR-K), mağaza metinleri TR + EN.

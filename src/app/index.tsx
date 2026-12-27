@@ -267,6 +267,8 @@ function WorldCard({
 
 /** Picture on a tile of the home screen. */
 const TILE_ART = 48;
+/** Beside the name, so the longest name fits a narrow phone. */
+const WIDE_TILE_ART = 36;
 
 type MapHomeProps = { profile: Profile; profileType: 'kid' | 'adult'; level: string };
 
@@ -380,26 +382,42 @@ function MapHome({ profile, profileType }: MapHomeProps) {
           />
         ) : null}
         <LinkCard
+          wide={profileType === 'adult'}
           title={t('grammar.open')}
           detail={t('grammar.badges', {
             count: data.badges,
             total: grammarTopics(profile.courseId, profileType).length,
           })}
-          icon={<HomeArt kind="grammar" size={TILE_ART} />}
+          icon={
+            <HomeArt kind="grammar" size={profileType === 'adult' ? WIDE_TILE_ART : TILE_ART} />
+          }
           onPress={() => router.push('/grammar')}
         />
         <LinkCard
+          wide={profileType === 'adult'}
           title={t('stories.open')}
           detail={t('stories.home')}
-          icon={<HomeArt kind="stories" size={TILE_ART} />}
+          icon={
+            <HomeArt kind="stories" size={profileType === 'adult' ? WIDE_TILE_ART : TILE_ART} />
+          }
           onPress={() => router.push('/stories')}
         />
         {profileType === 'adult' ? (
           <LinkCard
+            wide
             title={t('levelTest.open')}
             detail={t('levelTest.home')}
-            icon={<HomeArt kind="exam" size={TILE_ART} />}
+            icon={<HomeArt kind="exam" size={WIDE_TILE_ART} />}
             onPress={() => router.push('/level-test')}
+          />
+        ) : null}
+        {profileType === 'adult' ? (
+          <LinkCard
+            wide
+            title={t('words.open')}
+            detail={t('words.home')}
+            icon={<HomeArt kind="words" size={WIDE_TILE_ART} />}
+            onPress={() => router.push('/words')}
           />
         ) : null}
       </View>
@@ -529,9 +547,12 @@ function LinkCard({
   title,
   detail,
   icon,
+  wide = false,
   onPress,
 }: {
   title: string;
+  /** Picture beside the name, two tiles in a row: for a page with four of them. */
+  wide?: boolean;
   /** Read by screen readers; the tile itself is too small for it. */
   detail: string;
   icon: ReactNode;
@@ -545,6 +566,7 @@ function LinkCard({
       onPress={onPress}
       style={[
         styles.tile,
+        wide ? styles.wideTile : null,
         {
           backgroundColor: colors.surface,
           borderColor: colors.border,
@@ -554,7 +576,7 @@ function LinkCard({
       ]}
     >
       {icon}
-      <ThemedText style={styles.center} numberOfLines={2}>
+      <ThemedText style={wide ? styles.grow : styles.center} numberOfLines={2}>
         {title}
       </ThemedText>
     </PressScale>
@@ -617,6 +639,7 @@ const styles = StyleSheet.create({
   },
   links: {
     flexDirection: 'row',
+    flexWrap: 'wrap',
     gap: space.sm,
   },
   tile: {
@@ -627,6 +650,11 @@ const styles = StyleSheet.create({
     paddingTop: space.sm,
     paddingBottom: space.md,
     borderWidth: stroke.thin,
+  },
+  wideTile: {
+    flexBasis: '45%',
+    flexDirection: 'row',
+    paddingLeft: space.sm,
   },
   review: {
     gap: space.sm,

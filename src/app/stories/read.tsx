@@ -12,6 +12,7 @@ import {
 
 import { StoryArt } from '@/components/art/StoryArt';
 import { CloseButton } from '@/components/GameChrome';
+import { MarkButton } from '@/components/MarkButton';
 import { SpeakerIcon } from '@/components/illustrations';
 import { PressScale } from '@/components/PressScale';
 import { PrimaryButton } from '@/components/PrimaryButton';
@@ -21,8 +22,9 @@ import { ThemedText } from '@/components/ThemedText';
 import { StoryStage } from '@/components/story/StoryStage';
 import { WordBubble } from '@/components/WordBubble';
 import { findStory, storyDictionary } from '@/content/stories';
-import { findCourse, type CourseId, type LanguageCode } from '@/features/languages';
-import { useActiveProfile } from '@/features/profiles';
+import { findCourse, type LanguageCode } from '@/features/languages';
+import { useActiveProfile, type Profile } from '@/features/profiles';
+import type { Sentence } from '@/features/saved-words';
 import {
   lookupWord,
   markRead,
@@ -36,6 +38,7 @@ import {
 } from '@/features/stories';
 import { playFeedback } from '@/lib/feedback';
 import { levelName } from '@/lib/levelName';
+import { storyWord } from '@/lib/savedWords';
 import { SLOW_NARRATION, speak } from '@/lib/speech';
 import { useStoryPlayer } from '@/lib/useStoryPlayer';
 import { loadReadStories, saveReadStories } from '@/storage/stories';
@@ -50,22 +53,15 @@ export default function StoryScreen() {
   const params = useLocalSearchParams<{ id?: string }>();
   const story = profile ? findStory(profile.courseId, params.id ?? '') : undefined;
   if (!profile || !story || story.profileType !== profile.type) return <Redirect href="/" />;
-  return <Reader key={story.id} story={story} profileId={profile.id} courseId={profile.courseId} />;
+  return <Reader key={story.id} story={story} profile={profile} />;
 }
 
 type Bubble =
-  | { kind: 'word'; x: number; y: number; word: string; meaning: string | null }
+  | { kind: 'word'; x: number; y: number; word: string; meaning: string | null; sentence: Sentence }
   | { kind: 'sentence'; x: number; y: number; native: string };
 
-function Reader({
-  story,
-  profileId,
-  courseId,
-}: {
-  story: Story;
-  profileId: string;
-  courseId: CourseId;
-}) {
+function Reader({ story, profile }: { story: Story; profile: Profile }) {
+  const { id: profileId, courseId } = profile;
   const { t } = useTranslation();
   const { colors, text, fonts } = useTheme();
   const target: LanguageCode = findCourse(courseId)!.targetLang;
@@ -104,8 +100,8 @@ function Reader({
     setBubble(make(e.nativeEvent.pageX, e.nativeEvent.pageY));
   };
 
-  const onWord = (e: GestureResponderEvent, sentence: string, tokenIndex: number) => {
-    const tokens = tokenize(sentence);
+  const onWord = (e: GestureResponderEvent, sentence: Sentence, tokenIndex: number) => {
+    const tokens = tokenize(sentence.target);
     const phrase = phraseAt(tokens, tokenIndex, story.glossary);
     const raw = tokens[tokenIndex].text;
     const found = phrase
@@ -118,6 +114,7 @@ function Reader({
       y,
       word: found?.lemma ?? raw.toLowerCase(),
       meaning: found?.meaning ?? null,
+      sentence: { target: sentence.target, native: sentence.native },
     }));
   };
 
@@ -167,6 +164,13 @@ function Reader({
                     >
                       <SpeakerIcon on="surface" />
                     </PressScale>
+                    {profile.type === 'adult' && bubble.meaning !== null ? (
+                      <MarkButton
+                        profile={profile}
+                        word={storyWord(courseId, bubble.word, bubble.meaning, bubble.sentence)}
+                        label={bubble.word}
+                      />
+                    ) : null}
                   </View>
                   <ThemedText>{bubble.meaning ?? t('stories.noMeaning')}</ThemedText>
                 </>
@@ -258,7 +262,7 @@ function Reader({
                       <Text
                         key={k}
                         suppressHighlighting
-                        onPress={(e) => onWord(e, sentence.target, k)}
+                        onPress={(e) => onWord(e, sentence, k)}
                         onLongPress={(e) => onSentence(e, sentence.native)}
                       >
                         {token.text}

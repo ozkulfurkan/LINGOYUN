@@ -4,7 +4,7 @@ import { artPalette, type ArtToneName } from '@/theme/artPalette';
 
 import { ClayCanvas, type ClayFill, Gloss } from './clay';
 
-export type HomeArtKind = 'grammar' | 'stories' | 'exam' | 'cartoons';
+export type HomeArtKind = 'grammar' | 'stories' | 'exam' | 'words' | 'cartoons';
 
 const T = artPalette.tones;
 const line = { fill: 'none', strokeLinecap: 'round', strokeLinejoin: 'round' } as const;
@@ -86,6 +86,21 @@ const ART: Record<
           strokeLinejoin="round"
         />
         <Gloss cx={22} cy={25} rx={9} ry={2.4} rotate={-4} />
+      </>
+    ),
+  },
+  // A stack of word cards with a ribbon to keep the place.
+  words: {
+    tones: ['sky', 'lemon', 'cream', 'berry'],
+    draw: (f) => (
+      <>
+        <Path d="M30 8 L88 18 C92 19 94 22 93 26 L84 76 L24 66 Z" fill={f('sky')} />
+        <Path d="M20 14 L80 12 C84 12 87 15 87 19 L88 78 L21 80 Z" fill={f('lemon')} />
+        <Rect x={8} y={22} width={72} height={66} rx={10} fill={f('cream')} />
+        <Path d="M18 44 H42 M18 58 H66 M18 70 H56" stroke={T.grey.face} strokeWidth={5} {...line} />
+        <Path d="M52 16 H72 V52 L62 43 L52 52 Z" fill={f('berry')} />
+        <Gloss cx={57} cy={23} rx={3} ry={5} rotate={0} />
+        <Gloss cx={22} cy={28} rx={8} ry={2.4} rotate={0} />
       </>
     ),
   },

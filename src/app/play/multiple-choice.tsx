@@ -195,6 +195,7 @@ function Game({
         pick === null ? undefined : (
           <View style={styles.footer}>
             <GameFeedback
+              conceptId={question.conceptId}
               text={withNote(
                 right
                   ? withCombo(t(`game.correct.${profileType}`), comboRun, t)

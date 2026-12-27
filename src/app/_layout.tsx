@@ -11,6 +11,7 @@ import { ErrorScreen } from '@/components/ErrorScreen';
 import { useActiveProfile } from '@/features/profiles';
 import { ANONYMOUS_USER, buildSentryOptions } from '@/lib/monitoring';
 import { useChildBackLock } from '@/lib/useChildBackLock';
+import { useWordWidget } from '@/lib/useWordWidget';
 import { FONT_ASSETS, ThemeProvider, useTheme } from '@/theme';
 
 Sentry.init(buildSentryOptions({ dsn: process.env.EXPO_PUBLIC_SENTRY_DSN, isDev: __DEV__ }));
@@ -26,6 +27,7 @@ void SplashScreen.preventAutoHideAsync();
 function ThemedStack() {
   const theme = useTheme();
   useChildBackLock();
+  useWordWidget();
   return (
     <>
       <AppStack />

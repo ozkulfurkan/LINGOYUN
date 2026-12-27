@@ -58,11 +58,13 @@ src/
     srs/                 # aralıklı tekrar (Leitner)
     progress/            # XP, seri, taşlar, rozetler
     games/               # oyun türleri (her biri kendi klasöründe)
+    saved-words/         # işaretlenen kelimeler ve widget takvimi
     subscription/        # deneme + entitlement mantığı, paywall
     parental-gate/
   content/               # concepts/ (dilden bağımsız), languages/<kod>/, courses/ + şema + doğrulayıcı
   i18n/                  # arayüz metinleri: tr.json, en.json
   theme/                 # kids/ (Oyun Hamuru) ve adult/ temaları; token'lar tek kaynak
+  widgets/               # iPhone widget'ı (yalnız SwiftUI parçaları; uygulama kodu çalışmaz)
   storage/               # MMKV sarmalayıcıları
   lib/
 assets/
