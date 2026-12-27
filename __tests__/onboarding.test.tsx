@@ -1,4 +1,4 @@
-import '@/i18n';
+import i18n from '@/i18n';
 
 import { fireEvent, screen } from '@testing-library/react-native';
 import { renderRouter } from 'expo-router/testing-library';
@@ -9,7 +9,6 @@ import NicknameScreen from '@/app/onboarding/index';
 import SelfAssessmentScreen from '@/app/onboarding/level';
 import PlacementScreen from '@/app/placement/index';
 import { addProfile, deleteProfile, profilesStore, type ProfileType } from '@/features/profiles';
-import i18n from '@/i18n';
 
 jest.mock('expo-speech', () => ({
   speak: jest.fn(),
@@ -85,8 +84,8 @@ describe('onboarding', () => {
     expect(screen.getByText('Deniz için hangisi?')).toBeTruthy();
     expect(screen.queryByLabelText('Devam')).toBeNull();
 
-    await press(/^2–7 yaş/);
-    expect(screen.getByLabelText(/^2–7 yaş/).props.accessibilityState).toMatchObject({
+    await press(/^Henüz okumuyor/);
+    expect(screen.getByLabelText(/^Henüz okumuyor/).props.accessibilityState).toMatchObject({
       selected: true,
     });
     expect(profilesStore.getState().profiles).toHaveLength(0);
@@ -95,16 +94,31 @@ describe('onboarding', () => {
   it('takes a mini profile straight home, with no level', async () => {
     await renderRouter(ROUTES);
     await createProfile(' Deniz ');
-    await press(/^2–7 yaş/);
+    await press(/^Henüz okumuyor/);
     await press('Devam');
 
-    expect(activeProfile()).toMatchObject({ nickname: 'Deniz', type: 'mini', courseId: 'tr-en' });
+    expect(activeProfile()).toMatchObject({
+      nickname: 'Deniz',
+      type: 'mini',
+      reads: false,
+      courseId: 'tr-en',
+    });
     expect(levelOf()).toBeNull();
+    expect(screen.getByLabelText(/^Merhaba Deniz/)).toBeTruthy();
+  });
+
+  it('keeps that a child has started to read', async () => {
+    await renderRouter(ROUTES);
+    await createProfile('Deniz');
+    await press(/^Okumaya yeni başladı/);
+    await press('Devam');
+    expect(activeProfile()).toMatchObject({ type: 'mini', reads: true });
+    // Written now, not only said.
     expect(screen.getByText(/^Merhaba Deniz/)).toBeTruthy();
   });
 
   it.each([
-    [/^7–12 yaş/, 'Çok iyi biliyorum', 'kid'],
+    [/^Rahat okuyor/, 'Çok iyi biliyorum', 'kid'],
     [/^Yetişkin/, 'Rahatça konuşabiliyorum', 'adult'],
   ])('%s goes through self-assessment into the test', async (ageLabel, answer, type) => {
     await renderRouter(ROUTES);
@@ -132,7 +146,7 @@ describe('onboarding', () => {
   it('opens home directly once setup is done', async () => {
     seedProfile('mini');
     await renderRouter(ROUTES);
-    expect(screen.getByText(/^Merhaba Deniz/)).toBeTruthy();
+    expect(screen.getByLabelText(/^Merhaba Deniz/)).toBeTruthy();
   });
 
   it('uses the interface language', async () => {

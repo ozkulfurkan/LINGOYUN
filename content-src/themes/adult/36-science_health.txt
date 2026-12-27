@@ -1,0 +1,85 @@
+@theme adult.science_health
+@title science_health
+@band B2
+
+@words
+@kind word noun
+science_health.scientist|scientist||bilim insanı|bilim adamı
+science_health.experiment|experiment||deney|
+science_health.laboratory|laboratory|lab|laboratuvar|
+science_health.discovery|discovery||keşif|buluş
+science_health.vaccine|vaccine|vaccination|aşı|
+science_health.virus|virus||virüs|
+science_health.disease|disease|illness|hastalık|
+science_health.treatment|treatment||tedavi|
+science_health.symptom|symptom|symptoms|belirti|semptom
+science_health.surgery|surgery|operation|ameliyat|
+science_health.diagnosis|diagnosis||teşhis|tanı
+science_health.infection|infection||enfeksiyon|
+science_health.side_effect|side effect|side effects|yan etki|
+science_health.immune_system|immune system||bağışıklık sistemi|
+science_health.painkiller|painkiller|pain reliever;painkillers|ağrı kesici|
+science_health.antibiotic|antibiotic|antibiotics|antibiyotik|
+science_health.blood_pressure|blood pressure||tansiyon|kan basıncı
+science_health.specialist|specialist|expert;medical specialist|uzman|uzman doktor
+science_health.x_ray|X-ray|X ray;xray|röntgen|
+@kind word adjective
+science_health.pregnant|pregnant|expecting|hamile|
+science_health.chronic|chronic||kronik|süreğen
+science_health.contagious|contagious|infectious|bulaşıcı|
+@kind word noun
+science_health.epidemic|epidemic|outbreak|salgın|
+science_health.nutrition|nutrition||beslenme|
+science_health.obesity|obesity||obezite|şişmanlık
+science_health.mental_health|mental health||ruh sağlığı|akıl sağlığı
+science_health.anxiety|anxiety||kaygı|anksiyete;endişe
+science_health.depression|depression||depresyon|
+science_health.lifestyle|lifestyle||yaşam tarzı|
+@kind word verb
+science_health.prevent|prevent||önlemek|engellemek
+@kind word noun
+science_health.theory|theory||teori|kuram
+science_health.data|data||veri|veriler
+@kind word verb
+science_health.analyze|analyze|analyse|analiz etmek|incelemek
+@kind word noun
+science_health.sample|sample||numune|örnek
+@kind word verb
+science_health.measure|measure||ölçmek|
+@kind word adjective
+science_health.genetic|genetic||genetik|kalıtsal
+@kind word noun
+science_health.lung|lung|lungs|akciğer|akciğerler
+science_health.kidney|kidney||böbrek|
+kid_body.brain # brain = beyin
+science_health.microscope|microscope||mikroskop|
+
+@sentences 1
+science_health.s1_vaccine|Have you had your flu vaccine yet?|Have you had your flu shot yet?;Did you get your flu vaccine yet?;Have you got your flu vaccine yet?|Grip aşını oldun mu?|Grip aşısı oldun mu?;Grip aşını yaptırdın mı?
+science_health.s1_side_effects|This medicine has almost no side effects.|This medicine has hardly any side effects.;This drug has almost no side effects.|Bu ilacın neredeyse hiç yan etkisi yok.|Bu ilacın yok denecek kadar az yan etkisi var.
+science_health.s1_blood_pressure|The nurse checked my blood pressure this morning.|This morning the nurse checked my blood pressure.;The nurse took my blood pressure this morning.|Hemşire bu sabah tansiyonumu ölçtü.|Bu sabah hemşire tansiyonuma baktı.
+science_health.s1_pregnant|My wife is five months pregnant now.|My wife is now five months pregnant.|Eşim şu an beş aylık hamile.|Eşim şimdi beş aylık hamile.
+science_health.s1_contagious|Is the virus contagious before the symptoms start?|Is the virus contagious before symptoms start?;Is the virus contagious before the symptoms begin?|Virüs belirtiler başlamadan önce bulaşıcı mı?|Belirtiler başlamadan önce virüs bulaşıcı mı?
+science_health.s1_surgery|He needs surgery on his left knee.|She needs surgery on her left knee.;He needs an operation on his left knee.;She needs an operation on her left knee.|Sol dizinden ameliyat olması gerekiyor.|Sol dizinden ameliyat olması lazım.
+science_health.s1_x_ray|The doctor wants an X-ray of my arm.|The doctor wants to X-ray my arm.|Doktor kolumun röntgenini istiyor.|Doktor kolumun röntgenini çekmek istiyor.
+science_health.s1_painkiller|Take a painkiller if the pain gets worse.|Take a painkiller if the pain becomes worse.;If the pain gets worse, take a painkiller.|Ağrı kötüleşirse bir ağrı kesici al.|Ağrı artarsa bir ağrı kesici iç.
+
+@sentences 2
+science_health.s2_antibiotic|Antibiotics do not work against viruses, so they will not help with a cold.|Antibiotics don't work against viruses, so they won't help with a cold.;Antibiotics do not work against viruses, so they won't help with a cold.;Antibiotics don't work against viruses, so they will not help with a cold.|Antibiyotikler virüslere karşı işe yaramaz, bu yüzden soğuk algınlığına iyi gelmezler.|Antibiyotikler virüslere etki etmez, o yüzden soğuk algınlığında işe yaramaz.
+science_health.s2_diagnosis|The specialist confirmed the diagnosis after looking at the results of my blood test.|The specialist confirmed the diagnosis after he looked at the results of my blood test.;The specialist confirmed the diagnosis after she looked at the results of my blood test.|Uzman, kan tahlilimin sonuçlarına baktıktan sonra teşhisi doğruladı.|Uzman doktor kan tahlilimin sonuçlarına bakınca teşhisi doğruladı.
+science_health.s2_immune_system|Getting enough sleep is one of the best ways to support your immune system.|Getting enough sleep is one of the best ways of supporting your immune system.|Yeterince uyumak bağışıklık sistemini desteklemenin en iyi yollarından biridir.|Yeterli uyku, bağışıklık sistemini desteklemenin en iyi yollarından biri.
+science_health.s2_experiment|The students repeated the experiment three times to make sure the results were correct.|The students repeated the experiment three times to make sure that the results were correct.|Öğrenciler sonuçların doğru olduğundan emin olmak için deneyi üç kez tekrarladı.|Öğrenciler sonuçların doğruluğundan emin olmak için deneyi üç defa tekrarladı.
+science_health.s2_mental_health|More and more companies offer free support for employees with mental health problems.|More and more companies offer free support to employees with mental health problems.;More and more companies are offering free support for employees with mental health problems.|Giderek daha fazla şirket ruh sağlığı sorunları yaşayan çalışanlarına ücretsiz destek sunuyor.|Gittikçe daha çok şirket ruh sağlığı sorunu olan çalışanlarına ücretsiz destek veriyor.
+science_health.s2_prevent|Washing your hands regularly is the simplest way to prevent many infections.|Washing your hands regularly is the easiest way to prevent many infections.|Ellerini düzenli olarak yıkamak birçok enfeksiyonu önlemenin en basit yoludur.|Ellerini düzenli yıkamak pek çok enfeksiyonu önlemenin en kolay yolu.
+science_health.s2_lungs|Air pollution can damage your lungs even if you live far from a big city.|Air pollution can harm your lungs even if you live far from a big city.|Büyük bir şehirden uzakta yaşasan bile hava kirliliği akciğerlerine zarar verebilir.|Hava kirliliği, büyük bir şehirden uzakta yaşasan bile akciğerlerine zarar verebilir.
+science_health.s2_measure|Scientists measure the level of pollution in the river water every month.|Every month, scientists measure the level of pollution in the river water.;Scientists measure the pollution level in the river water every month.|Bilim insanları nehir suyundaki kirlilik seviyesini her ay ölçüyor.|Bilim insanları her ay nehir suyundaki kirlilik düzeyini ölçüyor.
+
+@sentences 3
+science_health.s3_discovery|The discovery of penicillin in the last century saved millions of lives and changed modern medicine forever.|The discovery of penicillin last century saved millions of lives and changed modern medicine forever.|Geçen yüzyılda penisilinin keşfi milyonlarca hayat kurtardı ve modern tıbbı sonsuza dek değiştirdi.|Penisilinin geçen yüzyılda keşfedilmesi milyonlarca hayat kurtardı ve modern tıbbı temelden değiştirdi.
+science_health.s3_chronic|People with chronic diseases such as diabetes need regular check-ups and often have to change their lifestyle.|People with chronic diseases like diabetes need regular check-ups and often have to change their lifestyle.;People with chronic diseases such as diabetes need regular checkups and often have to change their lifestyle.|Diyabet gibi kronik hastalıkları olan kişilerin düzenli kontrole ihtiyacı vardır ve çoğu zaman yaşam tarzlarını değiştirmeleri gerekir.|Diyabet gibi kronik hastalığı olanların düzenli kontrole gitmesi ve çoğu zaman yaşam tarzını değiştirmesi gerekir.
+science_health.s3_epidemic|When the epidemic spread to other countries, many governments closed their borders and asked people to stay at home.|When the epidemic spread to other countries, many governments closed their borders and asked people to stay home.|Salgın başka ülkelere yayılınca birçok hükümet sınırlarını kapattı ve insanlardan evde kalmalarını istedi.|Salgın diğer ülkelere yayıldığında pek çok hükümet sınırlarını kapatıp insanlardan evde kalmalarını istedi.
+science_health.s3_nutrition|Good nutrition in the first years of life plays an important role in a child's physical and mental development.|Good nutrition in the first years of life plays a key role in a child's physical and mental development.|Yaşamın ilk yıllarındaki iyi beslenme, bir çocuğun fiziksel ve zihinsel gelişiminde önemli bir rol oynar.|Hayatın ilk yıllarında iyi beslenme, çocuğun bedensel ve zihinsel gelişiminde önemli rol oynar.
+science_health.s3_genetic|Doctors believe that some forms of the disease are genetic, which means they can be passed from parents to children.|Doctors believe some forms of the disease are genetic, which means they can be passed from parents to children.;Doctors believe that some forms of the disease are genetic, which means that they can be passed from parents to children.|Doktorlar hastalığın bazı türlerinin genetik olduğuna, yani anne babadan çocuklara geçebileceğine inanıyor.|Doktorlar hastalığın bazı türlerinin kalıtsal olduğunu, yani ebeveynlerden çocuklara geçebileceğini düşünüyor.
+science_health.s3_data|The researchers analyzed data from more than ten thousand patients before they published their results in a medical journal.|The researchers analysed data from more than ten thousand patients before they published their results in a medical journal.;The researchers analyzed data from over ten thousand patients before they published their results in a medical journal.|Araştırmacılar sonuçlarını bir tıp dergisinde yayımlamadan önce on binden fazla hastanın verilerini analiz etti.|Araştırmacılar, sonuçlarını bir tıp dergisinde yayımlamadan önce on binden fazla hastanın verilerini inceledi.
+science_health.s3_anxiety|Regular exercise can reduce stress and anxiety, but it should not replace professional treatment for serious depression.|Regular exercise can reduce stress and anxiety, but it shouldn't replace professional treatment for serious depression.|Düzenli egzersiz stresi ve kaygıyı azaltabilir ama ciddi depresyonda profesyonel tedavinin yerini tutmamalıdır.|Düzenli spor stresi ve kaygıyı azaltabilir ama ağır depresyonda uzman tedavisinin yerine geçmemelidir.
+science_health.s3_sample|The nurse took a blood sample and told me that the results would be ready in about three days.|The nurse took a blood sample and told me the results would be ready in about three days.|Hemşire kan numunesi aldı ve sonuçların yaklaşık üç gün içinde hazır olacağını söyledi.|Hemşire kan örneği aldı ve sonuçların aşağı yukarı üç güne hazır olacağını söyledi.

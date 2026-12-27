@@ -1,4 +1,4 @@
-import '@/i18n';
+import i18n from '@/i18n';
 
 import { fireEvent, screen } from '@testing-library/react-native';
 import { renderRouter } from 'expo-router/testing-library';
@@ -15,7 +15,6 @@ import {
   setCourseLevel,
   type ProfileType,
 } from '@/features/profiles';
-import i18n from '@/i18n';
 import tr from '@/i18n/tr.json';
 import { loadSettings } from '@/storage/settings';
 import { storage } from '@/storage/storage';
@@ -115,9 +114,13 @@ describe('parental gate and settings', () => {
     seed('Can', 'kid', 'L1');
     await openSettings();
 
+    // What can be done with a profile opens with a tap on it.
+    expect(screen.queryByLabelText('Sil: Can')).toBeNull();
+    await fireEvent.press(screen.getByLabelText(/^Ece, /));
     await fireEvent.press(screen.getByLabelText('Bu profile geç'));
     expect(profilesStore.getState().activeId).toBe(ece);
 
+    await fireEvent.press(screen.getByLabelText(/^Can, /));
     await fireEvent.press(screen.getByLabelText('Sil: Can'));
     expect(screen.getByText('Can kalıcı olarak silinsin mi? İlerlemesi de silinir.')).toBeTruthy();
     await fireEvent.press(screen.getByLabelText('Vazgeç'));
@@ -126,6 +129,28 @@ describe('parental gate and settings', () => {
     await fireEvent.press(screen.getByLabelText('Sil: Can'));
     await fireEvent.press(screen.getByLabelText('Evet, sil'));
     expect(profilesStore.getState().profiles.map((p) => p.nickname)).toEqual(['Ece']);
+  });
+
+  it('shows the level and difficulty of the profile that is switched to', async () => {
+    seed('Ece', 'adult', 'B1');
+    seed('Can', 'kid', 'L1');
+    await openSettings();
+    const selected = () =>
+      screen
+        .getAllByRole('radio')
+        .filter((r) => r.props.accessibilityState.selected)
+        .map((r) => r.props.accessibilityLabel);
+    expect(screen.getByText('Öğrenme · Can')).toBeTruthy();
+    expect(selected()[0]).toBe('Seviye 1');
+
+    await fireEvent.press(screen.getByLabelText(/^Ece, /));
+    await fireEvent.press(screen.getByLabelText('Bu profile geç'));
+    expect(selected()[0]).toBe('B1 · Orta');
+
+    await fireEvent.press(screen.getByLabelText('C1 · İleri'));
+    await fireEvent.press(screen.getByLabelText('Zor'));
+    expect(selected()).toEqual(['C1 · İleri', 'Zor']);
+    expect(screen.getByText(/^Daha çok yazma/)).toBeTruthy();
   });
 
   it('is also reachable from the mini home screen', async () => {

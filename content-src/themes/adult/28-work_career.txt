@@ -1,0 +1,94 @@
+@theme adult.work_career
+@title work_career
+@band B1
+
+@words
+@kind word noun
+work_career.career|career||kariyer|meslek hayatı
+@kind word verb
+work_career.apply|apply|apply for|başvurmak|başvuru yapmak
+@kind word noun
+work_career.resume|resume|CV;résumé;curriculum vitae|özgeçmiş|CV
+work_career.skill|skill|ability|beceri|yetenek
+@kind word adjective
+work_career.full_time|full-time|full time|tam zamanlı|
+work_career.part_time|part-time|part time|yarı zamanlı|
+@kind word verb
+work_career.hire|hire|employ|işe almak|
+work_career.quit|quit|quit your job;resign;leave;leave your job;leave a job|işten ayrılmak|istifa etmek;işi bırakmak
+@kind word noun
+work_career.promotion|promotion||terfi|
+work_career.training|training|job training|mesleki eğitim|eğitim;iş eğitimi;hizmet içi eğitim;kurs
+work_career.qualification|qualification|qualifications|nitelik|yeterlilik
+@kind word verb
+work_career.retire|retire||emekli olmak|
+@kind word adjective
+work_career.unemployed|unemployed|out of work;jobless|işsiz|
+@kind word noun
+work_career.employer|employer||işveren|
+work_career.staff|staff|personnel|personel|çalışanlar;kadro
+work_career.shift|shift|work shift|vardiya|
+work_career.overtime|overtime||fazla mesai|
+work_career.raise|raise|pay raise;pay rise;rise|zam|maaş zammı
+work_career.position|position|role|pozisyon|görev
+work_career.department|department||departman|bölüm;birim
+work_career.responsibility|responsibility||sorumluluk|
+@kind word verb
+work_career.achieve|achieve|accomplish|başarmak|elde etmek;gerçekleştirmek
+@kind word noun
+work_career.goal|goal|aim;target|hedef|amaç
+@kind word adjective
+work_career.ambitious|ambitious||hırslı|azimli
+work_career.reliable|reliable|dependable|güvenilir|
+work_career.flexible|flexible||esnek|
+@kind word noun
+work_career.workload|workload||iş yükü|
+work_career.intern|intern|trainee|stajyer|
+work_career.internship|internship||staj|
+work_career.volunteer|volunteer||gönüllü|
+@kind word phrase
+work_career.earn_a_living|earn a living|make a living|geçimini sağlamak|hayatını kazanmak;geçimini kazanmak
+@kind word verb
+work_career.commute|commute|commute to work|işe gidip gelmek|
+work_career.deserve|deserve||hak etmek|
+@kind word phrase
+work_career.get_fired|get fired|be fired;lose your job;get sacked;be sacked|kovulmak|işten atılmak;işten çıkarılmak
+@kind word noun
+work_career.opportunity|opportunity|chance|fırsat|imkân;imkan
+@kind word adjective
+work_career.self_employed|self-employed|self employed;freelance|serbest çalışan|serbest meslek sahibi;kendi işinin sahibi
+@kind word noun
+work_career.workplace|workplace||iş yeri|işyeri
+work_career.candidate|candidate||aday|
+work_career.reference|reference|letter of reference;referee|referans|referans mektubu
+work_career.job_offer|job offer|offer|iş teklifi|teklif
+
+@sentences 1
+work_career.s1_applied_job|I applied for a new job.|I've applied for a new job.;I have applied for a new job.|Yeni bir işe başvurdum.|
+work_career.s1_part_time|She works part-time in a shop.|He works part-time in a shop.;She works part-time in a store.;He works part-time in a store.;She works part time in a shop.;He works part time in a shop.|Bir dükkânda yarı zamanlı çalışıyor.|Bir dükkanda yarı zamanlı çalışıyor.;Bir mağazada yarı zamanlı çalışıyor.
+work_career.s1_promotion|He finally got a promotion.|She finally got a promotion.;Finally, he got a promotion.;Finally, she got a promotion.|Sonunda terfi aldı.|Sonunda terfi etti.
+work_career.s1_quit|Why did you quit your job?|Why did you leave your job?|İşinden neden ayrıldın?|Neden işinden ayrıldın?;İşini neden bıraktın?;Neden işini bıraktın?;İşten neden ayrıldın?
+work_career.s1_overtime|I worked overtime again yesterday.|Yesterday I worked overtime again.;I did overtime again yesterday.|Dün yine fazla mesai yaptım.|Dün yine mesaiye kaldım.
+work_career.s1_resume|Please send us your resume.|Please send us your CV.;Please send your resume to us.;Please send your CV to us.|Lütfen bize özgeçmişinizi gönderin.|Lütfen özgeçmişinizi bize gönderin.;Lütfen bize özgeçmişini gönder.
+work_career.s1_retire|My father retired last year.|My dad retired last year.;Last year my father retired.|Babam geçen yıl emekli oldu.|Babam geçen sene emekli oldu.
+work_career.s1_unemployed|He has been unemployed for months.|He's been unemployed for months.;She has been unemployed for months.;She's been unemployed for months.|Aylardır işsiz.|Aylardır işsiz durumda.
+
+@sentences 2
+work_career.s2_skills|You need good communication skills if you want to work in sales.|If you want to work in sales, you need good communication skills.;You need good communication skills if you want to work in sales jobs.|Satışta çalışmak istiyorsan iyi iletişim becerilerine ihtiyacın var.|Satışta çalışmak istiyorsan iyi iletişim becerilerin olmalı.
+work_career.s2_night_shift|Nurses often work the night shift and sleep during the day.|Nurses often work night shifts and sleep during the day.|Hemşireler genellikle gece vardiyasında çalışır ve gündüz uyur.|Hemşireler çoğu zaman gece vardiyasında çalışıp gündüz uyur.
+work_career.s2_hire|The company is planning to hire twenty new employees this year.|The company plans to hire twenty new employees this year.;This year the company is planning to hire twenty new employees.|Şirket bu yıl yirmi yeni çalışan işe almayı planlıyor.|Şirket bu yıl yirmi yeni eleman almayı planlıyor.
+work_career.s2_commute|I commute to work by train, which takes about an hour.|I commute to work by train and it takes about an hour.;I commute to work by train, and it takes about an hour.|İşe trenle gidip geliyorum, bu da yaklaşık bir saat sürüyor.|İşe trenle gidip geliyorum ve bu yaklaşık bir saat sürüyor.
+work_career.s2_internship|After graduating, she did a six-month internship at a bank.|After graduating she did a six-month internship at a bank.;After graduating, he did a six-month internship at a bank.;After graduating he did a six-month internship at a bank.|Mezun olduktan sonra bir bankada altı aylık staj yaptı.|Mezun olduktan sonra bir bankada altı ay staj yaptı.
+work_career.s2_raise|If you want a raise, you should talk to your manager.|If you want a raise you should talk to your manager.;If you want a pay rise, you should talk to your manager.;You should talk to your manager if you want a raise.|Zam istiyorsan müdürünle konuşmalısın.|Zam istiyorsan yöneticinle konuşmalısın.
+work_career.s2_volunteer|On weekends, he works as a volunteer at the animal shelter.|On weekends he works as a volunteer at the animal shelter.;On weekends, she works as a volunteer at the animal shelter.;On weekends she works as a volunteer at the animal shelter.;At weekends, he works as a volunteer at the animal shelter.|Hafta sonları hayvan barınağında gönüllü olarak çalışıyor.|Hafta sonları hayvan barınağında gönüllü çalışıyor.
+work_career.s2_job_offer|I got two job offers, but I have not decided yet.|I got two job offers, but I haven't decided yet.;I received two job offers, but I have not decided yet.;I received two job offers, but I haven't decided yet.;I got two job offers but I haven't decided yet.|İki iş teklifi aldım ama henüz karar vermedim.|İki iş teklifi aldım ama daha karar vermedim.
+
+@sentences 3
+work_career.s3_flexible|Many employees prefer flexible working hours because they help them balance their work and family life.|Many employees prefer flexible working hours because they help them balance work and family life.;Many employees prefer flexible hours because they help them balance their work and family life.|Birçok çalışan esnek çalışma saatlerini tercih ediyor çünkü bu, iş ve aile hayatlarını dengelemelerine yardımcı oluyor.|Birçok çalışan esnek çalışma saatlerini tercih ediyor, çünkü bu sayede iş ve aile hayatlarını dengeleyebiliyorlar.
+work_career.s3_ambitious|She is very ambitious and hopes to become the head of her department within five years.|She's very ambitious and hopes to become the head of her department within five years.;He is very ambitious and hopes to become the head of his department within five years.;He's very ambitious and hopes to become the head of his department within five years.|Çok hırslı ve beş yıl içinde departmanının başına geçmeyi umuyor.|Çok hırslı ve beş yıl içinde bölümünün başına geçmeyi umuyor.
+work_career.s3_reference|Before we can offer you the position, we need at least one reference from your previous employer.|Before we can offer you the job, we need at least one reference from your previous employer.;We need at least one reference from your previous employer before we can offer you the position.|Size pozisyonu teklif edebilmemiz için önceki işvereninizden en az bir referansa ihtiyacımız var.|Size bu pozisyonu teklif etmeden önce önceki işvereninizden en az bir referans almamız gerekiyor.
+work_career.s3_workload|My workload has doubled since my colleague left, and I often stay at the office until nine.|My workload has doubled since my colleague left and I often stay at the office until nine.;My workload has doubled since my colleague left, and I often stay in the office until nine.|İş arkadaşım ayrıldığından beri iş yüküm iki katına çıktı ve sık sık saat dokuza kadar ofiste kalıyorum.|İş arkadaşım gittiğinden beri iş yüküm ikiye katlandı ve çoğu zaman dokuza kadar ofiste kalıyorum.
+work_career.s3_deserve|After all the hard work you put into this project, you really deserve a long vacation.|After all the hard work you put into this project, you really deserve a long holiday.;After all the hard work that you put into this project, you really deserve a long vacation.|Bu projeye verdiğin onca emekten sonra uzun bir tatili gerçekten hak ediyorsun.|Bu projeye harcadığın onca emekten sonra uzun bir tatili gerçekten hak ediyorsun.
+work_career.s3_self_employed|Being self-employed gives you more freedom, but you have to find your own customers and pay your own taxes.|Being self-employed gives you more freedom, but you must find your own customers and pay your own taxes.;Being self employed gives you more freedom, but you have to find your own customers and pay your own taxes.|Serbest çalışmak sana daha fazla özgürlük verir ama kendi müşterilerini bulmak ve kendi vergilerini ödemek zorundasın.|Serbest çalışmak daha fazla özgürlük sağlar ama kendi müşterilerini bulup vergilerini kendin ödemek zorundasın.
+work_career.s3_candidates|We interviewed more than thirty candidates, but only two of them had the right qualifications for the job.|We interviewed over thirty candidates, but only two of them had the right qualifications for the job.;We interviewed more than thirty candidates but only two of them had the right qualifications for the job.|Otuzdan fazla adayla görüştük ama yalnızca ikisi iş için doğru niteliklere sahipti.|Otuzdan fazla adayla mülakat yaptık ama sadece ikisi bu iş için doğru niteliklere sahipti.
+work_career.s3_opportunity|Moving abroad for work was a great opportunity, although it was hard to leave my family behind.|Moving abroad for work was a great opportunity, though it was hard to leave my family behind.;Moving abroad for work was a great opportunity, although it was difficult to leave my family behind.|İş için yurt dışına taşınmak büyük bir fırsattı, gerçi ailemi geride bırakmak zordu.|İş için yurt dışına taşınmak harika bir fırsattı ama ailemi geride bırakmak zordu.

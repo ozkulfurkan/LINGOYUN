@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<!-- One flat colour for Android 13 themed icons; the dots and the triangle are holes. -->
+<defs>
+<mask id="holes" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024">
+<rect width="1024" height="1024" fill="#fff"/>
+<path d="M306 206 C282 330 338 430 306 566 C274 712 340 800 476 788 C600 778 664 734 806 770" fill="none" stroke="#000" stroke-width="26" stroke-linecap="round" stroke-dasharray="2 62"/>
+<path d="M632 318 C632 292 658 280 680 294 L786 366 C806 380 806 408 786 422 L680 496 C658 510 632 498 632 472 Z" fill="#000"/>
+</mask>
+</defs>
+<g mask="url(#holes)">
+<path d="M306 206 C282 330 338 430 306 566 C274 712 340 800 476 788 C600 778 664 734 806 770" fill="none" stroke="#fff" stroke-width="212" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="684" cy="396" r="196" fill="#fff"/>
+</g>
+</svg>

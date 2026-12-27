@@ -1,5 +1,13 @@
-import { useId, type ReactNode } from 'react';
-import Svg, { Defs, Ellipse, RadialGradient, Stop } from 'react-native-svg';
+import { createContext, useContext, useId, type ReactNode } from 'react';
+import Svg, {
+  Defs,
+  Ellipse,
+  FeColorMatrix,
+  Filter,
+  G,
+  RadialGradient,
+  Stop,
+} from 'react-native-svg';
 
 import { artPalette, type ArtToneName, type ClayTone } from '@/theme/artPalette';
 
@@ -65,6 +73,24 @@ export function Gloss({
   );
 }
 
+/**
+ * Inside this provider every clay canvas draws its picture as one flat shape
+ * (a shadow, for the "find the shadow" game of ages 2–7) and skips the ground
+ * shadow. It works with any picture, because the colour is replaced by an SVG
+ * filter after drawing.
+ */
+export const SilhouetteContext = createContext(false);
+
+/** Inside this provider pictures hang in the air: no shadow on the ground. */
+export const NoGroundContext = createContext(false);
+
+/** `feColorMatrix` values that paint every pixel one colour and keep its alpha. */
+export function silhouetteMatrix(hex: string): string {
+  const n = parseInt(hex.replace('#', '').slice(0, 6), 16);
+  const [r, g, b] = [(n >> 16) & 255, (n >> 8) & 255, n & 255].map((c) => +(c / 255).toFixed(3));
+  return `0 0 0 0 ${r} 0 0 0 0 ${g} 0 0 0 0 ${b} 0 0 0 1 0`;
+}
+
 type CanvasProps = {
   /** Width and height of the viewBox. */
   box: { width: number; height: number };
@@ -86,6 +112,8 @@ type CanvasProps = {
  */
 export function ClayCanvas({ box, height, crop, tones, shadow, children }: CanvasProps) {
   const prefix = `c${useId().replace(/[^a-zA-Z0-9]/g, '')}`;
+  const silhouette = useContext(SilhouetteContext);
+  const inAir = useContext(NoGroundContext);
   const fill: ClayFill = (tone) => `url(#${prefix}-${tone})`;
   const view = crop ?? { x: 0, y: 0, ...box };
   return (
@@ -99,9 +127,20 @@ export function ClayCanvas({ box, height, crop, tones, shadow, children }: Canva
         {tones.map((tone) => (
           <ClayGradient key={tone} id={`${prefix}-${tone}`} tone={artPalette.tones[tone]} />
         ))}
+        {silhouette ? (
+          <Filter id={`${prefix}-sil`}>
+            <FeColorMatrix type="matrix" values={silhouetteMatrix(artPalette.silhouette)} />
+          </Filter>
+        ) : null}
       </Defs>
-      {shadow ? <ClayShadow {...shadow} /> : null}
-      {children(fill)}
+      {silhouette ? (
+        <G filter={`url(#${prefix}-sil)`}>{children(fill)}</G>
+      ) : (
+        <>
+          {shadow && !inAir ? <ClayShadow {...shadow} /> : null}
+          {children(fill)}
+        </>
+      )}
     </Svg>
   );
 }

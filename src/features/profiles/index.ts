@@ -1,8 +1,11 @@
 import { loadProfiles, saveProfiles } from '@/storage/profiles';
+import { removeGrammar } from '@/storage/grammar';
 import { removePaths } from '@/storage/path';
+import { removeStories } from '@/storage/stories';
 import { removeProgress } from '@/storage/progress';
 import { removeDecks } from '@/storage/srs';
 import { removeAlbum } from '@/storage/stickers';
+import { removeTopics } from '@/storage/topics';
 
 import { getActiveProfile, removeProfile } from './profiles';
 import { createProfilesStore, useProfilesState } from './store';
@@ -10,6 +13,7 @@ import type { Profile, ProfilesState } from './types';
 
 export * from './types';
 export * from './profiles';
+export * from './reading';
 export { createProfilesStore, type ProfilesStore } from './store';
 export * from './session';
 
@@ -30,5 +34,8 @@ export function deleteProfile(id: string): void {
   removeDecks(id);
   removeProgress(id);
   removePaths(id);
+  removeGrammar(id);
+  removeStories(id);
   removeAlbum(id);
+  removeTopics(id);
 }

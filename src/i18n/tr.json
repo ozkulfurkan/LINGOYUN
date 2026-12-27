@@ -20,6 +20,12 @@
     "continue": "Devam",
     "selected": "Seçili"
   },
+  "error": {
+    "title": "Küçük bir sorun oldu",
+    "body": "İlerlemen kayıtlı, merak etme. Bir daha deneyelim.",
+    "retry": "Tekrar dene",
+    "home": "Ana sayfaya dön"
+  },
   "languages": {
     "tr": "Türkçe",
     "en": "İngilizce"
@@ -42,15 +48,7 @@
     },
     "age": {
       "title": "{{nickname}} için hangisi?",
-      "body": "Oyunlar ve kelimeler buna göre seçilir.",
-      "mini": {
-        "title": "2–7 yaş",
-        "body": "Resimler ve seslerle oynar, okuma gerekmez."
-      },
-      "kid": {
-        "title": "7–12 yaş",
-        "body": "Oyunlarla sıfırdan başlar, adım adım ilerler."
-      },
+      "body": "Çocuklar için yaşı değil, okumayı seç. Oyunlar ve kelimeler buna göre gelir.",
       "adult": {
         "title": "Yetişkin",
         "body": "Başlangıçtan ileri seviyeye kadar."
@@ -71,11 +69,21 @@
         "some": "Birkaç kelime ve kalıp biliyorum",
         "mid": "Günlük konuşmaları anlıyorum",
         "good": "Rahatça konuşabiliyorum"
-      }
+      },
+      "fromExam": "Sınav sonucumla başla: {{level}}"
     }
   },
   "levels": {
-    "numbered": "Seviye {{number}}"
+    "numbered": "Seviye {{number}}",
+    "named": "{{band}} · {{name}}",
+    "cefr": {
+      "A1": "Başlangıç",
+      "A2": "Temel",
+      "B1": "Orta",
+      "B2": "İleri orta",
+      "C1": "İleri",
+      "C2": "Ustalık"
+    }
   },
   "placement": {
     "progress": "{{current}} / {{total}}",
@@ -190,19 +198,27 @@
     "confirmYes": "Evet, sil",
     "confirmNo": "Vazgeç",
     "close": "Kapat",
-    "type": {
-      "mini": "2–7 yaş",
-      "kid": "7–12 yaş",
-      "adult": "Yetişkin"
-    },
     "difficulty": {
       "1": "Kolay",
       "2": "Orta",
       "3": "Zor",
       "title": "Zorluk",
-      "body": "Oynadıkça kendiliğinden ayarlanır; buradan da seçebilirsin."
+      "hint1": "Daha çok şık, daha az yazma. Oynadıkça kendiliğinden ayarlanır.",
+      "hint2": "Şık, yazma ve cümle kurma dengeli. Oynadıkça kendiliğinden ayarlanır.",
+      "hint3": "Daha çok yazma, daha uzun cümleler. Oynadıkça kendiliğinden ayarlanır."
     },
-    "addChild": "Çocuğum için profil oluştur"
+    "addChild": "Çocuğum için profil oluştur",
+    "adult": "Yetişkin",
+    "learning": "Öğrenme · {{nickname}}",
+    "feel": "Ses ve titreşim",
+    "reading": "Okuma durumu",
+    "topics": "Konular",
+    "topicsDetail": "Hangi konular açık olsun?",
+    "deleteProfile": "Profili sil",
+    "level": {
+      "title": "Seviye",
+      "body": "Seviye değişince kalınan yer saklanır."
+    }
   },
   "typing": {
     "hintWord": "{{language}} karşılığını yaz",
@@ -263,7 +279,35 @@
       "kid_nature": "Doğa",
       "kid_places": "Yerler ve sorular",
       "kid_actions": "Hareketler",
-      "kid_describing": "Nasıl?"
+      "kid_describing": "Nasıl?",
+      "kid_sports": "Spor ve oyunlar",
+      "kid_jobs": "Meslekler",
+      "kid_music_art": "Müzik ve sanat",
+      "kid_space": "Uzay",
+      "work_career": "İş ve kariyer",
+      "money_banking": "Para ve banka",
+      "housing": "Ev ve kira",
+      "media_news": "Medya ve haberler",
+      "environment": "Çevre ve iklim",
+      "education": "Eğitim ve öğrenme",
+      "meetings": "İş toplantıları",
+      "opinions": "Fikirler ve toplum",
+      "science_health": "Bilim ve tıp",
+      "law_official": "Hukuk ve resmî işler",
+      "relationships": "İlişkiler",
+      "digital_future": "Dijital dünya",
+      "business_marketing": "Ticaret ve pazarlama",
+      "phrasal_verbs": "Öbek fiiller",
+      "academic_language": "Akademik dil",
+      "character_nuance": "Karakter incelikleri",
+      "politics_economy": "Siyaset ve ekonomi",
+      "mind_behavior": "Zihin ve davranış",
+      "argument_style": "Tartışma ve ikna",
+      "idioms_3": "Deyimler 3",
+      "precise_adjectives": "Tam yerinde sıfatlar",
+      "arts_literature": "Sanat ve edebiyat",
+      "philosophy_ethics": "Felsefe ve etik",
+      "powerful_verbs": "Güçlü fiiller"
     }
   },
   "path": {
@@ -271,6 +315,7 @@
     "heartsLabel_one": "{{count}} can kaldı",
     "heartsLabel_other": "{{count}} can kaldı",
     "continue": "Devam et",
+    "earlier": "Önceki temalar ({{number}})",
     "open": "Temayı aç",
     "locked": "Bu temaya henüz gelmedin.",
     "done": "Tamamlandı",
@@ -302,7 +347,6 @@
     "complete": "Yolun sonuna geldin! Yeni temalar yakında."
   },
   "child": {
-    "title": "Çocuğun kaç yaşında?",
     "nickname": "Çocuğunun takma adı",
     "create": "Profili oluştur",
     "ready": "{{nickname}} hazır!",
@@ -368,16 +412,22 @@
   },
   "mini": {
     "worlds": {
-      "animals": "Hayvanlar",
-      "food": "Yiyecekler",
       "colors": "Renkler ve şekiller",
+      "numbers": "Sayılar",
+      "animals": "Hayvanlar",
+      "produce": "Meyve ve sebzeler",
       "body": "Vücudum",
+      "food": "Yiyecek ve içecek",
+      "toys": "Oyuncaklar",
+      "clothes": "Giysiler",
       "home": "Evim",
-      "nature": "Doğa"
+      "vehicles": "Taşıtlar",
+      "nature": "Doğa",
+      "opposites": "Zıtlıklar"
     },
     "homeHello": "Merhaba {{nickname}}! Hangi dünyaya gidelim?",
     "homeHelloSpoken": "Merhaba! Hangi dünyaya gidelim?",
-    "worldLabel": "{{world}} dünyası",
+    "worldLabel": "{{world}}, {{total}} yıldızdan {{done}} tanesi",
     "listen": "Hangisi?",
     "basket": "Sepete koy:",
     "read": "Resmin adını bul!",
@@ -401,6 +451,330 @@
     "emptySlot": "Boş yer",
     "pageFull": "Sayfa doldu! Aferin!",
     "pageLabel": "{{world}} sayfası, {{count}} çıkartma",
-    "back": "Geri"
+    "back": "Geri",
+    "shadow": "Gölgesini bul!",
+    "balloon": "Balonu patlat!",
+    "fog": "Buğuyu sil!",
+    "fogWindow": "Buğulu cam, silmek için dokun",
+    "jigsaw": "Parçaları birleştir!",
+    "jigsawPiece": "Parça {{n}}",
+    "jigsawPlace": "Yer {{n}}",
+    "missing": "Kim saklandı?",
+    "missingBush": "Çalı, arkasına bakmak için dokun",
+    "train": "Sırayla trene bindir!",
+    "trainLabel": "Tren: {{count}} / {{total}} dolu",
+    "stages": {
+      "1": "Tanış",
+      "2": "Bul",
+      "3": "Hatırla",
+      "4": "Usta"
+    },
+    "stageLabel": "{{n}}. aşama: {{name}}",
+    "stageDone": "{{label}}, tamamlandı",
+    "stageLocked": "{{label}}, kilitli",
+    "nextStage": "Sonraki aşama",
+    "stageFinished": "Yeni yıldız kazandın!",
+    "topicFinished": "Bütün yıldızlar senin!",
+    "letter": "Hangi harfle başlıyor?",
+    "spell": "Harfleri sırala!",
+    "cartoons": "Çizgi filmler",
+    "cartoonsHello": "Hangi çizgi filmi izleyelim?",
+    "cartoonSeen": "{{title}}, izlendi",
+    "cartoonAgain": "Baştan izle",
+    "cartoonOther": "Başka çizgi film"
+  },
+  "match": {
+    "title": "Eşleri bul",
+    "selected": "Seçildi",
+    "done": "Eşi bulundu",
+    "tryAgain": "Bu ikisi eş değil, tekrar dene."
+  },
+  "blank": {
+    "hint": {
+      "en": "Boşluğa İngilizce hangi kelime gelir?",
+      "tr": "Boşluğa Türkçe hangi kelime gelir?"
+    },
+    "gap": " boşluk "
+  },
+  "grammar": {
+    "open": "Gramer",
+    "title": "Gramer",
+    "badges": "{{count}} / {{total}} rozet",
+    "new": "Yeni",
+    "started": "{{passed}} / 4 kademe",
+    "badge": "Rozet kazanıldı",
+    "lesson": "Konu anlatımı",
+    "exams": "Sınavlar",
+    "level": "{{n}}. kademe",
+    "levelDone": "{{n}}. kademe: geçildi",
+    "levelOpen": "{{n}}. kademe: başla",
+    "levelLocked": "{{n}}. kademe: kilitli",
+    "examples": "Örnekler",
+    "listen": "Örneği dinle",
+    "progress": "Soru {{current}} / {{total}}",
+    "ask": {
+      "gap": "Boşluğa hangisi gelir?",
+      "correct": "Hangi cümle doğru?",
+      "translate": "Doğru çevirisi hangisi?"
+    },
+    "result": {
+      "passed": "Kademeyi geçtin!",
+      "failed": "Biraz daha çalışalım",
+      "score": "{{right}} / {{total}} doğru",
+      "need": "Geçmek için {{count}} doğru gerekiyor.",
+      "badge": "Yeni rozet: {{title}}",
+      "next": "Sonraki kademe",
+      "retry": "Tekrar dene",
+      "back": "Konuya dön"
+    },
+    "home": "Gramer konuları ve rozetler"
+  },
+  "stories": {
+    "open": "Hikâyeler",
+    "title": "Hikâyeler",
+    "home": "Dinle, oku, dokun: anlamı çıksın",
+    "tales": "Masallar",
+    "articles": "Makaleler",
+    "all": "Hepsi",
+    "read": "Okundu",
+    "sentences": "{{count}} cümle",
+    "play": "Dinle",
+    "pause": "Durdur",
+    "resume": "Devam et",
+    "again": "Baştan dinle",
+    "slow": "Yavaş",
+    "normal": "Normal hız",
+    "tapHint": "Bir kelimeye dokun, anlamını gör. Cümleye basılı tut, çevirisini gör.",
+    "translation": "Çevirisi",
+    "noMeaning": "Bu kelime için anlam yok.",
+    "listenWord": "Kelimeyi dinle",
+    "close": "Kapat",
+    "finished": "Hikâyeyi bitirdin!"
+  },
+  "levelTest": {
+    "open": "Ücretsiz seviye sınavı",
+    "home": "Okuma, dinleme ve dil bilgisi · ~50 dk",
+    "title": "İngilizce seviyeni ücretsiz öğren",
+    "body": "Uluslararası sınavlar gibi çalışır: sorular cevaplarına göre zorlaşır ya da kolaylaşır. Sonunda A1–C2 arası seviyeni ve her bölümün puanını görürsün.",
+    "sections": {
+      "structure": "Dil bilgisi ve kelime",
+      "reading": "Okuma",
+      "listening": "Dinleme"
+    },
+    "plan": {
+      "structure": "{{count}} soru · {{minutes}} dk",
+      "reading": "{{count}} metin · {{minutes}} dk",
+      "listening": "{{count}} konuşma · {{minutes}} dk"
+    },
+    "rules": {
+      "title": "Başlamadan önce",
+      "quiet": "Sessiz bir yer bul; dinleme için kulaklık iyi olur.",
+      "noBack": "Bir soruyu geçince geri dönemezsin.",
+      "dontKnow": "Emin değilsen \"Bilmiyorum\" de: rastgele tahmin sonucu bozar.",
+      "clock": "Her bölümün kendi süresi var; süre biterse sıradaki bölüme geçilir.",
+      "free": "Sınav ücretsiz; abonelik ya da hesap gerekmez."
+    },
+    "start": "Sınava başla",
+    "last": "Son sonucun: {{level}} · {{score}}/100",
+    "sectionIntro": "Bölüm {{n}} / {{total}}",
+    "begin": "Bölümü başlat",
+    "timeLeft": "Kalan süre {{time}}",
+    "progress": "{{section}} · {{current}}/{{total}}",
+    "next": "Sonraki",
+    "dontKnow": "Bilmiyorum",
+    "ask": {
+      "gap": "Boşluğa uyan seçeneği seç.",
+      "question": "Soruyu cevapla."
+    },
+    "passage": "Metin",
+    "listen": "Konuşmayı dinle",
+    "listenAgain": "Bir kez daha dinle",
+    "listening": "Dinleniyor…",
+    "listenFirst": "Sorular konuşma bitince açılır. En fazla iki kez dinleyebilirsin.",
+    "speaker": "Konuşmacı {{name}}",
+    "timeUp": "Süre doldu, sıradaki bölüme geçiyoruz.",
+    "result": {
+      "title": "Seviyen",
+      "score": "Toplam puan {{score}}/100",
+      "sections": "Bölüm sonuçları",
+      "can": {
+        "A1": "Günlük basit ifadeleri anlar, kendini kısaca tanıtırsın.",
+        "A2": "Alışveriş, yol tarifi gibi tanıdık konularda kısa konuşmaları anlarsın.",
+        "B1": "İş, okul, seyahat gibi konularda ana fikri anlar, deneyimlerini anlatırsın.",
+        "B2": "Karmaşık metinlerin ana fikrini anlar, ana dili İngilizce olanlarla rahat konuşursun.",
+        "C1": "Uzun ve zor metinleri, ima edilen anlamları anlar; dili esnek kullanırsın.",
+        "C2": "Duyduğun ve okuduğun hemen her şeyi kolayca anlar, ince anlam farklarını ayırt edersin."
+      },
+      "note": "Bu sonuç tahminidir ve resmî bir sertifika değildir. Ölçüm hatası yaklaşık yarım seviyedir.",
+      "learn": "Bu seviyeden öğrenmeye başla",
+      "share": "Sonucu paylaş",
+      "shareText": "LINGOYUN İngilizce seviye sınavında {{level}} ({{name}}) çıktım, {{score}}/100. Sen de ücretsiz dene!",
+      "again": "Sınavı tekrar çöz",
+      "home": "Ana sayfaya dön"
+    },
+    "review": {
+      "open_one": "Yanlış cevabını gör ({{count}})",
+      "open_other": "Yanlış cevaplarını gör ({{count}})",
+      "title": "Yanlış cevapların",
+      "body": "Her sorunun altında senin cevabın ve doğrusu var.",
+      "yours": "Senin cevabın: {{answer}}",
+      "right": "Doğrusu: {{answer}}",
+      "skipped": "Bu soruyu cevaplamadın.",
+      "showText": "Metni göster",
+      "hideText": "Metni gizle",
+      "back": "Geri dön"
+    }
+  },
+  "arcade": {
+    "open": "Oyunlar",
+    "home": "Balık tut, hazineyi aç ve dahası",
+    "title": "Oyunlar",
+    "intro": "İstediğini seç! Kelimeler yolculuğundan gelir.",
+    "games": {
+      "word-search": {
+        "name": "Kelime avı",
+        "detail": "Harflerin içinde saklanan kelimeleri bul"
+      },
+      "stepping-stones": {
+        "name": "Taştan taşa",
+        "detail": "Doğru taşa bas, nehri geç"
+      },
+      "true-false": {
+        "name": "Doğru mu?",
+        "detail": "Kelime ile anlamı eşleşiyor mu?"
+      },
+      "letter-order": {
+        "name": "Harf dizme",
+        "detail": "Harfleri sırala, kelimeyi yaz"
+      },
+      "sentence-builder": {
+        "name": "Cümle kurma",
+        "detail": "Blokları dizip cümle kur"
+      },
+      "pairs": {
+        "name": "Eşini bul",
+        "detail": "Kartları çevir, kelimeyi eşiyle buluştur"
+      },
+      "fishing": {
+        "name": "Balık tut",
+        "detail": "Kelimeyi dinle, doğru balığı yakala"
+      },
+      "treasure": {
+        "name": "Hazine sandığı",
+        "detail": "Harfleri bul, sandığı aç"
+      },
+      "odd-one-out": {
+        "name": "Hangisi farklı?",
+        "detail": "Diğerlerine benzemeyeni bul"
+      },
+      "echo": {
+        "name": "Sırayı tekrarla",
+        "detail": "Dinle, aklında tut, sırayla dokun"
+      }
+    }
+  },
+  "wordSearch": {
+    "ask": {
+      "en": "İngilizcelerini bul!",
+      "tr": "Türkçelerini bul!"
+    },
+    "cell": "{{letter}}, satır {{row}}, sütun {{column}}",
+    "found": "{{clue}}, bulundu: {{word}}",
+    "show": "Birini göster",
+    "tryAgain": "Bu değil, bir daha bak!",
+    "done": "Hepsi bulundu!"
+  },
+  "stones": {
+    "ask": {
+      "en": "İngilizcesi hangi taşta?",
+      "tr": "Türkçesi hangi taşta?"
+    },
+    "splash": "Şıp! O taş battı, başka taş dene.",
+    "across": "İşte bu taş!",
+    "sunk": "{{word}}, battı"
+  },
+  "trueFalse": {
+    "ask": "Kelime ile anlamı eşleşiyor mu?",
+    "claim": "{{word}}: {{meaning}}",
+    "truth": "{{word}}: {{meaning}} demek",
+    "yes": "Doğru",
+    "no": "Yanlış"
+  },
+  "pairs": {
+    "ask": "Kelimeyi eşiyle buluştur!",
+    "closed": "Kapalı kart {{n}}",
+    "match": "{{word}}: {{meaning}}",
+    "miss": "Eş değil, yerlerini aklında tut!"
+  },
+  "fishing": {
+    "ask": "Duyduğun kelimeyi yakala!",
+    "listen": "Kelimeyi dinle",
+    "fled": "O balık kaçtı! Kelime: {{word}}",
+    "caught": "{{word}}: {{meaning}}",
+    "gone": "{{meaning}}, kaçtı"
+  },
+  "treasure": {
+    "ask": {
+      "en": "İngilizcesini bul, sandığı aç!",
+      "tr": "Türkçesini bul, sandığı aç!"
+    },
+    "unknown": "boş",
+    "wrong": "{{letter}} bu kelimede yok",
+    "fits": "{{letter}} yerine oturdu!",
+    "hint": "Parlayan harfi dene!",
+    "open": "Sandık açıldı: {{word}}"
+  },
+  "odd": {
+    "ask": "Hangisi diğerlerinden farklı?",
+    "again": "O da onlardan biri. Bir daha bak!",
+    "rest": {
+      "animals": "Diğerleri hayvan!",
+      "food": "Diğerleri yiyecek ve içecek!",
+      "clothes": "Diğerleri giysi!",
+      "body": "Diğerleri vücudumuzdan!",
+      "vehicles": "Diğerleri taşıt!",
+      "toys": "Diğerleri oyuncak!",
+      "colors": "Diğerleri renk!",
+      "numbers": "Diğerleri sayı!",
+      "days": "Diğerleri gün!",
+      "months": "Diğerleri ay!",
+      "jobs": "Diğerleri meslek!",
+      "sports": "Diğerleri spor!"
+    }
+  },
+  "echo": {
+    "listen": "Şimdi dinle…",
+    "ask": "Sıra sende! Aynı sırayla dokun.",
+    "again": "Bir daha dinle, yapabilirsin!",
+    "grow": "Harika! Şimdi bir kelime daha geliyor.",
+    "replay": "Tekrar dinle"
+  },
+  "topics": {
+    "title": "{{nickname}} için konular",
+    "open": "Konuları seç: {{nickname}}",
+    "auto": "İlk 4 konu açık. Biri bitince sıradaki kendiliğinden açılır. İstersen konuları kendin seç.",
+    "own": "Konuları sen seçiyorsun. Yeni konular kendiliğinden açılmaz.",
+    "reset": "Kendiliğinden açılsın",
+    "stars": "{{total}} yıldızdan {{done}} tanesi",
+    "back": "Ayarlara dön"
+  },
+  "reading": {
+    "title": "Çocuğun okuyabiliyor mu?",
+    "titleFor": "{{nickname}} okuyabiliyor mu?",
+    "hint": "Yaşına değil, okumasına göre seç. Bunu ayarlardan istediğin zaman değiştirebilirsin.",
+    "keep": "Değiştirince hiçbir şey silinmez: yıldızlar, çıkartmalar ve seviye olduğu gibi kalır.",
+    "open": "Okuma durumu: {{nickname}}",
+    "none": {
+      "title": "Henüz okumuyor",
+      "body": "Resim, ses ve dokunmayla oynar; okuması gereken bir şey çıkmaz. Yaklaşık 2–5 yaş."
+    },
+    "starting": {
+      "title": "Okumaya yeni başladı",
+      "body": "Resimlerin yanında kelimeler de yazar, harf oyunları eklenir. Yaklaşık 5–7 yaş."
+    },
+    "fluent": {
+      "title": "Rahat okuyor",
+      "body": "Kelime, cümle ve hikâye oyunlarıyla adım adım ilerler. Yaklaşık 7–12 yaş."
+    }
   }
 }

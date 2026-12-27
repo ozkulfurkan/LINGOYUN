@@ -1,12 +1,14 @@
 import { Redirect, router, useFocusEffect } from 'expo-router';
-import { useCallback, useState } from 'react';
+import { useCallback, useState, type ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 import { StyleSheet, useWindowDimensions, View } from 'react-native';
 
+import { ArcadeArt } from '@/components/ArcadeArt';
 import { CHARACTERS } from '@/components/art/characters';
 import { WordPicture } from '@/components/art/words/WordPicture';
+import { CartoonArt, HomeArt } from '@/components/art/HomeArt';
 import { RiverHero, SettingsIcon } from '@/components/illustrations';
-import { AlbumIcon } from '@/components/mini/MiniParts';
+import { AlbumIcon, StageStars } from '@/components/mini/MiniParts';
 import { PressScale } from '@/components/PressScale';
 import { PrimaryButton } from '@/components/PrimaryButton';
 import { RiverMap } from '@/components/RiverMap';
@@ -15,10 +17,18 @@ import { SecondaryButton } from '@/components/SecondaryButton';
 import { ThemedText } from '@/components/ThemedText';
 import { pathOf } from '@/content';
 import { content } from '@/content/bundle';
-import { miniCanStart, miniWorlds } from '@/features/games/mini';
+import { grammarTopics } from '@/content/grammar';
+import {
+  miniCanStart,
+  miniWorlds,
+  openTopics,
+  STAGE_COUNT,
+  topicState,
+} from '@/features/games/mini';
 import { dailyReviewConcepts } from '@/features/games/multiple-choice/round';
 import { findCourse, isLanguageCode } from '@/features/languages';
 import { themeNodes } from '@/features/map';
+import { badgeCount } from '@/features/grammar';
 import { onboardingStep } from '@/features/onboarding/flow';
 import {
   getActiveProfile,
@@ -30,15 +40,19 @@ import { visibleStreak } from '@/features/progress';
 import { localDay } from '@/features/srs';
 import { canPlay } from '@/features/subscription';
 import { speakSequence } from '@/lib/speech';
-import { themeName } from '@/lib/themeName';
+import { levelName } from '@/lib/levelName';
+import { themeLabel, themeName } from '@/lib/themeName';
 import { useAccess } from '@/lib/useAccess';
+import { loadGrammar } from '@/storage/grammar';
+import { mapStart } from '@/features/path';
 import { loadPath } from '@/storage/path';
 import { loadProgress } from '@/storage/progress';
 import { loadDeck } from '@/storage/srs';
+import { loadTopics } from '@/storage/topics';
 import { space, stroke, touchTarget, useTheme } from '@/theme';
 
 // Sends unfinished setups to onboarding. Leveled profiles get the river map;
-// mini profiles (ages 2–7) get their picture worlds (LNG-33).
+// mini profiles (ages 2–7) get their picture topics (LNG-58).
 export default function HomeScreen() {
   const state = useProfiles();
   const step = onboardingStep(state);
@@ -50,9 +64,10 @@ export default function HomeScreen() {
   if (!profile) return null;
 
   const level = profile.courses[profile.courseId]?.level;
-  if (profile.type === 'mini') return <MiniHome profile={profile} />;
+  // Keyed: the home screen stays mounted, and one child's data must never show for another.
+  if (profile.type === 'mini') return <MiniHome key={profile.id} profile={profile} />;
   if (!level) return <ComingSoon nickname={profile.nickname} />;
-  return <MapHome profile={profile} profileType={profile.type} level={level} />;
+  return <MapHome key={profile.id} profile={profile} profileType={profile.type} level={level} />;
 }
 
 /** A kid or adult profile without a level yet: nothing to play. */
@@ -74,14 +89,15 @@ function ComingSoon({ nickname }: { nickname: string }) {
 }
 
 /**
- * Ages 2–7: six big world cards, no text to read. Nehir greets the child out
- * loud; the first session is free, then a trial or subscription is needed.
+ * Ages 2–7: a big picture card per open topic with a star for each finished
+ * stage. The greeting is only written once the child has started to read (LNG-60). Nehir greets the child out loud; the first session is free, then a trial or subscription is needed.
  */
 function MiniHome({ profile }: { profile: Profile }) {
   const { t, i18n } = useTranslation();
   const { width } = useWindowDimensions();
   const access = useAccess();
   const worlds = miniWorlds(content, profile.courseId);
+  const [topics, setTopics] = useState(() => loadTopics(profile.id, profile.courseId));
   const [sessions, setSessions] = useState(() => loadProgress(profile.id).stats.sessions);
   const course = findCourse(profile.courseId);
   const uiLang = isLanguageCode(i18n.language) ? i18n.language : course?.nativeLang;
@@ -90,6 +106,7 @@ function MiniHome({ profile }: { profile: Profile }) {
   useFocusEffect(
     useCallback(() => {
       setSessions(loadProgress(profile.id).stats.sessions);
+      setTopics(loadTopics(profile.id, profile.courseId));
       if (!open || !uiLang) return;
       // Spoken without the nickname: that line is a recording (the screen shows the name).
       // Leaving the screen stops only this greeting, never the game it opens.
@@ -108,32 +125,66 @@ function MiniHome({ profile }: { profile: Profile }) {
   }
 
   const size = Math.min((width - space.xl * 2 - space.lg) / 2, 220);
+  const hello = t('mini.homeHello', { nickname: profile.nickname });
   return (
     <Screen>
       <View style={styles.header}>
         <AlbumButton />
         <View style={styles.grow}>
-          <NehirHello />
+          <NehirHello label={profile.reads ? undefined : hello} />
         </View>
         <SettingsButton />
       </View>
-      <ThemedText variant="title" accessibilityRole="header" style={styles.center}>
-        {t('mini.homeHello', { nickname: profile.nickname })}
-      </ThemedText>
+      {/* Said out loud; written only for a child who has started to read. */}
+      {profile.reads ? (
+        <ThemedText variant="title" accessibilityRole="header" style={styles.center}>
+          {hello}
+        </ThemedText>
+      ) : null}
       <View style={styles.worlds}>
-        {worlds.map((world) => (
+        {openTopics(worlds, topics).map((world) => (
           <WorldCard
             key={world.id}
             cover={world.cover}
             label={t('mini.worldLabel', {
               world: t(`mini.worlds.${world.id}` as 'mini.worlds.animals'),
+              done: topicState(topics, world.id).done,
+              total: STAGE_COUNT,
             })}
+            done={topicState(topics, world.id).done}
             size={size}
-            onPress={() => router.push({ pathname: '/play/mini', params: { world: world.id } })}
+            onPress={() => router.push({ pathname: '/topic', params: { world: world.id } })}
           />
         ))}
       </View>
+      <CartoonsCard reads={!!profile.reads} width={size * 2 + space.lg} />
     </Screen>
+  );
+}
+
+/** Opens the cartoons (LNG-60): a television, wide enough to stand under the topics. */
+function CartoonsCard({ reads, width }: { reads: boolean; width: number }) {
+  const { t } = useTranslation();
+  const { colors, radii, elevation } = useTheme();
+  return (
+    <PressScale
+      accessibilityRole="button"
+      accessibilityLabel={t('mini.cartoons')}
+      onPress={() => router.push('/cartoons')}
+      style={[
+        styles.cartoons,
+        {
+          width,
+          backgroundColor: colors.surface,
+          borderColor: colors.border,
+          borderRadius: radii.lg,
+          boxShadow: elevation.surface ?? undefined,
+        },
+      ]}
+    >
+      <CartoonArt size={touchTarget.mini * 1.5} />
+      {reads ? <ThemedText variant="title">{t('mini.cartoons')}</ThemedText> : null}
+    </PressScale>
   );
 }
 
@@ -156,24 +207,37 @@ function AlbumButton() {
   );
 }
 
-function NehirHello() {
+/** Nehir greets; `label` gives screen readers the greeting when it is not written. */
+function NehirHello({ label }: { label?: string }) {
   const { Component } = CHARACTERS.nehir;
   return (
-    <View style={styles.hello}>
+    <View
+      style={styles.hello}
+      {...(label
+        ? {
+            accessible: true,
+            accessibilityRole: 'header' as const,
+            accessibilityLabel: label,
+          }
+        : {})}
+    >
       <Component size={140} framing="portrait" expression="talking" />
     </View>
   );
 }
 
-/** A world: its first word's picture on a big clay card. */
+/** A topic: its first word's picture on a big clay card, above its stars. */
 function WorldCard({
   cover,
   label,
+  done,
   size,
   onPress,
 }: {
   cover: string;
   label: string;
+  /** Finished stages. */
+  done: number;
   size: number;
   onPress: () => void;
 }) {
@@ -195,10 +259,14 @@ function WorldCard({
         },
       ]}
     >
-      <WordPicture image={cover} size={size * 0.8} />
+      <WordPicture image={cover} size={size * 0.68} />
+      <StageStars done={done} total={STAGE_COUNT} size={size * 0.15} />
     </PressScale>
   );
 }
+
+/** Picture on a tile of the home screen. */
+const TILE_ART = 48;
 
 type MapHomeProps = { profile: Profile; profileType: 'kid' | 'adult'; level: string };
 
@@ -214,14 +282,25 @@ function MapHome({ profile, profileType }: MapHomeProps) {
     const today = localDay(new Date());
     return {
       path,
-      nodes: themeNodes(themes, path.themeIndex, deck, (theme, n) => themeName(t, theme, n)),
+      nodes: themeNodes(
+        themes,
+        path.themeIndex,
+        deck,
+        (theme, n) => themeName(t, theme, n),
+        (theme) => themeLabel(t, theme),
+      ),
       gems: progress.gems,
       streak: visibleStreak(progress.streak, today),
       reviews: dailyReviewConcepts(content, deck, today).length,
+      badges: badgeCount(
+        loadGrammar(profile.id, profile.courseId),
+        grammarTopics(profile.courseId, profileType),
+      ),
     };
-  }, [profile, themes, t]);
+  }, [profile, profileType, themes, t]);
   const [data, setData] = useState(read);
   const [selected, setSelected] = useState<number | null>(null);
+  const [showAll, setShowAll] = useState(false);
   useFocusEffect(useCallback(() => setData(read()), [read]));
   const access = useAccess();
 
@@ -236,12 +315,21 @@ function MapHome({ profile, profileType }: MapHomeProps) {
   }
 
   const complete = data.path.themeIndex >= themes.length;
+  const hidden = showAll ? 0 : mapStart(data.path.themeIndex);
   const open = (index: number) => router.push({ pathname: '/play/theme', params: { index } });
 
   return (
     <Screen
       footer={
         <View style={styles.footer}>
+          {/* In the footer, so it is in view wherever on the map the stone is. */}
+          {selected !== null && themes[selected] ? (
+            <ThemeCard
+              name={themeName(t, themes[selected], selected + 1)}
+              state={data.nodes[selected].state}
+              onOpen={() => open(selected)}
+            />
+          ) : null}
           {complete ? (
             <ThemedText color="textMuted">{t('path.complete')}</ThemedText>
           ) : (
@@ -277,15 +365,55 @@ function MapHome({ profile, profileType }: MapHomeProps) {
         </View>
         <SettingsButton />
       </View>
-      <ReviewCard count={data.reviews} />
-      {selected !== null && themes[selected] ? (
-        <ThemeCard
-          name={themeName(t, themes[selected], selected + 1)}
-          state={data.nodes[selected].state}
-          onOpen={() => open(selected)}
+      {data.reviews > 0 ? (
+        <ReviewCard count={data.reviews} />
+      ) : (
+        <ThemedText color="textMuted">{t('home.noReviews')}</ThemedText>
+      )}
+      <View style={styles.links}>
+        {profileType === 'kid' ? (
+          <LinkCard
+            title={t('arcade.open')}
+            detail={t('arcade.home')}
+            icon={<ArcadeArt game="stepping-stones" size={TILE_ART} />}
+            onPress={() => router.push('/games')}
+          />
+        ) : null}
+        <LinkCard
+          title={t('grammar.open')}
+          detail={t('grammar.badges', {
+            count: data.badges,
+            total: grammarTopics(profile.courseId, profileType).length,
+          })}
+          icon={<HomeArt kind="grammar" size={TILE_ART} />}
+          onPress={() => router.push('/grammar')}
+        />
+        <LinkCard
+          title={t('stories.open')}
+          detail={t('stories.home')}
+          icon={<HomeArt kind="stories" size={TILE_ART} />}
+          onPress={() => router.push('/stories')}
+        />
+        {profileType === 'adult' ? (
+          <LinkCard
+            title={t('levelTest.open')}
+            detail={t('levelTest.home')}
+            icon={<HomeArt kind="exam" size={TILE_ART} />}
+            onPress={() => router.push('/level-test')}
+          />
+        ) : null}
+      </View>
+      {hidden > 0 ? (
+        <SecondaryButton
+          label={t('path.earlier', { number: hidden })}
+          onPress={() => setShowAll(true)}
         />
       ) : null}
-      <RiverMap nodes={data.nodes} shortLabel={(l) => l} onSelect={setSelected} />
+      <RiverMap
+        nodes={data.nodes.slice(hidden)}
+        onSelect={(i) => setSelected(selected === i + hidden ? null : i + hidden)}
+        bandLabel={(band) => levelName(t, band)}
+      />
     </Screen>
   );
 }
@@ -387,16 +515,49 @@ function ReviewCard({ count }: { count: number }) {
         },
       ]}
     >
-      <ThemedText variant="option">
-        {count > 0 ? t('home.reviewsDue', { count }) : t('home.noReviews')}
-      </ThemedText>
-      {count > 0 ? (
-        <SecondaryButton
-          label={t('home.review')}
-          onPress={() => router.push('/play/multiple-choice?mode=review')}
-        />
-      ) : null}
+      <ThemedText variant="option">{t('home.reviewsDue', { count })}</ThemedText>
+      <SecondaryButton
+        label={t('home.review')}
+        onPress={() => router.push('/play/multiple-choice?mode=review')}
+      />
     </View>
+  );
+}
+
+/** A tile on the home screen that opens another part of the app; three stand side by side. */
+function LinkCard({
+  title,
+  detail,
+  icon,
+  onPress,
+}: {
+  title: string;
+  /** Read by screen readers; the tile itself is too small for it. */
+  detail: string;
+  icon: ReactNode;
+  onPress: () => void;
+}) {
+  const { colors, radii, elevation } = useTheme();
+  return (
+    <PressScale
+      accessibilityRole="button"
+      accessibilityLabel={`${title}, ${detail}`}
+      onPress={onPress}
+      style={[
+        styles.tile,
+        {
+          backgroundColor: colors.surface,
+          borderColor: colors.border,
+          borderRadius: radii.md,
+          boxShadow: elevation.surface ?? undefined,
+        },
+      ]}
+    >
+      {icon}
+      <ThemedText style={styles.center} numberOfLines={2}>
+        {title}
+      </ThemedText>
+    </PressScale>
   );
 }
 
@@ -421,6 +582,15 @@ function SettingsButton() {
 }
 
 const styles = StyleSheet.create({
+  cartoons: {
+    alignSelf: 'center',
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: space.lg,
+    borderWidth: stroke.thin,
+    padding: space.md,
+  },
   mini: {
     flex: 1,
     alignItems: 'center',
@@ -429,10 +599,6 @@ const styles = StyleSheet.create({
   },
   footer: {
     gap: space.sm,
-  },
-  row: {},
-  half: {
-    flex: 1,
   },
   header: {
     flexDirection: 'row',
@@ -447,6 +613,19 @@ const styles = StyleSheet.create({
     height: touchTarget.kid,
     alignItems: 'center',
     justifyContent: 'center',
+    borderWidth: stroke.thin,
+  },
+  links: {
+    flexDirection: 'row',
+    gap: space.sm,
+  },
+  tile: {
+    flex: 1,
+    alignItems: 'center',
+    gap: space.xs,
+    paddingHorizontal: space.xs,
+    paddingTop: space.sm,
+    paddingBottom: space.md,
     borderWidth: stroke.thin,
   },
   review: {

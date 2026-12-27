@@ -1,10 +1,10 @@
-import { router } from 'expo-router';
 import { useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import { StyleSheet, View } from 'react-native';
 
 import type { SessionReward } from '@/features/progress';
 import { playFeedback } from '@/lib/feedback';
+import { goHome } from '@/lib/goHome';
 import { space, stroke, touchTarget, useTheme } from '@/theme';
 
 import { Confetti } from './Confetti';
@@ -17,15 +17,17 @@ import { Screen } from './Screen';
 import { SecondaryButton } from './SecondaryButton';
 import { ThemedText } from './ThemedText';
 
-/** Leaves a game for the home screen. */
-export function CloseButton() {
+type Page = Parameters<typeof goHome>[0];
+
+/** Leaves a screen for the home screen, or a free game for the games page. */
+export function CloseButton({ to = '/' }: { to?: Page }) {
   const { t } = useTranslation();
   const { colors, radii, elevation } = useTheme();
   return (
     <PressScale
       accessibilityRole="button"
       accessibilityLabel={t('game.close')}
-      onPress={() => router.replace('/')}
+      onPress={() => goHome(to)}
       style={[
         styles.close,
         {
@@ -76,6 +78,8 @@ type SummaryProps = {
   correct: number;
   total: number;
   onPlayAgain: () => void;
+  /** Where "done" leads. */
+  doneTo?: Page;
 };
 
 /** End-of-round screen shared by every game. */
@@ -86,6 +90,7 @@ export function RoundSummary({
   correct,
   total,
   onPlayAgain,
+  doneTo = '/',
 }: SummaryProps) {
   const { t } = useTranslation();
   const celebrate = reward.perfect || newLevel !== null;
@@ -98,7 +103,7 @@ export function RoundSummary({
         footer={
           <View style={styles.footer}>
             <PrimaryButton label={t('game.summary.again')} onPress={onPlayAgain} />
-            <SecondaryButton label={t('game.summary.done')} onPress={() => router.replace('/')} />
+            <SecondaryButton label={t('game.summary.done')} onPress={() => goHome(doneTo)} />
           </View>
         }
       >

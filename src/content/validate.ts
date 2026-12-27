@@ -108,7 +108,14 @@ export function validateContent(bundle: ContentBundle): ContentIssue[] {
       if (unit.concepts.length === 0) error(where, 'unit has no concepts');
 
       if (unit.profileType === 'mini') {
-        if (unit.level !== undefined) error(where, 'mini units are worlds and have no level');
+        if (unit.level !== undefined) error(where, 'mini units are topics and have no level');
+        const sizes = unit.stageSizes;
+        const total = sizes?.reduce((sum, n) => sum + n, 0);
+        if (sizes && (sizes.length !== 4 || Math.min(...sizes) < 1)) {
+          error(where, 'stageSizes needs four sizes above zero');
+        } else if (sizes && total !== unit.concepts.length) {
+          error(where, `stageSizes add up to ${total}, not ${unit.concepts.length}`);
+        }
       } else if (!unit.level || !def.levels[unit.profileType].includes(unit.level)) {
         error(where, `level must be one of ${def.levels[unit.profileType].join(', ')}`);
       }

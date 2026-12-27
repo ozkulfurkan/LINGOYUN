@@ -9,6 +9,8 @@ import { CloseButton, GameFeedback } from '@/components/GameChrome';
 import { Hearts } from '@/components/Hearts';
 import { LevelMedal } from '@/components/illustrations';
 import { Slots, Tiles } from '@/components/LetterBoard';
+import { GapSentence } from '@/components/GapSentence';
+import { MatchBoard } from '@/components/MatchBoard';
 import { Bounce, Shake } from '@/components/Motion';
 import { PopIn } from '@/components/PopIn';
 import { PrimaryButton } from '@/components/PrimaryButton';
@@ -42,6 +44,7 @@ import {
   type SentencePuzzle,
 } from '@/features/games/sentence-builder';
 import { checkTyping, type TypingResult } from '@/features/games/free-typing';
+import { isMatchDone, matchGrade, tapMatch, type MatchSide } from '@/features/games/match';
 import { type CourseId } from '@/features/languages';
 import {
   buildStep,
@@ -68,6 +71,7 @@ import { buildQuestion } from '@/features/quiz/generate';
 import { seededRng, type Rng } from '@/features/quiz/rng';
 import { gradeFromVerdict, localDay, recordAnswer, type Grade } from '@/features/srs';
 import { playFeedback } from '@/lib/feedback';
+import { goHome } from '@/lib/goHome';
 import { speak, stopSpeaking } from '@/lib/speech';
 import { themeName } from '@/lib/themeName';
 import { loadPath } from '@/storage/path';
@@ -171,9 +175,13 @@ function Step(props: StepProps) {
   useEffect(() => {
     if (phase !== 'play' || !item) return;
     if (item.kind === 'listen') speak(item.question.prompt, item.question.promptLang);
-    else if (profileType === 'kid') {
+    else if (profileType === 'kid' && item.kind !== 'match') {
       const p =
-        item.kind === 'choice' ? item.question : item.kind === 'typing' ? item.item : item.puzzle;
+        item.kind === 'choice'
+          ? item.question
+          : item.kind === 'typing' || item.kind === 'blank'
+            ? item.item
+            : item.puzzle;
       speak(p.prompt, p.promptLang);
     }
     return stopSpeaking;
@@ -229,13 +237,55 @@ function Step(props: StepProps) {
   };
 
   const onPick = (index: number) => {
-    if (pick !== null || (item.kind !== 'choice' && item.kind !== 'listen')) return;
+    if (pick !== null) return;
+    const correctIndex =
+      item.kind === 'choice' || item.kind === 'listen'
+        ? item.question.correctIndex
+        : item.kind === 'blank'
+          ? item.item.correctIndex
+          : null;
+    if (correctIndex === null) return;
     setPick(index);
-    if (index === item.question.correctIndex) settle('good');
+    if (index === correctIndex) settle('good');
     else {
       lose();
       settle('again');
     }
+    // The finished sentence is read out, so the gap word is heard in place.
+    if (item.kind === 'blank') {
+      const { before, after, options, answerLang } = item.item;
+      speak(`${before}${options[correctIndex].text}${after}`, answerLang);
+    }
+  };
+
+  /**
+   * A tap on the pairs board. A wrong pair costs one heart per board (the
+   * left word is remembered as the mistake); when every pair is found, each
+   * word is saved on its own: right first time "good", else "hard".
+   */
+  const onMatchTap = (side: MatchSide, conceptId: string) => {
+    if (item.kind !== 'match') return;
+    const { board, result } = tapMatch(item.board, side, conceptId);
+    if (result === 'ignored') return;
+    updateItem({ ...item, board });
+    if (result === 'miss') {
+      const after = missCurrent(session, board.lastMiss!.left);
+      setSession(after);
+      setMissed(true);
+      playFeedback('wrong');
+      if (isOutOfHearts(after)) setGrades((g) => [...g, 'again']);
+      return;
+    }
+    if (result === 'match') {
+      const pair = board.pairs.find((p) => p.conceptId === conceptId)!;
+      speak(pair.left, board.leftLang);
+    }
+    if (!isMatchDone(board)) return;
+    setMissed(false);
+    for (const p of board.pairs) record(p.conceptId, matchGrade(board, p.conceptId));
+    const grade = board.misses > 0 ? 'hard' : 'good';
+    setGrades((g) => [...g, grade]);
+    playFeedback('correct');
   };
 
   const updateItem = (next: StepItem) =>
@@ -342,7 +392,9 @@ function Step(props: StepProps) {
         ? isSentenceDone(item.puzzle)
         : item.kind === 'typing'
           ? typingResult !== null
-          : pick !== null;
+          : item.kind === 'match'
+            ? isMatchDone(item.board) || isOutOfHearts(session)
+            : pick !== null;
   const right = answered && grades.at(-1) !== 'again';
   const feedback = feedbackText(t, item, answered, right, missed, profileType, typingResult);
 
@@ -449,7 +501,37 @@ function Step(props: StepProps) {
             verdict={typingResult?.verdict ?? null}
           />
         </>
-      ) : (
+      ) : item.kind === 'match' ? (
+        <>
+          <ThemedText variant="title" accessibilityRole="header">
+            {t('match.title')}
+          </ThemedText>
+          <MatchBoard
+            board={item.board}
+            boardKey={`${session.index}:${item.conceptId}`}
+            onTap={onMatchTap}
+          />
+        </>
+      ) : item.kind === 'blank' ? (
+        <>
+          <QuizPromptCard
+            prompt={item.item.prompt}
+            hint={t(`blank.hint.${item.item.answerLang}`)}
+            onSpeak={() => speak(item.item.prompt, item.item.promptLang)}
+          />
+          <GapSentence
+            before={item.item.before}
+            after={item.item.after}
+            filled={pick === null ? undefined : item.item.options[item.item.correctIndex].text}
+          />
+          <QuizOptions
+            questionKey={`${session.index}:${item.conceptId}`}
+            options={item.item.options}
+            onPick={onPick}
+            reveal={pick === null ? undefined : { picked: pick, correct: item.item.correctIndex }}
+          />
+        </>
+      ) : item.kind === 'sentence' ? (
         <>
           <QuizPromptCard
             prompt={item.puzzle.prompt}
@@ -473,7 +555,7 @@ function Step(props: StepProps) {
             />
           )}
         </>
-      )}
+      ) : null}
     </Screen>
   );
 }
@@ -499,11 +581,15 @@ function feedbackText(
   }
   if (!answered) {
     if (!missed) return null;
+    if (item.kind === 'match') return t('match.tryAgain');
     return t(item.kind === 'letters' ? 'letters.tryAgain' : 'sentences.tryAgain');
   }
   if (right) return t(`game.correct.${profileType}`);
   if (item.kind === 'letters') return t('letters.answerIs', { answer: item.puzzle.answer });
-  if (item.kind === 'typing') return null;
+  if (item.kind === 'typing' || item.kind === 'match') return null;
+  if (item.kind === 'blank') {
+    return t('game.answerWas', { answer: item.item.options[item.item.correctIndex].text });
+  }
   if (item.kind === 'sentence') {
     return t('sentences.answerIs', {
       answer: `${item.puzzle.words.join(' ')}${item.puzzle.ending}`,
@@ -522,7 +608,7 @@ function OutOfHearts({ onRefill }: { onRefill: () => void }) {
       footer={
         <View style={styles.footer}>
           <PrimaryButton label={t('path.outOfHearts.refill')} onPress={onRefill} />
-          <SecondaryButton label={t('path.passed.home')} onPress={() => router.replace('/')} />
+          <SecondaryButton label={t('path.passed.home')} onPress={() => goHome()} />
         </View>
       }
     >
@@ -653,7 +739,7 @@ function Passed({ nickname, themes, themeIndex, stepIndex, reward, mistakes, exa
               }
             />
           ) : null}
-          <SecondaryButton label={t('path.passed.home')} onPress={() => router.replace('/')} />
+          <SecondaryButton label={t('path.passed.home')} onPress={() => goHome()} />
         </View>
       }
     >

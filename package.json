@@ -4,6 +4,7 @@
   "main": "expo-router/entry",
   "dependencies": {
     "@expo-google-fonts/baloo-2": "^0.4.2",
+    "@expo-google-fonts/bricolage-grotesque": "^0.4.2",
     "@expo-google-fonts/dynapuff": "^0.4.3",
     "@expo-google-fonts/fraunces": "^0.4.1",
     "@expo-google-fonts/inter-tight": "^0.4.2",
@@ -72,7 +73,7 @@
       "^react-native-reanimated$": "<rootDir>/test-support/reanimated-entry.js",
       "^react-native-reanimated/mock$": "<rootDir>/test-support/reanimated.js",
       "^react-native-purchases$": "<rootDir>/test-support/purchases.js",
-      "^\\./voiceClips$":"<rootDir>/test-support/voiceClips.js"
+      "^\\./voiceClips$": "<rootDir>/test-support/voiceClips.js"
     }
   }
 }

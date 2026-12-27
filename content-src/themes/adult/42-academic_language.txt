@@ -1,0 +1,114 @@
+@theme adult.academic_language
+@title academic_language
+@band C1
+
+@words
+@kind word noun
+academic_language.hypothesis|hypothesis||hipotez|varsayım
+@kind word verb
+academic_language.imply|imply|suggest;hint|ima etmek|işaret etmek;anlamına gelmek
+@kind word adjective
+academic_language.empirical|empirical|experimental|deneye dayalı|ampirik;deneysel
+@kind word noun
+academic_language.assumption|assumption|supposition;presumption|varsayım|kabul;ön kabul
+@kind word verb
+academic_language.infer|infer|deduce;make an inference|çıkarım yapmak|çıkarsamak;sonuç çıkarmak
+@kind word noun
+academic_language.findings|findings|results|bulgular|
+@kind word adjective
+academic_language.comprehensive|comprehensive|extensive|kapsamlı|
+@kind word noun
+academic_language.framework|framework|conceptual framework;theoretical framework|kavramsal çerçeve|çerçeve
+@kind word verb
+academic_language.emphasize|emphasize|emphasise;stress|vurgulamak|
+@kind word noun
+academic_language.perspective|perspective|viewpoint;point of view|bakış açısı|perspektif
+@kind word adverb
+academic_language.subsequently|subsequently|afterwards;later;later on|sonradan|daha sonra
+@kind word verb
+academic_language.undermine|undermine|weaken|zayıflatmak|baltalamak
+@kind word noun
+academic_language.correlation|correlation||korelasyon|ilişki
+@kind word adjective
+academic_language.ambiguous|ambiguous|vague;unclear|muğlak|belirsiz
+@kind word noun
+academic_language.causation|causation|causality|nedensellik|
+@kind word verb
+academic_language.refute|refute|disprove|çürütmek|
+@kind word noun
+academic_language.implication|implication|consequence;possible outcome|olası sonuç|muhtemel sonuç
+@kind word adjective
+academic_language.coherent|coherent|consistent|tutarlı|
+@kind word verb
+academic_language.acknowledge|acknowledge|admit;accept;recognize|kabul etmek|doğruluğunu kabul etmek
+@kind word noun
+academic_language.limitation|limitation|restriction;constraint|sınırlılık|kısıtlama
+academic_language.phenomenon|phenomenon||olgu|fenomen
+@kind word verb
+academic_language.attribute|attribute|ascribe|atfetmek|bağlamak
+@kind word adjective
+academic_language.plausible|plausible|reasonable|akla yatkın|makul
+@kind word noun
+academic_language.discrepancy|discrepancy|inconsistency|tutarsızlık|uyuşmazlık
+@kind word verb
+academic_language.derive|derive||türetmek|elde etmek
+@kind word noun
+academic_language.paradigm|paradigm||paradigma|
+@kind word adjective
+academic_language.substantial|substantial|considerable;significant|hatırı sayılır|önemli;kayda değer
+@kind word noun
+academic_language.criterion|criterion||ölçüt|kriter
+@kind word verb
+academic_language.encompass|encompass|include;cover|kapsamak|içermek
+@kind word noun
+academic_language.abstract|abstract|summary|özet|
+@kind word adverb
+academic_language.arguably|arguably||denebilir ki|tartışmaya açık olsa da
+@kind word verb
+academic_language.facilitate|facilitate|make easier;ease|kolaylaştırmak|
+@kind word noun
+academic_language.citation|citation|reference;quotation|atıf|alıntı
+@kind word adjective
+academic_language.inherent|inherent|intrinsic|doğasında olan|özünde olan
+@kind word noun
+academic_language.peer_review|peer review||hakem değerlendirmesi|
+@kind word verb
+academic_language.yield|yield|produce results;give results|sonuç vermek|
+@kind word noun
+academic_language.variable|variable||değişken|
+@kind word adjective
+academic_language.preliminary|preliminary||ön hazırlık niteliğinde|ön
+@kind word verb
+academic_language.elaborate_on|elaborate on|expand on;elaborate;detail;go into detail|ayrıntılandırmak|detaylandırmak
+@kind word noun
+academic_language.notion|notion|concept|kavram|
+
+@sentences 1
+academic_language.s1_hypothesis|The experiment did not support our hypothesis.|The experiment didn't support our hypothesis.|Deney, hipotezimizi desteklemedi.|
+academic_language.s1_ambiguous|The final question was deliberately ambiguous.||Son soru bilerek belirsiz bırakılmıştı.|
+academic_language.s1_plausible|Her explanation sounds perfectly plausible to me.|His explanation sounds perfectly plausible to me.|Onun açıklaması bana gayet akla yatkın geliyor.|
+academic_language.s1_infer|What can we infer from this graph?||Bu grafikten ne çıkarabiliriz?|
+academic_language.s1_acknowledge|The author does acknowledge this weakness.||Yazar bu zayıflığı gerçekten de kabul ediyor.|
+academic_language.s1_variable|Income is the most important variable here.||Burada en önemli değişken gelirdir.|
+academic_language.s1_findings|The findings were published in March.||Bulgular mart ayında yayımlandı.|
+academic_language.s1_elaborate_on|Could you elaborate on your second point?||İkinci noktanızı biraz ayrıntılandırabilir misiniz?|
+
+@sentences 2
+academic_language.s2_correlation|There is a strong correlation between sleep and memory, but not a perfect one.|There's a strong correlation between sleep and memory, but not a perfect one.|Uyku ile hafıza arasında güçlü bir ilişki var, ama kusursuz değil.||sleep;memory
+academic_language.s2_undermine|A single careless mistake can undermine the credibility of an entire study.||Tek bir dikkatsiz hata, bütün bir çalışmanın güvenilirliğini zayıflatabilir.|
+academic_language.s2_empirical|The theory is elegant, but there is little empirical evidence to support it.|The theory is elegant, but there's little empirical evidence to support it.|Kuram zarif, ama onu destekleyecek deneysel kanıt çok az.|
+academic_language.s2_encompass|The term is broad enough to encompass both formal and informal education.||Terim, hem formal hem de informal eğitimi kapsayacak kadar geniş.|
+academic_language.s2_coherent|Your essay needs a more coherent structure and a much stronger conclusion.||Denemenin daha tutarlı bir yapıya ve çok daha güçlü bir sonuca ihtiyacı var.|
+academic_language.s2_criterion|Price should not be the only criterion when you choose a school.|Price should not be the only criterion when choosing a school.;Price shouldn't be the only criterion when you choose a school.;Price shouldn't be the only criterion when choosing a school.|Okul seçerken fiyat tek ölçüt olmamalı.|
+academic_language.s2_imply|These results imply that the treatment works better on younger patients.||Bu sonuçlar, tedavinin daha genç hastalarda daha iyi işe yaradığına işaret ediyor.|
+academic_language.s2_discrepancy|Nobody could explain the discrepancy between the two sets of figures.||İki veri seti arasındaki tutarsızlığı kimse açıklayamadı.|
+
+@sentences 3
+academic_language.s3_causation|Students are often reminded that correlation does not imply causation, yet newspapers continue to confuse the two every single day.|Students are often reminded that correlation doesn't imply causation, yet newspapers continue to confuse the two every single day.|Öğrencilere korelasyonun nedensellik anlamına gelmediği sık sık hatırlatılır, ama gazeteler her gün bu ikisini karıştırmaya devam eder.|
+academic_language.s3_refute|Rather than trying to refute her opponents' arguments, she calmly showed that they had misunderstood the original question.||Karşıtlarının savlarını çürütmeye çalışmak yerine, sakince onların asıl soruyu yanlış anladığını gösterdi.|
+academic_language.s3_limitation|The most obvious limitation of the study is that all the participants came from the same university.|The most obvious limitation of the study is that all of the participants came from the same university.|Çalışmanın en belirgin sınırlılığı, tüm katılımcıların aynı üniversiteden gelmesidir.|
+academic_language.s3_attribute|Historians generally attribute the decline of the city to a combination of war, disease and poor leadership.||Tarihçiler şehrin gerilemesini genellikle savaş, hastalık ve kötü yönetimin birleşimine bağlar.||war;disease;poor leadership
+academic_language.s3_comprehensive|What we need is a comprehensive review of the literature, not yet another survey with fifty volunteers.||İhtiyacımız olan şey, elli gönüllüyle yapılmış bir anket daha değil, kapsamlı bir literatür taraması.|
+academic_language.s3_inherent|There is an inherent risk in any experiment that depends on people remembering their own behavior accurately.|There's an inherent risk in any experiment that depends on people remembering their own behavior accurately.;There is an inherent risk in any experiment that depends on people accurately remembering their own behavior.|İnsanların kendi davranışlarını doğru hatırlamasına dayanan her deneyin doğasında bir risk vardır.|
+academic_language.s3_facilitate|The new database was designed to facilitate cooperation between researchers who work in different countries and speak different languages.||Yeni veri tabanı, farklı ülkelerde çalışan ve farklı diller konuşan araştırmacılar arasındaki iş birliğini kolaylaştırmak için tasarlandı.|
+academic_language.s3_subsequently|The article was subsequently withdrawn when it emerged that part of the data had been invented.||Verilerin bir kısmının uydurulduğu anlaşılınca makale sonradan geri çekildi.|

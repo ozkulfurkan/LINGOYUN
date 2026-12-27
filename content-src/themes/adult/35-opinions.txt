@@ -1,0 +1,94 @@
+@theme adult.opinions
+@title opinions
+@band B2
+
+@words
+@kind word phrase
+opinions.in_my_opinion|in my opinion|in my view|bence|bana göre;kanımca
+@kind word noun
+opinions.point_of_view|point of view|viewpoint;perspective|bakış açısı|görüş
+opinions.society|society||toplum|
+opinions.issue|issue||mesele|konu;sorun
+opinions.benefit|benefit|advantage|fayda|yarar
+opinions.drawback|drawback|disadvantage|dezavantaj|sakınca;olumsuz yön
+@kind word verb
+opinions.convince|convince|persuade|ikna etmek|
+opinions.claim|claim||iddia etmek|öne sürmek
+@kind word noun
+opinions.debate|debate|discussion;argument|tartışma|münazara
+@kind word adjective
+opinions.controversial|controversial||tartışmalı|
+@kind word phrase
+opinions.on_the_other_hand|on the other hand||öte yandan|diğer taraftan;diğer yandan
+@kind word conjunction
+opinions.whereas|whereas||oysa|halbuki
+@kind word adverb
+opinions.nevertheless|nevertheless|nonetheless|yine de|buna rağmen;bununla birlikte
+opinions.therefore|therefore|thus|bu nedenle|bu yüzden;dolayısıyla
+@kind word phrase
+opinions.in_fact|in fact|as a matter of fact;actually;in reality|aslında|gerçekte
+@kind word adverb
+opinions.definitely|definitely|certainly|kesinlikle|
+opinions.apparently|apparently||görünüşe göre|anlaşılan
+opinions.obviously|obviously|clearly|belli ki|besbelli;açıkça
+@kind word adjective
+opinions.likely|likely|probable|olası|muhtemel
+opinions.unlikely|unlikely|improbable|olası değil|pek olası değil;muhtemel değil
+@kind word verb
+opinions.assume|assume||varsaymak|farz etmek
+@kind word noun
+opinions.doubt|doubt||şüphe|kuşku
+@kind word phrase
+opinions.tend_to|tend to||eğiliminde olmak|
+opinions.to_some_extent|to some extent|to a certain extent;to an extent|bir dereceye kadar|bir ölçüde
+@kind word adverb
+opinions.admittedly|admittedly||kabul etmek gerekir ki|itiraf etmek gerekirse
+@kind phrase
+opinions.couldnt_agree_more|I couldn't agree more|I could not agree more;I totally agree;I completely agree|kesinlikle katılıyorum|sonuna kadar katılıyorum;çok haklısın
+opinions.fair_point|fair point|good point;that's a fair point|yerinde bir tespit|haklı bir nokta;haklısın
+@kind word verb
+opinions.oppose|oppose|be against|karşı çıkmak|karşı olmak
+opinions.support|support||desteklemek|
+@kind word adjective
+opinions.biased|biased||taraflı|önyargılı
+@kind word noun
+opinions.prejudice|prejudice||önyargı|
+opinions.equality|equality||eşitlik|
+opinions.discrimination|discrimination||ayrımcılık|
+opinions.human_rights|human rights||insan hakları|
+opinions.poverty|poverty||yoksulluk|fakirlik
+opinions.unemployment|unemployment||işsizlik|
+opinions.generation|generation||nesil|kuşak
+opinions.tradition|tradition||gelenek|
+opinions.majority|majority||çoğunluk|
+opinions.minority|minority||azınlık|
+
+@sentences 1
+opinions.s1_in_my_opinion|In my opinion, the price is too high.|In my view, the price is too high.;In my opinion the price is too high.|Bence fiyat çok yüksek.|Bana göre fiyat fazla yüksek.
+opinions.s1_agree_more|I couldn't agree more with you.|I could not agree more with you.|Sana kesinlikle katılıyorum.|Size kesinlikle katılıyorum.;Sana sonuna kadar katılıyorum.
+opinions.s1_fair_point|That's a fair point, I admit.|That is a fair point, I admit.;I admit that is a fair point.;I admit that's a fair point.;Fair point, I admit.|Haklı bir nokta, kabul ediyorum.|Kabul ediyorum, haklı bir nokta.;Haklısın, kabul ediyorum.
+opinions.s1_doubt|I have my doubts about this plan.|I have some doubts about this plan.|Bu plan konusunda şüphelerim var.|Bu plana dair kuşkularım var.
+opinions.s1_unlikely|It is unlikely to rain this afternoon.|It's unlikely to rain this afternoon.;It is unlikely that it will rain this afternoon.|Bu öğleden sonra yağmur yağması pek olası değil.|Bu öğleden sonra yağmur yağması olası değil.
+opinions.s1_apparently|Apparently, the meeting has been canceled.|Apparently the meeting has been canceled.;Apparently, the meeting has been cancelled.;Apparently the meeting has been cancelled.|Görünüşe göre toplantı iptal edilmiş.|Anlaşılan toplantı iptal edilmiş.
+opinions.s1_controversial|This is a very controversial topic.|This is a very controversial subject.;This is a highly controversial topic.|Bu çok tartışmalı bir konu.|
+opinions.s1_convince|Nothing you say will convince her.|Nothing you say will convince him.;Nothing you say is going to convince her.|Ne söylersen söyle onu ikna edemezsin.|Söyleyeceğin hiçbir şey onu ikna etmeyecek.
+
+@sentences 2
+opinions.s2_point_of_view|From my point of view, working from home has more benefits than drawbacks.|From my point of view, working from home has more advantages than disadvantages.;From my point of view working from home has more benefits than drawbacks.|Benim bakış açıma göre evden çalışmanın dezavantajlarından çok faydası var.|Bana göre evden çalışmanın sakıncalarından çok yararı var.
+opinions.s2_whereas|My brother loves living in the city, whereas I prefer the peace of the countryside.|My brother loves living in the city, while I prefer the peace of the countryside.|Kardeşim şehirde yaşamayı çok seviyor, oysa ben kırsalın huzurunu tercih ediyorum.|Ağabeyim şehirde yaşamaya bayılıyor, halbuki ben kırsalın huzurunu tercih ediyorum.
+opinions.s2_tend_to|Older people tend to read newspapers, while young people get their news online.|Older people tend to read newspapers, whereas young people get their news online.;Older people tend to read newspapers while young people get their news online.|Yaşlılar gazete okuma eğiliminde, gençler ise haberleri internetten alıyor.|Yaşlı insanlar gazete okuma eğilimindeyken gençler haberleri internetten alıyor.
+opinions.s2_to_some_extent|I agree with you to some extent, but I think the problem is more complex.|I agree with you to some extent, but I think the problem is more complicated.;I agree with you to a certain extent, but I think the problem is more complex.|Sana bir dereceye kadar katılıyorum ama bence sorun daha karmaşık.|Sana bir ölçüde katılıyorum ama bence mesele daha karmaşık.
+opinions.s2_nevertheless|The plan is far from perfect, but nevertheless it is the best option we have.|The plan is far from perfect, but nevertheless it's the best option we have.;The plan is far from perfect, but it is nevertheless the best option we have.|Plan mükemmel olmaktan çok uzak ama yine de elimizdeki en iyi seçenek bu.|Plan kusursuz olmaktan çok uzak, buna rağmen elimizdeki en iyi seçenek bu.
+opinions.s2_equality|Equality between men and women should start at home and at school.|Equality between women and men should start at home and at school.|Kadın erkek eşitliği evde ve okulda başlamalı.|Kadınlarla erkekler arasındaki eşitlik evde ve okulda başlamalıdır.
+opinions.s2_majority|The majority of people in the survey said they were against the new law.|The majority of people in the survey said that they were against the new law.|Ankete katılanların çoğunluğu yeni yasaya karşı olduklarını söyledi.|Ankettekilerin çoğunluğu yeni yasaya karşı olduğunu söyledi.
+opinions.s2_admittedly|Admittedly, the new rules are strict, but they have made the roads safer.|Admittedly the new rules are strict, but they have made the roads safer.;Admittedly, the new rules are strict, but they've made the roads safer.|Kabul etmek gerekir ki yeni kurallar katı, ama yolları daha güvenli hale getirdiler.|Kabul etmek gerekir ki yeni kurallar sert ama yolları daha güvenli yaptılar.
+
+@sentences 3
+opinions.s3_therefore|Prices have risen much faster than salaries this year, and therefore many families are struggling to pay their bills.|Prices have risen much faster than salaries this year; therefore, many families are struggling to pay their bills.;This year prices have risen much faster than salaries, and therefore many families are struggling to pay their bills.|Bu yıl fiyatlar maaşlardan çok daha hızlı arttı, bu nedenle birçok aile faturalarını ödemekte zorlanıyor.|Bu yıl fiyatlar maaşlardan çok daha hızlı yükseldi, bu yüzden pek çok aile faturalarını ödemekte zorlanıyor.
+opinions.s3_biased|Many readers complained that the article was biased, because it only presented one side of a very complex issue.|Many readers complained that the article was biased because it only presented one side of a very complex issue.;Many readers complained that the article was biased, because it presented only one side of a very complex issue.|Birçok okur, çok karmaşık bir meselenin yalnızca bir tarafını sunduğu için makalenin taraflı olduğundan şikâyet etti.|Pek çok okur, çok karmaşık bir meselenin sadece bir yanını gösterdiği için makalenin taraflı olduğundan şikayet etti.
+opinions.s3_in_fact|People often assume that this neighborhood is dangerous, but in fact it has one of the lowest crime rates in the city.|People often assume that this neighbourhood is dangerous, but in fact it has one of the lowest crime rates in the city.;People often assume this neighborhood is dangerous, but in fact it has one of the lowest crime rates in the city.|İnsanlar genellikle bu mahallenin tehlikeli olduğunu varsayıyor ama aslında şehrin en düşük suç oranlarından birine sahip.|İnsanlar çoğu zaman bu mahallenin tehlikeli olduğunu sanıyor ama aslında burası şehrin suç oranı en düşük yerlerinden biri.
+opinions.s3_discrimination|Although discrimination at work is illegal, many people still feel that they are treated differently because of their age.|Although discrimination at work is illegal, many people still feel they are treated differently because of their age.;Although discrimination in the workplace is illegal, many people still feel that they are treated differently because of their age.|İş yerinde ayrımcılık yasa dışı olsa da birçok kişi hâlâ yaşları yüzünden farklı muamele gördüklerini düşünüyor.|İş yerinde ayrımcılık yasak olsa da pek çok kişi hala yaşları nedeniyle farklı davranıldığını hissediyor.
+opinions.s3_generation|Each generation seems to believe that the next one is lazier, but there is little evidence to support this idea.|Each generation seems to believe that the next one is lazier, but there's little evidence to support this idea.;Every generation seems to believe that the next one is lazier, but there is little evidence to support this idea.|Her nesil bir sonrakinin daha tembel olduğuna inanıyor gibi görünüyor ama bu fikri destekleyecek pek kanıt yok.|Her kuşak bir sonrakinin daha tembel olduğuna inanıyor gibi ama bu fikri destekleyen pek kanıt yok.
+opinions.s3_tradition|Some old traditions are definitely worth keeping, whereas others no longer make much sense in a modern society.|Some old traditions are definitely worth keeping, while others no longer make much sense in a modern society.|Bazı eski gelenekler kesinlikle yaşatılmaya değer, oysa bazıları modern bir toplumda artık pek anlam ifade etmiyor.|Bazı eski gelenekler kesinlikle korunmaya değer ama bazılarının modern bir toplumda artık pek anlamı yok.
+opinions.s3_poverty|Most experts agree that education is one of the most effective ways to reduce poverty in the long term.|Most experts agree that education is one of the most effective ways of reducing poverty in the long term.|Uzmanların çoğu, eğitimin uzun vadede yoksulluğu azaltmanın en etkili yollarından biri olduğu konusunda hemfikir.|Uzmanların çoğu, eğitimin uzun vadede yoksulluğu azaltmanın en etkili yollarından biri olduğunu kabul ediyor.
+opinions.s3_oppose|Several local groups strongly oppose the new shopping center, claiming that it will destroy the last green area in town.|Several local groups strongly oppose the new shopping centre, claiming that it will destroy the last green area in town.;Several local groups strongly oppose the new shopping center, claiming it will destroy the last green area in town.|Bazı yerel gruplar yeni alışveriş merkezine şiddetle karşı çıkıyor ve bunun kasabadaki son yeşil alanı yok edeceğini iddia ediyor.|Birkaç yerel grup, kasabadaki son yeşil alanı yok edeceğini öne sürerek yeni alışveriş merkezine şiddetle karşı çıkıyor.

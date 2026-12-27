@@ -18,44 +18,44 @@ Kontrol yöntemi: her satır anlam, doğallık, dilbilgisi, `alt` listeleri, sev
 
 Özet tablo. Önerilen tam satırlar tablonun altında, her biri doğrudan tema dosyasına yapıştırılabilir.
 
-| # | Şiddet | Kimlik | Dil | Gerekçe (kısa) |
-| - | ------ | ------ | --- | -------------- |
-| 1 | HATA | `time_links.s3_still_not_finished` | EN | "still … yet" birlikte doğal değil; "still haven't finished it" yazan reddedilir |
-| 2 | HATA | `actions_3.s3_teach_cook` | TR | "Annem on iki yaşındayken" = annem on iki yaşındayken |
-| 3 | HATA | `describing_2.s3_rich_neighborhood` | TR/EN | trAlt bozuk Türkçe; "can live here" eksik |
-| 4 | DÜZELT | `time_links.although` | TR | "-e rağmen" = despite; although = "-mesine rağmen / -se de" |
-| 5 | DÜZELT | `idioms.knock_on_wood` | TR | "tahtaya vur" emir kipiyle bu bağlamda kullanılmaz |
-| 6 | DÜZELT | `idioms.s1_knock_on_wood` | TR | aynı |
-| 7 | DÜZELT | `restaurant_2.undercooked` | TR | "iyi pişmemiş" well done "iyi pişmiş" ile karışır; "az pişmiş" = rare |
-| 8 | DÜZELT | `restaurant_2.s1_chicken_undercooked` | TR/EN | aynı; "not cooked enough" cümle alternatifi yok |
-| 9 | DÜZELT | `idioms_2.s2_midnight_oil` | TR/EN | "her gece geceyi gündüze kattı" tekrar, doğal değil |
-| 10 | DÜZELT | `people_feelings.s3_confident_interview` | TR | "kendimi emin hissettim" çeviri kokuyor |
-| 11 | DÜZELT | `describing_2.s2_room_bright` | EN | "a wide living room" doğal değil (oda için spacious/large) |
-| 12 | DÜZELT | `actions_2.s2_relax_weekend` | TR | "evde rahatlamayı" çeviri kokuyor; "dinlenmeyi" |
-| 13 | DÜZELT | `people_feelings.s2_patient_children` | EN | "olmalısın" → should/must alternatifleri yok |
-| 14 | DÜZELT | `people_feelings.s2_relatives_holiday` | EN | "All of our", "for the holiday" yok |
-| 15 | DÜZELT | `describing_2.s2_road_dangerous` | TR/EN | TR isteminde "o yüzden" yok, EN'de "so" zorunlu |
-| 16 | DÜZELT | `describing_2.s2_fridge_empty` | TR/EN | aynı ("bu yüzden" / "so") |
-| 17 | DÜZELT | `time_links.s2_probably_rain` | TR/EN | aynı |
-| 18 | DÜZELT | `time_links.s1_just_arrived` | EN | ABD'de en olağan "I just got home." yok |
-| 19 | DÜZELT | `time_links.s2_recently_tired` | TR/EN | "I've been feeling", "lately" yok; TR'de "kendimi" eksik |
-| 20 | DÜZELT | `idioms.s1_under_weather` | EN | TR "biraz" var; "a bit under the weather" yok |
-| 21 | DÜZELT | `leisure_world.s1_love_song` | EN | TR "çok seviyorum"; "so much / very much" yok |
-| 22 | DÜZELT | `restaurant_2.s1_soup_cold` | EN | TR "buz gibi"; "ice cold" yok |
-| 23 | DÜZELT | `restaurant_2.s1_bread_stale` | TR | garsona "Korkarım…" denmez; "Maalesef…" |
-| 24 | DÜZELT | `idioms.s2_by_the_way` | TR | "annene geri döndün mü" iki anlamlı; ana metin trAlt ile yer değiştirmeli |
-| 25 | DÜZELT | `leisure_world.s2_exhibition_paintings` | TR | trAlt "yeni bir eski tablolar sergisi" doğal değil |
-| 26 | DÜZELT | `actions_3.s2_collect_stamps` | EN | "biriktiriyor" → "has been collecting" yok |
-| 27 | DÜZELT | `leisure_world.s3_football_match` | EN | ana metin İngiliz ("football match"); ABD "soccer game" |
-| 28 | DÜZELT | `actions_3.s3_protect_skin` | EN | ana metin İngiliz ("sun cream"); ABD "sunscreen" |
-| 29 | DÜZELT | `idioms_2.drop_in_the_ocean` | EN | ABD biçimi "a drop in the bucket" |
-| 30 | DÜZELT | `idioms_2.s2_drop_ocean` | EN | aynı |
-| 31 | DÜZELT | `describing_2.s3_boring_film` | EN | ABD ana metin "movie" (kavram `leisure.film` = movie) |
-| 32 | DÜZELT | `time_links.s2_suddenly_lights` | EN | aynı |
-| 33 | DÜZELT | `idioms.s2_make_up_mind` | EN | ABD ana metin "store" |
-| 34 | SOR | `time_links.ever`, `time_links.however`, `actions_3.join`, `people_feelings.polite` | TR | yazarak çevirmede istem başka kavramın da doğru cevabı |
-| 35 | SOR | `idioms_2.speak_of_the_devil` | TR | "iti an çomağı hazırla" üslubu daha kaba |
-| 36 | SOR | `idioms_2.storm_in_a_teacup` | EN | ABD biçimi "a tempest in a teapot" |
+| #   | Şiddet | Kimlik                                                                              | Dil   | Gerekçe (kısa)                                                                   |
+| --- | ------ | ----------------------------------------------------------------------------------- | ----- | -------------------------------------------------------------------------------- |
+| 1   | HATA   | `time_links.s3_still_not_finished`                                                  | EN    | "still … yet" birlikte doğal değil; "still haven't finished it" yazan reddedilir |
+| 2   | HATA   | `actions_3.s3_teach_cook`                                                           | TR    | "Annem on iki yaşındayken" = annem on iki yaşındayken                            |
+| 3   | HATA   | `describing_2.s3_rich_neighborhood`                                                 | TR/EN | trAlt bozuk Türkçe; "can live here" eksik                                        |
+| 4   | DÜZELT | `time_links.although`                                                               | TR    | "-e rağmen" = despite; although = "-mesine rağmen / -se de"                      |
+| 5   | DÜZELT | `idioms.knock_on_wood`                                                              | TR    | "tahtaya vur" emir kipiyle bu bağlamda kullanılmaz                               |
+| 6   | DÜZELT | `idioms.s1_knock_on_wood`                                                           | TR    | aynı                                                                             |
+| 7   | DÜZELT | `restaurant_2.undercooked`                                                          | TR    | "iyi pişmemiş" well done "iyi pişmiş" ile karışır; "az pişmiş" = rare            |
+| 8   | DÜZELT | `restaurant_2.s1_chicken_undercooked`                                               | TR/EN | aynı; "not cooked enough" cümle alternatifi yok                                  |
+| 9   | DÜZELT | `idioms_2.s2_midnight_oil`                                                          | TR/EN | "her gece geceyi gündüze kattı" tekrar, doğal değil                              |
+| 10  | DÜZELT | `people_feelings.s3_confident_interview`                                            | TR    | "kendimi emin hissettim" çeviri kokuyor                                          |
+| 11  | DÜZELT | `describing_2.s2_room_bright`                                                       | EN    | "a wide living room" doğal değil (oda için spacious/large)                       |
+| 12  | DÜZELT | `actions_2.s2_relax_weekend`                                                        | TR    | "evde rahatlamayı" çeviri kokuyor; "dinlenmeyi"                                  |
+| 13  | DÜZELT | `people_feelings.s2_patient_children`                                               | EN    | "olmalısın" → should/must alternatifleri yok                                     |
+| 14  | DÜZELT | `people_feelings.s2_relatives_holiday`                                              | EN    | "All of our", "for the holiday" yok                                              |
+| 15  | DÜZELT | `describing_2.s2_road_dangerous`                                                    | TR/EN | TR isteminde "o yüzden" yok, EN'de "so" zorunlu                                  |
+| 16  | DÜZELT | `describing_2.s2_fridge_empty`                                                      | TR/EN | aynı ("bu yüzden" / "so")                                                        |
+| 17  | DÜZELT | `time_links.s2_probably_rain`                                                       | TR/EN | aynı                                                                             |
+| 18  | DÜZELT | `time_links.s1_just_arrived`                                                        | EN    | ABD'de en olağan "I just got home." yok                                          |
+| 19  | DÜZELT | `time_links.s2_recently_tired`                                                      | TR/EN | "I've been feeling", "lately" yok; TR'de "kendimi" eksik                         |
+| 20  | DÜZELT | `idioms.s1_under_weather`                                                           | EN    | TR "biraz" var; "a bit under the weather" yok                                    |
+| 21  | DÜZELT | `leisure_world.s1_love_song`                                                        | EN    | TR "çok seviyorum"; "so much / very much" yok                                    |
+| 22  | DÜZELT | `restaurant_2.s1_soup_cold`                                                         | EN    | TR "buz gibi"; "ice cold" yok                                                    |
+| 23  | DÜZELT | `restaurant_2.s1_bread_stale`                                                       | TR    | garsona "Korkarım…" denmez; "Maalesef…"                                          |
+| 24  | DÜZELT | `idioms.s2_by_the_way`                                                              | TR    | "annene geri döndün mü" iki anlamlı; ana metin trAlt ile yer değiştirmeli        |
+| 25  | DÜZELT | `leisure_world.s2_exhibition_paintings`                                             | TR    | trAlt "yeni bir eski tablolar sergisi" doğal değil                               |
+| 26  | DÜZELT | `actions_3.s2_collect_stamps`                                                       | EN    | "biriktiriyor" → "has been collecting" yok                                       |
+| 27  | DÜZELT | `leisure_world.s3_football_match`                                                   | EN    | ana metin İngiliz ("football match"); ABD "soccer game"                          |
+| 28  | DÜZELT | `actions_3.s3_protect_skin`                                                         | EN    | ana metin İngiliz ("sun cream"); ABD "sunscreen"                                 |
+| 29  | DÜZELT | `idioms_2.drop_in_the_ocean`                                                        | EN    | ABD biçimi "a drop in the bucket"                                                |
+| 30  | DÜZELT | `idioms_2.s2_drop_ocean`                                                            | EN    | aynı                                                                             |
+| 31  | DÜZELT | `describing_2.s3_boring_film`                                                       | EN    | ABD ana metin "movie" (kavram `leisure.film` = movie)                            |
+| 32  | DÜZELT | `time_links.s2_suddenly_lights`                                                     | EN    | aynı                                                                             |
+| 33  | DÜZELT | `idioms.s2_make_up_mind`                                                            | EN    | ABD ana metin "store"                                                            |
+| 34  | SOR    | `time_links.ever`, `time_links.however`, `actions_3.join`, `people_feelings.polite` | TR    | yazarak çevirmede istem başka kavramın da doğru cevabı                           |
+| 35  | SOR    | `idioms_2.speak_of_the_devil`                                                       | TR    | "iti an çomağı hazırla" üslubu daha kaba                                         |
+| 36  | SOR    | `idioms_2.storm_in_a_teacup`                                                        | EN    | ABD biçimi "a tempest in a teapot"                                               |
 
 ### HATA
 
@@ -247,12 +247,12 @@ idioms.s2_make_up_mind|You need to make up your mind before the store closes.|Yo
 
 **34. Yazarak çevirmede istemin başka bir kavramın da doğru cevabı olması** (`time_links.ever`, `time_links.however`, `actions_3.join`, `people_feelings.polite`). Çoktan seçmelide sorun yok: `generate.ts` ortak metni olan kavramları şık olarak dışlıyor. Ama yazarak çevirmede istem yalnız Türkçe ana metindir ve aşağıdaki istemler mevcut bir kavramın kabul edilen Türkçesiyle aynı:
 
-| Yeni kavram (istem) | Aynı Türkçeyi kabul eden mevcut kavram | Oyuncunun yazabileceği, reddedilen cevap |
-| ------------------- | -------------------------------------- | ---------------------------------------- |
-| `time_links.ever` ("hiç") | `time.never` (alt: "hiç") | never |
-| `time_links.however` ("ancak") | `function.but` (alt: "fakat; ancak") | but |
-| `actions_3.join` ("katılmak") | `action.agree` (alt: "katılmak") | agree |
-| `people_feelings.polite` ("kibar") | `person.kind` (alt: "kibar") | kind |
+| Yeni kavram (istem)                | Aynı Türkçeyi kabul eden mevcut kavram | Oyuncunun yazabileceği, reddedilen cevap |
+| ---------------------------------- | -------------------------------------- | ---------------------------------------- |
+| `time_links.ever` ("hiç")          | `time.never` (alt: "hiç")              | never                                    |
+| `time_links.however` ("ancak")     | `function.but` (alt: "fakat; ancak")   | but                                      |
+| `actions_3.join` ("katılmak")      | `action.agree` (alt: "katılmak")       | agree                                    |
+| `people_feelings.polite` ("kibar") | `person.kind` (alt: "kibar")           | kind                                     |
 
 Karar Furkan'ın: (a) yazarak çevirmede başka bir kavramın kabul listesindeki cevaba "doğru, ama aranan kelime X" geri bildirimi vermek (kod değişikliği), (b) mevcut kavramlardan çakışan alt'ları çıkarmak ("hiç", "ancak", "katılmak", "kibar"), ya da (c) yeni kavramın Türkçesini ayırt edici yapmak (ör. `actions_3.join` için "bir gruba katılmak"). `however` için en az zararlı yerel çözüm "but"u enAlts'a eklemek: `time_links.however|however|but|ancak|fakat;ne var ki;bununla birlikte`.
 
@@ -270,18 +270,18 @@ idioms_2.storm_in_a_teacup|a tempest in a teapot|a storm in a teacup;tempest in 
 
 ## Yazarın emin olmadığı satırlar
 
-| Kimlik | Karar |
-| ------ | ----- |
-| `idioms_2.pull_your_leg` "birini işletmek" | Doğru. TDK: "işletmek: birini aldatarak, şakayla kandırarak eğlenmek". Cümledeki "seni işletiyorum" doğal. |
-| `idioms_2.cut_corners` "işi baştan savma yapmak" | Doğru ve doğal. İstenirse alt olarak "kolaya kaçmak" eklenebilir. Bulgu değil. |
-| `idioms_2.full_plate` "başını kaşıyacak vakti olmamak" | Kabul edilebilir: anlam "çok meşgul olmak" ile örtüşüyor. Daha yakın karşılık "işi başından aşkın olmak" (yük ve sorumluluk vurgusu da var). Bulgu değil, isteğe bağlı: `idioms_2.full_plate|have a lot on your plate|have a lot on one's plate;a lot on my plate|işi başından aşkın olmak|başını kaşıyacak vakti olmamak` |
-| `idioms_2.middle_of_nowhere` | Doğru. "Kuş uçmaz kervan geçmez bir yer" tam karşılık, "ıssız bir yerde" iyi bir alt. |
-| `idioms.under_the_weather` "keyifsiz olmak" | Doğru. TDK "keyifsiz" 2. anlam: "hafifçe rahatsız, hasta". Cümle için yalnız alt eksik (bulgu 20). |
-| `idioms.knock_on_wood` "tahtaya vur" | Düzeltilmeli (bulgu 5–6). |
-| `time_links.since` "-den beri" | Doğru, `function.until` "-e kadar" biçimiyle tutarlı. |
-| `time_links.while` "-ken" | Doğru. |
-| `time_links.although` "-e rağmen" | Düzeltilmeli (bulgu 4). |
-| `restaurant_2.undercooked` "iyi pişmemiş" | Düzeltilmeli (bulgu 7–8). |
+| Kimlik                                                 | Karar                                                                                                                                                                                        |
+| ------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `idioms_2.pull_your_leg` "birini işletmek"             | Doğru. TDK: "işletmek: birini aldatarak, şakayla kandırarak eğlenmek". Cümledeki "seni işletiyorum" doğal.                                                                                   |
+| `idioms_2.cut_corners` "işi baştan savma yapmak"       | Doğru ve doğal. İstenirse alt olarak "kolaya kaçmak" eklenebilir. Bulgu değil.                                                                                                               |
+| `idioms_2.full_plate` "başını kaşıyacak vakti olmamak" | Kabul edilebilir: anlam "çok meşgul olmak" ile örtüşüyor. Daha yakın karşılık "işi başından aşkın olmak" (yük ve sorumluluk vurgusu da var). Bulgu değil, isteğe bağlı: `idioms_2.full_plate | have a lot on your plate | have a lot on one's plate;a lot on my plate | işi başından aşkın olmak | başını kaşıyacak vakti olmamak` |
+| `idioms_2.middle_of_nowhere`                           | Doğru. "Kuş uçmaz kervan geçmez bir yer" tam karşılık, "ıssız bir yerde" iyi bir alt.                                                                                                        |
+| `idioms.under_the_weather` "keyifsiz olmak"            | Doğru. TDK "keyifsiz" 2. anlam: "hafifçe rahatsız, hasta". Cümle için yalnız alt eksik (bulgu 20).                                                                                           |
+| `idioms.knock_on_wood` "tahtaya vur"                   | Düzeltilmeli (bulgu 5–6).                                                                                                                                                                    |
+| `time_links.since` "-den beri"                         | Doğru, `function.until` "-e kadar" biçimiyle tutarlı.                                                                                                                                        |
+| `time_links.while` "-ken"                              | Doğru.                                                                                                                                                                                       |
+| `time_links.although` "-e rağmen"                      | Düzeltilmeli (bulgu 4).                                                                                                                                                                      |
+| `restaurant_2.undercooked` "iyi pişmemiş"              | Düzeltilmeli (bulgu 7–8).                                                                                                                                                                    |
 
 Öteki 45 deyimin Türkçe karşılıkları deyime deyim, anlamca eşdeğer ve doğal bulundu ("aynı gemide olmak", "baltayı gömmek" gibi çeviri kökenli olanlar Türkçede yerleşmiş).
 

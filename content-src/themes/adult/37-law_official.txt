@@ -1,0 +1,95 @@
+@theme adult.law_official
+@title law_official
+@band B2
+
+@words
+@kind word noun
+law_official.law|law||kanun|yasa
+@kind word adjective
+law_official.legal|legal|lawful|yasal|kanuni
+law_official.illegal|illegal|unlawful|yasa dışı|yasadışı;kanunsuz
+@kind word noun
+law_official.crime|crime||suç|
+law_official.court|court||mahkeme|
+law_official.judge|judge||hâkim|hakim;yargıç
+law_official.witness|witness||tanık|şahit
+@kind word adjective
+law_official.guilty|guilty||suçlu|
+law_official.innocent|innocent||masum|suçsuz
+@kind word noun
+law_official.prison|prison|jail|hapishane|cezaevi
+@kind word verb
+law_official.arrest|arrest|detain|gözaltına almak|tutuklamak;yakalamak
+@kind word noun
+law_official.evidence|evidence|proof|kanıt|delil
+law_official.victim|victim||mağdur|kurban
+law_official.thief|thief||hırsız|
+@kind word verb
+law_official.steal|steal||çalmak|
+@kind word noun
+law_official.punishment|punishment|penalty|ceza|
+@kind word verb
+law_official.sue|sue||dava açmak|dava etmek
+@kind word noun
+law_official.trial|trial|case;hearing|duruşma|yargılama;dava
+law_official.document|document||belge|evrak
+law_official.signature|signature||imza|
+@kind word verb
+law_official.sign|sign||imzalamak|
+law_official.fill_in|fill in|fill out;complete|doldurmak|
+@kind word noun
+law_official.form|form|application form|form|başvuru formu
+law_official.id_card|ID card|identity card;ID|kimlik kartı|kimlik;nüfus cüzdanı
+law_official.citizen|citizen||vatandaş|yurttaş
+law_official.residence_permit|residence permit||oturma izni|ikamet izni
+@kind word adjective
+law_official.official|official|formal|resmi|resmî
+law_official.valid|valid||geçerli|
+@kind word verb
+law_official.expire|expire||süresi dolmak|
+law_official.renew|renew||yenilemek|süresini uzatmak
+@kind word noun
+law_official.bureaucracy|bureaucracy|red tape|bürokrasi|
+law_official.authorities|authorities|the authorities;officials|yetkililer|makamlar
+law_official.regulation|regulation|regulations|yönetmelik|düzenleme
+@kind word adjective
+law_official.compulsory|compulsory|mandatory;obligatory|zorunlu|mecburi
+@kind word noun
+law_official.notary|notary|notary public|noter|
+law_official.birth_certificate|birth certificate||doğum belgesi|nüfus kayıt örneği
+law_official.consent|consent||rıza|onay
+@kind word phrase
+law_official.break_the_law|break the law||kanunu çiğnemek|yasayı ihlal etmek;kanunları çiğnemek
+@kind word noun
+law_official.municipality|municipality|town hall;city hall|belediye|
+law_official.applicant|applicant||başvuru sahibi|başvuran
+
+@sentences 1
+law_official.s1_sign|Please sign the form at the bottom.|Please sign at the bottom of the form.;Please sign the form at the bottom of the page.|Lütfen formu en alttan imzalayın.|Lütfen formun en altını imzalayın.
+law_official.s1_id_card|Do not forget to bring your ID card.|Don't forget to bring your ID card.;Don't forget to bring your ID.;Do not forget to bring your ID.|Kimlik kartını getirmeyi unutma.|Kimliğini getirmeyi unutma.;Kimlik kartınızı getirmeyi unutmayın.
+law_official.s1_expire|My passport is going to expire next month.|My passport will expire next month.;My passport expires next month.|Pasaportumun süresi gelecek ay doluyor.|Pasaportumun süresi önümüzdeki ay dolacak.
+law_official.s1_witness|She was the only witness to the accident.|He was the only witness to the accident.;She was the only witness of the accident.;He was the only witness of the accident.|Kazanın tek tanığı oydu.|Kazanın tek şahidi oydu.
+law_official.s1_innocent|He keeps saying that he is innocent.|He keeps saying he is innocent.;He keeps saying that he's innocent.;He keeps saying he's innocent.;She keeps saying that she is innocent.|Masum olduğunu söyleyip duruyor.|Sürekli masum olduğunu söylüyor.
+law_official.s1_illegal|Parking here is illegal after eight o'clock.|It is illegal to park here after eight o'clock.;It's illegal to park here after eight o'clock.;Parking here is illegal after eight.|Saat sekizden sonra buraya park etmek yasaktır.|Saat sekizden sonra buraya park etmek yasa dışı.
+law_official.s1_valid|Is this ticket still valid for today?|Is this ticket still valid today?|Bu bilet bugün için hâlâ geçerli mi?|Bu bilet bugün hala geçerli mi?
+law_official.s1_steal|Someone stole my wallet on the bus.|Somebody stole my wallet on the bus.;Someone stole my wallet on the bus yesterday.|Otobüste biri cüzdanımı çaldı.|Biri otobüste cüzdanımı çaldı.
+
+@sentences 2
+law_official.s2_residence_permit|Foreign students must apply for a residence permit within three months of arriving.|Foreign students have to apply for a residence permit within three months of arriving.;Foreign students must apply for a residence permit within three months of arrival.|Yabancı öğrenciler geldikten sonraki üç ay içinde oturma izni için başvurmalıdır.|Yabancı öğrencilerin geldikten sonra üç ay içinde ikamet izni için başvurması gerekir.
+law_official.s2_fill_in|You have to fill in this form and bring two photos to the office.|You have to fill out this form and bring two photos to the office.;You need to fill in this form and bring two photos to the office.;You need to fill out this form and bring two photos to the office.|Bu formu doldurup ofise iki fotoğraf getirmeniz gerekiyor.|Bu formu doldurmanız ve ofise iki fotoğraf getirmeniz gerekiyor.
+law_official.s2_arrest|The police arrested two men who were trying to break into a shop.|The police arrested two men who were trying to break into a store.;Police arrested two men who were trying to break into a shop.|Polis, bir dükkâna zorla girmeye çalışan iki adamı gözaltına aldı.|Polis bir dükkana zorla girmeye çalışan iki adamı gözaltına aldı.;Polis, bir dükkâna zorla girmeye çalışan iki adamı yakaladı.;Polis, bir dükkâna girmeye çalışan iki adamı tutukladı.
+law_official.s2_evidence|There was not enough evidence to prove that he had committed the crime.|There wasn't enough evidence to prove that he had committed the crime.;There was not enough evidence to prove he had committed the crime.;There wasn't enough evidence to prove he had committed the crime.|Suçu onun işlediğini kanıtlamak için yeterli delil yoktu.|Suçu onun işlediğini ispatlayacak yeterli kanıt yoktu.
+law_official.s2_compulsory|In many countries, it is compulsory to wear a seat belt in the back seat.|In many countries, it's compulsory to wear a seat belt in the back seat.;In many countries it is compulsory to wear a seat belt in the back seat.|Birçok ülkede arka koltukta emniyet kemeri takmak zorunludur.|Pek çok ülkede arka koltukta da emniyet kemeri takmak zorunlu.
+law_official.s2_renew|I need to renew my driver's license before I can rent a car abroad.|I need to renew my driving licence before I can rent a car abroad.;I have to renew my driver's license before I can rent a car abroad.|Yurt dışında araba kiralayabilmek için ehliyetimi yenilemem gerekiyor.|Yurt dışında araba kiralayabilmem için önce ehliyetimi yenilemem lazım.
+law_official.s2_notary|The contract is not valid until both sides sign it in front of a notary.|The contract isn't valid until both sides sign it in front of a notary.;The contract is not valid until both parties sign it in front of a notary.|Sözleşme, iki taraf da noter huzurunda imzalayana kadar geçerli değildir.|İki taraf da noterde imzalamadan sözleşme geçerli olmaz.
+law_official.s2_sue|The family decided to sue the hospital after the doctor made a serious mistake.|After the doctor made a serious mistake, the family decided to sue the hospital.|Aile, doktorun ciddi bir hata yapması üzerine hastaneye dava açmaya karar verdi.|Doktor ciddi bir hata yapınca aile hastaneye dava açmaya karar verdi.
+
+@sentences 3
+law_official.s3_bureaucracy|Getting a simple building permit took us six months because of all the bureaucracy at the local municipality.|Getting a simple building permit took us six months because of all the red tape at the local municipality.|Basit bir yapı ruhsatı almak, yerel belediyedeki bürokrasi yüzünden altı ayımızı aldı.|Yerel belediyedeki onca bürokrasi yüzünden basit bir inşaat ruhsatı almamız altı ay sürdü.
+law_official.s3_trial|The trial lasted almost three weeks, and in the end the judge decided that the man was not guilty.|The trial lasted almost three weeks, and in the end the judge decided that the man wasn't guilty.;The trial lasted nearly three weeks, and in the end the judge decided that the man was not guilty.|Duruşma neredeyse üç hafta sürdü ve sonunda hakim adamın suçlu olmadığına karar verdi.|Yargılama yaklaşık üç hafta sürdü ve sonunda hâkim adamın suçsuz olduğuna karar verdi.
+law_official.s3_victim|Victims of online fraud should report the crime to the police immediately and contact their bank as soon as possible.|Victims of online fraud should report the crime to the police right away and contact their bank as soon as possible.|İnternet dolandırıcılığı mağdurları suçu hemen polise bildirmeli ve en kısa sürede bankalarıyla iletişime geçmelidir.|İnternet dolandırıcılığının kurbanları suçu derhal polise bildirmeli ve bir an önce bankalarını aramalıdır.
+law_official.s3_birth_certificate|To apply for citizenship, you will need a copy of your birth certificate and proof of your current address.|To apply for citizenship, you'll need a copy of your birth certificate and proof of your current address.;To apply for citizenship you will need a copy of your birth certificate and proof of your current address.|Vatandaşlığa başvurmak için doğum belgenizin bir kopyasına ve şu anki adresinizi gösteren bir belgeye ihtiyacınız olacak.|Vatandaşlık başvurusu için doğum belgenizin bir sureti ve güncel adresinizi kanıtlayan bir belge gerekecek.
+law_official.s3_consent|The hospital cannot share your medical information with anyone without your written consent, except in an emergency.|The hospital can't share your medical information with anyone without your written consent, except in an emergency.;Except in an emergency, the hospital cannot share your medical information with anyone without your written consent.|Hastane, acil durumlar dışında tıbbi bilgilerinizi yazılı onayınız olmadan kimseyle paylaşamaz.|Acil durumlar hariç, hastane tıbbi bilgilerinizi yazılı rızanız olmadan kimseyle paylaşamaz.
+law_official.s3_break_the_law|Even if you did not know about the rule, you still broke the law and will have to pay a fine.|Even if you didn't know about the rule, you still broke the law and will have to pay a fine.;Even if you did not know about the rule, you still broke the law and you will have to pay a fine.|Kuralı bilmiyor olsan bile yine de kanunu çiğnedin ve para cezası ödemek zorunda kalacaksın.|Kuralı bilmesen de yasayı ihlal ettin ve para cezası ödemen gerekecek.
+law_official.s3_regulation|According to the new regulations, all restaurants must clearly show the price of every dish on their menus.|Under the new regulations, all restaurants must clearly show the price of every dish on their menus.|Yeni yönetmeliğe göre tüm restoranlar menülerinde her yemeğin fiyatını açıkça göstermek zorunda.|Yeni düzenlemelere göre bütün restoranlar menülerinde her yemeğin fiyatını açıkça belirtmek zorunda.
+law_official.s3_authorities|The authorities have warned citizens not to share personal information with anyone who calls and claims to be from the bank.|The authorities have warned citizens not to share personal information with anyone who calls claiming to be from the bank.|Yetkililer, vatandaşları bankadan aradığını söyleyen hiç kimseyle kişisel bilgilerini paylaşmamaları konusunda uyardı.|Yetkililer, vatandaşları bankadan aradığını söyleyen hiç kimseyle kişisel bilgilerini paylaşmamaları için uyardı.;Yetkililer, vatandaşları kendini bankadan arıyormuş gibi tanıtan kimseyle kişisel bilgilerini paylaşmamaları konusunda uyardı.

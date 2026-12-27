@@ -47,8 +47,8 @@ export type LanguageContent = {
 };
 
 /**
- * Ordered group of concepts in a course. `mini` units are theme worlds and
- * have no level; `kid` and `adult` units belong to a level of the course.
+ * Ordered group of concepts in a course. `mini` units are topics, easy words
+ * first, played in four stages; they have no level; `kid` and `adult` units belong to a level of the course.
  * A unit with a `theme` teaches a real-life situation at one difficulty; it is
  * played from its theme and stays outside the level ladder.
  */
@@ -59,6 +59,8 @@ export type Unit = {
   /** Situation this unit teaches, e.g. "restaurant". */
   theme?: string;
   concepts: string[];
+  /** `mini` only: new words of each of the four stages; even parts when absent. */
+  stageSizes?: number[];
 };
 
 /** Difficulty of a theme's sentences: 1 easy (~5 words), 2 medium (~10), 3 hard (15+). */

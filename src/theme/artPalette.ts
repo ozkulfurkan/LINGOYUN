@@ -37,6 +37,7 @@ const tones = {
   terracotta: { light: '#F7A27E', face: '#E06A43', shade: '#A9472A' },
   charcoal: { light: '#7E6A67', face: '#4A3836', shade: '#2A1E1D' },
   glass: { light: '#F4FBFF', face: '#D3ECFF', shade: '#9CCBF0' },
+  plum: { light: '#CDA6E6', face: '#9160BD', shade: '#5F3788' },
   pink: { light: '#FFD0DA', face: '#F79AAE', shade: '#D96C86' },
 } satisfies Record<string, ClayTone>;
 
@@ -68,6 +69,30 @@ export const artPalette = {
   /** Soft contact shadow under every picture. */
   shadow: kids.text,
   shadowOpacity: 0.15,
+  /** One flat colour for a picture's shadow shape ("find the shadow" game). */
+  silhouette: kids.text,
+} as const;
+
+/**
+ * Glazes of the story tiles for adults ("Sırlı Çini", LNG-56): flat colours of
+ * İznik tiles. Fixed like the pictures above, so a tile looks the same on the
+ * light and the dark theme, as a real one would.
+ */
+export const tilePalette = {
+  night: '#141F4D',
+  cobalt: '#2B4DAE',
+  sky: '#8FC3E8',
+  turquoise: '#1B9A97',
+  sea: '#6CCBC3',
+  leaf: '#2E7F5B',
+  bole: '#C4472A',
+  coral: '#EE8A66',
+  gold: '#F0B541',
+  sand: '#EBCB9C',
+  cream: '#FCF2DE',
+  clay: '#9A5B38',
+  smoke: '#8D9ACB',
+  ink: '#0F1738',
 } as const;
 
 export type ArtToneName = keyof typeof artPalette.tones;

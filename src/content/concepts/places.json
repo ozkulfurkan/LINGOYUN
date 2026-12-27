@@ -136,7 +136,7 @@
     "id": "place.office",
     "topic": "place",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["noun"]
   },
   {

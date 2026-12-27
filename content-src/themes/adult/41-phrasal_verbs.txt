@@ -1,0 +1,76 @@
+@theme adult.phrasal_verbs
+@title phrasal_verbs
+@band B2
+
+@words
+@kind word phrase
+phrasal_verbs.come_across|come across|stumble upon;run into|tesadüfen rastlamak|rastlamak;tesadüfen karşılaşmak;tesadüfen bulmak
+phrasal_verbs.put_off|put off|postpone;delay|ertelemek|
+phrasal_verbs.carry_out|carry out|conduct;execute;perform|yürütmek|gerçekleştirmek
+phrasal_verbs.come_up_with|come up with|think of;think up|fikir bulmak|bulmak;akıl etmek
+phrasal_verbs.get_over|get over|recover from;overcome|atlatmak|üstesinden gelmek
+phrasal_verbs.put_up_with|put up with|tolerate;bear;stand;endure|katlanmak|tahammül etmek
+phrasal_verbs.turn_down|turn down|reject;refuse;decline|geri çevirmek|reddetmek
+phrasal_verbs.bring_up|bring up|mention;raise|konuyu açmak|gündeme getirmek
+phrasal_verbs.look_into|look into|investigate;research;look up|araştırmak|incelemek
+phrasal_verbs.figure_out|figure out|work out;solve;understand|çözmek|anlamak;işin içinden çıkmak
+phrasal_verbs.end_up|end up|find yourself;wind up|sonunda kendini bir durumda bulmak|sonunda bir yere varmak
+phrasal_verbs.run_into|run into|bump into;come across;run across|tesadüfen karşılaşmak|karşılaşmak;tesadüfen rastlamak
+phrasal_verbs.give_in|give in|give up;surrender;yield|pes etmek|boyun eğmek
+phrasal_verbs.hold_on|hold on|hang on;wait|biraz beklemek|beklemek;hatta beklemek
+phrasal_verbs.take_over|take over||devralmak|yönetimi ele almak
+phrasal_verbs.turn_out|turn out||sonradan anlaşılmak|ortaya çıkmak
+phrasal_verbs.show_off|show off||gösteriş yapmak|hava atmak
+phrasal_verbs.calm_down|calm down|settle down;relax|sakinleşmek|
+phrasal_verbs.cut_down_on|cut down on|cut down;cut back on;reduce|tüketimini azaltmak|azaltmak
+phrasal_verbs.drop_out_of|drop out of|drop out;quit|yarıda bırakmak|terk etmek
+phrasal_verbs.get_rid_of|get rid of|dispose of|kurtulmak|başından atmak
+phrasal_verbs.go_through|go through|experience;undergo|zor bir dönemden geçmek|yaşamak
+phrasal_verbs.keep_up_with|keep up with|keep up;keep pace with;adapt to|ayak uydurmak|yetişmek
+phrasal_verbs.look_forward_to|look forward to||dört gözle beklemek|sabırsızlıkla beklemek
+phrasal_verbs.make_up|make up|invent;fabricate|uydurmak|
+phrasal_verbs.pass_away|pass away|die|vefat etmek|
+phrasal_verbs.pass_out|pass out|faint|bayılmak|
+phrasal_verbs.pick_up_on|pick up on|notice|fark etmek|sezmek
+phrasal_verbs.point_to|point to|point at;point out;indicate|işaret etmek|göstermek
+phrasal_verbs.pull_over|pull over||kenara çekmek|sağa çekmek
+phrasal_verbs.put_out|put out|extinguish|söndürmek|
+phrasal_verbs.settle_down|settle down|calm down|yerleşip düzen kurmak|yuva kurmak;sakinleşmek
+phrasal_verbs.sort_out|sort out|solve;resolve|halletmek|yoluna koymak;çözmek
+phrasal_verbs.stick_to|stick to||bağlı kalmak|sadık kalmak
+phrasal_verbs.take_up|take up||yeni bir uğraşa başlamak|başlamak
+phrasal_verbs.tell_off|tell off|scold|azarlamak|
+phrasal_verbs.throw_up|throw up|vomit|kusmak|
+phrasal_verbs.use_up|use up||kullanıp bitirmek|tüketmek
+phrasal_verbs.wear_out|wear out||yıpratmak|aşındırmak;eskitmek
+phrasal_verbs.live_up_to|live up to|meet expectations;live up to expectations|beklentiyi karşılamak|
+
+@sentences 1
+phrasal_verbs.s1_hold_on|Hold on, I will be right back.|Hold on, I'll be right back.|Bekle, hemen döneceğim.|
+phrasal_verbs.s1_calm_down|Calm down and tell me everything.||Sakinleş ve bana her şeyi anlat.|
+phrasal_verbs.s1_put_off|Do not put off your homework.|Don't put off your homework.;Do not put your homework off.;Don't put your homework off.|Ödevini erteleme.|
+phrasal_verbs.s1_get_rid_of|We should get rid of this sofa.|We should get rid of this couch.|Bu kanepeden kurtulmalıyız.|
+phrasal_verbs.s1_make_up|Did you make up that story?|Did you make that story up?|O hikâyeyi sen mi uydurdun?|
+phrasal_verbs.s1_show_off|He bought it just to show off.|He only bought it to show off.;He just bought it to show off.|Onu sırf gösteriş yapmak için aldı.|
+phrasal_verbs.s1_pull_over|The police told us to pull over.||Polis kenara çekmemizi söyledi.|
+phrasal_verbs.s1_figure_out|I cannot figure out this map.|I cannot figure this map out.;I can't figure out this map.;I can't figure this map out.|Bu haritayı bir türlü anlayamıyorum.|
+
+@sentences 2
+phrasal_verbs.s2_put_up_with|I do not know how you put up with that noise all day.|I don't know how you put up with that noise all day.|Bütün gün o gürültüye nasıl katlandığını bilmiyorum.|
+phrasal_verbs.s2_come_up_with|We need to come up with a better plan before the meeting tomorrow.||Yarınki toplantıdan önce daha iyi bir plan bulmamız gerekiyor.|
+phrasal_verbs.s2_run_into|I always run into someone I know when I am in a hurry.|I always run into someone I know when I'm in a hurry.|Acelem olduğunda hep tanıdığım biriyle karşılaşırım.|
+phrasal_verbs.s2_turn_down|It would be a mistake to turn down such a generous offer.|It would be a mistake to turn such a generous offer down.|Böyle cömert bir teklifi geri çevirmek hata olur.|
+phrasal_verbs.s2_cut_down_on|My doctor told me to cut down on salt and get more exercise.||Doktorum tuzu azaltmamı ve daha çok egzersiz yapmamı söyledi.|
+phrasal_verbs.s2_look_into|The manager promised to look into the problem and call us back.||Müdür sorunu araştıracağına ve bizi geri arayacağına söz verdi.|
+phrasal_verbs.s2_keep_up_with|The teacher speaks so fast that nobody can keep up with her.|The teacher speaks so fast that nobody can keep up with him.|Öğretmen o kadar hızlı konuşuyor ki kimse ona yetişemiyor.|
+phrasal_verbs.s2_look_forward_to|I look forward to seeing you all at the wedding in June.||Hepinizi haziran ayındaki düğünde görmeyi dört gözle bekliyorum.|
+
+@sentences 3
+phrasal_verbs.s3_end_up|If you keep spending money like this, you will end up borrowing from your parents again.|If you keep spending money like this, you'll end up borrowing from your parents again.|Parayı böyle harcamaya devam edersen sonunda kendini yine anne babandan borç alırken bulacaksın.|
+phrasal_verbs.s3_bring_up|It is never easy to bring up money with friends, especially when one of them owes you some.|It's never easy to bring up money with friends, especially when one of them owes you some.;It is never easy to bring money up with friends, especially when one of them owes you some.|Arkadaşlarla para konusunu açmak hiç kolay değildir, özellikle de biri sana borçluysa.|
+phrasal_verbs.s3_get_over|It took her a long time to get over the accident, but now she enjoys driving again.|It took her a long time to get over the accident, but she enjoys driving again now.|Kazayı atlatması uzun zaman aldı, ama şimdi yeniden araba kullanmaktan keyif alıyor.|
+phrasal_verbs.s3_live_up_to|The hotel looked wonderful in the photos, but unfortunately it did not live up to our expectations.|The hotel looked wonderful in the photos, but unfortunately it didn't live up to our expectations.|Otel fotoğraflarda harika görünüyordu, ama ne yazık ki beklentilerimizi karşılamadı.|
+phrasal_verbs.s3_take_over|When the owner retires next spring, his daughter will take over the bakery and open a second shop.|When the owner retires next spring, his daughter will take the bakery over and open a second shop.|Sahibi gelecek ilkbaharda emekli olunca, kızı fırını devralacak ve ikinci bir dükkân açacak.|
+phrasal_verbs.s3_drop_out_of|He decided to drop out of college because he wanted to spend all his time on his music.|He decided to drop out of university because he wanted to spend all his time on his music.|Bütün zamanını müziğine ayırmak istediği için üniversiteyi yarıda bırakmaya karar verdi.|
+phrasal_verbs.s3_sort_out|We need to sort out the problems with the heating before the guests arrive on Friday evening.|We have to sort out the problems with the heating before the guests arrive on Friday evening.|Misafirler cuma akşamı gelmeden önce ısıtmayla ilgili sorunları halletmemiz gerekiyor.|
+phrasal_verbs.s3_stick_to|Making a plan is the easy part, but most people find it much harder to stick to it.||Plan yapmak işin kolay kısmıdır, ama çoğu insan plana bağlı kalmakta çok daha fazla zorlanır.|

@@ -22,10 +22,23 @@ export type LanguageDef = {
   toLower: (s: string) => string;
   toUpper: (s: string) => string;
   /** Maps letters a learner may type without the keyboard's special keys (ş → s). */
+  /**
+   * Marks the spelling rules treat as optional (Turkish circumflex: "hâlâ" and
+   * "hala" are both written). Removed before answers are compared, so either
+   * form is simply right.
+   */
+  optionalMarks?: Readonly<Record<string, string>>;
   foldMap: Readonly<Record<string, string>>;
   /**
    * Leading words that may be added or left out in answers: articles ("an apple" =
    * "apple") and infinitive markers ("to eat" = "eat").
    */
   articles: readonly string[];
+  /**
+   * Words that open a condition which may also stand last: "If A, B." means
+   * "B if A.", so both are accepted. Leave out for languages without them.
+   */
+  conditionals?: readonly string[];
+  /** Letters that can start a word with the same sound, e.g. \"c\" and \"k\". */
+  soundAlikes: readonly string[];
 };

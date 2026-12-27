@@ -16,7 +16,7 @@ import {
 
 const course = findCourse('tr-en')!;
 const KID = course.levels.kid; // L1 … L10
-const ADULT = course.levels.adult; // A1 … C1
+const ADULT = course.levels.adult; // A1 … C2
 
 /** Answers a whole block: `correct` right answers, then wrong ones. */
 function block(state: PlacementState, correct: number): PlacementState {
@@ -40,6 +40,12 @@ describe('starting level', () => {
     expect(KID[startingLevelIndex(KID, 'good')]).toBe('L8');
   });
 
+  it('starts adults at the same level when the course grows', () => {
+    const start = (scale: string[]) => scale[startingLevelIndex(scale, 'mid')];
+    expect(start(['A1', 'A2', 'B1', 'B2'])).toBe('B1');
+    expect(start(['A1', 'A2', 'B1', 'B2', 'C1', 'C2'])).toBe('B1');
+  });
+
   it('rejects an empty scale', () => {
     expect(() => startPlacement([], 'none')).toThrow();
   });
@@ -57,7 +63,7 @@ describe('block rules', () => {
 
   it('stays inside the scale', () => {
     expect(currentLevel(run(ADULT, 'none', [0, 0]))).toBe('A1');
-    expect(currentLevel(run(ADULT, 'good', [4, 4, 4]))).toBe('C1');
+    expect(currentLevel(run(ADULT, 'good', [4, 4, 4]))).toBe('C2');
   });
 
   it('only changes level after a full block', () => {
@@ -97,6 +103,7 @@ describe('result', () => {
 
   it('reaches the top for a perfect run', () => {
     expect(placementResult(run(ADULT, 'none', [4, 4, 4, 4, 4]))).toBe('C1');
+    expect(placementResult(run(ADULT, 'some', [4, 4, 4, 4, 4]))).toBe('C2');
     // From L1, five passed blocks can reach at most L5.
     expect(placementResult(run(KID, 'none', [4, 4, 4, 4, 4]))).toBe('L5');
   });

@@ -1,8 +1,15 @@
-import { getEntry, type ContentBundle } from '@/content';
+import { getEntry, type ContentBundle, type Entry } from '@/content';
 import { LANGUAGES, type LanguageCode } from '@/features/languages';
 
 import { canonical } from './check';
+import { withConditionLast } from './conditional';
 import { withFreeOrders } from './freeOrder';
+
+/** Every accepted text of an entry: main, alternatives and their valid orders. */
+export function acceptedTexts(lang: LanguageCode, entry: Entry): string[] {
+  const texts = withFreeOrders([entry.text, ...(entry.alt ?? [])], entry.anyOrder);
+  return withConditionLast(LANGUAGES[lang], texts);
+}
 
 /** Main text first, then alternatives; empty when the concept has no text in `lang`. */
 export function acceptedAnswers(
@@ -11,7 +18,7 @@ export function acceptedAnswers(
   conceptId: string,
 ): string[] {
   const entry = getEntry(bundle, lang, conceptId);
-  return entry ? withFreeOrders([entry.text, ...(entry.alt ?? [])], entry.anyOrder) : [];
+  return entry ? acceptedTexts(lang, entry) : [];
 }
 
 /**

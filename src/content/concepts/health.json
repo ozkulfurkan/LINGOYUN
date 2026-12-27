@@ -45,7 +45,7 @@
     "id": "health.dentist",
     "topic": "health",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["noun"]
   },
   {

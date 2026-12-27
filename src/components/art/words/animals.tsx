@@ -4,6 +4,8 @@ import { artPalette } from '@/theme/artPalette';
 
 import { Gloss } from '../clay';
 import { WordCanvas, type WordArtMap, type WordArtProps } from './WordCanvas';
+import type { MoodProps } from './animals-small';
+import { Face } from '../face';
 
 const { ink, tongue, cheek, gloss } = artPalette;
 
@@ -27,7 +29,7 @@ function Cheeks({ y, dx, cx = 50 }: { y: number; dx: number; cx?: number }) {
 }
 
 /** Sitting cat, front view: pointed ears, whiskers, curled tail. */
-function Cat({ size }: WordArtProps) {
+export function Cat({ size, look }: MoodProps) {
   return (
     <WordCanvas size={size} tones={['ginger']}>
       {(fill) => (
@@ -57,16 +59,31 @@ function Cat({ size }: WordArtProps) {
             strokeWidth={2.4}
             strokeLinecap="round"
           />
-          <Eye cx={40} cy={40} />
-          <Eye cx={60} cy={40} />
+          {look ? (
+            <Face
+              mood={look}
+              eyes={[
+                [40, 40],
+                [60, 40],
+              ]}
+              mouth={[50, 52.5]}
+            />
+          ) : (
+            <>
+              <Eye cx={40} cy={40} />
+              <Eye cx={60} cy={40} />
+            </>
+          )}
           <Path d="M47 46 L53 46 L50 49.5 Z" fill={tongue} strokeLinejoin="round" />
-          <Path
-            d="M50 49.5 C50 53 46 54 44 52 M50 49.5 C50 53 54 54 56 52"
-            stroke={ink}
-            strokeWidth={1.6}
-            strokeLinecap="round"
-            fill="none"
-          />
+          {look ? null : (
+            <Path
+              d="M50 49.5 C50 53 46 54 44 52 M50 49.5 C50 53 54 54 56 52"
+              stroke={ink}
+              strokeWidth={1.6}
+              strokeLinecap="round"
+              fill="none"
+            />
+          )}
           <Path
             d="M33 46 L20 44 M33 50 L21 52 M67 46 L80 44 M67 50 L79 52"
             stroke={ink}

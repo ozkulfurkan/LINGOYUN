@@ -1,11 +1,10 @@
-import '@/i18n';
+import i18n from '@/i18n';
 
 import { screen } from '@testing-library/react-native';
 import { renderRouter } from 'expo-router/testing-library';
 
 import HomeScreen from '@/app/index';
 import { addProfile, deleteProfile, profilesStore } from '@/features/profiles';
-import i18n from '@/i18n';
 
 jest.mock('expo-speech', () => ({
   speak: jest.fn(),
@@ -24,15 +23,16 @@ describe('HomeScreen', () => {
     profilesStore.getState().profiles.forEach((p) => deleteProfile(p.id));
   });
 
-  it('greets a child of ages 2–7 in the active language', async () => {
+  it('greets a child who cannot read yet without writing it, in the active language', async () => {
     await i18n.changeLanguage('tr');
     await renderRouter({ index: HomeScreen }, { initialUrl: '/' });
-    expect(screen.getByText('Merhaba Deniz! Hangi dünyaya gidelim?')).toBeTruthy();
+    expect(screen.queryByText(/Merhaba/)).toBeNull();
+    expect(screen.getByLabelText('Merhaba Deniz! Hangi dünyaya gidelim?')).toBeTruthy();
     screen.unmount();
 
     await i18n.changeLanguage('en');
     await renderRouter({ index: HomeScreen }, { initialUrl: '/' });
-    expect(screen.getByText('Hello Deniz! Which world shall we visit?')).toBeTruthy();
+    expect(screen.getByLabelText('Hello Deniz! Which world shall we visit?')).toBeTruthy();
     await i18n.changeLanguage('tr');
   });
 });

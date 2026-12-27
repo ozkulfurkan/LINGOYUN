@@ -1,14 +1,17 @@
 import { router } from 'expo-router';
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
+import { StyleSheet, View } from 'react-native';
 
 import { RiverHero } from '@/components/illustrations';
 import { NicknameInput } from '@/components/NicknameInput';
 import { PrimaryButton } from '@/components/PrimaryButton';
 import { Screen } from '@/components/Screen';
+import { SecondaryButton } from '@/components/SecondaryButton';
 import { ThemedText } from '@/components/ThemedText';
 import { defaultCourseId } from '@/features/onboarding/flow';
 import { useProfiles, validateNickname, type ProfileError } from '@/features/profiles';
+import { space } from '@/theme';
 
 export default function NicknameScreen() {
   const { t, i18n } = useTranslation();
@@ -29,7 +32,13 @@ export default function NicknameScreen() {
   return (
     <Screen
       hero={<RiverHero />}
-      footer={<PrimaryButton label={t('common.continue')} onPress={submit} />}
+      footer={
+        <View style={styles.footer}>
+          <PrimaryButton label={t('common.continue')} onPress={submit} />
+          {/* The free level test draws people in; it needs no profile (LNG-52). */}
+          <SecondaryButton label={t('levelTest.open')} onPress={() => router.push('/level-test')} />
+        </View>
+      }
     >
       <ThemedText variant="title" accessibilityRole="header">
         {t('onboarding.nickname.title')}
@@ -47,3 +56,7 @@ export default function NicknameScreen() {
     </Screen>
   );
 }
+
+const styles = StyleSheet.create({
+  footer: { gap: space.md },
+});

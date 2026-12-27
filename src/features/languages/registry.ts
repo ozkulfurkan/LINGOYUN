@@ -16,7 +16,9 @@ const TURKISH: LanguageDef = {
   toLower: turkishLower,
   toUpper: turkishUpper,
   foldMap: { ç: 'c', ğ: 'g', ı: 'i', ö: 'o', ş: 's', ü: 'u' },
+  optionalMarks: { â: 'a', î: 'i', û: 'u' },
   articles: [],
+  soundAlikes: [],
 };
 
 const ENGLISH: LanguageDef = {
@@ -30,6 +32,9 @@ const ENGLISH: LanguageDef = {
   toUpper: (s) => s.toUpperCase(),
   foldMap: {},
   articles: ['a', 'an', 'the', 'to'],
+  conditionals: ['if'],
+  // cat/kite/queen, sun/city, giraffe/jam, nose/knee, red/write, window/one, eye/ice, uncle/onion
+  soundAlikes: ['ckq', 'csxz', 'gj', 'nk', 'rw', 'wo', 'ei', 'fp', 'uo'],
 };
 
 export const LANGUAGES: Readonly<Record<LanguageCode, LanguageDef>> = {

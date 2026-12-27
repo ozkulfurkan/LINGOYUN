@@ -5,6 +5,7 @@ import { artPalette, type ArtToneName, type ClayTone } from '@/theme/artPalette'
 
 import { ClayGradient, Gloss } from '../clay';
 import { WordCanvas, type WordArtMap, type WordArtProps } from './WordCanvas';
+import { Face } from '../face';
 
 // Farm animals, small animals, birds and bugs of the 2–7 mode. Same rules as
 // animals.tsx: lit from the top left, gloss there, one contact shadow, no
@@ -29,6 +30,9 @@ const LOCAL_TONES = {
 
 type LocalTone = keyof typeof LOCAL_TONES;
 type Fill = (tone: ArtToneName | LocalTone) => string;
+
+/** A story gives the animal a mood (see face.tsx); the word picture has none. */
+export type MoodProps = WordArtProps & { look?: string };
 
 function isLocal(tone: string): tone is LocalTone {
   return Object.hasOwn(LOCAL_TONES, tone);
@@ -308,32 +312,44 @@ function Rooster({ size }: WordArtProps) {
 }
 
 /** Yellow duck floating on water, flat bill. */
-function Duck({ size }: WordArtProps) {
+export function Duck({
+  size,
+  look,
+  coat = 'lemon',
+}: MoodProps & { coat?: 'lemon' | 'grey' | 'tan' }) {
   return (
-    <Canvas size={size} tones={['lemon', 'orange', 'sky']} shadowWidth={36}>
+    <Canvas size={size} tones={[coat, 'orange', 'sky']} shadowWidth={36}>
       {(fill) => (
         <>
-          <Path d="M70 64 L90 48 L86 72 Z" fill={fill('lemon')} strokeLinejoin="round" />
+          <Path d="M70 64 L90 48 L86 72 Z" fill={fill(coat)} strokeLinejoin="round" />
           <Path
             d="M22 66 C22 58 34 56 50 58 L74 58 C86 58 90 66 86 74 C80 84 64 88 48 88 C32 88 22 80 22 66 Z"
-            fill={fill('lemon')}
+            fill={fill(coat)}
           />
-          <Ellipse cx={38} cy={52} rx={10} ry={11} fill={fill('lemon')} />
-          <Circle cx={36} cy={38} r={14} fill={fill('lemon')} />
+          <Ellipse cx={38} cy={52} rx={10} ry={11} fill={fill(coat)} />
+          <Circle cx={36} cy={38} r={14} fill={fill(coat)} />
           <Path d="M24 40 C14 37 6 41 8 46 C12 49 20 49 25 46 Z" fill={fill('orange')} />
           <Path
             d="M50 66 C60 60 74 62 76 70 C68 76 56 74 50 66 Z"
-            fill={T.lemon.shade}
+            fill={T[coat].shade}
             opacity={0.55}
           />
-          <Eye cx={34} cy={35} />
+          {look ? (
+            <Face mood={look} eyes={[[34, 35]]} />
+          ) : (
+            <>
+              <Eye cx={34} cy={35} />
+            </>
+          )}
           <Cheek cx={34} cy={45} />
           <Gloss cx={30} cy={29} rx={5} ry={3} />
           <Gloss cx={42} cy={64} rx={9} ry={3.5} />
-          <Path
-            d="M4 86 C12 82 18 90 26 86 C34 82 40 90 48 86 C56 82 62 90 70 86 C78 82 84 90 96 86 L96 94 L4 94 Z"
-            fill={fill('sky')}
-          />
+          {look ? null : (
+            <Path
+              d="M4 86 C12 82 18 90 26 86 C34 82 40 90 48 86 C56 82 62 90 70 86 C78 82 84 90 96 86 L96 94 L4 94 Z"
+              fill={fill('sky')}
+            />
+          )}
         </>
       )}
     </Canvas>
@@ -830,25 +846,25 @@ function Deer({ size }: WordArtProps) {
 // ─── Small animals ──────────────────────────────────────────────────────────
 
 /** White rabbit sitting, front view: long ears. */
-function Rabbit({ size }: WordArtProps) {
+export function Rabbit({ size, look, coat = 'snow' }: MoodProps & { coat?: 'snow' | 'tan' }) {
   return (
-    <Canvas size={size} tones={['pink']} local={['snow']} shadowWidth={26}>
+    <Canvas size={size} tones={['pink', 'tan']} local={['snow']} shadowWidth={26}>
       {(fill) => (
         <>
-          <Ellipse cx={40} cy={89} rx={8} ry={4} fill={fill('snow')} />
-          <Ellipse cx={60} cy={89} rx={8} ry={4} fill={fill('snow')} />
+          <Ellipse cx={40} cy={89} rx={8} ry={4} fill={fill(coat)} />
+          <Ellipse cx={60} cy={89} rx={8} ry={4} fill={fill(coat)} />
           <Path
             d="M50 54 C33 54 28 68 29 80 C30 89 36 92 42 92 L58 92 C64 92 70 89 71 80 C72 68 67 54 50 54 Z"
-            fill={fill('snow')}
+            fill={fill(coat)}
           />
-          <Ellipse cx={44} cy={74} rx={5} ry={4} fill={fill('snow')} />
-          <Ellipse cx={56} cy={74} rx={5} ry={4} fill={fill('snow')} />
+          <Ellipse cx={44} cy={74} rx={5} ry={4} fill={fill(coat)} />
+          <Ellipse cx={56} cy={74} rx={5} ry={4} fill={fill(coat)} />
           <Ellipse
             cx={39}
             cy={23}
             rx={7.5}
             ry={17}
-            fill={fill('snow')}
+            fill={fill(coat)}
             transform="rotate(-10 39 23)"
           />
           <Ellipse
@@ -856,7 +872,7 @@ function Rabbit({ size }: WordArtProps) {
             cy={23}
             rx={7.5}
             ry={17}
-            fill={fill('snow')}
+            fill={fill(coat)}
             transform="rotate(10 61 23)"
           />
           <Ellipse
@@ -875,11 +891,28 @@ function Rabbit({ size }: WordArtProps) {
             fill={fill('pink')}
             transform="rotate(10 61 24)"
           />
-          <Ellipse cx={50} cy={46} rx={21} ry={17} fill={fill('snow')} />
-          <Eye cx={42} cy={44} />
-          <Eye cx={58} cy={44} />
-          <Path d="M47 50 L53 50 L50 53 Z" fill={tongue} strokeLinejoin="round" />
-          <Smile d="M50 53 C50 56 47 57 45 55 M50 53 C50 56 53 57 55 55" />
+          <Ellipse cx={50} cy={46} rx={21} ry={17} fill={fill(coat)} />
+          {look ? (
+            <>
+              <Face
+                mood={look}
+                eyes={[
+                  [42, 44],
+                  [58, 44],
+                ]}
+                mouth={[50, 55.5]}
+                w={3.6}
+              />
+              <Path d="M47 50 L53 50 L50 53 Z" fill={tongue} strokeLinejoin="round" />
+            </>
+          ) : (
+            <>
+              <Eye cx={42} cy={44} />
+              <Eye cx={58} cy={44} />
+              <Path d="M47 50 L53 50 L50 53 Z" fill={tongue} strokeLinejoin="round" />
+              <Smile d="M50 53 C50 56 47 57 45 55 M50 53 C50 56 53 57 55 55" />
+            </>
+          )}
           <Cheek cx={38} cy={52} />
           <Cheek cx={62} cy={52} />
           <Gloss cx={40} cy={36} rx={6} ry={3.2} />
@@ -1052,7 +1085,7 @@ function Frog({ size }: WordArtProps) {
 }
 
 /** Turtle from the side: high brown shell with plates, green head and legs. */
-function Turtle({ size }: WordArtProps) {
+export function Turtle({ size, look }: MoodProps) {
   return (
     <Canvas size={size} tones={['mint', 'brown', 'tan']} shadowWidth={38}>
       {(fill) => (
@@ -1072,8 +1105,14 @@ function Turtle({ size }: WordArtProps) {
             strokeLinejoin="round"
           />
           <Rect x={22} y={74} width={72} height={8} rx={4} fill={fill('tan')} />
-          <Eye cx={13} cy={59} r={3.2} />
-          <Smile d="M6 66 C8 68 11 68 13 66" />
+          {look ? (
+            <Face mood={look} eyes={[[13, 59]]} r={3.2} mouth={[9.5, 66.5]} w={3} />
+          ) : (
+            <>
+              <Eye cx={13} cy={59} r={3.2} />
+              <Smile d="M6 66 C8 68 11 68 13 66" />
+            </>
+          )}
           <Cheek cx={17} cy={66} r={2.8} />
           <Gloss cx={44} cy={42} rx={8} ry={3.5} />
           <Gloss cx={12} cy={54} rx={3.4} ry={2} />
@@ -1181,7 +1220,7 @@ function Butterfly({ size }: WordArtProps) {
 }
 
 /** Ant from the side: three body parts in a row, six legs, bent antennae. */
-function Ant({ size }: WordArtProps) {
+export function Ant({ size, look }: MoodProps) {
   return (
     <Canvas size={size} tones={['brown']} shadowWidth={36}>
       {(fill) => (
@@ -1213,8 +1252,22 @@ function Ant({ size }: WordArtProps) {
             strokeLinejoin="round"
             fill="none"
           />
-          <DarkEye cx={25} cy={52} r={3.2} />
-          <Smile d="M20 61 C23 63 26 63 28 61" color={T.cream.face} />
+          {look ? (
+            <Face
+              mood={look}
+              eyes={[[25, 52]]}
+              r={3}
+              mouth={[24, 60.5]}
+              w={3}
+              color={T.cream.face}
+              white
+            />
+          ) : (
+            <>
+              <DarkEye cx={25} cy={52} r={3.2} />
+              <Smile d="M20 61 C23 63 26 63 28 61" color={T.cream.face} />
+            </>
+          )}
           <Gloss cx={68} cy={54} rx={7} ry={3} />
           <Gloss cx={26} cy={45} rx={4} ry={2.2} />
         </>

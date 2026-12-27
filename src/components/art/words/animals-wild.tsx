@@ -5,6 +5,8 @@ import { artPalette, type ArtToneName, type ClayTone } from '@/theme/artPalette'
 
 import { ClayGradient, Gloss } from '../clay';
 import { WordCanvas, type WordArtMap, type WordArtProps } from './WordCanvas';
+import type { MoodProps } from './animals-small';
+import { Face } from '../face';
 
 // Wild animals of the 2–7 mode, drawn like the pilot animals (animals.tsx):
 // clay shapes lit from the top left, one gloss, the shared ground shadow, no
@@ -62,7 +64,7 @@ type Fill = (tone: Tone) => string;
 const isWild = (tone: Tone): tone is WildToneName => Object.hasOwn(wildTones, tone);
 
 /** WordCanvas that also knows the derived tones; `ref(name)` makes unique clip ids. */
-function WildCanvas({
+export function WildCanvas({
   size,
   tones,
   shadowWidth,
@@ -96,11 +98,11 @@ function WildCanvas({
 }
 
 /** Flat colour of a tone (for far legs, spots, stripes). */
-const flat = (tone: Tone, stop: keyof ClayTone = 'face') =>
+export const flat = (tone: Tone, stop: keyof ClayTone = 'face') =>
   isWild(tone) ? wildTones[tone][stop] : T[tone][stop];
 
 /** Round dark eye with one white sparkle, the same on every animal. */
-function Eye({ cx, cy, r = 3.6 }: { cx: number; cy: number; r?: number }) {
+export function Eye({ cx, cy, r = 3.6 }: { cx: number; cy: number; r?: number }) {
   return (
     <G>
       <Circle cx={cx} cy={cy} r={r} fill={ink} />
@@ -109,7 +111,17 @@ function Eye({ cx, cy, r = 3.6 }: { cx: number; cy: number; r?: number }) {
   );
 }
 
-function Cheeks({ y, dx, cx = 50, r = 4 }: { y: number; dx: number; cx?: number; r?: number }) {
+export function Cheeks({
+  y,
+  dx,
+  cx = 50,
+  r = 4,
+}: {
+  y: number;
+  dx: number;
+  cx?: number;
+  r?: number;
+}) {
   return (
     <G opacity={0.55}>
       <Ellipse cx={cx - dx} cy={y} rx={r} ry={r * 0.65} fill={cheek} />
@@ -146,7 +158,7 @@ function Smile({
 }
 
 /** Rounded stroke used for tails, necks and tentacles. */
-function Limb({ d, color, width }: { d: string; color: string; width: number }) {
+export function Limb({ d, color, width }: { d: string; color: string; width: number }) {
   return (
     <Path
       d={d}
@@ -160,7 +172,7 @@ function Limb({ d, color, width }: { d: string; color: string; width: number }) 
 }
 
 /** Sitting body seen from the front (same shape as the pilot cat and dog). */
-const SIT_BODY =
+export const SIT_BODY =
   'M50 52 C32 52 26 68 27 80 C28 89 34 92 41 92 L59 92 C66 92 72 89 73 80 C74 68 68 52 50 52 Z';
 
 // ---------------------------------------------------------------- savanna
@@ -907,7 +919,7 @@ function Bear({ size }: WordArtProps) {
 }
 
 /** Panda sitting with a bamboo stalk: black ears, eye patches and arms. */
-function Panda({ size }: WordArtProps) {
+export function Panda({ size, look }: MoodProps) {
   return (
     <WildCanvas size={size} tones={['snow', 'charcoal', 'leaf']} shadowWidth={34}>
       {(fill) => (
@@ -921,15 +933,19 @@ function Panda({ size }: WordArtProps) {
           <Ellipse cx={34} cy={86} rx={5} ry={3.6} fill={T.charcoal.light} />
           <Ellipse cx={66} cy={86} rx={5} ry={3.6} fill={T.charcoal.light} />
           {/* Bamboo held in front, leaves sticking out at the top. */}
-          <Path d="M74 22 C80 16 88 16 92 18 C88 22 80 24 74 22 Z" fill={fill('leaf')} />
-          <Path d="M76 30 C80 34 86 36 92 34 C88 30 82 28 76 30 Z" fill={fill('leaf')} />
-          <Limb d="M64 84 L76 22" color={fill('leaf')} width={6} />
-          <Path
-            d="M69 58 L74 59 M72.5 40 L77.5 41"
-            stroke={flat('leaf', 'shade')}
-            strokeWidth={2}
-            strokeLinecap="round"
-          />
+          {look === undefined || look === 'eat' ? (
+            <>
+              <Path d="M74 22 C80 16 88 16 92 18 C88 22 80 24 74 22 Z" fill={fill('leaf')} />
+              <Path d="M76 30 C80 34 86 36 92 34 C88 30 82 28 76 30 Z" fill={fill('leaf')} />
+              <Limb d="M64 84 L76 22" color={fill('leaf')} width={6} />
+              <Path
+                d="M69 58 L74 59 M72.5 40 L77.5 41"
+                stroke={flat('leaf', 'shade')}
+                strokeWidth={2}
+                strokeLinecap="round"
+              />
+            </>
+          ) : null}
           <Ellipse
             cx={30}
             cy={64}
@@ -965,10 +981,25 @@ function Panda({ size }: WordArtProps) {
             fill={fill('charcoal')}
             transform="rotate(-35 60 37)"
           />
-          <Circle cx={41} cy={36} r={3.6} fill={T.cream.light} />
-          <Circle cx={59} cy={36} r={3.6} fill={T.cream.light} />
-          <Eye cx={41.3} cy={36.3} r={2.6} />
-          <Eye cx={58.7} cy={36.3} r={2.6} />
+          {look ? (
+            <Face
+              mood={look}
+              eyes={[
+                [41.3, 36.3],
+                [58.7, 36.3],
+              ]}
+              r={2.6}
+              color={T.cream.light}
+              white
+            />
+          ) : (
+            <>
+              <Circle cx={41} cy={36} r={3.6} fill={T.cream.light} />
+              <Circle cx={59} cy={36} r={3.6} fill={T.cream.light} />
+              <Eye cx={41.3} cy={36.3} r={2.6} />
+              <Eye cx={58.7} cy={36.3} r={2.6} />
+            </>
+          )}
           <Ellipse cx={50} cy={44.5} rx={3.6} ry={2.6} fill={fill('charcoal')} />
           <Smile cx={50} cy={48} w={3.6} width={1.5} />
           <Cheeks y={46} dx={15} r={3.2} />
@@ -1040,42 +1071,56 @@ function Wolf({ size }: WordArtProps) {
 }
 
 /** Fox sitting, front view: pointed face with white cheeks, huge white-tipped tail. */
-function Fox({ size }: WordArtProps) {
+export function Fox({ size, look, coat = 'orange' }: MoodProps & { coat?: 'orange' | 'grey' }) {
   return (
-    <WildCanvas size={size} tones={['orange', 'snow', 'charcoal']}>
+    <WildCanvas size={size} tones={[coat, 'snow', 'charcoal']}>
       {(fill) => (
         <>
           <Path
             d="M64 90 C84 94 98 78 92 58 C89 48 80 46 76 54 C72 64 80 76 64 80 Z"
-            fill={fill('orange')}
+            fill={fill(coat)}
           />
           <Path
             d="M92 58 C89 48 80 46 76 54 C78 58 82 60 86 60 C89 60 91 59 92 58 Z"
             fill={fill('snow')}
           />
-          <Path d={SIT_BODY} fill={fill('orange')} />
+          <Path d={SIT_BODY} fill={fill(coat)} />
           <Ellipse cx={50} cy={70} rx={11} ry={15} fill={fill('snow')} />
           <Ellipse cx={42} cy={89} rx={6.5} ry={4} fill={fill('charcoal')} />
           <Ellipse cx={58} cy={89} rx={6.5} ry={4} fill={fill('charcoal')} />
           {/* Tall pointed ears with dark tips. */}
-          <Path d="M26 38 L22 10 C22 6 26 5 29 8 L46 26 Z" fill={fill('orange')} />
-          <Path d="M74 38 L78 10 C78 6 74 5 71 8 L54 26 Z" fill={fill('orange')} />
+          <Path d="M26 38 L22 10 C22 6 26 5 29 8 L46 26 Z" fill={fill(coat)} />
+          <Path d="M74 38 L78 10 C78 6 74 5 71 8 L54 26 Z" fill={fill(coat)} />
           <Path d="M22.6 14 L22 10 C22 6 26 5 29 8 L31.5 10.5 Z" fill={T.charcoal.face} />
           <Path d="M77.4 14 L78 10 C78 6 74 5 71 8 L68.5 10.5 Z" fill={T.charcoal.face} />
           <Path d="M28 32 L26 16 L38 27 Z" fill={tongue} />
           <Path d="M72 32 L74 16 L62 27 Z" fill={tongue} />
           <Path
             d="M50 22 C64 22 76 30 79 42 C72 52 60 58 50 60 C40 58 28 52 21 42 C24 30 36 22 50 22 Z"
-            fill={fill('orange')}
+            fill={fill(coat)}
           />
           <Path
             d="M21 42 C30 43 42 46 50 50 C58 46 70 43 79 42 C72 52 60 58 50 60 C40 58 28 52 21 42 Z"
             fill={fill('snow')}
           />
-          <Eye cx={40} cy={39} />
-          <Eye cx={60} cy={39} />
+          {look ? (
+            <Face
+              mood={look}
+              eyes={[
+                [40, 38.5],
+                [60, 38.5],
+              ]}
+              mouth={[50, 57]}
+              w={3.2}
+            />
+          ) : (
+            <>
+              <Eye cx={40} cy={39} />
+              <Eye cx={60} cy={39} />
+            </>
+          )}
           <Ellipse cx={50} cy={53} rx={3.6} ry={2.8} fill={fill('charcoal')} />
-          <Smile cx={50} cy={56.5} w={3} width={1.4} />
+          {look ? null : <Smile cx={50} cy={56.5} w={3} width={1.4} />}
           <Cheeks y={47} dx={15} r={3.2} />
           <Gloss cx={38} cy={28} rx={6} ry={3} />
         </>

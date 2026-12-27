@@ -1,6 +1,6 @@
 import { shuffle, type Rng } from '@/features/quiz/rng';
 
-import type { MiniActivity } from './session';
+import { activityWords, type MiniActivity } from './session';
 import type { MiniWorld } from './worlds';
 
 /**
@@ -76,7 +76,7 @@ export function isPageFull(album: StickerAlbum, world: MiniWorld): boolean {
 
 /** The words a session asked, in order, without repeats (memory pairs last). */
 export function sessionWords(activities: readonly MiniActivity[]): string[] {
-  const asked = activities.flatMap((a) => (a.kind === 'memory' ? [] : [a.target]));
-  const shown = activities.flatMap((a) => (a.kind === 'memory' ? a.pairs : []));
+  const asked = activities.filter((a) => a.kind !== 'memory').flatMap(activityWords);
+  const shown = activities.filter((a) => a.kind === 'memory').flatMap(activityWords);
   return [...new Set([...asked, ...shown])];
 }

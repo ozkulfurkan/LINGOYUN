@@ -109,12 +109,13 @@ export function RiverHero() {
 }
 
 const ART_SIZE = 76;
+type ArtProps = { size?: number };
 
 /** Ages 2–7: chubby toy blocks and a ball. */
-export function MiniArt() {
+export function MiniArt({ size = ART_SIZE }: ArtProps) {
   const tones = useTones();
   return (
-    <Svg width={ART_SIZE} height={ART_SIZE} viewBox="0 0 76 76" accessible={false}>
+    <Svg width={size} height={size} viewBox="0 0 76 76" accessible={false}>
       <Defs>
         <ClayGradient id="a" tone={tones.sky} />
         <ClayGradient id="b" tone={tones.berry} />
@@ -130,11 +131,40 @@ export function MiniArt() {
   );
 }
 
+/** A child who starts to read: a letter block and a pencil. */
+export function LettersArt({ size = ART_SIZE }: ArtProps) {
+  const tones = useTones();
+  const { colors, text } = useTheme();
+  return (
+    <Svg width={size} height={size} viewBox="0 0 76 76" accessible={false}>
+      <Defs>
+        <ClayGradient id="a" tone={tones.lemon} />
+        <ClayGradient id="b" tone={tones.berry} />
+      </Defs>
+      <Ellipse cx={38} cy={70} rx={30} ry={4} fill={tones.shadow} opacity={0.15} />
+      <Rect x={6} y={24} width={44} height={44} rx={12} fill="url(#a)" />
+      <SvgText
+        x={28}
+        y={57}
+        fontFamily={text.title.fontFamily}
+        fontSize={32}
+        textAnchor="middle"
+        fill={colors.text}
+      >
+        a
+      </SvgText>
+      <Path d="M56 62 L 52 72 L 62 67 L 74 22 L 66 18 Z" fill={tones.highlight} />
+      <Path d="M57 56 L 68 14 C 69 10 77 12 76 17 L 64 60 Z" fill="url(#b)" />
+      <Ellipse cx={18} cy={32} rx={6} ry={3.5} fill={tones.highlight} opacity={0.7} />
+    </Svg>
+  );
+}
+
 /** Ages 7–12: a kite on the wind. */
-export function KidArt() {
+export function KidArt({ size = ART_SIZE }: ArtProps) {
   const tones = useTones();
   return (
-    <Svg width={ART_SIZE} height={ART_SIZE} viewBox="0 0 76 76" accessible={false}>
+    <Svg width={size} height={size} viewBox="0 0 76 76" accessible={false}>
       <Defs>
         <ClayGradient id="a" tone={tones.mint} />
       </Defs>
@@ -156,10 +186,10 @@ export function KidArt() {
 }
 
 /** Adults: an open book. */
-export function AdultArt() {
+export function AdultArt({ size = ART_SIZE }: ArtProps) {
   const tones = useTones();
   return (
-    <Svg width={ART_SIZE} height={ART_SIZE} viewBox="0 0 76 76" accessible={false}>
+    <Svg width={size} height={size} viewBox="0 0 76 76" accessible={false}>
       <Defs>
         <ClayGradient id="a" tone={tones.berry} />
       </Defs>
@@ -228,18 +258,20 @@ export function CheckMark() {
 }
 
 /** Speaker symbol for the read-aloud button. */
-export function SpeakerIcon() {
+export function SpeakerIcon({ on = 'info' }: { on?: 'info' | 'surface' }) {
   const { colors } = useTheme();
+  // On a plain card the ink of the blue button would vanish into the paper (BUG-4).
+  const ink = on === 'info' ? colors.onInfo : colors.accentText;
   return (
     <Svg width={28} height={28} viewBox="0 0 28 28" accessible={false}>
       <Path
         d="M4 11 C 4 10 5 9 6 9 L 10 9 L 15 4 C 16 3 17 4 17 5 L 17 23 C 17 24 16 25 15 24 L 10 19 L 6 19 C 5 19 4 18 4 17 Z"
-        fill={colors.onInfo}
+        fill={ink}
       />
       <Path
         d="M21 10 C 23 12 23 16 21 18"
         fill="none"
-        stroke={colors.onInfo}
+        stroke={ink}
         strokeWidth={3}
         strokeLinecap="round"
       />

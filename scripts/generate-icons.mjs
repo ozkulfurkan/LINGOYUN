@@ -1,8 +1,9 @@
-// Renders every app icon and splash PNG from assets/source/glyph.svg.
+// Renders every app icon and splash PNG from assets/source/glyph.svg (and glyph-monochrome.svg).
 // Run after editing the SVG:  node scripts/generate-icons.mjs
 // Needs Playwright with Chromium (preinstalled in the cloud environment; locally
 // `npm i -g playwright && npx playwright install chromium`, then
 // NODE_PATH=$(npm root -g) node scripts/generate-icons.mjs).
+import { Buffer } from 'node:buffer';
 import { mkdirSync, readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { dirname, resolve } from 'node:path';
@@ -11,20 +12,10 @@ import { dirname, resolve } from 'node:path';
 const { chromium } = createRequire(import.meta.url)('playwright');
 
 const root = resolve(import.meta.dirname, '..');
-const glyph = readFileSync(resolve(root, 'assets/source/glyph.svg'), 'utf8').replace(
-  /<!--[\s\S]*?-->/g,
-  '',
-);
+const read = (name) => readFileSync(resolve(root, 'assets/source', name), 'utf8');
+const glyph = read('glyph.svg');
+const monochrome = read('glyph-monochrome.svg');
 const dataUri = (svg) => `data:image/svg+xml;base64,${Buffer.from(svg).toString('base64')}`;
-// Android 13 themed icons: one flat colour, the system tints it. The river
-// would merge with the stones into one blob, so only the stones and a thin
-// wave line are kept.
-const monochrome = glyph
-  .replace(/<path class="river"[^>]*d="M-60[^>]*\/>/, '')
-  .replace(/<ellipse class="shade"[^>]*\/>/g, '')
-  .replace(/fill="url\(#\w+\)"/g, 'fill="#FFFFFF"')
-  .replace(/stroke="#[0-9A-F]{6}" stroke-opacity="[\d.]+"/gi, 'stroke="#FFFFFF" stroke-opacity="1"')
-  .replace(/<ellipse cx[^>]*fill="#FFF6EC"[^>]*\/>/g, '');
 
 // Mirrors kidsTheme background / backgroundAlt (src/theme/themes.ts).
 const gradient = 'radial-gradient(circle at 30% 20%, #FFF0E0, #FFE6CF 45%, #FFD3AE)';
@@ -34,12 +25,12 @@ const outputs = [
   { file: 'assets/icon.png', size: 1024, scale: 1, background: gradient },
   { file: 'assets/favicon.png', size: 48, scale: 1, background: gradient },
   // Android adaptive icons crop to a circle of ~61% of the canvas.
-  { file: 'assets/android-icon-foreground.png', size: 1024, scale: 0.7, background: null },
+  { file: 'assets/android-icon-foreground.png', size: 1024, scale: 0.62, background: null },
   { file: 'assets/android-icon-background.png', size: 1024, scale: 0, background: gradient },
   {
     file: 'assets/android-icon-monochrome.png',
     size: 1024,
-    scale: 0.7,
+    scale: 0.62,
     background: null,
     svg: monochrome,
   },

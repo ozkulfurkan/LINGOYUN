@@ -1,6 +1,9 @@
 import type { ContentBundle, Theme, ThemeTier } from '@/content';
-import type { CourseId } from '@/features/languages';
+import { getEntry } from '@/content/query';
+import { findCourse, type CourseId } from '@/features/languages';
+import { buildBlank, type BlankItem } from '@/features/games/blank';
 import { buildTypingItem, type TypingItem } from '@/features/games/free-typing/round';
+import { buildMatch, type MatchBoard } from '@/features/games/match';
 import { buildPuzzle, type Puzzle } from '@/features/games/letter-order/puzzle';
 import { DECOYS } from '@/features/games/sentence-builder/round';
 import { buildSentencePuzzle, type SentencePuzzle } from '@/features/games/sentence-builder/puzzle';
@@ -15,13 +18,34 @@ export const EXAM_STEP = STEP_COUNT - 1;
 export const WORDS_PER_STEP = 10;
 /** Words of the step typed in English after their multiple choice (letters for kids). */
 export const TYPING_PER_STEP = 3;
-export const LISTEN_PER_STEP = 3;
+export const LISTEN_PER_STEP = 2;
+/** One board of tap-the-pairs after the words (LNG-48). */
+export const MATCH_PER_STEP = 1;
+/** Sentence slots: one gap to fill (when a sentence has a taught word), the rest built from blocks. */
 export const SENTENCES_PER_STEP = 2;
-/** 10 + 3 + 3 + 2. */
+/** 10 + 3 + 2 + 1 + 2. */
 export const QUESTIONS_PER_STEP =
-  WORDS_PER_STEP + TYPING_PER_STEP + LISTEN_PER_STEP + SENTENCES_PER_STEP;
+  WORDS_PER_STEP + TYPING_PER_STEP + LISTEN_PER_STEP + MATCH_PER_STEP + SENTENCES_PER_STEP;
 
-/** The exam: 7 words (3 with letter tiles) + 5 typed + 3 listening + 3 sentences = 18. */
+/**
+ * What a teaching step asks at each difficulty, always eighteen questions
+ * (LNG-62). Harder means less recognizing and more producing: fewer multiple
+ * choice, more words written and more sentences built. At 3 the choices are
+ * always asked Turkish → English. Each of the ten words is still asked: the
+ * ones without a choice question are met in the pairs, then written.
+ */
+export const STEP_MIX: Readonly<
+  Record<Difficulty, { choices: number; typing: number; sentences: number }>
+> = {
+  1: { choices: WORDS_PER_STEP, typing: TYPING_PER_STEP, sentences: SENTENCES_PER_STEP },
+  2: { choices: 8, typing: 4, sentences: 3 },
+  3: { choices: 5, typing: 6, sentences: 4 },
+};
+
+/**
+ * The exam: 7 words (3 with letter tiles) + 5 typed + 2 listening + 1 pairs
+ * board + 3 sentences = 18.
+ */
 export const EXAM_WORDS = 7;
 export const EXAM_LETTER_QUESTIONS = 3;
 export const EXAM_TYPING = 5;
@@ -35,13 +59,17 @@ export const DIFFICULTIES: readonly Difficulty[] = [1, 2, 3];
  * heard (text hidden), options in Turkish. letters: spell the word with tiles.
  * typing: write the English word for the Turkish prompt (adults).
  * sentence: rebuild the English sentence from word blocks.
+ * match: tap English words and their Turkish meanings in pairs.
+ * blank: pick the word missing from an English sentence.
  */
 export type StepItem =
   | { kind: 'choice'; conceptId: string; question: Question }
   | { kind: 'listen'; conceptId: string; question: Question }
   | { kind: 'letters'; conceptId: string; puzzle: Puzzle }
   | { kind: 'typing'; conceptId: string; item: TypingItem }
-  | { kind: 'sentence'; conceptId: string; puzzle: SentencePuzzle };
+  | { kind: 'sentence'; conceptId: string; puzzle: SentencePuzzle }
+  | { kind: 'match'; conceptId: string; board: MatchBoard }
+  | { kind: 'blank'; conceptId: string; item: BlankItem };
 
 /** The ten new words of a teaching step (fewer when the theme is short). */
 export function stepWords(theme: Theme, stepIndex: number): string[] {
@@ -55,20 +83,59 @@ export function wordsUpTo(theme: Theme, stepIndex: number): string[] {
 }
 
 /**
- * Sentences for a difficulty: that tier, else the nearest easier one, else the
- * nearest harder one, so a theme with any sentences always has some.
+ * The hardest sentence tier a band may see. Tiers are written the same way in
+ * every band (tier 3 is 10–12 words for kids, 16–23 for adults, with linked
+ * clauses), so the lower bands stop at tier 2: an A1 learner who did well in
+ * placement gets longer simple sentences, not B1 grammar (LNG-48). Bands not
+ * listed (L3, B1 and up) use every tier.
+ */
+export const MAX_SENTENCE_TIER: Readonly<Record<string, Difficulty>> = {
+  L1: 2,
+  L2: 2,
+  A1: 2,
+  A2: 2,
+};
+
+export function sentenceTier(band: string, difficulty: Difficulty): Difficulty {
+  return Math.min(difficulty, MAX_SENTENCE_TIER[band] ?? 3) as Difficulty;
+}
+
+/**
+ * Sentences for a difficulty (capped by the theme's band): that tier, else the
+ * nearest easier one, else the nearest harder one, so a theme with any
+ * sentences always has some.
  */
 export function themeSentences(theme: Theme, difficulty: Difficulty): string[] {
-  const order = [
-    difficulty,
-    ...[3, 2, 1].filter((t) => t < difficulty),
-    ...[1, 2, 3].filter((t) => t > difficulty),
-  ];
+  const tier = sentenceTier(theme.band, difficulty);
+  const order = [tier, ...[3, 2, 1].filter((t) => t < tier), ...[1, 2, 3].filter((t) => t > tier)];
   for (const tier of order) {
     const list = theme.sentences[String(tier) as ThemeTier] ?? [];
     if (list.length > 0) return list;
   }
   return [];
+}
+
+/**
+ * Sentences that use a word of the theme first, the rest after (order kept
+ * within each group): a greetings step should practise greetings, not "My
+ * daughter reads a book every day".
+ */
+export function relatedFirst(
+  bundle: ContentBundle,
+  courseId: CourseId,
+  theme: Theme,
+  sentences: readonly string[],
+): string[] {
+  const lang = findCourse(courseId)?.targetLang;
+  if (!lang) return [...sentences];
+  const words = theme.words
+    .map((id) => getEntry(bundle, lang, id)?.text.toLowerCase().trim())
+    .filter((w): w is string => !!w);
+  const uses = (id: string) => {
+    const text = ` ${(getEntry(bundle, lang, id)?.text ?? '').toLowerCase().replace(/[^\p{L}\p{N}' ]+/gu, ' ')} `;
+    return words.some((w) => text.includes(` ${w} `));
+  };
+  return [...sentences.filter(uses), ...sentences.filter((id) => !uses(id))];
 }
 
 type BuildInput = {
@@ -101,6 +168,7 @@ export function buildStep(input: BuildInput): StepItem[] {
   const wrongWords = exam ? [] : mistakes.filter((id) => !isSentence(id));
   const wrongSentences = exam ? [] : mistakes.filter(isSentence);
 
+  const mix = STEP_MIX[difficulty];
   const taught = wordsUpTo(theme, stepIndex);
   let words: string[];
   let typed: string[];
@@ -118,11 +186,15 @@ export function buildStep(input: BuildInput): StepItem[] {
       rng,
     );
     words = [...words, ...filler].slice(0, WORDS_PER_STEP);
-    // Typed only after their multiple choice in this same step.
-    typed = shuffle(words, rng);
+    // Typed only after they were met in this same step: the words without a
+    // choice question first, so that every word is asked.
+    typed = [
+      ...shuffle(words.slice(mix.choices), rng),
+      ...shuffle(words.slice(0, mix.choices), rng),
+    ];
   }
-  const typingCount = exam ? EXAM_TYPING : TYPING_PER_STEP;
-  const sentenceCount = exam ? EXAM_SENTENCES : SENTENCES_PER_STEP;
+  const typingCount = exam ? EXAM_TYPING : mix.typing;
+  const sentenceCount = exam ? EXAM_SENTENCES : mix.sentences;
   // Wrong options come from the theme, so they share its subject.
   const distractors = theme.words;
 
@@ -132,7 +204,11 @@ export function buildStep(input: BuildInput): StepItem[] {
       courseId,
       conceptId,
       direction:
-        kind === 'listen' ? 'targetToNative' : rng() < 0.5 ? 'targetToNative' : 'nativeToTarget',
+        kind === 'listen'
+          ? 'targetToNative'
+          : difficulty < 3 && rng() < 0.5
+            ? 'targetToNative'
+            : 'nativeToTarget',
       distractorIds: distractors,
       rng,
     });
@@ -153,7 +229,10 @@ export function buildStep(input: BuildInput): StepItem[] {
   };
 
   const sentencePool = [
-    ...new Set([...themeSentences(theme, difficulty), ...(input.extraSentences ?? [])]),
+    ...new Set([
+      ...relatedFirst(bundle, courseId, theme, themeSentences(theme, difficulty)),
+      ...(input.extraSentences ?? []),
+    ]),
   ];
   const sentence = (conceptId: string): StepItem | null => {
     const puzzle = buildSentencePuzzle({
@@ -165,6 +244,15 @@ export function buildStep(input: BuildInput): StepItem[] {
       rng,
     });
     return puzzle ? { kind: 'sentence', conceptId, puzzle } : null;
+  };
+
+  const match = (ids: readonly string[]): StepItem | null => {
+    const board = buildMatch({ bundle, courseId, conceptIds: ids, rng });
+    return board ? { kind: 'match', conceptId: board.pairs[0].conceptId, board } : null;
+  };
+  const blank = (conceptId: string): StepItem | null => {
+    const item = buildBlank({ bundle, courseId, sentenceId: conceptId, wordIds: taught, rng });
+    return item ? { kind: 'blank', conceptId, item } : null;
   };
 
   const items: StepItem[] = [];
@@ -180,7 +268,7 @@ export function buildStep(input: BuildInput): StepItem[] {
 
   // 2. Words: the exam spells some of them with letter tiles.
   let tiles = exam ? EXAM_LETTER_QUESTIONS : 0;
-  for (const id of words) {
+  for (const id of exam ? words : words.slice(0, mix.choices)) {
     const tiled = tiles > 0 ? letters(id) : null;
     if (tiled) {
       tiles--;
@@ -188,7 +276,10 @@ export function buildStep(input: BuildInput): StepItem[] {
     } else push(choice(id, 'choice'));
   }
 
-  // 3. Typing: words already met, written in English (letter tiles for kids).
+  // 3. Pairs: the words just met, tapped with their meanings.
+  push(match(exam ? shuffle(words, rng) : typed));
+
+  // 4. Typing: words already met, written in English (letter tiles for kids).
   let typedSoFar = 0;
   for (const id of typed) {
     if (typedSoFar >= typingCount) break;
@@ -199,22 +290,30 @@ export function buildStep(input: BuildInput): StepItem[] {
     }
   }
 
-  // 4. Listening: words of the step again, heard only.
+  // 5. Listening: words of the step again, heard only.
   const listenCount = LISTEN_PER_STEP - reviewWords;
   for (const id of shuffle(words, rng)) {
     if (count('listen') >= listenCount) break;
     push(choice(id, 'listen'));
   }
 
-  // 5. Sentences: the step's own, then any other of the theme's tier, then the band.
-  const ownStart = (exam ? Math.floor(rng() * 4) : stepIndex) * SENTENCES_PER_STEP;
+  // 6. Sentences: the step's own, then any other of the theme's tier, then the band.
+  // One of them is a gap to fill, in the first sentence that holds a taught word.
+  const own = Math.max(1, themeSentences(theme, difficulty).length);
+  const ownStart = ((exam ? Math.floor(rng() * 4) : stepIndex) * mix.sentences) % own;
   const ordered = [
     ...sentencePool.slice(ownStart),
     ...shuffle(sentencePool.slice(0, ownStart), rng),
   ].filter((id) => !wrongSentences.includes(id));
+  if (count('sentence') < sentenceCount) {
+    for (const id of ordered) {
+      if (push(blank(id))) break;
+    }
+  }
+  const gapId = items.find((i) => i.kind === 'blank')?.conceptId;
   for (const id of ordered) {
-    if (count('sentence') >= sentenceCount) break;
-    push(sentence(id));
+    if (count('sentence', 'blank') >= sentenceCount) break;
+    if (id !== gapId) push(sentence(id));
   }
 
   return items.slice(0, QUESTIONS_PER_STEP);

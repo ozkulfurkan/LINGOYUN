@@ -1,8 +1,7 @@
-import { router } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 import { StyleSheet } from 'react-native';
 
-import { AdultArt, KidArt, MiniArt } from '@/components/illustrations';
+import { AdultArt, KidArt, LettersArt, MiniArt } from '@/components/illustrations';
 import { PressScale } from '@/components/PressScale';
 import { Screen } from '@/components/Screen';
 import { ThemedText } from '@/components/ThemedText';
@@ -12,6 +11,7 @@ import {
   setActiveProfile,
   useProfiles,
 } from '@/features/profiles';
+import { goHome } from '@/lib/goHome';
 import { space, stroke, touchTarget, useTheme } from '@/theme';
 
 const ART = { mini: MiniArt, kid: KidArt, adult: AdultArt } as const;
@@ -28,7 +28,7 @@ export default function WhoIsPlayingScreen() {
   const pick = (id: string) => {
     profilesStore.update((s) => setActiveProfile(s, id));
     markProfileChosen();
-    router.replace('/');
+    goHome();
   };
 
   return (
@@ -37,7 +37,7 @@ export default function WhoIsPlayingScreen() {
         {t('who.title')}
       </ThemedText>
       {profiles.map((profile) => {
-        const Art = ART[profile.type];
+        const Art = profile.reads ? LettersArt : ART[profile.type];
         const active = profile.id === activeId;
         return (
           <PressScale

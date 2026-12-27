@@ -50,7 +50,7 @@ Rozet kimlikleri kayda geçer; asla yeniden adlandırılmaz.
 
 ## Öğrenme yolu (`src/features/path`, LNG-43)
 
-Ekranda seviye adı (A1, L2…) hiç görünmez. Yol **1'den başlayan numaralı temalardır**: Selamlaşma, Kişiler ve aile, Sayılar… (yetişkin 27, 7–12 yaş 14 tema). Sıra `src/content/courses/tr-en.json` içindeki `paths` alanındadır. Her temanın gizli bir **bandı** (A1…C1 / L1…L10) vardır; yalnızca seviye testi ve içerik planlaması için kullanılır.
+Ekranda seviye adı (A1, L2…) hiç görünmez. Yol **1'den başlayan numaralı temalardır**: Selamlaşma, Kişiler ve aile, Sayılar… (yetişkin 51, 7–12 yaş 24 tema). Sıra `src/content/courses/tr-en.json` içindeki `paths` alanındadır. Harita (LNG-65) nehir gibi kıvrılır: bir sırada üç tema, her temanın kendi resmi (`src/features/map/themePictures.ts`), her seviyenin başında tabela. Yeni tema eklerken resmini de ekle. Her temanın gizli bir **bandı** (A1…C2 / L1…L10) vardır; yalnızca seviye testi ve içerik planlaması için kullanılır.
 
 **Her tema 5 basamak (18 soru, Furkan'ın kararı, LNG-45):**
 
@@ -74,11 +74,11 @@ Ekranda seviye adı (A1, L2…) hiç görünmez. Yol **1'den başlayan numaralı
 
 ## Seviye tespiti (`src/features/placement`)
 
-Kendi beyanı → başlangıç (yetişkin: A1/A2/B1/B2; 7–12: L1/L3/L6/L8) → 5 blok × 4 soru → blokta 3–4 doğru yukarı, 2 aynı, 0–1 aşağı → sonuç: 3/4 ile geçilen en yüksek seviye. 1000 sanal oyuncu simülasyonunda ±1 seviye isabeti %99.
+Kendi beyanı → başlangıç (yetişkin: A1/A2/B1/B2, ölçek uzasa da değişmez; 7–12: L1/L3/L6/L8) → 5 blok × 4 soru → blokta 3–4 doğru yukarı, 2 aynı, 0–1 aşağı → sonuç: 3/4 ile geçilen en yüksek seviye. 1000 sanal oyuncu simülasyonunda ±1 seviye isabeti %99.
 
 "Hiç bilmiyorum" diyen kullanıcı teste girmez, doğrudan en alt seviyeden başlar (Furkan'ın kararı).
 
-Test yalnızca en az 20 kavramı olan seviyeleri kullanır (`placeableLevels`), çünkü boş bir seviyeyi alttaki kelimelerle sormak kullanıcıyı olduğundan yüksek gösterir. Şu an üst sınır yetişkinde A2, 7–12'de L3; içerik eklendikçe ölçek kendiliğinden genişler. Testte doğru/yanlış gösterilmez, yarıda bırakılan test baştan başlar. İki dilde aynı yazılan kelimeler ("film") sorulmaz.
+Test yalnızca en az 20 kavramı olan seviyeleri kullanır (`placeableLevels`), çünkü boş bir seviyeyi alttaki kelimelerle sormak kullanıcıyı olduğundan yüksek gösterir. Şu an üst sınır yetişkinde C2, 7–12'de L3; içerik eklendikçe ölçek kendiliğinden genişler. Testte doğru/yanlış gösterilmez, yarıda bırakılan test baştan başlar. İki dilde aynı yazılan kelimeler ("film") sorulmaz.
 
 ## Çoktan seçmeli oyun (`src/features/games/multiple-choice`)
 
@@ -144,3 +144,30 @@ Sesler `scripts/generate-sounds.mjs` ile sentezlenir. iOS'ta sessiz mod sesi kap
 
 - Ana dildeki kelime/cümle gösterilir; hedef dilde yazılır. Cevap kontrolü `src/features/answer-check` (yukarıdaki tablo).
 - "Bilmiyorum" = yanlış; doğru cevap gösterilir ve okunur. Tur 8 madde.
+
+## Çocuk oyunları (LNG-53)
+
+- **2–7 konuları ve aşamaları (LNG-58):** 12 konu, her biri 4 aşama; kelimeler konunun içinde kolaydan zora (`stages`). Bir oturum 10 etkinlik (`planFor`):
+  - **1 Tanış:** buğulu cam ve yapboz kelimeyi gösterir, dinleme aynı kelimeyi sorar.
+  - **2 Bul:** dinle, balon, sepet, gölge.
+  - **3 Hatırla:** kim saklandı, hafıza, tren, araya balon ve sepet.
+  - **4 Usta:** on oyunun hepsi, yazılı kelimeyi bulma dahil.
+  - Aşamanın yeni kelimeleri önce gelir, sonra aynı konunun tekrarları. Başka konudan veya ileri aşamadan kelime çıkmaz; yanlış seçenekler önce aynı türden seçilir. Bütün yeni kelimeler çıkınca aşama biter (1–2 oturum) ve yıldız gelir.
+  - Çocuğa biten konular ve sıradaki 4 konu açıktır; veli `/child-topics` ekranında kendisi seçebilir (`topics.ts`).
+  - Bakma oyunları (buğu, yapboz, saklanan, gölge), hafıza ve tren tekrar destesine yazılmaz; tren tek bir not olarak taş kazandırabilir.
+- **7–12 serbest oyunlar (`/games`):** kelime avı, taştan taşa, doğru mu, harf dizme, cümle kurma, balık tut, hazine sandığı, eşini bul, sırayı tekrarla, hangisi farklı. Kelimeler `arcadeWords` ile yoldan gelir; "Hangisi farklı?" yol henüz yeterli grup vermiyorsa kolay 2–7 kelimeleriyle tamamlar. "Eşini bul" desteyi değiştirmez (hafıza ölçer). Can ve süre yok; "Doğru mu?"da yalnızca yanlışlar desteye yazılır.
+
+## Okuma durumuna göre 2–7 modu (LNG-60, LNG-61)
+
+Konular, aşamalar, yıldızlar ve çıkartmalar iki grupta da aynıdır; yalnızca oturumdaki oyunlar değişir (`src/features/games/mini/session.ts`).
+
+| Aşama     | Henüz okumuyor                 | Okumaya yeni başladı                              |
+| --------- | ------------------------------ | ------------------------------------------------- |
+| 1 Tanış   | Buğu, yapboz, dinle-bul        | + ilk harf, kelimeyi bul                          |
+| 2 Bul     | Dinle-bul, gölge, balon, sepet | + ilk harf, kelimeyi bul, harfleri sırala         |
+| 3 Hatırla | Kim saklandı, hafıza, tren     | + ilk harf, kelimeyi bul, harfleri sırala         |
+| 4 Usta    | Yazısız oyunların hepsi        | Karışık: resimli oyunlar, harf ve kelime oyunları |
+
+- **İlk harf:** kelimenin ilk harfi eksik, 3 harften seçilir. Aynı sesi veren harfler (c/k, g/j…) birlikte sorulmaz; liste dil kaydındaki `soundAlikes`.
+- **Harfleri sırala:** 3–5 harfli, o oturumda görülmüş kelimeler. Yanlış harf yerinde kalır, 2 yanlıştan sonra doğru harf parlar.
+- İki harf oyunu da kelimenin **anlamını** ölçmez (resim ve ses verilir), bu yüzden tekrar kutusunu değiştirmez.

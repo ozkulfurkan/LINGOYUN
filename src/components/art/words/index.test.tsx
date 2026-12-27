@@ -32,11 +32,14 @@ describe('wordArt', () => {
     expect(wordArt(null)).toBeNull();
   });
 
-  it('only registers image ids that mini concepts use (no typos)', () => {
-    const miniImages = new Set(
-      content.concepts.filter((c) => c.ageGroups.includes('mini')).map((c) => c.image),
-    );
-    expect(WORD_ART_IDS.filter((id) => !miniImages.has(id))).toEqual([]);
+  it('only registers image ids that concepts use (no typos)', () => {
+    const used = new Set(content.concepts.map((c) => c.image));
+    expect(WORD_ART_IDS.filter((id) => !used.has(id))).toEqual([]);
+  });
+
+  it('draws every picture a concept names', () => {
+    const named = content.concepts.flatMap((c) => (c.image ? [c.image] : []));
+    expect(named.filter((image) => wordArt(image) === null)).toEqual([]);
   });
 
   it('has a picture for every word of ages 2–7', () => {

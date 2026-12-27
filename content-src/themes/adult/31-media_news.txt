@@ -1,0 +1,85 @@
+@theme adult.media_news
+@title media_news
+@band B1
+
+@words
+@kind word noun
+media_news.news|news|the news|haberler|haber
+media_news.journalist|journalist||gazeteci|
+media_news.article|article||makale|yazı;haber yazısı
+media_news.channel|channel|TV channel|kanal|
+media_news.series|series|TV series|dizi|
+media_news.documentary|documentary||belgesel|
+media_news.advertisement|advertisement|ad;advert;commercial|reklam|
+media_news.social_media|social media||sosyal medya|
+media_news.headline|headline|headlines|manşet|başlık
+media_news.reporter|reporter||muhabir|
+media_news.post|post||gönderi|paylaşım
+media_news.follower|follower|followers|takipçi|
+media_news.comment|comment||yorum|
+media_news.audience|audience|viewers|izleyiciler|izleyici;seyirci;seyirciler;dinleyiciler;dinleyici
+media_news.episode|episode||bölüm|
+media_news.presenter|presenter|TV presenter|sunucu|
+@kind word verb
+media_news.subscribe|subscribe||abone olmak|
+media_news.publish|publish||yayımlamak|yayınlamak
+media_news.broadcast|broadcast||yayınlamak|yayın yapmak
+@kind word noun
+media_news.breaking_news|breaking news||son dakika haberi|son dakika
+media_news.press|the press|press|basın|
+media_news.editor|editor||editör|yayın yönetmeni
+media_news.source|source||kaynak|
+media_news.fake_news|fake news|false news|sahte haber|yalan haber
+media_news.rumor|rumor|rumour|söylenti|dedikodu
+media_news.celebrity|celebrity|famous person;star|ünlü kişi|ünlü;şöhret
+media_news.influencer|influencer||fenomen|sosyal medya fenomeni;influencer
+@kind word phrase
+media_news.go_viral|go viral||viral olmak|hızla yayılmak
+@kind word verb
+media_news.announce|announce||duyurmak|açıklamak;ilan etmek
+@kind word noun
+media_news.current_affairs|current affairs|current events|güncel olaylar|gündem
+media_news.live_broadcast|live broadcast|live stream;live coverage|canlı yayın|
+media_news.remote_control|remote control|remote|kumanda|uzaktan kumanda
+media_news.subscription|subscription||abonelik|
+media_news.weather_forecast|weather forecast|forecast|hava durumu|hava tahmini
+@kind word adjective
+media_news.trending|trending||gündemde|trend olan
+@kind word noun
+media_news.critic|critic||eleştirmen|
+media_news.review|review||değerlendirme|eleştiri;inceleme
+media_news.privacy|privacy||gizlilik|mahremiyet
+@kind word verb
+media_news.inform|inform||bilgilendirmek|haber vermek
+@kind word noun
+media_news.politics|politics||siyaset|politika
+
+@sentences 1
+media_news.s1_news|Did you watch the news today?|Have you watched the news today?;Did you see the news today?|Bugün haberleri izledin mi?|Bugün haberlere baktın mı?
+media_news.s1_channel|Which channel is the match on?|What channel is the match on?;Which channel is the game on?;What channel is the game on?|Maç hangi kanalda?|Maç hangi kanalda yayınlanıyor?
+media_news.s1_series|We finished the whole series yesterday.|Yesterday we finished the whole series.;We finished the entire series yesterday.|Dün bütün diziyi bitirdik.|Diziyi dün baştan sona bitirdik.
+media_news.s1_comments|Never read the comments online.|Never read comments online.|İnternetteki yorumları asla okuma.|İnternette yorumları asla okuma.
+media_news.s1_rumor|Is that rumor really true?|Is that rumour really true?;Is the rumor really true?;Is the rumour really true?|O söylenti gerçekten doğru mu?|Bu söylenti gerçekten doğru mu?
+media_news.s1_episode|The last episode was really disappointing.|The final episode was really disappointing.|Son bölüm gerçekten hayal kırıklığıydı.|Son bölüm gerçekten hayal kırıklığı yarattı.
+media_news.s1_subscribe|I subscribed to her channel.|I subscribed to his channel.;I have subscribed to her channel.;I've subscribed to her channel.|Onun kanalına abone oldum.|Kanalına abone oldum.
+media_news.s1_advertisements|This website has too many advertisements.|This website has too many ads.;This site has too many advertisements.;This site has too many ads.|Bu sitede çok fazla reklam var.|Bu web sitesinde çok fazla reklam var.
+
+@sentences 2
+media_news.s2_headline|The election results were in the headlines of every newspaper this morning.|This morning the election results were in the headlines of every newspaper.;The election results were on the front page of every newspaper this morning.|Seçim sonuçları bu sabah bütün gazetelerin manşetindeydi.|Bu sabah seçim sonuçları tüm gazetelerin manşetindeydi.
+media_news.s2_journalist|My sister works as a journalist for a local newspaper.|My sister is a journalist for a local newspaper.;My sister works as a journalist at a local newspaper.|Kız kardeşim yerel bir gazetede gazeteci olarak çalışıyor.|Ablam yerel bir gazetede gazeteci olarak çalışıyor.
+media_news.s2_social_media|I try not to spend more than an hour a day on social media.|I try not to spend more than one hour a day on social media.|Sosyal medyada günde bir saatten fazla vakit geçirmemeye çalışıyorum.|Günde bir saatten fazla sosyal medyada vakit geçirmemeye çalışıyorum.
+media_news.s2_documentary|Last night we watched a fascinating documentary about life in the ocean.|We watched a fascinating documentary about life in the ocean last night.;Last night, we watched a fascinating documentary about life in the ocean.|Dün gece okyanustaki yaşam hakkında çok ilginç bir belgesel izledik.|Dün akşam okyanustaki yaşamla ilgili çok ilginç bir belgesel izledik.
+media_news.s2_source|You should always check the source before you share a news story.|You should always check the source before sharing a news story.;Always check the source before you share a news story.|Bir haberi paylaşmadan önce her zaman kaynağını kontrol etmelisin.|Bir haberi paylaşmadan önce mutlaka kaynağına bakmalısın.
+media_news.s2_breaking_news|The program was interrupted because of breaking news about the earthquake.|The programme was interrupted because of breaking news about the earthquake.;The show was interrupted because of breaking news about the earthquake.|Program, depremle ilgili son dakika haberi nedeniyle kesildi.|Program depremle ilgili son dakika haberi yüzünden kesildi.
+media_news.s2_go_viral|Her video went viral and got millions of views in two days.|His video went viral and got millions of views in two days.;Her video went viral and got millions of views in just two days.|Videosu viral oldu ve iki günde milyonlarca kez izlendi.|Videosu hızla yayıldı ve iki günde milyonlarca kez izlendi.
+media_news.s2_weather_forecast|According to the weather forecast, it will rain all weekend.|According to the weather forecast, it's going to rain all weekend.;According to the weather forecast it will rain all weekend.;According to the weather forecast, it is going to rain all weekend.|Hava durumuna göre bütün hafta sonu yağmur yağacak.|Hava tahminine göre hafta sonu boyunca yağmur yağacak.
+
+@sentences 3
+media_news.s3_privacy|Many people share photos of their children online without thinking about their privacy in the future.|Many people post photos of their children online without thinking about their privacy in the future.|Birçok insan çocuklarının fotoğraflarını gelecekteki mahremiyetlerini düşünmeden internette paylaşıyor.|Pek çok kişi çocuklarının fotoğraflarını ileride gizliliklerinin ne olacağını düşünmeden internette paylaşıyor.
+media_news.s3_press|The minister refused to answer questions from the press after the meeting with the union leaders.|After the meeting with the union leaders, the minister refused to answer questions from the press.|Bakan, sendika liderleriyle yaptığı toplantının ardından basının sorularını yanıtlamayı reddetti.|Bakan sendika liderleriyle görüştükten sonra basının sorularını cevaplamayı reddetti.
+media_news.s3_influencer|Some influencers earn more money from advertising on social media than many famous actors earn from their movies.|Some influencers earn more money from advertising on social media than many famous actors earn from their films.|Bazı fenomenler sosyal medyadaki reklamlardan, birçok ünlü oyuncunun filmlerinden kazandığından daha fazla para kazanıyor.|Bazı sosyal medya fenomenleri reklamlardan, pek çok ünlü oyuncunun filmlerinden kazandığından daha çok para kazanıyor.
+media_news.s3_critic|The critics loved the movie, but the audience at the cinema seemed bored and many people left early.|The critics loved the film, but the audience at the cinema seemed bored and many people left early.;The critics loved the movie, but the audience at the cinema seemed bored, and many people left early.|Eleştirmenler filme bayıldı ama sinemadaki izleyiciler sıkılmış görünüyordu ve birçok kişi erken çıktı.|Eleştirmenler filmi çok beğendi ama sinemadaki seyirciler sıkılmış görünüyordu ve pek çok kişi erkenden çıktı.
+media_news.s3_announce|The company announced on its website that it will close two of its factories next year.|The company announced on its website that it would close two of its factories next year.|Şirket, gelecek yıl fabrikalarından ikisini kapatacağını web sitesinde duyurdu.|Şirket web sitesinde gelecek yıl iki fabrikasını kapatacağını açıkladı.
+media_news.s3_live_broadcast|Millions of people around the world watched the live broadcast of the final match on television.|Millions of people around the world watched the live broadcast of the final on television.;Millions of people all over the world watched the live broadcast of the final match on television.|Dünya çapında milyonlarca insan final maçının canlı yayınını televizyondan izledi.|Dünyanın dört bir yanından milyonlarca kişi final maçının canlı yayınını televizyonda izledi.
+media_news.s3_current_affairs|I listen to a podcast about current affairs every morning while I am driving to work.|I listen to a podcast about current affairs every morning while I'm driving to work.;Every morning I listen to a podcast about current affairs while I am driving to work.;Every morning I listen to a podcast about current affairs while I'm driving to work.|Her sabah işe arabayla giderken güncel olaylar hakkında bir podcast dinliyorum.|Her sabah arabayla işe giderken gündemle ilgili bir podcast dinliyorum.
+media_news.s3_review|Before I buy anything expensive online, I always read the reviews that other customers have written.|Before I buy anything expensive online, I always read the reviews other customers have written.;Before buying anything expensive online, I always read the reviews that other customers have written.|İnternetten pahalı bir şey almadan önce her zaman diğer müşterilerin yazdığı değerlendirmeleri okurum.|İnternetten pahalı bir şey satın almadan önce diğer müşterilerin yazdığı yorumları mutlaka okurum.

@@ -1,0 +1,3282 @@
+{
+  "courseId": "tr-en",
+  "stories": [
+    {
+      "id": "adult.crow_pitcher",
+      "profileType": "adult",
+      "band": "A1",
+      "kind": "tale",
+      "title": "The Crow and the Pitcher",
+      "nativeTitle": "Karga ile Sürahi",
+      "summary": "Ezop masalı",
+      "paragraphs": [
+        [
+          {
+            "target": "It is a hot summer day.",
+            "native": "Sıcak bir yaz günü."
+          },
+          {
+            "target": "A crow is very thirsty.",
+            "native": "Bir karga çok susamış."
+          },
+          {
+            "target": "She flies and looks for water.",
+            "native": "Uçar ve su arar."
+          }
+        ],
+        [
+          {
+            "target": "Then she sees a tall pitcher.",
+            "native": "Sonra uzun bir sürahi görür."
+          },
+          {
+            "target": "There is some water in it.",
+            "native": "İçinde biraz su var."
+          },
+          {
+            "target": "But the water is very low.",
+            "native": "Ama su çok aşağıda."
+          },
+          {
+            "target": "The crow's beak is too short.",
+            "native": "Karganın gagası fazla kısa."
+          }
+        ],
+        [
+          {
+            "target": "She tries again and again.",
+            "native": "Tekrar tekrar dener."
+          },
+          {
+            "target": "She cannot drink.",
+            "native": "İçemez."
+          },
+          {
+            "target": "She is tired and sad.",
+            "native": "Yorgun ve üzgündür."
+          }
+        ],
+        [
+          {
+            "target": "Then she has an idea.",
+            "native": "Sonra aklına bir fikir gelir."
+          },
+          {
+            "target": "She picks up a small stone.",
+            "native": "Küçük bir taş alır."
+          },
+          {
+            "target": "She drops it into the pitcher.",
+            "native": "Onu sürahinin içine atar."
+          },
+          {
+            "target": "The water comes up a little.",
+            "native": "Su biraz yükselir."
+          }
+        ],
+        [
+          {
+            "target": "She drops stone after stone.",
+            "native": "Ardı ardına taş atar."
+          },
+          {
+            "target": "Slowly, the water rises to the top.",
+            "native": "Su yavaş yavaş ağzına kadar yükselir."
+          },
+          {
+            "target": "Now the crow can drink!",
+            "native": "Artık karga su içebilir!"
+          },
+          {
+            "target": "Little by little, we can do big things.",
+            "native": "Azar azar büyük işler başarabiliriz."
+          }
+        ]
+      ],
+      "glossary": {
+        "crow": "karga",
+        "crow's": "karganın",
+        "pitcher": "sürahi",
+        "hot": "sıcak",
+        "summer": "yaz",
+        "day": "gün",
+        "thirsty": "susamış",
+        "flies": "uçar",
+        "looks for": "arar",
+        "looks": "bakar",
+        "water": "su",
+        "sees": "görür",
+        "tall": "uzun, yüksek",
+        "some": "biraz",
+        "low": "aşağıda, alçak",
+        "beak": "gaga",
+        "too short": "fazla kısa",
+        "short": "kısa",
+        "tries": "dener",
+        "again and again": "tekrar tekrar",
+        "cannot": "-emez, yapamaz",
+        "drink": "içmek",
+        "tired": "yorgun",
+        "sad": "üzgün",
+        "has an idea": "aklına bir fikir gelir",
+        "idea": "fikir",
+        "picks up": "(yerden) alır",
+        "picks": "alır",
+        "small": "küçük",
+        "stone": "taş",
+        "drops": "atar, bırakır",
+        "comes up": "yükselir",
+        "comes": "gelir",
+        "a little": "biraz",
+        "stone after stone": "ardı ardına taş",
+        "slowly": "yavaşça, yavaş yavaş",
+        "rises": "yükselir",
+        "top": "üst, ağız",
+        "to the top": "ağzına kadar",
+        "can": "-ebilir",
+        "little by little": "azar azar",
+        "big": "büyük",
+        "things": "şeyler, işler"
+      }
+    },
+    {
+      "id": "adult.hoca_pot",
+      "profileType": "adult",
+      "band": "A1",
+      "kind": "tale",
+      "title": "The Pot That Had a Baby",
+      "nativeTitle": "Kazan Doğurdu",
+      "summary": "Nasreddin Hoca fıkrası",
+      "paragraphs": [
+        [
+          {
+            "target": "Nasreddin Hodja needs a big pot.",
+            "native": "Nasreddin Hoca'nın büyük bir kazana ihtiyacı var."
+          },
+          {
+            "target": "He goes to his neighbor.",
+            "native": "Komşusuna gider."
+          },
+          {
+            "target": "\"Can I borrow your pot, please?\"",
+            "native": "\"Kazanını ödünç alabilir miyim, lütfen?\""
+          },
+          {
+            "target": "The neighbor gives him the pot.",
+            "native": "Komşu ona kazanı verir."
+          }
+        ],
+        [
+          {
+            "target": "The next day, Hodja brings the pot back.",
+            "native": "Ertesi gün Hoca kazanı geri getirir."
+          },
+          {
+            "target": "There is a little pot in it.",
+            "native": "İçinde küçük bir kazan var."
+          },
+          {
+            "target": "\"What is this?\" asks the neighbor.",
+            "native": "\"Bu ne?\" diye sorar komşu."
+          },
+          {
+            "target": "\"Your pot had a baby!\" says Hodja.",
+            "native": "\"Kazanın doğurdu!\" der Hoca."
+          },
+          {
+            "target": "The neighbor smiles and takes both pots.",
+            "native": "Komşu gülümser ve iki kazanı da alır."
+          }
+        ],
+        [
+          {
+            "target": "A week later, Hodja asks for the pot again.",
+            "native": "Bir hafta sonra Hoca kazanı yine ister."
+          },
+          {
+            "target": "But this time, he does not bring it back.",
+            "native": "Ama bu sefer onu geri getirmez."
+          },
+          {
+            "target": "The neighbor comes to his door.",
+            "native": "Komşu onun kapısına gelir."
+          },
+          {
+            "target": "\"Where is my pot?\"",
+            "native": "\"Kazanım nerede?\""
+          },
+          {
+            "target": "\"I am sorry. Your pot is dead.\"",
+            "native": "\"Başın sağ olsun, kazanın öldü.\""
+          }
+        ],
+        [
+          {
+            "target": "\"Dead? A pot cannot die!\"",
+            "native": "\"Öldü mü? Kazan ölmez ki!\""
+          },
+          {
+            "target": "Hodja smiles.",
+            "native": "Hoca gülümser."
+          },
+          {
+            "target": "\"You believe that a pot has babies,\" says Hodja.",
+            "native": "\"Kazanın doğurduğuna inanıyorsun,\" der Hoca."
+          },
+          {
+            "target": "\"Then why don't you believe it can die?\"",
+            "native": "\"O zaman öldüğüne neden inanmıyorsun?\""
+          }
+        ]
+      ],
+      "glossary": {
+        "nasreddin": "Nasreddin",
+        "needs": "ihtiyacı var",
+        "big": "büyük",
+        "pot": "kazan",
+        "pots": "kazanlar",
+        "goes": "gider",
+        "neighbor": "komşu",
+        "please": "lütfen",
+        "gives": "verir",
+        "next day": "ertesi gün",
+        "the next day": "ertesi gün",
+        "next": "sonraki",
+        "day": "gün",
+        "brings": "getirir",
+        "brings back": "geri getirir",
+        "bring back": "geri getirmek",
+        "bring": "getirmek",
+        "little": "küçük",
+        "asks": "sorar; ister",
+        "asks for": "ister",
+        "says": "der",
+        "has a baby": "doğurur, yavrular",
+        "baby": "bebek, yavru",
+        "babies": "yavrular",
+        "smiles": "gülümser",
+        "takes": "alır",
+        "both": "ikisi de",
+        "week": "hafta",
+        "a week later": "bir hafta sonra",
+        "later": "sonra",
+        "this time": "bu sefer",
+        "time": "sefer; zaman",
+        "comes": "gelir",
+        "door": "kapı",
+        "sorry": "üzgün",
+        "i am sorry": "üzgünüm; başın sağ olsun",
+        "dead": "ölü",
+        "cannot": "-emez",
+        "die": "ölmek",
+        "believe": "inanmak",
+        "don't": "-mez (olumsuz)",
+        "why don't you": "neden …-mıyorsun",
+        "can i borrow": "ödünç alabilir miyim",
+        "borrow": "ödünç almak",
+        "had a baby": "doğurdu",
+        "hodja": "Hoca (Nasreddin Hoca)"
+      }
+    },
+    {
+      "id": "adult.why_we_sleep",
+      "profileType": "adult",
+      "band": "A1",
+      "kind": "article",
+      "title": "Why We Sleep",
+      "nativeTitle": "Neden Uyuruz?",
+      "summary": "Makale · İnsan vücudu",
+      "paragraphs": [
+        [
+          {
+            "target": "Every night, we go to sleep.",
+            "native": "Her gece uyuruz."
+          },
+          {
+            "target": "We spend about one third of our life sleeping.",
+            "native": "Hayatımızın yaklaşık üçte birini uyuyarak geçiririz."
+          },
+          {
+            "target": "But why do we sleep?",
+            "native": "Ama neden uyuruz?"
+          }
+        ],
+        [
+          {
+            "target": "Sleep is very important for the body.",
+            "native": "Uyku vücut için çok önemlidir."
+          },
+          {
+            "target": "When we sleep, the body rests.",
+            "native": "Uyuduğumuzda vücut dinlenir."
+          },
+          {
+            "target": "It gets ready for a new day.",
+            "native": "Yeni bir güne hazırlanır."
+          },
+          {
+            "target": "Children grow when they sleep.",
+            "native": "Çocuklar uyurken büyür."
+          }
+        ],
+        [
+          {
+            "target": "Sleep is also important for the brain.",
+            "native": "Uyku beyin için de önemlidir."
+          },
+          {
+            "target": "At night, the brain saves the new things we learn.",
+            "native": "Beyin, öğrendiğimiz yeni şeyleri gece kaydeder."
+          },
+          {
+            "target": "We remember things better after a good sleep.",
+            "native": "İyi bir uykudan sonra bir şeyleri daha iyi hatırlarız."
+          },
+          {
+            "target": "Most dreams happen in one special part of sleep.",
+            "native": "Rüyaların çoğu uykunun özel bir evresinde görülür."
+          }
+        ],
+        [
+          {
+            "target": "Most adults need seven to nine hours of sleep.",
+            "native": "Çoğu yetişkinin yedi ila dokuz saat uykuya ihtiyacı vardır."
+          },
+          {
+            "target": "Children and young people need more.",
+            "native": "Çocuklar ve gençler daha fazlasına ihtiyaç duyar."
+          },
+          {
+            "target": "Without enough sleep, we feel tired and slow.",
+            "native": "Yeterince uyumazsak kendimizi yorgun ve yavaş hissederiz."
+          },
+          {
+            "target": "So go to bed on time tonight!",
+            "native": "O yüzden bu gece zamanında yat!"
+          }
+        ]
+      ],
+      "glossary": {
+        "night": "gece",
+        "at night": "geceleri",
+        "go to sleep": "uyumak",
+        "sleep": "uyku; uyumak",
+        "sleeping": "uyuyarak",
+        "spend": "geçirmek",
+        "one third": "üçte bir",
+        "third": "üçte bir",
+        "life": "hayat",
+        "important": "önemli",
+        "body": "vücut",
+        "rests": "dinlenir",
+        "children": "çocuklar",
+        "grow": "büyümek",
+        "brain": "beyin",
+        "new": "yeni",
+        "remember": "hatırlamak",
+        "things": "şeyler",
+        "better": "daha iyi",
+        "good": "iyi",
+        "dreams": "rüyalar",
+        "special": "özel",
+        "adults": "yetişkinler",
+        "need": "ihtiyaç duymak",
+        "seven": "yedi",
+        "nine": "dokuz",
+        "hours": "saat",
+        "enough": "yeterli",
+        "feel": "hissetmek",
+        "tired": "yorgun",
+        "slow": "yavaş",
+        "go to bed": "yatmak",
+        "bed": "yatak",
+        "on time": "zamanında",
+        "tonight": "bu gece",
+        "happen": "olmak, gerçekleşmek",
+        "part": "kısım, evre",
+        "gets ready": "hazırlanır",
+        "gets": "olur, alır",
+        "ready": "hazır",
+        "day": "gün",
+        "saves": "saklar, kaydeder",
+        "learn": "öğrenmek",
+        "young people": "gençler",
+        "young": "genç",
+        "people": "insanlar",
+        "one": "bir"
+      }
+    },
+    {
+      "id": "adult.bosphorus",
+      "profileType": "adult",
+      "band": "A1",
+      "kind": "article",
+      "title": "The Bosphorus",
+      "nativeTitle": "İstanbul Boğazı",
+      "summary": "Makale · Şehirler",
+      "paragraphs": [
+        [
+          {
+            "target": "Istanbul is a very big city.",
+            "native": "İstanbul çok büyük bir şehirdir."
+          },
+          {
+            "target": "A narrow sea passes through the city.",
+            "native": "Şehrin içinden dar bir deniz geçer."
+          },
+          {
+            "target": "Its name is the Bosphorus.",
+            "native": "Adı İstanbul Boğazı'dır."
+          }
+        ],
+        [
+          {
+            "target": "The Bosphorus is between two seas.",
+            "native": "Boğaz iki denizin arasındadır."
+          },
+          {
+            "target": "In the north is the Black Sea.",
+            "native": "Kuzeyde Karadeniz vardır."
+          },
+          {
+            "target": "In the south is the Sea of Marmara.",
+            "native": "Güneyde Marmara Denizi vardır."
+          },
+          {
+            "target": "It is about thirty kilometers long.",
+            "native": "Yaklaşık otuz kilometre uzunluğundadır."
+          }
+        ],
+        [
+          {
+            "target": "The city has two sides.",
+            "native": "Şehrin iki yakası vardır."
+          },
+          {
+            "target": "On one side is Europe.",
+            "native": "Bir yakada Avrupa vardır."
+          },
+          {
+            "target": "On the other side is Asia.",
+            "native": "Öbür yakada Asya vardır."
+          },
+          {
+            "target": "Many people cross it every day.",
+            "native": "Her gün pek çok insan karşıya geçer."
+          },
+          {
+            "target": "They take ferries, or use bridges and tunnels.",
+            "native": "Vapura binerler ya da köprüleri ve tünelleri kullanırlar."
+          }
+        ],
+        [
+          {
+            "target": "Big ships also sail through the Bosphorus.",
+            "native": "Büyük gemiler de Boğaz'dan geçer."
+          },
+          {
+            "target": "Dolphins sometimes swim next to the ferries.",
+            "native": "Yunuslar bazen vapurların yanında yüzer."
+          },
+          {
+            "target": "People love watching the water from the shore.",
+            "native": "İnsanlar kıyıdan suyu seyretmeyi çok sever."
+          },
+          {
+            "target": "The Bosphorus is the heart of Istanbul.",
+            "native": "Boğaz, İstanbul'un kalbidir."
+          }
+        ]
+      ],
+      "glossary": {
+        "istanbul": "İstanbul",
+        "bosphorus": "İstanbul Boğazı",
+        "big": "büyük",
+        "city": "şehir",
+        "narrow": "dar",
+        "sea": "deniz",
+        "seas": "denizler",
+        "passes through": "içinden geçer",
+        "passes": "geçer",
+        "name": "ad, isim",
+        "two": "iki",
+        "north": "kuzey",
+        "black sea": "Karadeniz",
+        "black": "kara, siyah",
+        "south": "güney",
+        "sea of marmara": "Marmara Denizi",
+        "marmara": "Marmara",
+        "thirty": "otuz",
+        "kilometers": "kilometre",
+        "long": "uzun; uzunluğunda",
+        "side": "yaka, taraf",
+        "one side": "bir yaka",
+        "the other side": "öbür yaka",
+        "europe": "Avrupa",
+        "asia": "Asya",
+        "people": "insanlar",
+        "cross": "karşıya geçmek",
+        "every day": "her gün",
+        "day": "gün",
+        "take": "binmek; almak",
+        "ferries": "vapurlar",
+        "use": "kullanmak",
+        "bridges": "köprüler",
+        "tunnels": "tüneller",
+        "ships": "gemiler",
+        "sail through": "içinden geçmek (gemiyle)",
+        "sail": "yelken açmak, seyretmek",
+        "dolphins": "yunuslar",
+        "swim": "yüzmek",
+        "next to": "yanında",
+        "love": "çok sevmek",
+        "watching": "seyretmek",
+        "water": "su",
+        "shore": "kıyı",
+        "heart": "kalp",
+        "between": "arasında",
+        "has two sides": "iki yakası var",
+        "sides": "yakalar, taraflar"
+      }
+    },
+    {
+      "id": "adult.north_wind_sun",
+      "profileType": "adult",
+      "band": "A2",
+      "kind": "tale",
+      "title": "The North Wind and the Sun",
+      "nativeTitle": "Kuzey Rüzgârı ile Güneş",
+      "summary": "Ezop masalı",
+      "paragraphs": [
+        [
+          {
+            "target": "One day, the North Wind and the Sun had an argument.",
+            "native": "Bir gün Kuzey Rüzgârı ile Güneş tartıştı."
+          },
+          {
+            "target": "\"I am stronger than you,\" said the Wind.",
+            "native": "\"Ben senden daha güçlüyüm,\" dedi Rüzgâr."
+          },
+          {
+            "target": "\"No, I am stronger,\" answered the Sun.",
+            "native": "\"Hayır, ben daha güçlüyüm,\" diye cevap verdi Güneş."
+          },
+          {
+            "target": "They could not agree.",
+            "native": "Anlaşamadılar."
+          }
+        ],
+        [
+          {
+            "target": "Just then, they saw a traveler on the road below.",
+            "native": "Tam o sırada aşağıdaki yolda bir yolcu gördüler."
+          },
+          {
+            "target": "He was wearing a warm coat.",
+            "native": "Sırtında kalın bir palto vardı."
+          },
+          {
+            "target": "\"Let's have a contest,\" said the Sun.",
+            "native": "\"Hadi bir yarışma yapalım,\" dedi Güneş."
+          },
+          {
+            "target": "\"The one who can make him take off his coat is stronger.\"",
+            "native": "\"Adama paltosunu kim çıkarttırırsa, daha güçlü olan odur.\""
+          }
+        ],
+        [
+          {
+            "target": "The Wind went first.",
+            "native": "Önce Rüzgâr denedi."
+          },
+          {
+            "target": "He blew as hard as he could.",
+            "native": "Var gücüyle esti."
+          },
+          {
+            "target": "The cold air pulled at the man's coat.",
+            "native": "Soğuk hava adamın paltosunu çekiştirdi."
+          },
+          {
+            "target": "The Wind blew harder and harder, but the man held his coat tighter.",
+            "native": "Rüzgâr sert estikçe adam paltosuna daha da sıkı sarıldı."
+          },
+          {
+            "target": "Finally, the Wind was tired and he gave up.",
+            "native": "Sonunda Rüzgâr yoruldu ve vazgeçti."
+          }
+        ],
+        [
+          {
+            "target": "Then it was the Sun's turn.",
+            "native": "Sonra sıra Güneş'e geldi."
+          },
+          {
+            "target": "The Sun came out from behind a cloud and shone gently.",
+            "native": "Güneş bir bulutun arkasından çıktı ve tatlı tatlı parladı."
+          },
+          {
+            "target": "The air became warmer and warmer.",
+            "native": "Hava gittikçe ısındı."
+          },
+          {
+            "target": "The traveler opened his coat.",
+            "native": "Yolcu paltosunu açtı."
+          },
+          {
+            "target": "Soon he was too hot, so he took it off.",
+            "native": "Kısa süre sonra çok ısındı ve paltoyu çıkardı."
+          }
+        ],
+        [
+          {
+            "target": "The Wind had to accept that the Sun was the winner.",
+            "native": "Rüzgâr, Güneş'in kazandığını kabul etmek zorunda kaldı."
+          },
+          {
+            "target": "Kindness is often stronger than force.",
+            "native": "Nezaket çoğu zaman kaba kuvvetten daha güçlüdür."
+          }
+        ]
+      ],
+      "glossary": {
+        "north wind": "Kuzey Rüzgârı",
+        "north": "kuzey",
+        "wind": "rüzgâr",
+        "sun": "güneş",
+        "sun's turn": "Güneş'in sırası",
+        "had an argument": "tartıştı",
+        "argument": "tartışma",
+        "stronger": "daha güçlü",
+        "said": "dedi",
+        "answered": "cevap verdi",
+        "agree": "anlaşmak",
+        "could not": "-emedi",
+        "just then": "tam o sırada",
+        "saw": "gördü",
+        "traveler": "yolcu",
+        "road": "yol",
+        "below": "aşağıda",
+        "was wearing": "giyiyordu",
+        "wearing": "giymiş",
+        "warm": "sıcak, kalın",
+        "coat": "palto",
+        "let's": "hadi …-elim",
+        "contest": "yarışma",
+        "have a contest": "yarışma yapmak",
+        "make him": "onu …-dırmak",
+        "take off": "çıkarmak",
+        "went first": "önce başladı",
+        "went": "gitti",
+        "first": "önce, ilk",
+        "blew": "esti, üfledi",
+        "as hard as he could": "var gücüyle",
+        "hard": "sert",
+        "harder": "daha sert",
+        "cold": "soğuk",
+        "air": "hava",
+        "pulled at": "çekiştirdi",
+        "pulled": "çekti",
+        "man's": "adamın",
+        "tighter": "daha sıkı",
+        "held": "tuttu",
+        "finally": "sonunda",
+        "tired": "yorgun",
+        "gave up": "vazgeçti",
+        "turn": "sıra",
+        "came out": "çıktı",
+        "behind": "arkasından",
+        "cloud": "bulut",
+        "shone": "parladı",
+        "gently": "nazikçe, tatlı tatlı",
+        "became": "oldu",
+        "warmer": "daha sıcak",
+        "warmer and warmer": "gittikçe daha sıcak",
+        "opened": "açtı",
+        "soon": "kısa süre sonra",
+        "too hot": "çok sıcak",
+        "took it off": "onu çıkardı",
+        "took off": "çıkardı",
+        "had to": "zorunda kaldı",
+        "accept": "kabul etmek",
+        "winner": "kazanan",
+        "kindness": "nezaket, iyilik",
+        "force": "zor, kaba kuvvet",
+        "the one who": "… olan (kişi)",
+        "harder and harder": "gittikçe daha sert",
+        "held his coat tighter": "paltosuna daha sıkı sarıldı"
+      }
+    },
+    {
+      "id": "adult.hoca_lost_ring",
+      "profileType": "adult",
+      "band": "A2",
+      "kind": "tale",
+      "title": "Nasreddin Hodja and the Lost Ring",
+      "nativeTitle": "Nasreddin Hoca ve Kayıp Yüzük",
+      "summary": "Nasreddin Hoca fıkrası",
+      "paragraphs": [
+        [
+          {
+            "target": "One evening, Nasreddin Hodja was walking around in his garden.",
+            "native": "Bir akşam Nasreddin Hoca bahçesinde dolaşıyordu."
+          },
+          {
+            "target": "He was looking at the ground very carefully.",
+            "native": "Yere çok dikkatle bakıyordu."
+          },
+          {
+            "target": "His neighbor saw him and came over.",
+            "native": "Komşusu onu gördü ve yanına geldi."
+          },
+          {
+            "target": "\"Hodja, what are you looking for?\" he asked.",
+            "native": "\"Hocam, ne arıyorsun?\" diye sordu."
+          },
+          {
+            "target": "\"I lost my ring,\" said Hodja.",
+            "native": "\"Yüzüğümü kaybettim,\" dedi Hoca."
+          }
+        ],
+        [
+          {
+            "target": "\"Don't worry, I am going to help you,\" said the neighbor.",
+            "native": "\"Merak etme, sana yardım edeceğim,\" dedi komşu."
+          },
+          {
+            "target": "Soon, more neighbors came to help.",
+            "native": "Kısa sürede başka komşular da yardıma geldi."
+          },
+          {
+            "target": "They searched under the trees and between the flowers.",
+            "native": "Ağaçların altında ve çiçeklerin arasında aradılar."
+          },
+          {
+            "target": "They looked for a long time, but they found nothing.",
+            "native": "Uzun süre baktılar ama hiçbir şey bulamadılar."
+          }
+        ],
+        [
+          {
+            "target": "At last, one neighbor asked a better question.",
+            "native": "Sonunda komşulardan biri daha akıllıca bir soru sordu."
+          },
+          {
+            "target": "\"Hodja, where exactly did you lose the ring?\"",
+            "native": "\"Hocam, yüzüğü tam olarak nerede kaybettin?\""
+          },
+          {
+            "target": "\"In the house,\" answered Hodja calmly.",
+            "native": "\"Evde,\" diye cevap verdi Hoca sakin sakin."
+          },
+          {
+            "target": "Everyone stopped and looked at him.",
+            "native": "Herkes durdu ve ona baktı."
+          },
+          {
+            "target": "\"In the house? Then why are we looking in the garden?\"",
+            "native": "\"Evde mi? O zaman neden bahçede arıyoruz?\""
+          }
+        ],
+        [
+          {
+            "target": "Hodja pointed at his house.",
+            "native": "Hoca evini gösterdi."
+          },
+          {
+            "target": "\"It is very dark in there,\" he said.",
+            "native": "\"İçerisi çok karanlık,\" dedi."
+          },
+          {
+            "target": "\"The garden is much brighter than the house.\"",
+            "native": "\"Bahçe evden çok daha aydınlık.\""
+          },
+          {
+            "target": "\"So it is easier to look here!\"",
+            "native": "\"Bu yüzden burada aramak daha kolay!\""
+          }
+        ],
+        [
+          {
+            "target": "The neighbors laughed and went home.",
+            "native": "Komşular gülüştü ve evlerine döndü."
+          },
+          {
+            "target": "Sometimes we look for answers in the easy place, not the right one.",
+            "native": "Bazen cevapları doğru yerde değil, kolay yerde ararız."
+          }
+        ]
+      ],
+      "glossary": {
+        "nasreddin": "Nasreddin",
+        "evening": "akşam",
+        "was walking around": "dolaşıyordu",
+        "walking around": "dolaşmak",
+        "garden": "bahçe",
+        "was looking": "bakıyordu",
+        "looking at": "bakmak",
+        "ground": "yer, zemin",
+        "carefully": "dikkatle",
+        "neighbor": "komşu",
+        "neighbors": "komşular",
+        "saw": "gördü",
+        "came over": "yanına geldi",
+        "came": "geldi",
+        "looking for": "aramak",
+        "look for": "aramak",
+        "looked for": "aradı",
+        "asked": "sordu",
+        "lost": "kaybetti",
+        "lose": "kaybetmek",
+        "ring": "yüzük",
+        "said": "dedi",
+        "don't worry": "merak etme, endişelenme",
+        "worry": "endişelenmek",
+        "am going to": "-eceğim",
+        "going to": "-ecek",
+        "help": "yardım etmek; yardım",
+        "searched": "aradı",
+        "trees": "ağaçlar",
+        "flowers": "çiçekler",
+        "between": "arasında",
+        "for a long time": "uzun süre",
+        "long": "uzun",
+        "time": "süre, zaman",
+        "found": "buldu",
+        "at last": "sonunda",
+        "better": "daha iyi",
+        "question": "soru",
+        "exactly": "tam olarak",
+        "house": "ev",
+        "answered": "cevap verdi",
+        "calmly": "sakin sakin",
+        "everyone": "herkes",
+        "stopped": "durdu",
+        "looked at": "baktı",
+        "looked": "baktı",
+        "pointed at": "gösterdi, işaret etti",
+        "pointed": "işaret etti",
+        "dark": "karanlık",
+        "in there": "içeride",
+        "much": "çok (daha)",
+        "easier": "daha kolay",
+        "look": "bakmak, aramak",
+        "laughed": "güldü",
+        "went home": "eve döndü",
+        "answers": "cevaplar",
+        "easy": "kolay",
+        "place": "yer",
+        "right": "doğru",
+        "brighter": "daha aydınlık",
+        "hodja": "Hoca (Nasreddin Hoca)"
+      }
+    },
+    {
+      "id": "adult.coffee",
+      "profileType": "adult",
+      "band": "A2",
+      "kind": "article",
+      "title": "Coffee: From Ethiopia to the World",
+      "nativeTitle": "Kahve: Etiyopya'dan Dünyaya",
+      "summary": "Makale · Yemek ve içecek",
+      "paragraphs": [
+        [
+          {
+            "target": "Coffee is one of the most popular drinks in the world.",
+            "native": "Kahve dünyanın en sevilen içeceklerinden biridir."
+          },
+          {
+            "target": "But where did it come from?",
+            "native": "Peki nereden geldi?"
+          }
+        ],
+        [
+          {
+            "target": "Coffee plants first grew in the forests of Ethiopia.",
+            "native": "Kahve bitkisi ilk olarak Etiyopya'nın ormanlarında yetişti."
+          },
+          {
+            "target": "There is an old story about a goat herder called Kaldi.",
+            "native": "Kaldi adında bir keçi çobanıyla ilgili eski bir hikâye vardır."
+          },
+          {
+            "target": "One day, his goats ate red berries from a small tree.",
+            "native": "Bir gün keçileri küçük bir ağaçtan kırmızı meyveler yedi."
+          },
+          {
+            "target": "After that, they were full of energy and danced all night.",
+            "native": "Ondan sonra enerjiyle doldular ve bütün gece oynayıp zıpladılar."
+          },
+          {
+            "target": "Nobody knows if this story is true.",
+            "native": "Bu hikâyenin doğru olup olmadığını kimse bilmiyor."
+          }
+        ],
+        [
+          {
+            "target": "Later, people in Yemen started to make a hot drink from coffee beans.",
+            "native": "Daha sonra Yemen'deki insanlar kahve çekirdeklerinden sıcak bir içecek yapmaya başladı."
+          },
+          {
+            "target": "It helped them to stay awake during long night prayers.",
+            "native": "Bu, uzun gece ibadetlerinde uyanık kalmalarına yardım etti."
+          },
+          {
+            "target": "From Yemen, coffee traveled to Mecca, Cairo and Istanbul.",
+            "native": "Kahve Yemen'den Mekke'ye, Kahire'ye ve İstanbul'a ulaştı."
+          }
+        ],
+        [
+          {
+            "target": "The first coffee houses in Istanbul opened in the sixteenth century.",
+            "native": "İstanbul'daki ilk kahvehaneler on altıncı yüzyılda açıldı."
+          },
+          {
+            "target": "People went there to talk, read, play games and listen to stories.",
+            "native": "İnsanlar oraya sohbet etmeye, okumaya, oyun oynamaya ve hikâye dinlemeye giderdi."
+          },
+          {
+            "target": "People cook Turkish coffee slowly in a small pot called a cezve.",
+            "native": "Türk kahvesi cezve denilen küçük bir kapta yavaş yavaş pişirilir."
+          },
+          {
+            "target": "It is thicker and stronger than filter coffee.",
+            "native": "Filtre kahveden daha koyu ve daha serttir."
+          }
+        ],
+        [
+          {
+            "target": "In the seventeenth century, coffee arrived in Europe.",
+            "native": "On yedinci yüzyılda kahve Avrupa'ya ulaştı."
+          },
+          {
+            "target": "Today, people drink billions of cups of coffee every day.",
+            "native": "Bugün insanlar her gün milyarlarca fincan kahve içiyor."
+          },
+          {
+            "target": "Coffee now grows in many warm countries, from Brazil to Vietnam.",
+            "native": "Kahve artık Brezilya'dan Vietnam'a kadar pek çok sıcak ülkede yetişiyor."
+          },
+          {
+            "target": "Are you going to have a cup today?",
+            "native": "Bugün bir fincan içecek misin?"
+          }
+        ]
+      ],
+      "glossary": {
+        "coffee": "kahve",
+        "most popular": "en sevilen, en popüler",
+        "popular": "popüler, sevilen",
+        "drinks": "içecekler",
+        "drink": "içecek; içmek",
+        "world": "dünya",
+        "come from": "-den gelmek",
+        "plants": "bitkiler",
+        "first": "ilk olarak",
+        "grew": "yetişti",
+        "grows": "yetişir",
+        "forests": "ormanlar",
+        "ethiopia": "Etiyopya",
+        "old": "eski",
+        "story": "hikâye",
+        "stories": "hikâyeler",
+        "goat herder": "keçi çobanı",
+        "goat": "keçi",
+        "goats": "keçiler",
+        "herder": "çoban",
+        "called": "adında, denilen",
+        "kaldi": "Kaldi",
+        "ate": "yedi",
+        "red": "kırmızı",
+        "berries": "küçük meyveler",
+        "small": "küçük",
+        "tree": "ağaç",
+        "after that": "ondan sonra",
+        "full of energy": "enerji dolu",
+        "full": "dolu",
+        "energy": "enerji",
+        "danced": "dans etti",
+        "all night": "bütün gece",
+        "nobody": "kimse",
+        "knows": "bilir",
+        "true": "doğru, gerçek",
+        "later": "daha sonra",
+        "people": "insanlar",
+        "yemen": "Yemen",
+        "started": "başladı",
+        "make": "yapmak",
+        "hot": "sıcak",
+        "beans": "çekirdekler",
+        "coffee beans": "kahve çekirdekleri",
+        "helped": "yardım etti",
+        "stay awake": "uyanık kalmak",
+        "awake": "uyanık",
+        "during": "sırasında",
+        "night": "gece",
+        "prayers": "ibadetler, dualar",
+        "traveled": "yolculuk etti, ulaştı",
+        "mecca": "Mekke",
+        "cairo": "Kahire",
+        "istanbul": "İstanbul",
+        "coffee houses": "kahvehaneler",
+        "houses": "evler",
+        "opened": "açıldı",
+        "sixteenth": "on altıncı",
+        "century": "yüzyıl",
+        "went": "gitti",
+        "talk": "sohbet etmek, konuşmak",
+        "read": "okumak",
+        "play games": "oyun oynamak",
+        "games": "oyunlar",
+        "listen to": "dinlemek",
+        "cook": "pişirmek",
+        "turkish": "Türk",
+        "turkish coffee": "Türk kahvesi",
+        "slowly": "yavaşça",
+        "pot": "kap",
+        "cezve": "cezve",
+        "thicker": "daha koyu, daha kıvamlı",
+        "stronger": "daha sert, daha güçlü",
+        "filter coffee": "filtre kahve",
+        "filter": "filtre",
+        "seventeenth": "on yedinci",
+        "arrived": "ulaştı, vardı",
+        "europe": "Avrupa",
+        "today": "bugün",
+        "billions": "milyarlarca",
+        "cups": "fincanlar",
+        "cup": "fincan",
+        "every day": "her gün",
+        "warm": "sıcak",
+        "countries": "ülkeler",
+        "brazil": "Brezilya",
+        "vietnam": "Vietnam",
+        "are you going to": "…-ecek misin",
+        "have a cup": "bir fincan içmek"
+      }
+    },
+    {
+      "id": "adult.how_bees_talk",
+      "profileType": "adult",
+      "band": "A2",
+      "kind": "article",
+      "title": "How Bees Talk",
+      "nativeTitle": "Arılar Nasıl Konuşur?",
+      "summary": "Makale · Hayvanlar",
+      "paragraphs": [
+        [
+          {
+            "target": "Honeybees live together in large groups called colonies.",
+            "native": "Bal arıları koloni denen büyük gruplar hâlinde birlikte yaşar."
+          },
+          {
+            "target": "One colony can have tens of thousands of bees.",
+            "native": "Bir kolonide on binlerce arı olabilir."
+          },
+          {
+            "target": "Bees cannot speak, but they can share information.",
+            "native": "Arılar konuşamaz ama bilgi paylaşabilirler."
+          },
+          {
+            "target": "They do this with a special dance.",
+            "native": "Bunu özel bir dansla yaparlar."
+          }
+        ],
+        [
+          {
+            "target": "When a bee finds good flowers, she flies back to the hive.",
+            "native": "Bir arı güzel çiçekler bulduğunda kovana geri uçar."
+          },
+          {
+            "target": "Then she dances on the honeycomb inside the hive.",
+            "native": "Sonra kovanın içindeki peteğin üzerinde dans eder."
+          },
+          {
+            "target": "The other bees stand close and follow her movements.",
+            "native": "Diğer arılar yakınında durur ve hareketlerini takip eder."
+          }
+        ],
+        [
+          {
+            "target": "If the flowers are near, she does a round dance.",
+            "native": "Çiçekler yakınsa daire şeklinde bir dans yapar."
+          },
+          {
+            "target": "She simply turns in small circles.",
+            "native": "Sadece küçük daireler çizerek döner."
+          },
+          {
+            "target": "If the flowers are farther away, she does a waggle dance.",
+            "native": "Çiçekler daha uzaktaysa \"sallanma dansı\" yapar."
+          },
+          {
+            "target": "She walks in a straight line and shakes her body.",
+            "native": "Düz bir çizgide yürür ve vücudunu iki yana sallar."
+          }
+        ],
+        [
+          {
+            "target": "The direction of the line shows the direction of the flowers.",
+            "native": "Çizginin yönü çiçeklerin yönünü gösterir."
+          },
+          {
+            "target": "The bees use the sun to understand this direction.",
+            "native": "Arılar bu yönü anlamak için güneşi kullanır."
+          },
+          {
+            "target": "A longer dance means that the flowers are farther away.",
+            "native": "Daha uzun bir dans, çiçeklerin daha uzakta olduğu anlamına gelir."
+          }
+        ],
+        [
+          {
+            "target": "An Austrian scientist, Karl von Frisch, studied this dance for many years.",
+            "native": "Avusturyalı bilim insanı Karl von Frisch bu dansı yıllarca inceledi."
+          },
+          {
+            "target": "He won a Nobel Prize for his work in 1973.",
+            "native": "1973'te bu çalışmasıyla Nobel Ödülü kazandı."
+          },
+          {
+            "target": "Next time you see a bee, remember that she is a good dancer!",
+            "native": "Bir dahaki sefere bir arı gördüğünde, onun iyi bir dansçı olduğunu hatırla!"
+          }
+        ]
+      ],
+      "glossary": {
+        "honeybees": "bal arıları",
+        "bees": "arılar",
+        "bee": "arı",
+        "live": "yaşamak",
+        "together": "birlikte",
+        "large": "büyük",
+        "groups": "gruplar",
+        "called": "denen, adı verilen",
+        "colonies": "koloniler",
+        "colony": "koloni",
+        "tens of thousands": "on binlerce",
+        "tens": "onlarca",
+        "thousands": "binlerce",
+        "cannot": "-emez",
+        "speak": "konuşmak",
+        "share": "paylaşmak",
+        "information": "bilgi",
+        "special": "özel",
+        "dance": "dans",
+        "dances": "dans eder",
+        "finds": "bulur",
+        "good": "iyi, güzel",
+        "flowers": "çiçekler",
+        "flies back": "geri uçar",
+        "flies": "uçar",
+        "hive": "kovan",
+        "honeycomb": "petek",
+        "inside": "içinde",
+        "stand": "durmak",
+        "close": "yakın",
+        "follow": "takip etmek",
+        "movements": "hareketler",
+        "near": "yakın",
+        "round dance": "daire dansı",
+        "round": "yuvarlak",
+        "simply": "sadece",
+        "turns": "döner",
+        "circles": "daireler",
+        "farther away": "daha uzakta",
+        "farther": "daha uzak",
+        "away": "uzakta",
+        "waggle dance": "sallanma dansı",
+        "waggle": "sallanma",
+        "walks": "yürür",
+        "straight": "düz",
+        "line": "çizgi",
+        "shakes": "sallar",
+        "body": "vücut",
+        "direction": "yön",
+        "shows": "gösterir",
+        "use": "kullanmak",
+        "sun": "güneş",
+        "understand": "anlamak",
+        "longer": "daha uzun",
+        "means": "anlamına gelir",
+        "austrian": "Avusturyalı",
+        "scientist": "bilim insanı",
+        "karl": "Karl",
+        "von": "von",
+        "frisch": "Frisch",
+        "studied": "inceledi",
+        "years": "yıllar",
+        "won": "kazandı",
+        "nobel prize": "Nobel Ödülü",
+        "nobel": "Nobel",
+        "prize": "ödül",
+        "work": "çalışma",
+        "next time": "bir dahaki sefere",
+        "see": "görmek",
+        "remember": "hatırlamak",
+        "dancer": "dansçı"
+      }
+    },
+    {
+      "id": "adult.emperors_new_clothes",
+      "profileType": "adult",
+      "band": "B1",
+      "kind": "tale",
+      "title": "The Emperor's New Clothes",
+      "nativeTitle": "İmparatorun Yeni Giysileri",
+      "summary": "Hans Christian Andersen masalı",
+      "paragraphs": [
+        [
+          {
+            "target": "Many years ago, there was an emperor who loved new clothes more than anything else.",
+            "native": "Yıllar önce, yeni giysileri her şeyden çok seven bir imparator vardı."
+          },
+          {
+            "target": "He changed his outfit every hour and spent all his money on fine fabrics.",
+            "native": "Her saat kıyafetini değiştirir, bütün parasını kaliteli kumaşlara harcardı."
+          },
+          {
+            "target": "One day, two strangers arrived in the city and said they were weavers.",
+            "native": "Bir gün şehre iki yabancı geldi ve dokumacı olduklarını söyledi."
+          }
+        ],
+        [
+          {
+            "target": "\"We can make the most beautiful cloth in the world,\" they told the emperor.",
+            "native": "\"Dünyanın en güzel kumaşını dokuyabiliriz,\" dediler imparatora."
+          },
+          {
+            "target": "\"It also has a special quality.\"",
+            "native": "\"Üstelik özel bir niteliği var.\""
+          },
+          {
+            "target": "\"Anyone who is foolish or bad at their job cannot see it.\"",
+            "native": "\"Aptal olan ya da işini kötü yapan biri onu göremez.\""
+          },
+          {
+            "target": "The emperor was delighted and paid them a large amount of gold.",
+            "native": "İmparator çok sevindi ve onlara bol miktarda altın ödedi."
+          },
+          {
+            "target": "\"If I wear these clothes, I will find out who is clever and who is not,\" he thought.",
+            "native": "\"Bu giysileri giyersem, kimin akıllı kimin akılsız olduğunu öğrenirim,\" diye düşündü."
+          }
+        ],
+        [
+          {
+            "target": "The two men set up their looms and pretended to work day and night.",
+            "native": "İki adam tezgâhlarını kurdu ve gece gündüz çalışıyormuş gibi yaptı."
+          },
+          {
+            "target": "But the looms were completely empty.",
+            "native": "Ama tezgâhlar bomboştu."
+          },
+          {
+            "target": "The emperor sent his oldest minister to see how the work was going.",
+            "native": "İmparator, işin nasıl gittiğini görmek için en yaşlı bakanını gönderdi."
+          },
+          {
+            "target": "The minister saw nothing, but he was afraid that people would think he was a fool.",
+            "native": "Bakan hiçbir şey göremedi ama insanların onu aptal sanmasından korktu."
+          },
+          {
+            "target": "\"It's wonderful!\" he said, and he praised the colors and the patterns.",
+            "native": "\"Harika!\" dedi ve renkleri, desenleri övdü."
+          }
+        ],
+        [
+          {
+            "target": "Soon the whole city had heard about the magic cloth.",
+            "native": "Kısa sürede bütün şehir sihirli kumaşı duymuştu."
+          },
+          {
+            "target": "Finally, the weavers announced that the new clothes were ready.",
+            "native": "Sonunda dokumacılar yeni giysilerin hazır olduğunu duyurdu."
+          },
+          {
+            "target": "The emperor could not see anything either, but he did not want to admit it.",
+            "native": "İmparator da hiçbir şey göremiyordu ama bunu kabul etmek istemedi."
+          },
+          {
+            "target": "He took off his own clothes, and the men pretended to dress him.",
+            "native": "Kendi giysilerini çıkardı, adamlar da onu giydiriyormuş gibi yaptı."
+          }
+        ],
+        [
+          {
+            "target": "Then the emperor walked through the streets in a grand procession.",
+            "native": "Sonra imparator görkemli bir alayla sokaklarda yürüdü."
+          },
+          {
+            "target": "Everyone cheered and admired his new clothes, because nobody wanted to look stupid.",
+            "native": "Herkes alkışladı ve yeni giysilerine hayran kaldı, çünkü kimse aptal görünmek istemiyordu."
+          },
+          {
+            "target": "Suddenly, a small child shouted, \"But he isn't wearing anything!\"",
+            "native": "Birden küçük bir çocuk bağırdı: \"Ama üstünde hiçbir şey yok ki!\""
+          },
+          {
+            "target": "People started to whisper, and soon the whole crowd was laughing.",
+            "native": "İnsanlar fısıldaşmaya başladı ve kısa sürede bütün kalabalık gülüyordu."
+          },
+          {
+            "target": "The emperor knew they were right, but he kept walking proudly until the end.",
+            "native": "İmparator haklı olduklarını biliyordu ama sonuna kadar gururla yürümeye devam etti."
+          }
+        ]
+      ],
+      "glossary": {
+        "emperor": "imparator",
+        "emperor's": "imparatorun",
+        "years ago": "yıllar önce",
+        "loved": "severdi",
+        "clothes": "giysiler",
+        "more than anything else": "her şeyden çok",
+        "anything else": "başka her şey",
+        "changed": "değiştirdi",
+        "outfit": "kıyafet",
+        "every hour": "her saat",
+        "hour": "saat",
+        "spent": "harcadı",
+        "money": "para",
+        "fine": "kaliteli, ince",
+        "fabrics": "kumaşlar",
+        "strangers": "yabancılar",
+        "arrived": "geldi, vardı",
+        "city": "şehir",
+        "weavers": "dokumacılar",
+        "most beautiful": "en güzel",
+        "beautiful": "güzel",
+        "cloth": "kumaş",
+        "world": "dünya",
+        "told": "söyledi",
+        "special": "özel",
+        "quality": "nitelik, özellik",
+        "anyone": "herhangi biri",
+        "foolish": "aptal, akılsız",
+        "bad at": "…-de kötü",
+        "job": "iş",
+        "delighted": "çok sevinçli",
+        "paid": "ödedi",
+        "large amount": "büyük miktar",
+        "amount": "miktar",
+        "gold": "altın",
+        "wear": "giymek",
+        "find out": "öğrenmek, ortaya çıkarmak",
+        "clever": "akıllı",
+        "thought": "düşündü",
+        "set up": "kurdu",
+        "looms": "dokuma tezgâhları",
+        "pretended": "-miş gibi yaptı",
+        "pretended to": "…-iyormuş gibi yaptı",
+        "day and night": "gece gündüz",
+        "completely": "tamamen",
+        "empty": "boş",
+        "sent": "gönderdi",
+        "oldest": "en yaşlı",
+        "minister": "bakan",
+        "how the work was going": "işin nasıl gittiği",
+        "saw": "gördü",
+        "afraid": "korkmuş",
+        "was afraid": "korktu",
+        "fool": "aptal",
+        "wonderful": "harika",
+        "praised": "övdü",
+        "colors": "renkler",
+        "patterns": "desenler",
+        "whole": "bütün",
+        "had heard": "duymuştu",
+        "magic": "sihirli",
+        "finally": "sonunda",
+        "announced": "duyurdu",
+        "ready": "hazır",
+        "either": "de, da (olumsuz)",
+        "want": "istemek",
+        "admit": "kabul etmek, itiraf etmek",
+        "took off": "çıkardı",
+        "own": "kendi",
+        "dress": "giydirmek",
+        "walked through": "içinden yürüdü",
+        "streets": "sokaklar",
+        "grand": "görkemli",
+        "procession": "tören alayı",
+        "everyone": "herkes",
+        "cheered": "alkışladı, tezahürat yaptı",
+        "admired": "hayran kaldı",
+        "nobody": "kimse",
+        "look stupid": "aptal görünmek",
+        "stupid": "aptal",
+        "suddenly": "birden",
+        "child": "çocuk",
+        "shouted": "bağırdı",
+        "isn't wearing anything": "üstünde hiçbir şey yok",
+        "wearing": "giyiyor",
+        "started": "başladı",
+        "whisper": "fısıldaşmak",
+        "crowd": "kalabalık",
+        "laughing": "gülüyor",
+        "knew": "biliyordu",
+        "right": "haklı",
+        "kept walking": "yürümeye devam etti",
+        "kept": "devam etti",
+        "proudly": "gururla",
+        "else": "başka",
+        "cannot": "-emez",
+        "set": "kurmak",
+        "look": "görünmek",
+        "until the end": "sonuna kadar",
+        "could not": "-emedi"
+      }
+    },
+    {
+      "id": "adult.golden_goose",
+      "profileType": "adult",
+      "band": "B1",
+      "kind": "tale",
+      "title": "The Golden Goose",
+      "nativeTitle": "Altın Kaz",
+      "summary": "Grimm Kardeşler masalı",
+      "paragraphs": [
+        [
+          {
+            "target": "There was once a man who had three sons.",
+            "native": "Bir zamanlar üç oğlu olan bir adam vardı."
+          },
+          {
+            "target": "Everyone laughed at the youngest son and called him a fool.",
+            "native": "Herkes en küçük oğulla alay eder, ona aptal derdi."
+          },
+          {
+            "target": "One day, the eldest son went into the forest to cut wood.",
+            "native": "Bir gün en büyük oğul odun kesmek için ormana gitti."
+          },
+          {
+            "target": "His mother gave him a cake and something to drink.",
+            "native": "Annesi ona bir kek ve içecek bir şey verdi."
+          }
+        ],
+        [
+          {
+            "target": "In the forest, a little gray old man asked him for some food.",
+            "native": "Ormanda kır saçlı, ufak tefek yaşlı bir adam ondan biraz yiyecek istedi."
+          },
+          {
+            "target": "\"If I give you my food, I won't have enough for myself,\" the son said.",
+            "native": "\"Yiyeceğimi sana verirsem kendime yetecek kadar kalmaz,\" dedi oğul."
+          },
+          {
+            "target": "Soon after that, he hurt his arm with the axe and had to go home.",
+            "native": "Kısa süre sonra baltayla kolunu yaraladı ve eve dönmek zorunda kaldı."
+          },
+          {
+            "target": "The same thing happened to the second son.",
+            "native": "Aynı şey ikinci oğlun da başına geldi."
+          }
+        ],
+        [
+          {
+            "target": "Finally, the youngest son asked to go.",
+            "native": "Sonunda en küçük oğul da gitmek istedi."
+          },
+          {
+            "target": "His mother gave him only some dry bread and water.",
+            "native": "Annesi ona sadece biraz kuru ekmek ve su verdi."
+          },
+          {
+            "target": "When the little old man appeared, the young man happily shared everything he had.",
+            "native": "Ufak tefek yaşlı adam ortaya çıkınca genç adam elindeki her şeyi seve seve paylaştı."
+          },
+          {
+            "target": "\"You have a good heart,\" said the old man, \"so I will give you a gift.\"",
+            "native": "\"İyi bir kalbin var,\" dedi yaşlı adam, \"bu yüzden sana bir hediye vereceğim.\""
+          },
+          {
+            "target": "\"Cut down that old tree, and you will find something at its roots.\"",
+            "native": "\"Şu yaşlı ağacı kes, köklerinde bir şey bulacaksın.\""
+          }
+        ],
+        [
+          {
+            "target": "Among the roots, he found a goose with feathers of pure gold.",
+            "native": "Köklerin arasında saf altından tüyleri olan bir kaz buldu."
+          },
+          {
+            "target": "He took the goose and stopped at an inn for the night.",
+            "native": "Kazı aldı ve geceyi geçirmek için bir hana uğradı."
+          },
+          {
+            "target": "The innkeeper's three daughters each wanted a golden feather.",
+            "native": "Hancının üç kızının her biri altın bir tüy istedi."
+          },
+          {
+            "target": "But as soon as the first girl touched the goose, her hand stuck to it.",
+            "native": "Ama ilk kız kaza dokunur dokunmaz eli ona yapıştı."
+          },
+          {
+            "target": "Her sisters tried to pull her away, and they got stuck too.",
+            "native": "Kız kardeşleri onu çekip ayırmaya çalıştı, onlar da yapışıp kaldı."
+          }
+        ],
+        [
+          {
+            "target": "The next morning, the young man walked on with the goose under his arm.",
+            "native": "Ertesi sabah genç adam kazı koltuğunun altına alıp yoluna devam etti."
+          },
+          {
+            "target": "A priest, his helper and two farmers tried to help, and they all got stuck as well.",
+            "native": "Bir papaz, zangocu ve iki çiftçi yardım etmeye çalıştı, onlar da yapışıp kaldı."
+          }
+        ],
+        [
+          {
+            "target": "In that country lived a princess who had never laughed in her life.",
+            "native": "O ülkede hayatında hiç gülmemiş bir prenses yaşıyordu."
+          },
+          {
+            "target": "The king had promised that whoever made her laugh could marry her.",
+            "native": "Kral, onu güldüren kişinin onunla evlenebileceğini vaat etmişti."
+          },
+          {
+            "target": "When she saw the long, strange line of people running after the goose, she laughed and laughed.",
+            "native": "Kazın peşinden koşan uzun, tuhaf insan dizisini görünce gülmekten kırıldı."
+          }
+        ],
+        [
+          {
+            "target": "The king gave him a few more hard tasks first.",
+            "native": "Kral önce ona birkaç zor görev daha verdi."
+          },
+          {
+            "target": "With the little old man's help, he completed every one.",
+            "native": "Ufak tefek yaşlı adamın yardımıyla hepsini başardı."
+          },
+          {
+            "target": "In the end, he married the princess and one day became king himself.",
+            "native": "Sonunda prensesle evlendi ve bir gün kendisi de kral oldu."
+          }
+        ]
+      ],
+      "glossary": {
+        "golden": "altın",
+        "goose": "kaz",
+        "there was once": "bir zamanlar … vardı",
+        "once": "bir zamanlar",
+        "three": "üç",
+        "sons": "oğullar",
+        "son": "oğul",
+        "everyone": "herkes",
+        "laughed at": "alay etti",
+        "laughed": "güldü",
+        "youngest": "en küçük",
+        "called him a fool": "ona aptal dedi",
+        "called": "dedi, çağırdı",
+        "fool": "aptal",
+        "eldest": "en büyük",
+        "went": "gitti",
+        "forest": "orman",
+        "cut wood": "odun kesmek",
+        "cut": "kesmek",
+        "wood": "odun",
+        "mother": "anne",
+        "gave": "verdi",
+        "cake": "kek",
+        "something to drink": "içecek bir şey",
+        "drink": "içmek",
+        "little": "ufak tefek, küçük",
+        "old man": "yaşlı adam",
+        "old": "yaşlı; eski",
+        "asked him for": "ondan istedi",
+        "asked": "sordu; istedi",
+        "asked to go": "gitmek istedi",
+        "food": "yiyecek",
+        "give": "vermek",
+        "won't": "-meyecek",
+        "enough": "yeterli",
+        "myself": "kendim",
+        "soon after that": "kısa süre sonra",
+        "hurt": "yaraladı, incitti",
+        "arm": "kol",
+        "axe": "balta",
+        "had to": "zorunda kaldı",
+        "go home": "eve gitmek",
+        "same": "aynı",
+        "happened to": "başına geldi",
+        "happened": "oldu",
+        "second": "ikinci",
+        "finally": "sonunda",
+        "only": "sadece",
+        "dry": "kuru",
+        "bread": "ekmek",
+        "water": "su",
+        "appeared": "ortaya çıktı",
+        "young man": "genç adam",
+        "young": "genç",
+        "happily": "seve seve, mutlulukla",
+        "shared": "paylaştı",
+        "everything he had": "elindeki her şey",
+        "good heart": "iyi kalp",
+        "heart": "kalp",
+        "gift": "hediye",
+        "cut down": "kesip devirmek",
+        "tree": "ağaç",
+        "find": "bulmak",
+        "roots": "kökler",
+        "among": "arasında",
+        "found": "buldu",
+        "feathers": "tüyler",
+        "feather": "tüy",
+        "pure": "saf",
+        "gold": "altın",
+        "took": "aldı",
+        "stopped at": "uğradı",
+        "inn": "han",
+        "for the night": "geceyi geçirmek için",
+        "night": "gece",
+        "innkeeper's": "hancının",
+        "innkeeper": "hancı",
+        "daughters": "kızlar",
+        "each": "her biri",
+        "wanted": "istedi",
+        "as soon as": "…-ir …-mez",
+        "girl": "kız",
+        "touched": "dokundu",
+        "hand": "el",
+        "stuck to": "yapıştı",
+        "stuck": "yapışmış",
+        "sisters": "kız kardeşler",
+        "tried": "çalıştı, denedi",
+        "pull her away": "onu çekip ayırmak",
+        "pull": "çekmek",
+        "got stuck": "yapışıp kaldı",
+        "next morning": "ertesi sabah",
+        "the next morning": "ertesi sabah",
+        "morning": "sabah",
+        "walked on": "yürümeye devam etti",
+        "under his arm": "koltuğunun altında",
+        "priest": "papaz",
+        "helper": "yardımcı (burada: zangoç)",
+        "farmers": "çiftçiler",
+        "help": "yardım; yardım etmek",
+        "as well": "de, da",
+        "country": "ülke",
+        "lived": "yaşıyordu, yaşadı",
+        "princess": "prenses",
+        "had never laughed": "hiç gülmemişti",
+        "life": "hayat",
+        "king": "kral",
+        "had promised": "vaat etmişti",
+        "promised": "söz verdi",
+        "whoever": "kim … ise",
+        "made her laugh": "onu güldürdü",
+        "laugh": "gülmek",
+        "marry": "evlenmek",
+        "saw": "gördü",
+        "long": "uzun",
+        "strange": "tuhaf",
+        "line": "dizi, sıra",
+        "people": "insanlar",
+        "running after": "peşinden koşan",
+        "running": "koşan",
+        "laughed and laughed": "gülmekten kırıldı",
+        "a few": "birkaç",
+        "hard": "zor",
+        "tasks": "görevler",
+        "first": "önce",
+        "man's": "adamın",
+        "completed": "tamamladı, başardı",
+        "every one": "her birini",
+        "in the end": "sonunda",
+        "married": "evlendi",
+        "became": "oldu",
+        "himself": "kendisi",
+        "thing": "şey",
+        "gray": "kır saçlı, gri"
+      }
+    },
+    {
+      "id": "adult.history_of_paper",
+      "profileType": "adult",
+      "band": "B1",
+      "kind": "article",
+      "title": "The History of Paper",
+      "nativeTitle": "Kâğıdın Tarihi",
+      "summary": "Makale · İcatlar",
+      "paragraphs": [
+        [
+          {
+            "target": "Paper is so common today that we rarely think about it.",
+            "native": "Kâğıt bugün o kadar yaygın ki onu nadiren düşünürüz."
+          },
+          {
+            "target": "Yet for most of human history, people wrote on other materials.",
+            "native": "Oysa insanlık tarihinin büyük bölümünde insanlar başka malzemelere yazdı."
+          },
+          {
+            "target": "In Mesopotamia, they pressed signs into clay tablets.",
+            "native": "Mezopotamya'da işaretleri kil tabletlere bastırarak yazıyorlardı."
+          },
+          {
+            "target": "The ancient Egyptians used papyrus, which was made from a plant that grows along the Nile.",
+            "native": "Eski Mısırlılar, Nil kıyısında yetişen bir bitkiden yapılan papirüsü kullanırdı."
+          }
+        ],
+        [
+          {
+            "target": "Other people wrote on parchment, which was made from animal skin.",
+            "native": "Başkaları hayvan derisinden yapılan parşömene yazıyordu."
+          },
+          {
+            "target": "The word 'parchment' comes from Pergamon, an ancient city at today's Bergama in Türkiye.",
+            "native": "\"Parşömen\" kelimesi, Türkiye'de bugünkü Bergama'daki antik kent Pergamon'un adından gelir."
+          },
+          {
+            "target": "Both materials were expensive and took a long time to prepare.",
+            "native": "Her iki malzeme de pahalıydı ve hazırlanması uzun sürüyordu."
+          }
+        ],
+        [
+          {
+            "target": "Paper was invented in China about two thousand years ago.",
+            "native": "Kâğıt yaklaşık iki bin yıl önce Çin'de icat edildi."
+          },
+          {
+            "target": "Chinese tradition says that an official called Cai Lun improved the method around the year 105.",
+            "native": "Çin geleneğine göre Cai Lun adlı bir devlet memuru, 105 yılı civarında bu yöntemi geliştirdi."
+          },
+          {
+            "target": "He mixed tree bark, old cloth and fishing nets with water.",
+            "native": "Ağaç kabuğunu, eski bezleri ve balık ağlarını suyla karıştırdı."
+          },
+          {
+            "target": "The mixture was spread on a screen and left to dry in thin sheets.",
+            "native": "Karışım bir elek üzerine yayıldı ve ince tabakalar hâlinde kurumaya bırakıldı."
+          }
+        ],
+        [
+          {
+            "target": "For several centuries, papermaking stayed in East Asia.",
+            "native": "Kâğıt yapımı birkaç yüzyıl boyunca Doğu Asya'da kaldı."
+          },
+          {
+            "target": "In the eighth century, it reached Samarkand in Central Asia.",
+            "native": "Sekizinci yüzyılda Orta Asya'daki Semerkant'a ulaştı."
+          },
+          {
+            "target": "Soon there were paper mills in Baghdad, and books became cheaper and more common.",
+            "native": "Kısa süre sonra Bağdat'ta kâğıt imalathaneleri kuruldu; kitaplar ucuzlayıp yaygınlaştı."
+          },
+          {
+            "target": "From the Islamic world, paper traveled to Spain and then to the rest of Europe.",
+            "native": "Kâğıt İslam dünyasından İspanya'ya, oradan da Avrupa'nın geri kalanına yayıldı."
+          }
+        ],
+        [
+          {
+            "target": "When the printing press appeared in Europe in the fifteenth century, the demand for paper grew enormously.",
+            "native": "On beşinci yüzyılda Avrupa'da matbaa ortaya çıkınca kâğıda olan talep muazzam arttı."
+          },
+          {
+            "target": "At first, paper was made from old cotton and linen rags.",
+            "native": "İlk başlarda kâğıt eski pamuk ve keten paçavralardan yapılıyordu."
+          },
+          {
+            "target": "In the nineteenth century, people learned to make it from wood, and it became very cheap.",
+            "native": "On dokuzuncu yüzyılda insanlar onu odundan yapmayı öğrendi ve kâğıt çok ucuzladı."
+          }
+        ],
+        [
+          {
+            "target": "Computers and phones have changed the way we read and write.",
+            "native": "Bilgisayarlar ve telefonlar okuma ve yazma biçimimizi değiştirdi."
+          },
+          {
+            "target": "However, paper has not disappeared, and much of it can now be recycled.",
+            "native": "Yine de kâğıt ortadan kalkmadı ve artık büyük kısmı geri dönüştürülebiliyor."
+          },
+          {
+            "target": "If you have ever written a note on paper, you have used a two-thousand-year-old invention.",
+            "native": "Hiç kâğıda bir not yazdıysanız, iki bin yıllık bir buluşu kullandınız demektir."
+          }
+        ]
+      ],
+      "glossary": {
+        "paper": "kâğıt",
+        "history": "tarih",
+        "common": "yaygın",
+        "today": "bugün",
+        "rarely": "nadiren",
+        "think about": "düşünmek",
+        "yet": "oysa, yine de",
+        "most of": "çoğu, büyük bölümü",
+        "human": "insan",
+        "wrote": "yazdı",
+        "materials": "malzemeler",
+        "mesopotamia": "Mezopotamya",
+        "pressed": "bastırdı",
+        "signs": "işaretler",
+        "clay": "kil",
+        "tablets": "tabletler",
+        "ancient": "antik, eski",
+        "egyptians": "Mısırlılar",
+        "used": "kullandı",
+        "papyrus": "papirüs",
+        "was made from": "-den yapılırdı",
+        "made from": "-den yapılmış",
+        "plant": "bitki",
+        "grows": "yetişir",
+        "along": "boyunca, kıyısında",
+        "nile": "Nil",
+        "parchment": "parşömen",
+        "animal": "hayvan",
+        "skin": "deri",
+        "word": "kelime",
+        "comes from": "-den gelir",
+        "pergamon": "Pergamon",
+        "city": "kent, şehir",
+        "today's": "bugünkü",
+        "bergama": "Bergama",
+        "both": "her iki",
+        "expensive": "pahalı",
+        "took a long time": "uzun sürdü",
+        "prepare": "hazırlamak",
+        "was invented": "icat edildi",
+        "invented": "icat edildi",
+        "china": "Çin",
+        "two thousand": "iki bin",
+        "thousand": "bin",
+        "years ago": "yıl önce",
+        "chinese": "Çin'e ait, Çinli",
+        "tradition": "gelenek",
+        "official": "devlet memuru",
+        "called": "adlı",
+        "cai": "Cai",
+        "lun": "Lun",
+        "improved": "geliştirdi",
+        "method": "yöntem",
+        "around": "civarında",
+        "year": "yıl",
+        "mixed": "karıştırdı",
+        "tree bark": "ağaç kabuğu",
+        "bark": "ağaç kabuğu",
+        "cloth": "bez, kumaş",
+        "fishing nets": "balık ağları",
+        "fishing": "balıkçılık",
+        "nets": "ağlar",
+        "water": "su",
+        "mixture": "karışım",
+        "was spread": "yayıldı",
+        "spread": "yaymak",
+        "screen": "elek",
+        "left to dry": "kurumaya bırakıldı",
+        "dry": "kurumak",
+        "thin": "ince",
+        "sheets": "tabakalar",
+        "several": "birkaç",
+        "centuries": "yüzyıllar",
+        "papermaking": "kâğıt yapımı",
+        "stayed": "kaldı",
+        "east asia": "Doğu Asya",
+        "east": "doğu",
+        "asia": "Asya",
+        "eighth": "sekizinci",
+        "century": "yüzyıl",
+        "reached": "ulaştı",
+        "samarkand": "Semerkant",
+        "central asia": "Orta Asya",
+        "central": "orta",
+        "paper mills": "kâğıt imalathaneleri",
+        "mills": "imalathaneler, değirmenler",
+        "baghdad": "Bağdat",
+        "books": "kitaplar",
+        "became": "oldu",
+        "cheaper": "daha ucuz",
+        "islamic": "İslam",
+        "world": "dünya",
+        "traveled": "yayıldı, yolculuk etti",
+        "spain": "İspanya",
+        "the rest of": "geri kalanı",
+        "rest": "geri kalan",
+        "europe": "Avrupa",
+        "printing press": "matbaa",
+        "printing": "basım",
+        "press": "baskı makinesi",
+        "appeared": "ortaya çıktı",
+        "fifteenth": "on beşinci",
+        "demand": "talep",
+        "grew": "arttı",
+        "enormously": "muazzam ölçüde",
+        "at first": "ilk başta",
+        "cotton": "pamuk",
+        "linen": "keten",
+        "rags": "paçavralar",
+        "nineteenth": "on dokuzuncu",
+        "learned": "öğrendi",
+        "wood": "odun, ahşap",
+        "cheap": "ucuz",
+        "computers": "bilgisayarlar",
+        "phones": "telefonlar",
+        "have changed": "değiştirdi",
+        "the way": "biçim, yol",
+        "way": "yol, biçim",
+        "read": "okumak",
+        "write": "yazmak",
+        "however": "ancak, yine de",
+        "has not disappeared": "ortadan kalkmadı",
+        "disappeared": "kayboldu",
+        "recycled": "geri dönüştürülmüş",
+        "be recycled": "geri dönüştürülmek",
+        "ever": "hiç",
+        "have ever written": "hiç yazdıysanız",
+        "written": "yazılmış",
+        "note": "not",
+        "have used": "kullandınız",
+        "two-thousand-year-old": "iki bin yıllık",
+        "invention": "buluş, icat",
+        "türkiye": "Türkiye"
+      }
+    },
+    {
+      "id": "adult.volcanoes",
+      "profileType": "adult",
+      "band": "B1",
+      "kind": "article",
+      "title": "Volcanoes",
+      "nativeTitle": "Yanardağlar",
+      "summary": "Makale · Doğa",
+      "paragraphs": [
+        [
+          {
+            "target": "A volcano is an opening in the Earth's surface where hot melted rock comes out.",
+            "native": "Yanardağ, yeryüzünde sıcak erimiş kayaların dışarı çıktığı bir açıklıktır."
+          },
+          {
+            "target": "Deep under the ground, this melted rock is called magma.",
+            "native": "Yerin derinliklerinde bu erimiş kayaya magma denir."
+          },
+          {
+            "target": "When it reaches the surface, it is called lava.",
+            "native": "Yüzeye ulaştığında ise lav adını alır."
+          }
+        ],
+        [
+          {
+            "target": "The outer layer of the Earth is broken into huge pieces called plates.",
+            "native": "Dünya'nın dış katmanı levha denen dev parçalara bölünmüştür."
+          },
+          {
+            "target": "These plates move very slowly, only a few centimeters each year.",
+            "native": "Bu levhalar çok yavaş, her yıl yalnızca birkaç santimetre hareket eder."
+          },
+          {
+            "target": "Most volcanoes are found where two plates meet or move apart.",
+            "native": "Yanardağların çoğu iki levhanın buluştuğu ya da birbirinden uzaklaştığı yerlerde bulunur."
+          },
+          {
+            "target": "There are so many volcanoes around the Pacific Ocean that people call it the Ring of Fire.",
+            "native": "Pasifik Okyanusu'nun çevresinde o kadar çok yanardağ var ki bu bölgeye Ateş Çemberi denir."
+          }
+        ],
+        [
+          {
+            "target": "Some volcanoes erupt with a huge explosion, while others let lava flow out slowly.",
+            "native": "Bazı yanardağlar büyük bir patlamayla püskürürken, bazılarından lav yavaşça akar."
+          },
+          {
+            "target": "In the year 79, Mount Vesuvius in Italy erupted and covered the Roman town of Pompeii in ash.",
+            "native": "79 yılında İtalya'daki Vezüv Yanardağı püskürdü ve Roma kenti Pompeii'yi küllerle kapladı."
+          },
+          {
+            "target": "Because the town was buried so quickly, it has been preserved for almost two thousand years.",
+            "native": "Kent çok hızlı gömüldüğü için neredeyse iki bin yıldır korunmuş durumda."
+          },
+          {
+            "target": "Today, visitors can still walk along its streets and see its houses.",
+            "native": "Bugün ziyaretçiler hâlâ sokaklarında yürüyüp evlerini görebilir."
+          }
+        ],
+        [
+          {
+            "target": "Volcanoes are dangerous, but they also bring benefits.",
+            "native": "Yanardağlar tehlikelidir ama faydaları da vardır."
+          },
+          {
+            "target": "Volcanic ash makes the soil very rich, so farmers often grow crops near volcanoes.",
+            "native": "Volkanik kül toprağı çok verimli yapar, bu yüzden çiftçiler çoğu zaman yanardağların yakınında ürün yetiştirir."
+          },
+          {
+            "target": "In Iceland, heat from under the ground is used to warm homes and produce electricity.",
+            "native": "İzlanda'da yerin altındaki ısı, evleri ısıtmak ve elektrik üretmek için kullanılır."
+          },
+          {
+            "target": "Scientists watch volcanoes closely so that people can be warned before an eruption.",
+            "native": "Bilim insanları yanardağları yakından izler; böylece insanlar bir püskürmeden önce uyarılabilir."
+          }
+        ],
+        [
+          {
+            "target": "Türkiye also has volcanoes, but they have been quiet for a long time.",
+            "native": "Türkiye'de de yanardağlar var, ama uzun zamandır sessizler."
+          },
+          {
+            "target": "Mount Ararat, the highest mountain in the country, is actually a volcano.",
+            "native": "Ülkenin en yüksek dağı olan Ağrı Dağı aslında bir yanardağdır."
+          },
+          {
+            "target": "The fairy chimneys of Cappadocia were shaped by wind and rain from soft rock made of volcanic ash.",
+            "native": "Kapadokya'nın peri bacaları, volkanik külden oluşmuş yumuşak kayaların rüzgâr ve yağmurla aşınmasıyla şekillendi."
+          },
+          {
+            "target": "If you have ever visited Cappadocia, you have seen what a volcano can create.",
+            "native": "Kapadokya'yı hiç ziyaret ettiyseniz, bir yanardağın neler yaratabileceğini görmüşsünüzdür."
+          }
+        ]
+      ],
+      "glossary": {
+        "volcano": "yanardağ",
+        "volcanoes": "yanardağlar",
+        "opening": "açıklık",
+        "earth's": "Dünya'nın",
+        "earth": "Dünya",
+        "surface": "yüzey",
+        "hot": "sıcak",
+        "melted": "erimiş",
+        "rock": "kaya",
+        "comes out": "dışarı çıkar",
+        "deep": "derin",
+        "deep under the ground": "yerin derinliklerinde",
+        "ground": "yer, toprak",
+        "is called": "denir, adını alır",
+        "called": "denen",
+        "magma": "magma",
+        "reaches": "ulaşır",
+        "lava": "lav",
+        "outer": "dış",
+        "layer": "katman",
+        "layers": "katmanlar",
+        "broken into": "-e bölünmüş",
+        "broken": "kırılmış, bölünmüş",
+        "huge": "dev, kocaman",
+        "pieces": "parçalar",
+        "plates": "levhalar",
+        "move": "hareket etmek",
+        "slowly": "yavaşça",
+        "a few": "birkaç",
+        "centimeters": "santimetre",
+        "each year": "her yıl",
+        "year": "yıl",
+        "are found": "bulunur",
+        "found": "bulunmuş",
+        "meet": "buluşmak",
+        "move apart": "birbirinden uzaklaşmak",
+        "apart": "ayrı",
+        "pacific ocean": "Pasifik Okyanusu",
+        "pacific": "Pasifik",
+        "ocean": "okyanus",
+        "call": "demek, adlandırmak",
+        "ring of fire": "Ateş Çemberi",
+        "ring": "halka, çember",
+        "fire": "ateş",
+        "erupt": "püskürmek",
+        "erupted": "püskürdü",
+        "eruption": "püskürme",
+        "eruptions": "püskürmeler",
+        "explosion": "patlama",
+        "others": "diğerleri",
+        "let": "izin vermek",
+        "flow out": "akıp çıkmak",
+        "flow": "akmak",
+        "mount": "dağ",
+        "mount vesuvius": "Vezüv Yanardağı",
+        "vesuvius": "Vezüv",
+        "italy": "İtalya",
+        "covered": "kapladı",
+        "roman": "Roma'ya ait",
+        "town": "kasaba, kent",
+        "pompeii": "Pompeii",
+        "ash": "kül",
+        "was buried": "gömüldü",
+        "buried": "gömülmüş",
+        "quickly": "hızla",
+        "has been preserved": "korunmuş",
+        "preserved": "korunmuş",
+        "almost": "neredeyse",
+        "two thousand": "iki bin",
+        "thousand": "bin",
+        "years": "yıl",
+        "today": "bugün",
+        "visitors": "ziyaretçiler",
+        "walk along": "boyunca yürümek",
+        "streets": "sokaklar",
+        "houses": "evler",
+        "dangerous": "tehlikeli",
+        "bring": "getirmek",
+        "benefits": "faydalar",
+        "volcanic": "volkanik",
+        "makes": "yapar",
+        "soil": "toprak",
+        "rich": "verimli, zengin",
+        "farmers": "çiftçiler",
+        "grow crops": "ürün yetiştirmek",
+        "grow": "yetiştirmek",
+        "crops": "ürünler, ekinler",
+        "near": "yakınında",
+        "iceland": "İzlanda",
+        "heat": "ısı",
+        "is used": "kullanılır",
+        "used": "kullanılan",
+        "warm": "ısıtmak",
+        "homes": "evler",
+        "produce": "üretmek",
+        "electricity": "elektrik",
+        "scientists": "bilim insanları",
+        "watch": "izlemek",
+        "closely": "yakından",
+        "so that": "böylece",
+        "be warned": "uyarılmak",
+        "warned": "uyarılmış",
+        "have been quiet": "sessiz kaldılar",
+        "quiet": "sessiz",
+        "for a long time": "uzun zamandır",
+        "mount ararat": "Ağrı Dağı",
+        "ararat": "Ağrı",
+        "highest": "en yüksek",
+        "mountain": "dağ",
+        "country": "ülke",
+        "actually": "aslında",
+        "fairy chimneys": "peri bacaları",
+        "fairy": "peri",
+        "chimneys": "bacalar",
+        "cappadocia": "Kapadokya",
+        "were shaped": "şekillendi",
+        "shaped": "şekillenmiş",
+        "wind": "rüzgâr",
+        "rain": "yağmur",
+        "soft": "yumuşak",
+        "made of": "-den oluşmuş",
+        "have ever visited": "hiç ziyaret ettiyseniz",
+        "visited": "ziyaret etti",
+        "have seen": "görmüşsünüzdür",
+        "seen": "görülmüş",
+        "create": "yaratmak",
+        "türkiye": "Türkiye"
+      }
+    },
+    {
+      "id": "adult.fisherman_wife",
+      "profileType": "adult",
+      "band": "B2",
+      "kind": "tale",
+      "title": "The Fisherman and His Wife",
+      "nativeTitle": "Balıkçı ile Karısı",
+      "summary": "Grimm Kardeşler masalı",
+      "paragraphs": [
+        [
+          {
+            "target": "Long ago, a poor fisherman and his wife lived in a tiny, run-down hut close to the sea.",
+            "native": "Çok eskiden, yoksul bir balıkçı ile karısı denizin yakınında küçücük, harap bir kulübede yaşardı."
+          },
+          {
+            "target": "Every day the fisherman went down to the shore and sat for hours with his line in the water.",
+            "native": "Balıkçı her gün kıyıya iner, oltası suda saatlerce otururdu."
+          },
+          {
+            "target": "One afternoon he felt a heavy pull, and when he lifted his line, he found an enormous flounder on the hook.",
+            "native": "Bir öğleden sonra oltasında ağır bir çekiş hissetti; oltayı kaldırınca kancada kocaman bir pisi balığı buldu."
+          }
+        ],
+        [
+          {
+            "target": "To his astonishment, the fish spoke: \"Please let me go, for I am not really a fish but an enchanted prince.\"",
+            "native": "Balıkçı şaşkınlıkla balığın konuştuğunu duydu: \"Lütfen beni bırak, çünkü ben aslında balık değil, büyülenmiş bir prensim.\""
+          },
+          {
+            "target": "The kind-hearted fisherman released it at once and watched it disappear into the depths.",
+            "native": "Yufka yürekli balıkçı onu hemen serbest bıraktı ve derinliklerde kayboluşunu izledi."
+          },
+          {
+            "target": "When he got home, however, his wife was far from pleased.",
+            "native": "Ancak eve döndüğünde karısı hiç de memnun olmadı."
+          },
+          {
+            "target": "\"You let it go without asking for anything in return?\" she exclaimed.",
+            "native": "\"Karşılığında hiçbir şey istemeden mi bıraktın?\" diye haykırdı."
+          },
+          {
+            "target": "\"Go back at once and wish for a pretty little cottage.\"",
+            "native": "\"Hemen geri dön ve güzel, küçük bir ev dile.\""
+          }
+        ],
+        [
+          {
+            "target": "Reluctantly, the fisherman returned to the shore, where the sea had turned green and yellow.",
+            "native": "Balıkçı isteksizce kıyıya döndü; deniz yeşile ve sarıya dönmüştü."
+          },
+          {
+            "target": "He called out to the flounder, and it rose to the surface and listened patiently to his request.",
+            "native": "Pisi balığına seslendi; balık yüzeye çıktı ve isteğini sabırla dinledi."
+          },
+          {
+            "target": "\"Go home,\" said the fish, \"for she already has it.\"",
+            "native": "\"Eve git,\" dedi balık, \"çünkü istediği oldu bile.\""
+          },
+          {
+            "target": "Sure enough, in place of the hut stood a charming cottage with a garden full of vegetables.",
+            "native": "Gerçekten de kulübenin yerinde, bahçesi sebzelerle dolu şirin bir ev duruyordu."
+          }
+        ],
+        [
+          {
+            "target": "For a couple of weeks the wife was satisfied, but then she began to complain that the cottage was too cramped.",
+            "native": "Karısı birkaç hafta memnun kaldı, ama sonra evin çok dar olduğundan yakınmaya başladı."
+          },
+          {
+            "target": "First she demanded a stone castle, then she wanted to be king, and after that, emperor.",
+            "native": "Önce taştan bir şato istedi, sonra kral olmak istedi, ardından da imparator."
+          },
+          {
+            "target": "Each time, the fisherman went back with a heavier heart, and each time the sea looked darker and angrier.",
+            "native": "Balıkçı her seferinde daha ağır bir yürekle geri döndü, deniz de her seferinde daha karanlık ve daha öfkeli görünüyordu."
+          },
+          {
+            "target": "Each time, too, the flounder granted the wish.",
+            "native": "Pisi balığı da her seferinde dileği yerine getirdi."
+          }
+        ],
+        [
+          {
+            "target": "Yet no amount of power seemed to be enough for her.",
+            "native": "Ama hiçbir güç ona yetmiyor gibiydi."
+          },
+          {
+            "target": "One morning, as she watched the sunrise, she declared that she wanted to command the sun and the moon themselves.",
+            "native": "Bir sabah güneşin doğuşunu izlerken, güneşe ve aya bile hükmetmek istediğini ilan etti."
+          },
+          {
+            "target": "The terrified fisherman went down to the shore in the middle of a violent storm.",
+            "native": "Dehşete düşen balıkçı, şiddetli bir fırtınanın ortasında kıyıya indi."
+          },
+          {
+            "target": "Waves as high as church towers crashed onto the beach, and thunder rolled across the sky.",
+            "native": "Kilise kuleleri kadar yüksek dalgalar kıyıya çarpıyor, gök gürültüsü gökyüzünde yankılanıyordu."
+          }
+        ],
+        [
+          {
+            "target": "Trembling, he shouted out his wife's latest wish.",
+            "native": "Titreyerek karısının son dileğini haykırdı."
+          },
+          {
+            "target": "\"Go home,\" said the flounder quietly, \"she is sitting in her old hut again.\"",
+            "native": "\"Eve git,\" dedi pisi balığı sessizce, \"karın yine eski kulübesinde oturuyor.\""
+          },
+          {
+            "target": "And there, according to the story, the two of them are living to this day.",
+            "native": "Ve masala göre, ikisi bugün hâlâ orada yaşıyor."
+          },
+          {
+            "target": "The tale reminds us that greed can make us lose even what we already have.",
+            "native": "Masal bize açgözlülüğün elimizdekini bile kaybettirebileceğini hatırlatır."
+          }
+        ]
+      ],
+      "glossary": {
+        "fisherman": "balıkçı",
+        "wife": "karı, eş",
+        "wife's": "karısının",
+        "long ago": "çok eskiden",
+        "poor": "yoksul",
+        "lived": "yaşadı",
+        "tiny": "küçücük",
+        "run-down": "harap, bakımsız",
+        "hut": "kulübe",
+        "close to": "yakınında",
+        "sea": "deniz",
+        "every day": "her gün",
+        "went down": "indi",
+        "shore": "kıyı",
+        "sat": "oturdu",
+        "for hours": "saatlerce",
+        "line": "olta",
+        "water": "su",
+        "afternoon": "öğleden sonra",
+        "felt": "hissetti",
+        "heavy": "ağır",
+        "pull": "çekiş",
+        "lifted": "kaldırdı",
+        "found": "buldu",
+        "enormous": "kocaman",
+        "flounder": "pisi balığı",
+        "hook": "olta iğnesi, kanca",
+        "to his astonishment": "şaşkınlıkla",
+        "astonishment": "şaşkınlık",
+        "fish": "balık",
+        "spoke": "konuştu",
+        "please": "lütfen",
+        "let me go": "beni bırak",
+        "let it go": "onu bıraktın",
+        "for": "çünkü; için",
+        "really": "gerçekten",
+        "enchanted": "büyülenmiş",
+        "prince": "prens",
+        "kind-hearted": "yufka yürekli",
+        "released": "serbest bıraktı",
+        "at once": "hemen",
+        "watched": "izledi",
+        "disappear": "kaybolmak",
+        "depths": "derinlikler",
+        "got home": "eve vardı",
+        "however": "ancak",
+        "far from pleased": "hiç de memnun değil",
+        "pleased": "memnun",
+        "without": "-meden",
+        "asking for": "istemek",
+        "in return": "karşılığında",
+        "exclaimed": "haykırdı",
+        "go back": "geri dön",
+        "wish for": "dilemek",
+        "wish": "dilek; dilemek",
+        "pretty": "güzel, şirin",
+        "cottage": "küçük ev, kır evi",
+        "reluctantly": "isteksizce",
+        "returned": "döndü",
+        "had turned": "dönmüştü",
+        "green": "yeşil",
+        "yellow": "sarı",
+        "called out to": "seslendi",
+        "called out": "seslendi",
+        "rose": "yükseldi, çıktı",
+        "surface": "yüzey",
+        "listened": "dinledi",
+        "patiently": "sabırla",
+        "request": "istek",
+        "go home": "eve git",
+        "already": "zaten, bile",
+        "sure enough": "gerçekten de",
+        "in place of": "yerine, yerinde",
+        "stood": "duruyordu",
+        "charming": "şirin, sevimli",
+        "garden": "bahçe",
+        "full of": "ile dolu",
+        "vegetables": "sebzeler",
+        "a couple of": "birkaç",
+        "weeks": "haftalar",
+        "satisfied": "memnun",
+        "began": "başladı",
+        "complain": "yakınmak, şikâyet etmek",
+        "cramped": "dar, sıkışık",
+        "first": "önce",
+        "demanded": "talep etti",
+        "stone": "taş",
+        "castle": "şato",
+        "wanted": "istedi",
+        "king": "kral",
+        "after that": "ardından",
+        "emperor": "imparator",
+        "each time": "her seferinde",
+        "heavier": "daha ağır",
+        "heart": "yürek, kalp",
+        "with a heavier heart": "daha ağır bir yürekle",
+        "looked": "görünüyordu",
+        "darker": "daha karanlık",
+        "angrier": "daha öfkeli",
+        "granted": "yerine getirdi",
+        "granted the wish": "dileği yerine getirdi",
+        "yet": "ama, yine de",
+        "no amount of": "hiçbir miktarda",
+        "amount": "miktar",
+        "power": "güç",
+        "seemed": "gibi görünüyordu",
+        "enough": "yeterli",
+        "morning": "sabah",
+        "watched the sunrise": "güneşin doğuşunu izledi",
+        "sunrise": "gün doğumu",
+        "declared": "ilan etti",
+        "command": "hükmetmek, buyurmak",
+        "sun": "güneş",
+        "moon": "ay",
+        "terrified": "dehşete düşmüş",
+        "in the middle of": "ortasında",
+        "violent": "şiddetli",
+        "storm": "fırtına",
+        "waves": "dalgalar",
+        "as high as": "kadar yüksek",
+        "high": "yüksek",
+        "church": "kilise",
+        "towers": "kuleler",
+        "crashed": "çarptı",
+        "beach": "kumsal, kıyı",
+        "thunder": "gök gürültüsü",
+        "rolled": "yuvarlandı, yankılandı",
+        "sky": "gökyüzü",
+        "trembling": "titreyerek",
+        "shouted out": "haykırdı",
+        "latest": "son",
+        "quietly": "sessizce",
+        "is sitting": "oturuyor",
+        "sitting": "oturan",
+        "old": "eski",
+        "according to": "-e göre",
+        "story": "masal, hikâye",
+        "the two of them": "ikisi",
+        "are living": "yaşıyor",
+        "to this day": "bugün hâlâ",
+        "day": "gün",
+        "tale": "masal",
+        "reminds": "hatırlatır",
+        "greed": "açgözlülük",
+        "make us lose": "kaybettirmek",
+        "lose": "kaybetmek",
+        "what we already have": "elimizdeki",
+        "once": "bir kez",
+        "sure": "emin",
+        "place": "yer",
+        "couple": "çift; birkaç",
+        "middle": "orta",
+        "shouted": "bağırdı",
+        "according": "göre"
+      }
+    },
+    {
+      "id": "adult.plastic_ocean",
+      "profileType": "adult",
+      "band": "B2",
+      "kind": "article",
+      "title": "Plastic in the Ocean",
+      "nativeTitle": "Okyanustaki Plastik",
+      "summary": "Makale · Çevre",
+      "paragraphs": [
+        [
+          {
+            "target": "Plastic is one of the most useful materials ever invented: it is light, cheap, strong and can be shaped into almost anything.",
+            "native": "Plastik, şimdiye kadar icat edilmiş en kullanışlı malzemelerden biridir: hafif, ucuz ve dayanıklıdır, neredeyse her şekle sokulabilir."
+          },
+          {
+            "target": "Since the middle of the twentieth century, its use has grown dramatically all over the world.",
+            "native": "Yirminci yüzyılın ortasından bu yana kullanımı dünya genelinde büyük bir hızla arttı."
+          },
+          {
+            "target": "Unfortunately, the very qualities that make it so practical also make it a serious problem for the environment.",
+            "native": "Ne yazık ki onu bu kadar pratik kılan özellikler, aynı zamanda onu çevre için ciddi bir sorun hâline getirir."
+          },
+          {
+            "target": "Unlike wood or paper, most plastic does not rot away; instead, it can remain in nature for hundreds of years.",
+            "native": "Tahta ya da kâğıdın aksine, plastiğin çoğu çürüyüp yok olmaz; bunun yerine doğada yüzlerce yıl kalabilir."
+          }
+        ],
+        [
+          {
+            "target": "A large share of the plastic that ends up in the sea comes from land.",
+            "native": "Denize ulaşan plastiğin büyük bir kısmı karadan gelir."
+          },
+          {
+            "target": "Bags, bottles and packaging are blown by the wind or carried by rivers until they finally reach the coast.",
+            "native": "Poşetler, şişeler ve ambalajlar rüzgârla savrulur ya da nehirlerle taşınır ve sonunda kıyıya ulaşır."
+          },
+          {
+            "target": "Fishing nets that are lost or thrown away at sea add to the problem.",
+            "native": "Denizde kaybolan ya da atılan balık ağları da soruna katkıda bulunur."
+          },
+          {
+            "target": "Ocean currents then gather the floating trash in certain areas, such as the so-called Great Pacific Garbage Patch.",
+            "native": "Okyanus akıntıları da yüzen çöpleri, Büyük Pasifik Çöp Alanı denen yer gibi belirli bölgelerde toplar."
+          }
+        ],
+        [
+          {
+            "target": "Contrary to popular belief, this patch is not a solid island of trash that you could walk on.",
+            "native": "Sanılanın aksine, bu alan üzerinde yürünebilecek katı bir çöp adası değildir."
+          },
+          {
+            "target": "Most of it consists of tiny pieces of plastic spread through the water like pepper in a soup.",
+            "native": "Büyük kısmı, çorbadaki karabiber gibi suya dağılmış minicik plastik parçalarından oluşur."
+          },
+          {
+            "target": "Sunlight and waves gradually break larger objects into smaller and smaller fragments.",
+            "native": "Güneş ışığı ve dalgalar büyük nesneleri yavaş yavaş giderek daha küçük parçalara ayırır."
+          },
+          {
+            "target": "Pieces smaller than five millimeters are known as microplastics.",
+            "native": "Beş milimetreden küçük parçalara mikroplastik denir."
+          }
+        ],
+        [
+          {
+            "target": "For marine animals, plastic can be deadly.",
+            "native": "Deniz hayvanları için plastik ölümcül olabilir."
+          },
+          {
+            "target": "Sea turtles, for example, sometimes mistake floating bags for jellyfish, which are one of their favorite foods.",
+            "native": "Örneğin deniz kaplumbağaları bazen yüzen poşetleri, en sevdikleri yiyeceklerden biri olan denizanalarıyla karıştırır."
+          },
+          {
+            "target": "Seabirds and fish swallow small pieces, which can fill their stomachs without giving them any nutrition.",
+            "native": "Deniz kuşları ve balıklar küçük parçaları yutar; bu parçalar midelerini doldurur ama hiçbir besin sağlamaz."
+          },
+          {
+            "target": "Large pieces, such as old nets, can also trap seals and dolphins.",
+            "native": "Eski ağlar gibi büyük parçalar foklara ve yunuslara da dolanabilir."
+          },
+          {
+            "target": "Microplastics have even been found in sea salt and in the deepest parts of the ocean.",
+            "native": "Mikroplastikler deniz tuzunda ve okyanusun en derin noktalarında bile bulunmuştur."
+          }
+        ],
+        [
+          {
+            "target": "Cleaning up the oceans completely is extremely difficult, so the most effective solution is to stop plastic from getting there in the first place.",
+            "native": "Okyanusları tamamen temizlemek son derece zordur; bu yüzden en etkili çözüm, plastiğin oraya ulaşmasını en baştan engellemektir."
+          },
+          {
+            "target": "Many countries have introduced charges for plastic bags, and some have banned certain single-use items altogether.",
+            "native": "Birçok ülke plastik poşetleri ücretli hâle getirdi, bazıları da bazı tek kullanımlık ürünleri tamamen yasakladı."
+          },
+          {
+            "target": "As individuals, we can also make a difference by carrying reusable bags and bottles and by recycling whatever we can.",
+            "native": "Bireyler olarak biz de yeniden kullanılabilir çanta ve şişeler taşıyarak ve elimizden geleni geri dönüştürerek fark yaratabiliriz."
+          },
+          {
+            "target": "After all, every piece of plastic that stays out of the sea is one less danger for the creatures that live there.",
+            "native": "Sonuçta denize ulaşmayan her plastik parçası, orada yaşayan canlılar için bir tehlike eksik demektir."
+          }
+        ]
+      ],
+      "glossary": {
+        "plastic": "plastik",
+        "ocean": "okyanus",
+        "oceans": "okyanuslar",
+        "most useful": "en kullanışlı",
+        "useful": "kullanışlı",
+        "materials": "malzemeler",
+        "ever invented": "şimdiye kadar icat edilmiş",
+        "ever": "şimdiye kadar",
+        "invented": "icat edilmiş",
+        "light": "hafif",
+        "cheap": "ucuz",
+        "strong": "dayanıklı, güçlü",
+        "be shaped into": "şekline sokulmak",
+        "shaped": "şekil verilmiş",
+        "almost anything": "neredeyse her şey",
+        "almost": "neredeyse",
+        "since": "-den beri",
+        "middle": "orta",
+        "twentieth": "yirminci",
+        "century": "yüzyıl",
+        "use": "kullanım",
+        "has grown": "arttı",
+        "grown": "artmış, büyümüş",
+        "dramatically": "çarpıcı biçimde",
+        "all over the world": "dünyanın her yerinde",
+        "world": "dünya",
+        "unfortunately": "ne yazık ki",
+        "the very": "tam da o",
+        "very": "tam da; çok",
+        "qualities": "özellikler",
+        "make it": "onu … kılar",
+        "practical": "pratik",
+        "serious": "ciddi",
+        "problem": "sorun",
+        "environment": "çevre",
+        "unlike": "-in aksine",
+        "wood": "tahta, ahşap",
+        "paper": "kâğıt",
+        "rot away": "çürüyüp yok olmak",
+        "rot": "çürümek",
+        "instead": "bunun yerine",
+        "remain": "kalmak",
+        "nature": "doğa",
+        "hundreds": "yüzlerce",
+        "years": "yıllar",
+        "large": "büyük",
+        "share": "pay, kısım",
+        "ends up": "sonunda … varır",
+        "ends up in": "sonunda …-e varır",
+        "sea": "deniz",
+        "comes from": "-den gelir",
+        "land": "kara",
+        "bags": "poşetler",
+        "bottles": "şişeler",
+        "packaging": "ambalaj",
+        "are blown": "savrulur",
+        "blown": "savrulmuş",
+        "wind": "rüzgâr",
+        "carried": "taşınmış",
+        "rivers": "nehirler",
+        "finally": "sonunda",
+        "reach": "ulaşmak",
+        "coast": "kıyı",
+        "fishing nets": "balık ağları",
+        "fishing": "balıkçılık",
+        "nets": "ağlar",
+        "lost": "kaybolmuş",
+        "thrown away": "atılmış",
+        "thrown": "atılmış",
+        "at sea": "denizde",
+        "add to": "-e katkıda bulunmak, artırmak",
+        "currents": "akıntılar",
+        "gather": "toplamak",
+        "floating": "yüzen",
+        "certain": "belirli",
+        "areas": "bölgeler",
+        "such as": "gibi",
+        "so-called": "sözde, … denen",
+        "great pacific garbage patch": "Büyük Pasifik Çöp Alanı",
+        "great": "büyük",
+        "pacific": "Pasifik",
+        "garbage": "çöp",
+        "patch": "alan, yama",
+        "contrary to popular belief": "sanılanın aksine",
+        "contrary to": "-in aksine",
+        "popular": "yaygın",
+        "belief": "inanış",
+        "solid": "katı",
+        "island": "ada",
+        "walk on": "üzerinde yürümek",
+        "consists of": "-den oluşur",
+        "tiny": "minicik",
+        "pieces": "parçalar",
+        "piece": "parça",
+        "spread through": "içine dağılmış",
+        "spread": "dağılmış",
+        "water": "su",
+        "like": "gibi",
+        "pepper": "karabiber",
+        "soup": "çorba",
+        "sunlight": "güneş ışığı",
+        "waves": "dalgalar",
+        "gradually": "yavaş yavaş",
+        "break into": "parçalara ayırmak",
+        "break": "kırmak",
+        "larger": "daha büyük",
+        "objects": "nesneler",
+        "smaller and smaller": "giderek daha küçük",
+        "smaller": "daha küçük",
+        "fragments": "parçacıklar",
+        "five": "beş",
+        "millimeters": "milimetre",
+        "are known as": "olarak bilinir",
+        "known": "bilinen",
+        "microplastics": "mikroplastikler",
+        "marine": "deniz (canlısı)",
+        "animals": "hayvanlar",
+        "deadly": "ölümcül",
+        "turtles": "kaplumbağalar",
+        "sea turtles": "deniz kaplumbağaları",
+        "for example": "örneğin",
+        "mistake": "karıştırmak",
+        "mistake for": "ile karıştırmak",
+        "jellyfish": "denizanası",
+        "favorite": "en sevilen",
+        "foods": "yiyecekler",
+        "seabirds": "deniz kuşları",
+        "fish": "balık",
+        "swallow": "yutmak",
+        "small": "küçük",
+        "fill": "doldurmak",
+        "stomachs": "mideler",
+        "giving": "vermek",
+        "nutrition": "besin, beslenme",
+        "old": "eski",
+        "trap": "kapana kıstırmak, dolanmak",
+        "seals": "foklar",
+        "dolphins": "yunuslar",
+        "have been found": "bulunmuştur",
+        "found": "bulunmuş",
+        "salt": "tuz",
+        "sea salt": "deniz tuzu",
+        "deepest": "en derin",
+        "parts": "kısımlar, noktalar",
+        "cleaning up": "temizlemek",
+        "completely": "tamamen",
+        "extremely": "son derece",
+        "difficult": "zor",
+        "most effective": "en etkili",
+        "effective": "etkili",
+        "solution": "çözüm",
+        "stop from": "engellemek",
+        "getting": "ulaşmak",
+        "in the first place": "en baştan",
+        "countries": "ülkeler",
+        "have introduced": "getirdi, uygulamaya koydu",
+        "introduced": "uygulamaya koydu",
+        "charges": "ücretler",
+        "have banned": "yasakladı",
+        "banned": "yasakladı",
+        "single-use": "tek kullanımlık",
+        "items": "ürünler, eşyalar",
+        "altogether": "tamamen",
+        "individuals": "bireyler",
+        "make a difference": "fark yaratmak",
+        "difference": "fark",
+        "carrying": "taşıyarak",
+        "reusable": "yeniden kullanılabilir",
+        "recycling": "geri dönüştürerek",
+        "whatever we can": "elimizden geleni",
+        "whatever": "her ne",
+        "after all": "sonuçta",
+        "stays out of": "-e girmez, dışında kalır",
+        "stays": "kalır",
+        "one less": "bir eksik",
+        "less": "daha az",
+        "danger": "tehlike",
+        "creatures": "canlılar",
+        "live": "yaşamak",
+        "add": "eklemek, artırmak",
+        "contrary": "aykırı, zıt",
+        "consists": "oluşur",
+        "example": "örnek",
+        "place": "yer",
+        "stop": "engellemek, durdurmak",
+        "trash": "çöp"
+      }
+    },
+    {
+      "id": "adult.brain_habits",
+      "profileType": "adult",
+      "band": "B2",
+      "kind": "article",
+      "title": "The Brain and Habits",
+      "nativeTitle": "Beyin ve Alışkanlıklar",
+      "summary": "Makale · İnsan vücudu",
+      "paragraphs": [
+        [
+          {
+            "target": "Think about everything you did this morning before you left home.",
+            "native": "Bu sabah evden çıkmadan önce yaptığınız her şeyi düşünün."
+          },
+          {
+            "target": "You probably brushed your teeth, made a drink and got dressed without really thinking about any of it.",
+            "native": "Muhtemelen dişlerinizi fırçaladınız, bir içecek hazırladınız ve giyindiniz; üstelik bunların hiçbirini gerçekten düşünmeden."
+          },
+          {
+            "target": "Researchers estimate that a large part of our daily behavior is driven by habits rather than conscious decisions.",
+            "native": "Araştırmacılar, günlük davranışlarımızın büyük bir kısmını bilinçli kararlardan çok alışkanlıkların yönlendirdiğini tahmin ediyor."
+          }
+        ],
+        [
+          {
+            "target": "When we repeat an action many times in the same situation, the brain gradually turns it into an automatic routine.",
+            "native": "Bir eylemi aynı durumda defalarca tekrarladığımızda, beyin onu yavaş yavaş otomatik bir rutine dönüştürür."
+          },
+          {
+            "target": "A group of structures deep inside the brain, called the basal ganglia, plays a key role in this process.",
+            "native": "Beynin derinliklerindeki, bazal ganglionlar denen bir grup yapı bu süreçte kilit bir rol oynar."
+          },
+          {
+            "target": "Once a habit has formed, the thinking part of the brain becomes less involved, which saves a great deal of mental energy.",
+            "native": "Bir alışkanlık oluştuktan sonra beynin düşünen kısmı sürece daha az katılır; bu da çok büyük bir zihinsel enerji tasarrufu sağlar."
+          },
+          {
+            "target": "This is why we can drive along a familiar route while our mind is busy with something else.",
+            "native": "Bu yüzden zihnimiz başka bir şeyle meşgulken alışık olduğumuz bir yolda araba kullanabiliriz."
+          }
+        ],
+        [
+          {
+            "target": "Many scientists describe a habit as a loop with three parts.",
+            "native": "Birçok bilim insanı alışkanlığı üç parçalı bir döngü olarak tanımlar."
+          },
+          {
+            "target": "First comes a cue, a signal such as a time of day, a place or a feeling.",
+            "native": "Önce bir işaret gelir: günün belli bir saati, bir yer ya da bir duygu gibi bir sinyal."
+          },
+          {
+            "target": "Next comes the routine, which is the behavior itself.",
+            "native": "Ardından rutin gelir, yani davranışın kendisi."
+          },
+          {
+            "target": "Finally, there is a reward, something pleasant that tells the brain the loop is worth remembering.",
+            "native": "Son olarak bir ödül vardır: beyne bu döngünün hatırlanmaya değer olduğunu söyleyen hoş bir şey."
+          }
+        ],
+        [
+          {
+            "target": "Understanding this loop can help us change our behavior.",
+            "native": "Bu döngüyü anlamak, davranışımızı değiştirmemize yardımcı olabilir."
+          },
+          {
+            "target": "Bad habits are hard to break because the cue still triggers the old routine automatically.",
+            "native": "Kötü alışkanlıkları bırakmak zordur, çünkü işaret eski rutini hâlâ otomatik olarak tetikler."
+          },
+          {
+            "target": "Instead of simply trying to resist, it is often more effective to keep the same cue and reward but replace the routine.",
+            "native": "Sadece direnmeye çalışmak yerine, aynı işareti ve ödülü koruyup rutini değiştirmek çoğu zaman daha etkilidir."
+          },
+          {
+            "target": "For instance, someone who snacks when they feel bored could go for a short walk instead.",
+            "native": "Örneğin canı sıkıldığında atıştıran biri, bunun yerine kısa bir yürüyüşe çıkabilir."
+          }
+        ],
+        [
+          {
+            "target": "How long does it take to form a new habit?",
+            "native": "Yeni bir alışkanlık edinmek ne kadar sürer?"
+          },
+          {
+            "target": "A well-known study in London found that, for a typical participant, it took about sixty-six days.",
+            "native": "Londra'da yapılan ünlü bir araştırma, tipik bir katılımcı için bunun yaklaşık altmış altı gün sürdüğünü buldu."
+          },
+          {
+            "target": "However, the time varied enormously, from under three weeks to more than eight months, depending on the person and the habit.",
+            "native": "Ancak bu süre kişiye ve alışkanlığa göre çok değişti: kimi zaman üç haftadan kısa, kimi zaman sekiz aydan uzun sürdü."
+          },
+          {
+            "target": "Encouragingly, missing a single day did not seem to make much difference.",
+            "native": "Umut verici biçimde, tek bir günü kaçırmak pek bir fark yaratmıyor gibiydi."
+          },
+          {
+            "target": "So if you are trying to build a better habit, be patient with yourself and keep going.",
+            "native": "Yani daha iyi bir alışkanlık edinmeye çalışıyorsanız, kendinize karşı sabırlı olun ve devam edin."
+          }
+        ]
+      ],
+      "glossary": {
+        "brain": "beyin",
+        "habits": "alışkanlıklar",
+        "habit": "alışkanlık",
+        "think about": "düşünmek",
+        "everything": "her şey",
+        "this morning": "bu sabah",
+        "morning": "sabah",
+        "left home": "evden çıktı",
+        "left": "ayrıldı, çıktı",
+        "home": "ev",
+        "probably": "muhtemelen",
+        "brushed": "fırçaladı",
+        "teeth": "dişler",
+        "made a drink": "bir içecek hazırladı",
+        "drink": "içecek",
+        "got dressed": "giyindi",
+        "really": "gerçekten",
+        "thinking": "düşünmek",
+        "any of it": "hiçbiri",
+        "researchers": "araştırmacılar",
+        "estimate": "tahmin etmek",
+        "large part": "büyük kısım",
+        "part": "kısım",
+        "daily": "günlük",
+        "behavior": "davranış",
+        "is driven by": "tarafından yönlendirilir",
+        "driven": "yönlendirilmiş",
+        "rather than": "-den çok, yerine",
+        "conscious": "bilinçli",
+        "decisions": "kararlar",
+        "repeat": "tekrarlamak",
+        "action": "eylem",
+        "many times": "defalarca",
+        "times": "kez",
+        "same": "aynı",
+        "situation": "durum",
+        "gradually": "yavaş yavaş",
+        "turns into": "-e dönüştürür",
+        "turns": "dönüştürür",
+        "automatic": "otomatik",
+        "routine": "rutin",
+        "group": "grup",
+        "structures": "yapılar",
+        "deep inside": "derinlerinde",
+        "deep": "derin",
+        "called": "denen",
+        "basal ganglia": "bazal ganglionlar",
+        "basal": "bazal",
+        "ganglia": "ganglionlar",
+        "plays": "oynar",
+        "plays a key role": "kilit bir rol oynar",
+        "key": "kilit, temel",
+        "role": "rol",
+        "process": "süreç",
+        "once": "-dikten sonra, bir kez",
+        "has formed": "oluştu",
+        "formed": "oluşmuş",
+        "form": "oluşturmak, edinmek",
+        "becomes": "olur",
+        "less": "daha az",
+        "involved": "dahil, katılan",
+        "saves": "tasarruf sağlar",
+        "a great deal of": "çok büyük miktarda",
+        "great": "büyük",
+        "deal": "miktar",
+        "mental": "zihinsel",
+        "energy": "enerji",
+        "this is why": "bu yüzden",
+        "drive along": "araba ile gitmek",
+        "drive": "araba kullanmak",
+        "familiar": "tanıdık, alışık",
+        "route": "yol, güzergâh",
+        "mind": "zihin",
+        "busy": "meşgul",
+        "something else": "başka bir şey",
+        "scientists": "bilim insanları",
+        "describe": "tanımlamak",
+        "describe as": "olarak tanımlamak",
+        "loop": "döngü",
+        "three": "üç",
+        "parts": "parçalar",
+        "first": "önce",
+        "comes": "gelir",
+        "cue": "işaret, tetikleyici",
+        "signal": "sinyal",
+        "such as": "gibi",
+        "time of day": "günün saati",
+        "place": "yer",
+        "feeling": "duygu",
+        "next": "ardından",
+        "itself": "kendisi",
+        "finally": "son olarak",
+        "reward": "ödül",
+        "pleasant": "hoş",
+        "tells": "söyler",
+        "is worth remembering": "hatırlanmaya değer",
+        "worth": "değer",
+        "remembering": "hatırlamak",
+        "understanding": "anlamak",
+        "help": "yardım etmek",
+        "change": "değiştirmek",
+        "bad": "kötü",
+        "hard": "zor",
+        "break": "bırakmak, kırmak",
+        "break a habit": "alışkanlığı bırakmak",
+        "still": "hâlâ",
+        "triggers": "tetikler",
+        "old": "eski",
+        "automatically": "otomatik olarak",
+        "instead of": "yerine",
+        "simply": "sadece",
+        "trying": "çalışmak",
+        "resist": "direnmek",
+        "often": "çoğu zaman",
+        "more effective": "daha etkili",
+        "keep": "korumak",
+        "replace": "değiştirmek, yerine koymak",
+        "for instance": "örneğin",
+        "someone": "biri",
+        "snacks": "atıştırır",
+        "feel bored": "canı sıkılmak",
+        "bored": "canı sıkılmış",
+        "go for a walk": "yürüyüşe çıkmak",
+        "short": "kısa",
+        "walk": "yürüyüş",
+        "instead": "bunun yerine",
+        "how long": "ne kadar",
+        "does it take": "sürer",
+        "take": "sürmek",
+        "new": "yeni",
+        "well-known": "ünlü, iyi bilinen",
+        "study": "araştırma",
+        "london": "Londra",
+        "found": "buldu",
+        "typical": "tipik",
+        "participant": "katılımcı",
+        "took": "sürdü",
+        "sixty-six": "altmış altı",
+        "days": "gün",
+        "however": "ancak",
+        "varied": "farklılık gösterdi",
+        "enormously": "muazzam ölçüde",
+        "weeks": "haftalar",
+        "eight": "sekiz",
+        "months": "aylar",
+        "depending on": "-e bağlı olarak",
+        "person": "kişi",
+        "encouragingly": "umut verici biçimde",
+        "missing": "kaçırmak",
+        "single": "tek",
+        "day": "gün",
+        "seem": "gibi görünmek",
+        "make much difference": "pek fark yaratmak",
+        "difference": "fark",
+        "build": "oluşturmak",
+        "better": "daha iyi",
+        "patient": "sabırlı",
+        "yourself": "kendin",
+        "keep going": "devam etmek",
+        "rather": "daha çok",
+        "else": "başka",
+        "effective": "etkili",
+        "instance": "örnek",
+        "depending": "bağlı olarak"
+      }
+    },
+    {
+      "id": "adult.silk_road",
+      "profileType": "adult",
+      "band": "B2",
+      "kind": "article",
+      "title": "The Silk Road",
+      "nativeTitle": "İpek Yolu",
+      "summary": "Makale · Tarih",
+      "paragraphs": [
+        [
+          {
+            "target": "For more than a thousand years, a vast network of trade routes connected China with the Mediterranean world.",
+            "native": "Bin yılı aşkın bir süre boyunca geniş bir ticaret yolları ağı Çin'i Akdeniz dünyasına bağladı."
+          },
+          {
+            "target": "Today we call it the Silk Road, although this name was only invented in the nineteenth century.",
+            "native": "Bugün buna İpek Yolu diyoruz; oysa bu ad ancak on dokuzuncu yüzyılda ortaya çıktı."
+          },
+          {
+            "target": "It was introduced in 1877 by the German geographer Ferdinand von Richthofen.",
+            "native": "Bu adı 1877'de Alman coğrafyacı Ferdinand von Richthofen ortaya attı."
+          }
+        ],
+        [
+          {
+            "target": "In reality, it was never a single road.",
+            "native": "Aslında hiçbir zaman tek bir yol olmadı."
+          },
+          {
+            "target": "It was a web of paths across deserts, mountains and grasslands, with many branches by land and by sea.",
+            "native": "Çöllerden, dağlardan ve bozkırlardan geçen, karada ve denizde pek çok kolu olan bir yollar ağıydı."
+          },
+          {
+            "target": "Few merchants traveled the whole distance; instead, goods passed from hand to hand, from one market town to the next.",
+            "native": "Pek az tüccar yolun tamamını kat ederdi; bunun yerine mallar bir pazar kasabasından ötekine, elden ele geçerdi."
+          },
+          {
+            "target": "Caravans of camels carried precious loads through cities such as Samarkand, Bukhara and Tabriz.",
+            "native": "Deve kervanları değerli yükleri Semerkant, Buhara ve Tebriz gibi şehirlerden geçirirdi."
+          },
+          {
+            "target": "In the thirteenth century, the Venetian merchant Marco Polo traveled to China and described his journey in a famous book.",
+            "native": "On üçüncü yüzyılda Venedikli tüccar Marco Polo Çin'e gitti ve yolculuğunu ünlü bir kitapta anlattı."
+          }
+        ],
+        [
+          {
+            "target": "Silk was highly valued in Rome, where wealthy citizens paid enormous sums for the shining fabric.",
+            "native": "İpek Roma'da çok değerliydi; zengin vatandaşlar bu parlak kumaş için muazzam paralar öderdi."
+          },
+          {
+            "target": "For centuries, China closely guarded the secret of how silk was made.",
+            "native": "Çin, ipeğin nasıl yapıldığının sırrını yüzyıllar boyunca sıkı sıkıya korudu."
+          },
+          {
+            "target": "Yet silk was only one of many goods.",
+            "native": "Ancak ipek pek çok maldan yalnızca biriydi."
+          },
+          {
+            "target": "Spices, porcelain and paper traveled west, while glassware, silver, wool and horses moved east.",
+            "native": "Baharatlar, porselen ve kâğıt batıya giderken cam eşyalar, gümüş, yün ve atlar doğuya taşınıyordu."
+          }
+        ],
+        [
+          {
+            "target": "Perhaps even more important than the goods were the ideas that moved along the same routes.",
+            "native": "Belki de mallardan bile daha önemlisi, aynı yollar boyunca yayılan fikirlerdi."
+          },
+          {
+            "target": "Buddhism spread from India to China, and later Islam reached many parts of Central Asia.",
+            "native": "Budizm Hindistan'dan Çin'e yayıldı, daha sonra İslam da Orta Asya'nın pek çok bölgesine ulaştı."
+          },
+          {
+            "target": "Knowledge of mathematics, astronomy and medicine was shared, and techniques such as papermaking slowly found their way westward.",
+            "native": "Matematik, astronomi ve tıp bilgisi paylaşıldı; kâğıt yapımı gibi teknikler de yavaş yavaş batıya ulaştı."
+          },
+          {
+            "target": "Unfortunately, diseases traveled along the routes as well, including the plague that devastated Europe in the fourteenth century.",
+            "native": "Ne yazık ki hastalıklar da bu yollar boyunca yayıldı; on dördüncü yüzyılda Avrupa'yı kasıp kavuran veba da bunlardan biriydi."
+          }
+        ],
+        [
+          {
+            "target": "Anatolia was an important link between Asia and Europe.",
+            "native": "Anadolu, Asya ile Avrupa arasında önemli bir bağlantıydı."
+          },
+          {
+            "target": "In the thirteenth century, the Seljuks built a series of caravanserais, where travelers and their animals could rest safely for the night.",
+            "native": "On üçüncü yüzyılda Selçuklular, yolcuların ve hayvanlarının geceyi güvenle geçirebileceği bir dizi kervansaray inşa etti."
+          },
+          {
+            "target": "Many of these impressive stone buildings, such as Sultanhanı near Aksaray, can still be visited today.",
+            "native": "Aksaray yakınlarındaki Sultanhanı gibi bu etkileyici taş yapıların birçoğu bugün hâlâ ziyaret edilebilir."
+          },
+          {
+            "target": "When sea routes became safer and faster, the overland routes gradually lost their importance.",
+            "native": "Deniz yolları daha güvenli ve hızlı hâle gelince kara yolları yavaş yavaş önemini yitirdi."
+          },
+          {
+            "target": "Still, the Silk Road remains a powerful symbol of how trade can bring distant cultures together.",
+            "native": "Yine de İpek Yolu, ticaretin uzak kültürleri nasıl bir araya getirebileceğinin güçlü bir simgesi olmaya devam ediyor."
+          }
+        ]
+      ],
+      "glossary": {
+        "silk": "ipek",
+        "silk road": "İpek Yolu",
+        "road": "yol",
+        "more than": "-den fazla",
+        "a thousand years": "bin yıl",
+        "thousand": "bin",
+        "years": "yıllar",
+        "vast": "geniş, uçsuz bucaksız",
+        "network": "ağ",
+        "trade": "ticaret",
+        "routes": "yollar, güzergâhlar",
+        "trade routes": "ticaret yolları",
+        "connected": "bağladı",
+        "china": "Çin",
+        "mediterranean": "Akdeniz",
+        "world": "dünya",
+        "today": "bugün",
+        "call": "demek, adlandırmak",
+        "name": "ad",
+        "was invented": "uyduruldu, ortaya çıktı",
+        "invented": "uydurulmuş, ortaya çıkmış",
+        "nineteenth": "on dokuzuncu",
+        "century": "yüzyıl",
+        "was introduced": "ortaya atıldı",
+        "introduced": "ortaya attı",
+        "german": "Alman",
+        "geographer": "coğrafyacı",
+        "ferdinand": "Ferdinand",
+        "von": "von",
+        "richthofen": "Richthofen",
+        "in reality": "aslında, gerçekte",
+        "reality": "gerçek",
+        "single": "tek",
+        "web": "ağ",
+        "paths": "patikalar, yollar",
+        "across": "boyunca, üzerinden",
+        "deserts": "çöller",
+        "mountains": "dağlar",
+        "grasslands": "bozkırlar",
+        "branches": "kollar",
+        "by land": "karadan",
+        "by sea": "denizden",
+        "land": "kara",
+        "sea": "deniz",
+        "few": "pek az",
+        "merchants": "tüccarlar",
+        "merchant": "tüccar",
+        "traveled": "seyahat etti; taşındı",
+        "whole": "bütün",
+        "distance": "mesafe",
+        "instead": "bunun yerine",
+        "goods": "mallar",
+        "passed": "geçti",
+        "from hand to hand": "elden ele",
+        "hand": "el",
+        "market town": "pazar kasabası",
+        "market": "pazar",
+        "town": "kasaba",
+        "the next": "bir sonraki",
+        "caravans": "kervanlar",
+        "camels": "develer",
+        "carried": "taşıdı",
+        "precious": "değerli",
+        "loads": "yükler",
+        "cities": "şehirler",
+        "such as": "gibi",
+        "samarkand": "Semerkant",
+        "bukhara": "Buhara",
+        "tabriz": "Tebriz",
+        "thirteenth": "on üçüncü",
+        "venetian": "Venedikli",
+        "marco": "Marco",
+        "polo": "Polo",
+        "described": "anlattı",
+        "journey": "yolculuk",
+        "famous": "ünlü",
+        "book": "kitap",
+        "highly valued": "çok değerli",
+        "valued": "değer verilen",
+        "rome": "Roma",
+        "wealthy": "zengin",
+        "citizens": "vatandaşlar",
+        "paid": "ödedi",
+        "enormous": "muazzam",
+        "sums": "paralar, meblağlar",
+        "shining": "parlak",
+        "fabric": "kumaş",
+        "centuries": "yüzyıllar",
+        "closely guarded": "sıkı sıkıya korudu",
+        "closely": "sıkı sıkıya",
+        "guarded": "korudu",
+        "secret": "sır",
+        "was made": "yapıldı",
+        "yet": "ancak",
+        "spices": "baharatlar",
+        "porcelain": "porselen",
+        "paper": "kâğıt",
+        "west": "batıya",
+        "glassware": "cam eşyalar",
+        "silver": "gümüş",
+        "wool": "yün",
+        "horses": "atlar",
+        "moved": "taşındı, gitti",
+        "east": "doğuya",
+        "perhaps": "belki",
+        "important": "önemli",
+        "ideas": "fikirler",
+        "along": "boyunca",
+        "same": "aynı",
+        "buddhism": "Budizm",
+        "spread": "yayıldı",
+        "india": "Hindistan",
+        "later": "daha sonra",
+        "islam": "İslam",
+        "reached": "ulaştı",
+        "parts": "bölgeler, kısımlar",
+        "central asia": "Orta Asya",
+        "central": "orta",
+        "asia": "Asya",
+        "knowledge": "bilgi",
+        "mathematics": "matematik",
+        "astronomy": "astronomi",
+        "medicine": "tıp",
+        "was shared": "paylaşıldı",
+        "shared": "paylaşıldı",
+        "techniques": "teknikler",
+        "papermaking": "kâğıt yapımı",
+        "slowly": "yavaş yavaş",
+        "found their way": "yolunu buldu, ulaştı",
+        "westward": "batıya doğru",
+        "unfortunately": "ne yazık ki",
+        "diseases": "hastalıklar",
+        "as well": "de, da",
+        "including": "dahil",
+        "plague": "veba",
+        "devastated": "kasıp kavurdu",
+        "europe": "Avrupa",
+        "fourteenth": "on dördüncü",
+        "anatolia": "Anadolu",
+        "link": "bağlantı",
+        "seljuks": "Selçuklular",
+        "built": "inşa etti",
+        "a series of": "bir dizi",
+        "series": "dizi",
+        "caravanserais": "kervansaraylar",
+        "travelers": "yolcular",
+        "animals": "hayvanlar",
+        "rest": "dinlenmek",
+        "safely": "güvenle",
+        "for the night": "gece boyunca",
+        "night": "gece",
+        "impressive": "etkileyici",
+        "stone": "taş",
+        "buildings": "yapılar, binalar",
+        "sultanhanı": "Sultanhanı",
+        "aksaray": "Aksaray",
+        "be visited": "ziyaret edilmek",
+        "visited": "ziyaret edilmiş",
+        "sea routes": "deniz yolları",
+        "became": "oldu",
+        "safer": "daha güvenli",
+        "faster": "daha hızlı",
+        "overland": "karadan giden",
+        "gradually": "yavaş yavaş",
+        "lost": "yitirdi",
+        "importance": "önem",
+        "remains": "olmaya devam ediyor",
+        "powerful": "güçlü",
+        "symbol": "simge",
+        "bring together": "bir araya getirmek",
+        "bring": "getirmek",
+        "distant": "uzak",
+        "cultures": "kültürler",
+        "way": "yol",
+        "still": "yine de; hâlâ"
+      }
+    }
+  ]
+}

@@ -3,9 +3,35 @@
 **Durum:**
 
 - Çocuk profilleri (2–7, 7–12): **C — Oyun Hamuru**, görsel öncelikli ✅ (Furkan, LNG-4)
-- Yetişkin profili: **1 — Sözlük** (açık mod) + **Gece Nehri renkleriyle koyu mod** ✅ (Furkan, LNG-39)
+- Yetişkin profili: **Sırlı Çini** (açık + koyu) — LNG-48, ✅ Furkan onayladı (2026-12-26). Önceki onaylı tema: **1 — Sözlük** + Gece Nehri koyu mod (LNG-39).
 
-## Onaylı yetişkin teması
+## Yetişkin teması v2 (LNG-48)
+
+Furkan: "Yetişkin modundaki tasarım çok kasvetli, daha tekil tasarımlar oluştur." Sözlük teması siyah mürekkep + tek vurgu + düz yüzeyle fazla ciddi ve soğuk kalıyordu: haritada bitmiş ve şu anki taş aynı renkteydi, kartların gölgesi ve köşesi yoktu. Üç yön aynı iki ekranla (ana sayfa + soru) hazırlandı; her yönün açık ve koyu modu var. Yalnızca token değişir, düzen aynı kalır.
+
+|        | 1 — Sırlı Çini ✅ önerilen                                         | 2 — Akşam Vapuru                                                  | 3 — Fosforlu Defter                                             |
+| ------ | ------------------------------------------------------------------ | ----------------------------------------------------------------- | --------------------------------------------------------------- |
+| Görsel | ![1](art-direction/adult-direction-1.png)                          | ![2](art-direction/adult-direction-2.png)                         | ![3](art-direction/adult-direction-3.png)                       |
+| Fikir  | Çocukların hamuru fırınlanıp sırlanmış: aynı malzeme, olgun hâli   | Boğaz'da gün batımı, vapurda çay                                  | Öğrenci defteri, fosforlu kalem, çıkartma                       |
+| Açık   | Bisküvi zemin, kiremit vurgu, İznik turkuazı doğru, kobalt, safran | Şeftali ışıması, gün batımı mercanı, Boğaz petrolü, erik mürekkep | Kâğıt beyazı, kobalt mavi, fosforlu limon, pembe                |
+| Koyu   | Kobalt sır gecesi, mercan buton, parlayan turkuaz                  | Mor saat (erik), kayısı buton, nane                               | Gece indigosu, limon buton, nane                                |
+| Font   | Bricolage Grotesque + Fraunces italik + Inter Tight                | DM Serif Display + Manrope                                        | Space Grotesk + Instrument Serif italik                         |
+| Şekil  | Çini köşesi 12/18/24; alt kenarda ince "sır dudağı"                | Yumuşak 14/22/32; uzun, renkli gün batımı gölgesi                 | Keskin 6/12/16; mürekkep çerçeve, sert kayık gölge              |
+| Risk   | —                                                                  | Serif başlık + pembe-mor tonlar bazı kullanıcıya fazla "romantik" | En enerjik ama çocuk temasından en uzak, uzun kullanımda yorucu |
+
+**Seçilen: 1 — Sırlı Çini.** Nedeni: (1) çocuk temasının kardeşi — aynı kil dili (alt kenar + üst parlama), ama daha ince, daha sert, daha az yuvarlak; uygulama tek marka gibi görünür. (2) Türk kültürüne doğal bağ (İznik çinisi, kiremit, safran) klişeye düşmeden yalnızca renk ve malzeme olarak. (3) Renk anlamı kurallara uyar: doğru = turkuaz, yanlış = yumuşak pembe-şeftali, ödül = safran; harita taşlarında bitmiş (turkuaz) ve şu anki (kiremit) artık ayrışıyor. (4) Koyu mod kasvetli lacivert değil, ışıyan kobalt sır.
+
+Token'lar (`src/theme/themes.ts`, `adultBase` / `adultLightTheme` / `adultDarkTheme`):
+
+- Açık: zemin `#F7EBDD` (ışıma `#F6D3B8`), yüzey `#FFF8EF`, metin `#2B1C15`, vurgu kiremit `#BE4A24`, doğru turkuaz `#16786E`, bilgi kobalt `#2C55B0`, ödül safran `#E3A21F`, alt panel kobalt `#1E2A55`.
+- Koyu: zemin `#111A38` (ışıma `#233468`), yüzey `#1A2550`, metin `#FBF0E4`, vurgu mercan `#FF8A5B`, doğru turkuaz `#4FD3C2`, bilgi `#86A8FF`, ödül `#F6C14B`.
+- Başlık ve kelime **Bricolage Grotesque** ExtraBold, buton Bold (19 px, büyük metin sayılır); örnek cümle **Fraunces** italik (sözlük mirası); arayüz **Inter Tight**. Bricolage'ın Türkçe harfleri doğrulandı (`fonts.test.ts`).
+- İmza: "sır dudağı" — her yükseltilmiş yüzeyin altında 3–4 px koyu kenar + 1–2 px üst parlama (`elevation`).
+- Henüz yok: doku katmanı (ince sır çatlağı/grain) — bileşen işi gerektirir, ayrı madde olarak önerildi.
+
+Önizleme kaynağı: HTML mock'lar, gerçek bileşenlerin düzeni ve token'larıyla birebir.
+
+## Önceki yetişkin teması (LNG-39, yerini v2 aldı)
 
 ![Sözlük açık ve koyu](art-direction/adult-sozluk-modlar.png)
 

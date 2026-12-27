@@ -37,7 +37,7 @@ tech.keyboard # keyboard = klavye
 tech.charger # charger = şarj aleti
 tech.download # download = indirmek
 @kind word noun
-work_tech.team|team||ekip|takım
+work_tech.team|team||takım|ekip
 work_tech.contract|contract||sözleşme|kontrat
 work_tech.deadline|deadline||son teslim tarihi|teslim tarihi;son tarih
 work_tech.file|file||dosya|

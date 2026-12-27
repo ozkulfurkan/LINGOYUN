@@ -28,4 +28,4 @@ Diğer bütün kategoriler (Contact Info, Health, Financial, Location, Sensitive
 ## Ek ayarlar
 
 - Sentry → lingoyun → Settings → Security & Privacy → **"Prevent Storing of IP Addresses" açık** (politika bunu söylüyor).
-- Kategori: **Education** (Kids kategorisi değil); yaş derecelendirmesi 4+.
+- Kategori: **Education** (Kids kategorisi değil); yaş derecelendirmesi 12+ (yetişkin örneklerinde sigara ve alkol geçiyor; 2026-12-27).

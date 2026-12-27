@@ -1,0 +1,794 @@
+{
+  "adult.crow_pitcher": {
+    "duration": 40.06,
+    "starts": [
+      0.0, 2.03, 4.05, 6.77, 8.96, 10.86, 12.91, 15.52, 17.55, 19.11, 21.41, 23.21, 25.22, 27.37,
+      29.81, 32.01, 34.87, 36.72
+    ],
+    "texts": [
+      "It is a hot summer day.",
+      "A crow is very thirsty.",
+      "She flies and looks for water.",
+      "Then she sees a tall pitcher.",
+      "There is some water in it.",
+      "But the water is very low.",
+      "The crow's beak is too short.",
+      "She tries again and again.",
+      "She cannot drink.",
+      "She is tired and sad.",
+      "Then she has an idea.",
+      "She picks up a small stone.",
+      "She drops it into the pitcher.",
+      "The water comes up a little.",
+      "She drops stone after stone.",
+      "Slowly, the water rises to the top.",
+      "Now the crow can drink!",
+      "Little by little, we can do big things."
+    ]
+  },
+  "adult.hoca_pot": {
+    "duration": 44.85,
+    "starts": [
+      0.0, 2.7, 4.55, 6.66, 9.2, 12.12, 14.0, 16.47, 19.25, 22.48, 25.6, 28.38, 30.46, 32.1, 34.89,
+      37.03, 38.51, 42.01
+    ],
+    "texts": [
+      "Nasreddin Hodja needs a big pot.",
+      "He goes to his neighbor.",
+      "\"Can I borrow your pot, please?\"",
+      "The neighbor gives him the pot.",
+      "The next day, Hodja brings the pot back.",
+      "There is a little pot in it.",
+      "\"What is this?\" asks the neighbor.",
+      "\"Your pot had a baby!\" says Hodja.",
+      "The neighbor smiles and takes both pots.",
+      "A week later, Hodja asks for the pot again.",
+      "But this time, he does not bring it back.",
+      "The neighbor comes to his door.",
+      "\"Where is my pot?\"",
+      "\"I am sorry. Your pot is dead.\"",
+      "\"Dead? A pot cannot die!\"",
+      "Hodja smiles.",
+      "\"You believe that a pot has babies,\" says Hodja.",
+      "\"Then why don't you believe it can die?\""
+    ]
+  },
+  "adult.why_we_sleep": {
+    "duration": 41.49,
+    "starts": [
+      0.0, 2.16, 5.05, 7.02, 9.64, 11.91, 13.93, 16.34, 19.07, 22.55, 25.91, 29.72, 33.13, 35.72,
+      39.05
+    ],
+    "texts": [
+      "Every night, we go to sleep.",
+      "We spend about one third of our life sleeping.",
+      "But why do we sleep?",
+      "Sleep is very important for the body.",
+      "When we sleep, the body rests.",
+      "It gets ready for a new day.",
+      "Children grow when they sleep.",
+      "Sleep is also important for the brain.",
+      "At night, the brain saves the new things we learn.",
+      "We remember things better after a good sleep.",
+      "Most dreams happen in one special part of sleep.",
+      "Most adults need seven to nine hours of sleep.",
+      "Children and young people need more.",
+      "Without enough sleep, we feel tired and slow.",
+      "So go to bed on time tonight!"
+    ]
+  },
+  "adult.bosphorus": {
+    "duration": 42.56,
+    "starts": [
+      0.0, 2.55, 5.22, 7.71, 10.12, 12.24, 14.87, 17.91, 19.79, 21.63, 23.59, 26.01, 29.74, 32.73,
+      35.86, 39.04
+    ],
+    "texts": [
+      "Istanbul is a very big city.",
+      "A narrow sea passes through the city.",
+      "Its name is the Bosphorus.",
+      "The Bosphorus is between two seas.",
+      "In the north is the Black Sea.",
+      "In the south is the Sea of Marmara.",
+      "It is about thirty kilometers long.",
+      "The city has two sides.",
+      "On one side is Europe.",
+      "On the other side is Asia.",
+      "Many people cross it every day.",
+      "They take ferries, or use bridges and tunnels.",
+      "Big ships also sail through the Bosphorus.",
+      "Dolphins sometimes swim next to the ferries.",
+      "People love watching the water from the shore.",
+      "The Bosphorus is the heart of Istanbul."
+    ]
+  },
+  "adult.north_wind_sun": {
+    "duration": 54.32,
+    "starts": [
+      0.0, 3.4, 6.0, 8.64, 10.69, 13.81, 15.81, 18.38, 22.13, 23.79, 25.81, 28.24, 32.53, 35.9,
+      37.69, 40.92, 43.11, 45.29, 48.34, 51.25
+    ],
+    "texts": [
+      "One day, the North Wind and the Sun had an argument.",
+      "\"I am stronger than you,\" said the Wind.",
+      "\"No, I am stronger,\" answered the Sun.",
+      "They could not agree.",
+      "Just then, they saw a traveler on the road below.",
+      "He was wearing a warm coat.",
+      "\"Let's have a contest,\" said the Sun.",
+      "\"The one who can make him take off his coat is stronger.\"",
+      "The Wind went first.",
+      "He blew as hard as he could.",
+      "The cold air pulled at the man's coat.",
+      "The Wind blew harder and harder, but the man held his coat tighter.",
+      "Finally, the Wind was tired and he gave up.",
+      "Then it was the Sun's turn.",
+      "The Sun came out from behind a cloud and shone gently.",
+      "The air became warmer and warmer.",
+      "The traveler opened his coat.",
+      "Soon he was too hot, so he took it off.",
+      "The Wind had to accept that the Sun was the winner.",
+      "Kindness is often stronger than force."
+    ]
+  },
+  "adult.hoca_lost_ring": {
+    "duration": 57.8,
+    "starts": [
+      0.0, 4.18, 6.88, 9.3, 12.08, 14.9, 18.16, 20.44, 23.64, 27.21, 30.22, 33.16, 35.72, 37.84,
+      41.28, 43.3, 45.81, 48.27, 50.9, 52.96
+    ],
+    "texts": [
+      "One evening, Nasreddin Hodja was walking around in his garden.",
+      "He was looking at the ground very carefully.",
+      "His neighbor saw him and came over.",
+      "\"Hodja, what are you looking for?\" he asked.",
+      "\"I lost my ring,\" said Hodja.",
+      "\"Don't worry, I am going to help you,\" said the neighbor.",
+      "Soon, more neighbors came to help.",
+      "They searched under the trees and between the flowers.",
+      "They looked for a long time, but they found nothing.",
+      "At last, one neighbor asked a better question.",
+      "\"Hodja, where exactly did you lose the ring?\"",
+      "\"In the house,\" answered Hodja calmly.",
+      "Everyone stopped and looked at him.",
+      "\"In the house? Then why are we looking in the garden?\"",
+      "Hodja pointed at his house.",
+      "\"It is very dark in there,\" he said.",
+      "\"The garden is much brighter than the house.\"",
+      "\"So it is easier to look here!\"",
+      "The neighbors laughed and went home.",
+      "Sometimes we look for answers in the easy place, not the right one."
+    ]
+  },
+  "adult.coffee": {
+    "duration": 67.34,
+    "starts": [
+      0.0, 3.46, 5.4, 8.93, 12.29, 16.15, 19.86, 22.7, 27.26, 30.56, 35.17, 39.99, 44.59, 48.83,
+      52.52, 56.28, 60.2, 65.07
+    ],
+    "texts": [
+      "Coffee is one of the most popular drinks in the world.",
+      "But where did it come from?",
+      "Coffee plants first grew in the forests of Ethiopia.",
+      "There is an old story about a goat herder called Kaldi.",
+      "One day, his goats ate red berries from a small tree.",
+      "After that, they were full of energy and danced all night.",
+      "Nobody knows if this story is true.",
+      "Later, people in Yemen started to make a hot drink from coffee beans.",
+      "It helped them to stay awake during long night prayers.",
+      "From Yemen, coffee traveled to Mecca, Cairo and Istanbul.",
+      "The first coffee houses in Istanbul opened in the sixteenth century.",
+      "People went there to talk, read, play games and listen to stories.",
+      "People cook Turkish coffee slowly in a small pot called a cezve.",
+      "It is thicker and stronger than filter coffee.",
+      "In the seventeenth century, coffee arrived in Europe.",
+      "Today, people drink billions of cups of coffee every day.",
+      "Coffee now grows in many warm countries, from Brazil to Vietnam.",
+      "Are you going to have a cup today?"
+    ]
+  },
+  "adult.how_bees_talk": {
+    "duration": 62.33,
+    "starts": [
+      0.0, 3.62, 6.94, 10.44, 13.02, 16.83, 20.22, 23.82, 26.97, 29.33, 33.12, 36.53, 40.43, 44.0,
+      48.17, 53.54, 57.75
+    ],
+    "texts": [
+      "Honeybees live together in large groups called colonies.",
+      "One colony can have tens of thousands of bees.",
+      "Bees cannot speak, but they can share information.",
+      "They do this with a special dance.",
+      "When a bee finds good flowers, she flies back to the hive.",
+      "Then she dances on the honeycomb inside the hive.",
+      "The other bees stand close and follow her movements.",
+      "If the flowers are near, she does a round dance.",
+      "She simply turns in small circles.",
+      "If the flowers are farther away, she does a waggle dance.",
+      "She walks in a straight line and shakes her body.",
+      "The direction of the line shows the direction of the flowers.",
+      "The bees use the sun to understand this direction.",
+      "A longer dance means that the flowers are farther away.",
+      "An Austrian scientist, Karl von Frisch, studied this dance for many years.",
+      "He won a Nobel Prize for his work in 1973.",
+      "Next time you see a bee, remember that she is a good dancer!"
+    ]
+  },
+  "adult.emperors_new_clothes": {
+    "duration": 90.66,
+    "starts": [
+      0.0, 4.97, 9.87, 14.83, 19.01, 21.22, 24.81, 28.75, 34.31, 38.46, 40.81, 44.95, 49.7, 54.44,
+      57.35, 60.94, 65.21, 69.53, 72.97, 77.89, 81.93, 85.67
+    ],
+    "texts": [
+      "Many years ago, there was an emperor who loved new clothes more than anything else.",
+      "He changed his outfit every hour and spent all his money on fine fabrics.",
+      "One day, two strangers arrived in the city and said they were weavers.",
+      "\"We can make the most beautiful cloth in the world,\" they told the emperor.",
+      "\"It also has a special quality.\"",
+      "\"Anyone who is foolish or bad at their job cannot see it.\"",
+      "The emperor was delighted and paid them a large amount of gold.",
+      "\"If I wear these clothes, I will find out who is clever and who is not,\" he thought.",
+      "The two men set up their looms and pretended to work day and night.",
+      "But the looms were completely empty.",
+      "The emperor sent his oldest minister to see how the work was going.",
+      "The minister saw nothing, but he was afraid that people would think he was a fool.",
+      "\"It's wonderful!\" he said, and he praised the colors and the patterns.",
+      "Soon the whole city had heard about the magic cloth.",
+      "Finally, the weavers announced that the new clothes were ready.",
+      "The emperor could not see anything either, but he did not want to admit it.",
+      "He took off his own clothes, and the men pretended to dress him.",
+      "Then the emperor walked through the streets in a grand procession.",
+      "Everyone cheered and admired his new clothes, because nobody wanted to look stupid.",
+      "Suddenly, a small child shouted, \"But he isn't wearing anything!\"",
+      "People started to whisper, and soon the whole crowd was laughing.",
+      "The emperor knew they were right, but he kept walking proudly until the end."
+    ]
+  },
+  "adult.golden_goose": {
+    "duration": 98.95,
+    "starts": [
+      0.0, 2.35, 5.73, 9.33, 12.81, 16.66, 20.73, 24.69, 27.59, 30.15, 33.37, 38.17, 42.29, 46.68,
+      50.26, 53.39, 56.88, 60.78, 64.78, 68.87, 74.4, 78.42, 82.02, 87.9, 90.75, 94.09
+    ],
+    "texts": [
+      "There was once a man who had three sons.",
+      "Everyone laughed at the youngest son and called him a fool.",
+      "One day, the eldest son went into the forest to cut wood.",
+      "His mother gave him a cake and something to drink.",
+      "In the forest, a little gray old man asked him for some food.",
+      "\"If I give you my food, I won't have enough for myself,\" the son said.",
+      "Soon after that, he hurt his arm with the axe and had to go home.",
+      "The same thing happened to the second son.",
+      "Finally, the youngest son asked to go.",
+      "His mother gave him only some dry bread and water.",
+      "When the little old man appeared, the young man happily shared everything he had.",
+      "\"You have a good heart,\" said the old man, \"so I will give you a gift.\"",
+      "\"Cut down that old tree, and you will find something at its roots.\"",
+      "Among the roots, he found a goose with feathers of pure gold.",
+      "He took the goose and stopped at an inn for the night.",
+      "The innkeeper's three daughters each wanted a golden feather.",
+      "But as soon as the first girl touched the goose, her hand stuck to it.",
+      "Her sisters tried to pull her away, and they got stuck too.",
+      "The next morning, the young man walked on with the goose under his arm.",
+      "A priest, his helper and two farmers tried to help, and they all got stuck as well.",
+      "In that country lived a princess who had never laughed in her life.",
+      "The king had promised that whoever made her laugh could marry her.",
+      "When she saw the long, strange line of people running after the goose, she laughed and laughed.",
+      "The king gave him a few more hard tasks first.",
+      "With the little old man's help, he completed every one.",
+      "In the end, he married the princess and one day became king himself."
+    ]
+  },
+  "adult.history_of_paper": {
+    "duration": 101.42,
+    "starts": [
+      0.0, 3.78, 7.96, 11.73, 18.12, 22.31, 28.1, 32.85, 36.69, 43.79, 47.68, 52.29, 56.15, 60.23,
+      65.22, 70.75, 76.88, 80.67, 86.44, 90.34, 95.28
+    ],
+    "texts": [
+      "Paper is so common today that we rarely think about it.",
+      "Yet for most of human history, people wrote on other materials.",
+      "In Mesopotamia, they pressed signs into clay tablets.",
+      "The ancient Egyptians used papyrus, which was made from a plant that grows along the Nile.",
+      "Other people wrote on parchment, which was made from animal skin.",
+      "The word 'parchment' comes from Pergamon, an ancient city at today's Bergama in Türkiye.",
+      "Both materials were expensive and took a long time to prepare.",
+      "Paper was invented in China about two thousand years ago.",
+      "Chinese tradition says that an official called Cai Lun improved the method around the year 105.",
+      "He mixed tree bark, old cloth and fishing nets with water.",
+      "The mixture was spread on a screen and left to dry in thin sheets.",
+      "For several centuries, papermaking stayed in East Asia.",
+      "In the eighth century, it reached Samarkand in Central Asia.",
+      "Soon there were paper mills in Baghdad, and books became cheaper and more common.",
+      "From the Islamic world, paper traveled to Spain and then to the rest of Europe.",
+      "When the printing press appeared in Europe in the fifteenth century, the demand for paper grew enormously.",
+      "At first, paper was made from old cotton and linen rags.",
+      "In the nineteenth century, people learned to make it from wood, and it became very cheap.",
+      "Computers and phones have changed the way we read and write.",
+      "However, paper has not disappeared, and much of it can now be recycled.",
+      "If you have ever written a note on paper, you have used a two-thousand-year-old invention."
+    ]
+  },
+  "adult.volcanoes": {
+    "duration": 98.81,
+    "starts": [
+      0.0, 5.47, 9.29, 12.87, 17.28, 21.53, 25.4, 31.63, 37.39, 44.52, 50.26, 55.21, 59.02, 65.03,
+      70.84, 76.72, 81.49, 86.38, 93.31
+    ],
+    "texts": [
+      "A volcano is an opening in the Earth's surface where hot melted rock comes out.",
+      "Deep under the ground, this melted rock is called magma.",
+      "When it reaches the surface, it is called lava.",
+      "The outer layer of the Earth is broken into huge pieces called plates.",
+      "These plates move very slowly, only a few centimeters each year.",
+      "Most volcanoes are found where two plates meet or move apart.",
+      "There are so many volcanoes around the Pacific Ocean that people call it the Ring of Fire.",
+      "Some volcanoes erupt with a huge explosion, while others let lava flow out slowly.",
+      "In the year 79, Mount Vesuvius in Italy erupted and covered the Roman town of Pompeii in ash.",
+      "Because the town was buried so quickly, it has been preserved for almost two thousand years.",
+      "Today, visitors can still walk along its streets and see its houses.",
+      "Volcanoes are dangerous, but they also bring benefits.",
+      "Volcanic ash makes the soil very rich, so farmers often grow crops near volcanoes.",
+      "In Iceland, heat from under the ground is used to warm homes and produce electricity.",
+      "Scientists watch volcanoes closely so that people can be warned before an eruption.",
+      "Türkiye also has volcanoes, but they have been quiet for a long time.",
+      "Mount Ararat, the highest mountain in the country, is actually a volcano.",
+      "The fairy chimneys of Cappadocia were shaped by wind and rain from soft rock made of volcanic ash.",
+      "If you have ever visited Cappadocia, you have seen what a volcano can create."
+    ]
+  },
+  "adult.fisherman_wife": {
+    "duration": 116.64,
+    "starts": [
+      0.0, 5.5, 10.57, 17.65, 24.17, 29.27, 32.71, 36.63, 40.2, 45.39, 50.78, 53.73, 59.32, 65.62,
+      70.87, 76.79, 80.23, 83.25, 89.53, 94.04, 99.92, 102.94, 107.31, 111.44
+    ],
+    "texts": [
+      "Long ago, a poor fisherman and his wife lived in a tiny, run-down hut close to the sea.",
+      "Every day the fisherman went down to the shore and sat for hours with his line in the water.",
+      "One afternoon he felt a heavy pull, and when he lifted his line, he found an enormous flounder on the hook.",
+      "To his astonishment, the fish spoke: \"Please let me go, for I am not really a fish but an enchanted prince.\"",
+      "The kind-hearted fisherman released it at once and watched it disappear into the depths.",
+      "When he got home, however, his wife was far from pleased.",
+      "\"You let it go without asking for anything in return?\" she exclaimed.",
+      "\"Go back at once and wish for a pretty little cottage.\"",
+      "Reluctantly, the fisherman returned to the shore, where the sea had turned green and yellow.",
+      "He called out to the flounder, and it rose to the surface and listened patiently to his request.",
+      "\"Go home,\" said the fish, \"for she already has it.\"",
+      "Sure enough, in place of the hut stood a charming cottage with a garden full of vegetables.",
+      "For a couple of weeks the wife was satisfied, but then she began to complain that the cottage was too cramped.",
+      "First she demanded a stone castle, then she wanted to be king, and after that, emperor.",
+      "Each time, the fisherman went back with a heavier heart, and each time the sea looked darker and angrier.",
+      "Each time, too, the flounder granted the wish.",
+      "Yet no amount of power seemed to be enough for her.",
+      "One morning, as she watched the sunrise, she declared that she wanted to command the sun and the moon themselves.",
+      "The terrified fisherman went down to the shore in the middle of a violent storm.",
+      "Waves as high as church towers crashed onto the beach, and thunder rolled across the sky.",
+      "Trembling, he shouted out his wife's latest wish.",
+      "\"Go home,\" said the flounder quietly, \"she is sitting in her old hut again.\"",
+      "And there, according to the story, the two of them are living to this day.",
+      "The tale reminds us that greed can make us lose even what we already have."
+    ]
+  },
+  "adult.plastic_ocean": {
+    "duration": 133.15,
+    "starts": [
+      0.0, 8.41, 13.87, 21.03, 29.41, 33.69, 40.62, 44.99, 52.73, 58.79, 64.59, 70.28, 75.18, 78.15,
+      85.19, 91.78, 96.42, 102.36, 111.34, 118.26, 125.82
+    ],
+    "texts": [
+      "Plastic is one of the most useful materials ever invented: it is light, cheap, strong and can be shaped into almost anything.",
+      "Since the middle of the twentieth century, its use has grown dramatically all over the world.",
+      "Unfortunately, the very qualities that make it so practical also make it a serious problem for the environment.",
+      "Unlike wood or paper, most plastic does not rot away; instead, it can remain in nature for hundreds of years.",
+      "A large share of the plastic that ends up in the sea comes from land.",
+      "Bags, bottles and packaging are blown by the wind or carried by rivers until they finally reach the coast.",
+      "Fishing nets that are lost or thrown away at sea add to the problem.",
+      "Ocean currents then gather the floating trash in certain areas, such as the so-called Great Pacific Garbage Patch.",
+      "Contrary to popular belief, this patch is not a solid island of trash that you could walk on.",
+      "Most of it consists of tiny pieces of plastic spread through the water like pepper in a soup.",
+      "Sunlight and waves gradually break larger objects into smaller and smaller fragments.",
+      "Pieces smaller than five millimeters are known as microplastics.",
+      "For marine animals, plastic can be deadly.",
+      "Sea turtles, for example, sometimes mistake floating bags for jellyfish, which are one of their favorite foods.",
+      "Seabirds and fish swallow small pieces, which can fill their stomachs without giving them any nutrition.",
+      "Large pieces, such as old nets, can also trap seals and dolphins.",
+      "Microplastics have even been found in sea salt and in the deepest parts of the ocean.",
+      "Cleaning up the oceans completely is extremely difficult, so the most effective solution is to stop plastic from getting there in the first place.",
+      "Many countries have introduced charges for plastic bags, and some have banned certain single-use items altogether.",
+      "As individuals, we can also make a difference by carrying reusable bags and bottles and by recycling whatever we can.",
+      "After all, every piece of plastic that stays out of the sea is one less danger for the creatures that live there."
+    ]
+  },
+  "adult.brain_habits": {
+    "duration": 112.04,
+    "starts": [
+      0.0, 3.79, 9.4, 17.47, 24.91, 31.48, 38.91, 44.81, 48.77, 53.61, 57.21, 63.77, 67.28, 72.75,
+      80.52, 86.08, 88.5, 94.96, 102.29, 106.68
+    ],
+    "texts": [
+      "Think about everything you did this morning before you left home.",
+      "You probably brushed your teeth, made a drink and got dressed without really thinking about any of it.",
+      "Researchers estimate that a large part of our daily behavior is driven by habits rather than conscious decisions.",
+      "When we repeat an action many times in the same situation, the brain gradually turns it into an automatic routine.",
+      "A group of structures deep inside the brain, called the basal ganglia, plays a key role in this process.",
+      "Once a habit has formed, the thinking part of the brain becomes less involved, which saves a great deal of mental energy.",
+      "This is why we can drive along a familiar route while our mind is busy with something else.",
+      "Many scientists describe a habit as a loop with three parts.",
+      "First comes a cue, a signal such as a time of day, a place or a feeling.",
+      "Next comes the routine, which is the behavior itself.",
+      "Finally, there is a reward, something pleasant that tells the brain the loop is worth remembering.",
+      "Understanding this loop can help us change our behavior.",
+      "Bad habits are hard to break because the cue still triggers the old routine automatically.",
+      "Instead of simply trying to resist, it is often more effective to keep the same cue and reward but replace the routine.",
+      "For instance, someone who snacks when they feel bored could go for a short walk instead.",
+      "How long does it take to form a new habit?",
+      "A well-known study in London found that, for a typical participant, it took about sixty-six days.",
+      "However, the time varied enormously, from under three weeks to more than eight months, depending on the person and the habit.",
+      "Encouragingly, missing a single day did not seem to make much difference.",
+      "So if you are trying to build a better habit, be patient with yourself and keep going."
+    ]
+  },
+  "adult.silk_road": {
+    "duration": 132.43,
+    "starts": [
+      0.0, 6.82, 12.79, 20.5, 23.32, 30.16, 37.88, 44.43, 52.55, 58.83, 63.3, 65.64, 72.66, 78.23,
+      84.27, 92.35, 100.77, 104.65, 113.22, 120.01, 125.97
+    ],
+    "texts": [
+      "For more than a thousand years, a vast network of trade routes connected China with the Mediterranean world.",
+      "Today we call it the Silk Road, although this name was only invented in the nineteenth century.",
+      "It was introduced in 1877 by the German geographer Ferdinand von Richthofen.",
+      "In reality, it was never a single road.",
+      "It was a web of paths across deserts, mountains and grasslands, with many branches by land and by sea.",
+      "Few merchants traveled the whole distance; instead, goods passed from hand to hand, from one market town to the next.",
+      "Caravans of camels carried precious loads through cities such as Samarkand, Bukhara and Tabriz.",
+      "In the thirteenth century, the Venetian merchant Marco Polo traveled to China and described his journey in a famous book.",
+      "Silk was highly valued in Rome, where wealthy citizens paid enormous sums for the shining fabric.",
+      "For centuries, China closely guarded the secret of how silk was made.",
+      "Yet silk was only one of many goods.",
+      "Spices, porcelain and paper traveled west, while glassware, silver, wool and horses moved east.",
+      "Perhaps even more important than the goods were the ideas that moved along the same routes.",
+      "Buddhism spread from India to China, and later Islam reached many parts of Central Asia.",
+      "Knowledge of mathematics, astronomy and medicine was shared, and techniques such as papermaking slowly found their way westward.",
+      "Unfortunately, diseases traveled along the routes as well, including the plague that devastated Europe in the fourteenth century.",
+      "Anatolia was an important link between Asia and Europe.",
+      "In the thirteenth century, the Seljuks built a series of caravanserais, where travelers and their animals could rest safely for the night.",
+      "Many of these impressive stone buildings, such as Sultanhanı near Aksaray, can still be visited today.",
+      "When sea routes became safer and faster, the overland routes gradually lost their importance.",
+      "Still, the Silk Road remains a powerful symbol of how trade can bring distant cultures together."
+    ]
+  },
+  "kid.tortoise_hare": {
+    "duration": 34.97,
+    "starts": [
+      0.0, 1.79, 4.11, 5.85, 8.57, 11.44, 13.17, 15.37, 16.97, 19.26, 22.37, 24.64, 26.88, 28.77,
+      32.04
+    ],
+    "texts": [
+      "This is a rabbit.",
+      "The rabbit is very fast.",
+      "This is a turtle.",
+      "The turtle is very slow.",
+      "\"Let's have a race!\" says the turtle.",
+      "The rabbit laughs.",
+      "\"You are so slow!\"",
+      "The race starts.",
+      "The rabbit runs and runs.",
+      "He is tired, so he sleeps under a tree.",
+      "The turtle walks and walks.",
+      "She does not stop.",
+      "The rabbit wakes up.",
+      "Oh no! The turtle is at the finish line!",
+      "Slow and steady wins the race."
+    ]
+  },
+  "kid.lion_mouse": {
+    "duration": 33.45,
+    "starts": [
+      0.0, 2.11, 4.65, 6.46, 8.85, 10.68, 13.21, 14.91, 17.39, 19.33, 21.36, 23.06, 25.4, 27.49,
+      29.22, 30.99
+    ],
+    "texts": [
+      "A big lion is asleep.",
+      "A little mouse runs over him.",
+      "The lion wakes up.",
+      "He catches the mouse.",
+      "\"Please, let me go!\"",
+      "\"Maybe one day I can help you.\"",
+      "The lion laughs.",
+      "But he lets the mouse go.",
+      "A few days pass.",
+      "The lion is in a net.",
+      "He cannot get out.",
+      "He roars and roars.",
+      "The little mouse hears him.",
+      "She bites the net.",
+      "The lion is free!",
+      "\"Thank you, little friend!\""
+    ]
+  },
+  "kid.fox_grapes": {
+    "duration": 29.88,
+    "starts": [
+      0.0, 1.75, 3.63, 5.53, 8.11, 9.85, 11.67, 13.94, 16.11, 18.2, 19.9, 21.59, 23.38, 25.46, 27.42
+    ],
+    "texts": [
+      "This is a fox.",
+      "The fox is hungry.",
+      "She sees some grapes.",
+      "The grapes are very high.",
+      "The fox jumps.",
+      "She cannot get them.",
+      "She jumps again and again.",
+      "Still no grapes!",
+      "The fox is tired now.",
+      "She sits down.",
+      "\"I don't want them!\"",
+      "\"The grapes are sour!\"",
+      "She walks away.",
+      "But the grapes are sweet.",
+      "Don't be like the fox!"
+    ]
+  },
+  "kid.pandas": {
+    "duration": 29.95,
+    "starts": [
+      0.0, 1.67, 3.74, 5.41, 7.82, 9.65, 11.16, 13.05, 15.49, 17.47, 19.12, 21.65, 23.75, 25.9,
+      27.64
+    ],
+    "texts": [
+      "This is a panda.",
+      "Pandas are black and white.",
+      "They live in China.",
+      "They live in the mountains.",
+      "Pandas eat bamboo.",
+      "They eat all day!",
+      "A panda eats a lot.",
+      "They sleep a lot, too.",
+      "Pandas climb trees.",
+      "They swim, too.",
+      "A baby panda is very small.",
+      "At first, it is pink.",
+      "Then it grows big.",
+      "Pandas are bears.",
+      "People love pandas."
+    ]
+  },
+  "kid.ant_grasshopper": {
+    "duration": 47.75,
+    "starts": [
+      0.0, 2.7, 5.59, 8.36, 10.88, 13.22, 16.78, 18.94, 21.87, 25.22, 28.13, 30.8, 32.7, 35.21,
+      37.76, 39.9, 42.52, 44.97
+    ],
+    "texts": [
+      "It is summer, and the sun is shining.",
+      "A grasshopper is sitting on a green leaf.",
+      "He is singing and playing his violin.",
+      "There is an ant near the leaf.",
+      "The ant is carrying a big seed.",
+      "\"Why are you working so hard?\" asks the grasshopper.",
+      "\"I am saving food for winter.\"",
+      "\"Winter is cold, and there is no food.\"",
+      "The grasshopper laughs and plays all summer.",
+      "Now it is winter, and it is snowing.",
+      "The grasshopper is cold and hungry.",
+      "He can't find any food.",
+      "He knocks on the ant's door.",
+      "The ant is warm in her little house.",
+      "There is a lot of food inside.",
+      "\"Come in and eat with me,\" says the ant.",
+      "\"Thank you,\" says the grasshopper.",
+      "\"Next summer, I will work, too!\""
+    ]
+  },
+  "kid.boy_wolf": {
+    "duration": 43.92,
+    "starts": [
+      0.0, 2.3, 4.85, 7.26, 9.34, 10.91, 13.96, 15.91, 17.51, 19.19, 22.39, 24.59, 26.79, 29.31,
+      32.21, 35.37, 36.97, 39.06, 41.5
+    ],
+    "texts": [
+      "A boy lives in a small village.",
+      "Every day, he looks after the sheep.",
+      "The sheep are eating grass on the hill.",
+      "The boy is bored.",
+      "He has an idea.",
+      "\"Wolf! Wolf!\" he shouts. \"Help me!\"",
+      "The people run up the hill.",
+      "There is no wolf.",
+      "The boy is laughing.",
+      "The people are angry, and they go home.",
+      "The next day, he shouts again.",
+      "The people run up the hill again.",
+      "Again, there is no wolf.",
+      "Then one evening, a real wolf comes.",
+      "\"Wolf! Wolf! Please help!\" shouts the boy.",
+      "But nobody comes.",
+      "They think he is lying again.",
+      "The sheep run away into the forest.",
+      "Nobody believes a liar."
+    ]
+  },
+  "kid.the_moon": {
+    "duration": 37.17,
+    "starts": [
+      0.0, 1.74, 3.26, 5.65, 7.93, 10.46, 12.78, 15.39, 17.6, 20.02, 22.63, 25.85, 27.76, 29.79,
+      31.82, 34.52
+    ],
+    "texts": [
+      "Look at the sky at night.",
+      "Can you see the Moon?",
+      "The Moon is a big ball of rock.",
+      "It goes around the Earth.",
+      "The Moon does not make its own light.",
+      "Light from the Sun shines on it.",
+      "That is why the Moon looks bright.",
+      "The Moon seems to change its shape.",
+      "Sometimes it is round and full.",
+      "Sometimes it is thin like a banana.",
+      "Some nights, we can't see it at all.",
+      "There is no air on the Moon.",
+      "There are no rivers or seas.",
+      "The sky there is always black.",
+      "Astronauts wear space suits on the Moon.",
+      "Their footprints are still there today!"
+    ]
+  },
+  "kid.town_country_mouse": {
+    "duration": 45.83,
+    "starts": [
+      0.0, 2.99, 5.31, 7.9, 10.39, 12.62, 15.66, 17.54, 20.1, 23.12, 25.89, 28.12, 30.56, 32.78,
+      35.37, 38.1, 40.6, 42.91
+    ],
+    "texts": [
+      "The country mouse lives under an old tree.",
+      "Her life is quiet and simple.",
+      "She eats seeds, corn and apples.",
+      "One day, her cousin visits her.",
+      "He is the town mouse.",
+      "\"This food is boring,\" says the town mouse.",
+      "\"Come to the town with me!\"",
+      "In the town, there is a big house.",
+      "There is cake, cheese and bread on the table.",
+      "The two mice are eating happily.",
+      "Suddenly, the door opens.",
+      "A big cat is running into the room!",
+      "The mice run and hide in a hole.",
+      "The country mouse is shaking.",
+      "\"Thank you, cousin, but I am going home.\"",
+      "\"My food is simple, but I am safe.\"",
+      "She goes back to her quiet house.",
+      "A simple, safe life is better."
+    ]
+  },
+  "kid.ugly_duckling": {
+    "duration": 68.78,
+    "starts": [
+      0.0, 2.78, 7.14, 9.35, 12.58, 15.48, 18.48, 21.51, 24.76, 28.04, 31.07, 33.68, 37.37, 40.56,
+      43.87, 47.37, 48.79, 50.66, 52.75, 56.28, 58.39, 61.24, 63.93, 66.1
+    ],
+    "texts": [
+      "A mother duck sat on her eggs near a lake.",
+      "One by one, the eggs cracked, and little yellow ducklings came out.",
+      "But the last egg was very big.",
+      "When it cracked, a big gray bird came out.",
+      "\"You are so ugly!\" said the other ducklings.",
+      "The hens laughed at him, and the cat chased him.",
+      "The ugly duckling felt very sad and lonely.",
+      "One morning, he ran away from the farm.",
+      "He walked through fields and swam in cold rivers.",
+      "Autumn came, and the leaves fell from the trees.",
+      "Then winter came, and the lake froze.",
+      "The duckling was cold and hungry, but he did not give up.",
+      "A kind farmer took him home for the winter.",
+      "At last, spring came and the sun was warm again.",
+      "The duckling saw three beautiful white birds on the lake.",
+      "They were swans.",
+      "He swam to them slowly.",
+      "Then he looked down into the water.",
+      "He was not a gray, ugly duckling anymore!",
+      "He was a beautiful white swan.",
+      "The other swans swam around him happily.",
+      "\"Look at the new swan!\" said the children.",
+      "\"He is the most beautiful of all!\"",
+      "The young swan was happy at last."
+    ]
+  },
+  "kid.elves_shoemaker": {
+    "duration": 71.76,
+    "starts": [
+      0.0, 3.08, 5.94, 9.59, 12.51, 14.62, 17.52, 20.38, 22.98, 26.4, 29.51, 32.05, 35.4, 38.44,
+      41.0, 43.61, 46.88, 49.37, 51.72, 55.33, 58.48, 61.1, 63.79, 65.91, 67.96
+    ],
+    "texts": [
+      "Once upon a time, there was a poor shoemaker.",
+      "He worked hard, but he had very little money.",
+      "One evening, he had leather for only one pair of shoes.",
+      "He cut the leather and left it on his table.",
+      "Then he went to bed.",
+      "In the morning, he could not believe his eyes.",
+      "There was a beautiful pair of shoes on the table!",
+      "A rich man bought them for a good price.",
+      "With the money, the shoemaker bought leather for two pairs.",
+      "The next morning, there were two new pairs of shoes!",
+      "This happened again and again.",
+      "Soon, the shoemaker and his wife were not poor anymore.",
+      "One night, they hid behind a curtain and waited.",
+      "At midnight, two tiny elves came in.",
+      "Their clothes were old and full of holes.",
+      "But they worked fast and made shoes all night.",
+      "\"The elves helped us,\" said the wife.",
+      "\"Let's make them some warm clothes.\"",
+      "She made tiny shirts and coats, and he made tiny shoes.",
+      "That night, they put the presents on the table.",
+      "The elves found the clothes and put them on.",
+      "They were so happy that they danced and sang.",
+      "Then they danced out of the door.",
+      "The elves never came back.",
+      "But the shoemaker and his wife were happy all their lives."
+    ]
+  },
+  "kid.our_teeth": {
+    "duration": 60.58,
+    "starts": [
+      0.0, 1.78, 3.36, 5.82, 8.37, 10.48, 14.09, 17.07, 19.23, 23.01, 26.24, 28.75, 31.85, 34.4,
+      37.57, 40.21, 42.71, 44.98, 48.47, 50.71, 54.6, 56.88
+    ],
+    "texts": [
+      "Smile and look in a mirror.",
+      "Can you see your teeth?",
+      "Teeth help us bite and chew our food.",
+      "They also help us speak clearly.",
+      "Babies usually have no teeth.",
+      "Their first teeth come in when they are about six months old.",
+      "These are called baby teeth, or milk teeth.",
+      "Children have twenty baby teeth.",
+      "At about six years old, baby teeth start to fall out.",
+      "New, bigger teeth grow in their place.",
+      "Adults usually have thirty-two teeth.",
+      "These teeth must last for the rest of our lives.",
+      "The outside of a tooth is called enamel.",
+      "Enamel is the hardest part of the human body.",
+      "But sugar and germs can make holes in it.",
+      "These holes are called cavities.",
+      "So how can we keep our teeth healthy?",
+      "Brush your teeth twice a day, in the morning and at night.",
+      "Brush for two minutes every time.",
+      "Eat less candy and drink water instead of sugary drinks.",
+      "Visit the dentist regularly.",
+      "Take care of your teeth, and they will take care of you!"
+    ]
+  },
+  "kid.hoca_coat": {
+    "duration": 60.97,
+    "starts": [
+      0.0, 3.18, 7.22, 9.82, 12.83, 15.13, 16.95, 20.25, 22.67, 25.25, 28.22, 31.87, 34.27, 36.13,
+      38.37, 40.77, 43.99, 45.56, 48.96, 52.06, 54.76, 58.0
+    ],
+    "texts": [
+      "One day, Nasreddin Hodja went to a big dinner.",
+      "He was coming from his garden, so he was wearing old clothes.",
+      "At the door, nobody said hello to him.",
+      "Nobody gave him a seat or any food.",
+      "The Hodja waited for a long time.",
+      "Then he went home quietly.",
+      "He put on his best coat, a beautiful fur coat.",
+      "Then he went back to the dinner.",
+      "This time, everybody smiled at him.",
+      "\"Welcome, Hodja! Please sit here!\" they said.",
+      "They gave him the best seat and a hot bowl of soup.",
+      "The Hodja took the sleeve of his coat.",
+      "He put it into the soup.",
+      "\"Eat, my coat, eat!\" he said.",
+      "Everybody looked at him in surprise.",
+      "\"Hodja, what are you doing?\" asked a man.",
+      "The Hodja smiled.",
+      "\"When I came in old clothes, nobody gave me food.\"",
+      "\"Now I have a fine coat, and you give me soup.\"",
+      "\"So the soup is for my coat, not for me!\"",
+      "The people were quiet, and their faces turned red.",
+      "We should not judge people by their clothes."
+    ]
+  }
+}

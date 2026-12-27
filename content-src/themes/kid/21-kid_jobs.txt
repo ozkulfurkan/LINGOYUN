@@ -1,0 +1,76 @@
+@theme kid.jobs
+@title kid_jobs
+@band L3
+
+@words
+work.job # job = iş
+work.doctor # doctor = doktor
+work.nurse # nurse = hemşire
+work.police_officer # police officer = polis memuru
+@kind word noun
+kid_jobs.firefighter|firefighter|fireman;firewoman|itfaiyeci|itfaiye eri
+work.chef # chef = aşçı
+kid_jobs.pilot|pilot||pilot|
+kid_jobs.vet|vet|veterinarian|veteriner|hayvan doktoru
+health.dentist # dentist = diş hekimi
+kid_jobs.baker|baker||fırıncı|
+kid_jobs.builder|builder||inşaat işçisi|yapı ustası
+kid_jobs.mechanic|mechanic||tamirci|araba tamircisi;oto tamircisi
+kid_jobs.hairdresser|hairdresser||kuaför|berber
+kid_jobs.mail_carrier|mail carrier|mailman;postman;mail man|postacı|
+kid_jobs.scientist|scientist||bilim insanı|bilim adamı
+work.engineer # engineer = mühendis
+work.waiter # waiter = garson
+kid_jobs.photographer|photographer||fotoğrafçı|
+kid_jobs.writer|writer|author|yazar|
+kid_jobs.fisherman|fisherman|fisher|balıkçı|
+kid_jobs.gardener|gardener||bahçıvan|
+kid_jobs.shepherd|shepherd||çoban|
+kid_jobs.carpenter|carpenter||marangoz|
+kid_jobs.tailor|tailor||terzi|
+kid_jobs.librarian|librarian||kütüphaneci|
+kid_jobs.pharmacist|pharmacist||eczacı|
+work.lawyer # lawyer = avukat
+kid_jobs.judge|judge||hâkim|hakim;yargıç
+shopping.cashier # cashier = kasiyer
+kid_jobs.lifeguard|lifeguard||cankurtaran|
+kid_jobs.zookeeper|zookeeper||hayvan bakıcısı|
+kid_jobs.inventor|inventor||mucit|
+kid_jobs.butcher|butcher||kasap|
+kid_jobs.greengrocer|greengrocer|fruit and vegetable seller|manav|
+kid_jobs.worker|worker||işçi|
+work.customer # customer = müşteri
+place.office # office = ofis
+work.factory # factory = fabrika
+kid_jobs.hammer|hammer||çekiç|
+kid_jobs.tool|tool||alet|
+
+@sentences 1
+kid_jobs.s1_doctor_kind|The doctor is kind.||Doktor nazik.|Doktor naziktir.
+kid_jobs.s1_aunt_pilot|My aunt is a pilot.||Teyzem pilot.|Teyzem bir pilot.;Teyzem pilottur.;Halam pilot.;Halam bir pilot.
+kid_jobs.s1_vet_cat|The vet helps my cat.|The veterinarian helps my cat.|Veteriner kedime yardım eder.|Veteriner kedime yardım ediyor.;Veteriner kedime bakar.
+kid_jobs.s1_baker_bread|The baker makes bread.||Fırıncı ekmek yapar.|Fırıncı ekmek yapıyor.
+kid_jobs.s1_firefighters|Firefighters are very brave.|Firefighters are so brave.|İtfaiyeciler çok cesur.|İtfaiyeciler çok cesurdur.
+kid_jobs.s1_dad_engineer|My father is an engineer.|My dad is an engineer.|Babam mühendis.|Babam bir mühendis.;Babam mühendistir.
+kid_jobs.s1_hammer|Give me the hammer, please.|Please give me the hammer.;Give me the hammer please.|Bana çekici ver, lütfen.|Lütfen bana çekici ver.;Çekici bana ver, lütfen.
+kid_jobs.s1_mail_carrier|The mail carrier is here!|The mailman is here!;The postman is here!;The mail carrier is here.|Postacı geldi!|Postacı burada!;Postacı geldi.
+
+@sentences 2
+kid_jobs.s2_nurse|My mother is a nurse at the hospital.|My mom is a nurse at the hospital.|Annem hastanede hemşire.|Annem hastanede hemşiredir.;Annem hastanede hemşire olarak çalışıyor.
+kid_jobs.s2_chef_soup|The chef cooks delicious soup for us.||Aşçı bizim için lezzetli çorba pişirir.|Aşçı bize lezzetli çorba pişirir.;Aşçı bizim için lezzetli bir çorba pişirir.;Aşçı bizim için nefis çorba pişiriyor.
+kid_jobs.s2_hairdresser|The hairdresser cuts Zeynep's hair very short.||Kuaför Zeynep'in saçını çok kısa keser.|Kuaför Zeynep'in saçlarını çok kısa keser.;Kuaför Zeynep'in saçını çok kısa kesiyor.
+kid_jobs.s2_librarian|The librarian helps us find good books.|The librarian helps us to find good books.|Kütüphaneci iyi kitaplar bulmamıza yardım eder.|Kütüphaneci iyi kitap bulmamıza yardım eder.;Kütüphaneci güzel kitaplar bulmamıza yardım eder.
+kid_jobs.s2_scientist|Nehir wants to be a scientist one day.|One day Nehir wants to be a scientist.|Nehir bir gün bilim insanı olmak istiyor.|Nehir ileride bilim insanı olmak istiyor.;Nehir bir gün bilim insanı olmak ister.
+kid_jobs.s2_gardener|The gardener waters the flowers every morning.|Every morning the gardener waters the flowers.;Every morning, the gardener waters the flowers.|Bahçıvan her sabah çiçekleri sular.|Bahçıvan çiçekleri her sabah sular.;Bahçıvan her sabah çiçekleri suluyor.
+kid_jobs.s2_mechanic|The mechanic fixes my father's old car.|The mechanic fixes my dad's old car.|Tamirci babamın eski arabasını tamir eder.|Tamirci babamın eski arabasını tamir ediyor.;Tamirci babamın eski arabasını onarır.
+kid_jobs.s2_lifeguard|The lifeguard watches the children at the beach.|The lifeguard watches the children on the beach.|Cankurtaran plajdaki çocukları izler.|Cankurtaran plajda çocukları izler.;Cankurtaran plajdaki çocukları izliyor.;Cankurtaran plajdaki çocuklara göz kulak olur.
+
+@sentences 3
+kid_jobs.s3_police|The police officer helps the children cross the street after school.|The police officer helps the children to cross the street after school.;After school the police officer helps the children cross the street.;After school, the police officer helps the children cross the street.|Polis memuru okuldan sonra çocukların karşıdan karşıya geçmesine yardım eder.|Polis okuldan sonra çocukların karşıdan karşıya geçmesine yardım eder.;Okuldan sonra polis memuru çocukların karşıdan karşıya geçmesine yardım eder.;Okuldan sonra polis memuru çocukların sokağı geçmesine yardım eder.
+kid_jobs.s3_fisherman|The fisherman goes to sea early and comes back with many fish.|The fisherman goes to sea early and comes back with lots of fish.;The fisherman goes to the sea early and comes back with many fish.|Balıkçı erkenden denize açılır ve bir sürü balıkla döner.|Balıkçı erken denize açılır ve bir sürü balıkla döner.;Balıkçı erkenden denize açılır ve çok balıkla döner.;Balıkçı erkenden denize gider ve bir sürü balıkla geri gelir.
+kid_jobs.s3_dentist|I brush my teeth every day, so the dentist is happy with me.|I brush my teeth every day so the dentist is happy with me.|Her gün dişlerimi fırçalarım, bu yüzden diş hekimi benden memnun.|Her gün dişlerimi fırçalarım, bu yüzden dişçi benden memnun.;Her gün dişlerimi fırçalarım, o yüzden diş hekimi benden memnun.;Her gün dişlerimi fırçalıyorum, bu yüzden diş hekimi benden memnun.
+kid_jobs.s3_shepherd|The shepherd takes his sheep up the green hill every morning.|Every morning the shepherd takes his sheep up the green hill.;Every morning, the shepherd takes his sheep up the green hill.|Çoban her sabah koyunlarını yeşil tepeye çıkarır.|Çoban koyunlarını her sabah yeşil tepeye çıkarır.;Çoban her sabah koyunlarını yeşil tepeye götürür.
+kid_jobs.s3_inventor|Kerem wants to be an inventor and build a robot that cleans.||Kerem mucit olmak ve temizlik yapan bir robot yapmak istiyor.|Kerem bir mucit olmak ve temizlik yapan bir robot yapmak istiyor.;Kerem mucit olup temizlik yapan bir robot yapmak istiyor.
+kid_jobs.s3_greengrocer|We buy fresh fruit from the greengrocer and meat from the butcher.|We buy fresh fruit from the greengrocer, and meat from the butcher.|Manavdan taze meyve, kasaptan et alırız.|Manavdan taze meyve ve kasaptan et alırız.;Manavdan taze meyve, kasaptan da et alırız.;Taze meyveyi manavdan, eti kasaptan alırız.
+kid_jobs.s3_tailor|The tailor makes a beautiful blue dress for my big sister.|The tailor makes a beautiful blue dress for my older sister.|Terzi ablam için güzel, mavi bir elbise diker.|Terzi ablam için güzel bir mavi elbise diker.;Terzi ablama güzel, mavi bir elbise diker.;Terzi ablama güzel bir mavi elbise dikiyor.
+kid_jobs.s3_factory|Many workers make toys in the big factory near our town.|In the big factory near our town, many workers make toys.;In the big factory near our town many workers make toys.|Kasabamızın yakınındaki büyük fabrikada birçok işçi oyuncak yapar.|Kasabamızın yakınındaki büyük fabrikada pek çok işçi oyuncak yapar.;Şehrimizin yakınındaki büyük fabrikada birçok işçi oyuncak yapar.

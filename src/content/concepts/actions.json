@@ -388,7 +388,7 @@
     "id": "action.lose",
     "topic": "action",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["verb"]
   },
   {
@@ -563,7 +563,7 @@
     "id": "action.win",
     "topic": "action",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["verb"]
   },
   {

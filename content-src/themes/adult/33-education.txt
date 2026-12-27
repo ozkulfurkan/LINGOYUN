@@ -1,0 +1,88 @@
+@theme adult.education
+@title education
+@band B1
+
+@words
+@kind word noun
+education.education|education||eğitim|öğrenim
+education.university|university|college|üniversite|
+education.subject|subject||konu|ders
+education.course|course||kurs|
+education.grade|grade|mark|not|
+@kind word verb
+education.graduate|graduate||mezun olmak|
+@kind word noun
+education.mistake|mistake|error|hata|yanlış
+@kind word verb
+education.study|study||ders çalışmak|okumak;çalışmak
+@kind word noun
+education.dictionary|dictionary||sözlük|
+@kind word verb
+education.translate|translate||çevirmek|tercüme etmek
+@kind word noun
+education.grammar|grammar||dil bilgisi|gramer;dilbilgisi
+education.vocabulary|vocabulary||kelime bilgisi|kelime hazinesi;söz varlığı
+education.pronunciation|pronunciation||telaffuz|söyleniş
+@kind word adjective
+education.fluent|fluent||akıcı|
+@kind word noun
+education.translation|translation||çeviri|tercüme
+education.kindergarten|kindergarten|nursery school;preschool|anaokulu|
+education.elementary_school|elementary school|primary school|ilkokul|
+education.high_school|high school|secondary school|lise|
+kid_school.classmate # classmate = sınıf arkadaşı
+kid_school.principal # principal = okul müdürü
+education.semester|semester|term|dönem|yarıyıl
+education.professor|professor||profesör|
+education.diploma|diploma||diploma|
+education.certificate|certificate||sertifika|belge
+education.scholarship|scholarship||burs|
+education.tuition_fees|tuition fees|tuition;tuition fee|okul ücreti|öğrenim ücreti;harç
+education.campus|campus||kampüs|yerleşke
+education.dormitory|dormitory|dorm;residence hall;hall of residence|yurt|öğrenci yurdu
+education.essay|essay|composition|kompozisyon|deneme
+education.research|research||araştırma|
+education.knowledge|knowledge||bilgi|
+@kind word verb
+education.concentrate|concentrate|focus|odaklanmak|konsantre olmak
+@kind word noun
+education.progress|progress||ilerleme|gelişme
+education.motivation|motivation||motivasyon|
+@kind word verb
+education.attend|attend||devam etmek|katılmak
+education.cheat|cheat||kopya çekmek|
+education.fail|fail|fail an exam|sınavdan kalmak|başarısız olmak
+education.pass|pass|pass an exam|sınavı geçmek|sınavı vermek;sınavdan geçmek;geçmek;sınavı kazanmak
+@kind word noun
+education.native_language|native language|mother tongue;first language|ana dili|anadili;anadil;ana dil
+education.online_learning|online learning|distance learning;e-learning|uzaktan eğitim|online eğitim
+
+@sentences 1
+education.s1_fluent|Her English is very fluent.|His English is very fluent.|İngilizcesi çok akıcı.|
+education.s1_grade|I got a good grade today.|I got a good mark today.;Today I got a good grade.|Bugün iyi bir not aldım.|
+education.s1_dictionary|Can I borrow your dictionary?|Could I borrow your dictionary?;May I borrow your dictionary?|Sözlüğünü ödünç alabilir miyim?|Sözlüğünüzü ödünç alabilir miyim?
+education.s1_study|I study every evening after work.|I study every evening after I finish work.;Every evening after work I study.|Her akşam işten sonra ders çalışıyorum.|Her akşam işten sonra çalışıyorum.
+education.s1_graduate|My son graduated from university last year.|My son graduated from college last year.;Last year my son graduated from university.|Oğlum geçen yıl üniversiteden mezun oldu.|Oğlum geçen sene üniversiteden mezun oldu.
+education.s1_mistake|Everyone makes mistakes when learning.|Everybody makes mistakes when learning.;Everyone makes mistakes while learning.|Herkes öğrenirken hata yapar.|Öğrenirken herkes hata yapar.
+education.s1_cheat|He was caught cheating on the exam.|She was caught cheating on the exam.;He was caught cheating in the exam.;She was caught cheating in the exam.|Sınavda kopya çekerken yakalandı.|
+education.s1_translate|Can you translate this letter for me?|Could you translate this letter for me?|Bu mektubu benim için çevirebilir misin?|Bu mektubu bana çevirebilir misin?;Bu mektubu benim için tercüme edebilir misiniz?
+
+@sentences 2
+education.s2_pronunciation|English pronunciation is difficult because words are not written the way they sound.|English pronunciation is difficult because words aren't written the way they sound.;English pronunciation is hard because words are not written the way they sound.|İngilizce telaffuz zor çünkü kelimeler okunduğu gibi yazılmıyor.|İngilizce telaffuz zordur, çünkü kelimeler okunduğu gibi yazılmaz.
+education.s2_scholarship|She won a scholarship, so she does not have to pay tuition fees.|She won a scholarship, so she doesn't have to pay tuition fees.;He won a scholarship, so he does not have to pay tuition fees.;He won a scholarship, so he doesn't have to pay tuition fees.|Burs kazandı, bu yüzden okul ücreti ödemek zorunda değil.|Burs kazandığı için öğrenim ücreti ödemek zorunda değil.
+education.s2_dormitory|During my first year at university, I lived in a dormitory on campus.|During my first year at university I lived in a dormitory on campus.;During my first year at college, I lived in a dorm on campus.|Üniversitedeki ilk yılımda kampüsteki bir yurtta kaldım.|Üniversitedeki ilk yılımda kampüsteki bir yurtta yaşadım.
+education.s2_vocabulary|Reading books in English is the best way to improve your vocabulary.|Reading English books is the best way to improve your vocabulary.|İngilizce kitap okumak kelime bilgini geliştirmenin en iyi yolu.|İngilizce kitap okumak, kelime hazineni geliştirmenin en iyi yoludur.
+education.s2_kindergarten|Our daughter started kindergarten this year and she loves her teacher.|Our daughter started kindergarten this year, and she loves her teacher.|Kızımız bu yıl anaokuluna başladı ve öğretmenini çok seviyor.|Kızımız bu sene anaokuluna başladı ve öğretmenine bayılıyor.
+education.s2_semester|The new semester starts in September, so we must buy books soon.|The new semester starts in September, so we have to buy books soon.;The new term starts in September, so we must buy books soon.|Yeni dönem eylülde başlıyor, bu yüzden yakında kitap almalıyız.|Yeni dönem eylülde başlıyor, o yüzden yakında kitap almamız gerekiyor.
+education.s2_concentrate|I cannot concentrate when my neighbors are listening to loud music.|I can't concentrate when my neighbors are listening to loud music.;I cannot concentrate when my neighbours are listening to loud music.;I can't concentrate when my neighbours are listening to loud music.|Komşularım yüksek sesle müzik dinlerken odaklanamıyorum.|Komşularım yüksek sesle müzik dinlerken konsantre olamıyorum.
+education.s2_fail|If you do not study harder, you might fail the final exam.|If you don't study harder, you might fail the final exam.;If you do not study harder, you may fail the final exam.;If you don't study harder, you may fail the final exam.|Daha çok çalışmazsan final sınavından kalabilirsin.|Daha fazla çalışmazsan final sınavından kalabilirsin.
+
+@sentences 3
+education.s3_certificate|After finishing the course, every student receives an official certificate that shows their level of English.|After finishing the course, each student receives an official certificate that shows their level of English.;After the course, every student receives an official certificate that shows their level of English.|Kursu bitirdikten sonra her öğrenci İngilizce seviyesini gösteren resmi bir sertifika alır.|Kurs bitince her öğrenciye İngilizce seviyesini gösteren resmi bir sertifika verilir.
+education.s3_research|The professor asked us to do some research and write an essay of at least two thousand words.|The professor asked us to do some research and to write an essay of at least two thousand words.|Profesör bizden biraz araştırma yapıp en az iki bin kelimelik bir kompozisyon yazmamızı istedi.|Profesör bizden biraz araştırma yapmamızı ve en az iki bin kelimelik bir makale yazmamızı istedi.
+education.s3_online_learning|Online learning became very popular during the pandemic, but many students missed seeing their classmates every day.|Online learning became very popular during the pandemic, but a lot of students missed seeing their classmates every day.|Pandemi sırasında uzaktan eğitim çok popüler oldu ama birçok öğrenci sınıf arkadaşlarını her gün görmeyi özledi.|Pandemide uzaktan eğitim çok yaygınlaştı ama pek çok öğrenci sınıf arkadaşlarını her gün görmeyi özledi.
+education.s3_native_language|Children who grow up with two languages can often speak both as if each were their native language.|Children who grow up with two languages can often speak both as if each was their native language.|İki dille büyüyen çocuklar çoğu zaman ikisini de ana dilleriymiş gibi konuşabilir.|İki dille büyüyen çocuklar genellikle her iki dili de ana dilleri gibi konuşabilir.
+education.s3_progress|My teacher says I have made a lot of progress, but I still find listening much harder than reading.|My teacher says I've made a lot of progress, but I still find listening much harder than reading.;My teacher says that I have made a lot of progress, but I still find listening much harder than reading.|Öğretmenim çok ilerleme kaydettiğimi söylüyor ama dinlemeyi hâlâ okumaktan çok daha zor buluyorum.|Öğretmenim çok ilerlediğimi söylüyor ama dinlemeyi hala okumaktan çok daha zor buluyorum.
+education.s3_attend|Students who do not attend at least eighty percent of the lessons are not allowed to take the exam.|Students who don't attend at least eighty percent of the lessons aren't allowed to take the exam.;Students who do not attend at least eighty percent of the classes are not allowed to take the exam.|Derslerin en az yüzde seksenine devam etmeyen öğrenciler sınava giremez.|Derslerin en az yüzde seksenine katılmayan öğrenciler sınava alınmaz.
+education.s3_motivation|Learning a language takes a lot of time, so it is important to keep your motivation high.|Learning a language takes a lot of time, so it's important to keep your motivation high.|Bir dil öğrenmek çok zaman alır, bu yüzden motivasyonunu yüksek tutmak önemlidir.|Dil öğrenmek uzun zaman alır, o yüzden motivasyonunu yüksek tutman önemli.
+education.s3_high_school|When I was in high school, I wanted to become a doctor, but I studied engineering instead.|When I was in high school I wanted to become a doctor, but I studied engineering instead.;When I was in high school, I wanted to be a doctor, but I studied engineering instead.|Lisedeyken doktor olmak istiyordum ama onun yerine mühendislik okudum.|Lisedeyken doktor olmak istiyordum ama sonunda mühendislik okudum.

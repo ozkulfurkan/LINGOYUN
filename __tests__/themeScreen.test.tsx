@@ -1,4 +1,4 @@
-import '@/i18n';
+import i18n from '@/i18n';
 
 import { fireEvent, screen } from '@testing-library/react-native';
 import * as Speech from 'expo-speech';
@@ -7,6 +7,8 @@ import { renderRouter } from 'expo-router/testing-library';
 import HomeScreen from '@/app/index';
 import StepScreen from '@/app/play/step';
 import { content } from '@/content/bundle';
+import { findWord } from '@/features/games/blank';
+import { LISTEN_PER_STEP } from '@/features/path';
 import {
   addProfile,
   deleteProfile,
@@ -15,7 +17,6 @@ import {
   type Profile,
   type ProfileType,
 } from '@/features/profiles';
-import i18n from '@/i18n';
 import { loadPath } from '@/storage/path';
 import { loadProgress } from '@/storage/progress';
 
@@ -64,6 +65,8 @@ function translationsOf(prompt: string): string[] {
 const isSentence = () => screen.queryByTestId('sentence-answer') !== null;
 const isTyping = () => screen.queryByLabelText('Cevabın') !== null;
 const isLetters = () => screen.queryByTestId('letter-slots') !== null;
+const isMatch = () => screen.queryByTestId('match-board') !== null;
+const isBlank = () => screen.queryByTestId('gap-sentence') !== null;
 
 /** The English text for the Turkish prompt of a typing question. */
 function englishFor(prompt: string): string {
@@ -74,6 +77,32 @@ function englishFor(prompt: string): string {
 }
 
 async function answerRight() {
+  if (isMatch()) {
+    const ids = screen
+      .queryAllByTestId(/^match-left-/)
+      .map((el) => (el.props.testID as string).replace('match-left-', ''));
+    for (const id of ids) {
+      await fireEvent.press(screen.getByTestId(`match-left-${id}`));
+      await fireEvent.press(screen.getByTestId(`match-right-${id}`));
+    }
+    return;
+  }
+  if (isBlank()) {
+    const prompt = currentPrompt();
+    const id = Object.keys(content.languages.tr.sentences).find(
+      (k) => content.languages.tr.sentences[k].text === prompt,
+    )!;
+    const sentence = content.languages.en.sentences[id].text;
+    const option = screen
+      .getAllByRole('button')
+      .map((b) => b.props.accessibilityLabel as string | undefined)
+      .find(
+        (label) =>
+          label && !['Sesli oku', 'Oyundan çık'].includes(label) && findWord(sentence, label),
+      );
+    await press(option!);
+    return;
+  }
   if (isLetters()) {
     for (const ch of englishFor(currentPrompt()).toLowerCase()) {
       if (!/\p{L}/u.test(ch)) continue;
@@ -129,7 +158,7 @@ async function answerWrong() {
 
 /** Moves past sentence and letter questions so a wrong pick is always possible. */
 async function skipToChoice() {
-  while (isSentence() || isLetters()) {
+  while (isSentence() || isLetters() || isMatch()) {
     await answerRight();
     await press('Devam');
   }
@@ -170,7 +199,27 @@ describe('theme step', () => {
       await answerRight();
       await press('Devam');
     }
-    expect(listened).toBe(3);
+    expect(listened).toBe(LISTEN_PER_STEP);
+  });
+
+  it('a wrong pair on the pairs board costs one life, however many tries', async () => {
+    seedProfile('adult', 'A1');
+    await renderRouter(ROUTES, { initialUrl: '/play/step?theme=0&step=0' });
+    while (!isMatch()) {
+      await answerRight();
+      await press('Devam');
+    }
+    const ids = screen
+      .queryAllByTestId(/^match-left-/)
+      .map((el) => (el.props.testID as string).replace('match-left-', ''));
+    for (let i = 0; i < 2; i++) {
+      await fireEvent.press(screen.getByTestId(`match-left-${ids[0]}`));
+      await fireEvent.press(screen.getByTestId(`match-right-${ids[1]}`));
+    }
+    expect(screen.getByText('Bu ikisi eş değil, tekrar dene.')).toBeTruthy();
+    expect(screen.getByLabelText('2 can kaldı')).toBeTruthy();
+    await answerRight();
+    expect(screen.getByLabelText('Devam')).toBeTruthy();
   });
 
   it('loses a life per mistake and stops at the third', async () => {

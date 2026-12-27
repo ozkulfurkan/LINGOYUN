@@ -1,9 +1,8 @@
-import '@/i18n';
+import i18n from '@/i18n';
 
 import { render, screen } from '@testing-library/react-native';
 
 import { ThemedText } from '@/components/ThemedText';
-import i18n from '@/i18n';
 import { ThemeProvider } from '@/theme';
 
 describe('ThemedText', () => {

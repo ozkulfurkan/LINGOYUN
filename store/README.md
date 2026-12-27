@@ -11,7 +11,7 @@ Destek sayfası (App Store "Support URL", Play "Web sitesi"): `https://ozkulfurk
 
 ## İkon
 
-Kaynak: `assets/source/glyph.svg` (nehri geçen üç hamur basamak taşı: bir dilden öbürüne). Düzenledikten sonra bütün boyutları üret:
+Kaynak: `assets/source/glyph.svg` (haritadaki nehir L harfi oluyor, taş da oynat düğmesi; Furkan seçti, 2026-12-27) ve tek renkli Android ikonu için `glyph-monochrome.svg`. Düzenledikten sonra bütün boyutları üret:
 
 ```bash
 node scripts/generate-icons.mjs
@@ -23,16 +23,16 @@ node scripts/generate-icons.mjs
 
 > Karar (Furkan, 2026-11-13): yalnızca **Türkçe** görüntüler yüklenir (`store/screenshots/tr-TR/`). İngilizce mağaza sayfasına ayrı görüntü yüklenmez; App Store ana dilin (Türkçe) görüntülerini kullanır. `listings.json`'daki İngilizce başlıklar ileride gerekirse diye duruyor.
 
-1. Telefonda (geliştirici ya da önizleme derlemesi) **telefon dili Türkçe** iken 6 ekran görüntüsü al. Sıra `listings.json` → `screenshotCaptions` ile aynı:
+1. Görüntüler iOS simülatöründe, örnek profillerle alınır (2026-12-27): `store-screenshots` dalına push edilince GitHub Actions uygulamayı derler, `scripts/capture/scenes.txt` içindeki ekranları çeker ve `shots` çıktısına koyar. Telefondan (dil Türkçe) alınan görüntüler de olur. Sıra `listings.json` → `screenshotCaptions` ile aynı:
 
-   | No  | Ekran                                                 | İpucu                      |
-   | --- | ----------------------------------------------------- | -------------------------- |
-   | 01  | Nehir haritası: tema yolu (7–12 ya da yetişkin)       | Birkaç tema geçilmiş olsun |
-   | 02  | 2–7 yaş, resmi bul: Nehir üstte, 4 resim              | Doğru resim yeşilken       |
-   | 03  | 2–7 yaş, kelimeyi bul: resim + 4 kelime               | Bir kelime işaretliyken    |
-   | 04  | Basamak sorusu, doğru cevap anı (7–12)                | Kalpler görünsün           |
-   | 05  | Cümle kurma, cümle yarı kurulmuş (yetişkin, koyu mod) |                            |
-   | 06  | Çıkartma albümü, birkaç çıkartma kazanılmış           |                            |
+   | No  | Ekran                                          | Sahne               |
+   | --- | ---------------------------------------------- | ------------------- |
+   | 01  | Tema haritası (7–12), birkaç tema geçilmiş     | `01-kid-map`        |
+   | 02  | 2–7 yaş, resmi bul: Nehir üstte, 4 resim       | `06-mini-game-b`    |
+   | 03  | Hikâye okunurken, okunan cümle işaretli (7–12) | `09-kid-story`      |
+   | 04  | Balık tut oyunu (7–12)                         | `13-fishing`        |
+   | 05  | Yetişkin haritası, koyu mod                    | `03-adult-map-dark` |
+   | 06  | Çıkartma albümü                                | `08-album`          |
 
 2. Dosyaları koy: `store/screenshots/raw/tr-TR/01.png … 06.png` (`.jpg` de olur; repoya girmez).
 3. Çalıştır:
@@ -44,3 +44,5 @@ node scripts/generate-icons.mjs
 4. Çıktı: `store/screenshots/<dil>/app-store/*.png` (1290×2796) ve `store/screenshots/<dil>/play/*.png` (1080×1920). Başlık DynaPuff fontuyla, hamur temasında.
 
 > App Store için ekranlar iPhone'dan alınmalı (Apple ekranların iOS görünümünü yansıtmasını ister).
+
+Satın alma ürünlerinin inceleme görüntüsü (paket ekranı, müşteri görmez): `node scripts/asc-review-screenshot.mjs <dosya.png>`.

@@ -5,6 +5,13 @@ description: 2–7 ve 7–12 yaş için ekran ve oyun tasarım kuralları — do
 
 # Çocuk UX kuralları
 
+## Okuma durumu (LNG-60)
+
+Veli yaşı değil, okumayı seçer: "Henüz okumuyor" (`mini`), "Okumaya yeni başladı" (`mini` + `reads`), "Rahat okuyor" (`kid`).
+
+- **Henüz okumuyor:** çocuğun gördüğü ekranda hiç yazı yok. Düğmeler simge (`iconOnly`), başlıklar resim; metin yalnızca ses ve `accessibilityLabel`. Veliye yönelik ekranlar (ayarlar, paywall) yazılı kalır. `__tests__/mini.test.tsx` denetler.
+- **Okumaya yeni başladı:** aynı konular; resmin yanında İngilizce kelimesi de yazar, düğmede simge ve yazı birlikte durur, harf oyunları eklenir.
+
 ## 2–7 yaş (`mini`)
 
 - **Okuma gerektirmez.** Her yönerge sesli (Zeynep, Nehir veya Kerem söyler); metin varsa yardımcıdır.

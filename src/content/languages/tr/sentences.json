@@ -5577,5 +5577,2693 @@
       "Ellerim kirli, bu yüzden yemeden önce yıkarım.",
       "Ellerim kirli, bu yüzden yemekten önce onları yıkarım."
     ]
+  },
+  "work_career.s1_applied_job": {
+    "text": "Yeni bir işe başvurdum."
+  },
+  "work_career.s1_part_time": {
+    "text": "Bir dükkânda yarı zamanlı çalışıyor.",
+    "alt": ["Bir dükkanda yarı zamanlı çalışıyor.", "Bir mağazada yarı zamanlı çalışıyor."]
+  },
+  "work_career.s1_promotion": {
+    "text": "Sonunda terfi aldı.",
+    "alt": ["Sonunda terfi etti."]
+  },
+  "work_career.s1_quit": {
+    "text": "İşinden neden ayrıldın?",
+    "alt": [
+      "Neden işinden ayrıldın?",
+      "İşini neden bıraktın?",
+      "Neden işini bıraktın?",
+      "İşten neden ayrıldın?"
+    ]
+  },
+  "work_career.s1_overtime": {
+    "text": "Dün yine fazla mesai yaptım.",
+    "alt": ["Dün yine mesaiye kaldım."]
+  },
+  "work_career.s1_resume": {
+    "text": "Lütfen bize özgeçmişinizi gönderin.",
+    "alt": ["Lütfen özgeçmişinizi bize gönderin.", "Lütfen bize özgeçmişini gönder."]
+  },
+  "work_career.s1_retire": {
+    "text": "Babam geçen yıl emekli oldu.",
+    "alt": ["Babam geçen sene emekli oldu."]
+  },
+  "work_career.s1_unemployed": {
+    "text": "Aylardır işsiz.",
+    "alt": ["Aylardır işsiz durumda."]
+  },
+  "work_career.s2_skills": {
+    "text": "Satışta çalışmak istiyorsan iyi iletişim becerilerine ihtiyacın var.",
+    "alt": ["Satışta çalışmak istiyorsan iyi iletişim becerilerin olmalı."]
+  },
+  "work_career.s2_night_shift": {
+    "text": "Hemşireler genellikle gece vardiyasında çalışır ve gündüz uyur.",
+    "alt": ["Hemşireler çoğu zaman gece vardiyasında çalışıp gündüz uyur."]
+  },
+  "work_career.s2_hire": {
+    "text": "Şirket bu yıl yirmi yeni çalışan işe almayı planlıyor.",
+    "alt": ["Şirket bu yıl yirmi yeni eleman almayı planlıyor."]
+  },
+  "work_career.s2_commute": {
+    "text": "İşe trenle gidip geliyorum, bu da yaklaşık bir saat sürüyor.",
+    "alt": ["İşe trenle gidip geliyorum ve bu yaklaşık bir saat sürüyor."]
+  },
+  "work_career.s2_internship": {
+    "text": "Mezun olduktan sonra bir bankada altı aylık staj yaptı.",
+    "alt": ["Mezun olduktan sonra bir bankada altı ay staj yaptı."]
+  },
+  "work_career.s2_raise": {
+    "text": "Zam istiyorsan müdürünle konuşmalısın.",
+    "alt": ["Zam istiyorsan yöneticinle konuşmalısın."]
+  },
+  "work_career.s2_volunteer": {
+    "text": "Hafta sonları hayvan barınağında gönüllü olarak çalışıyor.",
+    "alt": ["Hafta sonları hayvan barınağında gönüllü çalışıyor."]
+  },
+  "work_career.s2_job_offer": {
+    "text": "İki iş teklifi aldım ama henüz karar vermedim.",
+    "alt": ["İki iş teklifi aldım ama daha karar vermedim."]
+  },
+  "work_career.s3_flexible": {
+    "text": "Birçok çalışan esnek çalışma saatlerini tercih ediyor çünkü bu, iş ve aile hayatlarını dengelemelerine yardımcı oluyor.",
+    "alt": [
+      "Birçok çalışan esnek çalışma saatlerini tercih ediyor, çünkü bu sayede iş ve aile hayatlarını dengeleyebiliyorlar."
+    ]
+  },
+  "work_career.s3_ambitious": {
+    "text": "Çok hırslı ve beş yıl içinde departmanının başına geçmeyi umuyor.",
+    "alt": ["Çok hırslı ve beş yıl içinde bölümünün başına geçmeyi umuyor."]
+  },
+  "work_career.s3_reference": {
+    "text": "Size pozisyonu teklif edebilmemiz için önceki işvereninizden en az bir referansa ihtiyacımız var.",
+    "alt": [
+      "Size bu pozisyonu teklif etmeden önce önceki işvereninizden en az bir referans almamız gerekiyor."
+    ]
+  },
+  "work_career.s3_workload": {
+    "text": "İş arkadaşım ayrıldığından beri iş yüküm iki katına çıktı ve sık sık saat dokuza kadar ofiste kalıyorum.",
+    "alt": [
+      "İş arkadaşım gittiğinden beri iş yüküm ikiye katlandı ve çoğu zaman dokuza kadar ofiste kalıyorum."
+    ]
+  },
+  "work_career.s3_deserve": {
+    "text": "Bu projeye verdiğin onca emekten sonra uzun bir tatili gerçekten hak ediyorsun.",
+    "alt": ["Bu projeye harcadığın onca emekten sonra uzun bir tatili gerçekten hak ediyorsun."]
+  },
+  "work_career.s3_self_employed": {
+    "text": "Serbest çalışmak sana daha fazla özgürlük verir ama kendi müşterilerini bulmak ve kendi vergilerini ödemek zorundasın.",
+    "alt": [
+      "Serbest çalışmak daha fazla özgürlük sağlar ama kendi müşterilerini bulup vergilerini kendin ödemek zorundasın."
+    ]
+  },
+  "work_career.s3_candidates": {
+    "text": "Otuzdan fazla adayla görüştük ama yalnızca ikisi iş için doğru niteliklere sahipti.",
+    "alt": [
+      "Otuzdan fazla adayla mülakat yaptık ama sadece ikisi bu iş için doğru niteliklere sahipti."
+    ]
+  },
+  "work_career.s3_opportunity": {
+    "text": "İş için yurt dışına taşınmak büyük bir fırsattı, gerçi ailemi geride bırakmak zordu.",
+    "alt": ["İş için yurt dışına taşınmak harika bir fırsattı ama ailemi geride bırakmak zordu."]
+  },
+  "money_banking.s1_withdraw": {
+    "text": "Biraz nakit para çekmem gerekiyor.",
+    "alt": ["Biraz nakit çekmem lazım.", "Biraz para çekmem gerekiyor."]
+  },
+  "money_banking.s1_atm": {
+    "text": "Buralarda bir bankamatik var mı?",
+    "alt": ["Yakında bir bankamatik var mı?", "Buralarda bir ATM var mı?"]
+  },
+  "money_banking.s1_owe": {
+    "text": "Sana ne kadar borçluyum?",
+    "alt": ["Size ne kadar borçluyum?"]
+  },
+  "money_banking.s1_broke": {
+    "text": "Bu ay tamamen meteliksizim.",
+    "alt": ["Bu ay beş parasızım.", "Bu ay hiç param yok."]
+  },
+  "money_banking.s1_balance": {
+    "text": "Bakiyemi burada kontrol edebilir miyim?",
+    "alt": ["Bakiyeme buradan bakabilir miyim?"]
+  },
+  "money_banking.s1_budget": {
+    "text": "Bütçemiz kısıtlı.",
+    "alt": ["Bütçemiz çok dar.", "Kısıtlı bir bütçemiz var."]
+  },
+  "money_banking.s1_contactless": {
+    "text": "Burada temassız ödeyebilirsiniz.",
+    "alt": ["Burada temassız ödeme yapabilirsiniz.", "Burada temassız ödeyebilirsin."]
+  },
+  "money_banking.s1_installments": {
+    "text": "Taksitle ödeyebilir miyim?",
+    "alt": ["Taksitle ödeme yapabilir miyim?"]
+  },
+  "money_banking.s2_loan": {
+    "text": "İlk arabalarını almak için kredi çektiler.",
+    "alt": ["İlk arabalarını almak için kredi aldılar."]
+  },
+  "money_banking.s2_interest": {
+    "text": "Banka kredi kartı borcuna yüksek faiz uyguluyor.",
+    "alt": ["Banka, kredi kartı borçlarına yüksek faiz uyguluyor."]
+  },
+  "money_banking.s2_exchange_rate": {
+    "text": "Havalimanında paranı bozdurmadan önce döviz kurunu kontrol et.",
+    "alt": ["Havalimanında paranı değiştirmeden önce döviz kuruna bak."]
+  },
+  "money_banking.s2_savings": {
+    "text": "Geçen yıl birikimlerimizin çoğunu yeni mutfağa harcadık.",
+    "alt": ["Geçen sene birikimlerimizin çoğunu yeni mutfağa harcadık."]
+  },
+  "money_banking.s2_fee": {
+    "text": "Bankam başka bir ülkeye yapılan her havale için küçük bir ücret alıyor.",
+    "alt": ["Bankam yurt dışına yapılan her havale için küçük bir ücret alıyor."]
+  },
+  "money_banking.s2_insurance": {
+    "text": "Japonya seyahatinden önce seyahat sigortası yaptırmayı unutma.",
+    "alt": ["Japonya yolculuğundan önce seyahat sigortası yaptırmayı unutma."]
+  },
+  "money_banking.s2_pocket_money": {
+    "text": "Çocukken her cumartesi harçlık alırdım.",
+    "alt": ["Küçükken her cumartesi harçlık alırdım."]
+  },
+  "money_banking.s2_pay_back": {
+    "text": "Maaşımı alır almaz sana borcumu geri ödeyeceğim.",
+    "alt": ["Maaşımı alır almaz parayı sana geri ödeyeceğim."]
+  },
+  "money_banking.s3_cost_of_living": {
+    "text": "Büyük şehirlerde hayat pahalılığı o kadar arttı ki birçok gencin bir daire kiralamaya gücü yetmiyor.",
+    "alt": ["Büyük şehirlerde hayat pahalılığı öyle arttı ki pek çok genç bir daire kiralayamıyor."]
+  },
+  "money_banking.s3_inflation": {
+    "text": "Yüksek enflasyon nedeniyle yakınımızdaki süpermarkette fiyatlar neredeyse her hafta değişiyor gibi görünüyor.",
+    "alt": [
+      "Yüksek enflasyon yüzünden mahalledeki süpermarkette fiyatlar neredeyse her hafta değişiyor."
+    ]
+  },
+  "money_banking.s3_online_banking": {
+    "text": "İnternet bankacılığı sayesinde hiç şubeye gitmeden faturalarımı ödeyip para gönderebiliyorum.",
+    "alt": [
+      "İnternet bankacılığıyla şubeye hiç gitmeden faturalarımı ödeyebiliyor ve para gönderebiliyorum."
+    ]
+  },
+  "money_banking.s3_bankrupt": {
+    "text": "Küçük şirket iki zor yılın ardından iflas etti ve tüm çalışanları işini kaybetti.",
+    "alt": ["Küçük şirket iki zor yılın sonunda battı ve bütün çalışanları işsiz kaldı."]
+  },
+  "money_banking.s3_investment": {
+    "text": "Ev almak genellikle iyi bir yatırımdır ama aylık ödemeleri dikkatlice düşünmelisin.",
+    "alt": ["Ev satın almak çoğu zaman iyi bir yatırımdır ama aylık ödemeleri iyice düşünmelisin."]
+  },
+  "money_banking.s3_income_expenses": {
+    "text": "Giderlerin gelirinden fazlaysa gerçekçi bir bütçe yapıp ona sadık kalman gerekir.",
+    "alt": ["Masrafların gelirinden fazlaysa gerçekçi bir bütçe yapıp ona uymalısın."]
+  },
+  "money_banking.s3_worth": {
+    "text": "Büyükannemin tavan arasında sakladığı eski tablonun çok para ettiği ortaya çıktı.",
+    "alt": [
+      "Büyükannemin tavan arasında sakladığı eski tablonun çok değerli olduğu ortaya çıktı.",
+      "Büyükannemin tavan arasında sakladığı eski tablonun çok para değerinde olduğu ortaya çıktı."
+    ]
+  },
+  "money_banking.s3_amount": {
+    "text": "Lütfen fişteki tutarın hesabınızdan çekilen tutarla aynı olduğunu kontrol edin.",
+    "alt": ["Lütfen fişteki tutarın hesabınızdan çekilen tutarla eşleştiğini kontrol edin."]
+  },
+  "housing.s1_for_rent": {
+    "text": "Bu daire hâlâ kiralık mı?",
+    "alt": ["Bu daire hala kiralık mı?"]
+  },
+  "housing.s1_furnished": {
+    "text": "Daire tamamen eşyalı.",
+    "alt": ["Daire komple eşyalı.", "Daire tamamen mobilyalı."]
+  },
+  "housing.s1_move_in": {
+    "text": "Ne zaman taşınabiliriz?",
+    "alt": ["Eve ne zaman yerleşebiliriz?", "Ne zaman eve taşınabiliriz?"]
+  },
+  "housing.s1_roommate": {
+    "text": "Ev arkadaşım bulaşıkları hiç yıkamıyor.",
+    "alt": ["Ev arkadaşım asla bulaşık yıkamıyor."]
+  },
+  "housing.s1_leak": {
+    "text": "Lavabonun altında bir sızıntı var.",
+    "alt": ["Lavabonun altında su kaçağı var."]
+  },
+  "housing.s1_view": {
+    "text": "Yatak odasının harika bir manzarası var.",
+    "alt": ["Yatak odasının muhteşem bir manzarası var."]
+  },
+  "housing.s1_plumber": {
+    "text": "Bir tesisatçı çağırmamız gerekiyor.",
+    "alt": ["Tesisatçı çağırmamız lazım."]
+  },
+  "housing.s1_boiler": {
+    "text": "Kombimiz yine bozuldu.",
+    "alt": ["Kombi yine bozuldu."]
+  },
+  "housing.s2_neighborhood": {
+    "text": "Bol parklı, sakin bir mahallede yaşıyoruz.",
+    "alt": [
+      "Parkı bol, sakin bir mahallede oturuyoruz.",
+      "Çok parkı olan sakin bir mahallede yaşıyoruz."
+    ]
+  },
+  "housing.s2_deposit": {
+    "text": "Ev sahibi kırık bir pencere yüzünden depozitomuzu geri vermedi.",
+    "alt": ["Ev sahibi kırık bir pencere yüzünden depozitomuzu iade etmedi."]
+  },
+  "housing.s2_mold": {
+    "text": "Banyo çok rutubetli olduğu için duvarda küf var.",
+    "alt": ["Oda çok nemli olduğu için banyo duvarında küf var."]
+  },
+  "housing.s2_utility_bills": {
+    "text": "Kiramız düşük ama kışın faturalar oldukça yüksek.",
+    "alt": ["Kiramız az ama kışın faturalar epey yüksek oluyor."]
+  },
+  "housing.s2_lease": {
+    "text": "Lütfen imzalamadan önce kira sözleşmesinin tamamını dikkatlice okuyun.",
+    "alt": ["Lütfen kira sözleşmesini imzalamadan önce baştan sona dikkatlice okuyun."]
+  },
+  "housing.s2_attic": {
+    "text": "Kışlık kıyafetlerimizi ve eski oyuncaklarımızı tavan arasında saklıyoruz.",
+    "alt": [
+      "Kışlık kıyafetlerimizi ve eski oyuncaklarımızı çatı katında tutuyoruz.",
+      "Kışlık kıyafetlerimizi ve eski oyuncakları tavan arasında saklıyoruz."
+    ]
+  },
+  "housing.s2_real_estate_agent": {
+    "text": "Emlakçı bize tek bir öğleden sonrada beş daire gösterdi.",
+    "alt": ["Emlakçı bir öğleden sonra içinde bize beş daire gösterdi."]
+  },
+  "housing.s2_caretaker": {
+    "text": "Kapıcı her akşam her kattan çöpleri topluyor.",
+    "alt": ["Kapıcı her akşam bütün katlardaki çöpleri topluyor."]
+  },
+  "housing.s3_suburbs": {
+    "text": "Banliyöye taşındık çünkü oradaki evler daha ucuz ve çocukların oynayacak daha çok alanı var.",
+    "alt": [
+      "Şehir dışına taşındık, çünkü oradaki evler daha ucuz ve çocukların oynayacak daha fazla yeri var."
+    ]
+  },
+  "housing.s3_mortgage": {
+    "text": "Yeni dairemizin konut kredisini ödemek neredeyse yirmi yılımızı alacak.",
+    "alt": ["Yeni dairemizin kredisini kapatmamız neredeyse yirmi yıl sürecek."]
+  },
+  "housing.s3_renovate": {
+    "text": "Ev sahipleri evi satışa çıkarmadan önce eski mutfağı yenilemeye karar verdi.",
+    "alt": ["Sahipleri evi satılığa çıkarmadan önce eski mutfakta tadilat yapmaya karar verdi."]
+  },
+  "housing.s3_spacious": {
+    "text": "Daire ferah ve aydınlık ama konumu ideal değil çünkü istasyona uzak.",
+    "alt": ["Daire geniş ve aydınlık ama istasyona uzak olduğu için konumu pek ideal değil."]
+  },
+  "housing.s3_tenant": {
+    "text": "Kiracı olarak dairede bozulan her şeyi tamir etmesini ev sahibinden isteme hakkın var.",
+    "alt": [
+      "Kiracı olarak, evde bozulan her şeyin tamir edilmesini ev sahibinden isteme hakkına sahipsin."
+    ]
+  },
+  "housing.s3_appliance": {
+    "text": "Kiraya tüm mutfak aletleri dâhil, bu yüzden buzdolabı ya da çamaşır makinesi almana gerek kalmayacak.",
+    "alt": [
+      "Tüm mutfak aletleri kiraya dâhil, o yüzden buzdolabı veya çamaşır makinesi almak zorunda kalmayacaksın.",
+      "Kiraya tüm mutfak aletleri dahil, bu yüzden buzdolabı ya da çamaşır makinesi almana gerek kalmayacak."
+    ]
+  },
+  "housing.s3_noise": {
+    "text": "Apartmanımızın duvarları o kadar ince ki komşularımızın çıkardığı her sesi duyabiliyoruz.",
+    "alt": [
+      "Apartmanımızın duvarları öyle ince ki komşularımızın çıkardığı her gürültüyü duyabiliyoruz."
+    ]
+  },
+  "housing.s3_parking": {
+    "text": "Daire yaklaşık seksen metrekare ve bodrum katta bir park yeri de var.",
+    "alt": ["Daire yaklaşık seksen metrekare, bodrumda da bir park yeri var."]
+  },
+  "media_news.s1_news": {
+    "text": "Bugün haberleri izledin mi?",
+    "alt": ["Bugün haberlere baktın mı?"]
+  },
+  "media_news.s1_channel": {
+    "text": "Maç hangi kanalda?",
+    "alt": ["Maç hangi kanalda yayınlanıyor?"]
+  },
+  "media_news.s1_series": {
+    "text": "Dün bütün diziyi bitirdik.",
+    "alt": ["Diziyi dün baştan sona bitirdik."]
+  },
+  "media_news.s1_comments": {
+    "text": "İnternetteki yorumları asla okuma.",
+    "alt": ["İnternette yorumları asla okuma."]
+  },
+  "media_news.s1_rumor": {
+    "text": "O söylenti gerçekten doğru mu?",
+    "alt": ["Bu söylenti gerçekten doğru mu?"]
+  },
+  "media_news.s1_episode": {
+    "text": "Son bölüm gerçekten hayal kırıklığıydı.",
+    "alt": ["Son bölüm gerçekten hayal kırıklığı yarattı."]
+  },
+  "media_news.s1_subscribe": {
+    "text": "Onun kanalına abone oldum.",
+    "alt": ["Kanalına abone oldum."]
+  },
+  "media_news.s1_advertisements": {
+    "text": "Bu sitede çok fazla reklam var.",
+    "alt": ["Bu web sitesinde çok fazla reklam var."]
+  },
+  "media_news.s2_headline": {
+    "text": "Seçim sonuçları bu sabah bütün gazetelerin manşetindeydi.",
+    "alt": ["Bu sabah seçim sonuçları tüm gazetelerin manşetindeydi."]
+  },
+  "media_news.s2_journalist": {
+    "text": "Kız kardeşim yerel bir gazetede gazeteci olarak çalışıyor.",
+    "alt": ["Ablam yerel bir gazetede gazeteci olarak çalışıyor."]
+  },
+  "media_news.s2_social_media": {
+    "text": "Sosyal medyada günde bir saatten fazla vakit geçirmemeye çalışıyorum.",
+    "alt": ["Günde bir saatten fazla sosyal medyada vakit geçirmemeye çalışıyorum."]
+  },
+  "media_news.s2_documentary": {
+    "text": "Dün gece okyanustaki yaşam hakkında çok ilginç bir belgesel izledik.",
+    "alt": ["Dün akşam okyanustaki yaşamla ilgili çok ilginç bir belgesel izledik."]
+  },
+  "media_news.s2_source": {
+    "text": "Bir haberi paylaşmadan önce her zaman kaynağını kontrol etmelisin.",
+    "alt": ["Bir haberi paylaşmadan önce mutlaka kaynağına bakmalısın."]
+  },
+  "media_news.s2_breaking_news": {
+    "text": "Program, depremle ilgili son dakika haberi nedeniyle kesildi.",
+    "alt": ["Program depremle ilgili son dakika haberi yüzünden kesildi."]
+  },
+  "media_news.s2_go_viral": {
+    "text": "Videosu viral oldu ve iki günde milyonlarca kez izlendi.",
+    "alt": ["Videosu hızla yayıldı ve iki günde milyonlarca kez izlendi."]
+  },
+  "media_news.s2_weather_forecast": {
+    "text": "Hava durumuna göre bütün hafta sonu yağmur yağacak.",
+    "alt": ["Hava tahminine göre hafta sonu boyunca yağmur yağacak."]
+  },
+  "media_news.s3_privacy": {
+    "text": "Birçok insan çocuklarının fotoğraflarını gelecekteki mahremiyetlerini düşünmeden internette paylaşıyor.",
+    "alt": [
+      "Pek çok kişi çocuklarının fotoğraflarını ileride gizliliklerinin ne olacağını düşünmeden internette paylaşıyor."
+    ]
+  },
+  "media_news.s3_press": {
+    "text": "Bakan, sendika liderleriyle yaptığı toplantının ardından basının sorularını yanıtlamayı reddetti.",
+    "alt": ["Bakan sendika liderleriyle görüştükten sonra basının sorularını cevaplamayı reddetti."]
+  },
+  "media_news.s3_influencer": {
+    "text": "Bazı fenomenler sosyal medyadaki reklamlardan, birçok ünlü oyuncunun filmlerinden kazandığından daha fazla para kazanıyor.",
+    "alt": [
+      "Bazı sosyal medya fenomenleri reklamlardan, pek çok ünlü oyuncunun filmlerinden kazandığından daha çok para kazanıyor."
+    ]
+  },
+  "media_news.s3_critic": {
+    "text": "Eleştirmenler filme bayıldı ama sinemadaki izleyiciler sıkılmış görünüyordu ve birçok kişi erken çıktı.",
+    "alt": [
+      "Eleştirmenler filmi çok beğendi ama sinemadaki seyirciler sıkılmış görünüyordu ve pek çok kişi erkenden çıktı."
+    ]
+  },
+  "media_news.s3_announce": {
+    "text": "Şirket, gelecek yıl fabrikalarından ikisini kapatacağını web sitesinde duyurdu.",
+    "alt": ["Şirket web sitesinde gelecek yıl iki fabrikasını kapatacağını açıkladı."]
+  },
+  "media_news.s3_live_broadcast": {
+    "text": "Dünya çapında milyonlarca insan final maçının canlı yayınını televizyondan izledi.",
+    "alt": [
+      "Dünyanın dört bir yanından milyonlarca kişi final maçının canlı yayınını televizyonda izledi."
+    ]
+  },
+  "media_news.s3_current_affairs": {
+    "text": "Her sabah işe arabayla giderken güncel olaylar hakkında bir podcast dinliyorum.",
+    "alt": ["Her sabah arabayla işe giderken gündemle ilgili bir podcast dinliyorum."]
+  },
+  "media_news.s3_review": {
+    "text": "İnternetten pahalı bir şey almadan önce her zaman diğer müşterilerin yazdığı değerlendirmeleri okurum.",
+    "alt": [
+      "İnternetten pahalı bir şey satın almadan önce diğer müşterilerin yazdığı yorumları mutlaka okurum."
+    ]
+  },
+  "environment.s1_recycle": {
+    "text": "Bütün plastik şişelerimizi geri dönüştürüyoruz.",
+    "alt": ["Tüm plastik şişelerimizi geri dönüştürüyoruz."]
+  },
+  "environment.s1_pollution": {
+    "text": "Hava kirliliği ciddi bir sorun.",
+    "alt": ["Hava kirliliği ciddi bir sorundur."]
+  },
+  "environment.s1_flood": {
+    "text": "Sel birçok evi yıktı.",
+    "alt": ["Sel pek çok evi yıktı.", "Sel birçok evi yok etti."]
+  },
+  "environment.s1_energy": {
+    "text": "Enerji tasarrufu için ışıkları kapat.",
+    "alt": ["Enerji tasarrufu yapmak için ışıkları kapat."]
+  },
+  "environment.s1_climate": {
+    "text": "Buranın iklimi çok kuru.",
+    "alt": ["Burada iklim çok kuru."]
+  },
+  "environment.s1_endangered": {
+    "text": "Kaplanların nesli tükenmekte.",
+    "alt": [
+      "Kaplanlar nesli tükenmekte olan bir türdür.",
+      "Kaplanlar nesli tükenmekte olan bir tür."
+    ]
+  },
+  "environment.s1_heat_wave": {
+    "text": "Korkunç bir sıcak hava dalgası yaşıyoruz.",
+    "alt": ["Berbat bir sıcak hava dalgası yaşıyoruz."]
+  },
+  "environment.s1_harmful": {
+    "text": "Plastik poşetler hayvanlara zararlı.",
+    "alt": ["Plastik poşetler hayvanlar için zararlıdır."]
+  },
+  "environment.s2_climate_change": {
+    "text": "İklim değişikliği bölgemizde yazları daha sıcak, kışları daha kısa hale getiriyor.",
+    "alt": ["İklim değişikliği yüzünden bölgemizde yazlar daha sıcak, kışlar daha kısa oluyor."]
+  },
+  "environment.s2_public_transportation": {
+    "text": "Daha çok insan toplu taşıma kullansaydı daha az trafik olurdu.",
+    "alt": ["Daha fazla kişi toplu taşımayı kullansa trafik daha az olurdu."]
+  },
+  "environment.s2_packaging": {
+    "text": "Meyve ve sebzeleri plastik ambalajsız almaya çalışıyorum.",
+    "alt": ["Meyve ve sebzeyi hiç plastik ambalaj olmadan almaya çalışıyorum."]
+  },
+  "environment.s2_wildfire": {
+    "text": "Her yaz orman yangınları kıyı boyunca binlerce ağacı yok ediyor.",
+    "alt": ["Her yaz orman yangınları sahil boyunca binlerce ağacı yok ediyor."]
+  },
+  "environment.s2_drought": {
+    "text": "Aylardır yağmur yağmadığı için çiftçiler korkunç bir kuraklık çekiyor.",
+    "alt": ["Aylarca yağmur yağmayınca çiftçiler korkunç bir kuraklıkla boğuşuyor."]
+  },
+  "environment.s2_reuse": {
+    "text": "Cam kavanozları atmak yerine yiyecek saklamak için yeniden kullanıyoruz.",
+    "alt": ["Cam kavanozları atmak yerine onları yiyecek saklamak için tekrar kullanıyoruz."]
+  },
+  "environment.s2_solar_panel": {
+    "text": "Çatımıza güneş paneli taktırdık ve faturalarımız artık çok daha düşük.",
+    "alt": ["Çatımıza güneş panelleri koyduk ve artık faturalarımız çok daha düşük."]
+  },
+  "environment.s2_melt": {
+    "text": "Dağlardaki buzlar bilim insanlarının beklediğinden daha hızlı eriyor.",
+    "alt": ["Dağlardaki buzlar bilim insanlarının tahmin ettiğinden daha hızlı eriyor."]
+  },
+  "environment.s3_renewable": {
+    "text": "Ülkemiz rüzgâr ve güneş enerjisi gibi yenilenebilir kaynaklardan giderek daha fazla elektrik üretiyor.",
+    "alt": [
+      "Ülkemiz rüzgar ve güneş enerjisi gibi yenilenebilir kaynaklardan gittikçe daha çok elektrik üretiyor."
+    ]
+  },
+  "environment.s3_carbon_footprint": {
+    "text": "Karbon ayak izini azaltmanın kolay bir yolu daha az et yemek ve daha seyrek uçmaktır.",
+    "alt": [
+      "Karbon ayak izini azaltmanın kolay bir yolu, daha az et yiyip daha az uçağa binmektir."
+    ]
+  },
+  "environment.s3_emissions": {
+    "text": "Yeni yasa önümüzdeki on yılda arabalardan ve fabrikalardan çıkan zararlı emisyonları azaltmayı amaçlıyor.",
+    "alt": [
+      "Yeni yasa, önümüzdeki on yıl içinde araba ve fabrikaların zararlı emisyonlarını azaltmayı hedefliyor."
+    ]
+  },
+  "environment.s3_wildlife": {
+    "text": "Ormanlar yok edildiğinde orada yaşayan yaban hayvanları yuvalarını kaybeder ve çoğu zaman hayatta kalamaz.",
+    "alt": [
+      "Ormanlar yok edildiğinde orada yaşayan yaban hayatı yuvasını kaybeder ve çoğu zaman hayatta kalamaz.",
+      "Ormanlar yok edilince oradaki yaban hayatı yuvasını kaybeder ve çoğu zaman hayatta kalamaz."
+    ]
+  },
+  "environment.s3_sea_level": {
+    "text": "Bilim insanları, yükselen deniz seviyesinin bu yüzyılın sonuna kadar birçok kıyı şehrini sular altında bırakabileceği konusunda uyarıyor.",
+    "alt": [
+      "Bilim insanları, deniz seviyesi yükseldikçe bu yüzyılın sonuna kadar pek çok kıyı kentinin sular altında kalabileceğini söylüyor."
+    ]
+  },
+  "environment.s3_extinct": {
+    "text": "Ne yazık ki yüz yıl önce bu adada yaşayan birçok hayvanın nesli artık tamamen tükenmiş.",
+    "alt": [
+      "Ne yazık ki yüz yıl önce bu adada yaşayan pek çok hayvanın soyu artık tamamen tükenmiş."
+    ]
+  },
+  "environment.s3_rainforest": {
+    "text": "Her yıl çiftliklere ve sığırlara yer açmak için geniş yağmur ormanı alanları kesiliyor.",
+    "alt": [
+      "Her yıl çiftliklere ve büyükbaş hayvanlara yer açmak için geniş yağmur ormanı alanları kesiliyor.",
+      "Her yıl çiftliklere ve sığırlara yer açmak için çok büyük yağmur ormanı alanları kesiliyor."
+    ]
+  },
+  "environment.s3_waste": {
+    "text": "Sokağımızdaki her aile her hafta birkaç torba atık üretiyor ama bunun yalnızca küçük bir kısmı geri dönüştürülüyor.",
+    "alt": [
+      "Sokağımızdaki her aile haftada birkaç torba atık çıkarıyor ama sadece küçük bir kısmı geri dönüştürülüyor."
+    ]
+  },
+  "education.s1_fluent": {
+    "text": "İngilizcesi çok akıcı."
+  },
+  "education.s1_grade": {
+    "text": "Bugün iyi bir not aldım."
+  },
+  "education.s1_dictionary": {
+    "text": "Sözlüğünü ödünç alabilir miyim?",
+    "alt": ["Sözlüğünüzü ödünç alabilir miyim?"]
+  },
+  "education.s1_study": {
+    "text": "Her akşam işten sonra ders çalışıyorum.",
+    "alt": ["Her akşam işten sonra çalışıyorum."]
+  },
+  "education.s1_graduate": {
+    "text": "Oğlum geçen yıl üniversiteden mezun oldu.",
+    "alt": ["Oğlum geçen sene üniversiteden mezun oldu."]
+  },
+  "education.s1_mistake": {
+    "text": "Herkes öğrenirken hata yapar.",
+    "alt": ["Öğrenirken herkes hata yapar."]
+  },
+  "education.s1_cheat": {
+    "text": "Sınavda kopya çekerken yakalandı."
+  },
+  "education.s1_translate": {
+    "text": "Bu mektubu benim için çevirebilir misin?",
+    "alt": ["Bu mektubu bana çevirebilir misin?", "Bu mektubu benim için tercüme edebilir misiniz?"]
+  },
+  "education.s2_pronunciation": {
+    "text": "İngilizce telaffuz zor çünkü kelimeler okunduğu gibi yazılmıyor.",
+    "alt": ["İngilizce telaffuz zordur, çünkü kelimeler okunduğu gibi yazılmaz."]
+  },
+  "education.s2_scholarship": {
+    "text": "Burs kazandı, bu yüzden okul ücreti ödemek zorunda değil.",
+    "alt": ["Burs kazandığı için öğrenim ücreti ödemek zorunda değil."]
+  },
+  "education.s2_dormitory": {
+    "text": "Üniversitedeki ilk yılımda kampüsteki bir yurtta kaldım.",
+    "alt": ["Üniversitedeki ilk yılımda kampüsteki bir yurtta yaşadım."]
+  },
+  "education.s2_vocabulary": {
+    "text": "İngilizce kitap okumak kelime bilgini geliştirmenin en iyi yolu.",
+    "alt": ["İngilizce kitap okumak, kelime hazineni geliştirmenin en iyi yoludur."]
+  },
+  "education.s2_kindergarten": {
+    "text": "Kızımız bu yıl anaokuluna başladı ve öğretmenini çok seviyor.",
+    "alt": ["Kızımız bu sene anaokuluna başladı ve öğretmenine bayılıyor."]
+  },
+  "education.s2_semester": {
+    "text": "Yeni dönem eylülde başlıyor, bu yüzden yakında kitap almalıyız.",
+    "alt": ["Yeni dönem eylülde başlıyor, o yüzden yakında kitap almamız gerekiyor."]
+  },
+  "education.s2_concentrate": {
+    "text": "Komşularım yüksek sesle müzik dinlerken odaklanamıyorum.",
+    "alt": ["Komşularım yüksek sesle müzik dinlerken konsantre olamıyorum."]
+  },
+  "education.s2_fail": {
+    "text": "Daha çok çalışmazsan final sınavından kalabilirsin.",
+    "alt": ["Daha fazla çalışmazsan final sınavından kalabilirsin."]
+  },
+  "education.s3_certificate": {
+    "text": "Kursu bitirdikten sonra her öğrenci İngilizce seviyesini gösteren resmi bir sertifika alır.",
+    "alt": ["Kurs bitince her öğrenciye İngilizce seviyesini gösteren resmi bir sertifika verilir."]
+  },
+  "education.s3_research": {
+    "text": "Profesör bizden biraz araştırma yapıp en az iki bin kelimelik bir kompozisyon yazmamızı istedi.",
+    "alt": [
+      "Profesör bizden biraz araştırma yapmamızı ve en az iki bin kelimelik bir makale yazmamızı istedi."
+    ]
+  },
+  "education.s3_online_learning": {
+    "text": "Pandemi sırasında uzaktan eğitim çok popüler oldu ama birçok öğrenci sınıf arkadaşlarını her gün görmeyi özledi.",
+    "alt": [
+      "Pandemide uzaktan eğitim çok yaygınlaştı ama pek çok öğrenci sınıf arkadaşlarını her gün görmeyi özledi."
+    ]
+  },
+  "education.s3_native_language": {
+    "text": "İki dille büyüyen çocuklar çoğu zaman ikisini de ana dilleriymiş gibi konuşabilir.",
+    "alt": ["İki dille büyüyen çocuklar genellikle her iki dili de ana dilleri gibi konuşabilir."]
+  },
+  "education.s3_progress": {
+    "text": "Öğretmenim çok ilerleme kaydettiğimi söylüyor ama dinlemeyi hâlâ okumaktan çok daha zor buluyorum.",
+    "alt": [
+      "Öğretmenim çok ilerlediğimi söylüyor ama dinlemeyi hala okumaktan çok daha zor buluyorum."
+    ]
+  },
+  "education.s3_attend": {
+    "text": "Derslerin en az yüzde seksenine devam etmeyen öğrenciler sınava giremez.",
+    "alt": ["Derslerin en az yüzde seksenine katılmayan öğrenciler sınava alınmaz."]
+  },
+  "education.s3_motivation": {
+    "text": "Bir dil öğrenmek çok zaman alır, bu yüzden motivasyonunu yüksek tutmak önemlidir.",
+    "alt": ["Dil öğrenmek uzun zaman alır, o yüzden motivasyonunu yüksek tutman önemli."]
+  },
+  "education.s3_high_school": {
+    "text": "Lisedeyken doktor olmak istiyordum ama onun yerine mühendislik okudum.",
+    "alt": ["Lisedeyken doktor olmak istiyordum ama sonunda mühendislik okudum."]
+  },
+  "meetings.s1_postpone": {
+    "text": "Toplantıyı cumaya erteleyebilir miyiz?",
+    "alt": ["Toplantıyı cumaya kadar erteleyebilir miyiz?"]
+  },
+  "meetings.s1_on_mute": {
+    "text": "Pardon, sanırım sesiniz kapalı.",
+    "alt": [
+      "Pardon, sanırım mikrofonunuz kapalı.",
+      "Pardon, galiba sesin kapalı.",
+      "Özür dilerim, sanırım sessizdesiniz."
+    ]
+  },
+  "meetings.s1_feedback": {
+    "text": "Faydalı geri bildiriminiz için teşekkür ederim.",
+    "alt": ["Yararlı geri bildiriminiz için teşekkürler."]
+  },
+  "meetings.s1_attachment": {
+    "text": "Ayrıntılar için lütfen eke bakın.",
+    "alt": ["Ayrıntılar için lütfen ekteki dosyaya bakın."]
+  },
+  "meetings.s1_get_back_to": {
+    "text": "Yarın size dönüş yapacağım.",
+    "alt": ["Yarın sana dönüş yaparım.", "Size yarın dönüş yapacağım."]
+  },
+  "meetings.s1_interrupt": {
+    "text": "Böldüğüm için özür dilerim ama bir sorunumuz var.",
+    "alt": ["Sözünüzü kestiğim için kusura bakmayın ama bir sorunumuz var."]
+  },
+  "meetings.s1_urgent": {
+    "text": "Bu konu acil, lütfen bugün yanıt verin.",
+    "alt": ["Bu mesele acil, o yüzden lütfen bugün cevap verin."]
+  },
+  "meetings.s1_summarize": {
+    "text": "Ana noktaları tekrar özetleyeyim.",
+    "alt": ["İzin verin ana noktaları yeniden özetleyeyim."]
+  },
+  "meetings.s2_behind_schedule": {
+    "text": "Proje şimdiden planın iki hafta gerisinde, bu yüzden daha fazla kişiye ihtiyacımız var.",
+    "alt": [
+      "Proje şimdiden programın iki hafta gerisinde, o yüzden daha çok insana ihtiyacımız var."
+    ]
+  },
+  "meetings.s2_clarify": {
+    "text": "Bu ay ekibimizden tam olarak ne beklediğinizi netleştirebilir misiniz?",
+    "alt": ["Bu ay ekibimizden tam olarak ne beklediğinizi açıklığa kavuşturabilir misiniz?"]
+  },
+  "meetings.s2_negotiate": {
+    "text": "Birkaç uzun toplantının ardından tedarikçimizle pazarlık ederek daha iyi bir fiyat almayı başardık.",
+    "alt": [
+      "Birkaç uzun toplantıdan sonra tedarikçimizle daha iyi bir fiyat için anlaşmayı başardık."
+    ]
+  },
+  "meetings.s2_delegate": {
+    "text": "İyi bir yönetici her şeyi tek başına yapmak yerine görevleri nasıl devredeceğini bilir.",
+    "alt": ["İyi bir yönetici her şeyi kendisi yapmak yerine işleri devretmeyi bilir."]
+  },
+  "meetings.s2_on_behalf_of": {
+    "text": "Tüm ekip adına desteğiniz için size teşekkür etmek istiyorum.",
+    "alt": ["Bütün ekip adına desteğiniz için teşekkür ederim."]
+  },
+  "meetings.s2_remote_work": {
+    "text": "Uzaktan çalışmaya geçtiğimizden beri toplantılarımızın çoğu görüntülü aramalarla yapılıyor.",
+    "alt": [
+      "Uzaktan çalışmaya geçeli beri toplantılarımızın çoğunu görüntülü görüşmeyle yapıyoruz."
+    ]
+  },
+  "meetings.s2_approve": {
+    "text": "Yönetim kurulu bütçeyi henüz onaylamadı, bu yüzden işe alıma başlayamıyoruz.",
+    "alt": ["Yönetim kurulu bütçeyi daha onaylamadı, o yüzden işe alım yapamıyoruz."]
+  },
+  "meetings.s2_extension": {
+    "text": "Müşteri kabul ederse son teslim tarihi için bir haftalık ek süre isteyeceğiz.",
+    "alt": ["Müşteri kabul ederse teslim tarihi için bir hafta ek süre isteyeceğiz."]
+  },
+  "meetings.s3_brainstorm": {
+    "text": "Herhangi bir karar vermeden önce yeni reklam kampanyası için ekip olarak yirmi dakika beyin fırtınası yapalım.",
+    "alt": [
+      "Karar vermeden önce ekip olarak yirmi dakika yeni reklam kampanyası için beyin fırtınası yapalım."
+    ]
+  },
+  "meetings.s3_consensus": {
+    "text": "Uzun bir tartışmanın ardından sonunda fikir birliğine vardık, ancak herkes sonuçtan tamamen memnun değildi.",
+    "alt": [
+      "Uzun bir tartışmadan sonra nihayet fikir birliğine vardık ama herkes sonuçtan tam olarak memnun değildi."
+    ]
+  },
+  "meetings.s3_compromise": {
+    "text": "İki taraf da geri adım atmak istemedi ama sonunda iki şirket de anlaşmayı kurtaran bir orta yolu kabul etti.",
+    "alt": [
+      "Taraflardan hiçbiri geri adım atmak istemedi ama sonunda iki şirket de anlaşmayı kurtaran bir uzlaşmayı kabul etti."
+    ]
+  },
+  "meetings.s3_confidential": {
+    "text": "Lütfen bu rapordaki rakamların gizli olduğunu ve şirket dışından kimseyle paylaşılmaması gerektiğini unutmayın.",
+    "alt": [
+      "Lütfen bu rapordaki rakamların gizli olduğunu ve şirket dışındaki hiç kimseyle paylaşılmaması gerektiğini unutmayın."
+    ]
+  },
+  "meetings.s3_assign": {
+    "text": "Müdür her birimize projenin farklı bir bölümünü verdi ve her cuma kısa bir ilerleme raporu istedi.",
+    "alt": [
+      "Yönetici her birimizi projenin farklı bir kısmıyla görevlendirdi ve her cuma kısa bir ilerleme raporu istedi."
+    ]
+  },
+  "meetings.s3_implement": {
+    "text": "Yeni sistemi uygulamaya koymamız neredeyse bir yılımızı aldı ve bazı iş arkadaşlarımız hâlâ eskisini tercih ediyor.",
+    "alt": [
+      "Yeni sistemi hayata geçirmek neredeyse bir yılımızı aldı ve bazı iş arkadaşlarımız hala eskisini tercih ediyor."
+    ]
+  },
+  "meetings.s3_point_out": {
+    "text": "Sunum sırasında yatırımcılardan biri satış rakamlarımızın rapordakilerle uyuşmadığını belirtti.",
+    "alt": [
+      "Sunum sırasında yatırımcılardan biri satış rakamlarımızın rapordaki rakamlarla uyuşmadığına dikkat çekti."
+    ]
+  },
+  "meetings.s3_wrap_up": {
+    "text": "Vaktimiz azalıyor, o yüzden toplantıyı toparlayalım ve tartışmaya yarın e-postayla devam edelim.",
+    "alt": [
+      "Zamanımız daralıyor, bu yüzden toplantıyı toparlayıp tartışmaya yarın e-posta üzerinden devam edelim."
+    ]
+  },
+  "opinions.s1_in_my_opinion": {
+    "text": "Bence fiyat çok yüksek.",
+    "alt": ["Bana göre fiyat fazla yüksek."]
+  },
+  "opinions.s1_agree_more": {
+    "text": "Sana kesinlikle katılıyorum.",
+    "alt": ["Size kesinlikle katılıyorum.", "Sana sonuna kadar katılıyorum."]
+  },
+  "opinions.s1_fair_point": {
+    "text": "Haklı bir nokta, kabul ediyorum.",
+    "alt": ["Kabul ediyorum, haklı bir nokta.", "Haklısın, kabul ediyorum."]
+  },
+  "opinions.s1_doubt": {
+    "text": "Bu plan konusunda şüphelerim var.",
+    "alt": ["Bu plana dair kuşkularım var."]
+  },
+  "opinions.s1_unlikely": {
+    "text": "Bu öğleden sonra yağmur yağması pek olası değil.",
+    "alt": ["Bu öğleden sonra yağmur yağması olası değil."]
+  },
+  "opinions.s1_apparently": {
+    "text": "Görünüşe göre toplantı iptal edilmiş.",
+    "alt": ["Anlaşılan toplantı iptal edilmiş."]
+  },
+  "opinions.s1_controversial": {
+    "text": "Bu çok tartışmalı bir konu."
+  },
+  "opinions.s1_convince": {
+    "text": "Ne söylersen söyle onu ikna edemezsin.",
+    "alt": ["Söyleyeceğin hiçbir şey onu ikna etmeyecek."]
+  },
+  "opinions.s2_point_of_view": {
+    "text": "Benim bakış açıma göre evden çalışmanın dezavantajlarından çok faydası var.",
+    "alt": ["Bana göre evden çalışmanın sakıncalarından çok yararı var."]
+  },
+  "opinions.s2_whereas": {
+    "text": "Kardeşim şehirde yaşamayı çok seviyor, oysa ben kırsalın huzurunu tercih ediyorum.",
+    "alt": ["Ağabeyim şehirde yaşamaya bayılıyor, halbuki ben kırsalın huzurunu tercih ediyorum."]
+  },
+  "opinions.s2_tend_to": {
+    "text": "Yaşlılar gazete okuma eğiliminde, gençler ise haberleri internetten alıyor.",
+    "alt": ["Yaşlı insanlar gazete okuma eğilimindeyken gençler haberleri internetten alıyor."]
+  },
+  "opinions.s2_to_some_extent": {
+    "text": "Sana bir dereceye kadar katılıyorum ama bence sorun daha karmaşık.",
+    "alt": ["Sana bir ölçüde katılıyorum ama bence mesele daha karmaşık."]
+  },
+  "opinions.s2_nevertheless": {
+    "text": "Plan mükemmel olmaktan çok uzak ama yine de elimizdeki en iyi seçenek bu.",
+    "alt": ["Plan kusursuz olmaktan çok uzak, buna rağmen elimizdeki en iyi seçenek bu."]
+  },
+  "opinions.s2_equality": {
+    "text": "Kadın erkek eşitliği evde ve okulda başlamalı.",
+    "alt": ["Kadınlarla erkekler arasındaki eşitlik evde ve okulda başlamalıdır."]
+  },
+  "opinions.s2_majority": {
+    "text": "Ankete katılanların çoğunluğu yeni yasaya karşı olduklarını söyledi.",
+    "alt": ["Ankettekilerin çoğunluğu yeni yasaya karşı olduğunu söyledi."]
+  },
+  "opinions.s2_admittedly": {
+    "text": "Kabul etmek gerekir ki yeni kurallar katı, ama yolları daha güvenli hale getirdiler.",
+    "alt": ["Kabul etmek gerekir ki yeni kurallar sert ama yolları daha güvenli yaptılar."]
+  },
+  "opinions.s3_therefore": {
+    "text": "Bu yıl fiyatlar maaşlardan çok daha hızlı arttı, bu nedenle birçok aile faturalarını ödemekte zorlanıyor.",
+    "alt": [
+      "Bu yıl fiyatlar maaşlardan çok daha hızlı yükseldi, bu yüzden pek çok aile faturalarını ödemekte zorlanıyor."
+    ]
+  },
+  "opinions.s3_biased": {
+    "text": "Birçok okur, çok karmaşık bir meselenin yalnızca bir tarafını sunduğu için makalenin taraflı olduğundan şikâyet etti.",
+    "alt": [
+      "Pek çok okur, çok karmaşık bir meselenin sadece bir yanını gösterdiği için makalenin taraflı olduğundan şikayet etti."
+    ]
+  },
+  "opinions.s3_in_fact": {
+    "text": "İnsanlar genellikle bu mahallenin tehlikeli olduğunu varsayıyor ama aslında şehrin en düşük suç oranlarından birine sahip.",
+    "alt": [
+      "İnsanlar çoğu zaman bu mahallenin tehlikeli olduğunu sanıyor ama aslında burası şehrin suç oranı en düşük yerlerinden biri."
+    ]
+  },
+  "opinions.s3_discrimination": {
+    "text": "İş yerinde ayrımcılık yasa dışı olsa da birçok kişi hâlâ yaşları yüzünden farklı muamele gördüklerini düşünüyor.",
+    "alt": [
+      "İş yerinde ayrımcılık yasak olsa da pek çok kişi hala yaşları nedeniyle farklı davranıldığını hissediyor."
+    ]
+  },
+  "opinions.s3_generation": {
+    "text": "Her nesil bir sonrakinin daha tembel olduğuna inanıyor gibi görünüyor ama bu fikri destekleyecek pek kanıt yok.",
+    "alt": [
+      "Her kuşak bir sonrakinin daha tembel olduğuna inanıyor gibi ama bu fikri destekleyen pek kanıt yok."
+    ]
+  },
+  "opinions.s3_tradition": {
+    "text": "Bazı eski gelenekler kesinlikle yaşatılmaya değer, oysa bazıları modern bir toplumda artık pek anlam ifade etmiyor.",
+    "alt": [
+      "Bazı eski gelenekler kesinlikle korunmaya değer ama bazılarının modern bir toplumda artık pek anlamı yok."
+    ]
+  },
+  "opinions.s3_poverty": {
+    "text": "Uzmanların çoğu, eğitimin uzun vadede yoksulluğu azaltmanın en etkili yollarından biri olduğu konusunda hemfikir.",
+    "alt": [
+      "Uzmanların çoğu, eğitimin uzun vadede yoksulluğu azaltmanın en etkili yollarından biri olduğunu kabul ediyor."
+    ]
+  },
+  "opinions.s3_oppose": {
+    "text": "Bazı yerel gruplar yeni alışveriş merkezine şiddetle karşı çıkıyor ve bunun kasabadaki son yeşil alanı yok edeceğini iddia ediyor.",
+    "alt": [
+      "Birkaç yerel grup, kasabadaki son yeşil alanı yok edeceğini öne sürerek yeni alışveriş merkezine şiddetle karşı çıkıyor."
+    ]
+  },
+  "science_health.s1_vaccine": {
+    "text": "Grip aşını oldun mu?",
+    "alt": ["Grip aşısı oldun mu?", "Grip aşını yaptırdın mı?"]
+  },
+  "science_health.s1_side_effects": {
+    "text": "Bu ilacın neredeyse hiç yan etkisi yok.",
+    "alt": ["Bu ilacın yok denecek kadar az yan etkisi var."]
+  },
+  "science_health.s1_blood_pressure": {
+    "text": "Hemşire bu sabah tansiyonumu ölçtü.",
+    "alt": ["Bu sabah hemşire tansiyonuma baktı."]
+  },
+  "science_health.s1_pregnant": {
+    "text": "Eşim şu an beş aylık hamile.",
+    "alt": ["Eşim şimdi beş aylık hamile."]
+  },
+  "science_health.s1_contagious": {
+    "text": "Virüs belirtiler başlamadan önce bulaşıcı mı?",
+    "alt": ["Belirtiler başlamadan önce virüs bulaşıcı mı?"]
+  },
+  "science_health.s1_surgery": {
+    "text": "Sol dizinden ameliyat olması gerekiyor.",
+    "alt": ["Sol dizinden ameliyat olması lazım."]
+  },
+  "science_health.s1_x_ray": {
+    "text": "Doktor kolumun röntgenini istiyor.",
+    "alt": ["Doktor kolumun röntgenini çekmek istiyor."]
+  },
+  "science_health.s1_painkiller": {
+    "text": "Ağrı kötüleşirse bir ağrı kesici al.",
+    "alt": ["Ağrı artarsa bir ağrı kesici iç."]
+  },
+  "science_health.s2_antibiotic": {
+    "text": "Antibiyotikler virüslere karşı işe yaramaz, bu yüzden soğuk algınlığına iyi gelmezler.",
+    "alt": ["Antibiyotikler virüslere etki etmez, o yüzden soğuk algınlığında işe yaramaz."]
+  },
+  "science_health.s2_diagnosis": {
+    "text": "Uzman, kan tahlilimin sonuçlarına baktıktan sonra teşhisi doğruladı.",
+    "alt": ["Uzman doktor kan tahlilimin sonuçlarına bakınca teşhisi doğruladı."]
+  },
+  "science_health.s2_immune_system": {
+    "text": "Yeterince uyumak bağışıklık sistemini desteklemenin en iyi yollarından biridir.",
+    "alt": ["Yeterli uyku, bağışıklık sistemini desteklemenin en iyi yollarından biri."]
+  },
+  "science_health.s2_experiment": {
+    "text": "Öğrenciler sonuçların doğru olduğundan emin olmak için deneyi üç kez tekrarladı.",
+    "alt": ["Öğrenciler sonuçların doğruluğundan emin olmak için deneyi üç defa tekrarladı."]
+  },
+  "science_health.s2_mental_health": {
+    "text": "Giderek daha fazla şirket ruh sağlığı sorunları yaşayan çalışanlarına ücretsiz destek sunuyor.",
+    "alt": [
+      "Gittikçe daha çok şirket ruh sağlığı sorunu olan çalışanlarına ücretsiz destek veriyor."
+    ]
+  },
+  "science_health.s2_prevent": {
+    "text": "Ellerini düzenli olarak yıkamak birçok enfeksiyonu önlemenin en basit yoludur.",
+    "alt": ["Ellerini düzenli yıkamak pek çok enfeksiyonu önlemenin en kolay yolu."]
+  },
+  "science_health.s2_lungs": {
+    "text": "Büyük bir şehirden uzakta yaşasan bile hava kirliliği akciğerlerine zarar verebilir.",
+    "alt": ["Hava kirliliği, büyük bir şehirden uzakta yaşasan bile akciğerlerine zarar verebilir."]
+  },
+  "science_health.s2_measure": {
+    "text": "Bilim insanları nehir suyundaki kirlilik seviyesini her ay ölçüyor.",
+    "alt": ["Bilim insanları her ay nehir suyundaki kirlilik düzeyini ölçüyor."]
+  },
+  "science_health.s3_discovery": {
+    "text": "Geçen yüzyılda penisilinin keşfi milyonlarca hayat kurtardı ve modern tıbbı sonsuza dek değiştirdi.",
+    "alt": [
+      "Penisilinin geçen yüzyılda keşfedilmesi milyonlarca hayat kurtardı ve modern tıbbı temelden değiştirdi."
+    ]
+  },
+  "science_health.s3_chronic": {
+    "text": "Diyabet gibi kronik hastalıkları olan kişilerin düzenli kontrole ihtiyacı vardır ve çoğu zaman yaşam tarzlarını değiştirmeleri gerekir.",
+    "alt": [
+      "Diyabet gibi kronik hastalığı olanların düzenli kontrole gitmesi ve çoğu zaman yaşam tarzını değiştirmesi gerekir."
+    ]
+  },
+  "science_health.s3_epidemic": {
+    "text": "Salgın başka ülkelere yayılınca birçok hükümet sınırlarını kapattı ve insanlardan evde kalmalarını istedi.",
+    "alt": [
+      "Salgın diğer ülkelere yayıldığında pek çok hükümet sınırlarını kapatıp insanlardan evde kalmalarını istedi."
+    ]
+  },
+  "science_health.s3_nutrition": {
+    "text": "Yaşamın ilk yıllarındaki iyi beslenme, bir çocuğun fiziksel ve zihinsel gelişiminde önemli bir rol oynar.",
+    "alt": [
+      "Hayatın ilk yıllarında iyi beslenme, çocuğun bedensel ve zihinsel gelişiminde önemli rol oynar."
+    ]
+  },
+  "science_health.s3_genetic": {
+    "text": "Doktorlar hastalığın bazı türlerinin genetik olduğuna, yani anne babadan çocuklara geçebileceğine inanıyor.",
+    "alt": [
+      "Doktorlar hastalığın bazı türlerinin kalıtsal olduğunu, yani ebeveynlerden çocuklara geçebileceğini düşünüyor."
+    ]
+  },
+  "science_health.s3_data": {
+    "text": "Araştırmacılar sonuçlarını bir tıp dergisinde yayımlamadan önce on binden fazla hastanın verilerini analiz etti.",
+    "alt": [
+      "Araştırmacılar, sonuçlarını bir tıp dergisinde yayımlamadan önce on binden fazla hastanın verilerini inceledi."
+    ]
+  },
+  "science_health.s3_anxiety": {
+    "text": "Düzenli egzersiz stresi ve kaygıyı azaltabilir ama ciddi depresyonda profesyonel tedavinin yerini tutmamalıdır.",
+    "alt": [
+      "Düzenli spor stresi ve kaygıyı azaltabilir ama ağır depresyonda uzman tedavisinin yerine geçmemelidir."
+    ]
+  },
+  "science_health.s3_sample": {
+    "text": "Hemşire kan numunesi aldı ve sonuçların yaklaşık üç gün içinde hazır olacağını söyledi.",
+    "alt": ["Hemşire kan örneği aldı ve sonuçların aşağı yukarı üç güne hazır olacağını söyledi."]
+  },
+  "law_official.s1_sign": {
+    "text": "Lütfen formu en alttan imzalayın.",
+    "alt": ["Lütfen formun en altını imzalayın."]
+  },
+  "law_official.s1_id_card": {
+    "text": "Kimlik kartını getirmeyi unutma.",
+    "alt": ["Kimliğini getirmeyi unutma.", "Kimlik kartınızı getirmeyi unutmayın."]
+  },
+  "law_official.s1_expire": {
+    "text": "Pasaportumun süresi gelecek ay doluyor.",
+    "alt": ["Pasaportumun süresi önümüzdeki ay dolacak."]
+  },
+  "law_official.s1_witness": {
+    "text": "Kazanın tek tanığı oydu.",
+    "alt": ["Kazanın tek şahidi oydu."]
+  },
+  "law_official.s1_innocent": {
+    "text": "Masum olduğunu söyleyip duruyor.",
+    "alt": ["Sürekli masum olduğunu söylüyor."]
+  },
+  "law_official.s1_illegal": {
+    "text": "Saat sekizden sonra buraya park etmek yasaktır.",
+    "alt": ["Saat sekizden sonra buraya park etmek yasa dışı."]
+  },
+  "law_official.s1_valid": {
+    "text": "Bu bilet bugün için hâlâ geçerli mi?",
+    "alt": ["Bu bilet bugün hala geçerli mi?"]
+  },
+  "law_official.s1_steal": {
+    "text": "Otobüste biri cüzdanımı çaldı.",
+    "alt": ["Biri otobüste cüzdanımı çaldı."]
+  },
+  "law_official.s2_residence_permit": {
+    "text": "Yabancı öğrenciler geldikten sonraki üç ay içinde oturma izni için başvurmalıdır.",
+    "alt": [
+      "Yabancı öğrencilerin geldikten sonra üç ay içinde ikamet izni için başvurması gerekir."
+    ]
+  },
+  "law_official.s2_fill_in": {
+    "text": "Bu formu doldurup ofise iki fotoğraf getirmeniz gerekiyor.",
+    "alt": ["Bu formu doldurmanız ve ofise iki fotoğraf getirmeniz gerekiyor."]
+  },
+  "law_official.s2_arrest": {
+    "text": "Polis, bir dükkâna zorla girmeye çalışan iki adamı gözaltına aldı.",
+    "alt": [
+      "Polis bir dükkana zorla girmeye çalışan iki adamı gözaltına aldı.",
+      "Polis, bir dükkâna zorla girmeye çalışan iki adamı yakaladı.",
+      "Polis, bir dükkâna girmeye çalışan iki adamı tutukladı."
+    ]
+  },
+  "law_official.s2_evidence": {
+    "text": "Suçu onun işlediğini kanıtlamak için yeterli delil yoktu.",
+    "alt": ["Suçu onun işlediğini ispatlayacak yeterli kanıt yoktu."]
+  },
+  "law_official.s2_compulsory": {
+    "text": "Birçok ülkede arka koltukta emniyet kemeri takmak zorunludur.",
+    "alt": ["Pek çok ülkede arka koltukta da emniyet kemeri takmak zorunlu."]
+  },
+  "law_official.s2_renew": {
+    "text": "Yurt dışında araba kiralayabilmek için ehliyetimi yenilemem gerekiyor.",
+    "alt": ["Yurt dışında araba kiralayabilmem için önce ehliyetimi yenilemem lazım."]
+  },
+  "law_official.s2_notary": {
+    "text": "Sözleşme, iki taraf da noter huzurunda imzalayana kadar geçerli değildir.",
+    "alt": ["İki taraf da noterde imzalamadan sözleşme geçerli olmaz."]
+  },
+  "law_official.s2_sue": {
+    "text": "Aile, doktorun ciddi bir hata yapması üzerine hastaneye dava açmaya karar verdi.",
+    "alt": ["Doktor ciddi bir hata yapınca aile hastaneye dava açmaya karar verdi."]
+  },
+  "law_official.s3_bureaucracy": {
+    "text": "Basit bir yapı ruhsatı almak, yerel belediyedeki bürokrasi yüzünden altı ayımızı aldı.",
+    "alt": [
+      "Yerel belediyedeki onca bürokrasi yüzünden basit bir inşaat ruhsatı almamız altı ay sürdü."
+    ]
+  },
+  "law_official.s3_trial": {
+    "text": "Duruşma neredeyse üç hafta sürdü ve sonunda hakim adamın suçlu olmadığına karar verdi.",
+    "alt": [
+      "Yargılama yaklaşık üç hafta sürdü ve sonunda hâkim adamın suçsuz olduğuna karar verdi."
+    ]
+  },
+  "law_official.s3_victim": {
+    "text": "İnternet dolandırıcılığı mağdurları suçu hemen polise bildirmeli ve en kısa sürede bankalarıyla iletişime geçmelidir.",
+    "alt": [
+      "İnternet dolandırıcılığının kurbanları suçu derhal polise bildirmeli ve bir an önce bankalarını aramalıdır."
+    ]
+  },
+  "law_official.s3_birth_certificate": {
+    "text": "Vatandaşlığa başvurmak için doğum belgenizin bir kopyasına ve şu anki adresinizi gösteren bir belgeye ihtiyacınız olacak.",
+    "alt": [
+      "Vatandaşlık başvurusu için doğum belgenizin bir sureti ve güncel adresinizi kanıtlayan bir belge gerekecek."
+    ]
+  },
+  "law_official.s3_consent": {
+    "text": "Hastane, acil durumlar dışında tıbbi bilgilerinizi yazılı onayınız olmadan kimseyle paylaşamaz.",
+    "alt": [
+      "Acil durumlar hariç, hastane tıbbi bilgilerinizi yazılı rızanız olmadan kimseyle paylaşamaz."
+    ]
+  },
+  "law_official.s3_break_the_law": {
+    "text": "Kuralı bilmiyor olsan bile yine de kanunu çiğnedin ve para cezası ödemek zorunda kalacaksın.",
+    "alt": ["Kuralı bilmesen de yasayı ihlal ettin ve para cezası ödemen gerekecek."]
+  },
+  "law_official.s3_regulation": {
+    "text": "Yeni yönetmeliğe göre tüm restoranlar menülerinde her yemeğin fiyatını açıkça göstermek zorunda.",
+    "alt": [
+      "Yeni düzenlemelere göre bütün restoranlar menülerinde her yemeğin fiyatını açıkça belirtmek zorunda."
+    ]
+  },
+  "law_official.s3_authorities": {
+    "text": "Yetkililer, vatandaşları bankadan aradığını söyleyen hiç kimseyle kişisel bilgilerini paylaşmamaları konusunda uyardı.",
+    "alt": [
+      "Yetkililer, vatandaşları bankadan aradığını söyleyen hiç kimseyle kişisel bilgilerini paylaşmamaları için uyardı.",
+      "Yetkililer, vatandaşları kendini bankadan arıyormuş gibi tanıtan kimseyle kişisel bilgilerini paylaşmamaları konusunda uyardı."
+    ]
+  },
+  "kid_sports.s1_play_soccer": {
+    "text": "Futbol oynarım.",
+    "alt": ["Futbol oynuyorum.", "Ben futbol oynarım."]
+  },
+  "kid_sports.s1_kerem_goal": {
+    "text": "Kerem gol atıyor!",
+    "alt": ["Kerem gol atar!", "Kerem gol atar.", "Kerem gol atıyor."]
+  },
+  "kid_sports.s1_win_race": {
+    "text": "Yarışı kazanıyoruz!",
+    "alt": ["Yarışı kazanırız!", "Yarışı kazanırız.", "Yarışı kazanıyoruz."]
+  },
+  "kid_sports.s1_nehir_tennis": {
+    "text": "Nehir tenisi sever.",
+    "alt": ["Nehir tenisi seviyor."]
+  },
+  "kid_sports.s1_my_medal": {
+    "text": "Bu benim madalyam.",
+    "alt": ["Bu madalya benim."]
+  },
+  "kid_sports.s1_helmet": {
+    "text": "Kaskını tak.",
+    "alt": ["Kaskını giy."]
+  },
+  "kid_sports.s1_good_team": {
+    "text": "Biz iyi bir takımız.",
+    "alt": ["İyi bir takımız.", "Biz iyi bir ekibiz.", "İyi bir ekibiz."]
+  },
+  "kid_sports.s1_hide_and_seek": {
+    "text": "Hadi saklambaç oynayalım!",
+    "alt": ["Saklambaç oynayalım!", "Hadi saklambaç oynayalım."]
+  },
+  "kid_sports.s2_swimming_sunday": {
+    "text": "Zeynep her pazar sabahı yüzmeye gider.",
+    "alt": ["Zeynep her pazar sabahı yüzmeye gidiyor.", "Her pazar sabahı Zeynep yüzmeye gider."]
+  },
+  "kid_sports.s2_goalkeeper": {
+    "text": "Kaleci topu iki eliyle tutar.",
+    "alt": ["Kaleci topu iki eliyle yakalar.", "Kaleci topu iki elle tutar."]
+  },
+  "kid_sports.s2_referee": {
+    "text": "Hakem düdüğünü yüksek sesle çalar.",
+    "alt": ["Hakem düdüğünü yüksek sesle öttürür.", "Hakem düdüğünü yüksek sesle çalıyor."]
+  },
+  "kid_sports.s2_coach": {
+    "text": "Antrenörümüz bize her gün yardım eder.",
+    "alt": ["Koçumuz bize her gün yardım eder.", "Antrenörümüz her gün bize yardım eder."]
+  },
+  "kid_sports.s2_basketball": {
+    "text": "Erkek kardeşim uzun boylu ve basketbol oynar.",
+    "alt": [
+      "Kardeşim uzun boylu ve basketbol oynar.",
+      "Erkek kardeşim uzun boylu ve basketbol oynuyor."
+    ]
+  },
+  "kid_sports.s2_kick": {
+    "text": "Kerem topa çok sert vurur.",
+    "alt": [
+      "Kerem topa çok sert tekme atar.",
+      "Kerem topa çok güçlü vurur.",
+      "Kerem topa çok sert vuruyor."
+    ]
+  },
+  "kid_sports.s2_roller_skates": {
+    "text": "Yeni patenlerim pembe ve beyaz.",
+    "alt": ["Yeni patenim pembe ve beyaz.", "Yeni patenlerim pembe beyaz."]
+  },
+  "kid_sports.s2_champion": {
+    "text": "Şampiyon büyük bir altın kupa tutuyor.",
+    "alt": [
+      "Şampiyon büyük, altın bir kupa tutuyor.",
+      "Şampiyonun elinde büyük bir altın kupa var."
+    ]
+  },
+  "kid_sports.s3_finish_line": {
+    "text": "Zeynep hızlı koşar ve bitiş çizgisine ilk o varır.",
+    "alt": [
+      "Zeynep hızlı koşar ve bitiş çizgisine ilk varır.",
+      "Zeynep hızlı koşuyor ve bitiş çizgisine ilk varıyor."
+    ]
+  },
+  "kid_sports.s3_win_lose": {
+    "text": "Bazen kazanırız, bazen kaybederiz ama her zaman eğleniriz.",
+    "alt": [
+      "Bazen kazanırız bazen kaybederiz ama her zaman eğleniriz.",
+      "Bazen kazanırız, bazen kaybederiz ama hep eğleniriz."
+    ]
+  },
+  "kid_sports.s3_gymnastics": {
+    "text": "Salı günleri okuldan sonra spor salonunda jimnastik çalışırız.",
+    "alt": [
+      "Salıları okuldan sonra spor salonunda jimnastik çalışırız.",
+      "Salı günleri okuldan sonra spor salonunda jimnastik yaparız."
+    ]
+  },
+  "kid_sports.s3_stadium": {
+    "text": "Babamla büyük stadyumda bir futbol maçı izleriz.",
+    "alt": [
+      "Babam ve ben büyük stadyumda bir futbol maçı izleriz.",
+      "Babamla büyük stadyumda futbol maçı izliyoruz."
+    ]
+  },
+  "kid_sports.s3_skiing": {
+    "text": "Kışın Kerem ve ailesi dağlarda kayak yapmaya gider.",
+    "alt": [
+      "Kışın Kerem ve ailesi dağda kayak yapmaya gider.",
+      "Kerem ve ailesi kışın dağlarda kayak yapmaya gider.",
+      "Kışın Kerem ve ailesi kayak yapmak için dağlara gider."
+    ]
+  },
+  "kid_sports.s3_racket": {
+    "text": "Nehir'in yeni bir rakete ihtiyacı var çünkü eskisi kırık.",
+    "alt": [
+      "Nehir'e yeni bir raket lazım çünkü eskisi kırık.",
+      "Nehir'in yeni bir rakete ihtiyacı var, çünkü eskisi kırıldı."
+    ]
+  },
+  "kid_sports.s3_score": {
+    "text": "Skor iki bir ve takımımız çok mutlu.",
+    "alt": [
+      "Skor ikiye bir ve takımımız çok mutlu.",
+      "Skor 2-1 ve takımımız çok mutlu.",
+      "Skor iki bir, takımımız çok mutlu."
+    ]
+  },
+  "kid_sports.s3_hopscotch": {
+    "text": "Teneffüste kızlar yere kareler çizer ve seksek oynar.",
+    "alt": [
+      "Teneffüste kızlar yere kare çizip seksek oynar.",
+      "Teneffüste kızlar yere kareler çiziyor ve seksek oynuyor."
+    ]
+  },
+  "kid_jobs.s1_doctor_kind": {
+    "text": "Doktor nazik.",
+    "alt": ["Doktor naziktir."]
+  },
+  "kid_jobs.s1_aunt_pilot": {
+    "text": "Teyzem pilot.",
+    "alt": ["Teyzem bir pilot.", "Teyzem pilottur.", "Halam pilot.", "Halam bir pilot."]
+  },
+  "kid_jobs.s1_vet_cat": {
+    "text": "Veteriner kedime yardım eder.",
+    "alt": ["Veteriner kedime yardım ediyor.", "Veteriner kedime bakar."]
+  },
+  "kid_jobs.s1_baker_bread": {
+    "text": "Fırıncı ekmek yapar.",
+    "alt": ["Fırıncı ekmek yapıyor."]
+  },
+  "kid_jobs.s1_firefighters": {
+    "text": "İtfaiyeciler çok cesur.",
+    "alt": ["İtfaiyeciler çok cesurdur."]
+  },
+  "kid_jobs.s1_dad_engineer": {
+    "text": "Babam mühendis.",
+    "alt": ["Babam bir mühendis.", "Babam mühendistir."]
+  },
+  "kid_jobs.s1_hammer": {
+    "text": "Bana çekici ver, lütfen.",
+    "alt": ["Lütfen bana çekici ver.", "Çekici bana ver, lütfen."]
+  },
+  "kid_jobs.s1_mail_carrier": {
+    "text": "Postacı geldi!",
+    "alt": ["Postacı burada!", "Postacı geldi."]
+  },
+  "kid_jobs.s2_nurse": {
+    "text": "Annem hastanede hemşire.",
+    "alt": ["Annem hastanede hemşiredir.", "Annem hastanede hemşire olarak çalışıyor."]
+  },
+  "kid_jobs.s2_chef_soup": {
+    "text": "Aşçı bizim için lezzetli çorba pişirir.",
+    "alt": [
+      "Aşçı bize lezzetli çorba pişirir.",
+      "Aşçı bizim için lezzetli bir çorba pişirir.",
+      "Aşçı bizim için nefis çorba pişiriyor."
+    ]
+  },
+  "kid_jobs.s2_hairdresser": {
+    "text": "Kuaför Zeynep'in saçını çok kısa keser.",
+    "alt": [
+      "Kuaför Zeynep'in saçlarını çok kısa keser.",
+      "Kuaför Zeynep'in saçını çok kısa kesiyor."
+    ]
+  },
+  "kid_jobs.s2_librarian": {
+    "text": "Kütüphaneci iyi kitaplar bulmamıza yardım eder.",
+    "alt": [
+      "Kütüphaneci iyi kitap bulmamıza yardım eder.",
+      "Kütüphaneci güzel kitaplar bulmamıza yardım eder."
+    ]
+  },
+  "kid_jobs.s2_scientist": {
+    "text": "Nehir bir gün bilim insanı olmak istiyor.",
+    "alt": ["Nehir ileride bilim insanı olmak istiyor.", "Nehir bir gün bilim insanı olmak ister."]
+  },
+  "kid_jobs.s2_gardener": {
+    "text": "Bahçıvan her sabah çiçekleri sular.",
+    "alt": ["Bahçıvan çiçekleri her sabah sular.", "Bahçıvan her sabah çiçekleri suluyor."]
+  },
+  "kid_jobs.s2_mechanic": {
+    "text": "Tamirci babamın eski arabasını tamir eder.",
+    "alt": [
+      "Tamirci babamın eski arabasını tamir ediyor.",
+      "Tamirci babamın eski arabasını onarır."
+    ]
+  },
+  "kid_jobs.s2_lifeguard": {
+    "text": "Cankurtaran plajdaki çocukları izler.",
+    "alt": [
+      "Cankurtaran plajda çocukları izler.",
+      "Cankurtaran plajdaki çocukları izliyor.",
+      "Cankurtaran plajdaki çocuklara göz kulak olur."
+    ]
+  },
+  "kid_jobs.s3_police": {
+    "text": "Polis memuru okuldan sonra çocukların karşıdan karşıya geçmesine yardım eder.",
+    "alt": [
+      "Polis okuldan sonra çocukların karşıdan karşıya geçmesine yardım eder.",
+      "Okuldan sonra polis memuru çocukların karşıdan karşıya geçmesine yardım eder.",
+      "Okuldan sonra polis memuru çocukların sokağı geçmesine yardım eder."
+    ]
+  },
+  "kid_jobs.s3_fisherman": {
+    "text": "Balıkçı erkenden denize açılır ve bir sürü balıkla döner.",
+    "alt": [
+      "Balıkçı erken denize açılır ve bir sürü balıkla döner.",
+      "Balıkçı erkenden denize açılır ve çok balıkla döner.",
+      "Balıkçı erkenden denize gider ve bir sürü balıkla geri gelir."
+    ]
+  },
+  "kid_jobs.s3_dentist": {
+    "text": "Her gün dişlerimi fırçalarım, bu yüzden diş hekimi benden memnun.",
+    "alt": [
+      "Her gün dişlerimi fırçalarım, bu yüzden dişçi benden memnun.",
+      "Her gün dişlerimi fırçalarım, o yüzden diş hekimi benden memnun.",
+      "Her gün dişlerimi fırçalıyorum, bu yüzden diş hekimi benden memnun."
+    ]
+  },
+  "kid_jobs.s3_shepherd": {
+    "text": "Çoban her sabah koyunlarını yeşil tepeye çıkarır.",
+    "alt": [
+      "Çoban koyunlarını her sabah yeşil tepeye çıkarır.",
+      "Çoban her sabah koyunlarını yeşil tepeye götürür."
+    ]
+  },
+  "kid_jobs.s3_inventor": {
+    "text": "Kerem mucit olmak ve temizlik yapan bir robot yapmak istiyor.",
+    "alt": [
+      "Kerem bir mucit olmak ve temizlik yapan bir robot yapmak istiyor.",
+      "Kerem mucit olup temizlik yapan bir robot yapmak istiyor."
+    ]
+  },
+  "kid_jobs.s3_greengrocer": {
+    "text": "Manavdan taze meyve, kasaptan et alırız.",
+    "alt": [
+      "Manavdan taze meyve ve kasaptan et alırız.",
+      "Manavdan taze meyve, kasaptan da et alırız.",
+      "Taze meyveyi manavdan, eti kasaptan alırız."
+    ]
+  },
+  "kid_jobs.s3_tailor": {
+    "text": "Terzi ablam için güzel, mavi bir elbise diker.",
+    "alt": [
+      "Terzi ablam için güzel bir mavi elbise diker.",
+      "Terzi ablama güzel, mavi bir elbise diker.",
+      "Terzi ablama güzel bir mavi elbise dikiyor."
+    ]
+  },
+  "kid_jobs.s3_factory": {
+    "text": "Kasabamızın yakınındaki büyük fabrikada birçok işçi oyuncak yapar.",
+    "alt": [
+      "Kasabamızın yakınındaki büyük fabrikada pek çok işçi oyuncak yapar.",
+      "Şehrimizin yakınındaki büyük fabrikada birçok işçi oyuncak yapar."
+    ]
+  },
+  "kid_music_art.s1_love_music": {
+    "text": "Müziği seviyorum!",
+    "alt": ["Müziği seviyorum.", "Müziği çok severim!", "Müzik severim."]
+  },
+  "kid_music_art.s1_sing_song": {
+    "text": "Hadi bir şarkı söyleyelim!",
+    "alt": ["Bir şarkı söyleyelim!", "Hadi şarkı söyleyelim!", "Hadi bir şarkı söyleyelim."]
+  },
+  "kid_music_art.s1_nehir_violin": {
+    "text": "Nehir keman çalar.",
+    "alt": ["Nehir keman çalıyor."]
+  },
+  "kid_music_art.s1_clap": {
+    "text": "Ellerini çırp!",
+    "alt": ["Alkışla!", "Ellerini çırp.", "El çırp!"]
+  },
+  "kid_music_art.s1_zeynep_paints": {
+    "text": "Zeynep bir çiçek resmi yapar.",
+    "alt": [
+      "Zeynep çiçek resmi yapar.",
+      "Zeynep bir çiçek boyar.",
+      "Zeynep bir çiçek resmi yapıyor."
+    ]
+  },
+  "kid_music_art.s1_singer": {
+    "text": "Şarkıcı çok iyi.",
+    "alt": ["Şarkıcı çok iyidir."]
+  },
+  "kid_music_art.s1_flute": {
+    "text": "Flütüm yeni.",
+    "alt": ["Benim flütüm yeni."]
+  },
+  "kid_music_art.s1_stage": {
+    "text": "Sahnedeyiz!",
+    "alt": ["Biz sahnedeyiz!", "Sahnedeyiz."]
+  },
+  "kid_music_art.s2_choir": {
+    "text": "Kerem her hafta okul korosunda şarkı söyler.",
+    "alt": [
+      "Kerem okul korosunda her hafta şarkı söyler.",
+      "Kerem her hafta okul korosunda şarkı söylüyor."
+    ]
+  },
+  "kid_music_art.s2_headphones": {
+    "text": "Kulaklığımla müzik dinlerim.",
+    "alt": ["Kulaklığımla müzik dinliyorum.", "Kulaklıkla müzik dinlerim."]
+  },
+  "kid_music_art.s2_clay": {
+    "text": "Nehir kilden küçük bir kedi yapar.",
+    "alt": ["Nehir kilden küçük bir kedi yapıyor.", "Nehir kilden minik bir kedi yapar."]
+  },
+  "kid_music_art.s2_audience": {
+    "text": "Şarkıdan sonra seyirci alkışlar.",
+    "alt": [
+      "Seyirci şarkıdan sonra alkışlar.",
+      "Şarkıdan sonra seyirciler alkışlar.",
+      "Şarkıdan sonra seyirciler alkışlıyor."
+    ]
+  },
+  "kid_music_art.s2_ballet": {
+    "text": "Kız kardeşim pembe bir bale kostümü giyer.",
+    "alt": ["Kız kardeşim pembe bir bale kostümü giyiyor.", "Ablam pembe bir bale kostümü giyer."]
+  },
+  "kid_music_art.s2_poem": {
+    "text": "Annem için kısa bir şiir yazarım.",
+    "alt": ["Anneme kısa bir şiir yazarım.", "Annem için kısa bir şiir yazıyorum."]
+  },
+  "kid_music_art.s2_sculpture": {
+    "text": "Müzede büyük bir heykel var.",
+    "alt": ["Müzede kocaman bir heykel var."]
+  },
+  "kid_music_art.s2_trumpet": {
+    "text": "Amcam bir orkestrada trompet çalar.",
+    "alt": [
+      "Dayım bir orkestrada trompet çalar.",
+      "Amcam orkestrada trompet çalıyor.",
+      "Amcam bir orkestrada trompet çalıyor."
+    ]
+  },
+  "kid_music_art.s3_concert": {
+    "text": "Cumartesi akşamı ailecek parkta büyük bir konsere gideriz.",
+    "alt": [
+      "Cumartesi akşamı ailecek parktaki büyük bir konsere gideriz.",
+      "Cumartesi akşamı ailecek parkta büyük bir konsere gidiyoruz.",
+      "Ailemiz cumartesi akşamı parkta büyük bir konsere gider."
+    ]
+  },
+  "kid_music_art.s3_canvas": {
+    "text": "Ressam tuvalini pencerenin yanına koyar çünkü ışığa ihtiyacı var.",
+    "alt": [
+      "Ressam tuvalini pencerenin yanına koyar, çünkü ışığa ihtiyacı vardır.",
+      "Ressam tuvalini pencere kenarına koyar çünkü ışığa ihtiyacı var."
+    ]
+  },
+  "kid_music_art.s3_palette": {
+    "text": "Zeynep yeşil yapmak için paletinde maviyle sarıyı karıştırır.",
+    "alt": [
+      "Zeynep yeşil yapmak için paletinde mavi ve sarıyı karıştırır.",
+      "Zeynep paletinde maviyle sarıyı karıştırıp yeşil yapar.",
+      "Zeynep yeşil elde etmek için paletinde mavi ve sarıyı karıştırır."
+    ]
+  },
+  "kid_music_art.s3_rhythm": {
+    "text": "Kerem davul çalar ve bütün sınıf için ritmi tutar.",
+    "alt": [
+      "Kerem davul çalar ve tüm sınıf için ritmi tutar.",
+      "Kerem davul çalıyor ve bütün sınıf için ritim tutuyor."
+    ]
+  },
+  "kid_music_art.s3_movie": {
+    "text": "Bu filmin neşeli bir melodisi var ve bütün gün onu söyleriz.",
+    "alt": [
+      "Bu filmin neşeli bir melodisi var ve bütün gün onu söylüyoruz.",
+      "Bu filmin neşeli bir melodisi var, bütün gün onu söyleriz."
+    ]
+  },
+  "kid_music_art.s3_theater": {
+    "text": "Tiyatroda oyuncular cesur bir fare hakkında komik bir hikâye anlatır.",
+    "alt": [
+      "Tiyatroda oyuncular cesur bir fare hakkında komik bir hikaye anlatır.",
+      "Tiyatroda oyuncular cesur bir fareyle ilgili komik bir hikâye anlatıyor.",
+      "Tiyatroda oyuncular cesur bir fare hakkında komik bir hikâye anlatıyor."
+    ]
+  },
+  "kid_music_art.s3_exhibition": {
+    "text": "Okulumuzda bir sanat sergisi var ve resmim duvarda.",
+    "alt": [
+      "Okulumuzda bir sanat sergisi var ve benim resmim duvarda.",
+      "Okulumuzda bir sanat sergisi var ve tablom duvarda.",
+      "Okulumuzda bir resim sergisi var ve resmim duvarda asılı."
+    ]
+  },
+  "kid_music_art.s3_dancers": {
+    "text": "Müzik yüksek ve neşeli olunca dansçılar hızlı hareket eder.",
+    "alt": [
+      "Müzik yüksek sesli ve neşeli olunca dansçılar hızlı hareket eder.",
+      "Dansçılar müzik yüksek ve neşeli olunca hızlı hareket eder."
+    ]
+  },
+  "kid_space.s1_astronaut": {
+    "text": "Astronot uzayda.",
+    "alt": ["Astronot uzaydadır."]
+  },
+  "kid_space.s1_mars": {
+    "text": "Mars kızıl gezegendir.",
+    "alt": ["Mars kırmızı gezegendir.", "Mars kızıl gezegen.", "Mars kırmızı gezegen."]
+  },
+  "kid_space.s1_alien": {
+    "text": "Küçük uzaylı yeşil.",
+    "alt": ["Küçük uzaylı yeşildir."]
+  },
+  "kid_space.s1_earth": {
+    "text": "Dünya'da yaşarız.",
+    "alt": ["Dünya'da yaşıyoruz.", "Biz Dünya'da yaşarız.", "Biz Dünya'da yaşıyoruz."]
+  },
+  "kid_space.s1_shooting_star": {
+    "text": "Bak, kayan yıldız!",
+    "alt": ["Bak, bir kayan yıldız!", "Bak! Kayan yıldız!"]
+  },
+  "kid_space.s1_full_moon": {
+    "text": "Dolunay güzel.",
+    "alt": ["Dolunay çok güzel.", "Dolunay güzeldir."]
+  },
+  "kid_space.s1_countdown": {
+    "text": "Geri sayımı başlat!",
+    "alt": ["Geri sayımı başlatın!", "Geri sayımı başlat."]
+  },
+  "kid_space.s1_jupiter": {
+    "text": "Jüpiter çok büyük.",
+    "alt": ["Jüpiter çok büyüktür."]
+  },
+  "kid_space.s2_launch": {
+    "text": "Roketi saat dokuzda fırlatırlar.",
+    "alt": ["Roketi saat dokuzda fırlatıyorlar.", "Roket saat dokuzda fırlatılır."]
+  },
+  "kid_space.s2_float": {
+    "text": "Astronotlar uzay istasyonunda süzülür.",
+    "alt": [
+      "Astronotlar uzay istasyonunun içinde süzülür.",
+      "Astronotlar uzay istasyonunda süzülüyor."
+    ]
+  },
+  "kid_space.s2_telescope": {
+    "text": "Kerem teleskopla yıldızlara bakar.",
+    "alt": ["Kerem yıldızlara teleskopla bakar.", "Kerem teleskopla yıldızlara bakıyor."]
+  },
+  "kid_space.s2_saturn": {
+    "text": "Satürn'ün etrafında güzel halkalar var.",
+    "alt": ["Satürn'ün çevresinde güzel halkalar var.", "Satürn'ün güzel halkaları var."]
+  },
+  "kid_space.s2_spacesuit": {
+    "text": "Astronot beyaz bir uzay giysisi giyer.",
+    "alt": ["Astronot beyaz bir uzay giysisi giyiyor.", "Astronot beyaz uzay giysisini giyer."]
+  },
+  "kid_space.s2_sunset": {
+    "text": "Gün batımında gökyüzü turuncu ve pembe.",
+    "alt": ["Gün batımında gökyüzü turuncu ve pembedir.", "Gün batımında gök turuncu ve pembe."]
+  },
+  "kid_space.s2_crater": {
+    "text": "Ay'da birçok krater var.",
+    "alt": ["Ay'da pek çok krater var.", "Ay'da çok krater var."]
+  },
+  "kid_space.s2_planets": {
+    "text": "Nehir bütün gezegenlerin adlarını bilir.",
+    "alt": [
+      "Nehir tüm gezegenlerin isimlerini bilir.",
+      "Nehir bütün gezegenlerin isimlerini biliyor.",
+      "Nehir bütün gezegenlerin adlarını biliyor."
+    ]
+  },
+  "kid_space.s3_orbit": {
+    "text": "Dünya her yıl Güneş'in etrafındaki büyük yörüngesinde döner.",
+    "alt": [
+      "Dünya her yıl Güneş'in çevresindeki büyük yörüngesinde döner.",
+      "Dünya her yıl Güneş'in etrafında büyük bir yörüngede döner."
+    ]
+  },
+  "kid_space.s3_oxygen": {
+    "text": "Astronotların oksijene ihtiyacı var çünkü uzayda hava yok.",
+    "alt": [
+      "Astronotlar oksijene ihtiyaç duyar çünkü uzayda hava yoktur.",
+      "Astronotların oksijene ihtiyacı vardır çünkü uzayda hava yoktur."
+    ]
+  },
+  "kid_space.s3_milky_way": {
+    "text": "Güneşimiz Samanyolu'ndaki birçok yıldızdan biridir.",
+    "alt": [
+      "Güneşimiz Samanyolu'ndaki pek çok yıldızdan biridir.",
+      "Güneşimiz Samanyolu'ndaki birçok yıldızdan biri."
+    ]
+  },
+  "kid_space.s3_observatory": {
+    "text": "Gözlemevinde gök bilimci bize teleskopla bir kuyruklu yıldız gösterir.",
+    "alt": [
+      "Gözlemevinde gökbilimci bize teleskopla bir kuyruklu yıldız gösterir.",
+      "Gözlemevinde astronom bize teleskopla bir kuyruklu yıldız gösteriyor.",
+      "Gözlemevinde gökbilimci bize teleskopla bir kuyruklu yıldız gösteriyor."
+    ]
+  },
+  "kid_space.s3_explore": {
+    "text": "Zeynep bir gün büyük bir uzay gemisiyle Mars'ı keşfetmek istiyor.",
+    "alt": [
+      "Zeynep bir gün koca bir uzay gemisiyle Mars'ı keşfetmek istiyor.",
+      "Zeynep bir gün büyük bir uzay gemisiyle Mars'ı keşfetmek ister."
+    ]
+  },
+  "kid_space.s3_gravity": {
+    "text": "Yer çekimi olmadan kalemin ve kitabın havada süzülür.",
+    "alt": [
+      "Yerçekimi olmadan kalemin ve kitabın havada süzülür.",
+      "Yer çekimi olmasaydı kalemin ve kitabın havada süzülürdü.",
+      "Yer çekimi olmasa kalemin ve kitabın havada süzülür.",
+      "Yerçekimi olmasa kalemin ve kitabın havada süzülür."
+    ]
+  },
+  "kid_space.s3_black_hole": {
+    "text": "Kara delik çok karanlık olduğu için kimse onu göremez.",
+    "alt": [
+      "Kara delik çok karanlık olduğu için onu kimse göremez.",
+      "Kimse kara deliği göremez çünkü çok karanlıktır."
+    ]
+  },
+  "kid_space.s3_sunrise": {
+    "text": "Gün doğumunu tepeden izlemek için erken uyanırız.",
+    "alt": [
+      "Gün doğumunu tepeden izlemek için erken kalkarız.",
+      "Tepeden gün doğumunu izlemek için erken kalkarız.",
+      "Gün doğumunu tepeden izlemek için erkenden uyanırız."
+    ]
+  },
+  "environment.s3_smoke": {
+    "text": "Eski fabrikadan çıkan kara duman yıllarca küçük kasabamızın havasını kirletti.",
+    "alt": [
+      "Eski fabrikadan çıkan siyah duman yıllarca küçük kasabamızın havasını kirletti.",
+      "Yıllarca eski fabrikadan çıkan kara duman küçük kasabamızın havasını kirletti.",
+      "Yıllarca eski fabrikadan çıkan siyah duman küçük kasabamızın havasını kirletti."
+    ]
+  },
+  "environment.s3_oil": {
+    "text": "Gemi kayalara çarpınca denize petrol döküldü ve tüm kıyı boyunca plajlara zarar verdi.",
+    "alt": [
+      "Gemi kayalara çarptığında denize petrol döküldü ve tüm kıyı boyunca plajlara zarar verdi.",
+      "Gemi kayalara çarpınca denize petrol döküldü ve bütün kıyı boyunca plajlara zarar verdi.",
+      "Gemi kayalara çarpınca denize petrol döküldü ve tüm kıyı boyunca kumsallara zarar verdi."
+    ]
+  },
+  "kid_space.s3_spacewalk": {
+    "text": "Uzay yürüyüşü sırasında astronot uzay istasyonunun bozuk bir parçasını tamir eder.",
+    "alt": [
+      "Uzay yürüyüşü sırasında astronot uzay istasyonunun bozuk bir parçasını onarır.",
+      "Uzay yürüyüşünde astronot uzay istasyonunun bozuk bir parçasını tamir eder.",
+      "Uzay yürüyüşü sırasında astronot uzay istasyonunun bozuk bir parçasını tamir ediyor."
+    ]
+  },
+  "relationships.s1_get_along_with": {
+    "text": "Bütün komşularımla iyi geçinirim.",
+    "alt": ["Tüm komşularımla iyi anlaşırım."]
+  },
+  "relationships.s1_stubborn": {
+    "text": "Babam inatçı ama adildir."
+  },
+  "relationships.s1_only_child": {
+    "text": "Tek çocuktum.",
+    "alt": ["Ben tek çocuktum."]
+  },
+  "relationships.s1_confide_in": {
+    "text": "Sırrımı kız kardeşimle her zaman paylaşabilirim.",
+    "alt": ["Sırlarımı ablamla her zaman paylaşabilirim."]
+  },
+  "relationships.s1_lose_touch": {
+    "text": "Seninle bağlantıyı koparmak istemiyorum."
+  },
+  "relationships.s1_gossip": {
+    "text": "Ofis dedikodularını asla dinlemez."
+  },
+  "relationships.s1_rely_on": {
+    "text": "Bana her zaman güvenebilirsin."
+  },
+  "relationships.s1_loyal": {
+    "text": "Sadık bir arkadaş bulmak zordur."
+  },
+  "relationships.s2_fall_out_with": {
+    "text": "Eskiden en küçük şeyler yüzünden kardeşiyle arası bozulurdu."
+  },
+  "relationships.s2_apologize": {
+    "text": "Şimdi özür dilersen muhtemelen bütün olanları unutur."
+  },
+  "relationships.s2_upbringing": {
+    "text": "Katı yetiştirilme tarzı ona parasını dikkatli kullanmayı öğretti."
+  },
+  "relationships.s2_in_laws": {
+    "text": "Her yılbaşı gecesini eşimin ailesiyle Bursa'da geçiririz."
+  },
+  "relationships.s2_misunderstanding": {
+    "text": "Tartışma, tarihlerle ilgili basit bir yanlış anlaşılma yüzünden başladı."
+  },
+  "relationships.s2_supportive": {
+    "text": "Zor bir dönemden geçerken iş arkadaşlarım bana çok destek oldu."
+  },
+  "relationships.s2_look_up_to": {
+    "text": "Çocuklar çoğu zaman anne babalarından ziyade büyük kuzenlerini örnek alır."
+  },
+  "relationships.s2_let_down": {
+    "text": "Taşınmana yardım edeceğime söz verdim ve seni yüzüstü bırakmayacağım."
+  },
+  "relationships.s3_take_for_granted": {
+    "text": "Çoğu zaman en yakın arkadaşlarımızın kıymetini bilmeyiz ve ne kadar önemli olduklarını ancak uzağa taşındıklarında fark ederiz."
+  },
+  "relationships.s3_grow_apart": {
+    "text": "Okulda en iyi arkadaş olmalarına rağmen, farklı şehirlere taşındıktan sonra zamanla uzaklaşmaya başladılar."
+  },
+  "relationships.s3_mutual": {
+    "text": "Evlilikleri kırk yıldır sürüyor çünkü karşılıklı saygıya ve iyi bir mizah anlayışına dayanıyor."
+  },
+  "relationships.s3_stand_up_for": {
+    "text": "Odada yeni çalışanın arkasında duracak kadar cesur olan tek kişi oydu."
+  },
+  "relationships.s3_commitment": {
+    "text": "Çocuk büyütmek sabır, enerji ve çoğu insanın beklediğinden çok daha uzun süren bir bağlılık gerektirir."
+  },
+  "relationships.s3_sibling": {
+    "text": "Bir kardeşinin olması sana paylaşmayı, tartışmayı ve en önemlisi yeniden barışmayı öğretir."
+  },
+  "relationships.s3_betray": {
+    "text": "Birlikte çalıştığı insanların güvenine ihanet etmektense işini kaybetmeyi tercih edeceğini söyledi."
+  },
+  "relationships.s3_considerate": {
+    "text": "Ben yurt dışında çalışırken büyükannemi her gün araman çok düşünceli bir davranıştı."
+  },
+  "digital_future.s1_crash": {
+    "text": "Bu eski bilgisayarlar her gün çöküyor."
+  },
+  "digital_future.s1_back_up": {
+    "text": "Güncellemeden önce fotoğraflarını yedekle."
+  },
+  "digital_future.s1_user_friendly": {
+    "text": "Yeni uygulamanın kullanımı gerçekten kolay."
+  },
+  "digital_future.s1_addictive": {
+    "text": "Bazı mobil oyunlar aşırı derecede bağımlılık yapıyor."
+  },
+  "digital_future.s1_wireless": {
+    "text": "Klavye ve fare kablosuz."
+  },
+  "digital_future.s1_install": {
+    "text": "En son sürümü kurman gerekiyor."
+  },
+  "digital_future.s1_screen_time": {
+    "text": "Çocuklarımızın ekran süresini azaltmalıyız."
+  },
+  "digital_future.s1_device": {
+    "text": "Kalkış sırasında lütfen cihazınızı kapatın."
+  },
+  "digital_future.s2_outdated": {
+    "text": "Hastane hâlâ 2000'lerin başından kalma, güncelliğini yitirmiş bir yazılım kullanıyor."
+  },
+  "digital_future.s2_data_breach": {
+    "text": "Veri sızıntısından sonra milyonlarca müşteri şifresini değiştirmek zorunda kaldı."
+  },
+  "digital_future.s2_replace": {
+    "text": "Birçok kişi, robotların yakın gelecekte çalışanların yerini almasından korkuyor."
+  },
+  "digital_future.s2_driverless_car": {
+    "text": "Yoğun bir otoyolda sürücüsüz bir arabada kendini güvende hisseder miydin?"
+  },
+  "digital_future.s2_algorithm": {
+    "text": "Ekranında bundan sonra hangi videoları göreceğine algoritma karar verir."
+  },
+  "digital_future.s2_track": {
+    "text": "Bu saat uykunu, nabzını ve adımlarını takip edebilir."
+  },
+  "digital_future.s2_unplug": {
+    "text": "Makine garip bir ses çıkarırsa fişini çekin ve bizi arayın."
+  },
+  "digital_future.s2_innovation": {
+    "text": "Şirket bütçesinin üçte birini araştırma ve yeniliğe harcıyor."
+  },
+  "digital_future.s3_artificial_intelligence": {
+    "text": "Doktorlar, insan gözünün kolayca kaçırabileceği hastalıkları bulmak için şimdiden yapay zekâ kullanıyor."
+  },
+  "digital_future.s3_digital_footprint": {
+    "text": "İnternette paylaştığın her şey, gelecekteki işverenlerin bir gün bakabileceği dijital ayak izinin bir parçası olur."
+  },
+  "digital_future.s3_breakthrough": {
+    "text": "Bilim insanları yeni bataryayı çığır açan bir gelişme olarak tanımlıyor çünkü beş dakikadan kısa sürede tamamen şarj olabiliyor."
+  },
+  "digital_future.s3_automation": {
+    "text": "Otomasyon fabrikaları daha hızlı ve güvenli hâle getirdi, ama çalışanların ihtiyaç duyduğu becerileri de değiştirdi."
+  },
+  "digital_future.s3_encryption": {
+    "text": "Şifreleme sayesinde bu uygulamayla gönderdiğin mesajları, gönderici ve alıcı dışında hiç kimse okuyamaz."
+  },
+  "digital_future.s3_virtual_reality": {
+    "text": "Tıp öğrencileri artık gerçek bir hastaya dokunmadan önce zor ameliyatları sanal gerçeklikte çalışabiliyor."
+  },
+  "digital_future.s3_cutting_edge": {
+    "text": "İhtiyacı olan insanlar satın alamıyorsa en son teknoloji bile işe yaramaz."
+  },
+  "digital_future.s3_hacker": {
+    "text": "Bir bilgisayar korsanı, müdürün şifresinin sadece doğum günü olduğunu tahmin ederek sisteme girmeyi başardı."
+  },
+  "business_marketing.s1_competitive": {
+    "text": "Fiyatları her zaman çok rekabetçi."
+  },
+  "business_marketing.s1_warranty": {
+    "text": "Garanti yalnızca iki yılı kapsıyor."
+  },
+  "business_marketing.s1_place_an_order": {
+    "text": "Bir sipariş vermek istiyorum.",
+    "alt": ["Sipariş vermek istiyorum."]
+  },
+  "business_marketing.s1_complaint": {
+    "text": "Bu ay sadece bir şikâyet aldık."
+  },
+  "business_marketing.s1_export": {
+    "text": "Japonya'ya zeytinyağı ihraç ediyorlar."
+  },
+  "business_marketing.s1_profitable": {
+    "text": "İşletme nihayet bu yıl kârlı."
+  },
+  "business_marketing.s1_branch": {
+    "text": "Yeni şubemiz pazartesi günü açılıyor."
+  },
+  "business_marketing.s1_run_out_of": {
+    "text": "Kâğıdımız tükenmemeli."
+  },
+  "business_marketing.s2_target_audience": {
+    "text": "Afişi tasarlamadan önce hedef kitleni dikkatlice düşün."
+  },
+  "business_marketing.s2_competitor": {
+    "text": "En büyük rakibimiz kısa süre önce tüm fiyatlarını yüzde on düşürdü."
+  },
+  "business_marketing.s2_entrepreneur": {
+    "text": "İyi bir girişimci, erken gelen başarıdan çok başarısızlıktan öğrenir."
+  },
+  "business_marketing.s2_expand": {
+    "text": "Şirket gelecek yıl üç yeni ülkeye açılarak büyümeyi planlıyor."
+  },
+  "business_marketing.s2_demand": {
+    "text": "Elektrikli arabalara olan talep herkesin beklediğinden daha hızlı arttı."
+  },
+  "business_marketing.s2_break_even": {
+    "text": "Restoranın başa baş noktasına ulaşması neredeyse iki yıl sürdü."
+  },
+  "business_marketing.s2_warehouse": {
+    "text": "Tüm ürünler teslim edilmeden önce depoda kontrol edilir."
+  },
+  "business_marketing.s2_investor": {
+    "text": "Küçük yerel işletmelere inanan bir yatırımcı arıyor."
+  },
+  "business_marketing.s3_customer_loyalty": {
+    "text": "Satış sonrası iyi hizmet, müşteri sadakatini herhangi bir indirimden veya pahalı bir kampanyadan çok daha etkili biçimde oluşturur."
+  },
+  "business_marketing.s3_supply_chain": {
+    "text": "Tek bir limandaki tek bir kaza, bütün sektörün tedarik zincirini yavaşlatmaya yetti."
+  },
+  "business_marketing.s3_market_share": {
+    "text": "Küçük mağaza, ücretsiz teslimat sunarak pazar payını yalnızca altı ayda ikiye katlamayı başardı."
+  },
+  "business_marketing.s3_outsource": {
+    "text": "Birçok şirket müşteri hizmetlerini dışarıya yaptırıyor çünkü bu, kendi ekiplerini eğitmekten daha ucuz."
+  },
+  "business_marketing.s3_go_out_of_business": {
+    "text": "Banka bize yeni bir kredi vermeyi reddederse büyük ihtimalle yazdan önce iflas edip kapanacağız."
+  },
+  "business_marketing.s3_merge": {
+    "text": "İki havayolu şirketi, art arda birkaç yıl para kaybettikten sonra birleşmeye karar verdi."
+  },
+  "business_marketing.s3_slogan": {
+    "text": "İyi bir slogan kısa, akılda kalıcı ve ürünün gerçekte ne yapabildiği konusunda dürüst olmalıdır."
+  },
+  "business_marketing.s3_raw_material": {
+    "text": "Bir ham maddenin fiyatı arttığında müşteriler farkı genellikle birkaç hafta içinde hisseder."
+  },
+  "phrasal_verbs.s1_hold_on": {
+    "text": "Bekle, hemen döneceğim."
+  },
+  "phrasal_verbs.s1_calm_down": {
+    "text": "Sakinleş ve bana her şeyi anlat."
+  },
+  "phrasal_verbs.s1_put_off": {
+    "text": "Ödevini erteleme."
+  },
+  "phrasal_verbs.s1_get_rid_of": {
+    "text": "Bu kanepeden kurtulmalıyız."
+  },
+  "phrasal_verbs.s1_make_up": {
+    "text": "O hikâyeyi sen mi uydurdun?"
+  },
+  "phrasal_verbs.s1_show_off": {
+    "text": "Onu sırf gösteriş yapmak için aldı."
+  },
+  "phrasal_verbs.s1_pull_over": {
+    "text": "Polis kenara çekmemizi söyledi."
+  },
+  "phrasal_verbs.s1_figure_out": {
+    "text": "Bu haritayı bir türlü anlayamıyorum."
+  },
+  "phrasal_verbs.s2_put_up_with": {
+    "text": "Bütün gün o gürültüye nasıl katlandığını bilmiyorum."
+  },
+  "phrasal_verbs.s2_come_up_with": {
+    "text": "Yarınki toplantıdan önce daha iyi bir plan bulmamız gerekiyor."
+  },
+  "phrasal_verbs.s2_run_into": {
+    "text": "Acelem olduğunda hep tanıdığım biriyle karşılaşırım."
+  },
+  "phrasal_verbs.s2_turn_down": {
+    "text": "Böyle cömert bir teklifi geri çevirmek hata olur."
+  },
+  "phrasal_verbs.s2_cut_down_on": {
+    "text": "Doktorum tuzu azaltmamı ve daha çok egzersiz yapmamı söyledi."
+  },
+  "phrasal_verbs.s2_look_into": {
+    "text": "Müdür sorunu araştıracağına ve bizi geri arayacağına söz verdi."
+  },
+  "phrasal_verbs.s2_keep_up_with": {
+    "text": "Öğretmen o kadar hızlı konuşuyor ki kimse ona yetişemiyor."
+  },
+  "phrasal_verbs.s2_look_forward_to": {
+    "text": "Hepinizi haziran ayındaki düğünde görmeyi dört gözle bekliyorum."
+  },
+  "phrasal_verbs.s3_end_up": {
+    "text": "Parayı böyle harcamaya devam edersen sonunda kendini yine anne babandan borç alırken bulacaksın."
+  },
+  "phrasal_verbs.s3_bring_up": {
+    "text": "Arkadaşlarla para konusunu açmak hiç kolay değildir, özellikle de biri sana borçluysa."
+  },
+  "phrasal_verbs.s3_get_over": {
+    "text": "Kazayı atlatması uzun zaman aldı, ama şimdi yeniden araba kullanmaktan keyif alıyor."
+  },
+  "phrasal_verbs.s3_live_up_to": {
+    "text": "Otel fotoğraflarda harika görünüyordu, ama ne yazık ki beklentilerimizi karşılamadı."
+  },
+  "phrasal_verbs.s3_take_over": {
+    "text": "Sahibi gelecek ilkbaharda emekli olunca, kızı fırını devralacak ve ikinci bir dükkân açacak."
+  },
+  "phrasal_verbs.s3_drop_out_of": {
+    "text": "Bütün zamanını müziğine ayırmak istediği için üniversiteyi yarıda bırakmaya karar verdi."
+  },
+  "phrasal_verbs.s3_sort_out": {
+    "text": "Misafirler cuma akşamı gelmeden önce ısıtmayla ilgili sorunları halletmemiz gerekiyor."
+  },
+  "phrasal_verbs.s3_stick_to": {
+    "text": "Plan yapmak işin kolay kısmıdır, ama çoğu insan plana bağlı kalmakta çok daha fazla zorlanır."
+  },
+  "academic_language.s1_hypothesis": {
+    "text": "Deney, hipotezimizi desteklemedi."
+  },
+  "academic_language.s1_ambiguous": {
+    "text": "Son soru bilerek belirsiz bırakılmıştı."
+  },
+  "academic_language.s1_plausible": {
+    "text": "Onun açıklaması bana gayet akla yatkın geliyor."
+  },
+  "academic_language.s1_infer": {
+    "text": "Bu grafikten ne çıkarabiliriz?"
+  },
+  "academic_language.s1_acknowledge": {
+    "text": "Yazar bu zayıflığı gerçekten de kabul ediyor."
+  },
+  "academic_language.s1_variable": {
+    "text": "Burada en önemli değişken gelirdir."
+  },
+  "academic_language.s1_findings": {
+    "text": "Bulgular mart ayında yayımlandı."
+  },
+  "academic_language.s1_elaborate_on": {
+    "text": "İkinci noktanızı biraz ayrıntılandırabilir misiniz?"
+  },
+  "academic_language.s2_correlation": {
+    "text": "Uyku ile hafıza arasında güçlü bir ilişki var, ama kusursuz değil."
+  },
+  "academic_language.s2_undermine": {
+    "text": "Tek bir dikkatsiz hata, bütün bir çalışmanın güvenilirliğini zayıflatabilir."
+  },
+  "academic_language.s2_empirical": {
+    "text": "Kuram zarif, ama onu destekleyecek deneysel kanıt çok az."
+  },
+  "academic_language.s2_encompass": {
+    "text": "Terim, hem formal hem de informal eğitimi kapsayacak kadar geniş."
+  },
+  "academic_language.s2_coherent": {
+    "text": "Denemenin daha tutarlı bir yapıya ve çok daha güçlü bir sonuca ihtiyacı var."
+  },
+  "academic_language.s2_criterion": {
+    "text": "Okul seçerken fiyat tek ölçüt olmamalı."
+  },
+  "academic_language.s2_imply": {
+    "text": "Bu sonuçlar, tedavinin daha genç hastalarda daha iyi işe yaradığına işaret ediyor."
+  },
+  "academic_language.s2_discrepancy": {
+    "text": "İki veri seti arasındaki tutarsızlığı kimse açıklayamadı."
+  },
+  "academic_language.s3_causation": {
+    "text": "Öğrencilere korelasyonun nedensellik anlamına gelmediği sık sık hatırlatılır, ama gazeteler her gün bu ikisini karıştırmaya devam eder."
+  },
+  "academic_language.s3_refute": {
+    "text": "Karşıtlarının savlarını çürütmeye çalışmak yerine, sakince onların asıl soruyu yanlış anladığını gösterdi."
+  },
+  "academic_language.s3_limitation": {
+    "text": "Çalışmanın en belirgin sınırlılığı, tüm katılımcıların aynı üniversiteden gelmesidir."
+  },
+  "academic_language.s3_attribute": {
+    "text": "Tarihçiler şehrin gerilemesini genellikle savaş, hastalık ve kötü yönetimin birleşimine bağlar."
+  },
+  "academic_language.s3_comprehensive": {
+    "text": "İhtiyacımız olan şey, elli gönüllüyle yapılmış bir anket daha değil, kapsamlı bir literatür taraması."
+  },
+  "academic_language.s3_inherent": {
+    "text": "İnsanların kendi davranışlarını doğru hatırlamasına dayanan her deneyin doğasında bir risk vardır."
+  },
+  "academic_language.s3_facilitate": {
+    "text": "Yeni veri tabanı, farklı ülkelerde çalışan ve farklı diller konuşan araştırmacılar arasındaki iş birliğini kolaylaştırmak için tasarlandı."
+  },
+  "academic_language.s3_subsequently": {
+    "text": "Verilerin bir kısmının uydurulduğu anlaşılınca makale sonradan geri çekildi."
+  },
+  "character_nuance.s1_humble": {
+    "text": "Başarısına rağmen alçak gönüllü kaldı."
+  },
+  "character_nuance.s1_exaggerate": {
+    "text": "Zorlukları hep abartıyorsun."
+  },
+  "character_nuance.s1_meticulous": {
+    "text": "Her şeyin kaydını titizlikle tutar."
+  },
+  "character_nuance.s1_flaw": {
+    "text": "Onun tek gerçek kusuru gururudur."
+  },
+  "character_nuance.s1_jump_to_conclusions": {
+    "text": "Lütfen hemen hüküm verme."
+  },
+  "character_nuance.s1_easygoing": {
+    "text": "Patronum teslim tarihleri konusunda şaşırtıcı derecede rahattır."
+  },
+  "character_nuance.s1_gullible": {
+    "text": "Artık o kadar kolay kandırılan biri değilim."
+  },
+  "character_nuance.s1_empathy": {
+    "text": "Gerçek liderlik empati ve cesaret gerektirir."
+  },
+  "character_nuance.s2_assertive": {
+    "text": "Çevrendeki insanlara kaba davranmadan da kendinden emin ve kararlı olabilirsin."
+  },
+  "character_nuance.s2_resilient": {
+    "text": "Çocuklar çoğu zaman anne babalarının sandığından daha dirençlidir."
+  },
+  "character_nuance.s2_aloof": {
+    "text": "İnsanlar onu mesafeli sanıyor, oysa aslında aşırı derecede utangaç."
+  },
+  "character_nuance.s2_hold_a_grudge": {
+    "text": "Çabuk sinirlenebilir ama kin tutmaz."
+  },
+  "character_nuance.s2_integrity": {
+    "text": "Dürüstlüğünü hiç kimse, en sert eleştirmenleri bile, sorgulamadı."
+  },
+  "character_nuance.s2_outspoken": {
+    "text": "Şehrin yönetilme biçimini her zaman sözünü sakınmadan eleştirdi."
+  },
+  "character_nuance.s2_impulsive": {
+    "text": "Düşünmeden verilmiş bir karardı ve o zamandan beri pişmanım."
+  },
+  "character_nuance.s2_conscientious": {
+    "text": "Ayrıntılara dikkat eden, işini özenle yapan bir asistan arıyoruz."
+  },
+  "character_nuance.s3_complacent": {
+    "text": "Takım, art arda üç şampiyonluk kazandıktan sonra rehavete kapıldı ve çok daha zayıf bir rakibe yenildi."
+  },
+  "character_nuance.s3_hypocrisy": {
+    "text": "Seçmenleri en çok kızdıran şey, bizzat koydukları kuralları çiğneyen politikacıların ikiyüzlülüğü."
+  },
+  "character_nuance.s3_shrewd": {
+    "text": "Nazik gülümsemesinin ardında, masadan istediğini tam olarak almadan nadiren kalkan kurnaz ve zeki bir müzakereci vardı."
+  },
+  "character_nuance.s3_tenacious": {
+    "text": "Başka kimsenin önemli bulmadığı bir haberin peşinde dört yıl geçirmek ancak azimli bir muhabirin işi olurdu."
+  },
+  "character_nuance.s3_cynical": {
+    "text": "Yıllarca tutulmayan sözler, köylüleri yeni bir planla gelen her yetkiliye karşı kötümser ve şüpheci yaptı."
+  },
+  "character_nuance.s3_level_headed": {
+    "text": "Kriz anında dinleyebilen, net düşünebilen ve paniğe kapılmadan karar verebilen aklı başında birine ihtiyacın var."
+  },
+  "character_nuance.s3_pragmatic": {
+    "text": "Duruma pragmatik yaklaştı ve kusursuz bir ofis beklemek yerine küçük olanı kabul etti."
+  },
+  "character_nuance.s3_trait": {
+    "text": "Bu mucitlerin hepsinin paylaştığı tek özellik, nesnelerin nasıl çalıştığına duydukları neredeyse çocuksu meraktı."
+  },
+  "politics_economy.s1_resign": {
+    "text": "Bakan istifa etmeyi reddetti."
+  },
+  "politics_economy.s1_turnout": {
+    "text": "Seçime katılım beklenenden düşüktü."
+  },
+  "politics_economy.s1_abolish": {
+    "text": "Vergiyi kaldıracaklarına söz verdiler."
+  },
+  "politics_economy.s1_volatile": {
+    "text": "Döviz piyasası son derece istikrarsız olmaya devam ediyor."
+  },
+  "politics_economy.s1_corruption": {
+    "text": "Yolsuzluk, kamu kurumlarına olan güveni zayıflatır."
+  },
+  "politics_economy.s1_coalition": {
+    "text": "Koalisyon bir yıl içinde dağıldı."
+  },
+  "politics_economy.s1_taxpayer": {
+    "text": "Her vergi mükellefi açık bir cevabı hak eder."
+  },
+  "politics_economy.s1_infrastructure": {
+    "text": "Ülkenin daha iyi bir dijital altyapıya ihtiyacı var."
+  },
+  "politics_economy.s2_unprecedented": {
+    "text": "Hükümet, kriz sırasında küçük işletmeleri korumak için eşi görülmemiş önlemler aldı."
+  },
+  "politics_economy.s2_allocate": {
+    "text": "Meclis, kırsaldaki okul ve kliniklere daha fazla para ayrılması yönünde oy kullandı."
+  },
+  "politics_economy.s2_enforce": {
+    "text": "Bir yasa çıkarmak başka, onu uygulatmak bambaşka bir şeydir."
+  },
+  "politics_economy.s2_subsidy": {
+    "text": "Sübvansiyon olmasaydı birçok çiftçi toprağını satmak zorunda kalırdı."
+  },
+  "politics_economy.s2_curb": {
+    "text": "Merkez bankası, enflasyonu dizginlemek amacıyla faiz oranlarını artırdı."
+  },
+  "politics_economy.s2_treaty": {
+    "text": "Antlaşma, dokuz ülkenin tamamı imzaladığında yürürlüğe girecek."
+  },
+  "politics_economy.s2_opposition": {
+    "text": "Muhalefet, başbakanı gerçek maliyeti gizlemekle suçladı."
+  },
+  "politics_economy.s2_transparency": {
+    "text": "Vatandaşlar, kararların nasıl alındığı konusunda daha fazla şeffaflık talep ediyor."
+  },
+  "politics_economy.s3_recession": {
+    "text": "Ekonomistler, vergileri çok hızlı artırmanın ülkeyi yıllarca sürecek bir resesyona sürükleyebileceği konusunda uyardı."
+  },
+  "politics_economy.s3_inequality": {
+    "text": "Eğitimdeki eşitsizlikle mücadele etmedikçe hiçbir ekonomik büyüme toplumu gerçekten adil yapmaz."
+  },
+  "politics_economy.s3_impose": {
+    "text": "Komşu devletler, yasa dışı silah ticaretine devam eden her şirkete yaptırım uygulama konusunda anlaştı."
+  },
+  "politics_economy.s3_grassroots_movement": {
+    "text": "Tek bir köyde küçük bir taban hareketi olarak başlayan şey, bütün kıtada çevre politikasını değiştirdi."
+  },
+  "politics_economy.s3_privatize": {
+    "text": "Eleştirenler, demiryollarını özelleştirme kararının daha yüksek ücretlere ve ücra bölgelerde daha az trene yol açtığını savunuyor."
+  },
+  "politics_economy.s3_accountability": {
+    "text": "Eleştirenler, polisi soruşturan kişiler de polis olduğu sürece gerçek bir hesap verebilirlik olamayacağını söylüyor."
+  },
+  "politics_economy.s3_diplomacy": {
+    "text": "Aylar süren sessiz diplomasi, yıllarca süren tehditlerin ve nutukların hiç başaramadığını başardı."
+  },
+  "politics_economy.s3_sustainable": {
+    "text": "Birçok ekonomist, giderek daha az çalışanın giderek daha çok emekliyi desteklediği bir emeklilik sisteminin sürdürülebilir olduğundan şüphe duyuyor."
+  },
+  "mind_behavior.s1_instinct": {
+    "text": "İlk içgüdüm kaçmaktı."
+  },
+  "mind_behavior.s1_overwhelmed": {
+    "text": "İşte kendini tamamen bunalmış hissediyordu."
+  },
+  "mind_behavior.s1_dwell_on": {
+    "text": "Geçmişin üzerinde fazla durmamaya çalış."
+  },
+  "mind_behavior.s1_overcome": {
+    "text": "Korkunun üstesinden nasıl geldin?"
+  },
+  "mind_behavior.s1_subtle": {
+    "text": "Aralarında ince bir fark var."
+  },
+  "mind_behavior.s1_restless": {
+    "text": "Çocuklar konuşma sırasında huzursuzlandı."
+  },
+  "mind_behavior.s1_trigger": {
+    "text": "Bazı kokular eski anıları tetikleyebilir."
+  },
+  "mind_behavior.s1_mindset": {
+    "text": "Olumlu bir zihniyet yeterli değildir."
+  },
+  "mind_behavior.s2_attention_span": {
+    "text": "Sürekli gelen bildirimlerin dikkat süremizi önemli ölçüde kısalttığı söyleniyor."
+  },
+  "mind_behavior.s2_suppress": {
+    "text": "Duygularını çok uzun süre bastırırsan başka bir çıkış yolu bulurlar."
+  },
+  "mind_behavior.s2_peer_pressure": {
+    "text": "Akran baskısından muzdarip olanlar yalnızca ergenler değil."
+  },
+  "mind_behavior.s2_come_to_terms_with": {
+    "text": "Kardeşinin kaybını hiçbir zaman kabullenemedi."
+  },
+  "mind_behavior.s2_irrational": {
+    "text": "Asansör korkumun mantık dışı olduğunu biliyorum ama yine de merdiveni kullanıyorum."
+  },
+  "mind_behavior.s2_self_esteem": {
+    "text": "Övgü, ancak dürüst olduğunda çocuğun öz saygısına iyi gelir."
+  },
+  "mind_behavior.s2_evoke": {
+    "text": "Bu albümdeki şarkılar çocukluğumun uzun ve ağır yazlarını çağrıştırıyor."
+  },
+  "mind_behavior.s2_stigma": {
+    "text": "Terapiye yönelik toplumsal damgalama, bir kuşak öncesine göre çok daha az."
+  },
+  "mind_behavior.s3_confirmation_bias": {
+    "text": "Doğrulama yanlılığı yüzünden, yalnızca zaten inandığımız şeyi destekleyen gerçekleri fark etme eğilimindeyiz."
+  },
+  "mind_behavior.s3_burnout": {
+    "text": "Tükenmişlik nadiren bir gecede ortaya çıkar ve genellikle onun geldiğini göremeyenler en özverili çalışanlardır."
+  },
+  "mind_behavior.s3_placebo_effect": {
+    "text": "Plasebo etkisi o kadar güçlüdür ki bazı hastalar hapın içinde hiçbir şey olmadığını bilseler bile kendilerini daha iyi hisseder."
+  },
+  "mind_behavior.s3_procrastination": {
+    "text": "Yaygın inanışın aksine, erteleme alışkanlığının tembellikten çok bir şeyi kötü yapma korkusuyla ilgisi vardır."
+  },
+  "mind_behavior.s3_vulnerable": {
+    "text": "Pek tanımadığın insanların önünde kendini savunmasız bırakmak büyük cesaret ister."
+  },
+  "mind_behavior.s3_coping_mechanism": {
+    "text": "Mizah, her ciddi konuşmadan kaçmak için kullanılmadığı sürece sağlıklı bir başa çıkma yöntemi olabilir."
+  },
+  "mind_behavior.s3_grief": {
+    "text": "Yas bir takvime uymaz ve kaç ay sonra kendini iyi hissetmen gerektiğinin doğru bir cevabı yoktur."
+  },
+  "mind_behavior.s3_perceive": {
+    "text": "Bir yabancıyı algılama biçimimiz, tek bir söz söylenmeden çok önce, ilk birkaç saniyede şekillenir."
+  },
+  "argument_style.s1_overlook": {
+    "text": "Küçük ayrıntıları gözden kaçırmak kolaydır."
+  },
+  "argument_style.s1_merely": {
+    "text": "Ben sadece yardım etmeye çalışıyordum."
+  },
+  "argument_style.s1_digress": {
+    "text": "Konudan saptım, sorunuza dönelim."
+  },
+  "argument_style.s1_stance": {
+    "text": "Bu konudaki duruşun ne?"
+  },
+  "argument_style.s1_virtually": {
+    "text": "Sözleşmenin tamamını neredeyse kimse okumaz."
+  },
+  "argument_style.s1_to_say_the_least": {
+    "text": "Sonuç, en hafif deyimiyle şaşırtıcıydı."
+  },
+  "argument_style.s1_double_standard": {
+    "text": "Bu açık bir çifte standart."
+  },
+  "argument_style.s1_in_the_long_run": {
+    "text": "Dürüstlük uzun vadede her zaman kazandırır."
+  },
+  "argument_style.s2_let_alone": {
+    "text": "On kişiye akşam yemeği pişirmek şöyle dursun, yumurta bile zor haşlar."
+  },
+  "argument_style.s2_at_the_expense_of": {
+    "text": "Fabrika, çalışanlarının güvenliği pahasına üretimi artırdı."
+  },
+  "argument_style.s2_common_ground": {
+    "text": "İki taraf neredeyse hiçbir konuda anlaşamıyor, ama bazı ortak noktalar buldular."
+  },
+  "argument_style.s2_allegedly": {
+    "text": "İddiaya göre tablo, müzenin kendi güvenlik görevlilerinden biri tarafından çalındı."
+  },
+  "argument_style.s2_on_the_verge_of": {
+    "text": "Haberi sonunda duyduğunda ağlamanın eşiğindeydi."
+  },
+  "argument_style.s2_misconception": {
+    "text": "Yarasaların tamamen kör olduğu yaygın bir yanlış kanıdır."
+  },
+  "argument_style.s2_justify": {
+    "text": "Hiçbir şey o hastalara davranış biçimlerini haklı çıkaramaz."
+  },
+  "argument_style.s2_by_and_large": {
+    "text": "Genel olarak, sakinler yeni otobüs hatlarından memnun."
+  },
+  "argument_style.s3_concede": {
+    "text": "En sert eleştirmenleri bile planın bölgede binlerce işi kurtardığını kabul etmek zorunda kaldı."
+  },
+  "argument_style.s3_in_light_of": {
+    "text": "Yeni kanıtların ışığında, komite nihai raporunu sonbahara ertelemeye karar verdi."
+  },
+  "argument_style.s3_premise": {
+    "text": "Savın iyi yazılmış, ama çok az uzmanın kabul edeceği bir öncüle dayanıyor."
+  },
+  "argument_style.s3_nuance": {
+    "text": "Sosyal medya güçlü görüşleri ve kısa cümleleri ödüllendirir, bu da şüpheye veya nüansa çok az yer bırakır."
+  },
+  "argument_style.s3_inevitably": {
+    "text": "Küçük bir kasaba bu kadar çok turist çektiğinde kiralar kaçınılmaz olarak yerel ücretlerden daha hızlı artar."
+  },
+  "argument_style.s3_dismiss": {
+    "text": "Bu fikri ciddiye almayıp geçmeden önce, kaç büyük icada ilk ortaya çıktığında gülündüğünü bir düşün."
+  },
+  "argument_style.s3_for_the_sake_of": {
+    "text": "Avukatlar neye karar verirse versin, çocukların hatırına birbirlerine nazik davranma konusunda anlaştılar."
+  },
+  "argument_style.s3_that_being_said": {
+    "text": "Film fazlasıyla uzun, bununla beraber tek başına son sahne bile bilet parasına değer."
+  },
+  "idioms_3.s1_play_it_by_ear": {
+    "text": "Hadi duruma göre hareket edelim."
+  },
+  "idioms_3.s1_up_in_the_air": {
+    "text": "Tatil planlarımız henüz belli değil."
+  },
+  "idioms_3.s1_back_to_square_one": {
+    "text": "Yani en başa döndük."
+  },
+  "idioms_3.s1_off_the_record": {
+    "text": "Bu konuşma kesinlikle kayıt dışı."
+  },
+  "idioms_3.s1_on_the_same_page": {
+    "text": "Hepimiz aynı fikirde miyiz?"
+  },
+  "idioms_3.s1_cut_to_the_chase": {
+    "text": "Lütfen sadede gel."
+  },
+  "idioms_3.s1_call_the_shots": {
+    "text": "Bu şirkette kararları yatırımcılar verir."
+  },
+  "idioms_3.s1_throw_in_the_towel": {
+    "text": "Havlu atmak için henüz çok erken."
+  },
+  "idioms_3.s2_get_cold_feet": {
+    "text": "Birçok insan düğününden birkaç gün önce korkuya kapılıp vazgeçmeyi düşünür."
+  },
+  "idioms_3.s2_turn_a_blind_eye": {
+    "text": "Öğretmenler zorbalığa artık göz yumamazdı."
+  },
+  "idioms_3.s2_go_the_extra_mile": {
+    "text": "İyi hemşireler, yalnız olan hastalar için her zaman fazladan çaba gösterir."
+  },
+  "idioms_3.s2_add_fuel_to_the_fire": {
+    "text": "Öfkeli e-postası yangına körükle gitmekten başka bir işe yaramayacak."
+  },
+  "idioms_3.s2_read_between_the_lines": {
+    "text": "Satır aralarını okursan, tekliften memnun olmadığını anlarsın."
+  },
+  "idioms_3.s2_break_the_bank": {
+    "text": "Lizbon'da bütçeni sarsmadan çok iyi yemek yiyebilirsin."
+  },
+  "idioms_3.s2_keep_a_low_profile": {
+    "text": "Skandaldan sonra oyuncu bir süre göze batmamaya karar verdi."
+  },
+  "idioms_3.s2_leave_no_stone_unturned": {
+    "text": "Polis, aramada bakmadık yer bırakmayacağına söz verdi."
+  },
+  "idioms_3.s3_the_elephant_in_the_room": {
+    "text": "Herkes havadan ve yemekten bahsetti, ama kimse herkesin görüp konuşmadığı o sorunu dile getirmeye cesaret edemedi."
+  },
+  "idioms_3.s3_sit_on_the_fence": {
+    "text": "Sonsuza kadar tarafsız kalamazsın, çünkü er ya da geç hangi tarafı desteklediğine karar vermen gerekecek."
+  },
+  "idioms_3.s3_a_double_edged_sword": {
+    "text": "Şöhretin iki ucu keskin bir bıçak olduğu ortaya çıktı, çünkü ona hem büyük servet hem de sürekli bir yalnızlık getirdi."
+  },
+  "idioms_3.s3_fall_on_deaf_ears": {
+    "text": "Mühendislerin eski köprüyle ilgili uyarıları belediyede yıllarca duymazdan gelindi."
+  },
+  "idioms_3.s3_burn_bridges": {
+    "text": "Sana ne kadar kötü davranmış olurlarsa olsunlar, işteki son gününde köprüleri yakmak asla akıllıca değildir."
+  },
+  "idioms_3.s3_move_the_goalposts": {
+    "text": "Ne zaman şartlarını karşılasak, kuralları değiştirip bambaşka bir şey istiyorlar."
+  },
+  "idioms_3.s3_take_it_with_a_grain_of_salt": {
+    "text": "Harika bir hikâye anlatıcısıdır, ama gençliği hakkında sana ne anlatırsa anlatsın, onu ihtiyatla karşıla."
+  },
+  "idioms_3.s3_bend_over_backwards": {
+    "text": "Gecenin bir yarısında gelseniz bile otel çalışanları size yardım etmek için canla başla uğraşır."
+  },
+  "precise_adjectives.s1_adamant": {
+    "text": "Hesabı ödeme konusunda kesin kararlıydı."
+  },
+  "precise_adjectives.s1_futile": {
+    "text": "Bundan sonraki her direniş beyhude olurdu."
+  },
+  "precise_adjectives.s1_impeccable": {
+    "text": "Görgüsü tamamen kusursuzdu."
+  },
+  "precise_adjectives.s1_tedious": {
+    "text": "Evrak işleri bitmek bilmiyordu ve bıktırıcıydı."
+  },
+  "precise_adjectives.s1_frugal": {
+    "text": "Büyükannemle büyükbabam tutumlu bir hayat sürdü."
+  },
+  "precise_adjectives.s1_negligible": {
+    "text": "Yan etkiler önemsiz denecek kadar az."
+  },
+  "precise_adjectives.s1_superficial": {
+    "text": "Tarih bilgileri yüzeysel."
+  },
+  "precise_adjectives.s1_blatant": {
+    "text": "Bu aleni bir yalandı."
+  },
+  "precise_adjectives.s2_ubiquitous": {
+    "text": "Akıllı telefonlar hayatın her yanına o kadar yayıldı ki yalnızca yokluklarını fark ediyoruz."
+  },
+  "precise_adjectives.s2_oblivious": {
+    "text": "Herkesin gittiğinin hiç farkında olmadan konuşmaya devam etti."
+  },
+  "precise_adjectives.s2_ambivalent": {
+    "text": "Büyüdüğüm kasabaya geri taşınma konusunda çok karışık duygular içindeyim."
+  },
+  "precise_adjectives.s2_versatile": {
+    "text": "Hem komedide hem trajedide aynı derecede rahat olan, çok yönlü bir oyuncu."
+  },
+  "precise_adjectives.s2_tacit": {
+    "text": "Kimsenin paradan söz etmeyeceğine dair söze dökülmemiş bir anlaşma vardı."
+  },
+  "precise_adjectives.s2_scathing": {
+    "text": "Restoran, yerel gazetedeki çok sert bir eleştiriden sadece bir ay sonra kapandı."
+  },
+  "precise_adjectives.s2_reticent": {
+    "text": "Büyükbabam savaşta gördükleri hakkında her zaman az konuşurdu."
+  },
+  "precise_adjectives.s2_tangible": {
+    "text": "Proje, iki yıl geçmesine rağmen hâlâ elle tutulur bir sonuç vermedi."
+  },
+  "precise_adjectives.s3_ephemeral": {
+    "text": "Kiraz çiçeğinin güzelliğinin bir kısmı gelip geçici olmasında, neredeyse fark ettiğimiz anda yok olmasındadır."
+  },
+  "precise_adjectives.s3_precarious": {
+    "text": "Serbest çalışmak özgürlük sunabilir, ama çoğu insan için aynı zamanda güvencesiz bir gelir ve ücretli iznin olmaması demektir."
+  },
+  "precise_adjectives.s3_prolific": {
+    "text": "Şaşırtıcı derecede üretken bir yazardı; dört çocuğu tek başına büyütürken altmıştan fazla roman yayımladı."
+  },
+  "precise_adjectives.s3_poignant": {
+    "text": "Gecenin en dokunaklı anı, yaşlı müzisyenin sahneye enstrümanı olmadan çıktığı andı."
+  },
+  "precise_adjectives.s3_cumbersome": {
+    "text": "Başvuru süreci o kadar hantal ki yardım etmesi beklenen insanların çoğu sonunda pes ediyor."
+  },
+  "precise_adjectives.s3_elusive": {
+    "text": "Mutluluk, peşinden koşanlar için ele geçmez kalır, ama çoğu zaman başka bir şeyle meşgul olanları ziyaret eder."
+  },
+  "precise_adjectives.s3_seamless": {
+    "text": "Bir müdürden diğerine geçiş o kadar pürüzsüzdü ki çalışanların çoğu fark etmedi bile."
+  },
+  "precise_adjectives.s3_intricate": {
+    "text": "Mikroskop altında bir kum tanesi bile hiçbir sanatçının asla tasarlayamayacağı girift bir desen ortaya çıkarır."
+  },
+  "arts_literature.s1_masterpiece": {
+    "text": "Eleştirmenler ona hemen başyapıt dedi."
+  },
+  "arts_literature.s1_narrator": {
+    "text": "Anlatıcının bize yalan söylediği belli."
+  },
+  "arts_literature.s1_plot_twist": {
+    "text": "O beklenmedik gelişmeyi kimse tahmin etmemişti."
+  },
+  "arts_literature.s1_sculpture": {
+    "text": "Heykel geri dönüştürülmüş camdan yapılmış."
+  },
+  "arts_literature.s1_plagiarism": {
+    "text": "Öğrenci intihalle suçlandı."
+  },
+  "arts_literature.s1_genre": {
+    "text": "Polisiye en sevdiğim türdür."
+  },
+  "arts_literature.s1_acoustics": {
+    "text": "Bu salonun akustiği dikkate değer."
+  },
+  "arts_literature.s1_depict": {
+    "text": "Resimleri sıradan emekçileri betimler."
+  },
+  "arts_literature.s2_protagonist": {
+    "text": "Başkahraman, bütün roman boyunca hiç var olmamış bir mektubu arar."
+  },
+  "arts_literature.s2_metaphor": {
+    "text": "Kilitli bahçe, ailenin konuşmayı reddettiği her şeyin metaforudur."
+  },
+  "arts_literature.s2_satire": {
+    "text": "İyi bir hiciv, bizi yalnızca güldürmek yerine güçlü insanları rahatsız eder."
+  },
+  "arts_literature.s2_manuscript": {
+    "text": "Özgün el yazması, kız kardeşinin yatağının altındaki bir ayakkabı kutusunda bulundu."
+  },
+  "arts_literature.s2_foreshadow": {
+    "text": "İlk bölümdeki fırtına, yaklaşan felaketi önceden sezdiriyor gibi."
+  },
+  "arts_literature.s2_rendition": {
+    "text": "Eski halk türküsünü sakin yorumlayışı bütün izleyicileri duygulandırdı."
+  },
+  "arts_literature.s2_allude_to": {
+    "text": "Şiirler sık sık günümüz okurlarının artık tanımadığı mitlere göndermede bulunur."
+  },
+  "arts_literature.s2_memoir": {
+    "text": "Anı kitabı, bir itiraftan çok özenle sahnelenmiş bir gösteri."
+  },
+  "arts_literature.s3_transcend": {
+    "text": "En büyük sanat eserleri kendi zamanlarını aşar ve sanatçının asla hayal edemeyeceği insanlara seslenir."
+  },
+  "arts_literature.s3_irony": {
+    "text": "İşin ironisi şu ki en büyük başarısızlığı saydığı kitap, bugün hâlâ okunan tek kitabıdır."
+  },
+  "arts_literature.s3_curator": {
+    "text": "Küratör, ziyaretçiler elleri karşılaştırabilsin diye iki portreyi yan yana asmayı seçti."
+  },
+  "arts_literature.s3_prose": {
+    "text": "Düzyazısı o kadar yalındır ki tek bir sıfat bütün bir sayfanın havasını değiştirebilir."
+  },
+  "arts_literature.s3_juxtapose": {
+    "text": "Yönetmen, büyük lüks sahnelerini bunu mümkün kılan hizmetçilerin görüntüleriyle yan yana koymayı sever."
+  },
+  "arts_literature.s3_captivate": {
+    "text": "Bir bilgisayarın çizebileceği her şeyi zaten görmüş bir izleyiciyi büyülemek için özel efektlerden fazlası gerekir."
+  },
+  "arts_literature.s3_excerpt": {
+    "text": "Dergi romandan kısa bir pasaj yayımladı ve bir hafta içinde ilk baskı tükendi."
+  },
+  "arts_literature.s3_patron": {
+    "text": "Boyasının ve ekmeğinin parasını ödeyen zengin bir sanat hamisi olmasaydı genç sanatçı tavanı asla bitiremezdi."
+  },
+  "philosophy_ethics.s1_dilemma": {
+    "text": "Gerçek bir ahlaki ikilemdi."
+  },
+  "philosophy_ethics.s1_conscience": {
+    "text": "Vicdanım tamamen rahat."
+  },
+  "philosophy_ethics.s1_condone": {
+    "text": "Biz burada şiddeti hoş görmeyiz."
+  },
+  "philosophy_ethics.s1_subjective": {
+    "text": "Güzelliğin öznel olduğu herkesçe bilinir."
+  },
+  "philosophy_ethics.s1_arbitrary": {
+    "text": "Yaş sınırı oldukça keyfî görünüyor."
+  },
+  "philosophy_ethics.s1_virtue": {
+    "text": "Sabır benim en büyük erdemim değil."
+  },
+  "philosophy_ethics.s1_loophole": {
+    "text": "Avukatlar kısa sürede yasal bir boşluk buldu."
+  },
+  "philosophy_ethics.s1_ponder": {
+    "text": "Soru üzerine derin düşünmek için az zamanımız vardı."
+  },
+  "philosophy_ethics.s2_free_will": {
+    "text": "Her şeyin bir nedeni varsa, özgür iradeye yer kalır mı?"
+  },
+  "philosophy_ethics.s2_precedent": {
+    "text": "Mahkemenin kararı yüzlerce benzer dava için emsal oluşturdu."
+  },
+  "philosophy_ethics.s2_impunity": {
+    "text": "Şirket onlarca yıl boyunca nehri tam bir cezasızlık içinde kirletti."
+  },
+  "philosophy_ethics.s2_rationalize": {
+    "text": "İnsanlar kendi çıkarları söz konusu olduğunda hemen her şeyi kendilerine mantıklı gösterebilir."
+  },
+  "philosophy_ethics.s2_exonerate": {
+    "text": "Yeni DNA kanıtı, yirmi yılını hapiste geçirmiş bir adamın aklanmasına yardımcı oldu."
+  },
+  "philosophy_ethics.s2_altruism": {
+    "text": "Başkalarına yardım etmek sana iyi geliyorsa bu hâlâ özgecilik midir?"
+  },
+  "philosophy_ethics.s2_autonomy": {
+    "text": "Doktorlar, tedaviyi reddeden bir hastanın özerkliğine saygı duymak zorundadır."
+  },
+  "philosophy_ethics.s2_abstain_from": {
+    "text": "Üç üye, böylesine hassas bir konuda oy kullanmaktan kaçınmayı seçti."
+  },
+  "philosophy_ethics.s3_reconcile": {
+    "text": "Birçok bilim insanı, dinî inançlarını araştırmalarının sonuçlarıyla bağdaştırmayı gayet mümkün bulur."
+  },
+  "philosophy_ethics.s3_paradox": {
+    "text": "Bize ne kadar çok seçenek sunulursa o kadar az tatmin olmamız tuhaf bir paradokstur."
+  },
+  "philosophy_ethics.s3_consciousness": {
+    "text": "Bir kilogram sıradan hücrenin bilinç kadar olağanüstü bir şeyi nasıl üretebildiğini henüz hiç kimse açıklayamadı."
+  },
+  "philosophy_ethics.s3_infringe_on": {
+    "text": "Halkı korumayı amaçlayan hiçbir yasa, masum vatandaşların mahremiyetini ihlal etmemelidir."
+  },
+  "philosophy_ethics.s3_repercussion": {
+    "text": "Kararının her olumsuz yansımasının ailesine düşeceğini bile bile yöneticiye karşı sesini yükseltti."
+  },
+  "philosophy_ethics.s3_skepticism": {
+    "text": "Olağanüstü iddialara karşı sağlıklı bir şüphecilik, hiçbir şeye inanmayı reddetmekle aynı şey değildir."
+  },
+  "philosophy_ethics.s3_mortality": {
+    "text": "Kendi ölümlülüğü üzerine ciddi olarak ancak kazadan sonra düşünmeye başladı."
+  },
+  "philosophy_ethics.s3_uphold": {
+    "text": "Hâkimlerin, sonucu kişisel olarak son derece adaletsiz buldukları davalarda bile yasayı korumaları beklenir."
+  },
+  "powerful_verbs.s1_deter": {
+    "text": "Yüksek fiyatlar turistleri caydırmadı."
+  },
+  "powerful_verbs.s1_squander": {
+    "text": "Bu fırsatı çarçur etme."
+  },
+  "powerful_verbs.s1_alleviate": {
+    "text": "Bu krem ağrıyı hafifletmeli."
+  },
+  "powerful_verbs.s1_pinpoint": {
+    "text": "Sorunun tam yerini belirleyemedik."
+  },
+  "powerful_verbs.s1_hamper": {
+    "text": "Şiddetli yağmur kurtarma çalışmalarına engel olabilir."
+  },
+  "powerful_verbs.s1_yearn_for": {
+    "text": "Hâlâ denizin hasretini çekiyorum."
+  },
+  "powerful_verbs.s1_tarnish": {
+    "text": "Tek bir skandal bütün bir kariyeri lekeleyebilir."
+  },
+  "powerful_verbs.s1_embellish": {
+    "text": "Gezi hikâyelerini süslemeye meyillidir."
+  },
+  "powerful_verbs.s2_exacerbate": {
+    "text": "Hemşire sayısını azaltmak, hastanelerimizdeki krizi yalnızca daha da kötüleştirecek."
+  },
+  "powerful_verbs.s2_eradicate": {
+    "text": "Çiçek hastalığının kökünü kazımak, onlarca yıl süren küresel bir çaba gerektirdi."
+  },
+  "powerful_verbs.s2_corroborate": {
+    "text": "İki bağımsız tanık, onun olaylarla ilgili anlattıklarını doğrulayabildi."
+  },
+  "powerful_verbs.s2_scrutinize": {
+    "text": "Gazetecilerin, politikacıların verdiği sözleri didik didik inceleme görevi vardır."
+  },
+  "powerful_verbs.s2_stifle": {
+    "text": "Çok fazla kural, en iyi tasarımcıların bile yaratıcılığını boğabilir."
+  },
+  "powerful_verbs.s2_circumvent": {
+    "text": "Büyük şirketler, vergi kurallarının etrafından yasal yollarla dolanmak için sık sık uzman tutar."
+  },
+  "powerful_verbs.s2_mitigate": {
+    "text": "Sokaklar boyunca ağaç dikmek, aşırı sıcağın etkisini azaltmaya yardımcı olur."
+  },
+  "powerful_verbs.s2_substantiate": {
+    "text": "O iddiayı söylentilerden fazlasıyla desteklemen gerekecek."
+  },
+  "powerful_verbs.s3_galvanize": {
+    "text": "Bitkin düşmüş tek bir çocuğun fotoğrafı, kamuoyunu harekete geçirmekte bugüne kadarki bütün resmî raporlardan daha etkili oldu."
+  },
+  "powerful_verbs.s3_relinquish": {
+    "text": "Zirvede geçen otuz yılın ardından, kurduğu şirketin yönetimini bırakmak ona neredeyse dayanılmaz geldi."
+  },
+  "powerful_verbs.s3_underpin": {
+    "text": "Bir demokrasinin temelini oluşturan değerler kırılgandır ve her kuşak onları yeniden savunmayı öğrenmek zorundadır."
+  },
+  "powerful_verbs.s3_debunk": {
+    "text": "Sosyal medyada dolaşan tıbbi efsanelerin asılsız olduğunu sabırla göstermeye çalışmayı meslek hâline getirdi."
+  },
+  "powerful_verbs.s3_vindicate": {
+    "text": "Şu an ülkedeki bütün gazeteler karşısında olsa bile, tarihin onu haklı çıkaracağından emindi."
+  },
+  "powerful_verbs.s3_permeate": {
+    "text": "Kahve ve eski kitap kokusu, limanın yanındaki küçük dükkânın her köşesine işlemiş gibiydi."
+  },
+  "powerful_verbs.s3_disseminate": {
+    "text": "İnternet bilgiyi yaymayı kolaylaştırdı, ama yalan yaymayı da aynı derecede kolaylaştırdı."
+  },
+  "powerful_verbs.s3_elicit": {
+    "text": "Usta bir görüşmeci, uzun bir sessizliğin çoğu zaman yeni bir sorudan daha dürüst bir cevap ortaya çıkaracağını bilir."
   }
 }

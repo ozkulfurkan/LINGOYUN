@@ -18,6 +18,7 @@ import {
   isRefilled,
   isStepPassed,
   LISTEN_PER_STEP,
+  MATCH_PER_STEP,
   missCurrent,
   nextQuestion,
   parsePathProgress,
@@ -26,11 +27,18 @@ import {
   refillAnswer,
   SENTENCES_PER_STEP,
   setDifficulty,
+  bandAt,
+  mapStart,
+  moveToBand,
+  pathBands,
+  STEP_MIX,
   startPath,
   startRefill,
   startStepSession,
   stepWords,
   themeSentences,
+  sentenceTier,
+  relatedFirst,
   TYPING_PER_STEP,
   type PathProgress,
   type StepItem,
@@ -59,8 +67,8 @@ const build = (overrides: Partial<Parameters<typeof buildStep>[0]> = {}) =>
     rng: seededRng(1),
     ...overrides,
   });
-const count = (items: StepItem[], kind: StepItem['kind']) =>
-  items.filter((i) => i.kind === kind).length;
+const count = (items: StepItem[], ...kinds: StepItem['kind'][]) =>
+  items.filter((i) => kinds.includes(i.kind)).length;
 
 describe('learning path content', () => {
   it('orders themes from easy to hard, starting with greetings', () => {
@@ -78,7 +86,7 @@ describe('learning path content', () => {
 
 describe('buildStep', () => {
   it.each([0, 1, 2, 3])(
-    'step %i has 18 questions: 10 words, 3 typed, 3 listening, 2 sentences',
+    'step %i has 18 questions: 10 words, 3 typed, 1 pairs board, 2 listening, 2 sentences',
     (step) => {
       const items = build({ stepIndex: step });
       expect(items).toHaveLength(QUESTIONS_PER_STEP);
@@ -86,9 +94,38 @@ describe('buildStep', () => {
       expect(count(items, 'choice')).toBe(10);
       expect(count(items, 'typing')).toBe(TYPING_PER_STEP);
       expect(count(items, 'listen')).toBe(LISTEN_PER_STEP);
-      expect(count(items, 'sentence')).toBe(SENTENCES_PER_STEP);
+      expect(count(items, 'match')).toBe(MATCH_PER_STEP);
+      expect(count(items, 'sentence', 'blank')).toBe(SENTENCES_PER_STEP);
+      expect(count(items, 'blank')).toBe(1);
     },
   );
+
+  it('asks to produce more as the difficulty rises, never more questions', () => {
+    for (const difficulty of [1, 2, 3] as const) {
+      for (const stepIndex of [0, 1, 2, 3]) {
+        const items = build({ difficulty, stepIndex });
+        const mix = STEP_MIX[difficulty];
+        expect(items).toHaveLength(QUESTIONS_PER_STEP);
+        expect(count(items, 'choice')).toBe(mix.choices);
+        expect(count(items, 'typing')).toBe(mix.typing);
+        expect(count(items, 'sentence', 'blank')).toBe(mix.sentences);
+        // Every word of the step is still asked on its own.
+        const asked = items
+          .filter((i) => i.kind === 'choice' || i.kind === 'typing')
+          .map((i) => i.conceptId);
+        expect(new Set(asked)).toEqual(new Set(stepWords(restaurant, stepIndex)));
+        // No sentence twice.
+        const sentences = items.filter((i) => i.kind === 'sentence' || i.kind === 'blank');
+        expect(new Set(sentences.map((i) => i.conceptId)).size).toBe(sentences.length);
+      }
+    }
+  });
+
+  it('asks for the English word in every choice at the hardest setting', () => {
+    for (const item of build({ difficulty: 3 })) {
+      if (item.kind === 'choice') expect(item.question.direction).toBe('nativeToTarget');
+    }
+  });
 
   it('types only words met earlier in the same step, in English', () => {
     const items = build({ stepIndex: 1 });
@@ -138,7 +175,7 @@ describe('buildStep', () => {
     expect(items).toHaveLength(QUESTIONS_PER_STEP);
     // The missed word takes a listening slot, the missed sentence a sentence slot.
     expect(count(items, 'listen')).toBe(LISTEN_PER_STEP - 1);
-    expect(count(items, 'sentence')).toBe(SENTENCES_PER_STEP);
+    expect(count(items, 'sentence', 'blank')).toBe(SENTENCES_PER_STEP);
   });
 
   it('builds an exam from every taught word, with letter tiles and typing', () => {
@@ -146,9 +183,10 @@ describe('buildStep', () => {
     expect(items).toHaveLength(QUESTIONS_PER_STEP);
     expect(count(items, 'letters')).toBeGreaterThan(0);
     expect(count(items, 'typing')).toBe(EXAM_TYPING);
-    expect(count(items, 'sentence')).toBe(EXAM_SENTENCES);
+    expect(count(items, 'sentence', 'blank')).toBe(EXAM_SENTENCES);
+    expect(count(items, 'match')).toBe(MATCH_PER_STEP);
     const taught = new Set(restaurant.words);
-    for (const i of items.filter((x) => x.kind !== 'sentence')) {
+    for (const i of items.filter((x) => x.kind !== 'sentence' && x.kind !== 'blank')) {
       expect(taught.has(i.conceptId)).toBe(true);
     }
   });
@@ -172,6 +210,73 @@ describe('buildStep', () => {
     const easy = Math.max(...words(build({ difficulty: 1 })));
     const hard = Math.min(...words(build({ difficulty: 3 })));
     expect(hard).toBeGreaterThan(easy);
+  });
+
+  it('keeps the lower bands to tier 2 sentences, however well they placed (LNG-48)', () => {
+    expect(sentenceTier('A1', 3)).toBe(2);
+    expect(sentenceTier('A2', 3)).toBe(2);
+    expect(sentenceTier('L1', 3)).toBe(2);
+    expect(sentenceTier('L3', 3)).toBe(3);
+    expect(sentenceTier('B1', 3)).toBe(3);
+    expect(sentenceTier('A1', 1)).toBe(1);
+    const a1 = adult.find((t) => t.band === 'A1')!;
+    expect(themeSentences(a1, 3)).toEqual(a1.sentences['2']);
+    const b1 = adult.find((t) => t.band === 'B1')!;
+    expect(themeSentences(b1, 3)).toEqual(b1.sentences['3']);
+  });
+
+  it('never gives an A1 or L1 learner a sentence of more than a dozen words', () => {
+    for (const theme of [...adult, ...kid].filter((t) => ['A1', 'L1'].includes(t.band))) {
+      for (let seed = 1; seed <= 3; seed++) {
+        const items = buildStep({
+          bundle: content,
+          courseId: 'tr-en',
+          profileType: theme.id.startsWith('kid.') ? 'kid' : 'adult',
+          theme,
+          stepIndex: 0,
+          difficulty: 3,
+          mistakes: [],
+          rng: seededRng(seed),
+        });
+        for (const item of items) {
+          if (item.kind === 'sentence') {
+            expect(item.puzzle.words.length).toBeLessThanOrEqual(12);
+          }
+        }
+      }
+    }
+  });
+
+  it('puts a pairs board of the step words right after them', () => {
+    const items = build({ stepIndex: 1 });
+    const at = items.findIndex((i) => i.kind === 'match');
+    const words = new Set(stepWords(restaurant, 1));
+    const item = items[at];
+    if (item?.kind !== 'match') throw new Error('no pairs board');
+    expect(items.slice(0, at).every((i) => i.kind === 'choice')).toBe(true);
+    for (const p of item.board.pairs) expect(words.has(p.conceptId)).toBe(true);
+  });
+
+  it('fills a gap with a word taught in the theme so far', () => {
+    for (let seed = 1; seed <= 5; seed++) {
+      const items = build({ stepIndex: 1, rng: seededRng(seed) });
+      const taught = new Set(restaurant.words.slice(0, 20));
+      for (const i of items) {
+        if (i.kind === 'blank') expect(taught.has(i.item.wordId)).toBe(true);
+      }
+    }
+  });
+
+  it('practises sentences that use the theme words first', () => {
+    const greetings = adult[0];
+    const ordered = relatedFirst(content, 'tr-en', greetings, greetings.sentences['1']!);
+    expect(new Set(ordered)).toEqual(new Set(greetings.sentences['1']));
+    const en = content.languages.en.sentences;
+    // "How are you?" style sentences come before "My daughter reads a book every day."
+    expect(ordered.indexOf('sentence.a1_daughter_reads')).toBeGreaterThan(
+      ordered.indexOf('sentence.a1_sorry_late'),
+    );
+    expect(en['sentence.a1_sorry_late'].text.toLowerCase()).toContain('sorry');
   });
 
   it('falls back to an easier tier, then to other themes of the band', () => {
@@ -284,6 +389,41 @@ describe('path progress', () => {
     expect(adult[a2.themeIndex].band).toBe('A2');
     expect(adult[a2.themeIndex - 1].band).toBe('A1');
     expect(a2.difficulty).toBe(2);
+  });
+
+  it('starts above the top level at the beginning of the top level', () => {
+    const shorter = adult.filter((t) => t.band !== 'C2');
+    const c2 = startPath(shorter, scale.adult, 'C2');
+    expect(shorter[c2.themeIndex].band).toBe('C1');
+    expect(shorter[c2.themeIndex - 1].band).toBe('B2');
+  });
+
+  it('changes level, and comes back to where the level was left', () => {
+    const at = { ...start, themeIndex: 1, stepIndex: 3, difficulty: 3 as const };
+    const up = moveToBand(at, adult, scale.adult, 'B2');
+    expect(bandAt(adult, up.themeIndex)).toBe('B2');
+    expect(up).toMatchObject({ stepIndex: 0, difficulty: 3, lastMistakes: [] });
+    // Playing on and storing keep the bookmark.
+    const later = parsePathProgress(
+      JSON.parse(JSON.stringify(passStep(up, { mistakes: [], perfect: false }))),
+    )!;
+    const back = moveToBand(later, adult, scale.adult, 'A1');
+    expect(back).toMatchObject({ themeIndex: 1, stepIndex: 3 });
+    expect(moveToBand(back, adult, scale.adult, 'B2')).toMatchObject({
+      themeIndex: up.themeIndex,
+      stepIndex: 1,
+    });
+    expect(moveToBand(at, adult, scale.adult, 'A1')).toBe(at);
+    expect(pathBands(adult)).toEqual(['A1', 'A2', 'B1', 'B2', 'C1', 'C2']);
+  });
+
+  it('starts the map three finished themes above the current one', () => {
+    expect([0, 1, 6, 7, 41].map(mapStart)).toEqual([0, 0, 0, 4, 38]);
+  });
+
+  it('drops broken bookmarks', () => {
+    const p = parsePathProgress({ ...start, bookmarks: { A1: { themeIndex: -1 }, B1: 4 } });
+    expect(p).toEqual(start);
   });
 
   it('moves step by step, then to the next theme after the exam', () => {

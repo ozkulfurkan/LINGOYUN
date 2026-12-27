@@ -1,0 +1,1817 @@
+{
+  "courseId": "tr-en",
+  "stories": [
+    {
+      "id": "kid.tortoise_hare",
+      "profileType": "kid",
+      "band": "L1",
+      "kind": "tale",
+      "title": "The Turtle and the Rabbit",
+      "nativeTitle": "Kaplumbağa ile Tavşan",
+      "summary": "Ezop masalı",
+      "paragraphs": [
+        [
+          {
+            "target": "This is a rabbit.",
+            "native": "Bu bir tavşan."
+          },
+          {
+            "target": "The rabbit is very fast.",
+            "native": "Tavşan çok hızlı."
+          },
+          {
+            "target": "This is a turtle.",
+            "native": "Bu bir kaplumbağa."
+          },
+          {
+            "target": "The turtle is very slow.",
+            "native": "Kaplumbağa çok yavaş."
+          }
+        ],
+        [
+          {
+            "target": "\"Let's have a race!\" says the turtle.",
+            "native": "\"Hadi yarışalım!\" der kaplumbağa."
+          },
+          {
+            "target": "The rabbit laughs.",
+            "native": "Tavşan güler."
+          },
+          {
+            "target": "\"You are so slow!\"",
+            "native": "\"Sen çok yavaşsın!\""
+          }
+        ],
+        [
+          {
+            "target": "The race starts.",
+            "native": "Yarış başlar."
+          },
+          {
+            "target": "The rabbit runs and runs.",
+            "native": "Tavşan koşar da koşar."
+          },
+          {
+            "target": "He is tired, so he sleeps under a tree.",
+            "native": "Yorulur, bu yüzden bir ağacın altında uyur."
+          },
+          {
+            "target": "The turtle walks and walks.",
+            "native": "Kaplumbağa yürür de yürür."
+          },
+          {
+            "target": "She does not stop.",
+            "native": "Hiç durmaz."
+          }
+        ],
+        [
+          {
+            "target": "The rabbit wakes up.",
+            "native": "Tavşan uyanır."
+          },
+          {
+            "target": "Oh no! The turtle is at the finish line!",
+            "native": "Eyvah! Kaplumbağa bitiş çizgisinde!"
+          },
+          {
+            "target": "Slow and steady wins the race.",
+            "native": "Yavaş ama kararlı olan yarışı kazanır."
+          }
+        ]
+      ],
+      "glossary": {
+        "rabbit": "tavşan",
+        "turtle": "kaplumbağa",
+        "race": "yarış",
+        "let's": "hadi …-elim",
+        "have a race": "yarışmak",
+        "says": "der",
+        "laughs": "güler",
+        "so": "bu yüzden; çok",
+        "starts": "başlar",
+        "wakes up": "uyanır",
+        "finish": "bitiş çizgisi",
+        "oh no": "eyvah",
+        "steady": "kararlı, istikrarlı",
+        "slow and steady wins the race": "yavaş ama kararlı olan kazanır",
+        "wins": "kazanır",
+        "does not": "…-mez (olumsuz)",
+        "under": "altında",
+        "wakes": "uyanır",
+        "finish line": "bitiş çizgisi",
+        "line": "çizgi"
+      }
+    },
+    {
+      "id": "kid.lion_mouse",
+      "profileType": "kid",
+      "band": "L1",
+      "kind": "tale",
+      "title": "The Lion and the Mouse",
+      "nativeTitle": "Aslan ile Fare",
+      "summary": "Ezop masalı",
+      "paragraphs": [
+        [
+          {
+            "target": "A big lion is asleep.",
+            "native": "Büyük bir aslan uyuyor."
+          },
+          {
+            "target": "A little mouse runs over him.",
+            "native": "Küçük bir fare onun üstünden geçer."
+          },
+          {
+            "target": "The lion wakes up.",
+            "native": "Aslan uyanır."
+          },
+          {
+            "target": "He catches the mouse.",
+            "native": "Fareyi yakalar."
+          }
+        ],
+        [
+          {
+            "target": "\"Please, let me go!\"",
+            "native": "\"Lütfen, bırak beni!\""
+          },
+          {
+            "target": "\"Maybe one day I can help you.\"",
+            "native": "\"Belki bir gün ben de sana yardım ederim.\""
+          },
+          {
+            "target": "The lion laughs.",
+            "native": "Aslan güler."
+          },
+          {
+            "target": "But he lets the mouse go.",
+            "native": "Ama fareyi bırakır."
+          }
+        ],
+        [
+          {
+            "target": "A few days pass.",
+            "native": "Birkaç gün geçer."
+          },
+          {
+            "target": "The lion is in a net.",
+            "native": "Aslan bir ağa yakalanmış."
+          },
+          {
+            "target": "He cannot get out.",
+            "native": "Ağdan çıkamaz."
+          },
+          {
+            "target": "He roars and roars.",
+            "native": "Kükrer de kükrer."
+          }
+        ],
+        [
+          {
+            "target": "The little mouse hears him.",
+            "native": "Küçük fare onu duyar."
+          },
+          {
+            "target": "She bites the net.",
+            "native": "Ağı kemirir."
+          },
+          {
+            "target": "The lion is free!",
+            "native": "Aslan özgür!"
+          },
+          {
+            "target": "\"Thank you, little friend!\"",
+            "native": "\"Teşekkür ederim, küçük dostum!\""
+          }
+        ]
+      ],
+      "glossary": {
+        "lion": "aslan",
+        "mouse": "fare",
+        "asleep": "uykuda",
+        "is asleep": "uyuyor",
+        "runs over": "üstünden geçer",
+        "runs": "koşar",
+        "wakes up": "uyanır",
+        "wakes": "uyanır",
+        "catches": "yakalar",
+        "please": "lütfen",
+        "let me go": "bırak beni",
+        "let": "izin ver, bırak",
+        "go": "gitmek",
+        "one day": "bir gün",
+        "can": "-ebilir",
+        "help": "yardım etmek",
+        "laughs": "güler",
+        "lets the mouse go": "fareyi bırakır",
+        "lets": "bırakır, izin verir",
+        "a few": "birkaç",
+        "days": "günler",
+        "pass": "geçer",
+        "net": "ağ",
+        "cannot": "-emez",
+        "get out": "çıkmak, kurtulmak",
+        "roars": "kükrer",
+        "hears": "duyar",
+        "bites": "ısırır, kemirir",
+        "free": "özgür",
+        "thank you": "teşekkür ederim",
+        "thank": "teşekkür etmek",
+        "friend": "arkadaş, dost",
+        "big": "büyük",
+        "little": "küçük",
+        "maybe": "belki"
+      }
+    },
+    {
+      "id": "kid.fox_grapes",
+      "profileType": "kid",
+      "band": "L1",
+      "kind": "tale",
+      "title": "The Fox and the Grapes",
+      "nativeTitle": "Tilki ile Üzümler",
+      "summary": "Ezop masalı",
+      "paragraphs": [
+        [
+          {
+            "target": "This is a fox.",
+            "native": "Bu bir tilki."
+          },
+          {
+            "target": "The fox is hungry.",
+            "native": "Tilki aç."
+          },
+          {
+            "target": "She sees some grapes.",
+            "native": "Biraz üzüm görür."
+          },
+          {
+            "target": "The grapes are very high.",
+            "native": "Üzümler çok yüksekte."
+          }
+        ],
+        [
+          {
+            "target": "The fox jumps.",
+            "native": "Tilki zıplar."
+          },
+          {
+            "target": "She cannot get them.",
+            "native": "Onlara yetişemez."
+          },
+          {
+            "target": "She jumps again and again.",
+            "native": "Tekrar tekrar zıplar."
+          },
+          {
+            "target": "Still no grapes!",
+            "native": "Yine üzüm yok!"
+          }
+        ],
+        [
+          {
+            "target": "The fox is tired now.",
+            "native": "Tilki artık yorgun."
+          },
+          {
+            "target": "She sits down.",
+            "native": "Oturur."
+          },
+          {
+            "target": "\"I don't want them!\"",
+            "native": "\"Onları istemiyorum!\""
+          },
+          {
+            "target": "\"The grapes are sour!\"",
+            "native": "\"Üzümler ekşi!\""
+          },
+          {
+            "target": "She walks away.",
+            "native": "Çekip gider."
+          }
+        ],
+        [
+          {
+            "target": "But the grapes are sweet.",
+            "native": "Ama üzümler tatlı."
+          },
+          {
+            "target": "Don't be like the fox!",
+            "native": "Tilki gibi olma!"
+          }
+        ]
+      ],
+      "glossary": {
+        "fox": "tilki",
+        "hungry": "aç",
+        "sees": "görür",
+        "grapes": "üzümler",
+        "grape": "üzüm",
+        "high": "yüksek, yüksekte",
+        "jumps": "zıplar",
+        "cannot": "-emez",
+        "get": "almak, yetişmek",
+        "cannot get them": "onlara yetişemez",
+        "again and again": "tekrar tekrar",
+        "still no grapes": "yine üzüm yok",
+        "tired": "yorgun",
+        "now": "artık, şimdi",
+        "sits down": "oturur",
+        "sits": "oturur",
+        "don't": "-me (olumsuz)",
+        "want": "istemek",
+        "sour": "ekşi",
+        "walks away": "çekip gider",
+        "walks": "yürür",
+        "sweet": "tatlı",
+        "like": "gibi",
+        "don't be like": "… gibi olma"
+      }
+    },
+    {
+      "id": "kid.pandas",
+      "profileType": "kid",
+      "band": "L1",
+      "kind": "article",
+      "title": "Pandas",
+      "nativeTitle": "Pandalar",
+      "summary": "Makale · Hayvanlar",
+      "paragraphs": [
+        [
+          {
+            "target": "This is a panda.",
+            "native": "Bu bir panda."
+          },
+          {
+            "target": "Pandas are black and white.",
+            "native": "Pandalar siyah beyazdır."
+          },
+          {
+            "target": "They live in China.",
+            "native": "Çin'de yaşarlar."
+          },
+          {
+            "target": "They live in the mountains.",
+            "native": "Dağlarda yaşarlar."
+          }
+        ],
+        [
+          {
+            "target": "Pandas eat bamboo.",
+            "native": "Pandalar bambu yer."
+          },
+          {
+            "target": "They eat all day!",
+            "native": "Bütün gün yerler!"
+          },
+          {
+            "target": "A panda eats a lot.",
+            "native": "Bir panda çok yer."
+          },
+          {
+            "target": "They sleep a lot, too.",
+            "native": "Çok da uyurlar."
+          }
+        ],
+        [
+          {
+            "target": "Pandas climb trees.",
+            "native": "Pandalar ağaçlara tırmanır."
+          },
+          {
+            "target": "They swim, too.",
+            "native": "Yüzerler de."
+          },
+          {
+            "target": "A baby panda is very small.",
+            "native": "Yavru panda çok küçüktür."
+          },
+          {
+            "target": "At first, it is pink.",
+            "native": "İlk başta pembedir."
+          },
+          {
+            "target": "Then it grows big.",
+            "native": "Sonra büyür."
+          }
+        ],
+        [
+          {
+            "target": "Pandas are bears.",
+            "native": "Pandalar bir ayı türüdür."
+          },
+          {
+            "target": "People love pandas.",
+            "native": "İnsanlar pandaları sever."
+          }
+        ]
+      ],
+      "glossary": {
+        "panda": "panda",
+        "pandas": "pandalar",
+        "black": "siyah",
+        "white": "beyaz",
+        "live": "yaşamak",
+        "china": "Çin",
+        "mountains": "dağlar",
+        "eat": "yemek",
+        "eats": "yer",
+        "bamboo": "bambu",
+        "all day": "bütün gün",
+        "day": "gün",
+        "a lot": "çok",
+        "lot": "çok (a lot)",
+        "sleep": "uyumak",
+        "climb": "tırmanmak",
+        "trees": "ağaçlar",
+        "swim": "yüzmek",
+        "baby": "bebek, yavru",
+        "baby panda": "yavru panda",
+        "small": "küçük",
+        "at first": "ilk başta",
+        "first": "ilk",
+        "pink": "pembe",
+        "grows": "büyür",
+        "grows big": "büyür",
+        "big": "büyük",
+        "bears": "ayılar",
+        "people": "insanlar",
+        "love": "sevmek"
+      }
+    },
+    {
+      "id": "kid.ant_grasshopper",
+      "profileType": "kid",
+      "band": "L2",
+      "kind": "tale",
+      "title": "The Ant and the Grasshopper",
+      "nativeTitle": "Karınca ile Çekirge",
+      "summary": "Ezop masalı",
+      "paragraphs": [
+        [
+          {
+            "target": "It is summer, and the sun is shining.",
+            "native": "Mevsim yaz, güneş pırıl pırıl parlıyor."
+          },
+          {
+            "target": "A grasshopper is sitting on a green leaf.",
+            "native": "Bir çekirge yeşil bir yaprağın üstünde oturuyor."
+          },
+          {
+            "target": "He is singing and playing his violin.",
+            "native": "Şarkı söylüyor ve kemanını çalıyor."
+          },
+          {
+            "target": "There is an ant near the leaf.",
+            "native": "Yaprağın yakınında bir karınca var."
+          }
+        ],
+        [
+          {
+            "target": "The ant is carrying a big seed.",
+            "native": "Karınca büyük bir tohum taşıyor."
+          },
+          {
+            "target": "\"Why are you working so hard?\" asks the grasshopper.",
+            "native": "\"Neden bu kadar çok çalışıyorsun?\" diye sorar çekirge."
+          },
+          {
+            "target": "\"I am saving food for winter.\"",
+            "native": "\"Kış için yiyecek biriktiriyorum.\""
+          },
+          {
+            "target": "\"Winter is cold, and there is no food.\"",
+            "native": "\"Kış soğuktur ve yiyecek yoktur.\""
+          },
+          {
+            "target": "The grasshopper laughs and plays all summer.",
+            "native": "Çekirge güler ve bütün yaz oynar."
+          }
+        ],
+        [
+          {
+            "target": "Now it is winter, and it is snowing.",
+            "native": "Artık kış gelmiş, kar yağıyor."
+          },
+          {
+            "target": "The grasshopper is cold and hungry.",
+            "native": "Çekirge üşüyor ve aç."
+          },
+          {
+            "target": "He can't find any food.",
+            "native": "Hiç yiyecek bulamıyor."
+          },
+          {
+            "target": "He knocks on the ant's door.",
+            "native": "Karıncanın kapısını çalar."
+          }
+        ],
+        [
+          {
+            "target": "The ant is warm in her little house.",
+            "native": "Karınca küçük evinde sıcacık."
+          },
+          {
+            "target": "There is a lot of food inside.",
+            "native": "İçeride bolca yiyecek var."
+          },
+          {
+            "target": "\"Come in and eat with me,\" says the ant.",
+            "native": "\"İçeri gel ve benimle ye,\" der karınca."
+          },
+          {
+            "target": "\"Thank you,\" says the grasshopper.",
+            "native": "\"Teşekkür ederim,\" der çekirge."
+          },
+          {
+            "target": "\"Next summer, I will work, too!\"",
+            "native": "\"Gelecek yaz ben de çalışacağım!\""
+          }
+        ]
+      ],
+      "glossary": {
+        "ant": "karınca",
+        "ant's": "karıncanın",
+        "grasshopper": "çekirge",
+        "summer": "yaz",
+        "all summer": "bütün yaz",
+        "sun": "güneş",
+        "shining": "parlıyor",
+        "sitting": "oturuyor",
+        "green": "yeşil",
+        "leaf": "yaprak",
+        "singing": "şarkı söylüyor",
+        "playing": "çalıyor; oynuyor",
+        "playing his violin": "kemanını çalıyor",
+        "violin": "keman",
+        "there is": "var",
+        "there is no": "yok",
+        "carrying": "taşıyor",
+        "big": "büyük",
+        "seed": "tohum",
+        "working": "çalışıyor",
+        "working so hard": "bu kadar çok çalışıyor",
+        "hard": "sıkı, çok",
+        "asks": "sorar",
+        "saving": "biriktiriyor",
+        "food": "yiyecek",
+        "winter": "kış",
+        "cold": "soğuk; üşümüş",
+        "laughs": "güler",
+        "plays": "oynar",
+        "snowing": "kar yağıyor",
+        "it is snowing": "kar yağıyor",
+        "hungry": "aç",
+        "can't": "-emez",
+        "find": "bulmak",
+        "knocks on": "kapıyı çalar",
+        "knocks": "vurur, çalar",
+        "door": "kapı",
+        "warm": "sıcak, sıcacık",
+        "house": "ev",
+        "a lot of": "bolca, çok",
+        "lot": "çok (a lot of)",
+        "inside": "içeride",
+        "come in": "içeri gel",
+        "come": "gelmek",
+        "eat": "yemek",
+        "says": "der",
+        "thank you": "teşekkür ederim",
+        "thank": "teşekkür etmek",
+        "next summer": "gelecek yaz",
+        "next": "gelecek",
+        "work": "çalışmak",
+        "will": "-ecek"
+      }
+    },
+    {
+      "id": "kid.boy_wolf",
+      "profileType": "kid",
+      "band": "L2",
+      "kind": "tale",
+      "title": "The Boy Who Cried Wolf",
+      "nativeTitle": "Yalancı Çoban",
+      "summary": "Ezop masalı",
+      "paragraphs": [
+        [
+          {
+            "target": "A boy lives in a small village.",
+            "native": "Küçük bir köyde bir çocuk yaşar."
+          },
+          {
+            "target": "Every day, he looks after the sheep.",
+            "native": "Her gün koyunlara bakar."
+          },
+          {
+            "target": "The sheep are eating grass on the hill.",
+            "native": "Koyunlar tepede ot yiyor."
+          },
+          {
+            "target": "The boy is bored.",
+            "native": "Çocuk sıkılıyor."
+          }
+        ],
+        [
+          {
+            "target": "He has an idea.",
+            "native": "Aklına bir fikir gelir."
+          },
+          {
+            "target": "\"Wolf! Wolf!\" he shouts. \"Help me!\"",
+            "native": "\"Kurt! Kurt!\" diye bağırır. \"Yardım edin!\""
+          },
+          {
+            "target": "The people run up the hill.",
+            "native": "Köylüler tepeye koşar."
+          },
+          {
+            "target": "There is no wolf.",
+            "native": "Ortada kurt yok."
+          },
+          {
+            "target": "The boy is laughing.",
+            "native": "Çocuk gülüyor."
+          },
+          {
+            "target": "The people are angry, and they go home.",
+            "native": "Köylüler kızgın, evlerine dönerler."
+          }
+        ],
+        [
+          {
+            "target": "The next day, he shouts again.",
+            "native": "Ertesi gün yine bağırır."
+          },
+          {
+            "target": "The people run up the hill again.",
+            "native": "Köylüler yine tepeye koşar."
+          },
+          {
+            "target": "Again, there is no wolf.",
+            "native": "Yine kurt yok."
+          }
+        ],
+        [
+          {
+            "target": "Then one evening, a real wolf comes.",
+            "native": "Sonra bir akşam gerçek bir kurt gelir."
+          },
+          {
+            "target": "\"Wolf! Wolf! Please help!\" shouts the boy.",
+            "native": "\"Kurt! Kurt! Lütfen yardım edin!\" diye bağırır çocuk."
+          },
+          {
+            "target": "But nobody comes.",
+            "native": "Ama kimse gelmez."
+          },
+          {
+            "target": "They think he is lying again.",
+            "native": "Yine yalan söylediğini düşünürler."
+          },
+          {
+            "target": "The sheep run away into the forest.",
+            "native": "Koyunlar ormana kaçar."
+          },
+          {
+            "target": "Nobody believes a liar.",
+            "native": "Kimse yalancıya inanmaz."
+          }
+        ]
+      ],
+      "glossary": {
+        "boy": "erkek çocuk",
+        "lives": "yaşar",
+        "small": "küçük",
+        "village": "köy",
+        "every day": "her gün",
+        "day": "gün",
+        "looks after": "bakar, göz kulak olur",
+        "looks": "bakar",
+        "sheep": "koyun(lar)",
+        "eating": "yiyor",
+        "grass": "ot, çimen",
+        "hill": "tepe",
+        "bored": "sıkılmış",
+        "is bored": "sıkılıyor",
+        "has": "var (onun)",
+        "has an idea": "aklına bir fikir gelir",
+        "idea": "fikir",
+        "wolf": "kurt",
+        "shouts": "bağırır",
+        "help": "yardım etmek",
+        "help me": "yardım edin",
+        "people": "insanlar, köylüler",
+        "run up": "yukarı koşar",
+        "run": "koşmak",
+        "there is no": "yok",
+        "laughing": "gülüyor",
+        "angry": "kızgın",
+        "go home": "eve dönmek",
+        "go": "gitmek",
+        "home": "ev, eve",
+        "the next day": "ertesi gün",
+        "next": "sonraki",
+        "one evening": "bir akşam",
+        "evening": "akşam",
+        "real": "gerçek",
+        "comes": "gelir",
+        "please": "lütfen",
+        "please help": "lütfen yardım edin",
+        "think": "düşünmek",
+        "lying": "yalan söylüyor",
+        "run away": "kaçar",
+        "forest": "orman",
+        "believes": "inanır",
+        "liar": "yalancı"
+      }
+    },
+    {
+      "id": "kid.town_country_mouse",
+      "profileType": "kid",
+      "band": "L2",
+      "kind": "tale",
+      "title": "The Town Mouse and the Country Mouse",
+      "nativeTitle": "Şehir Faresi ile Köy Faresi",
+      "summary": "Ezop masalı",
+      "paragraphs": [
+        [
+          {
+            "target": "The country mouse lives under an old tree.",
+            "native": "Köy faresi yaşlı bir ağacın altında yaşar."
+          },
+          {
+            "target": "Her life is quiet and simple.",
+            "native": "Hayatı sakin ve sade."
+          },
+          {
+            "target": "She eats seeds, corn and apples.",
+            "native": "Tohum, mısır ve elma yer."
+          },
+          {
+            "target": "One day, her cousin visits her.",
+            "native": "Bir gün kuzeni onu ziyaret eder."
+          },
+          {
+            "target": "He is the town mouse.",
+            "native": "O, şehir faresidir."
+          }
+        ],
+        [
+          {
+            "target": "\"This food is boring,\" says the town mouse.",
+            "native": "\"Bu yemek çok sıkıcı,\" der şehir faresi."
+          },
+          {
+            "target": "\"Come to the town with me!\"",
+            "native": "\"Benimle şehre gel!\""
+          },
+          {
+            "target": "In the town, there is a big house.",
+            "native": "Şehirde büyük bir ev var."
+          },
+          {
+            "target": "There is cake, cheese and bread on the table.",
+            "native": "Masada pasta, peynir ve ekmek var."
+          },
+          {
+            "target": "The two mice are eating happily.",
+            "native": "İki fare mutlu mutlu yiyor."
+          }
+        ],
+        [
+          {
+            "target": "Suddenly, the door opens.",
+            "native": "Birden kapı açılır."
+          },
+          {
+            "target": "A big cat is running into the room!",
+            "native": "Büyük bir kedi odaya koşarak giriyor!"
+          },
+          {
+            "target": "The mice run and hide in a hole.",
+            "native": "Fareler koşup bir deliğe saklanır."
+          },
+          {
+            "target": "The country mouse is shaking.",
+            "native": "Köy faresi titriyor."
+          }
+        ],
+        [
+          {
+            "target": "\"Thank you, cousin, but I am going home.\"",
+            "native": "\"Teşekkürler kuzen, ama ben evime dönüyorum.\""
+          },
+          {
+            "target": "\"My food is simple, but I am safe.\"",
+            "native": "\"Yemeğim sade ama güvendeyim.\""
+          },
+          {
+            "target": "She goes back to her quiet house.",
+            "native": "Sessiz evine geri döner."
+          },
+          {
+            "target": "A simple, safe life is better.",
+            "native": "Sade ama güvenli bir hayat daha iyidir."
+          }
+        ]
+      ],
+      "glossary": {
+        "town": "şehir, kasaba",
+        "town mouse": "şehir faresi",
+        "country": "köy, kır",
+        "country mouse": "köy faresi",
+        "mouse": "fare",
+        "mice": "fareler",
+        "lives": "yaşar",
+        "old": "yaşlı, eski",
+        "tree": "ağaç",
+        "life": "hayat",
+        "quiet": "sakin, sessiz",
+        "simple": "sade, basit",
+        "eats": "yer",
+        "seeds": "tohumlar",
+        "corn": "mısır",
+        "apples": "elmalar",
+        "one day": "bir gün",
+        "cousin": "kuzen",
+        "visits": "ziyaret eder",
+        "food": "yemek, yiyecek",
+        "boring": "sıkıcı",
+        "says": "der",
+        "come": "gel",
+        "big": "büyük",
+        "house": "ev",
+        "there is": "var",
+        "cake": "pasta, kek",
+        "cheese": "peynir",
+        "bread": "ekmek",
+        "table": "masa",
+        "two": "iki",
+        "eating": "yiyor",
+        "happily": "mutlu mutlu",
+        "suddenly": "birden",
+        "door": "kapı",
+        "opens": "açılır",
+        "cat": "kedi",
+        "running into": "koşarak giriyor",
+        "running": "koşuyor",
+        "room": "oda",
+        "run": "koşmak",
+        "hide": "saklanmak",
+        "hole": "delik",
+        "shaking": "titriyor",
+        "thank you": "teşekkür ederim",
+        "thank": "teşekkür etmek",
+        "going home": "eve dönüyor",
+        "going": "gidiyor",
+        "home": "ev, eve",
+        "safe": "güvende, güvenli",
+        "goes back": "geri döner",
+        "goes": "gider",
+        "better": "daha iyi"
+      }
+    },
+    {
+      "id": "kid.the_moon",
+      "profileType": "kid",
+      "band": "L2",
+      "kind": "article",
+      "title": "The Moon",
+      "nativeTitle": "Ay",
+      "summary": "Makale · Uzay",
+      "paragraphs": [
+        [
+          {
+            "target": "Look at the sky at night.",
+            "native": "Gece gökyüzüne bak."
+          },
+          {
+            "target": "Can you see the Moon?",
+            "native": "Ay'ı görebiliyor musun?"
+          },
+          {
+            "target": "The Moon is a big ball of rock.",
+            "native": "Ay, kayadan yapılmış büyük bir toptur."
+          },
+          {
+            "target": "It goes around the Earth.",
+            "native": "Dünya'nın etrafında döner."
+          }
+        ],
+        [
+          {
+            "target": "The Moon does not make its own light.",
+            "native": "Ay kendi ışığını üretmez."
+          },
+          {
+            "target": "Light from the Sun shines on it.",
+            "native": "Güneş'in ışığı onun üstüne vurur."
+          },
+          {
+            "target": "That is why the Moon looks bright.",
+            "native": "Bu yüzden Ay parlak görünür."
+          }
+        ],
+        [
+          {
+            "target": "The Moon seems to change its shape.",
+            "native": "Ay şekil değiştiriyor gibi görünür."
+          },
+          {
+            "target": "Sometimes it is round and full.",
+            "native": "Bazen yusyuvarlaktır, dolunay olur."
+          },
+          {
+            "target": "Sometimes it is thin like a banana.",
+            "native": "Bazen bir muz gibi incedir."
+          },
+          {
+            "target": "Some nights, we can't see it at all.",
+            "native": "Bazı geceler onu hiç göremeyiz."
+          }
+        ],
+        [
+          {
+            "target": "There is no air on the Moon.",
+            "native": "Ay'da hava yoktur."
+          },
+          {
+            "target": "There are no rivers or seas.",
+            "native": "Nehir ya da deniz de yoktur."
+          },
+          {
+            "target": "The sky there is always black.",
+            "native": "Oradaki gökyüzü hep siyahtır."
+          },
+          {
+            "target": "Astronauts wear space suits on the Moon.",
+            "native": "Astronotlar Ay'da uzay giysisi giyer."
+          },
+          {
+            "target": "Their footprints are still there today!",
+            "native": "Ayak izleri bugün hâlâ orada!"
+          }
+        ]
+      ],
+      "glossary": {
+        "look at": "-e bak",
+        "look": "bakmak",
+        "sky": "gökyüzü",
+        "at night": "gece",
+        "night": "gece",
+        "nights": "geceler",
+        "some nights": "bazı geceler",
+        "can": "-ebilir",
+        "see": "görmek",
+        "moon": "Ay",
+        "big": "büyük",
+        "ball": "top",
+        "rock": "kaya",
+        "ball of rock": "kayadan top",
+        "goes around": "etrafında döner",
+        "goes": "gider",
+        "earth": "Dünya",
+        "does not": "-mez (olumsuz)",
+        "make": "yapmak, üretmek",
+        "own": "kendi",
+        "light": "ışık",
+        "sun": "Güneş",
+        "shines on": "üstüne vurur, aydınlatır",
+        "shines": "parlar",
+        "that is why": "bu yüzden",
+        "looks": "görünür",
+        "bright": "parlak",
+        "seems to": "… gibi görünür",
+        "seems": "görünür",
+        "change": "değiştirmek",
+        "shape": "şekil",
+        "round": "yuvarlak",
+        "full": "dolu; dolunay",
+        "thin": "ince",
+        "like": "gibi",
+        "banana": "muz",
+        "can't": "-emez",
+        "at all": "hiç",
+        "there is no": "yok",
+        "there are no": "yok",
+        "air": "hava",
+        "rivers": "nehirler",
+        "seas": "denizler",
+        "black": "siyah",
+        "astronauts": "astronotlar",
+        "wear": "giymek",
+        "space": "uzay",
+        "space suits": "uzay giysileri",
+        "suits": "giysiler, takımlar",
+        "footprints": "ayak izleri",
+        "today": "bugün"
+      }
+    },
+    {
+      "id": "kid.ugly_duckling",
+      "profileType": "kid",
+      "band": "L3",
+      "kind": "tale",
+      "title": "The Ugly Duckling",
+      "nativeTitle": "Çirkin Ördek Yavrusu",
+      "summary": "Hans Christian Andersen masalı",
+      "paragraphs": [
+        [
+          {
+            "target": "A mother duck sat on her eggs near a lake.",
+            "native": "Bir anne ördek, gölün yakınında yumurtalarının üstünde oturuyordu."
+          },
+          {
+            "target": "One by one, the eggs cracked, and little yellow ducklings came out.",
+            "native": "Yumurtalar birer birer çatladı ve küçük sarı ördek yavruları çıktı."
+          },
+          {
+            "target": "But the last egg was very big.",
+            "native": "Ama son yumurta çok büyüktü."
+          },
+          {
+            "target": "When it cracked, a big gray bird came out.",
+            "native": "O çatlayınca büyük, gri bir yavru çıktı."
+          }
+        ],
+        [
+          {
+            "target": "\"You are so ugly!\" said the other ducklings.",
+            "native": "\"Ne kadar çirkinsin!\" dedi diğer ördek yavruları."
+          },
+          {
+            "target": "The hens laughed at him, and the cat chased him.",
+            "native": "Tavuklar onunla alay etti, kedi de onu kovaladı."
+          },
+          {
+            "target": "The ugly duckling felt very sad and lonely.",
+            "native": "Çirkin ördek yavrusu kendini çok üzgün ve yalnız hissetti."
+          },
+          {
+            "target": "One morning, he ran away from the farm.",
+            "native": "Bir sabah çiftlikten kaçtı."
+          }
+        ],
+        [
+          {
+            "target": "He walked through fields and swam in cold rivers.",
+            "native": "Tarlalardan geçti, soğuk nehirlerde yüzdü."
+          },
+          {
+            "target": "Autumn came, and the leaves fell from the trees.",
+            "native": "Sonbahar geldi, yapraklar ağaçlardan düştü."
+          },
+          {
+            "target": "Then winter came, and the lake froze.",
+            "native": "Sonra kış geldi ve göl dondu."
+          },
+          {
+            "target": "The duckling was cold and hungry, but he did not give up.",
+            "native": "Yavru üşüyor, açlık çekiyordu ama pes etmedi."
+          },
+          {
+            "target": "A kind farmer took him home for the winter.",
+            "native": "İyi kalpli bir çiftçi onu kış boyunca evine aldı."
+          }
+        ],
+        [
+          {
+            "target": "At last, spring came and the sun was warm again.",
+            "native": "Sonunda bahar geldi ve güneş yine ısıttı."
+          },
+          {
+            "target": "The duckling saw three beautiful white birds on the lake.",
+            "native": "Yavru gölde üç güzel beyaz kuş gördü."
+          },
+          {
+            "target": "They were swans.",
+            "native": "Bunlar kuğulardı."
+          },
+          {
+            "target": "He swam to them slowly.",
+            "native": "Onlara doğru yavaşça yüzdü."
+          },
+          {
+            "target": "Then he looked down into the water.",
+            "native": "Sonra aşağıya, suya baktı."
+          },
+          {
+            "target": "He was not a gray, ugly duckling anymore!",
+            "native": "Artık gri, çirkin bir ördek yavrusu değildi!"
+          }
+        ],
+        [
+          {
+            "target": "He was a beautiful white swan.",
+            "native": "Güzel, beyaz bir kuğuydu."
+          },
+          {
+            "target": "The other swans swam around him happily.",
+            "native": "Diğer kuğular mutlu mutlu etrafında yüzdü."
+          },
+          {
+            "target": "\"Look at the new swan!\" said the children.",
+            "native": "\"Şu yeni kuğuya bakın!\" dedi çocuklar."
+          },
+          {
+            "target": "\"He is the most beautiful of all!\"",
+            "native": "\"En güzeli o!\""
+          },
+          {
+            "target": "The young swan was happy at last.",
+            "native": "Genç kuğu sonunda mutluydu."
+          }
+        ]
+      ],
+      "glossary": {
+        "mother": "anne",
+        "duck": "ördek",
+        "sat": "oturdu",
+        "sat on": "üstünde oturdu",
+        "eggs": "yumurtalar",
+        "egg": "yumurta",
+        "near": "yakınında",
+        "lake": "göl",
+        "one by one": "birer birer",
+        "cracked": "çatladı",
+        "little": "küçük",
+        "yellow": "sarı",
+        "ducklings": "ördek yavruları",
+        "duckling": "ördek yavrusu",
+        "came out": "çıktı",
+        "came": "geldi",
+        "last": "son",
+        "big": "büyük",
+        "bird": "kuş",
+        "birds": "kuşlar",
+        "ugly": "çirkin",
+        "said": "dedi",
+        "other": "diğer",
+        "hens": "tavuklar",
+        "laughed at": "alay etti, güldü",
+        "laughed": "güldü",
+        "cat": "kedi",
+        "chased": "kovaladı",
+        "felt": "hissetti",
+        "sad": "üzgün",
+        "lonely": "yalnız",
+        "one morning": "bir sabah",
+        "morning": "sabah",
+        "ran away": "kaçtı",
+        "ran": "koştu",
+        "farm": "çiftlik",
+        "walked": "yürüdü",
+        "through": "içinden, arasından",
+        "fields": "tarlalar",
+        "swam": "yüzdü",
+        "cold": "soğuk; üşümüş",
+        "rivers": "nehirler",
+        "autumn": "sonbahar",
+        "leaves": "yapraklar",
+        "fell": "düştü",
+        "trees": "ağaçlar",
+        "winter": "kış",
+        "froze": "dondu",
+        "hungry": "aç",
+        "did not": "-medi (olumsuz)",
+        "give up": "pes etmek",
+        "did not give up": "pes etmedi",
+        "kind": "iyi kalpli, nazik",
+        "farmer": "çiftçi",
+        "took": "götürdü, aldı",
+        "took him home": "onu evine götürdü",
+        "home": "ev, eve",
+        "at last": "sonunda",
+        "spring": "bahar, ilkbahar",
+        "sun": "güneş",
+        "warm": "ılık, sıcak",
+        "saw": "gördü",
+        "three": "üç",
+        "beautiful": "güzel",
+        "white": "beyaz",
+        "swans": "kuğular",
+        "swan": "kuğu",
+        "slowly": "yavaşça",
+        "looked down": "aşağı baktı",
+        "looked": "baktı",
+        "water": "su",
+        "around": "etrafında",
+        "happily": "mutlu mutlu",
+        "look at": "-e bak",
+        "look": "bakmak",
+        "new": "yeni",
+        "children": "çocuklar",
+        "the most beautiful": "en güzel",
+        "of all": "hepsinin içinde",
+        "young": "genç",
+        "happy": "mutlu",
+        "gray": "gri",
+        "anymore": "artık (olumsuz)"
+      }
+    },
+    {
+      "id": "kid.elves_shoemaker",
+      "profileType": "kid",
+      "band": "L3",
+      "kind": "tale",
+      "title": "The Elves and the Shoemaker",
+      "nativeTitle": "Ayakkabıcı ile Cüceler",
+      "summary": "Grimm Kardeşler masalı",
+      "paragraphs": [
+        [
+          {
+            "target": "Once upon a time, there was a poor shoemaker.",
+            "native": "Bir zamanlar fakir bir ayakkabıcı varmış."
+          },
+          {
+            "target": "He worked hard, but he had very little money.",
+            "native": "Çok çalışırmış ama çok az parası varmış."
+          },
+          {
+            "target": "One evening, he had leather for only one pair of shoes.",
+            "native": "Bir akşam yalnızca bir çift ayakkabılık derisi kalmış."
+          },
+          {
+            "target": "He cut the leather and left it on his table.",
+            "native": "Deriyi kesmiş ve masasının üstüne bırakmış."
+          },
+          {
+            "target": "Then he went to bed.",
+            "native": "Sonra yatmaya gitmiş."
+          }
+        ],
+        [
+          {
+            "target": "In the morning, he could not believe his eyes.",
+            "native": "Sabah gözlerine inanamamış."
+          },
+          {
+            "target": "There was a beautiful pair of shoes on the table!",
+            "native": "Masanın üstünde güzel bir çift ayakkabı duruyormuş!"
+          },
+          {
+            "target": "A rich man bought them for a good price.",
+            "native": "Zengin bir adam onları iyi bir fiyata satın almış."
+          },
+          {
+            "target": "With the money, the shoemaker bought leather for two pairs.",
+            "native": "Ayakkabıcı bu parayla iki çiftlik deri almış."
+          },
+          {
+            "target": "The next morning, there were two new pairs of shoes!",
+            "native": "Ertesi sabah iki çift yeni ayakkabı varmış!"
+          },
+          {
+            "target": "This happened again and again.",
+            "native": "Bu, tekrar tekrar olmuş."
+          }
+        ],
+        [
+          {
+            "target": "Soon, the shoemaker and his wife were not poor anymore.",
+            "native": "Çok geçmeden ayakkabıcı ve karısı artık fakir değilmiş."
+          },
+          {
+            "target": "One night, they hid behind a curtain and waited.",
+            "native": "Bir gece bir perdenin arkasına saklanıp beklemişler."
+          },
+          {
+            "target": "At midnight, two tiny elves came in.",
+            "native": "Gece yarısı iki minik cüce içeri girmiş."
+          },
+          {
+            "target": "Their clothes were old and full of holes.",
+            "native": "Giysileri eski ve delik deşikmiş."
+          },
+          {
+            "target": "But they worked fast and made shoes all night.",
+            "native": "Ama hızlı hızlı çalışıp bütün gece ayakkabı yapmışlar."
+          }
+        ],
+        [
+          {
+            "target": "\"The elves helped us,\" said the wife.",
+            "native": "\"Cüceler bize yardım etti,\" demiş kadın."
+          },
+          {
+            "target": "\"Let's make them some warm clothes.\"",
+            "native": "\"Haydi onlara sıcak giysiler dikelim.\""
+          },
+          {
+            "target": "She made tiny shirts and coats, and he made tiny shoes.",
+            "native": "Kadın minik gömlekler ve ceketler dikmiş, adam da minik ayakkabılar yapmış."
+          },
+          {
+            "target": "That night, they put the presents on the table.",
+            "native": "O gece hediyeleri masanın üstüne koymuşlar."
+          }
+        ],
+        [
+          {
+            "target": "The elves found the clothes and put them on.",
+            "native": "Cüceler giysileri bulup giymişler."
+          },
+          {
+            "target": "They were so happy that they danced and sang.",
+            "native": "O kadar mutlu olmuşlar ki dans edip şarkı söylemişler."
+          },
+          {
+            "target": "Then they danced out of the door.",
+            "native": "Sonra dans ederek kapıdan çıkmışlar."
+          },
+          {
+            "target": "The elves never came back.",
+            "native": "Cüceler bir daha hiç gelmemiş."
+          },
+          {
+            "target": "But the shoemaker and his wife were happy all their lives.",
+            "native": "Ama ayakkabıcı ile karısı ömürleri boyunca mutlu yaşamışlar."
+          }
+        ]
+      ],
+      "glossary": {
+        "once upon a time": "bir zamanlar",
+        "upon": "üzerine (once upon a time: bir zamanlar)",
+        "once": "bir zamanlar; bir kez",
+        "time": "zaman",
+        "there was": "vardı",
+        "there were": "vardı",
+        "poor": "fakir, yoksul",
+        "shoemaker": "ayakkabıcı",
+        "worked": "çalıştı",
+        "worked hard": "çok çalıştı",
+        "hard": "sıkı, çok",
+        "had": "vardı (onun)",
+        "money": "para",
+        "one evening": "bir akşam",
+        "evening": "akşam",
+        "leather": "deri",
+        "pair": "çift",
+        "pairs": "çiftler",
+        "pair of shoes": "bir çift ayakkabı",
+        "shoes": "ayakkabılar",
+        "cut": "kesti",
+        "left": "bıraktı",
+        "table": "masa",
+        "went to bed": "yatmaya gitti",
+        "went": "gitti",
+        "bed": "yatak",
+        "morning": "sabah",
+        "could not": "-emedi",
+        "could not believe his eyes": "gözlerine inanamadı",
+        "believe": "inanmak",
+        "eyes": "gözler",
+        "beautiful": "güzel",
+        "rich": "zengin",
+        "man": "adam",
+        "bought": "satın aldı",
+        "good": "iyi",
+        "price": "fiyat",
+        "the next morning": "ertesi sabah",
+        "next": "sonraki",
+        "new": "yeni",
+        "happened": "oldu",
+        "again and again": "tekrar tekrar",
+        "wife": "karısı, eş",
+        "one night": "bir gece",
+        "night": "gece",
+        "hid": "saklandı",
+        "curtain": "perde",
+        "waited": "bekledi",
+        "midnight": "gece yarısı",
+        "at midnight": "gece yarısı",
+        "tiny": "minicik",
+        "elves": "cüceler, küçük periler",
+        "elf": "cüce, küçük peri",
+        "came in": "içeri girdi",
+        "clothes": "giysiler",
+        "old": "eski",
+        "full of holes": "delik deşik",
+        "holes": "delikler",
+        "fast": "hızlı",
+        "made": "yaptı, dikti",
+        "all night": "bütün gece",
+        "helped": "yardım etti",
+        "said": "dedi",
+        "let's": "haydi …-elim",
+        "make": "yapmak, dikmek",
+        "warm": "sıcak",
+        "shirts": "gömlekler",
+        "coats": "ceketler, paltolar",
+        "that night": "o gece",
+        "put": "koydu",
+        "presents": "hediyeler",
+        "found": "buldu",
+        "put them on": "onları giydi",
+        "put on": "giymek",
+        "so happy that": "o kadar mutlu ki",
+        "happy": "mutlu",
+        "danced": "dans etti",
+        "sang": "şarkı söyledi",
+        "danced out of": "dans ederek çıktı",
+        "out of": "-den dışarı",
+        "door": "kapı",
+        "never came back": "bir daha hiç gelmedi",
+        "came back": "geri geldi",
+        "came": "geldi",
+        "all their lives": "ömürleri boyunca",
+        "lives": "hayatlar, ömür",
+        "soon": "çok geçmeden",
+        "anymore": "artık (olumsuz)"
+      }
+    },
+    {
+      "id": "kid.hoca_coat",
+      "profileType": "kid",
+      "band": "L3",
+      "kind": "tale",
+      "title": "Eat, My Coat!",
+      "nativeTitle": "Ye Kürküm Ye",
+      "summary": "Nasreddin Hoca fıkrası",
+      "paragraphs": [
+        [
+          {
+            "target": "One day, Nasreddin Hodja went to a big dinner.",
+            "native": "Bir gün Nasreddin Hoca büyük bir ziyafete gitti."
+          },
+          {
+            "target": "He was coming from his garden, so he was wearing old clothes.",
+            "native": "Bahçesinden geliyordu, bu yüzden üstünde eski giysiler vardı."
+          },
+          {
+            "target": "At the door, nobody said hello to him.",
+            "native": "Kapıda kimse ona merhaba demedi."
+          },
+          {
+            "target": "Nobody gave him a seat or any food.",
+            "native": "Ne oturacak bir yer gösteren oldu ne de yemek veren."
+          }
+        ],
+        [
+          {
+            "target": "The Hodja waited for a long time.",
+            "native": "Hoca uzun süre bekledi."
+          },
+          {
+            "target": "Then he went home quietly.",
+            "native": "Sonra sessizce evine gitti."
+          },
+          {
+            "target": "He put on his best coat, a beautiful fur coat.",
+            "native": "Sırtına en güzel kürkünü geçirdi."
+          },
+          {
+            "target": "Then he went back to the dinner.",
+            "native": "Sonra ziyafete geri döndü."
+          }
+        ],
+        [
+          {
+            "target": "This time, everybody smiled at him.",
+            "native": "Bu kez herkes ona gülümsedi."
+          },
+          {
+            "target": "\"Welcome, Hodja! Please sit here!\" they said.",
+            "native": "\"Hoş geldin Hoca! Lütfen buraya otur!\" dediler."
+          },
+          {
+            "target": "They gave him the best seat and a hot bowl of soup.",
+            "native": "Ona en iyi yeri ve bir kâse sıcak çorba verdiler."
+          }
+        ],
+        [
+          {
+            "target": "The Hodja took the sleeve of his coat.",
+            "native": "Hoca kürkünün yenini tuttu."
+          },
+          {
+            "target": "He put it into the soup.",
+            "native": "Onu çorbaya batırdı."
+          },
+          {
+            "target": "\"Eat, my coat, eat!\" he said.",
+            "native": "\"Ye kürküm ye!\" dedi."
+          },
+          {
+            "target": "Everybody looked at him in surprise.",
+            "native": "Herkes ona şaşkınlıkla baktı."
+          },
+          {
+            "target": "\"Hodja, what are you doing?\" asked a man.",
+            "native": "\"Hoca, ne yapıyorsun?\" diye sordu bir adam."
+          }
+        ],
+        [
+          {
+            "target": "The Hodja smiled.",
+            "native": "Hoca gülümsedi."
+          },
+          {
+            "target": "\"When I came in old clothes, nobody gave me food.\"",
+            "native": "\"Eski giysilerle geldiğimde kimse bana yemek vermedi.\""
+          },
+          {
+            "target": "\"Now I have a fine coat, and you give me soup.\"",
+            "native": "\"Şimdi güzel bir kürküm var ve bana çorba veriyorsunuz.\""
+          },
+          {
+            "target": "\"So the soup is for my coat, not for me!\"",
+            "native": "\"Demek ki çorba benim için değil, kürküm için!\""
+          },
+          {
+            "target": "The people were quiet, and their faces turned red.",
+            "native": "İnsanlar sustu, yüzleri kızardı."
+          },
+          {
+            "target": "We should not judge people by their clothes.",
+            "native": "İnsanları giysilerine göre yargılamamalıyız."
+          }
+        ]
+      ],
+      "glossary": {
+        "nasreddin": "Nasreddin",
+        "one day": "bir gün",
+        "day": "gün",
+        "went": "gitti",
+        "big": "büyük",
+        "dinner": "akşam yemeği, ziyafet",
+        "was coming": "geliyordu",
+        "coming": "geliyor",
+        "garden": "bahçe",
+        "old": "eski",
+        "clothes": "giysiler",
+        "door": "kapı",
+        "nobody": "hiç kimse",
+        "said hello": "merhaba dedi",
+        "hello": "merhaba",
+        "said": "dedi",
+        "gave": "verdi",
+        "seat": "oturacak yer",
+        "food": "yemek",
+        "waited": "bekledi",
+        "for a long time": "uzun süre",
+        "long": "uzun",
+        "time": "zaman, süre",
+        "this time": "bu kez",
+        "went home": "eve gitti",
+        "home": "ev, eve",
+        "quietly": "sessizce",
+        "put on": "giydi",
+        "put": "koydu; batırdı",
+        "best": "en iyi",
+        "coat": "palto, kürk",
+        "my coat": "kürküm",
+        "fur coat": "kürk",
+        "fur": "kürk",
+        "beautiful": "güzel",
+        "went back": "geri döndü",
+        "everybody": "herkes",
+        "smiled": "gülümsedi",
+        "smiled at": "-e gülümsedi",
+        "welcome": "hoş geldin",
+        "please": "lütfen",
+        "sit": "otur",
+        "the best seat": "en iyi yer",
+        "hot": "sıcak",
+        "bowl": "kâse",
+        "a bowl of soup": "bir kâse çorba",
+        "soup": "çorba",
+        "took": "tuttu, aldı",
+        "sleeve": "yen, kol",
+        "into": "içine",
+        "eat": "ye",
+        "looked at": "-e baktı",
+        "looked": "baktı",
+        "in surprise": "şaşkınlıkla",
+        "surprise": "şaşkınlık",
+        "doing": "yapıyor",
+        "asked": "sordu",
+        "man": "adam",
+        "came": "geldi",
+        "fine": "güzel, şık",
+        "give": "vermek",
+        "people": "insanlar",
+        "quiet": "sessiz",
+        "were quiet": "sustu",
+        "faces": "yüzler",
+        "red": "kırmızı",
+        "should not": "-memeli",
+        "should": "-meli",
+        "judge": "yargılamak",
+        "judge people by": "insanları … göre yargılamak",
+        "by": "-e göre",
+        "turned red": "kızardı",
+        "turned": "döndü, oldu",
+        "was wearing": "giyiyordu",
+        "wearing": "giyiyor",
+        "hodja": "Hoca (Nasreddin Hoca)"
+      }
+    },
+    {
+      "id": "kid.our_teeth",
+      "profileType": "kid",
+      "band": "L3",
+      "kind": "article",
+      "title": "Our Teeth",
+      "nativeTitle": "Dişlerimiz",
+      "summary": "Makale · İnsan vücudu",
+      "paragraphs": [
+        [
+          {
+            "target": "Smile and look in a mirror.",
+            "native": "Gülümse ve aynaya bak."
+          },
+          {
+            "target": "Can you see your teeth?",
+            "native": "Dişlerini görebiliyor musun?"
+          },
+          {
+            "target": "Teeth help us bite and chew our food.",
+            "native": "Dişler yiyeceklerimizi ısırmamıza ve çiğnememize yardım eder."
+          },
+          {
+            "target": "They also help us speak clearly.",
+            "native": "Ayrıca net konuşmamıza yardım ederler."
+          }
+        ],
+        [
+          {
+            "target": "Babies usually have no teeth.",
+            "native": "Bebeklerin genellikle hiç dişi yoktur."
+          },
+          {
+            "target": "Their first teeth come in when they are about six months old.",
+            "native": "İlk dişleri yaklaşık altı aylıkken çıkar."
+          },
+          {
+            "target": "These are called baby teeth, or milk teeth.",
+            "native": "Bunlara süt dişi denir."
+          },
+          {
+            "target": "Children have twenty baby teeth.",
+            "native": "Çocukların yirmi süt dişi vardır."
+          },
+          {
+            "target": "At about six years old, baby teeth start to fall out.",
+            "native": "Yaklaşık altı yaşında süt dişleri düşmeye başlar."
+          },
+          {
+            "target": "New, bigger teeth grow in their place.",
+            "native": "Yerlerine yeni, daha büyük dişler çıkar."
+          }
+        ],
+        [
+          {
+            "target": "Adults usually have thirty-two teeth.",
+            "native": "Yetişkinlerin genellikle otuz iki dişi vardır."
+          },
+          {
+            "target": "These teeth must last for the rest of our lives.",
+            "native": "Bu dişler ömrümüz boyunca dayanmalıdır."
+          },
+          {
+            "target": "The outside of a tooth is called enamel.",
+            "native": "Dişin dış katmanına mine denir."
+          },
+          {
+            "target": "Enamel is the hardest part of the human body.",
+            "native": "Mine, insan vücudunun en sert kısmıdır."
+          },
+          {
+            "target": "But sugar and germs can make holes in it.",
+            "native": "Ama şeker ve mikroplar onda delikler açabilir."
+          },
+          {
+            "target": "These holes are called cavities.",
+            "native": "Bu deliklere diş çürüğü denir."
+          }
+        ],
+        [
+          {
+            "target": "So how can we keep our teeth healthy?",
+            "native": "Peki dişlerimizi nasıl sağlıklı tutabiliriz?"
+          },
+          {
+            "target": "Brush your teeth twice a day, in the morning and at night.",
+            "native": "Dişlerini günde iki kez, sabah ve gece fırçala."
+          },
+          {
+            "target": "Brush for two minutes every time.",
+            "native": "Her seferinde iki dakika fırçala."
+          },
+          {
+            "target": "Eat less candy and drink water instead of sugary drinks.",
+            "native": "Daha az şeker ye, şekerli içecekler yerine su iç."
+          },
+          {
+            "target": "Visit the dentist regularly.",
+            "native": "Diş hekimine düzenli olarak git."
+          },
+          {
+            "target": "Take care of your teeth, and they will take care of you!",
+            "native": "Dişlerine iyi bak, onlar da sana iyi baksın!"
+          }
+        ]
+      ],
+      "glossary": {
+        "smile": "gülümse",
+        "look in a mirror": "aynaya bak",
+        "look": "bakmak",
+        "mirror": "ayna",
+        "can": "-ebilir",
+        "see": "görmek",
+        "teeth": "dişler",
+        "tooth": "diş",
+        "help": "yardım etmek",
+        "help us": "bize yardım eder",
+        "bite": "ısırmak",
+        "chew": "çiğnemek",
+        "food": "yiyecek",
+        "also": "ayrıca",
+        "speak": "konuşmak",
+        "clearly": "net, anlaşılır biçimde",
+        "babies": "bebekler",
+        "usually": "genellikle",
+        "have no": "hiç … yok",
+        "first": "ilk",
+        "come in": "çıkar (diş)",
+        "come": "gelmek",
+        "about": "yaklaşık",
+        "six": "altı",
+        "months": "aylar",
+        "months old": "aylık",
+        "old": "yaşında",
+        "years old": "yaşında",
+        "years": "yıllar",
+        "are called": "denir",
+        "is called": "denir",
+        "called": "adı …",
+        "baby teeth": "süt dişleri",
+        "milk teeth": "süt dişleri",
+        "baby": "bebek",
+        "milk": "süt",
+        "children": "çocuklar",
+        "twenty": "yirmi",
+        "start to": "-meye başlar",
+        "start": "başlamak",
+        "fall out": "düşmek (diş)",
+        "fall": "düşmek",
+        "new": "yeni",
+        "bigger": "daha büyük",
+        "grow": "çıkmak, büyümek",
+        "in their place": "onların yerine",
+        "place": "yer",
+        "adults": "yetişkinler",
+        "thirty-two": "otuz iki",
+        "must": "-meli",
+        "last": "dayanmak",
+        "the rest of our lives": "ömrümüzün geri kalanı",
+        "rest": "geri kalan",
+        "lives": "hayatlar, ömür",
+        "outside": "dış kısım",
+        "enamel": "diş minesi",
+        "hardest": "en sert",
+        "hard": "sert",
+        "part": "parça, kısım",
+        "human": "insan",
+        "body": "vücut",
+        "sugar": "şeker",
+        "germs": "mikroplar",
+        "make holes": "delik açmak",
+        "make": "yapmak",
+        "holes": "delikler",
+        "cavities": "diş çürükleri",
+        "keep": "tutmak",
+        "healthy": "sağlıklı",
+        "brush": "fırçala",
+        "twice a day": "günde iki kez",
+        "twice": "iki kez",
+        "a day": "günde",
+        "day": "gün",
+        "in the morning": "sabahleyin",
+        "morning": "sabah",
+        "at night": "gece",
+        "night": "gece",
+        "two": "iki",
+        "minutes": "dakikalar",
+        "every time": "her seferinde",
+        "time": "kez, sefer",
+        "eat": "yemek",
+        "drink": "içmek",
+        "water": "su",
+        "instead of": "yerine",
+        "instead": "yerine",
+        "sugary": "şekerli",
+        "drinks": "içecekler",
+        "visit": "ziyaret et, git",
+        "dentist": "diş hekimi",
+        "regularly": "düzenli olarak",
+        "take care of": "-e iyi bakmak",
+        "take": "almak",
+        "care": "bakım",
+        "will": "-ecek",
+        "candy": "şeker, şekerleme",
+        "less": "daha az"
+      }
+    }
+  ]
+}

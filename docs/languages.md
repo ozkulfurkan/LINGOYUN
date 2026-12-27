@@ -40,10 +40,11 @@ src/content/
 - `ageGroups`: kavramı görebilecek profil tipleri. `mini` içeren her kavramın **resmi olmalı**.
 - `alt`: doğru kabul edilen diğer cevaplar (eş anlamlı, farklı söyleyiş).
 - `review: true`: çeviri henüz bir insan tarafından kontrol edilmedi — uyarı verir, hata vermez.
-- **Ünite**: `mini` üniteleri tema dünyasıdır (seviye yok); `kid` ve `adult` üniteleri kursun bir seviyesine aittir.
+- **Ünite**: `mini` üniteleri konudur (seviye yok; kelimeler kolaydan zora, 4 aşama, istenirse `stageSizes`); `kid` ve `adult` üniteleri kursun bir seviyesine aittir.
 - Doğrulayıcının yakaladıkları: tekrar eden id, bozuk id, eksik çeviri, bilinmeyen kavram, yanlış dosyadaki cümle, boş/fazla boşluklu metin, yaş grubuna uymayan kavram, geçersiz seviye, boş ünite.
 
 - **Seviye kursa aittir**, kavrama değil. Bir kelime İngilizcede kolay, Almancada zor olabilir.
+- Koşul cümlesinin yeri serbesttir: "If A, B" için "B if A" kendiliğinden kabul edilir (dil kaydındaki `conditionals`); alternatif olarak yazmaya gerek yok.
 - Cümleler birebir çevrilmez; her dilde **kabul edilen cevaplar listesi** tutulur (`accepted: []`).
 - Bir kavramın bir dilde metni yoksa o kavram o kursta kullanılamaz. Bunu içerik doğrulama testi yakalar.
 
@@ -70,7 +71,7 @@ type LanguageDef = {
 
 - Cevap kontrolü (`src/features/answer-check`): `correct` / `nearMiss` (yalnız özel harf farkı) / `typo` (5+ harfte 1, 9+ harfte 2 hata; içerikte bilinen başka bir kelime asla typo sayılmaz) / `wrong`. Puan verip vermemek oyunun kararı.
 - `normalize.ts`: `normalizeAnswer` (küçük harf, noktalama ve fazla boşluk yok), `foldAnswer`, `isNearMiss` ("kisi" ↔ "kişi" → neredeyse doğru).
-- `courses.ts`: `CourseDef` (`tr-en`), seviye ölçekleri profil tipine göre: `kid` L1–L10, `adult` A1–C1.
+- `courses.ts`: `CourseDef` (`tr-en`), seviye ölçekleri profil tipine göre: `kid` L1–L10, `adult` A1–C2.
 - Arayüz dili (`src/i18n/pickUiLanguage.ts`): **telefonun ana dili** destekleniyorsa o dil, değilse **İngilizce**. Telefonun ikinci/üçüncü dilleri dikkate alınmaz. Yeni dil eklenince o dildeki telefonlarda uygulama kendiliğinden o dilde açılır (Furkan'ın kararı).
 
 ## Yeni dil ekleme kontrol listesi

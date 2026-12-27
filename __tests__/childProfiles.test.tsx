@@ -1,4 +1,4 @@
-import '@/i18n';
+import i18n from '@/i18n';
 
 import { fireEvent, screen } from '@testing-library/react-native';
 import { renderRouter } from 'expo-router/testing-library';
@@ -20,7 +20,6 @@ import {
   setCourseLevel,
   type ProfileType,
 } from '@/features/profiles';
-import i18n from '@/i18n';
 
 jest.mock('expo-speech', () => ({ speak: jest.fn(), stop: jest.fn(() => Promise.resolve()) }));
 
@@ -71,7 +70,7 @@ describe('child profiles', () => {
 
   it('adds a 7–12 child and stays on the parent profile', async () => {
     seed('Furkan', 'adult', 'A1');
-    await addChild(/^7–12 yaş/, 'Deniz');
+    await addChild(/^Rahat okuyor/, 'Deniz');
     expect(screen.getByText('Deniz hazır!')).toBeTruthy();
     expect(profilesStore.getState().profiles.map((p) => [p.nickname, p.type])).toEqual([
       ['Furkan', 'adult'],
@@ -85,7 +84,7 @@ describe('child profiles', () => {
 
   it('hands over to a new 7–12 child, who starts with self-assessment', async () => {
     seed('Furkan', 'adult', 'A1');
-    await addChild(/^7–12 yaş/, 'Deniz');
+    await addChild(/^Rahat okuyor/, 'Deniz');
     await press('Şimdi Deniz ile oyna');
     expect(active()?.nickname).toBe('Deniz');
     expect(screen.getByText('Ne kadar İngilizce biliyorsun?')).toBeTruthy();
@@ -94,14 +93,14 @@ describe('child profiles', () => {
   it('offers only the two child age groups', async () => {
     seed('Furkan', 'adult', 'A1');
     await renderRouter(ROUTES, { initialUrl: '/child-new' });
-    expect(screen.getByLabelText(/^2–7 yaş/)).toBeTruthy();
-    expect(screen.getByLabelText(/^7–12 yaş/)).toBeTruthy();
+    expect(screen.getByLabelText(/^Henüz okumuyor/)).toBeTruthy();
+    expect(screen.getByLabelText(/^Rahat okuyor/)).toBeTruthy();
     expect(screen.queryByLabelText(/^Yetişkin/)).toBeNull();
   });
 
   it('refuses a nickname already in the family', async () => {
     seed('Furkan', 'adult', 'A1');
-    await addChild(/^2–7 yaş/, 'furkan');
+    await addChild(/^Henüz okumuyor/, 'furkan');
     expect(screen.getByText('Bu takma ad kullanılıyor, başka bir tane dene.')).toBeTruthy();
     expect(profilesStore.getState().profiles).toHaveLength(1);
   });
@@ -119,7 +118,7 @@ describe('child profiles', () => {
     closeGate();
     await renderRouter(ROUTES, { initialUrl: '/child-new' });
     expect(screen.queryByText('Ebeveyn kontrolü')).toBeNull();
-    expect(screen.getByLabelText(/^7–12 yaş/)).toBeTruthy();
+    expect(screen.getByLabelText(/^Rahat okuyor/)).toBeTruthy();
   });
 
   it('stops offering new profiles at the family limit', async () => {
@@ -147,7 +146,7 @@ describe("who's playing", () => {
     expect(screen.getByText('Kim oynuyor?')).toBeTruthy();
     await press('Ece');
     expect(active()?.nickname).toBe('Ece');
-    expect(screen.getByText(/^Merhaba Ece/)).toBeTruthy();
+    expect(screen.getByLabelText(/^Merhaba Ece/)).toBeTruthy();
   });
 
   it('does not ask with a single profile', async () => {
