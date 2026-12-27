@@ -9,11 +9,12 @@ import { useEffect } from 'react';
 import { AppStack } from '@/components/AppStack';
 import { ErrorScreen } from '@/components/ErrorScreen';
 import { useActiveProfile } from '@/features/profiles';
-import { buildSentryOptions } from '@/lib/monitoring';
+import { ANONYMOUS_USER, buildSentryOptions } from '@/lib/monitoring';
 import { useChildBackLock } from '@/lib/useChildBackLock';
 import { FONT_ASSETS, ThemeProvider, useTheme } from '@/theme';
 
 Sentry.init(buildSentryOptions({ dsn: process.env.EXPO_PUBLIC_SENTRY_DSN, isDev: __DEV__ }));
+Sentry.setUser(ANONYMOUS_USER);
 
 // Reports render errors in any route to Sentry, then shows a friendly screen with a way back.
 export const ErrorBoundary = Sentry.wrapExpoRouterErrorBoundary(ErrorScreen);

@@ -6,6 +6,14 @@ type Env = {
 };
 
 /**
+ * The same "user" for everybody. The native SDKs put a random id of the
+ * installation on their own reports (native crashes, watchdog terminations)
+ * when no user is set, and those never pass `beforeSend` below. Our privacy
+ * policy promises reports without a user identifier.
+ */
+export const ANONYMOUS_USER = { id: 'anonymous' } as const;
+
+/**
  * Sentry options for this build. Without a DSN (local dev without .env, tests)
  * the SDK is disabled entirely, so nothing is sent and nothing breaks.
  *
