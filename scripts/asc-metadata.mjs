@@ -45,10 +45,11 @@ const REVIEW = {
   ].join('\n\n'),
 };
 
-// Age rating: nothing of the kind in the app. Parental controls: the parental
+// Age rating: nothing else of the kind in the app. Parental controls: the parental
 // gate in front of settings and purchases on child profiles.
 const AGE_RATING = {
-  alcoholTobaccoOrDrugUseOrReferences: 'NONE',
+  // A few adult example sentences mention smoking and alcohol (Furkan kept them, 2026-12-27).
+  alcoholTobaccoOrDrugUseOrReferences: 'INFREQUENT_OR_MILD',
   contests: 'NONE',
   gamblingSimulated: 'NONE',
   gunsOrOtherWeapons: 'NONE',
