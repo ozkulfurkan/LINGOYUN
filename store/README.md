@@ -11,7 +11,7 @@ Destek sayfası (App Store "Support URL", Play "Web sitesi"): `https://ozkulfurk
 
 ## İkon
 
-Kaynak: `assets/source/glyph.svg` (nehri geçen üç hamur basamak taşı: bir dilden öbürüne). Düzenledikten sonra bütün boyutları üret:
+Kaynak: `assets/source/glyph.svg` (haritadaki nehir L harfi oluyor, taş da oynat düğmesi; Furkan seçti, 2026-12-27) ve tek renkli Android ikonu için `glyph-monochrome.svg`. Düzenledikten sonra bütün boyutları üret:
 
 ```bash
 node scripts/generate-icons.mjs

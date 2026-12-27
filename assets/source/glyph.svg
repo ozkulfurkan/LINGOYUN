@@ -1,34 +1,56 @@
-<!-- LINGOYUN app glyph: three clay stepping stones across a river, from one
-     language's bank to the other. Colours mirror kidsTheme (src/theme/themes.ts).
-     Edit here, then run: node scripts/generate-icons.mjs -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <defs>
-    <linearGradient id="river" x1="0" y1="1" x2="1" y2="0">
-      <stop offset="0" stop-color="#2E9F7A"/>
-      <stop offset="1" stop-color="#4CC9A0"/>
-    </linearGradient>
-    <radialGradient id="lemon" cx="0.35" cy="0.3" r="0.8">
-      <stop offset="0.45" stop-color="#FFD54A"/>
-      <stop offset="1" stop-color="#E0AE16"/>
-    </radialGradient>
-    <radialGradient id="berry" cx="0.35" cy="0.3" r="0.8">
-      <stop offset="0.45" stop-color="#E64570"/>
-      <stop offset="1" stop-color="#B8325A"/>
-    </radialGradient>
-    <radialGradient id="sky" cx="0.35" cy="0.3" r="0.8">
-      <stop offset="0.45" stop-color="#7FC8FF"/>
-      <stop offset="1" stop-color="#4A9BDB"/>
-    </radialGradient>
-  </defs>
-  <path class="river" transform="translate(0 -110)" d="M-60 600 C 160 520 300 700 520 540 C 720 400 840 400 1084 180 L 1084 500 C 860 680 740 660 540 820 C 320 990 160 820 -60 940 Z" fill="url(#river)"/>
-  <path class="river" transform="translate(0 -110)" d="M40 790 C 220 700 330 840 520 690 C 700 550 820 560 1000 380" fill="none" stroke="#FFF6EC" stroke-opacity="0.55" stroke-width="22" stroke-linecap="round" stroke-dasharray="4 70"/>
-  <ellipse class="shade" cx="250" cy="770" rx="130" ry="34" fill="#4A2C2A" fill-opacity="0.16"/>
-  <circle cx="250" cy="690" r="128" fill="url(#lemon)"/>
-  <ellipse cx="200" cy="630" rx="40" ry="26" fill="#FFF6EC" fill-opacity="0.7"/>
-  <ellipse class="shade" cx="520" cy="600" rx="140" ry="36" fill="#4A2C2A" fill-opacity="0.16"/>
-  <circle cx="520" cy="512" r="142" fill="url(#berry)"/>
-  <ellipse cx="465" cy="445" rx="44" ry="28" fill="#FFF6EC" fill-opacity="0.7"/>
-  <ellipse class="shade" cx="790" cy="420" rx="120" ry="32" fill="#4A2C2A" fill-opacity="0.16"/>
-  <circle cx="790" cy="346" r="118" fill="url(#sky)"/>
-  <ellipse cx="744" cy="290" rx="36" ry="24" fill="#FFF6EC" fill-opacity="0.7"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<!-- LINGOYUN logo (Furkan, 2026-12-27): the river of the map drawn as an L, its stone as a play button. -->
+<defs>
+<filter id="c" filterUnits="userSpaceOnUse" x="-200" y="-200" width="1424" height="1424" color-interpolation-filters="sRGB">
+<feOffset in="SourceAlpha" dx="-10" dy="-26" result="a"/>
+<feGaussianBlur in="a" stdDeviation="16" result="a"/>
+<feComposite in="SourceAlpha" in2="a" operator="out" result="a"/>
+<feFlood flood-color="#4A1420" flood-opacity="0.26"/>
+<feComposite in2="a" operator="in" result="dark"/>
+<feOffset in="SourceAlpha" dx="9" dy="14" result="b"/>
+<feGaussianBlur in="b" stdDeviation="9" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="b"/>
+<feFlood flood-color="#fff" flood-opacity="0.6"/>
+<feComposite in2="b" operator="in" result="light"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="20" result="s"/>
+<feOffset in="s" dy="26" result="s"/>
+<feFlood flood-color="#4A2C2A" flood-opacity=".3"/>
+<feComposite in2="s" operator="in" result="s"/>
+<feMerge>
+<feMergeNode in="s"/>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="dark"/>
+<feMergeNode in="light"/>
+</feMerge>
+</filter>
+<filter id="s" filterUnits="userSpaceOnUse" x="-200" y="-200" width="1424" height="1424" color-interpolation-filters="sRGB">
+<feOffset in="SourceAlpha" dx="-5" dy="-13" result="a"/>
+<feGaussianBlur in="a" stdDeviation="8" result="a"/>
+<feComposite in="SourceAlpha" in2="a" operator="out" result="a"/>
+<feFlood flood-color="#4A1420" flood-opacity="0.26"/>
+<feComposite in2="a" operator="in" result="dark"/>
+<feOffset in="SourceAlpha" dx="4.5" dy="7" result="b"/>
+<feGaussianBlur in="b" stdDeviation="4.5" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="b"/>
+<feFlood flood-color="#fff" flood-opacity="0.6"/>
+<feComposite in2="b" operator="in" result="light"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="10" result="s"/>
+<feOffset in="s" dy="13" result="s"/>
+<feFlood flood-color="#4A2C2A" flood-opacity=".3"/>
+<feComposite in2="s" operator="in" result="s"/>
+<feMerge>
+<feMergeNode in="s"/>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="dark"/>
+<feMergeNode in="light"/>
+</feMerge>
+</filter>
+</defs>
+<g filter="url(#c)">
+<path d="M306 206 C282 330 338 430 306 566 C274 712 340 800 476 788 C600 778 664 734 806 770" fill="none" stroke="#4CC9A0" stroke-width="212" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M306 206 C282 330 338 430 306 566 C274 712 340 800 476 788 C600 778 664 734 806 770" fill="none" stroke="#FFF6EC" stroke-opacity=".85" stroke-width="22" stroke-linecap="round" stroke-dasharray="2 62"/>
+<circle cx="684" cy="396" r="196" fill="#E64570" filter="url(#c)"/>
+<ellipse cx="602" cy="268" rx="40" ry="23" fill="#fff" opacity=".6" transform="rotate(-28 602 268)"/>
+<path d="M632 318 C632 292 658 280 680 294 L786 366 C806 380 806 408 786 422 L680 496 C658 510 632 498 632 472 Z" fill="#FFF6EC" filter="url(#s)"/>
 </svg>
