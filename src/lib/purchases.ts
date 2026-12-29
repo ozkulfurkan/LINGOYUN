@@ -1,5 +1,8 @@
 import { Platform } from 'react-native';
-import Purchases, { type PurchasesPackage } from 'react-native-purchases';
+import Purchases, {
+  type PurchasesPackage,
+  type PurchasesStoreProduct,
+} from 'react-native-purchases';
 
 import {
   accessState,
@@ -89,7 +92,20 @@ export async function loadOffers(): Promise<PlanOffer[]> {
   return offers;
 }
 
-export type PurchaseOutcome = 'done' | 'cancelled' | 'failed';
+/** `unavailable`: the store did not offer the product at all, so there was nothing to buy. */
+export type PurchaseOutcome = 'done' | 'cancelled' | 'failed' | 'unavailable';
+
+/** How long to wait for the store to find a product before giving up. */
+export const STORE_WAIT_MS = 15_000;
+
+/** The answer, or a rejection when it takes too long: the store can stay silent. */
+function inTime<T>(answer: Promise<T>): Promise<T> {
+  let timer: ReturnType<typeof setTimeout>;
+  const late = new Promise<never>((_, reject) => {
+    timer = setTimeout(() => reject(new Error('store timeout')), STORE_WAIT_MS);
+  });
+  return Promise.race([answer, late]).finally(() => clearTimeout(timer));
+}
 
 async function run(purchase: () => Promise<{ customerInfo: CustomerInfoLike }>) {
   try {
@@ -118,17 +134,19 @@ export async function startFreeTrial(): Promise<PurchaseOutcome> {
     saveTrial(startTrial(loadTrial(), Date.now()));
     return 'done';
   }
-  if (!initPurchases()) return 'failed';
+  if (!initPurchases()) return 'unavailable';
+  let product: PurchasesStoreProduct | undefined;
   try {
-    const [product] = await Purchases.getProducts(
-      [PRODUCT_IDS.trial],
-      Purchases.PRODUCT_CATEGORY.NON_SUBSCRIPTION,
+    // Only the lookup is timed: the parent may take long on Apple's own sheet.
+    [product] = await inTime(
+      Purchases.getProducts([PRODUCT_IDS.trial], Purchases.PRODUCT_CATEGORY.NON_SUBSCRIPTION),
     );
-    if (!product) return 'failed';
-    return run(() => Purchases.purchaseStoreProduct(product));
   } catch {
-    return 'failed';
+    return 'unavailable';
   }
+  if (!product) return 'unavailable';
+  const trial = product;
+  return run(() => Purchases.purchaseStoreProduct(trial));
 }
 
 /** Brings back purchases made on this Apple ID / Google account. */

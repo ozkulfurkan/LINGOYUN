@@ -79,8 +79,11 @@ function PaywallBody() {
     const next = currentAccess();
     setAccess(next);
     if (outcome === 'done' && canPlay(next)) return leave();
-    if (outcome === 'done' && nothing) setMessage(nothing);
-    else if (outcome === 'failed') setMessage(t('paywall.failed'));
+    if (outcome === 'cancelled') return;
+    if (outcome === 'unavailable') return setMessage(t('paywall.trialUnavailable'));
+    // An old trial that has run out: the page now says so itself.
+    if (outcome === 'done' && !nothing && next.kind === 'trialEnded') return;
+    setMessage(outcome === 'done' && nothing ? nothing : t('paywall.failed'));
   };
 
   const list = Array.isArray(offers) ? offers : [];
@@ -97,8 +100,23 @@ function PaywallBody() {
     <Screen
       hero={<RiverHero />}
       footer={
-        <View style={styles.footer}>
-          {trialAvailable ? (
+        <View style={styles.footer} testID="paywall-actions">
+          {/* Next to the buttons: at the end of the page nobody saw it (BUG-7). */}
+          {message ? (
+            <ThemedText
+              color="accentText"
+              accessibilityRole="alert"
+              accessibilityLiveRegion="polite"
+            >
+              {message}
+            </ThemedText>
+          ) : null}
+          {busy ? (
+            <PrimaryButton
+              label={t(Platform.OS === 'ios' ? 'paywall.waitingIos' : 'paywall.waitingAndroid')}
+              onPress={() => {}}
+            />
+          ) : trialAvailable ? (
             <PrimaryButton
               label={t('paywall.trialStart')}
               onPress={() => void act(startFreeTrial)}
@@ -162,12 +180,6 @@ function PaywallBody() {
       )}
       {trialAvailable && chosen ? (
         <SecondaryButton label={t('paywall.subscribe')} onPress={subscribe} />
-      ) : null}
-
-      {message ? (
-        <ThemedText color="textMuted" accessibilityRole="alert">
-          {message}
-        </ThemedText>
       ) : null}
 
       <SecondaryButton

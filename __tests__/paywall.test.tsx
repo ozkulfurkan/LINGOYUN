@@ -1,6 +1,6 @@
 import i18n from '@/i18n';
 
-import { fireEvent, screen } from '@testing-library/react-native';
+import { act, fireEvent, screen, within } from '@testing-library/react-native';
 import { renderRouter } from 'expo-router/testing-library';
 import Purchases from 'react-native-purchases';
 
@@ -17,6 +17,7 @@ import {
 import { closeGate } from '@/features/parental-gate';
 import { PRODUCT_IDS } from '@/features/subscription';
 import tr from '@/i18n/tr.json';
+import { STORE_WAIT_MS } from '@/lib/purchases';
 import { clearTestAccess, startTestTrial } from '../test-support/access';
 
 const ROUTES = { index: HomeScreen, 'parent-gate': ParentGateScreen, paywall: PaywallScreen };
@@ -152,5 +153,49 @@ describe('family plans', () => {
     expect(await screen.findByText(/Paketler yüklenemedi/)).toBeTruthy();
     await press('Şimdi değil');
     expect(await screen.findByText('7 gün ücretsiz dene')).toBeTruthy();
+  });
+
+  // BUG-7: the message was at the end of the page, below the fold, so a trial
+  // the store could not start looked like a button that does nothing.
+  describe('a free trial that does not start says so next to the button', () => {
+    const footer = () => within(screen.getByTestId('paywall-actions'));
+
+    beforeEach(async () => {
+      seedProfile('adult', 'A1');
+      await renderRouter(ROUTES, { initialUrl: '/paywall' });
+      await screen.findByLabelText('Aylık. ₺100,00 / ay');
+    });
+    afterEach(() => jest.useRealTimers());
+
+    it('when the App Store does not offer the trial', async () => {
+      store.getProducts.mockResolvedValue([]);
+      await press('Ücretsiz denemeyi başlat');
+      expect(await footer().findByText(/App Store şu an ücretsiz denemeyi vermedi/)).toBeTruthy();
+    });
+
+    it('when the purchase fails', async () => {
+      store.getProducts.mockResolvedValue([{ identifier: PRODUCT_IDS.trial }] as never);
+      store.purchaseStoreProduct.mockRejectedValue({ code: '2' });
+      await press('Ücretsiz denemeyi başlat');
+      expect(await footer().findByText(/İşlem tamamlanamadı/)).toBeTruthy();
+    });
+
+    it('when the store says yes but reports no trial', async () => {
+      store.getProducts.mockResolvedValue([{ identifier: PRODUCT_IDS.trial }] as never);
+      store.purchaseStoreProduct.mockResolvedValue({ customerInfo: info() } as never);
+      await press('Ücretsiz denemeyi başlat');
+      expect(await footer().findByText(/İşlem tamamlanamadı/)).toBeTruthy();
+    });
+
+    it('while the store is answering, and gives up when it never does', async () => {
+      jest.useFakeTimers();
+      store.getProducts.mockReturnValue(new Promise(() => {}));
+      await press('Ücretsiz denemeyi başlat');
+      expect(footer().getByLabelText('App Store’a bağlanılıyor…')).toBeTruthy();
+      await act(async () => jest.advanceTimersByTime(STORE_WAIT_MS));
+      expect(footer().getByText(/App Store şu an ücretsiz denemeyi vermedi/)).toBeTruthy();
+      // The button works again.
+      expect(footer().getByLabelText('Ücretsiz denemeyi başlat')).toBeTruthy();
+    });
   });
 });

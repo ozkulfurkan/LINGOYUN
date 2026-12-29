@@ -10,7 +10,7 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
   slug: 'lingoyun',
   owner: 'ozkulfurkan',
   scheme: 'lingoyun',
-  version: '1.0.0',
+  version: '1.0.1',
   orientation: 'portrait',
   icon: './assets/icon.png',
   // Kids profiles use a single light theme; the adult profile follows the
