@@ -437,13 +437,13 @@
   "paywall": {
     "title": "LINGOYUN for the whole family",
     "lead": "One subscription for every profile on this device.",
-    "benefit1": "All themes and games for adults and ages 7–12",
-    "benefit2": "No ads, no account to create",
+    "benefit1": "No ads at all, during the trial too",
+    "benefit2": "All topics, games and cartoons for ages 2–7",
     "benefit3": "Cancel any time",
     "trialTitle": "Try it free for 7 days",
     "trialBody": "No card, no payment. The trial does not turn into a paid subscription by itself.",
     "trialStart": "Start the free trial",
-    "trialEnded": "The free trial has ended. Choose a plan to keep playing.",
+    "trialEnded": "The free trial has ended. Profiles for ages 7–12 and adults stay open with a few ads; choose a plan to play without ads and to open ages 2–7.",
     "plans": "Plans",
     "orSubscribe": "Or subscribe now",
     "yearly": "Yearly",
@@ -467,6 +467,11 @@
     "terms": "Terms of Use",
     "privacy": "Privacy Policy"
   },
+  "adFree": {
+    "title": "7 days without ads, free",
+    "endedTitle": "Play without ads",
+    "body": "A short ad comes after some games. There are none during the trial or with a subscription."
+  },
   "lock": {
     "notStartedTitle": "Try it free for 7 days",
     "notStartedBody": "You can start playing once a grown-up starts the free trial.",
@@ -485,6 +490,7 @@
     "notStarted": "The free trial has not started yet",
     "plans": "See plans",
     "manage": "Manage subscription",
+    "adPrivacy": "Ad choices",
     "ending_one": "Your free trial ends in {{count}} day",
     "ending_other": "Your free trial ends in {{count}} days"
   },

@@ -520,6 +520,21 @@ Etiketler: **BULUT** (bulutta doğrulanabilir) · **CİHAZ** (gerçek cihaz test
     3. Haritayı hızlıca sona kaydır (102 tema): takılma olmamalı.
     4. Uygulamanın açılış süresi eskisine göre belirgin uzamamalı (içerik dosyası büyüdü).
   - Çeviri denetimi yapıldı: 128 kavram düzeltildi (11 yanlış bağlanmış kelime, yanlış anlamlar, eksik doğru dizilişler), 194 sözcük türü etiketi düzeltildi, 75 yeni temanın harita resmi eklendi.
+- [~] **LNG-68** CİHAZ — Reklamlı ücretsiz mod (Furkan, 2027-01-02): üye olmayanlara az reklam, 7 günlük denemede reklam yok.
+  - Deneme ve abonelik yokken 7–12 yaş ve yetişkin profilleri açık kalır. Haritada sakin bir "7 gün reklamsız dene" kartı durur.
+  - Reklam yalnızca bitmiş basamak ya da oyundan çıkarken, tam ekran ve sessiz çıkar. İlk 5 oyunda yok; sonra en az 4 oyun **ve** 10 dakika arayla, günde en çok 4 (`AD_RULES`, `src/features/ads/schedule.ts`). Hikâye, dil bilgisi, sınav ve canlar ekranında yok.
+  - 2–7 yaşta hiç reklam yok; bu yüzden orada ilk oyundan sonra deneme ya da abonelik kuralı sürüyor.
+  - Bütün istekler kişiselleştirilmemiş; çocuk profilinde çocuk etiketi ve "G" derecesi. Denemede, abonelikte ve 2–7 yaşta Google'a hiç istek gitmez. İnternet yoksa ya da reklam yoksa oyun beklemeden devam eder.
+  - **Furkan'dan beklenen:** AdMob hesabı; iOS ve Android uygulama kimlikleri (`app.config.ts`), birer "Interstitial" reklam birimi (`src/lib/ads.ts`), AdMob → Privacy & messaging'de Avrupa (GDPR) mesajı. Birim kimliği girilmeden mağaza sürümünde reklam çıkmaz. Göndermeden önce App Privacy, yaş anketi (Advertising: Yes) ve Play "Reklamlar: Evet" (`store/privacy-labels.md`, `store/data-safety.md`).
+  - **Risk:** Apple, çocuklara yönelik uygulamalarda üçüncü taraf reklamını sınırlar (kural 1.3). Kategori Eğitim; yine de inceleme 7–12 yaştaki reklamı sorabilir.
+  - Cihazda nasıl test edilir:
+    1. Deneme başlatılmamış ya da bitmiş bir telefonda 7–12 yaş ya da yetişkin profili aç: harita açık, reklamsız deneme kartı görünüyor.
+    2. 5 oyun bitir, sonuç ekranından çık: reklam çıkar (geliştirme sürümünde "Test Ad"), kapatınca istediğin sayfaya gider.
+    3. Hemen 3 oyun daha bitir: reklam çıkmaz.
+    4. Uçak modunda oyun bitir: bekleme ve hata yok.
+    5. Denemeyi başlat: kart kaybolur, reklam çıkmaz.
+    6. 2–7 yaş profilinde oyna: reklam hiç çıkmaz.
+- [ ] **LNG-69** FURKAN — Yapay zekâ ile görüntülü konuşma (yalnızca doküman). Maliyet ve paket planı: <https://claude.ai/artifact/3QBeErcBwzr2xzWSku5jSy>. Kodlamaya başlamadan önce dokümandaki kararlar gerekir.
 
 ## Faz 7 — Yayın
 

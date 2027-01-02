@@ -4,7 +4,7 @@ Kod ile bu belge birlikte değişir. Sayıların tek kaynağı `src/features/pro
 
 ## İlkeler
 
-- **Ceza yok, can var.** Yanlış cevap da 1 XP kazandırır; kazanılan XP ve taş hiç geri alınmaz. İstisna, basamaklardaki **3 can** (Furkan'ın kararı, LNG-43): canlar bitince basamak durur ve yalnızca hataları tekrar ederek geri kazanılır; bekleme ve reklam yok. 2–7 yaşta can yoktur.
+- **Ceza yok, can var.** Yanlış cevap da 1 XP kazandırır; kazanılan XP ve taş hiç geri alınmaz. İstisna, basamaklardaki **3 can** (Furkan'ın kararı, LNG-43): canlar bitince basamak durur ve yalnızca hataları tekrar ederek geri kazanılır; bekleme yok, reklamla can alınmaz. 2–7 yaşta can yoktur.
 - **Kayıp korkusu yok.** Seri, dondurma haklarıyla korunur; 2–7 yaşta seri gösterilmeyebilir (ekran tasarımında karar).
 - **Doğru yazılış her zaman gösterilir** ("neredeyse doğru" ve "yazım hatası" dahil).
 

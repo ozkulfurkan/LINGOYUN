@@ -33,7 +33,8 @@ Veli yaşı değil, okumayı seçer: "Henüz okumuyor" (`mini`), "Okumaya yeni b
 ## Tüm çocuk profilleri
 
 - **Ebeveyn kapısı**: satın alma, ayarlar, dış bağlantı, profil silme öncesinde — aktif profil çocuk (`mini`, `kid`) iken. Yetişkin profilinde kapı yok (`needsParentGate`, Furkan 2026-11-13). Rastgele çarpma sorusu ("7 × 8 = ?") veya sayıları yazıyla gösterip rakamla girdirme; sabit cevap kullanma.
-- Reklam yok, dış bağlantı yok, sosyal paylaşım yok, sohbet yok.
+- **Reklam (Furkan, LNG-68):** 2–7 yaşta hiç yok. 7–12 yaşta yalnızca deneme ve abonelik yokken, oyun bittikten sonra, seyrek (`AD_RULES`), çocuk etiketli ve kişiselleştirilmemiş. Oyunun içinde, canların yanında ya da ödül karşılığı reklam yok.
+- Dış bağlantı yok, sosyal paylaşım yok, sohbet yok.
 - **Karanlık örüntü (dark pattern) yok**: sahte geri sayım, suçlama metni, çocuğa satın alma baskısı yok. Paywall çocuğa değil ebeveyne konuşur ve kapının arkasındadır.
 - Kişisel veri toplanmaz: profilde yalnızca takma ad + avatar + yaş grubu, cihazda kalır. Analitik/çökme raporuna çocuk adı gitmez.
 - Erişilebilirlik: `accessibilityLabel` her etkileşimli öğede (TR ve EN), renk körlüğüne uygun (şekil + renk), azaltılmış hareket desteği.

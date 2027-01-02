@@ -5,11 +5,9 @@ import { content } from '@/content/bundle';
 import { arcadeWords } from '@/features/games/arcade';
 import { finishRound } from '@/features/games/finishRound';
 import type { CourseId } from '@/features/languages';
-import { canPlay } from '@/features/subscription';
 import { useActiveProfile, type Profile } from '@/features/profiles';
 import type { SessionReward } from '@/features/progress';
 import { localDay, recordAnswer, type Grade } from '@/features/srs';
-import { currentAccess } from '@/lib/purchases';
 import { loadPath } from '@/storage/path';
 import { loadProgress } from '@/storage/progress';
 import { loadDeck, saveDeck } from '@/storage/srs';
@@ -40,7 +38,7 @@ function playerOf(profile: Profile): ArcadePlayer | null {
 export function useArcadePlayer(): ArcadePlayer | null {
   const profile = useActiveProfile();
   // Checked once on the way in, so a summary is never taken away mid-round.
-  const [player] = useState(() => (profile && canPlay(currentAccess()) ? playerOf(profile) : null));
+  const [player] = useState(() => (profile ? playerOf(profile) : null));
   return player;
 }
 

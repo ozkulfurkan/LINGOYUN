@@ -72,6 +72,7 @@ import { seededRng, type Rng } from '@/features/quiz/rng';
 import { gradeFromVerdict, localDay, recordAnswer, type Grade } from '@/features/srs';
 import { playFeedback } from '@/lib/feedback';
 import { goHome } from '@/lib/goHome';
+import { useAdBreak } from '@/lib/useAdBreak';
 import { speak, stopSpeaking } from '@/lib/speech';
 import { themeName } from '@/lib/themeName';
 import { loadPath } from '@/storage/path';
@@ -712,6 +713,7 @@ type PassedProps = StepProps & { reward: SessionReward; mistakes: number; exam: 
 function Passed({ nickname, themes, themeIndex, stepIndex, reward, mistakes, exam }: PassedProps) {
   const { t } = useTranslation();
   const { colors } = useTheme();
+  const leave = useAdBreak();
   useEffect(() => {
     playFeedback(exam ? 'levelUp' : 'complete');
   }, [exam]);
@@ -732,14 +734,16 @@ function Passed({ nickname, themes, themeIndex, stepIndex, reward, mistakes, exa
             <PrimaryButton
               label={t(exam ? 'path.passed.nextTheme' : 'path.passed.next')}
               onPress={() =>
-                router.replace({
-                  pathname: '/play/step',
-                  params: { theme: String(nextTheme), step: String(nextStep) },
-                })
+                leave(() =>
+                  router.replace({
+                    pathname: '/play/step',
+                    params: { theme: String(nextTheme), step: String(nextStep) },
+                  }),
+                )
               }
             />
           ) : null}
-          <SecondaryButton label={t('path.passed.home')} onPress={() => goHome()} />
+          <SecondaryButton label={t('path.passed.home')} onPress={() => leave(() => goHome())} />
         </View>
       }
     >

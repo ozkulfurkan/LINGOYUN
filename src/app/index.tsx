@@ -115,13 +115,7 @@ function MiniHome({ profile }: { profile: Profile }) {
   );
 
   if (!open) {
-    return (
-      <LockedHome
-        ended={access.kind === 'trialEnded'}
-        grownUp={false}
-        nickname={profile.nickname}
-      />
-    );
+    return <LockedHome ended={access.kind === 'trialEnded'} nickname={profile.nickname} />;
   }
 
   const size = Math.min((width - space.xl * 2 - space.lg) / 2, 220);
@@ -304,16 +298,6 @@ function MapHome({ profile, profileType }: MapHomeProps) {
   useFocusEffect(useCallback(() => setData(read()), [read]));
   const access = useAccess();
 
-  if (!canPlay(access)) {
-    return (
-      <LockedHome
-        ended={access.kind === 'trialEnded'}
-        grownUp={profileType === 'adult'}
-        nickname={profile.nickname}
-      />
-    );
-  }
-
   const complete = data.path.themeIndex >= themes.length;
   const hidden = showAll ? 0 : mapStart(data.path.themeIndex);
   const open = (index: number) => router.push({ pathname: '/play/theme', params: { index } });
@@ -403,6 +387,9 @@ function MapHome({ profile, profileType }: MapHomeProps) {
           />
         ) : null}
       </View>
+      {canPlay(access) ? null : (
+        <AdFreeCard ended={access.kind === 'trialEnded'} grownUp={profileType === 'adult'} />
+      )}
       {hidden > 0 ? (
         <SecondaryButton
           label={t('path.earlier', { number: hidden })}
@@ -419,31 +406,45 @@ function MapHome({ profile, profileType }: MapHomeProps) {
 }
 
 /**
- * No trial and no subscription: the games wait. A child is asked to fetch a
- * grown-up; the plans themselves sit behind the parental gate.
+ * Without the trial or a subscription, 7–12 and adults play with a few ads
+ * (LNG-68). One quiet card says how to play without them; on a child profile
+ * it talks to the parent, and the plans sit behind the gate.
  */
-function LockedHome({
-  ended,
-  grownUp,
-  nickname,
-}: {
-  ended: boolean;
-  grownUp: boolean;
-  nickname: string;
-}) {
+function AdFreeCard({ ended, grownUp }: { ended: boolean; grownUp: boolean }) {
   const { t } = useTranslation();
-  const body = grownUp
-    ? t(ended ? 'paywall.trialEnded' : 'paywall.trialBody')
-    : t(ended ? 'lock.endedBody' : 'lock.notStartedBody');
+  const { colors, radii, elevation } = useTheme();
+  return (
+    <View
+      style={[
+        styles.review,
+        {
+          backgroundColor: colors.surface,
+          borderColor: colors.border,
+          borderRadius: radii.md,
+          boxShadow: elevation.surface ?? undefined,
+        },
+      ]}
+    >
+      <ThemedText variant="option">{t(ended ? 'adFree.endedTitle' : 'adFree.title')}</ThemedText>
+      <ThemedText color="textMuted">{t('adFree.body')}</ThemedText>
+      <SecondaryButton
+        label={grownUp ? t('subscription.plans') : t('lock.parent')}
+        onPress={() => router.push('/paywall')}
+      />
+    </View>
+  );
+}
+
+/**
+ * Ages 2–7 see no ads, so without the trial or a subscription their games wait.
+ * The child is asked to fetch a grown-up; the plans sit behind the gate.
+ */
+function LockedHome({ ended, nickname }: { ended: boolean; nickname: string }) {
+  const { t } = useTranslation();
   return (
     <Screen
       hero={<RiverHero />}
-      footer={
-        <PrimaryButton
-          label={grownUp ? t('subscription.plans') : t('lock.parent')}
-          onPress={() => router.push('/paywall')}
-        />
-      }
+      footer={<PrimaryButton label={t('lock.parent')} onPress={() => router.push('/paywall')} />}
     >
       <View style={styles.header}>
         <View style={styles.grow}>
@@ -454,7 +455,7 @@ function LockedHome({
         </View>
         <SettingsButton />
       </View>
-      <ThemedText>{body}</ThemedText>
+      <ThemedText>{t(ended ? 'lock.endedBody' : 'lock.notStartedBody')}</ThemedText>
     </Screen>
   );
 }

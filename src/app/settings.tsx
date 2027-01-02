@@ -1,5 +1,5 @@
 import { Redirect, router } from 'expo-router';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { StyleSheet, View } from 'react-native';
 
@@ -26,6 +26,7 @@ import {
   useProfiles,
   type Profile,
 } from '@/features/profiles';
+import { adPrivacyRequired, showAdPrivacy } from '@/lib/ads';
 import { changeLevel } from '@/lib/changeLevel';
 import { goHome } from '@/lib/goHome';
 import { levelName, shortLevelName } from '@/lib/levelName';
@@ -121,6 +122,22 @@ function SettingsBody() {
   );
 }
 
+/** Europe: a grown-up who sees ads can change their consent at any time (LNG-68). */
+function AdPrivacyRow() {
+  const { t } = useTranslation();
+  const type = useActiveProfile()?.type;
+  const [required, setRequired] = useState(false);
+  useEffect(() => {
+    let open = true;
+    if (type) void adPrivacyRequired(type).then((yes) => open && setRequired(yes));
+    return () => {
+      open = false;
+    };
+  }, [type]);
+  if (!required) return null;
+  return <SettingsRow title={t('subscription.adPrivacy')} onPress={() => void showAdPrivacy()} />;
+}
+
 /** The family subscription or trial, with a way to the plans or the store page. */
 function SubscriptionGroup() {
   const { t, i18n } = useTranslation();
@@ -158,7 +175,10 @@ function SubscriptionGroup() {
       {access.kind === 'subscribed' ? (
         <SettingsRow title={t('subscription.manage')} onPress={() => void manageSubscription()} />
       ) : (
-        <SettingsRow title={t('subscription.plans')} onPress={() => router.push('/paywall')} />
+        <>
+          <SettingsRow title={t('subscription.plans')} onPress={() => router.push('/paywall')} />
+          <AdPrivacyRow />
+        </>
       )}
     </SettingsGroup>
   );

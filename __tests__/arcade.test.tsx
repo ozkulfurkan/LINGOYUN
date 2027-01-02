@@ -96,17 +96,17 @@ describe('free games for ages 7–12 (LNG-53)', () => {
   it.each([
     ['a grown-up', () => seed('adult', 'A1')],
     ['ages 2–7', () => seed('mini')],
-    [
-      'a family without a trial',
-      () => {
-        clearTestAccess();
-        seed('kid', 'L1');
-      },
-    ],
   ])('is closed to %s', async (_who, setUp) => {
     setUp();
     await renderRouter(ROUTES, { initialUrl: '/games' });
     await waitFor(() => expect(screen.queryByText(i18n.t('arcade.intro'))).toBeNull());
+  });
+
+  it('is open without a trial or subscription: that family sees ads instead (LNG-68)', async () => {
+    clearTestAccess();
+    seed('kid', 'L1');
+    await renderRouter(ROUTES, { initialUrl: '/games' });
+    expect(await screen.findByText(i18n.t('arcade.intro'))).toBeTruthy();
   });
 
   it('word hunt: a wrong line asks again, the two ends of a word find it, a round pays', async () => {

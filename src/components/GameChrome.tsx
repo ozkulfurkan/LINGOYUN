@@ -5,6 +5,7 @@ import { StyleSheet, View } from 'react-native';
 import type { SessionReward } from '@/features/progress';
 import { playFeedback } from '@/lib/feedback';
 import { goHome } from '@/lib/goHome';
+import { useAdBreak } from '@/lib/useAdBreak';
 import { space, stroke, touchTarget, useTheme } from '@/theme';
 
 import { Confetti } from './Confetti';
@@ -93,6 +94,7 @@ export function RoundSummary({
   doneTo = '/',
 }: SummaryProps) {
   const { t } = useTranslation();
+  const leave = useAdBreak();
   const celebrate = reward.perfect || newLevel !== null;
   useEffect(() => {
     playFeedback(newLevel ? 'levelUp' : 'complete');
@@ -102,8 +104,11 @@ export function RoundSummary({
       <Screen
         footer={
           <View style={styles.footer}>
-            <PrimaryButton label={t('game.summary.again')} onPress={onPlayAgain} />
-            <SecondaryButton label={t('game.summary.done')} onPress={() => goHome(doneTo)} />
+            <PrimaryButton label={t('game.summary.again')} onPress={() => leave(onPlayAgain)} />
+            <SecondaryButton
+              label={t('game.summary.done')}
+              onPress={() => leave(() => goHome(doneTo))}
+            />
           </View>
         }
       >

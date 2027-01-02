@@ -26,6 +26,7 @@
     "react-dom": "19.3.0",
     "react-i18next": "^18.0.0",
     "react-native": "0.88.1",
+    "react-native-google-mobile-ads": "^17.6.1",
     "react-native-mmkv": "^4.3.2",
     "react-native-nitro-modules": "^0.37.2",
     "react-native-purchases": "^11.0.2",
@@ -73,6 +74,7 @@
       "^react-native-reanimated$": "<rootDir>/test-support/reanimated-entry.js",
       "^react-native-reanimated/mock$": "<rootDir>/test-support/reanimated.js",
       "^react-native-purchases$": "<rootDir>/test-support/purchases.js",
+      "^react-native-google-mobile-ads$": "<rootDir>/test-support/mobile-ads.js",
       "^\\./voiceClips$": "<rootDir>/test-support/voiceClips.js"
     }
   }

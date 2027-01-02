@@ -91,8 +91,9 @@ describe('family plans', () => {
     store.purchaseStoreProduct.mockImplementation(async () => storeAnswers(trialStarted));
     await renderRouter(ROUTES);
 
-    expect(screen.getByText('7 gün ücretsiz dene')).toBeTruthy();
-    expect(screen.queryByLabelText(/^1\. Selamlaşma/)).toBeNull();
+    // Playable with ads; the card on the map offers the trial (LNG-68).
+    expect(screen.getByText('7 gün reklamsız dene')).toBeTruthy();
+    expect(screen.getByLabelText(/^1\. Selamlaşma/)).toBeTruthy();
 
     await press('Paketleri gör');
     expect(screen.queryByTestId('gate-question')).toBeNull();
@@ -103,22 +104,21 @@ describe('family plans', () => {
     await press('Ücretsiz denemeyi başlat');
     expect(store.getProducts).toHaveBeenCalledWith([PRODUCT_IDS.trial], 'NON_SUBSCRIPTION');
     expect(await screen.findByLabelText(/^1\. Selamlaşma/)).toBeTruthy();
+    expect(screen.queryByText('7 gün reklamsız dene')).toBeNull();
   });
 
-  it('asks a child to fetch a grown-up once the trial has ended, then sells a plan', async () => {
+  it('keeps the map open with ads once the trial has ended, and sells a plan behind the gate', async () => {
     seedProfile('kid', 'L1');
     startTestTrial(Date.now() - 8 * DAY);
     store.purchasePackage.mockImplementation(async () => storeAnswers(subscribed));
     await renderRouter(ROUTES);
 
-    expect(screen.getByText('Ücretsiz deneme bitti')).toBeTruthy();
-    expect(screen.getByText('Devam etmek için bir yetişkinden yardım iste.')).toBeTruthy();
+    expect(screen.getByText('Reklamsız oyna')).toBeTruthy();
+    expect(screen.getByLabelText(/^1\. /)).toBeTruthy();
 
     await press('Ebeveyn: paketleri gör');
     await passGate();
-    expect(
-      await screen.findByText('Ücretsiz deneme bitti. Devam etmek için bir paket seç.'),
-    ).toBeTruthy();
+    expect(await screen.findByText(tr.paywall.trialEnded)).toBeTruthy();
     expect(screen.queryByLabelText('Ücretsiz denemeyi başlat')).toBeNull();
 
     await press('Aylık. ₺100,00 / ay');
@@ -126,6 +126,7 @@ describe('family plans', () => {
     expect(store.purchasePackage).toHaveBeenCalledWith(monthly);
     // Back on the river map: the first theme's stone.
     expect(await screen.findByLabelText(/^1\. /)).toBeTruthy();
+    expect(screen.queryByText('Reklamsız oyna')).toBeNull();
   });
 
   it('stays on the plans when a purchase is cancelled or nothing can be restored', async () => {
@@ -152,7 +153,7 @@ describe('family plans', () => {
     await renderRouter(ROUTES, { initialUrl: '/paywall' });
     expect(await screen.findByText(/Paketler yüklenemedi/)).toBeTruthy();
     await press('Şimdi değil');
-    expect(await screen.findByText('7 gün ücretsiz dene')).toBeTruthy();
+    expect(await screen.findByText('7 gün reklamsız dene')).toBeTruthy();
   });
 
   // BUG-7: the message was at the end of the page, below the fold, so a trial

@@ -437,13 +437,13 @@
   "paywall": {
     "title": "Bütün aile için LINGOYUN",
     "lead": "Tek abonelik, aynı cihazdaki bütün profiller.",
-    "benefit1": "Yetişkin ve 7–12 yaş için bütün temalar ve oyunlar",
-    "benefit2": "Reklam yok, hesap açmak yok",
+    "benefit1": "Hiç reklam yok; deneme süresinde de",
+    "benefit2": "2–7 yaş için bütün konular, oyunlar ve çizgi filmler",
     "benefit3": "İstediğin zaman iptal edebilirsin",
     "trialTitle": "7 gün ücretsiz dene",
     "trialBody": "Kart gerekmez, ödeme alınmaz. Deneme bitince kendiliğinden ücretli aboneliğe geçmez.",
     "trialStart": "Ücretsiz denemeyi başlat",
-    "trialEnded": "Ücretsiz deneme bitti. Devam etmek için bir paket seç.",
+    "trialEnded": "Ücretsiz deneme bitti. 7–12 yaş ve yetişkin profilleri az reklamla açık kalır; reklamsız oynamak ve 2–7 yaş bölümü için bir paket seç.",
     "plans": "Paketler",
     "orSubscribe": "Ya da hemen abone ol",
     "yearly": "Yıllık",
@@ -467,6 +467,11 @@
     "terms": "Kullanım Koşulları",
     "privacy": "Gizlilik Politikası"
   },
+  "adFree": {
+    "title": "7 gün reklamsız dene",
+    "endedTitle": "Reklamsız oyna",
+    "body": "Bazı oyunlardan sonra kısa bir reklam çıkar. Denemede ve abonelikte hiç reklam yok."
+  },
   "lock": {
     "notStartedTitle": "7 gün ücretsiz dene",
     "notStartedBody": "Bir yetişkin ücretsiz denemeyi başlatınca oynamaya başlayabilirsin.",
@@ -485,6 +490,7 @@
     "notStarted": "Ücretsiz deneme henüz başlamadı",
     "plans": "Paketleri gör",
     "manage": "Aboneliği yönet",
+    "adPrivacy": "Reklam izinleri",
     "ending_one": "Ücretsiz denemenin bitmesine {{count}} gün kaldı",
     "ending_other": "Ücretsiz denemenin bitmesine {{count}} gün kaldı"
   },
