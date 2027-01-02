@@ -8,9 +8,7 @@ health_2.stuffy_nose|stuffy nose||tıkalı burun|burun tıkanıklığı
 health_2.food_poisoning|food poisoning||gıda zehirlenmesi|
 @kind word noun
 health_2.burn|burn||yanık|
-@kind word noun
 kid_bathroom.bruise|bruise||morluk|çürük
-@kind word noun
 kid_bathroom.scratch|scratch||çizik|tırmık
 health_2.wound|wound||yara|
 @kind word verb
@@ -18,7 +16,7 @@ health_2.bleed|bleed||kanamak|
 health_2.faint|faint||bayılmak|
 health_2.vomit|vomit||kusmak|
 health_2.itch|itch||kaşınmak|
-@kind word noun
+@kind word adjective
 health_2.swollen|swollen||şişmiş|şiş
 @kind word verb
 health_2.sprain|sprain||burkmak|
@@ -28,7 +26,6 @@ health_2.broken_arm|broken arm||kırık kol|
 health_2.cast|cast|plaster|alçı|
 health_2.crutches|crutches||koltuk değneği|
 health_2.stitches|stitches||dikiş|
-@kind word noun
 kid_bathroom.thermometer|thermometer||termometre|
 health_2.syringe|syringe||şırınga|enjektör
 health_2.injection|injection|shot|iğne|enjeksiyon
@@ -57,9 +54,10 @@ health_2.asthma|asthma||astım|
 health_2.diabetes|diabetes||şeker hastalığı|diyabet
 @kind phrase
 health_2.heart_attack|heart attack||kalp krizi|
-@kind word noun
+@kind word adjective
 health_2.blind|blind||kör|görme engelli
 health_2.deaf|deaf||sağır|işitme engelli
+@kind word noun
 health_2.weakness|weakness||hâlsizlik|güçsüzlük
 
 @sentences 1
@@ -74,8 +72,8 @@ health_2.s1_8|The operation went well.||Ameliyat iyi geçti.|
 
 @sentences 2
 health_2.s2_1|I burned my hand, so I need some ointment.||Elimi yaktım, bu yüzden biraz merheme ihtiyacım var.|
-health_2.s2_2|She has a cast on her arm for six weeks.||Kolu altı haftalığına alçıda.|
-health_2.s2_3|Take this cough syrup three times a day after meals.|After meals take this cough syrup three times a day.|Bu öksürük şurubunu günde üç kez yemeklerden sonra iç.|
+health_2.s2_2|She will have a cast on her arm for six weeks.|For six weeks she will have a cast on her arm.|Kolu altı hafta alçıda kalacak.|
+health_2.s2_3|Take this cough syrup three times a day after meals.|After meals take this cough syrup three times a day.;Take this cough syrup after meals three times a day.|Bu öksürük şurubunu günde üç kez yemeklerden sonra iç.|
 health_2.s2_4|He is walking with crutches because he sprained his ankle.|Because he sprained his ankle he is walking with crutches.|Ayak bileğini burktuğu için koltuk değneğiyle yürüyor.|
 health_2.s2_5|We keep a first aid kit in the car.|In the car we keep a first aid kit.|Arabada ilk yardım çantası bulunduruyoruz.|
 health_2.s2_6|It took him two weeks to recover from the flu.||Gripten iyileşmesi iki hafta sürdü.|

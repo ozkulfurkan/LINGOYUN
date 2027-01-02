@@ -27,7 +27,7 @@ kid_home_2.garage|garage||garaj|
 housing.basement # basement = bodrum
 housing.attic # attic = tavan arası
 kid_home_2.hallway|hallway||koridor|
-home.floor # floor = kat
+kid_home_2.floor|floor||yer|zemin;kat
 kid_home_2.ceiling|ceiling||tavan|
 @kind phrase
 kid_home_2.bunk_bed|bunk bed||ranza|
@@ -47,7 +47,7 @@ kid_home_2.sweep|sweep||süpürmek|
 kid_home_2.chore|chore||ev işi|
 @kind word verb
 kid_home_2.tidy|tidy||toplamak|düzenlemek
-@kind word noun
+@kind word adjective
 kid_home_2.messy|messy||dağınık|
 kid_home_2.neat|neat||düzenli|derli toplu
 @kind word verb
@@ -66,7 +66,7 @@ kid_home_2.s1_7|We need a new light bulb.||Yeni bir ampule ihtiyacımız var.|
 kid_home_2.s1_8|The carpet is soft.||Halı yumuşak.|
 
 @sentences 2
-kid_home_2.s2_1|I set the table and my sister washes the dishes.||Ben sofrayı kurarım, kız kardeşim bulaşıkları yıkar.|
+kid_home_2.s2_1|I set the table and my sister washes the dishes.|My sister washes the dishes and I set the table.|Ben sofrayı kurarım, kız kardeşim bulaşıkları yıkar.|
 kid_home_2.s2_2|My brother and I sleep in a bunk bed.||Erkek kardeşimle ben ranzada uyuruz.|
 kid_home_2.s2_3|Put your dirty clothes in the laundry basket.||Kirli kıyafetlerini çamaşır sepetine koy.|
 kid_home_2.s2_4|We sit by the fireplace on cold nights.|On cold nights we sit by the fireplace.|Soğuk gecelerde şöminenin yanında otururuz.|

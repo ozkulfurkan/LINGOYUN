@@ -52,7 +52,7 @@ adjectives_c1.s1_3|Keep your emails concise.||E-postalarını kısa ve öz tut.|
 adjectives_c1.s1_4|The task looked daunting.||Görev göz korkutucu görünüyordu.|
 adjectives_c1.s1_5|Appearances can be deceptive.||Görünüş aldatıcı olabilir.|
 adjectives_c1.s1_6|He was blunt but honest.|He was honest but blunt.|Dobraydı ama dürüsttü.|
-adjectives_c1.s1_7|The danger is imminent.||Tehlike eli kulağında.|
+adjectives_c1.s1_7|The danger is imminent.||Tehlike kapıda.|
 adjectives_c1.s1_8|Your help was indispensable.||Yardımın vazgeçilmezdi.|
 
 @sentences 2

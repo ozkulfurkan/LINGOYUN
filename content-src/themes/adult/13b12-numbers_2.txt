@@ -5,23 +5,15 @@
 @words
 @kind word noun
 kid_numbers_2.sixth|sixth||altıncı|
-@kind word noun
 kid_numbers_2.seventh|seventh||yedinci|
-@kind word noun
 kid_numbers_2.eighth|eighth||sekizinci|
-@kind word noun
 kid_numbers_2.ninth|ninth||dokuzuncu|
-@kind word noun
 kid_numbers_2.tenth|tenth||onuncu|
-@kind word noun
 kid_numbers_2.pair|pair||çift|
-@kind word noun
 kid_numbers_2.dozen|dozen||düzine|
-@kind word noun
 kid_numbers_2.both|both||ikisi de|
-@kind word noun
+@kind word adverb
 kid_numbers_2.once|once||bir kez|
-@kind word noun
 kid_numbers_2.twice|twice||iki kez|
 @kind word noun
 kid_numbers_2.double|double||iki kat|çift
@@ -29,25 +21,15 @@ numbers_2.percent|percent||yüzde|
 kid_numbers.plus # plus = artı
 kid_numbers.minus # minus = eksi
 kid_numbers.equals # equals = eşittir
-@kind word noun
 kid_numbers_2.meter|meter|metre|metre|
-@kind word noun
 kid_numbers_2.centimeter|centimeter|centimetre|santimetre|
-@kind word noun
 kid_numbers_2.kilometer|kilometer|kilometre|kilometre|
-@kind word noun
 kid_numbers_2.kilogram|kilogram||kilogram|kilo
-@kind word noun
 kid_numbers_2.gram|gram||gram|
-@kind word noun
 kid_numbers_2.liter|liter|litre|litre|
-@kind word noun
 kid_numbers_2.more|more||daha fazla|
-@kind word noun
 kid_numbers_2.less|less||daha az|
-@kind word noun
 kid_numbers_2.many|many||çok|
-@kind word noun
 kid_numbers_2.few|few||az|
 numbers_2.each|each||her bir|
 numbers_2.all|all||bütün|hepsi
@@ -62,9 +44,7 @@ numbers_2.part|part||parça|bölüm
 numbers_2.whole|whole||tam|bütün
 @kind word adjective
 numbers_2.tiny|tiny||minicik|minik
-@kind word adjective
 kid_numbers_2.huge|huge||kocaman|devasa
-@kind word adjective
 kid_numbers_2.thick|thick||kalın|
 shape.circle # circle = daire
 

@@ -9246,11 +9246,12 @@
     "alt": ["nerelisiniz"]
   },
   "small_talk.how_old_are_you": {
-    "text": "kaç yaşındasın"
+    "text": "kaç yaşındasın",
+    "alt": ["kaç yaşındasınız"]
   },
   "small_talk.what_do_you_do": {
     "text": "ne iş yapıyorsun",
-    "alt": ["ne iş yaparsın"]
+    "alt": ["ne iş yaparsın", "ne iş yapıyorsunuz", "ne iş yaparsınız"]
   },
   "small_talk.i_don_t_know": {
     "text": "bilmiyorum"
@@ -9273,8 +9274,8 @@
     "text": "iyi fikir"
   },
   "small_talk.me_neither": {
-    "text": "ben de (olumsuz)",
-    "alt": ["bana da değil"]
+    "text": "ben de değil",
+    "alt": ["ben de", "bana da değil"]
   },
   "small_talk.that_s_right": {
     "text": "doğru",
@@ -9510,7 +9511,7 @@
   },
   "kid_actions_2.become": {
     "text": "olmak",
-    "alt": ["haline gelmek"]
+    "alt": ["hâline gelmek"]
   },
   "actions_1b.put": {
     "text": "koymak"
@@ -10397,7 +10398,7 @@
   },
   "kid_sea_beach.cliff": {
     "text": "uçurum",
-    "alt": ["yalı"]
+    "alt": ["yalıyar", "yar"]
   },
   "outdoors.canyon": {
     "text": "kanyon"
@@ -10599,8 +10600,8 @@
     "text": "cenaze"
   },
   "celebrations.housewarming_party": {
-    "text": "ev hediyesi partisi",
-    "alt": ["yeni ev partisi"]
+    "text": "yeni ev partisi",
+    "alt": ["yeni ev kutlaması"]
   },
   "celebrations.fireworks": {
     "text": "havai fişekler"
@@ -10626,7 +10627,7 @@
     "alt": ["bayram"]
   },
   "celebrations.ramadan": {
-    "text": "Ramazan"
+    "text": "ramazan"
   },
   "celebrations.pray": {
     "text": "dua etmek",
@@ -10780,8 +10781,8 @@
     "text": "gürültü kirliliği"
   },
   "city_services.rush_hour": {
-    "text": "iş çıkışı trafiği",
-    "alt": ["yoğun saat"]
+    "text": "yoğun saat",
+    "alt": ["yoğun saatler", "iş çıkışı trafiği"]
   },
   "city_services.entrance": {
     "text": "giriş"
@@ -10796,8 +10797,8 @@
     "text": "bank"
   },
   "city_services.block": {
-    "text": "sokak arası",
-    "alt": ["blok"]
+    "text": "blok",
+    "alt": ["yapı adası", "sokak"]
   },
   "city_services.outskirts": {
     "text": "şehrin dışı",
@@ -10930,7 +10931,8 @@
     "text": "gözlemlemek"
   },
   "actions_4.offer": {
-    "text": "teklif etmek"
+    "text": "teklif etmek",
+    "alt": ["ikram etmek"]
   },
   "actions_4.pretend": {
     "text": "-mış gibi yapmak",
@@ -11086,8 +11088,8 @@
     "alt": ["aktarma molası"]
   },
   "travel_problems.connecting_flight": {
-    "text": "aktarmalı uçuş",
-    "alt": ["bağlantılı uçuş"]
+    "text": "aktarma uçuşu",
+    "alt": ["bağlantılı uçuş", "bağlantı uçuşu", "aktarmalı uçuş"]
   },
   "travel_problems.missed_connection": {
     "text": "kaçırılan aktarma"
@@ -11190,7 +11192,7 @@
   },
   "travel_problems.detour": {
     "text": "dolambaçlı yol",
-    "alt": ["servis yolu"]
+    "alt": ["dolaşma", "güzergâh değişikliği"]
   },
   "travel_problems.toll": {
     "text": "geçiş ücreti"
@@ -12506,8 +12508,7 @@
     "text": "çocuk işçiliği"
   },
   "society_issues.human_trafficking": {
-    "text": "insan kaçakçılığı",
-    "alt": ["insan ticareti"]
+    "text": "insan ticareti"
   },
   "society_issues.aging_population": {
     "text": "yaşlanan nüfus"
@@ -12810,7 +12811,7 @@
   },
   "arts_culture.medieval": {
     "text": "Orta Çağ'a ait",
-    "alt": ["ortaçağ"]
+    "alt": ["Orta Çağ"]
   },
   "arts_culture.archaeology": {
     "text": "arkeoloji"
@@ -13532,8 +13533,8 @@
     "alt": ["özetle"]
   },
   "idioms_4.it_takes_two_to_tango": {
-    "text": "bir elin nesi var iki elin sesi var",
-    "alt": ["kavga için iki kişi gerekir"]
+    "text": "kavga için iki kişi gerekir",
+    "alt": ["iki tarafın da payı vardır"]
   },
   "idioms_4.jump_the_gun": {
     "text": "acele davranmak",
@@ -13544,7 +13545,8 @@
     "alt": ["başını dik tutmak"]
   },
   "idioms_4.last_but_not_least": {
-    "text": "son ama önemli olarak"
+    "text": "son ama aynı derecede önemli",
+    "alt": ["sonuncu ama bir o kadar önemli"]
   },
   "idioms_4.let_the_cat_out_of_the_bag": {
     "text": "baklayı ağzından çıkarmak"
@@ -13566,8 +13568,8 @@
     "alt": ["fırsatı kaçırmak"]
   },
   "idioms_4.on_thin_ice": {
-    "text": "pamuk ipliğinde",
-    "alt": ["tehlikeli durumda"]
+    "text": "tehlikeli durumda",
+    "alt": ["riskli durumda"]
   },
   "idioms_4.on_the_tip_of_my_tongue": {
     "text": "dilimin ucunda"
@@ -13887,7 +13889,7 @@
   },
   "work_leadership.succession_plan": {
     "text": "halef planı",
-    "alt": ["yedekleme planı"]
+    "alt": ["halefiyet planı"]
   },
   "work_leadership.stakeholder": {
     "text": "paydaş"
@@ -13990,8 +13992,8 @@
     "alt": ["işgücü"]
   },
   "work_leadership.headhunter": {
-    "text": "kelle avcısı",
-    "alt": ["yetenek avcısı"]
+    "text": "yetenek avcısı",
+    "alt": ["beyin avcısı", "kelle avcısı"]
   },
   "work_leadership.probation_period": {
     "text": "deneme süresi"
@@ -14287,7 +14289,7 @@
   },
   "verbs_c2.encroach_on": {
     "text": "ihlal etmek",
-    "alt": ["tecavüz etmek"]
+    "alt": ["sınırını aşmak", "el uzatmak"]
   },
   "verbs_c2.engender": {
     "text": "doğurmak",
@@ -14650,7 +14652,7 @@
     "alt": ["aykırılık"]
   },
   "nouns_c2.antithesis": {
-    "text": "tam zıttı",
+    "text": "tam zıddı",
     "alt": ["antitez"]
   },
   "nouns_c2.apathy": {
@@ -14984,7 +14986,8 @@
     "text": "pamuk şeker"
   },
   "kid_party.joke": {
-    "text": "şaka"
+    "text": "şaka",
+    "alt": ["fıkra"]
   },
   "kid_party.fun": {
     "text": "eğlence"
@@ -15012,7 +15015,8 @@
     "text": "armağan"
   },
   "kid_bathroom.bubble": {
-    "text": "köpük"
+    "text": "baloncuk",
+    "alt": ["kabarcık", "köpük"]
   },
   "kid_bathroom.bathrobe": {
     "text": "bornoz"
@@ -15039,8 +15043,8 @@
     "text": "daha iyi"
   },
   "kid_bathroom.stretch": {
-    "text": "esnemek",
-    "alt": ["gerinmek"]
+    "text": "gerinmek",
+    "alt": ["esnemek"]
   },
   "kid_bathroom.sweat": {
     "text": "ter"
@@ -15907,7 +15911,8 @@
     "text": "gerçek"
   },
   "kid_books_stories.imaginary": {
-    "text": "hayali"
+    "text": "hayalî",
+    "alt": ["hayali"]
   },
   "kid_books_stories.trap": {
     "text": "tuzak"
@@ -16118,8 +16123,7 @@
     "text": "sıkılmış"
   },
   "mini_feelings.confused": {
-    "text": "kafası karışık",
-    "alt": ["şaşırmış"]
+    "text": "kafası karışık"
   },
   "mini_feelings.silly": {
     "text": "şapşal",
@@ -16246,5 +16250,46 @@
   "mini_space.moon_rover": {
     "text": "ay aracı",
     "alt": ["ay arabası"]
+  },
+  "home_2.desk": {
+    "text": "çalışma masası",
+    "alt": ["yazı masası"]
+  },
+  "actions_1b.love": {
+    "text": "sevmek",
+    "alt": ["çok sevmek"]
+  },
+  "kid_garden.gate": {
+    "text": "bahçe kapısı",
+    "alt": ["kapı"]
+  },
+  "kid_numbers_2.size": {
+    "text": "boyut",
+    "alt": ["büyüklük", "beden"]
+  },
+  "kid_numbers_2.thin": {
+    "text": "ince"
+  },
+  "kid_travel.gas": {
+    "text": "benzin"
+  },
+  "kid_school_2.subject": {
+    "text": "ders",
+    "alt": ["konu"]
+  },
+  "kid_school_2.raise_your_hand": {
+    "text": "el kaldırmak",
+    "alt": ["parmak kaldırmak"]
+  },
+  "kid_home_2.floor": {
+    "text": "yer",
+    "alt": ["zemin", "kat"]
+  },
+  "kid_friends_games.cheat": {
+    "text": "hile yapmak",
+    "alt": ["kopya çekmek"]
+  },
+  "kid_friends_games.make_up": {
+    "text": "barışmak"
   }
 }

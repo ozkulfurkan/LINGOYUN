@@ -63,14 +63,14 @@ linking_2.s2_4|I will call you as soon as I arrive.|As soon as I arrive I will c
 linking_2.s2_5|We took the train instead of driving.|Instead of driving we took the train.|Araba kullanmak yerine trene bindik.|
 linking_2.s2_6|Everyone was on time except my brother.|Except my brother everyone was on time.|Erkek kardeşim hariç herkes zamanında geldi.|
 linking_2.s2_7|Hurry up, otherwise we will miss the bus.||Acele et, yoksa otobüsü kaçıracağız.|
-linking_2.s2_8|I met an old friend by chance yesterday.|Yesterday I met an old friend by chance.|Dün tesadüfen eski bir arkadaşıma rastladım.|
+linking_2.s2_8|I met an old friend by chance yesterday.|Yesterday I met an old friend by chance.;By chance I met an old friend yesterday.|Dün tesadüfen eski bir arkadaşıma rastladım.|
 
 @sentences 3
 linking_2.s3_1|Unless you start studying now, you will not be able to pass the exam in June.|You will not be able to pass the exam in June unless you start studying now.|Şimdi çalışmaya başlamazsan haziranda sınavı geçemeyeceksin.|
 linking_2.s3_2|Even though he had lived there for ten years, he could hardly speak the language.|He could hardly speak the language even though he had lived there for ten years.|Orada on yıl yaşamış olmasına rağmen dili neredeyse hiç konuşamıyordu.|
-linking_2.s3_3|At first I did not like the city, but I gradually fell in love with it.||İlk başta şehri sevmedim ama yavaş yavaş ona âşık oldum.|
+linking_2.s3_3|At first I did not like the city, but I gradually fell in love with it.|I did not like the city at first, but I gradually fell in love with it.|İlk başta şehri sevmedim ama yavaş yavaş ona âşık oldum.|
 linking_2.s3_4|She speaks slowly and clearly so that even beginners can understand what she is saying.||Yeni başlayanlar bile ne dediğini anlayabilsin diye yavaş ve net konuşur.|
 linking_2.s3_5|The factory closed and, as a result, more than two hundred people lost their jobs.||Fabrika kapandı ve sonuç olarak iki yüzden fazla kişi işini kaybetti.|
 linking_2.s3_6|I will make dinner, and in the meantime you can set the table and open the window.||Ben yemeği hazırlarım, sen de bu arada sofrayı kurup pencereyi açabilirsin.|
 linking_2.s3_7|Nowadays people rarely write letters by hand, except perhaps on very special occasions.||Günümüzde insanlar, belki çok özel günler dışında, nadiren elle mektup yazıyor.|
-linking_2.s3_8|We have been best friends ever since we met on the first day of primary school.|Ever since we met on the first day of primary school we have been best friends.|İlkokulun ilk gününde tanıştığımızdan beri en yakın arkadaşız.|
+linking_2.s3_8|We have been best friends ever since we met on the first day of elementary school.|Ever since we met on the first day of elementary school we have been best friends.;We have been best friends ever since we met on the first day of primary school.;Ever since we met on the first day of primary school we have been best friends.|İlkokulun ilk gününde tanıştığımızdan beri en yakın arkadaşız.|

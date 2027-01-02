@@ -18,7 +18,9 @@ kid_science.freeze|freeze||donmak|dondurmak
 kid_science.force|force||kuvvet|
 kid_science.speed|speed||hız|
 kid_science.friction|friction||sürtünme|
+@kind word adjective
 kid_science.electric|electric||elektrikli|
+@kind word noun
 kid_science.shadow|shadow||gölge|
 kid_science.reflection|reflection||yansıma|
 @kind word verb
@@ -53,9 +55,11 @@ kid_science.food_chain|food chain||besin zinciri|
 kid_science.life_cycle|life cycle||yaşam döngüsü|
 @kind word noun
 kid_science.cell|cell||hücre|
+@kind word adjective
 kid_science.invisible|invisible||görünmez|
 
 @sentences 1
+@kind word noun
 kid_science.s1_1|Water is a liquid.||Su bir sıvıdır.|
 kid_science.s1_2|The stone sinks quickly.||Taş hızla batar.|
 kid_science.s1_3|Air is invisible.||Hava görünmezdir.|
@@ -72,7 +76,7 @@ kid_science.s2_3|Our shadows are long in the evening.|In the evening our shadows
 kid_science.s2_4|You can see small cells with a microscope.|With a microscope you can see small cells.|Mikroskopla küçük hücreleri görebilirsin.|
 kid_science.s2_5|The chick hatches from the egg after three weeks.|After three weeks the chick hatches from the egg.|Civciv üç hafta sonra yumurtadan çıkar.|
 kid_science.s2_6|Wear your safety glasses during the experiment.|During the experiment wear your safety glasses.|Deney sırasında koruyucu gözlüğünü tak.|
-kid_science.s2_7|The speed of light is faster than sound.||Işığın hızı sesten daha yüksektir.|
+kid_science.s2_7|Light travels much faster than sound.||Işık sesten çok daha hızlı yayılır.|
 kid_science.s2_8|Steam comes out when the water boils.|When the water boils steam comes out.|Su kaynayınca buhar çıkar.|
 
 @sentences 3

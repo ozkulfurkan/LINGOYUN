@@ -42,6 +42,7 @@ kid_fairy_tales.legend|legend||efsane|
 kid_fairy_tales.adventure|adventure||macera|
 kid_fairy_tales.servant|servant||hizmetçi|
 kid_fairy_tales.soldier|soldier||asker|
+@kind word adjective
 kid_fairy_tales.wise|wise||bilge|
 kid_fairy_tales.evil|evil||kötü kalpli|kötü
 @kind word verb
@@ -63,8 +64,8 @@ kid_fairy_tales.s1_8|The knight is brave.||Şövalye cesur.|
 kid_fairy_tales.s2_1|The hero rescues the princess from the dragon.||Kahraman, prensesi ejderhadan kurtarır.|
 kid_fairy_tales.s2_2|The wizard makes a potion in a big pot.||Büyücü büyük bir tencerede iksir yapar.|
 kid_fairy_tales.s2_3|Seven dwarfs live in a house in the forest.|In a house in the forest live seven dwarfs.|Yedi cüce ormandaki bir evde yaşar.|
-kid_fairy_tales.s2_4|The soldiers wait in front of the castle.|In front of the castle wait the soldiers.|Askerler kalenin önünde bekliyor.|
+kid_fairy_tales.s2_4|The soldiers wait in front of the castle.|In front of the castle wait the soldiers.;In front of the castle the soldiers wait.|Askerler kalenin önünde bekliyor.|
 kid_fairy_tales.s2_5|My father tells me a fairy tale every night.|Every night my father tells me a fairy tale.|Babam bana her gece bir masal anlatır.|
 kid_fairy_tales.s2_6|The ghost disappears when the sun comes up.|When the sun comes up the ghost disappears.|Güneş doğunca hayalet kaybolur.|
-kid_fairy_tales.s2_7|They fly over the city on a magic carpet.||Uçan halıyla şehrin üstünde uçuyorlar.|
+kid_fairy_tales.s2_7|They fly over the city on a magic carpet.|On a magic carpet they fly over the city.|Uçan halıyla şehrin üstünde uçuyorlar.|
 kid_fairy_tales.s2_8|The wise king asks everyone a difficult riddle.||Bilge kral herkese zor bir bilmece sorar.|

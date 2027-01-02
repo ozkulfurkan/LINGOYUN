@@ -57,9 +57,9 @@ kid_forest_animals.s1_8|The seahorse is very small.||Denizatı çok küçük.|
 
 @sentences 2
 kid_forest_animals.s2_1|The woodpecker makes a hole in the tree.||Ağaçkakan ağaçta bir delik açar.|
-kid_forest_animals.s2_2|The caterpillar eats green leaves all day.||Tırtıl bütün gün yeşil yaprak yer.|
+kid_forest_animals.s2_2|The caterpillar eats green leaves all day.|All day the caterpillar eats green leaves.|Tırtıl bütün gün yeşil yaprak yer.|
 kid_forest_animals.s2_3|The beaver lives near the river.||Kunduz nehrin yakınında yaşar.|
-kid_forest_animals.s2_4|Pigeons eat bread in the park.||Güvercinler parkta ekmek yer.|
+kid_forest_animals.s2_4|Pigeons eat bread in the park.|In the park pigeons eat bread.|Güvercinler parkta ekmek yer.|
 kid_forest_animals.s2_5|The mole has small eyes and big claws.|The mole has big claws and small eyes.|Köstebeğin küçük gözleri ve büyük pençeleri var.|
 kid_forest_animals.s2_6|A chameleon can change its color.||Bukalemun rengini değiştirebilir.|
 kid_forest_animals.s2_7|The bear plays with her two cubs.||Ayı iki yavrusuyla oynuyor.|

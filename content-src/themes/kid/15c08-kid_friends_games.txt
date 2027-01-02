@@ -43,13 +43,15 @@ kid_friends_games.domino|domino||domino|
 kid_friends_games.darts|darts||dart|
 kid_friends_games.luck|luck||şans|
 describing.lucky # lucky = şanslı
-education.cheat # cheat = kopya çekmek
+@kind word verb
+kid_friends_games.cheat|cheat||hile yapmak|kopya çekmek
+@kind word noun
 money.borrow # borrow = ödünç almak
 money.lend # lend = ödünç vermek
 @kind word verb
 kid_friends_games.give_back|give back||geri vermek|
 relationships.argue # argue = tartışmak
-phrasal_verbs.make_up # make up = uydurmak
+kid_friends_games.make_up|make up||barışmak|
 kid_friends_games.help_each_other|help each other||birbirine yardım etmek|
 kid_friends_games.hang_out|hang out||takılmak|vakit geçirmek
 @kind word noun
@@ -70,7 +72,7 @@ kid_friends_games.s1_8|The circus is in town.||Sirk şehirde.|
 @sentences 2
 kid_friends_games.s2_1|Can I borrow your comic book?||Çizgi romanını ödünç alabilir miyim?|
 kid_friends_games.s2_2|We built a treehouse with my grandfather.|With my grandfather we built a treehouse.|Büyükbabamla bir ağaç ev yaptık.|
-kid_friends_games.s2_3|The roller coaster is fast and very loud.||Hız treni hızlı ve çok gürültülü.|
+kid_friends_games.s2_3|The roller coaster is fast and very loud.|The roller coaster is very loud and fast.|Hız treni hızlı ve çok gürültülü.|
 kid_friends_games.s2_4|Good friends always help each other.||İyi arkadaşlar her zaman birbirine yardım eder.|
 kid_friends_games.s2_5|We watch cartoons at my friend's sleepover.|At my friend's sleepover we watch cartoons.|Arkadaşımın pijama partisinde çizgi film izliyoruz.|
 kid_friends_games.s2_6|The dog chases the ball across the park.||Köpek parkta topu kovalıyor.|

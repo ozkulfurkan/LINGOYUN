@@ -60,7 +60,7 @@ phrasal_verbs_2.s2_1|I need to brush up on my French before the trip.|Before the
 phrasal_verbs_2.s2_2|Think it over and give me your answer on Monday.||İyice düşün ve cevabını pazartesi ver.|
 phrasal_verbs_2.s2_3|She came down with the flu two days before the wedding.|Two days before the wedding she came down with the flu.|Düğünden iki gün önce gribe yakalandı.|
 phrasal_verbs_2.s2_4|The buyer backed out at the last minute.|At the last minute the buyer backed out.|Alıcı son dakikada vazgeçti.|
-phrasal_verbs_2.s2_5|I still have not got around to painting the kitchen.||Mutfağı boyamaya hâlâ fırsat bulamadım.|
+phrasal_verbs_2.s2_5|I still have not gotten around to painting the kitchen.|I still have not got around to painting the kitchen.|Mutfağı boyamaya hâlâ fırsat bulamadım.|
 phrasal_verbs_2.s2_6|His fear of water stems from an accident in his childhood.||Su korkusu, çocukluğunda geçirdiği bir kazadan kaynaklanıyor.|
 phrasal_verbs_2.s2_7|You will miss out on a great opportunity if you wait.|If you wait you will miss out on a great opportunity.|Beklersen harika bir fırsatı kaçıracaksın.|
 phrasal_verbs_2.s2_8|The government is going to phase out coal by 2035.|By 2035 the government is going to phase out coal.|Hükûmet 2035'e kadar kömürü aşamalı olarak kaldıracak.|
@@ -70,7 +70,7 @@ phrasal_verbs_2.s3_1|We managed to iron out most of the problems, so we can go a
 phrasal_verbs_2.s3_2|It all boils down to whether the two sides are willing to trust each other.||Her şey, iki tarafın birbirine güvenmeye istekli olup olmadığına dayanıyor.|
 phrasal_verbs_2.s3_3|The company tried to play down the data breach, but the details turned up in the press.||Şirket veri ihlalini önemsiz göstermeye çalıştı ama ayrıntılar basında ortaya çıktı.|
 phrasal_verbs_2.s3_4|When I look back on my student days, I realize how easily we got by on very little money.|I realize how easily we got by on very little money when I look back on my student days.|Öğrencilik günlerime dönüp baktığımda ne kadar az parayla ne kadar kolay geçindiğimizi fark ediyorum.|
-phrasal_verbs_2.s3_5|Police have not ruled out the possibility that the fire was started on purpose.||Polis, yangının kasten çıkarılmış olabileceği ihtimalini elemedi.|
-phrasal_verbs_2.s3_6|She finally opened up about the loss of her father after years of keeping it to herself.||Yıllarca içine attıktan sonra sonunda babasının kaybı hakkında içini döktü.|
+phrasal_verbs_2.s3_5|Police have not ruled out the possibility that the fire was started on purpose.||Polis, yangının kasten çıkarılmış olması ihtimalini dışlamadı.|
+phrasal_verbs_2.s3_6|She finally opened up about the loss of her father after years of keeping it to herself.|After years of keeping it to herself, she finally opened up about the loss of her father.|Yıllarca içine attıktan sonra sonunda babasının kaybı hakkında içini döktü.|
 phrasal_verbs_2.s3_7|My friends tried to talk me out of quitting, but I had already drawn up a business plan.||Arkadaşlarım beni istifa etmekten vazgeçirmeye çalıştı ama ben çoktan bir iş planı hazırlamıştım.|
-phrasal_verbs_2.s3_8|Among dozens of applicants, she stood out because she could explain complex ideas in simple words.|She stood out because she could explain complex ideas in simple words among dozens of applicants.|Karmaşık fikirleri basit sözlerle anlatabildiği için onlarca aday arasından öne çıktı.|
+phrasal_verbs_2.s3_8|Among dozens of applicants, she stood out because she could explain complex ideas in simple words.|She stood out among dozens of applicants because she could explain complex ideas in simple words.;Because she could explain complex ideas in simple words, she stood out among dozens of applicants.|Karmaşık fikirleri basit sözlerle anlatabildiği için onlarca aday arasından öne çıktı.|

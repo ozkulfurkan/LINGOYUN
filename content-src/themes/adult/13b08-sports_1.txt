@@ -60,7 +60,7 @@ sports_1.s1_8|The coach is angry.||Antrenör kızgın.|
 @sentences 2
 sports_1.s2_1|My son plays basketball after school.|After school my son plays basketball.|Oğlum okuldan sonra basketbol oynar.|
 sports_1.s2_2|Our team won the match by one goal.||Takımımız maçı bir golle kazandı.|
-sports_1.s2_3|We play chess or cards in the evening.|In the evening we play chess or cards.|Akşamları satranç ya da kâğıt oynarız.|
+sports_1.s2_3|We play chess or cards in the evening.|In the evening we play chess or cards.;We play cards or chess in the evening.;In the evening we play cards or chess.|Akşamları satranç ya da kâğıt oynarız.|
 sports_1.s2_4|There are many fans at the stadium today.|Today there are many fans at the stadium.|Bugün stadyumda çok taraftar var.|
 sports_1.s2_5|Always wear a helmet when you ride a bicycle.|When you ride a bicycle always wear a helmet.|Bisiklete binerken her zaman kask tak.|
 sports_1.s2_6|I want to learn karate this year.|This year I want to learn karate.|Bu yıl karate öğrenmek istiyorum.|

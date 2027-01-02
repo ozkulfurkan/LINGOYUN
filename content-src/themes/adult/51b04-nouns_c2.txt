@@ -10,7 +10,7 @@ nouns_c2.acumen|acumen||keskin zekâ|kavrayış
 nouns_c2.alacrity|alacrity||şevk|can atma
 nouns_c2.anathema|anathema||lanetlenen şey|tiksinilen şey
 nouns_c2.anomaly|anomaly||anormallik|aykırılık
-nouns_c2.antithesis|antithesis||tam zıttı|antitez
+nouns_c2.antithesis|antithesis||tam zıddı|antitez
 nouns_c2.apathy|apathy||ilgisizlik|duyarsızlık
 nouns_c2.avarice|avarice||para hırsı|açgözlülük
 nouns_c2.bastion|bastion||kale|son kale

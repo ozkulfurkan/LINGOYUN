@@ -11,7 +11,7 @@ work_leadership.long_term_vision|long-term vision||uzun vadeli vizyon|
 work_leadership.decision_making|decision-making||karar verme|karar alma
 work_leadership.chain_of_command|chain of command||emir komuta zinciri|
 work_leadership.micromanagement|micromanagement||aşırı denetimci yönetim|mikro yönetim
-work_leadership.succession_plan|succession plan||halef planı|yedekleme planı
+work_leadership.succession_plan|succession plan||halef planı|halefiyet planı
 work_leadership.stakeholder|stakeholder||paydaş|
 work_leadership.board_of_directors|board of directors||yönetim kurulu|
 work_leadership.chief_executive|chief executive||genel müdür|icra kurulu başkanı
@@ -29,7 +29,7 @@ work_leadership.contingency_plan|contingency plan||acil durum planı|yedek plan
 work_leadership.damage_control|damage control||hasar kontrolü|
 work_leadership.benchmark|benchmark||ölçüt|karşılaştırma ölçütü
 work_leadership.turnover|turnover||ciro|personel devir hızı
-work_leadership.overheads|overheads||genel giderler|işletme giderleri
+work_leadership.overheads|overhead|overheads|genel giderler|işletme giderleri
 work_leadership.cash_flow|cash flow||nakit akışı|
 work_leadership.balance_sheet|balance sheet||bilanço|
 work_leadership.net_profit|net profit||net kâr|
@@ -41,7 +41,7 @@ work_leadership.severance_pay|severance pay||kıdem tazminatı|
 work_leadership.job_security|job security||iş güvencesi|
 work_leadership.work_life_balance|work-life balance||iş-yaşam dengesi|
 work_leadership.workforce|workforce||iş gücü|işgücü
-work_leadership.headhunter|headhunter||kelle avcısı|yetenek avcısı
+work_leadership.headhunter|headhunter||yetenek avcısı|beyin avcısı;kelle avcısı
 work_leadership.probation_period|probation period||deneme süresi|
 work_leadership.performance_review|performance review||performans değerlendirmesi|
 
@@ -50,7 +50,7 @@ work_leadership.s1_1|We need a contingency plan.||Yedek bir plana ihtiyacımız 
 work_leadership.s1_2|She has strong leadership skills.||Güçlü liderlik becerileri var.|
 work_leadership.s1_3|The merger was approved yesterday.|Yesterday the merger was approved.|Birleşme dün onaylandı.|
 work_leadership.s1_4|My probation period ends in May.|In May my probation period ends.|Deneme sürem mayısta bitiyor.|
-work_leadership.s1_5|Our overheads are far too high.||İşletme giderlerimiz fazlasıyla yüksek.|
+work_leadership.s1_5|Our overhead is far too high.|Our overheads are far too high.|İşletme giderlerimiz fazlasıyla yüksek.|
 work_leadership.s1_6|That is a clear conflict of interest.||Bu açık bir çıkar çatışması.|
 work_leadership.s1_7|Cash flow is our biggest problem.|Our biggest problem is cash flow.|Nakit akışı en büyük sorunumuz.|
 work_leadership.s1_8|He works as a headhunter.||O yetenek avcısı olarak çalışıyor.|
@@ -67,7 +67,7 @@ work_leadership.s2_8|All stakeholders were invited to the meeting about restruct
 
 @sentences 3
 work_leadership.s3_1|A strategy that looks brilliant on paper is worthless if the workforce does not believe in it.||Kâğıt üzerinde parlak görünen bir strateji, çalışanlar ona inanmıyorsa değersizdir.|
-work_leadership.s3_2|The chief executive resigned after an internal risk assessment had been hidden from the shareholders.||İç risk değerlendirmesinin hissedarlardan gizlendiği ortaya çıkınca genel müdür istifa etti.|
+work_leadership.s3_2|The chief executive resigned after an internal risk assessment had been hidden from the shareholders.|After an internal risk assessment had been hidden from the shareholders, the chief executive resigned.|İç risk değerlendirmesinin hissedarlardan gizlendiği ortaya çıkınca genel müdür istifa etti.|
 work_leadership.s3_3|Before entering a niche market, you should find out whether the customers there are willing to pay more.|You should find out whether the customers there are willing to pay more before entering a niche market.|Niş bir pazara girmeden önce oradaki müşterilerin daha fazla ödemeye istekli olup olmadığını öğrenmelisin.|
 work_leadership.s3_4|Companies that take work-life balance seriously tend to have lower costs and a more loyal workforce.|Companies that take work-life balance seriously tend to have a more loyal workforce and lower costs.|İş-yaşam dengesini ciddiye alan şirketlerin maliyetleri daha düşük, çalışanları daha bağlı olma eğilimindedir.|
 work_leadership.s3_5|The joint venture failed because the two partners had completely different ideas about decision-making.|Because the two partners had completely different ideas about decision-making the joint venture failed.|Ortak girişim, iki ortağın karar alma konusunda bambaşka fikirleri olduğu için başarısız oldu.|

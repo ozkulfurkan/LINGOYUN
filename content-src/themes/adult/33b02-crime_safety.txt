@@ -14,7 +14,6 @@ crime_safety.murder|murder||cinayet|
 crime_safety.murderer|murderer||katil|
 crime_safety.suspect|suspect||şüpheli|
 crime_safety.fingerprint|fingerprint||parmak izi|
-@kind word noun
 kid_books_stories.clue|clue||ipucu|
 @kind phrase
 crime_safety.security_camera|security camera||güvenlik kamerası|
@@ -30,9 +29,7 @@ crime_safety.confess|confess||itiraf etmek|
 crime_safety.deny|deny||inkâr etmek|inkar etmek
 @kind word noun
 crime_safety.sentence|sentence||ceza|mahkûmiyet
-@kind word adjective
 crime_safety.fine|fine||para cezası|
-@kind word noun
 crime_safety.jail|jail||hapishane|cezaevi
 crime_safety.weapon|weapon||silah|
 crime_safety.gun|gun||tabanca|silah
@@ -56,8 +53,9 @@ crime_safety.smuggling|smuggling||kaçakçılık|
 crime_safety.break_into|break into||zorla girmek|
 crime_safety.get_away_with|get away with||paçayı kurtarmak|yanına kâr kalmak
 crime_safety.turn_yourself_in|turn yourself in||teslim olmak|
-@kind word noun
+@kind word adjective
 crime_safety.bulletproof|bulletproof||kurşungeçirmez|
+@kind word noun
 crime_safety.self_defense|self-defense||meşru müdafaa|öz savunma
 @kind word verb
 crime_safety.warn|warn||uyarmak|
@@ -86,7 +84,7 @@ crime_safety.s2_8|An officer was arrested for taking a bribe.||Bir memur rüşve
 
 @sentences 3
 crime_safety.s3_1|The burglars knew that the family was on vacation, so they took their time.||Hırsızlar ailenin tatilde olduğunu biliyordu, bu yüzden acele etmediler.|
-crime_safety.s3_2|If the witness had not called the police, the robbers would have got away with it.|The robbers would have got away with it if the witness had not called the police.|Tanık polisi aramasaydı soyguncular paçayı kurtaracaktı.|
+crime_safety.s3_2|If the witness had not called the police, the robbers would have gotten away with it.|The robbers would have gotten away with it if the witness had not called the police.;If the witness had not called the police, the robbers would have got away with it.;The robbers would have got away with it if the witness had not called the police.|Tanık polisi aramasaydı soyguncular paçayı kurtaracaktı.|
 crime_safety.s3_3|After hiding in the forest for three days, the murderer turned himself in at the nearest police station.|The murderer turned himself in at the nearest police station after hiding in the forest for three days.|Katil, üç gün ormanda saklandıktan sonra en yakın karakola giderek teslim oldu.|
 crime_safety.s3_4|The kidnappers demanded a huge ransom, but the hostage was rescued before the family paid anything.||Kaçıranlar çok büyük bir fidye istedi ama aile bir şey ödemeden rehine kurtarıldı.|
 crime_safety.s3_5|Never share your bank details by phone, because con artists often pretend to work for your bank.||Banka bilgilerinizi asla telefonda paylaşmayın, çünkü dolandırıcılar sık sık bankanızda çalışıyormuş gibi davranır.|

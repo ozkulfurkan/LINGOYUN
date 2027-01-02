@@ -5,70 +5,53 @@
 @words
 @kind word noun
 kid_home_2.mattress|mattress||yatak|şilte
-@kind word noun
 kid_home_2.sheet|sheet||çarşaf|
-@kind word noun
 kid_home_2.hanger|hanger||askı|
 home_2.rug|rug||kilim|küçük halı
-@kind word noun
 kid_home_2.fireplace|fireplace||şömine|
-@kind word noun
 kid_home_2.chimney|chimney||baca|
-@kind word noun
 kid_home_2.garage|garage||garaj|
-@kind word noun
 kid_home_2.hallway|hallway||koridor|
-@kind word noun
 kid_home_2.ceiling|ceiling||tavan|
 home_2.armchair|armchair||koltuk|
 home_2.vase|vase||vazo|
-@kind word noun
 kid_party.candle|candle||mum|
 kid_days_time.alarm_clock # alarm clock = çalar saat
 @kind phrase
 kid_home_2.light_bulb|light bulb||ampul|
 @kind word noun
 kid_home_2.plug|plug||fiş|
-@kind word noun
 kid_home_2.socket|socket||priz|
-@kind word noun
 kid_home_2.fan|fan||vantilatör|
-@kind word noun
 kid_home_2.heater|heater||ısıtıcı|
 home_2.broom|broom||süpürge|
-@kind word noun
 kid_home_2.mop|mop||paspas|
 kid_toys.bucket # bucket = kova
 kid_jobs.hammer # hammer = çekiç
 home_2.nail|nail||çivi|
 home_2.screwdriver|screwdriver||tornavida|
 kid_jobs.tool # tool = alet
-@kind word noun
 kid_garden.ladder|ladder||merdiven|
 kid_music_art.paint # paint = boyamak
 home_2.brush|brush||fırça|
-@kind word noun
 kid_garden.fence|fence||çit|
 home_2.yard|yard||avlu|bahçe
-school.desk # desk = sıra
+home_2.desk|desk||çalışma masası|yazı masası
 home_2.bookshelf|bookshelf||kitaplık|
-@kind word noun
 kid_bathroom.toothpaste|toothpaste||diş macunu|
-@kind word noun
 kid_bathroom.shampoo|shampoo||şampuan|
-@kind word noun
 kid_bathroom.comb|comb||tarak|
 @kind phrase
 kid_bathroom.toilet_paper|toilet paper||tuvalet kâğıdı|
-@kind phrase
 kid_home_2.laundry_basket|laundry basket||çamaşır sepeti|
 @kind word noun
 kid_home_2.dust|dust||toz|
+@kind word adjective
 home_2.tidy|tidy||düzenli|toplu
-@kind word noun
 kid_home_2.messy|messy||dağınık|
 
 @sentences 1
+@kind word noun
 home_2.s1_1|The vase is on the desk.||Vazo çalışma masasında.|
 home_2.s1_2|Your room is messy.||Odan dağınık.|
 home_2.s1_3|My alarm clock is broken.||Çalar saatim bozuk.|
@@ -82,7 +65,7 @@ home_2.s1_8|The ceiling is white.||Tavan beyaz.|
 home_2.s2_1|There are clean sheets on the bed.|On the bed there are clean sheets.|Yatakta temiz çarşaflar var.|
 home_2.s2_2|I read in this armchair every evening.|Every evening I read in this armchair.|Her akşam bu koltukta kitap okurum.|
 home_2.s2_3|We have shampoo but we need toothpaste.||Şampuanımız var ama diş macununa ihtiyacımız var.|
-home_2.s2_4|Give me the hammer and two nails.||Bana çekici ve iki çivi ver.|
+home_2.s2_4|Give me the hammer and two nails.|Give me two nails and the hammer.|Bana çekici ve iki çivi ver.|
 home_2.s2_5|The bathroom is downstairs next to the kitchen.||Banyo alt katta, mutfağın yanında.|
 home_2.s2_6|My neighbor has a white fence around his yard.||Komşumun bahçesinin etrafında beyaz bir çit var.|
 home_2.s2_7|There is a letter for you in the mailbox.|In the mailbox there is a letter for you.|Posta kutusunda sana bir mektup var.|

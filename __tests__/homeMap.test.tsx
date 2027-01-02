@@ -76,15 +76,15 @@ describe('learning path home', () => {
 
   it('starts a long map just above the current theme, earlier ones on request', async () => {
     const profile = seedProfile('adult', 'C1');
-    savePath(profile, { ...loadPath(profile), themeIndex: 41 });
+    savePath(profile, { ...loadPath(profile), themeIndex: 82 });
     await renderRouter(ROUTES);
     expect(screen.queryByLabelText(/^1\. Selamlaşma/)).toBeNull();
-    expect(screen.getByLabelText(/^40\. .*: tamamlandı/)).toBeTruthy();
-    await press(/^42\. Akademik dil: şu anki seviye/);
-    expect(screen.getByTestId('theme-card-name').props.children).toBe('42. Akademik dil');
-    await press('Önceki temalar (38)');
+    expect(screen.getByLabelText(/^81\. .*: tamamlandı/)).toBeTruthy();
+    await press(/^83\. Akademik dil: şu anki seviye/);
+    expect(screen.getByTestId('theme-card-name').props.children).toBe('83. Akademik dil');
+    await press('Önceki temalar (79)');
     expect(screen.getByLabelText(/^1\. Selamlaşma/)).toBeTruthy();
-    expect(screen.getByTestId('theme-card-name').props.children).toBe('42. Akademik dil');
+    expect(screen.getByTestId('theme-card-name').props.children).toBe('83. Akademik dil');
   });
 
   it('continues at the current step with three lives', async () => {

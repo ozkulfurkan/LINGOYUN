@@ -10,8 +10,10 @@ kid_numbers_2.pair|pair||çift|
 kid_numbers_2.dozen|dozen||düzine|
 kid_numbers_2.both|both||ikisi de|
 kid_numbers_2.double|double||iki kat|çift
+@kind word adverb
 kid_numbers_2.once|once||bir kez|
 kid_numbers_2.twice|twice||iki kez|
+@kind word noun
 time.last # last = geçen
 time.next # next = gelecek
 numbers.fourth # fourth = dördüncü
@@ -31,12 +33,12 @@ kid_numbers_2.kilometer|kilometer|kilometre|kilometre|
 kid_numbers_2.kilogram|kilogram||kilogram|kilo
 kid_numbers_2.liter|liter|litre|litre|
 kid_numbers_2.gram|gram||gram|
-money.size # size = beden
+kid_numbers_2.size|size||boyut|büyüklük;beden
 quality.wide # wide = geniş
 quality.narrow # narrow = dar
 describing_2.deep # deep = derin
-person.thin # thin = zayıf
 @kind word adjective
+kid_numbers_2.thin|thin||ince|
 kid_numbers_2.thick|thick||kalın|
 describing.high # high = yüksek
 describing.low # low = alçak
@@ -65,6 +67,6 @@ kid_numbers_2.s2_2|I brush my teeth twice a day.|Twice a day I brush my teeth.|G
 kid_numbers_2.s2_3|We need one kilogram of apples.||Bir kilogram elmaya ihtiyacımız var.|
 kid_numbers_2.s2_4|The first book is thick and the second is thin.||Birinci kitap kalın, ikincisi ince.|
 kid_numbers_2.s2_5|The bridge is high and narrow.|The bridge is narrow and high.|Köprü yüksek ve dar.|
-kid_numbers_2.s2_6|Add two and five to get seven.|Add five and two to get seven.|Yedi bulmak için iki ile beşi topla.|
+kid_numbers_2.s2_6|Add two and five to get seven.|Add five and two to get seven.|Yediyi bulmak için iki ile beşi topla.|
 kid_numbers_2.s2_7|There are a dozen eggs in the box.|In the box there are a dozen eggs.|Kutuda bir düzine yumurta var.|
 kid_numbers_2.s2_8|Can you guess my favorite number?||En sevdiğim sayıyı tahmin edebilir misin?|

@@ -8821,8 +8821,7 @@
     "text": "pretty"
   },
   "body_care.sleepy": {
-    "text": "sleepy",
-    "alt": ["tired"]
+    "text": "sleepy"
   },
   "kid_bathroom.stomachache": {
     "text": "stomachache"
@@ -13145,7 +13144,8 @@
     "text": "turnover"
   },
   "work_leadership.overheads": {
-    "text": "overheads"
+    "text": "overhead",
+    "alt": ["overheads"]
   },
   "work_leadership.cash_flow": {
     "text": "cash flow"
@@ -14271,8 +14271,7 @@
     "text": "pirate"
   },
   "kid_sea_beach.treasure": {
-    "text": "treasure",
-    "alt": ["treasure chest"]
+    "text": "treasure"
   },
   "kid_sea_beach.treasure_map": {
     "text": "treasure map"
@@ -15167,5 +15166,39 @@
   "mini_space.moon_rover": {
     "text": "moon rover",
     "alt": ["lunar rover"]
+  },
+  "home_2.desk": {
+    "text": "desk"
+  },
+  "actions_1b.love": {
+    "text": "love"
+  },
+  "kid_garden.gate": {
+    "text": "gate"
+  },
+  "kid_numbers_2.size": {
+    "text": "size"
+  },
+  "kid_numbers_2.thin": {
+    "text": "thin"
+  },
+  "kid_travel.gas": {
+    "text": "gas",
+    "alt": ["gasoline", "petrol"]
+  },
+  "kid_school_2.subject": {
+    "text": "subject"
+  },
+  "kid_school_2.raise_your_hand": {
+    "text": "raise your hand"
+  },
+  "kid_home_2.floor": {
+    "text": "floor"
+  },
+  "kid_friends_games.cheat": {
+    "text": "cheat"
+  },
+  "kid_friends_games.make_up": {
+    "text": "make up"
   }
 }

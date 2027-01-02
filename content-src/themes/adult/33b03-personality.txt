@@ -8,12 +8,15 @@ personality.personality|personality||kişilik|
 personality.characteristic|characteristic||özellik|
 personality.confidence|confidence||özgüven|güven
 personality.courage|courage||cesaret|
+@kind word adjective
 personality.courageous|courageous||cesur|
+@kind word noun
 personality.shyness|shyness||utangaçlık|
 personality.patience|patience||sabır|
 personality.honesty|honesty||dürüstlük|
 personality.kindness|kindness||nezaket|iyilik
 personality.curiosity|curiosity||merak|
+@kind word adjective
 personality.optimistic|optimistic||iyimser|
 personality.pessimistic|pessimistic||karamsar|kötümser
 personality.realistic|realistic||gerçekçi|
@@ -46,6 +49,7 @@ personality.annoying|annoying||sinir bozucu|
 personality.trustworthy|trustworthy||güvenilir|
 
 @sentences 1
+@kind word noun
 personality.s1_1|My boss is always punctual.||Patronum her zaman dakiktir.|
 personality.s1_2|Do not be so greedy!||Bu kadar açgözlü olma!|
 personality.s1_3|He has a great sense of humor.||Harika bir mizah anlayışı var.|
@@ -61,7 +65,7 @@ personality.s2_2|He is so absent-minded that he often forgets his keys.||O kadar
 personality.s2_3|It takes courage to admit that you are wrong.||Haksız olduğunu kabul etmek cesaret ister.|
 personality.s2_4|She stayed optimistic even during the hardest months.|Even during the hardest months she stayed optimistic.|En zor aylarda bile iyimser kaldı.|
 personality.s2_5|My roommate is annoying because he never stops talking.|Because he never stops talking my roommate is annoying.|Oda arkadaşım sinir bozucu, çünkü hiç susmuyor.|
-personality.s2_6|We need someone responsible and organized for this job.|For this job we need someone responsible and organized.|Bu iş için sorumluluk sahibi ve düzenli birine ihtiyacımız var.|
+personality.s2_6|We need someone responsible and organized for this job.|For this job we need someone responsible and organized.;We need someone organized and responsible for this job.;For this job we need someone organized and responsible.|Bu iş için sorumluluk sahibi ve düzenli birine ihtiyacımız var.|
 personality.s2_7|She is very mature for a girl of fifteen.|For a girl of fifteen she is very mature.|On beş yaşında bir kıza göre çok olgun.|
 personality.s2_8|Grandpa gets grumpy when he is hungry.|When he is hungry grandpa gets grumpy.|Büyükbabam acıkınca huysuzlaşır.|
 

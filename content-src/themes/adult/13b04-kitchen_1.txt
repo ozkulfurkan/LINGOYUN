@@ -5,35 +5,21 @@
 @words
 @kind word noun
 kid_kitchen.pot|pot||tencere|
-@kind word noun
 kid_kitchen.pan|pan||tava|
-@kind word noun
 kid_kitchen.kettle|kettle||su ısıtıcısı|
 kitchen_1.teapot|teapot||demlik|çaydanlık
-@kind word noun
 kid_kitchen.jar|jar||kavanoz|
-@kind word noun
 kid_kitchen.tray|tray||tepsi|
-@kind word noun
 kid_kitchen.jug|jug|pitcher|sürahi|
-@kind word noun
 kid_kitchen.teaspoon|teaspoon||çay kaşığı|
 kitchen_1.tablespoon|tablespoon||yemek kaşığı|
-@kind word noun
 kid_kitchen.lid|lid||kapak|
-@kind word noun
 kid_kitchen.stove|stove|cooker|ocak|
-@kind word noun
 kid_kitchen.microwave|microwave||mikrodalga|
-@kind word noun
 kid_kitchen.blender|blender||blender|mikser
-@kind word noun
 kid_kitchen.toaster|toaster||ekmek kızartma makinesi|tost makinesi
-@kind word noun
 kid_kitchen.mug|mug||kupa|
-@kind word noun
 kid_kitchen.flour|flour||un|
-@kind word noun
 kid_kitchen.cream|cream||krema|
 food.jam # jam = reçel
 food.chocolate # chocolate = çikolata
@@ -49,9 +35,7 @@ food.pizza # pizza = pizza
 food.ice_cream # ice cream = dondurma
 kitchen_1.sponge|sponge||sünger|
 kitchen_1.dishes|dishes||bulaşık|
-@kind word noun
 kid_bathroom.faucet|faucet|tap|musluk|
-@kind word noun
 kid_kitchen.cupboard|cupboard||dolap|mutfak dolabı
 @kind phrase
 kid_environment.trash_can|trash can|garbage can|çöp kutusu|
@@ -59,11 +43,8 @@ kid_environment.trash_can|trash can|garbage can|çöp kutusu|
 kitchen_1.can|can||konserve kutusu|teneke kutu
 @kind word verb
 kid_kitchen.boil|boil||kaynatmak|haşlamak
-@kind word verb
 kid_kitchen.bake|bake||fırında pişirmek|pişirmek
-@kind word verb
 kid_science.mix|mix||karıştırmak|
-@kind word verb
 kid_kitchen.pour|pour||dökmek|
 kitchen_1.fry|fry||kızartmak|
 
@@ -78,11 +59,11 @@ kitchen_1.s1_7|The cupboard is empty.||Dolap boş.|
 kitchen_1.s1_8|This cookie is delicious.||Bu kurabiye lezzetli.|
 
 @sentences 2
-kitchen_1.s2_1|Mix the eggs and the flour in a big bowl.|In a big bowl mix the eggs and the flour.|Yumurtaları ve unu büyük bir kâsede karıştır.|
+kitchen_1.s2_1|Mix the eggs and the flour in a big bowl.|In a big bowl mix the eggs and the flour.;Mix the flour and the eggs in a big bowl.;In a big bowl mix the flour and the eggs.|Yumurtaları ve unu büyük bir kâsede karıştır.|
 kitchen_1.s2_2|Boil the water and make some tea.||Suyu kaynat ve biraz çay yap.|
-kitchen_1.s2_3|I wash the dishes and my husband cooks.||Ben bulaşıkları yıkarım, kocam yemek yapar.|
+kitchen_1.s2_3|I wash the dishes and my husband cooks.|My husband cooks and I wash the dishes.|Ben bulaşıkları yıkarım, kocam yemek yapar.|
 kitchen_1.s2_4|There are two pizzas in the oven.|In the oven there are two pizzas.|Fırında iki pizza var.|
 kitchen_1.s2_5|My son wants ice cream after dinner.|After dinner my son wants ice cream.|Oğlum akşam yemeğinden sonra dondurma istiyor.|
-kitchen_1.s2_6|She makes pancakes for breakfast on Sundays.|On Sundays she makes pancakes for breakfast.|Pazar günleri kahvaltıda krep yapar.|
+kitchen_1.s2_6|She makes pancakes for breakfast on Sundays.|On Sundays she makes pancakes for breakfast.|Pazar günleri kahvaltıda pankek yapar.|
 kitchen_1.s2_7|Put one teaspoon of sugar in my coffee.||Kahveme bir çay kaşığı şeker koy.|
 kitchen_1.s2_8|The glasses are next to the big jar.||Bardaklar büyük kavanozun yanında.|

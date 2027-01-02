@@ -3,10 +3,12 @@
 @band L3
 
 @words
-@kind word noun
+@kind word adjective
 kid_describing_2.amazing|amazing||şaşırtıcı|inanılmaz
+@kind word noun
 describing.perfect # perfect = mükemmel
 describing.special # special = özel
+@kind word adjective
 kid_describing_2.favorite|favorite|favourite|en sevilen|favori
 kid_describing_2.modern|modern||modern|
 kid_describing_2.wooden|wooden||ahşap|tahta
@@ -16,36 +18,51 @@ kid_describing_2.round|round||yuvarlak|
 kid_describing_2.flat|flat||düz|yassı
 kid_describing_2.smooth|smooth||pürüzsüz|
 kid_describing_2.rough|rough||pürüzlü|
+@kind word noun
 describing_2.sharp # sharp = keskin
+@kind word adjective
 kid_describing_2.pointed|pointed||sivri|
 kid_describing_2.sticky|sticky||yapışkan|
 kid_describing_2.slippery|slippery||kaygan|
+@kind word noun
 describing_2.crowded # crowded = kalabalık
 quality.busy # busy = meşgul
 quality.free # free = ücretsiz
 quality.possible # possible = mümkün
+@kind word adjective
 kid_describing_2.impossible|impossible||imkânsız|imkansız
+@kind word noun
 describing.simple # simple = basit
 quality.same # same = aynı
 quality.different # different = farklı
+@kind word adjective
 kid_describing_2.similar|similar||benzer|
 kid_describing_2.opposite|opposite||zıt|karşı
 kid_describing_2.careless|careless||dikkatsiz|
 kid_describing_2.helpful|helpful||yardımsever|
+@kind word noun
 describing_2.useful # useful = yararlı
+@kind word adjective
 kid_describing_2.useless|useless||işe yaramaz|
+@kind word noun
 health.broken # broken = kırık
+@kind word adjective
 kid_describing_2.missing|missing||eksik|kayıp
+@kind word noun
 describing.ready # ready = hazır
+@kind word adjective
 kid_describing_2.wild|wild||vahşi|yabani
 kid_describing_2.tame|tame||evcil|
 kid_describing_2.poisonous|poisonous||zehirli|
 kid_describing_2.harmless|harmless||zararsız|
 kid_describing_2.elegant|elegant||zarif|şık
+@kind word noun
 quality.ugly # ugly = çirkin
+@kind word adjective
 kid_describing_2.pretty|pretty||hoş|güzel
 
 @sentences 1
+@kind word noun
 kid_describing_2.s1_1|The floor is slippery.||Yer kaygan.|
 kid_describing_2.s1_2|Your idea is amazing.||Fikrin inanılmaz.|
 kid_describing_2.s1_3|The table is round.||Masa yuvarlak.|

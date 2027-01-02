@@ -9,7 +9,7 @@ kid_bathroom.toothpaste|toothpaste||diş macunu|
 kid_bathroom.comb|comb||tarak|
 kid_bathroom.hairbrush|hairbrush||saç fırçası|
 kid_bathroom.tissue|tissue||kâğıt mendil|mendil
-kid_bathroom.bubble|bubble||köpük|
+kid_bathroom.bubble|bubble||baloncuk|kabarcık;köpük
 kid_bathroom.faucet|faucet|tap|musluk|
 kid_bathroom.bathrobe|bathrobe||bornoz|
 @kind phrase
@@ -49,7 +49,7 @@ action.feel # feel = hissetmek
 @kind word adjective
 kid_bathroom.better|better||daha iyi|
 @kind word verb
-kid_bathroom.stretch|stretch||esnemek|gerinmek
+kid_bathroom.stretch|stretch||gerinmek|esnemek
 @kind word noun
 kid_bathroom.sweat|sweat||ter|
 @kind word verb
@@ -69,7 +69,7 @@ kid_bathroom.s1_8|My head hurts.||Başım ağrıyor.|
 kid_bathroom.s2_1|We wash our hands before dinner.|Before dinner we wash our hands.|Akşam yemeğinden önce ellerimizi yıkarız.|
 kid_bathroom.s2_2|I have a stomachache today.|Today I have a stomachache.|Bugün karnım ağrıyor.|
 kid_bathroom.s2_3|The nurse puts a bandage on my knee.||Hemşire dizime yara bandı yapıştırıyor.|
-kid_bathroom.s2_4|Take this medicine after breakfast.|After breakfast take this medicine.|Bu ilacı kahvaltıdan sonra al.|
+kid_bathroom.s2_4|Take this medicine after breakfast.|After breakfast take this medicine.|Bu ilacı kahvaltıdan sonra iç.|
 kid_bathroom.s2_5|My little brother is sick and stays in bed.||Küçük kardeşim hasta ve yatakta kalıyor.|
 kid_bathroom.s2_6|There are many germs on dirty hands.|On dirty hands there are many germs.|Kirli ellerde çok mikrop vardır.|
 kid_bathroom.s2_7|I take a bath every Sunday evening.|Every Sunday evening I take a bath.|Her pazar akşamı banyo yaparım.|

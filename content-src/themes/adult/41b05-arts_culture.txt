@@ -3,7 +3,7 @@
 @band B2
 
 @words
-@kind word noun
+@kind word adjective
 arts_culture.contemporary|contemporary||çağdaş|
 arts_culture.classical|classical||klasik|
 @kind phrase
@@ -48,8 +48,10 @@ arts_culture.heritage|heritage||miras|kültürel miras
 arts_culture.folklore|folklore||folklor|halk bilimi
 arts_culture.myth|myth||efsane|mit
 arts_culture.mythology|mythology||mitoloji|
+@kind word adjective
 arts_culture.ancient|ancient||antik|çok eski
-arts_culture.medieval|medieval||Orta Çağ'a ait|ortaçağ
+arts_culture.medieval|medieval||Orta Çağ'a ait|Orta Çağ
+@kind word noun
 arts_culture.archaeology|archaeology||arkeoloji|
 arts_culture.excavation|excavation||kazı|
 arts_culture.ruins|ruins||harabe|kalıntılar
@@ -60,10 +62,11 @@ arts_culture.restoration|restoration||restorasyon|
 @kind word verb
 arts_culture.carve|carve||oymak|
 arts_culture.weave|weave||dokumak|
-@kind word noun
+@kind word adjective
 arts_culture.handmade|handmade||el yapımı|
 
 @sentences 1
+@kind word noun
 arts_culture.s1_1|The film was a complete flop.||Film tam bir fiyaskoydu.|
 arts_culture.s1_2|This carpet is handmade.||Bu halı el yapımı.|
 arts_culture.s1_3|The actress has stage fright.||Kadın oyuncunun sahne korkusu var.|

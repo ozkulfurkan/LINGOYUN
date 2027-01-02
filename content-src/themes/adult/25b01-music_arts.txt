@@ -59,7 +59,7 @@ music_arts.s1_8|The comedy was really funny.||Komedi gerçekten komikti.|
 
 @sentences 2
 music_arts.s2_1|My daughter has been playing the piano for three years.|For three years my daughter has been playing the piano.|Kızım üç yıldır piyano çalıyor.|
-music_arts.s2_2|The audience clapped for more than five minutes.||Seyirciler beş dakikadan fazla alkışladı.|
+music_arts.s2_2|The audience clapped for more than five minutes.|For more than five minutes the audience clapped.|Seyirciler beş dakikadan fazla alkışladı.|
 music_arts.s2_3|There is a statue of a famous poet in the square.|In the square there is a statue of a famous poet.|Meydanda ünlü bir şairin heykeli var.|
 music_arts.s2_4|The singer's new album is better than the old one.||Şarkıcının yeni albümü eskisinden daha iyi.|
 music_arts.s2_5|He painted a portrait of his mother last year.|Last year he painted a portrait of his mother.|Geçen yıl annesinin portresini yaptı.|

@@ -519,6 +519,7 @@ Etiketler: **BULUT** (bulutta doğrulanabilir) · **CİHAZ** (gerçek cihaz test
     2. 2–7 profilinde Ayarlar → konular: 27 konu görünmeli. "Meslekler", "Duygular" ve "Uzay" konularını açıp oyna: resimler net, sorulan kelimeyle aynı olmalı.
     3. Haritayı hızlıca sona kaydır (102 tema): takılma olmamalı.
     4. Uygulamanın açılış süresi eskisine göre belirgin uzamamalı (içerik dosyası büyüdü).
+  - Çeviri denetimi yapıldı: 128 kavram düzeltildi (11 yanlış bağlanmış kelime, yanlış anlamlar, eksik doğru dizilişler), 194 sözcük türü etiketi düzeltildi, 75 yeni temanın harita resmi eklendi.
 
 ## Faz 7 — Yayın
 

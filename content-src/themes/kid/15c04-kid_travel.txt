@@ -16,7 +16,9 @@ kid_travel.tunnel|tunnel||tünel|
 travel.luggage # luggage = bagaj
 @kind phrase
 kid_travel.gas_station|gas station||benzin istasyonu|
-housing.gas # gas = doğal gaz
+@kind word noun
+kid_travel.gas|gas|gasoline;petrol|benzin|
+@kind phrase
 kid_travel.parking_lot|parking lot||otopark|
 @kind word noun
 kid_travel.compass|compass||pusula|

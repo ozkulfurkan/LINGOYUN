@@ -12,29 +12,22 @@ vehicle.police_car # police car = polis arabası
 vehicle.fire_truck # fire truck = itfaiye aracı
 vehicle.submarine # submarine = denizaltı
 vehicle.rocket # rocket = roket
-@kind word noun
 kid_sea_beach.sailboat|sailboat||yelkenli|
 vehicles_1.ferry|ferry||feribot|vapur
-@kind word noun
 kid_friends_games.scooter|scooter||scooter|
 vehicle.wheel # wheel = tekerlek
 kid_vehicles.seat_belt # seat belt = emniyet kemeri
-@kind word noun
 kid_technology.engine|engine||motor|
 vehicles_1.tire|tire|tyre|lastik|
 vehicles_1.brake|brake||fren|
 vehicles_1.horn|horn||korna|
 @kind phrase
 kid_travel.gas_station|gas station||benzin istasyonu|
-@kind phrase
 kid_travel.parking_lot|parking lot||otopark|
 @kind word noun
 vehicles_1.highway|highway|motorway|otoyol|
-@kind word noun
 kid_travel.tunnel|tunnel||tünel|
-@kind word noun
 kid_work_city.crosswalk|crosswalk|zebra crossing|yaya geçidi|
-@kind word noun
 kid_work_city.sidewalk|sidewalk|pavement|kaldırım|
 @kind phrase
 kid_travel.bus_driver|bus driver||otobüs şoförü|
@@ -45,11 +38,9 @@ vehicles_1.timetable|timetable|schedule|sefer saatleri|tarife
 vehicles_1.train_station|train station||tren garı|tren istasyonu
 @kind word noun
 kid_work_city.intersection|intersection|crossroads|kavşak|
-@kind word noun
 kid_science.speed|speed||hız|
 @kind word verb
 kid_actions_2.get_on|get on||binmek|
-@kind word verb
 kid_actions_2.get_off|get off||inmek|
 vehicles_1.cross|cross||karşıya geçmek|
 @kind phrase

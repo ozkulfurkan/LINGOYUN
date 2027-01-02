@@ -5,7 +5,9 @@
 @words
 @kind word noun
 psychology_mind.emotion|emotion||duygu|
+@kind word adjective
 psychology_mind.emotional|emotional||duygusal|
+@kind word noun
 psychology_mind.mood|mood||ruh hâli|ruh hali
 @kind phrase
 psychology_mind.mood_swing|mood swing||ruh hâli değişimi|
@@ -27,6 +29,7 @@ psychology_mind.envy|envy||kıskançlık|haset
 psychology_mind.despair|despair||çaresizlik|umutsuzluk
 psychology_mind.relief|relief||rahatlama|ferahlama
 psychology_mind.frustration|frustration||hayal kırıklığı|hüsran
+@kind word adjective
 psychology_mind.frustrated|frustrated||hüsrana uğramış|bıkkın
 psychology_mind.irritated|irritated||sinirlenmiş|rahatsız
 psychology_mind.furious|furious||öfkeden deliye dönmüş|çok öfkeli
@@ -36,8 +39,11 @@ psychology_mind.delighted|delighted||çok memnun|çok sevinmiş
 psychology_mind.desperate|desperate||çaresiz|
 psychology_mind.homesick|homesick||vatan hasreti çeken|evini özlemiş
 psychology_mind.ashamed|ashamed||utanmış|mahcup
+@kind word noun
 psychology_mind.suspicion|suspicion||şüphe|kuşku
+@kind word adverb
 psychology_mind.instinctively|instinctively||içgüdüsel olarak|
+@kind word noun
 psychology_mind.therapist|therapist||terapist|
 psychology_mind.therapy|therapy||terapi|
 psychology_mind.counseling|counseling||danışmanlık|psikolojik destek

@@ -38,19 +38,19 @@ clothes_2.hoodie|hoodie||kapüşonlu|kapüşonlu üst
 clothes_2.blouse|blouse||bluz|
 clothes_2.sleeve|sleeve||kol|yen
 clothes_2.collar|collar||yaka|
-@kind word noun
 kid_bathroom.cotton|cotton||pamuk|
 clothes_2.leather|leather||deri|
 clothes_2.silk|silk||ipek|
 kid_pets_farm.wool # wool = yün
-@kind word noun
 kid_shopping.purse|purse||el çantası|cüzdan
 clothes_2.shoelace|shoelace||ayakkabı bağcığı|
+@kind word adjective
 clothes_2.tight|tight||dar|sıkı
 clothes_2.loose|loose||bol|
 
 @sentences 1
-clothes_2.s1_1|My boots are dirty.||Botlarım kirli.|
+@kind word noun
+clothes_2.s1_1|My boots are dirty.||Çizmelerim kirli.|
 clothes_2.s1_2|He wears a black tie.||O siyah bir kravat takar.|
 clothes_2.s1_3|These jeans are too tight.||Bu kot pantolon çok dar.|
 clothes_2.s1_4|Where are my glasses?||Gözlüğüm nerede?|
@@ -62,7 +62,7 @@ clothes_2.s1_8|Put on your raincoat.|Put your raincoat on.|Yağmurluğunu giy.|
 @sentences 2
 clothes_2.s2_1|Take off your shoes and wear these slippers.||Ayakkabılarını çıkar ve bu terlikleri giy.|
 clothes_2.s2_2|She bought a leather belt for her father.|For her father she bought a leather belt.|Babası için deri bir kemer aldı.|
-clothes_2.s2_3|I wear sneakers and shorts in summer.|In summer I wear sneakers and shorts.|Yazın spor ayakkabı ve şort giyerim.|
+clothes_2.s2_3|I wear sneakers and shorts in summer.|In summer I wear sneakers and shorts.;I wear shorts and sneakers in summer.;In summer I wear shorts and sneakers.|Yazın spor ayakkabı ve şort giyerim.|
 clothes_2.s2_4|My daughter has silver earrings and a gold ring.|My daughter has a gold ring and silver earrings.|Kızımın gümüş küpeleri ve altın bir yüzüğü var.|
 clothes_2.s2_5|The students wear a blue uniform at school.|At school the students wear a blue uniform.|Öğrenciler okulda mavi bir üniforma giyer.|
 clothes_2.s2_6|There is a button missing on my coat.||Montumun bir düğmesi eksik.|

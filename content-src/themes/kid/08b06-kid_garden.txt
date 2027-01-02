@@ -11,7 +11,7 @@ kid_garden.watering_can|watering can||sulama kabı|süzgeçli kova
 @kind word noun
 kid_garden.rake|rake||tırmık|
 kid_garden.fence|fence||çit|
-travel.gate # gate = biniş kapısı
+kid_garden.gate|gate||bahçe kapısı|kapı
 kid_garden.bench|bench||bank|
 kid_garden.rose|rose||gül|
 kid_garden.tulip|tulip||lale|
@@ -39,9 +39,7 @@ kid_garden.path|path||yol|patika
 kid_garden.ladder|ladder||merdiven|
 kid_garden.shed|shed||kulübe|baraka
 kid_garden.birdhouse|birdhouse||kuş evi|kuş yuvası
-@kind word verb
 kid_garden.hammock|hammock||hamak|
-@kind word noun
 kid_garden.barbecue|barbecue||mangal|
 kid_garden.tent|tent||çadır|
 kid_garden.acorn|acorn||meşe palamudu|palamut
@@ -75,4 +73,4 @@ kid_garden.s2_4|We pick the ripe tomatoes in the morning.|In the morning we pick
 kid_garden.s2_5|The squirrel has an acorn in its paws.||Sincabın patilerinde bir meşe palamudu var.|
 kid_garden.s2_6|The path goes to the old gate.||Yol eski kapıya gider.|
 kid_garden.s2_7|The flowers need water and sunlight.|The flowers need sunlight and water.|Çiçeklerin suya ve güneş ışığına ihtiyacı var.|
-kid_garden.s2_8|I am reading a book in the hammock.||Hamakta kitap okuyorum.|
+kid_garden.s2_8|I am reading a book in the hammock.|In the hammock I am reading a book.|Hamakta kitap okuyorum.|

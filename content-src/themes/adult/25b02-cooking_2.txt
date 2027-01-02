@@ -7,7 +7,6 @@
 cooking_2.chop|chop||doğramak|
 cooking_2.slice|slice||dilimlemek|
 cooking_2.grate|grate||rendelemek|
-@kind word verb
 kid_kitchen.stir|stir||karıştırmak|
 cooking_2.roast|roast||fırında kızartmak|kavurmak
 cooking_2.steam|steam||buharda pişirmek|
@@ -17,7 +16,6 @@ cooking_2.cover|cover||üstünü örtmek|kapatmak
 cooking_2.spread|spread||sürmek|yaymak
 cooking_2.sprinkle|sprinkle||serpmek|
 cooking_2.beat|beat||çırpmak|
-@kind word verb
 kid_actions_2.squeeze|squeeze||sıkmak|
 cooking_2.drain|drain||süzmek|
 cooking_2.freeze|freeze||dondurmak|
@@ -45,7 +43,6 @@ cooking_2.yeast|yeast||maya|
 cooking_2.baking_powder|baking powder||kabartma tozu|
 @kind word noun
 kid_meals.chickpea|chickpea||nohut|
-@kind word verb
 kid_meals.lentil|lentil||mercimek|
 @kind phrase
 cooking_2.ground_beef|ground beef|minced meat|kıyma|
@@ -55,10 +52,12 @@ cooking_2.lamb|lamb||kuzu eti|kuzu
 cooking_2.seafood|seafood||deniz ürünleri|
 cooking_2.pastry|pastry||hamur işi|börek
 cooking_2.crust|crust||kabuk|
+@kind word adjective
 cooking_2.raw|raw||çiğ|
 cooking_2.tender|tender||yumuşak|lokum gibi
 
 @sentences 1
+@kind word noun
 cooking_2.s1_1|Chop the onions first.|First chop the onions.|Önce soğanları doğra.|
 cooking_2.s1_2|The chicken is still raw.||Tavuk hâlâ çiğ.|
 cooking_2.s1_3|Add some black pepper.||Biraz karabiber ekle.|

@@ -14,50 +14,35 @@ kid_space.spaceship # spaceship = uzay gemisi
 @kind word noun
 nature_science.eclipse|eclipse||tutulma|
 kid_space.oxygen # oxygen = oksijen
-@kind word noun
 kid_science.atom|atom||atom|
-@kind word noun
 kid_science.cell|cell||hücre|
 nature_science.gene|gene||gen|
-@kind word noun
 kid_science.liquid|liquid||sıvı|
-@kind word noun
 kid_science.solid|solid||katı|
 nature_science.pressure|pressure||basınç|
-@kind word noun
 kid_science.magnet|magnet||mıknatıs|
-@kind word noun
 kid_science.chemical|chemical||kimyasal|kimyasal madde
 nature_science.chemistry|chemistry||kimya|
 nature_science.physics|physics||fizik|
 nature_science.biology|biology||biyoloji|
-@kind word noun
 kid_science.fossil|fossil||fosil|
 kid_toys.dinosaur # dinosaur = dinozor
 nature_science.evolution|evolution||evrim|
-@kind word noun
 kid_science.mammal|mammal||memeli|
-@kind word noun
 kid_science.reptile|reptile||sürüngen|
-@kind word noun
 kid_science.predator|predator||yırtıcı|avcı
-@kind word noun
 kid_science.prey|prey||av|
-@kind word noun
 kid_environment.habitat|habitat||yaşam alanı|doğal yaşam alanı
 nature_science.erosion|erosion||erozyon|
 nature_science.eruption|eruption||yanardağ patlaması|patlama
-@kind word noun
 kid_science.lava|lava||lav|
 nature_science.hurricane|hurricane||kasırga|
 nature_science.tornado|tornado||hortum|
 nature_science.avalanche|avalanche||çığ|
 nature_science.humidity|humidity||nem|
 nature_science.frost|frost||don|kırağı
-@kind word noun
 kid_world_countries.equator|equator||ekvator|
 nature_science.hemisphere|hemisphere||yarım küre|yarımküre
-@kind word noun
 kid_science.result|result||sonuç|
 
 @sentences 1

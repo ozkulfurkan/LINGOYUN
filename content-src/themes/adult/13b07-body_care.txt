@@ -21,7 +21,6 @@ kid_body.eyelash # eyelash = kirpik
 kid_body_2.mustache|mustache||bıyık|
 kid_jobs.hairdresser # hairdresser = kuaför
 body_care.haircut|haircut||saç kesimi|saç tıraşı
-@kind word noun
 kid_bathroom.hairbrush|hairbrush||saç fırçası|
 @kind phrase
 body_care.hair_dryer|hair dryer||saç kurutma makinesi|
@@ -32,25 +31,22 @@ body_care.razor|razor||tıraş bıçağı|jilet
 body_care.makeup|makeup||makyaj|
 body_care.lipstick|lipstick||ruj|
 body_care.perfume|perfume||parfüm|
-@kind word noun
 kid_bathroom.tissue|tissue||kâğıt mendil|mendil
 body_care.deodorant|deodorant||deodorant|
-@kind word noun
+@kind word adjective
 kid_body_2.curly|curly||kıvırcık|
-@kind word noun
 kid_body_2.blond|blond||sarışın|sarı
-@kind word noun
 kid_body_2.bald|bald||kel|
 body_care.slim|slim||ince|zayıf
 body_care.fat|fat||şişman|
 body_care.weak|weak||zayıf|güçsüz
+@kind word noun
 body_care.height|height||boy|
 body_care.weight|weight||kilo|
 kid_family.age # age = yaş
-@kind word noun
-kid_describing_2.pretty|pretty||hoş|güzel
 @kind word adjective
-body_care.sleepy|sleepy|tired|uykulu|
+kid_describing_2.pretty|pretty||hoş|güzel
+body_care.sleepy|sleepy||uykulu|
 @kind word noun
 kid_bathroom.stomachache|stomachache||karın ağrısı|mide ağrısı
 body_care.backache|backache||sırt ağrısı|bel ağrısı

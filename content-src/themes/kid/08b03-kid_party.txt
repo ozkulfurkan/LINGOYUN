@@ -34,7 +34,7 @@ kid_party.jelly|jelly||jöle|jel
 @kind phrase
 kid_party.cotton_candy|cotton candy||pamuk şeker|
 @kind word noun
-kid_party.joke|joke||şaka|
+kid_party.joke|joke||şaka|fıkra
 kid_party.fun|fun||eğlence|
 action.smile # smile = gülümsemek
 kid_party.laughter|laughter||kahkaha|
@@ -69,6 +69,6 @@ kid_party.s2_2|I invite all my friends to my party.||Bütün arkadaşlarımı pa
 kid_party.s2_3|The magician has a rabbit in his hat.||Sihirbazın şapkasında bir tavşan var.|
 kid_party.s2_4|We wrap the gift with a red ribbon.||Hediyeyi kırmızı bir kurdeleyle paketliyoruz.|
 kid_party.s2_5|My sister is eating pink cotton candy.||Kız kardeşim pembe pamuk şeker yiyor.|
-kid_party.s2_6|My brother tells funny jokes at the party.||Erkek kardeşim partide komik şakalar yapıyor.|
-kid_party.s2_7|We can see the fireworks from our window.||Havai fişekleri penceremizden görebiliyoruz.|
+kid_party.s2_6|My brother tells funny jokes at the party.|At the party my brother tells funny jokes.|Erkek kardeşim partide komik fıkralar anlatıyor.|
+kid_party.s2_7|We can see the fireworks from our window.|From our window we can see the fireworks.|Havai fişekleri penceremizden görebiliyoruz.|
 kid_party.s2_8|The winner of the game gets a prize.||Oyunun kazananı bir ödül alır.|

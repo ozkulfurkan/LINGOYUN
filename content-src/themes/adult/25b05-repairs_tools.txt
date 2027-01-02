@@ -17,7 +17,6 @@ kid_school.glue # glue = yapıştırıcı
 repairs_tools.rope|rope||ip|halat
 repairs_tools.wire|wire||tel|kablo
 repairs_tools.wood|wood||tahta|odun
-@kind word noun
 kid_environment.metal|metal||metal|
 repairs_tools.brick|brick||tuğla|
 repairs_tools.cement|cement||çimento|
@@ -27,7 +26,6 @@ repairs_tools.flush|flush||sifonu çekmek|
 @kind word noun
 repairs_tools.wallpaper|wallpaper||duvar kâğıdı|
 repairs_tools.roller|roller||rulo|boya rulosu
-@kind word noun
 kid_garden.hose|hose||hortum|
 kid_toys.shovel # shovel = kürek
 repairs_tools.gardening|gardening||bahçıvanlık|bahçe işleri
@@ -39,7 +37,6 @@ repairs_tools.assemble|assemble||monte etmek|kurmak
 repairs_tools.scrub|scrub||ovmak|fırçalamak
 repairs_tools.wipe|wipe||silmek|
 repairs_tools.polish|polish||cilalamak|parlatmak
-@kind word verb
 kid_home_2.fold|fold||katlamak|
 @kind word noun
 repairs_tools.stain|stain||leke|
@@ -53,7 +50,9 @@ repairs_tools.clothesline|clothesline|washing line|çamaşır ipi|
 repairs_tools.dry_cleaner|dry cleaner|dry cleaner's|kuru temizleme|kuru temizlemeci
 @kind word noun
 repairs_tools.housework|housework||ev işi|
+@kind word adjective
 repairs_tools.rusty|rusty||paslı|
+@kind word noun
 repairs_tools.crack|crack||çatlak|
 repairs_tools.hole|hole||delik|
 repairs_tools.switch|switch||düğme|anahtar
@@ -69,7 +68,7 @@ repairs_tools.s1_7|This key is old and rusty.|This key is rusty and old.|Bu anah
 repairs_tools.s1_8|Wipe the table, please.|Please wipe the table.|Masayı sil lütfen.|
 
 @sentences 2
-repairs_tools.s2_1|We need a ladder and a drill to hang the lamp.|To hang the lamp we need a ladder and a drill.|Lambayı asmak için bir merdivene ve bir matkaba ihtiyacımız var.|
+repairs_tools.s2_1|We need a ladder and a drill to hang the lamp.|To hang the lamp we need a ladder and a drill.;We need a drill and a ladder to hang the lamp.;To hang the lamp we need a drill and a ladder.|Lambayı asmak için bir merdivene ve bir matkaba ihtiyacımız var.|
 repairs_tools.s2_2|My son mows the lawn every two weeks.|Every two weeks my son mows the lawn.|Oğlum iki haftada bir çimleri biçer.|
 repairs_tools.s2_3|There is a crack in the bathroom wall.|In the bathroom wall there is a crack.|Banyo duvarında bir çatlak var.|
 repairs_tools.s2_4|It took two hours to assemble this wardrobe.||Bu gardırobu kurmak iki saat sürdü.|

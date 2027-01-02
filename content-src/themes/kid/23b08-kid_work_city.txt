@@ -78,4 +78,4 @@ kid_work_city.s3_4|She works as a journalist for a company in the city center.||
 kid_work_city.s3_5|The rescue team found the lost hikers in the mountains before sunset.|Before sunset the rescue team found the lost hikers in the mountains.|Kurtarma ekibi kayıp yürüyüşçüleri gün batımından önce dağlarda buldu.|
 kid_work_city.s3_6|My uncle drives a truck, so he is often away from home.||Amcam kamyon sürüyor, bu yüzden sık sık evden uzakta oluyor.|
 kid_work_city.s3_7|The director chose two children from our school for her new film.|For her new film the director chose two children from our school.|Yönetmen yeni filmi için okulumuzdan iki çocuk seçti.|
-kid_work_city.s3_8|When I grow up, I want to design bridges and tall buildings.|I want to design bridges and tall buildings when I grow up.|Büyüyünce köprüler ve yüksek binalar tasarlamak istiyorum.|
+kid_work_city.s3_8|When I grow up, I want to design bridges and tall buildings.|I want to design bridges and tall buildings when I grow up.;When I grow up, I want to design tall buildings and bridges.;I want to design tall buildings and bridges when I grow up.|Büyüyünce köprüler ve yüksek binalar tasarlamak istiyorum.|

@@ -5,63 +5,42 @@
 @words
 @kind word verb
 kid_actions_2.begin|begin||başlamak|
-@kind word verb
 kid_party.enjoy|enjoy||keyif almak|tadını çıkarmak
-kid_family.love # love = sevgi
-@kind word verb
+actions_1b.love|love||sevmek|çok sevmek
 kid_actions_2.need|need||ihtiyacı olmak|
-@kind word verb
-kid_actions_2.become|become||olmak|haline gelmek
+kid_actions_2.become|become||olmak|hâline gelmek
 actions_1b.put|put||koymak|
 actions_1b.turn_on|turn on||açmak|
 actions_1b.turn_off|turn off||kapatmak|
 actions_1b.look_at|look at||bakmak|
-@kind word verb
 kid_actions_2.look_for|look for||aramak|
 actions_1b.wait_for|wait for||beklemek|
 actions_1b.talk|talk||konuşmak|sohbet etmek
-@kind word verb
 kid_actions_2.stand_up|stand up||ayağa kalkmak|
-@kind word verb
 kid_actions_2.sit_down|sit down||oturmak|
-@kind word verb
 kid_actions_2.go_out|go out||dışarı çıkmak|
-@kind word verb
 kid_actions_2.come_back|come back||geri gelmek|dönmek
-@kind word verb
 kid_actions_2.go_to_bed|go to bed||yatmak|yatağa gitmek
-@kind word verb
 kid_actions_2.pick_up|pick up||almak|yerden almak
 actions_1b.fall_asleep|fall asleep||uyuyakalmak|uykuya dalmak
 actions_1b.dream|dream||rüya görmek|
-@kind word verb
 kid_party.shout|shout||bağırmak|
-@kind word verb
 kid_body_2.whisper|whisper||fısıldamak|
 kid_family.hug # hug = sarılmak
 kid_family.kiss # kiss = öpmek
-@kind word verb
 kid_numbers_2.add|add||eklemek|toplamak
-@kind word verb
 kid_actions_2.knock|knock||kapıyı çalmak|vurmak
 actions_1b.drop|drop||düşürmek|
-@kind word verb
 kid_actions_2.press|press||basmak|
-@kind word verb
 kid_home_2.feed|feed||beslemek|
-@kind word verb
 kid_body_2.shake|shake||sallamak|
-@kind word verb
 kid_actions_2.lock|lock||kilitlemek|
 actions_1b.hate|hate||nefret etmek|
 actions_1b.guess|guess||tahmin etmek|
 actions_1b.notice|notice||fark etmek|
-@kind word verb
 kid_feelings.worry|worry||endişelenmek|
 actions_1b.disturb|disturb||rahatsız etmek|
-@kind word verb
 kid_home_2.sweep|sweep||süpürmek|
-@kind word verb
 kid_garden.dig|dig||kazmak|
 actions_1b.pick|pick||seçmek|toplamak
 actions_1b.marry|marry||evlenmek|
@@ -74,7 +53,7 @@ actions_1b.s1_4|We go to bed at eleven.|At eleven we go to bed.|On birde yatarı
 actions_1b.s1_5|She loves her job.||O işini seviyor.|
 actions_1b.s1_6|Sit down, please.|Please sit down.|Otur lütfen.|
 actions_1b.s1_7|I was born in May.||Mayısta doğdum.|
-actions_1b.s1_8|They want to marry.||Onlar evlenmek istiyor.|
+actions_1b.s1_8|They want to get married.||Onlar evlenmek istiyor.|
 
 @sentences 2
 actions_1b.s2_1|I am looking for my car keys.||Araba anahtarlarımı arıyorum.|

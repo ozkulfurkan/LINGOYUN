@@ -128,7 +128,9 @@ function build() {
           if (parts.length > 1) {
             // Defines or changes a concept and its two texts.
             if (parts.length !== 5 && !(parts.length === 6 && isSentence)) {
-              return void problems.push(`${at} needs id|en|enAlts|tr|trAlts (sentences: |anyOrder)`);
+              return void problems.push(
+                `${at} needs id|en|enAlts|tr|trAlts (sentences: |anyOrder)`,
+              );
             }
             const [, enText, enAlts, trText, trAlts, anyOrder = ''] = parts;
             if (!enText.trim() || !trText.trim()) return void problems.push(`${at} empty text`);
@@ -139,7 +141,8 @@ function build() {
             if (items) {
               en[bucket][id].anyOrder = items;
               const missing = items.filter((item) => !enText.includes(item));
-              if (missing.length) problems.push(`${at} anyOrder not in the text: ${missing.join(', ')}`);
+              if (missing.length)
+                problems.push(`${at} anyOrder not in the text: ${missing.join(', ')}`);
             } else delete en[bucket][id].anyOrder;
             tr[bucket][id] = { ...tr[bucket][id], ...entry(trText, trAlts) };
             if (!entry(trText, trAlts).alt) delete tr[bucket][id].alt;
@@ -154,7 +157,16 @@ function build() {
               pathConcepts.push(concept);
               ownIds.add(id);
               concepts.set(id, { ...concept, file: 'path.json' });
-            } else open(id, type);
+            } else {
+              open(id, type);
+              // A corrected @kind reaches a concept this theme introduced (its first home).
+              const own = pathConcepts.find((c) => c.id === id);
+              if (own && !isSentence && own.topic === theme.title) {
+                own.kind = kind;
+                if (tag) own.tags = [tag];
+                else delete own.tags;
+              }
+            }
             defined++;
           } else if (!concepts.has(id)) {
             return void problems.push(

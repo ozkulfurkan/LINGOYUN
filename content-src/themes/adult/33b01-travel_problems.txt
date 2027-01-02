@@ -8,9 +8,9 @@ travel_problems.itinerary|itinerary||gezi planı|seyahat programı
 travel_problems.destination|destination||varış noktası|gidilecek yer
 travel_problems.layover|layover|stopover|aktarma|aktarma molası
 @kind phrase
-travel_problems.connecting_flight|connecting flight||aktarmalı uçuş|bağlantılı uçuş
+travel_problems.connecting_flight|connecting flight||aktarma uçuşu|bağlantılı uçuş;bağlantı uçuşu;aktarmalı uçuş
 travel_problems.missed_connection|missed connection||kaçırılan aktarma|
-@kind word noun
+@kind word adjective
 travel_problems.overbooked|overbooked||fazla rezervasyon yapılmış|
 @kind phrase
 travel_problems.baggage_claim|baggage claim||bagaj alım yeri|bagaj alımı
@@ -23,8 +23,9 @@ travel_problems.check_out|check out||otelden ayrılmak|çıkış yapmak
 travel_problems.aisle_seat|aisle seat||koridor koltuğu|
 travel_problems.window_seat|window seat||pencere kenarı koltuğu|
 travel_problems.jet_lag|jet lag||jet lag|saat farkı yorgunluğu
-@kind word noun
+@kind word adjective
 travel_problems.seasick|seasick||deniz tutmuş|
+@kind word noun
 travel_problems.turbulence|turbulence||türbülans|
 @kind phrase
 travel_problems.emergency_exit|emergency exit||acil çıkış|
@@ -48,13 +49,14 @@ travel_problems.landmark|landmark||simge yapı|önemli yapı
 @kind phrase
 travel_problems.off_season|off season||sezon dışı|düşük sezon
 travel_problems.peak_season|peak season||yüksek sezon|
-@kind word noun
+@kind word adjective
 travel_problems.stranded|stranded||mahsur|mahsur kalmış
+@kind word noun
 travel_problems.breakdown|breakdown||arıza|
 @kind phrase
 travel_problems.flat_tire|flat tire||patlak lastik|
 @kind word noun
-travel_problems.detour|detour||dolambaçlı yol|servis yolu
+travel_problems.detour|detour||dolambaçlı yol|dolaşma;güzergâh değişikliği
 travel_problems.toll|toll||geçiş ücreti|
 @kind phrase
 travel_problems.rental_car|rental car||kiralık araba|
@@ -87,7 +89,7 @@ travel_problems.s2_8|My whole family came to the airport to see me off.||Bütün
 
 @sentences 3
 travel_problems.s3_1|If you had bought travel insurance, you would not have paid for the lost luggage yourself.|You would not have paid for the lost luggage yourself if you had bought travel insurance.|Seyahat sigortası yaptırsaydın kayıp bavulun parasını kendin ödemezdin.|
-travel_problems.s3_2|The customs officer asked us to open every bag, even though we had nothing to declare.||Beyan edecek hiçbir şeyimiz olmamasına rağmen gümrük memuru bütün çantaları açmamızı istedi.|
+travel_problems.s3_2|The customs officer asked us to open every bag, even though we had nothing to declare.|Even though we had nothing to declare, the customs officer asked us to open every bag.|Beyan edecek hiçbir şeyimiz olmamasına rağmen gümrük memuru bütün çantaları açmamızı istedi.|
 travel_problems.s3_3|When the plane flew into heavy turbulence, the flight attendants told everyone to stay in their seats.|The flight attendants told everyone to stay in their seats when the plane flew into heavy turbulence.|Uçak şiddetli türbülansa girince hostesler herkese yerinde kalmasını söyledi.|
 travel_problems.s3_4|We had to take a long detour through the mountains because a bridge had been damaged by the flood.|Because a bridge had been damaged by the flood we had to take a long detour through the mountains.|Bir köprü selde hasar gördüğü için dağlardan uzun bir dolambaçlı yola girmek zorunda kaldık.|
 travel_problems.s3_5|The hostel was so noisy that we moved to a small guesthouse near the harbor the next morning.||Hostel o kadar gürültülüydü ki ertesi sabah limanın yakınındaki küçük bir pansiyona geçtik.|

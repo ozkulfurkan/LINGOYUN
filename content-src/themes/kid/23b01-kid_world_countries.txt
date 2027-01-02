@@ -30,7 +30,9 @@ kid_world_countries.festival|festival||festival|
 kid_world_countries.population|population||nüfus|
 kid_world_countries.president|president||cumhurbaşkanı|başkan
 law_official.citizen # citizen = vatandaş
+@kind word adjective
 kid_world_countries.foreign|foreign||yabancı|
+@kind word noun
 quality.famous # famous = ünlü
 kid_world_countries.monument|monument||anıt|
 kid_world_countries.statue|statue||heykel|
@@ -69,10 +71,10 @@ kid_world_countries.s2_8|There is a famous statue in the city square.|In the cit
 
 @sentences 3
 kid_world_countries.s3_1|If I had a lot of money, I would travel to Japan.|I would travel to Japan if I had a lot of money.|Çok param olsaydı Japonya'ya seyahat ederdim.|
-kid_world_countries.s3_2|It is very hot near the equator and very cold at the poles.||Ekvatorun yakını çok sıcak, kutuplar ise çok soğuktur.|
+kid_world_countries.s3_2|It is very hot near the equator and very cold at the poles.|It is very cold at the poles and very hot near the equator.|Ekvatorun yakını çok sıcak, kutuplar ise çok soğuktur.|
 kid_world_countries.s3_3|People in different countries speak different languages but smile in the same way.||Farklı ülkelerdeki insanlar farklı diller konuşur ama aynı şekilde gülümser.|
-kid_world_countries.s3_4|During the festival, people wear traditional clothes and dance in the streets.||Festival sırasında insanlar geleneksel kıyafetler giyip sokaklarda dans eder.|
-kid_world_countries.s3_5|My pen friend lives in Brazil, so we write to each other in English.||Mektup arkadaşım Brezilya'da yaşıyor, bu yüzden birbirimize İngilizce yazıyoruz.|
+kid_world_countries.s3_4|During the festival, people wear traditional clothes and dance in the streets.|People wear traditional clothes and dance in the streets during the festival.;During the festival, people dance in the streets and wear traditional clothes.|Festival sırasında insanlar geleneksel kıyafetler giyip sokaklarda dans eder.|
+kid_world_countries.s3_5|My pen pal lives in Brazil, so we write to each other in English.|My pen friend lives in Brazil, so we write to each other in English.|Mektup arkadaşım Brezilya'da yaşıyor, bu yüzden birbirimize İngilizce yazıyoruz.|
 kid_world_countries.s3_6|When it is morning in Turkey, it is still night in the United States.|It is still night in the United States when it is morning in Turkey.|Türkiye'de sabahken Amerika Birleşik Devletleri'nde hâlâ gecedir.|
 kid_world_countries.s3_7|The Great Wall of China is so long that it crosses many mountains.||Çin Seddi o kadar uzundur ki birçok dağı aşar.|
 kid_world_countries.s3_8|We learned the names and flags of twenty countries at school this month.|This month we learned the names and flags of twenty countries at school.|Bu ay okulda yirmi ülkenin adını ve bayrağını öğrendik.|

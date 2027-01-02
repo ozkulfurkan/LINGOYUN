@@ -23,27 +23,18 @@ kid_jobs.librarian # librarian = kütüphaneci
 kid_jobs.mail_carrier # mail carrier = postacı
 @kind word noun
 kid_work_city.actor|actor||erkek oyuncu|aktör
-@kind word noun
 kid_work_city.actress|actress||kadın oyuncu|aktris
-@kind word noun
 kid_work_city.secretary|secretary||sekreter|
-@kind word noun
 kid_work_city.architect|architect||mimar|
-@kind word noun
 kid_work_city.barber|barber||berber|
-@kind word noun
 kid_fairy_tales.soldier|soldier||asker|
-@kind word noun
 kid_work_city.guard|guard||güvenlik görevlisi|bekçi
-@kind word noun
 kid_work_city.cleaner|cleaner||temizlik görevlisi|
 @kind phrase
 jobs_1.flight_attendant|flight attendant||hostes|uçuş görevlisi
-@kind phrase
 kid_work_city.truck_driver|truck driver||kamyon şoförü|
 @kind word noun
 kid_work_city.surgeon|surgeon||cerrah|
-@kind word noun
 kid_work_city.designer|designer||tasarımcı|
 jobs_1.director|director||müdür|yönetmen
 jobs_1.babysitter|babysitter||bebek bakıcısı|
@@ -52,11 +43,8 @@ kid_jobs.worker # worker = işçi
 kid_jobs.shepherd # shepherd = çoban
 kid_jobs.inventor # inventor = mucit
 jobs_1.model|model||manken|
-@kind word noun
 kid_work_city.programmer|programmer||yazılımcı|programcı
-@kind word noun
 kid_work_city.businessman|businessman||iş adamı|
-@kind word noun
 kid_work_city.businesswoman|businesswoman||iş kadını|
 
 @sentences 1
@@ -74,7 +62,7 @@ jobs_1.s2_1|My father was a soldier for twenty years.|For twenty years my father
 jobs_1.s2_2|The firefighters arrived in five minutes.|In five minutes the firefighters arrived.|İtfaiyeciler beş dakikada geldi.|
 jobs_1.s2_3|The tailor will finish my suit on Friday.|On Friday the tailor will finish my suit.|Terzi takım elbisemi cuma günü bitirecek.|
 jobs_1.s2_4|Her husband is a truck driver and works at night.||Kocası kamyon şoförü ve geceleri çalışıyor.|
-jobs_1.s2_5|The photographer takes pictures at weddings.|At weddings the photographer takes pictures.|Fotoğrafçı düğünlerde resim çeker.|
+jobs_1.s2_5|The photographer takes pictures at weddings.|At weddings the photographer takes pictures.|Fotoğrafçı düğünlerde fotoğraf çeker.|
 jobs_1.s2_6|My cousin wants to be an actress.||Kuzenim oyuncu olmak istiyor.|
 jobs_1.s2_7|The librarian helps the students find books.||Kütüphaneci öğrencilerin kitap bulmasına yardım eder.|
 jobs_1.s2_8|I go to the barber once a month.|Once a month I go to the barber.|Ayda bir kez berbere giderim.|

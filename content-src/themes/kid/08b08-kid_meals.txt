@@ -21,7 +21,6 @@ kid_meals.pie|pie||turta|börek
 kid_meals.pudding|pudding||puding|
 kid_meals.noodles|noodles||erişte|noodle
 kid_meals.beans|beans||fasulye|fasulyeler
-@kind word verb
 kid_meals.lentil|lentil||mercimek|
 @kind phrase
 kid_meals.lentil_soup|lentil soup||mercimek çorbası|
@@ -56,9 +55,9 @@ kid_meals.donut|donut|doughnut|donut|çörek
 @sentences 1
 kid_meals.s1_1|The soup is delicious.||Çorba lezzetli.|
 kid_meals.s1_2|Lemons are sour.||Limonlar ekşidir.|
-kid_meals.s1_3|I like spicy food.||Baharatlı yemek severim.|
-kid_meals.s1_4|This toast is crunchy.||Bu tost çıtır.|
-kid_meals.s1_5|We have pie for dessert.||Tatlı olarak turta var.|
+kid_meals.s1_3|I like spicy food.||Acılı yemek severim.|
+kid_meals.s1_4|This toast is crunchy.||Bu kızarmış ekmek çıtır.|
+kid_meals.s1_5|We have pie for dessert.|For dessert we have pie.|Tatlı olarak turta var.|
 kid_meals.s1_6|Do you want ketchup?||Ketçap ister misin?|
 kid_meals.s1_7|I want a fried egg.||Sahanda yumurta istiyorum.|
 kid_meals.s1_8|My snack is an apple.||Atıştırmalığım bir elma.|
@@ -68,7 +67,7 @@ kid_meals.s2_1|I eat a boiled egg for breakfast.|For breakfast I eat a boiled eg
 kid_meals.s2_2|My grandmother makes the best lentil soup.||En iyi mercimek çorbasını büyükannem yapar.|
 kid_meals.s2_3|Breakfast is the first meal of the day.||Kahvaltı günün ilk öğünüdür.|
 kid_meals.s2_4|We drink iced tea on hot days.|On hot days we drink iced tea.|Sıcak günlerde buzlu çay içeriz.|
-kid_meals.s2_5|There are raisins and nuts in this muffin.|There are nuts and raisins in this muffin.|Bu muffinde kuru üzüm ve fındık var.|
+kid_meals.s2_5|There are raisins and hazelnuts in this muffin.|There are hazelnuts and raisins in this muffin.;In this muffin there are raisins and hazelnuts.;In this muffin there are hazelnuts and raisins.|Bu muffinde kuru üzüm ve fındık var.|
 kid_meals.s2_6|Chew your food before you swallow it.||Yemeğini yutmadan önce çiğne.|
 kid_meals.s2_7|The soup is salty but tasty.||Çorba tuzlu ama leziz.|
 kid_meals.s2_8|My little sister loves mashed potatoes.||Küçük kız kardeşim patates püresine bayılır.|

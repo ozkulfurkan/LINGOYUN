@@ -9,7 +9,6 @@ phrasal_verbs_1.look_out|look out||dikkat etmek|
 phrasal_verbs_1.look_around|look around||etrafa bakmak|gezinmek
 phrasal_verbs_1.give_up|give up||vazgeçmek|bırakmak
 phrasal_verbs_1.give_away|give away||bedava vermek|ele vermek
-@kind word verb
 kid_friends_games.give_back|give back||geri vermek|
 phrasal_verbs_1.put_away|put away||yerine koymak|kaldırmak
 phrasal_verbs_1.put_down|put down||yere bırakmak|indirmek
@@ -21,7 +20,6 @@ phrasal_verbs_1.come_along|come along||birlikte gelmek|
 phrasal_verbs_1.come_from|come from||-den gelmek|-li olmak
 phrasal_verbs_1.come_out|come out||ortaya çıkmak|yayımlanmak
 phrasal_verbs_1.turn_up|turn up||çıkagelmek|sesini açmak
-@kind word verb
 kid_actions_2.turn_around|turn around||arkasını dönmek|
 phrasal_verbs_1.turn_into|turn into||dönüşmek|
 phrasal_verbs_1.take_out|take out||dışarı çıkarmak|
@@ -41,7 +39,6 @@ phrasal_verbs_1.fill_up|fill up||doldurmak|
 phrasal_verbs_1.find_out|find out||öğrenmek|ortaya çıkarmak
 phrasal_verbs_1.hand_in|hand in||teslim etmek|
 phrasal_verbs_1.hand_out|hand out||dağıtmak|
-@kind word verb
 kid_friends_games.hang_out|hang out||takılmak|vakit geçirmek
 phrasal_verbs_1.hurry_up|hurry up||acele etmek|
 phrasal_verbs_1.knock_down|knock down||devirmek|yıkmak
@@ -74,6 +71,6 @@ phrasal_verbs_1.s3_2|They broke up two years ago, but they still hang out with t
 phrasal_verbs_1.s3_3|Could you go over the report once more before we hand it out to the customers?||Müşterilere dağıtmadan önce raporu bir kez daha gözden geçirir misin?|
 phrasal_verbs_1.s3_4|The caterpillar turns into a butterfly, and children are always amazed when they see it.||Tırtıl bir kelebeğe dönüşür ve çocuklar bunu gördüklerinde hep hayret eder.|
 phrasal_verbs_1.s3_5|If the shoes do not fit, you can take them back to the store within thirty days.|You can take them back to the store within thirty days if the shoes do not fit.|Ayakkabılar olmazsa otuz gün içinde mağazaya geri götürebilirsin.|
-phrasal_verbs_1.s3_6|The phone company cut off our line because we had forgotten to pay the last two bills.||Son iki faturayı ödemeyi unuttuğumuz için telefon şirketi hattımızı kesti.|
-phrasal_verbs_1.s3_7|He kept on talking even though everyone in the room was clearly tired and wanted to leave.||Odadaki herkes açıkça yorgun olmasına ve gitmek istemesine rağmen konuşmaya devam etti.|
+phrasal_verbs_1.s3_6|The phone company cut off our line because we had forgotten to pay the last two bills.|Because we had forgotten to pay the last two bills, the phone company cut off our line.|Son iki faturayı ödemeyi unuttuğumuz için telefon şirketi hattımızı kesti.|
+phrasal_verbs_1.s3_7|He kept on talking even though everyone in the room was clearly tired and wanted to leave.|Even though everyone in the room was clearly tired and wanted to leave, he kept on talking.|Odadaki herkesin yorgun olduğu ve gitmek istediği belli olmasına rağmen konuşmaya devam etti.|
 phrasal_verbs_1.s3_8|When you have finished with the tools, please clean up the garage and put everything away.|Please clean up the garage and put everything away when you have finished with the tools.|Aletlerle işin bitince lütfen garajı topla ve her şeyi yerine koy.|

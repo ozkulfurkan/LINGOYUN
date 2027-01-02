@@ -10285,11 +10285,18 @@
   },
   "animals_1.s2_1": {
     "text": "We saw a giraffe and two zebras at the zoo.",
-    "alt": ["At the zoo we saw a giraffe and two zebras."]
+    "alt": [
+      "At the zoo we saw a giraffe and two zebras.",
+      "We saw two zebras and a giraffe at the zoo.",
+      "At the zoo we saw two zebras and a giraffe."
+    ]
   },
   "animals_1.s2_2": {
     "text": "My grandfather has goats and a donkey on his farm.",
-    "alt": ["On his farm my grandfather has goats and a donkey."]
+    "alt": [
+      "On his farm my grandfather has goats and a donkey.",
+      "My grandfather has a donkey and goats on his farm."
+    ]
   },
   "animals_1.s2_3": {
     "text": "Whales and dolphins live in the sea.",
@@ -10304,7 +10311,7 @@
   },
   "animals_1.s2_6": {
     "text": "Bees make honey in spring and summer.",
-    "alt": ["In spring and summer bees make honey."]
+    "alt": ["In spring and summer bees make honey.", "Bees make honey in summer and spring."]
   },
   "animals_1.s2_7": {
     "text": "Our kitten sleeps next to the puppy."
@@ -10348,7 +10355,11 @@
   },
   "nature_1.s2_3": {
     "text": "She has red roses and white daisies in her garden.",
-    "alt": ["In her garden she has red roses and white daisies."]
+    "alt": [
+      "In her garden she has red roses and white daisies.",
+      "She has white daisies and red roses in her garden.",
+      "In her garden she has white daisies and red roses."
+    ]
   },
   "nature_1.s2_4": {
     "text": "It is very hot in the desert during the day.",
@@ -10395,7 +10406,8 @@
     "text": "I want a slice of melon, please."
   },
   "fruit_vegetables.s2_2": {
-    "text": "My mother cooks beans with tomato and garlic."
+    "text": "My mother cooks beans with tomato and garlic.",
+    "alt": ["My mother cooks beans with garlic and tomato."]
   },
   "fruit_vegetables.s2_3": {
     "text": "There are walnuts and raisins in this cake.",
@@ -10403,7 +10415,11 @@
   },
   "fruit_vegetables.s2_4": {
     "text": "We grow corn and pumpkins on our farm.",
-    "alt": ["On our farm we grow corn and pumpkins."]
+    "alt": [
+      "On our farm we grow corn and pumpkins.",
+      "We grow pumpkins and corn on our farm.",
+      "On our farm we grow pumpkins and corn."
+    ]
   },
   "fruit_vegetables.s2_5": {
     "text": "Peel the potatoes and wash the lettuce.",
@@ -10415,7 +10431,11 @@
   },
   "fruit_vegetables.s2_7": {
     "text": "I eat an apple or a pear every day.",
-    "alt": ["Every day I eat an apple or a pear."]
+    "alt": [
+      "Every day I eat an apple or a pear.",
+      "I eat a pear or an apple every day.",
+      "Every day I eat a pear or an apple."
+    ]
   },
   "fruit_vegetables.s2_8": {
     "text": "Put some parsley on the soup."
@@ -10446,13 +10466,18 @@
   },
   "kitchen_1.s2_1": {
     "text": "Mix the eggs and the flour in a big bowl.",
-    "alt": ["In a big bowl mix the eggs and the flour."]
+    "alt": [
+      "In a big bowl mix the eggs and the flour.",
+      "Mix the flour and the eggs in a big bowl.",
+      "In a big bowl mix the flour and the eggs."
+    ]
   },
   "kitchen_1.s2_2": {
     "text": "Boil the water and make some tea."
   },
   "kitchen_1.s2_3": {
-    "text": "I wash the dishes and my husband cooks."
+    "text": "I wash the dishes and my husband cooks.",
+    "alt": ["My husband cooks and I wash the dishes."]
   },
   "kitchen_1.s2_4": {
     "text": "There are two pizzas in the oven.",
@@ -10506,7 +10531,11 @@
   },
   "clothes_2.s2_3": {
     "text": "I wear sneakers and shorts in summer.",
-    "alt": ["In summer I wear sneakers and shorts."]
+    "alt": [
+      "In summer I wear sneakers and shorts.",
+      "I wear shorts and sneakers in summer.",
+      "In summer I wear shorts and sneakers."
+    ]
   },
   "clothes_2.s2_4": {
     "text": "My daughter has silver earrings and a gold ring.",
@@ -10563,7 +10592,8 @@
     "text": "We have shampoo but we need toothpaste."
   },
   "home_2.s2_4": {
-    "text": "Give me the hammer and two nails."
+    "text": "Give me the hammer and two nails.",
+    "alt": ["Give me two nails and the hammer."]
   },
   "home_2.s2_5": {
     "text": "The bathroom is downstairs next to the kitchen."
@@ -10667,7 +10697,11 @@
   },
   "sports_1.s2_3": {
     "text": "We play chess or cards in the evening.",
-    "alt": ["In the evening we play chess or cards."]
+    "alt": [
+      "In the evening we play chess or cards.",
+      "We play cards or chess in the evening.",
+      "In the evening we play cards or chess."
+    ]
   },
   "sports_1.s2_4": {
     "text": "There are many fans at the stadium today.",
@@ -10807,7 +10841,7 @@
   },
   "small_talk.s1_4": {
     "text": "Can you help me, please?",
-    "alt": ["Please can you help me?"]
+    "alt": ["Please can you help me?", "Can you please help me?"]
   },
   "small_talk.s1_5": {
     "text": "I don't know the answer."
@@ -10924,7 +10958,7 @@
     "text": "I was born in May."
   },
   "actions_1b.s1_8": {
-    "text": "They want to marry."
+    "text": "They want to get married."
   },
   "actions_1b.s2_1": {
     "text": "I am looking for my car keys."
@@ -10985,7 +11019,8 @@
     "alt": ["For three years my daughter has been playing the piano."]
   },
   "music_arts.s2_2": {
-    "text": "The audience clapped for more than five minutes."
+    "text": "The audience clapped for more than five minutes.",
+    "alt": ["For more than five minutes the audience clapped."]
   },
   "music_arts.s2_3": {
     "text": "There is a statue of a famous poet in the square.",
@@ -11090,7 +11125,7 @@
     "text": "This is an old custom."
   },
   "countries.s2_1": {
-    "text": "Istanbul is the only city on two continents."
+    "text": "Istanbul is a city on two continents."
   },
   "countries.s2_2": {
     "text": "The population of China is more than one billion."
@@ -11101,10 +11136,15 @@
   },
   "countries.s2_4": {
     "text": "We visited a castle and two churches in Spain.",
-    "alt": ["In Spain we visited a castle and two churches."]
+    "alt": [
+      "In Spain we visited a castle and two churches.",
+      "We visited two churches and a castle in Spain.",
+      "In Spain we visited two churches and a castle."
+    ]
   },
   "countries.s2_5": {
-    "text": "Foreigners need a visa to enter this country."
+    "text": "Foreigners need a visa to enter this country.",
+    "alt": ["To enter this country foreigners need a visa."]
   },
   "countries.s2_6": {
     "text": "The president will meet the king next week.",
@@ -11202,7 +11242,11 @@
   },
   "repairs_tools.s2_1": {
     "text": "We need a ladder and a drill to hang the lamp.",
-    "alt": ["To hang the lamp we need a ladder and a drill."]
+    "alt": [
+      "To hang the lamp we need a ladder and a drill.",
+      "We need a drill and a ladder to hang the lamp.",
+      "To hang the lamp we need a drill and a ladder."
+    ]
   },
   "repairs_tools.s2_2": {
     "text": "My son mows the lawn every two weeks.",
@@ -11365,11 +11409,15 @@
     "text": "I burned my hand, so I need some ointment."
   },
   "health_2.s2_2": {
-    "text": "She has a cast on her arm for six weeks."
+    "text": "She will have a cast on her arm for six weeks.",
+    "alt": ["For six weeks she will have a cast on her arm."]
   },
   "health_2.s2_3": {
     "text": "Take this cough syrup three times a day after meals.",
-    "alt": ["After meals take this cough syrup three times a day."]
+    "alt": [
+      "After meals take this cough syrup three times a day.",
+      "Take this cough syrup after meals three times a day."
+    ]
   },
   "health_2.s2_4": {
     "text": "He is walking with crutches because he sprained his ankle.",
@@ -11664,7 +11712,10 @@
     ]
   },
   "travel_problems.s3_2": {
-    "text": "The customs officer asked us to open every bag, even though we had nothing to declare."
+    "text": "The customs officer asked us to open every bag, even though we had nothing to declare.",
+    "alt": [
+      "Even though we had nothing to declare, the customs officer asked us to open every bag."
+    ]
   },
   "travel_problems.s3_3": {
     "text": "When the plane flew into heavy turbulence, the flight attendants told everyone to stay in their seats.",
@@ -11750,8 +11801,12 @@
     "text": "The burglars knew that the family was on vacation, so they took their time."
   },
   "crime_safety.s3_2": {
-    "text": "If the witness had not called the police, the robbers would have got away with it.",
-    "alt": ["The robbers would have got away with it if the witness had not called the police."]
+    "text": "If the witness had not called the police, the robbers would have gotten away with it.",
+    "alt": [
+      "The robbers would have gotten away with it if the witness had not called the police.",
+      "If the witness had not called the police, the robbers would have got away with it.",
+      "The robbers would have got away with it if the witness had not called the police."
+    ]
   },
   "crime_safety.s3_3": {
     "text": "After hiding in the forest for three days, the murderer turned himself in at the nearest police station.",
@@ -11821,7 +11876,11 @@
   },
   "personality.s2_6": {
     "text": "We need someone responsible and organized for this job.",
-    "alt": ["For this job we need someone responsible and organized."]
+    "alt": [
+      "For this job we need someone responsible and organized.",
+      "We need someone organized and responsible for this job.",
+      "For this job we need someone organized and responsible."
+    ]
   },
   "personality.s2_7": {
     "text": "She is very mature for a girl of fifteen.",
@@ -11934,10 +11993,16 @@
     "alt": ["You can take them back to the store within thirty days if the shoes do not fit."]
   },
   "phrasal_verbs_1.s3_6": {
-    "text": "The phone company cut off our line because we had forgotten to pay the last two bills."
+    "text": "The phone company cut off our line because we had forgotten to pay the last two bills.",
+    "alt": [
+      "Because we had forgotten to pay the last two bills, the phone company cut off our line."
+    ]
   },
   "phrasal_verbs_1.s3_7": {
-    "text": "He kept on talking even though everyone in the room was clearly tired and wanted to leave."
+    "text": "He kept on talking even though everyone in the room was clearly tired and wanted to leave.",
+    "alt": [
+      "Even though everyone in the room was clearly tired and wanted to leave, he kept on talking."
+    ]
   },
   "phrasal_verbs_1.s3_8": {
     "text": "When you have finished with the tools, please clean up the garage and put everything away.",
@@ -12093,7 +12158,10 @@
     "text": "I fell behind with my work last week, so I am staying late tonight to catch up."
   },
   "office_life.s3_3": {
-    "text": "She quit her desk job and became a freelancer because she wanted more control over her time."
+    "text": "She quit her desk job and became a freelancer because she wanted more control over her time.",
+    "alt": [
+      "Because she wanted more control over her time, she quit her desk job and became a freelancer."
+    ]
   },
   "office_life.s3_4": {
     "text": "Trainees have the same working hours as everyone else, but they are paid much less."
@@ -12107,7 +12175,10 @@
     "alt": ["Before the end of the week human resources will contact the three best applicants."]
   },
   "office_life.s3_7": {
-    "text": "Everyone in the office got a bonus last year because the company had made a record profit."
+    "text": "Everyone in the office got a bonus last year because the company had made a record profit.",
+    "alt": [
+      "Because the company had made a record profit, everyone in the office got a bonus last year."
+    ]
   },
   "office_life.s3_8": {
     "text": "Studies show that people who try to multitask make more mistakes than those who do one thing at a time."
@@ -12252,7 +12323,7 @@
   },
   "linking_2.s2_8": {
     "text": "I met an old friend by chance yesterday.",
-    "alt": ["Yesterday I met an old friend by chance."]
+    "alt": ["Yesterday I met an old friend by chance.", "By chance I met an old friend yesterday."]
   },
   "linking_2.s3_1": {
     "text": "Unless you start studying now, you will not be able to pass the exam in June.",
@@ -12263,7 +12334,8 @@
     "alt": ["He could hardly speak the language even though he had lived there for ten years."]
   },
   "linking_2.s3_3": {
-    "text": "At first I did not like the city, but I gradually fell in love with it."
+    "text": "At first I did not like the city, but I gradually fell in love with it.",
+    "alt": ["I did not like the city at first, but I gradually fell in love with it."]
   },
   "linking_2.s3_4": {
     "text": "She speaks slowly and clearly so that even beginners can understand what she is saying."
@@ -12278,8 +12350,12 @@
     "text": "Nowadays people rarely write letters by hand, except perhaps on very special occasions."
   },
   "linking_2.s3_8": {
-    "text": "We have been best friends ever since we met on the first day of primary school.",
-    "alt": ["Ever since we met on the first day of primary school we have been best friends."]
+    "text": "We have been best friends ever since we met on the first day of elementary school.",
+    "alt": [
+      "Ever since we met on the first day of elementary school we have been best friends.",
+      "We have been best friends ever since we met on the first day of primary school.",
+      "Ever since we met on the first day of primary school we have been best friends."
+    ]
   },
   "phrasal_verbs_2.s1_1": {
     "text": "You can always count on me."
@@ -12322,7 +12398,8 @@
     "alt": ["At the last minute the buyer backed out."]
   },
   "phrasal_verbs_2.s2_5": {
-    "text": "I still have not got around to painting the kitchen."
+    "text": "I still have not gotten around to painting the kitchen.",
+    "alt": ["I still have not got around to painting the kitchen."]
   },
   "phrasal_verbs_2.s2_6": {
     "text": "His fear of water stems from an accident in his childhood."
@@ -12354,7 +12431,10 @@
     "text": "Police have not ruled out the possibility that the fire was started on purpose."
   },
   "phrasal_verbs_2.s3_6": {
-    "text": "She finally opened up about the loss of her father after years of keeping it to herself."
+    "text": "She finally opened up about the loss of her father after years of keeping it to herself.",
+    "alt": [
+      "After years of keeping it to herself, she finally opened up about the loss of her father."
+    ]
   },
   "phrasal_verbs_2.s3_7": {
     "text": "My friends tried to talk me out of quitting, but I had already drawn up a business plan."
@@ -12362,7 +12442,8 @@
   "phrasal_verbs_2.s3_8": {
     "text": "Among dozens of applicants, she stood out because she could explain complex ideas in simple words.",
     "alt": [
-      "She stood out because she could explain complex ideas in simple words among dozens of applicants."
+      "She stood out among dozens of applicants because she could explain complex ideas in simple words.",
+      "Because she could explain complex ideas in simple words, she stood out among dozens of applicants."
     ]
   },
   "psychology_mind.s1_1": {
@@ -12528,7 +12609,10 @@
     "text": "Living in a multicultural neighborhood has taught me more about the world than any book."
   },
   "society_issues.s3_8": {
-    "text": "The union called off the strike after the company agreed to improve safety and raise salaries."
+    "text": "The union called off the strike after the company agreed to improve safety and raise salaries.",
+    "alt": [
+      "After the company agreed to improve safety and raise salaries, the union called off the strike."
+    ]
   },
   "numbers_trends.s1_1": {
     "text": "Sales dropped sharply last month.",
@@ -12596,7 +12680,7 @@
     "text": "Experts predict that the demand for electric cars will double within the next five years."
   },
   "numbers_trends.s3_4": {
-    "text": "The figures look impressive at a glance, but they hide significant differences between the regions."
+    "text": "The figures look impressive at first glance, but they hide significant differences between the regions."
   },
   "numbers_trends.s3_5": {
     "text": "London and Paris welcomed twenty and seventeen million tourists respectively, according to the latest statistics.",
@@ -12706,7 +12790,8 @@
     "text": "Check the expiration date."
   },
   "food_industry.s1_3": {
-    "text": "The milk has gone off."
+    "text": "The milk has gone bad.",
+    "alt": ["The milk has gone off."]
   },
   "food_industry.s1_4": {
     "text": "My son has a big appetite."
@@ -12726,15 +12811,15 @@
     "text": "Read the label carefully."
   },
   "food_industry.s2_1": {
-    "text": "A balanced diet includes fiber, protein and healthy fats."
+    "text": "A balanced diet includes fiber, protein and healthy fats.",
+    "anyOrder": ["fiber", "protein", "healthy fats"]
   },
   "food_industry.s2_2": {
     "text": "I have a craving for chocolate every afternoon.",
     "alt": ["Every afternoon I have a craving for chocolate."]
   },
   "food_industry.s2_3": {
-    "text": "The doctor recommended an iron supplement for a few months.",
-    "alt": ["For a few months the doctor recommended an iron supplement."]
+    "text": "The doctor recommended an iron supplement for a few months."
   },
   "food_industry.s2_4": {
     "text": "Free-range eggs cost more but they taste better."
@@ -12766,7 +12851,10 @@
     "text": "The long drought destroyed the crops and led to famine in several parts of the country."
   },
   "food_industry.s3_4": {
-    "text": "My grandparents have an orchard, so we never have to buy apples or cherries in summer."
+    "text": "My grandparents have an orchard, so we never have to buy apples or cherries in summer.",
+    "alt": [
+      "My grandparents have an orchard, so we never have to buy cherries or apples in summer."
+    ]
   },
   "food_industry.s3_5": {
     "text": "If your body cannot digest milk properly, you may have a lactose intolerance.",
@@ -12991,7 +13079,8 @@
     "alt": ["They embarked on a trip around the world after years of saving."]
   },
   "verbs_c1.s2_6": {
-    "text": "He never belittles his students, even when they make silly mistakes."
+    "text": "He never belittles his students, even when they make silly mistakes.",
+    "alt": ["Even when they make silly mistakes, he never belittles his students."]
   },
   "verbs_c1.s2_7": {
     "text": "The new road will divert heavy traffic away from the village."
@@ -13012,7 +13101,10 @@
     ]
   },
   "verbs_c1.s3_4": {
-    "text": "The airline was fined because it had repeatedly failed to comply with international safety standards."
+    "text": "The airline was fined because it had repeatedly failed to comply with international safety standards.",
+    "alt": [
+      "Because it had repeatedly failed to comply with international safety standards, the airline was fined."
+    ]
   },
   "verbs_c1.s3_5": {
     "text": "Engineers have devised a clever system that enhances the performance of the battery without raising its cost."
@@ -13267,7 +13359,10 @@
     "text": "Years of political turmoil have left the younger generation with a rather gloomy outlook on the future."
   },
   "nouns_c1.s3_7": {
-    "text": "Brevity is a virtue in business writing, because a busy reader rarely gets beyond the first paragraph."
+    "text": "Brevity is a virtue in business writing, because a busy reader rarely gets beyond the first paragraph.",
+    "alt": [
+      "Because a busy reader rarely gets beyond the first paragraph, brevity is a virtue in business writing."
+    ]
   },
   "nouns_c1.s3_8": {
     "text": "Success often owes less to talent than to persistence in the face of adversity."
@@ -13287,7 +13382,8 @@
     "alt": ["In May my probation period ends."]
   },
   "work_leadership.s1_5": {
-    "text": "Our overheads are far too high."
+    "text": "Our overhead is far too high.",
+    "alt": ["Our overheads are far too high."]
   },
   "work_leadership.s1_6": {
     "text": "That is a clear conflict of interest."
@@ -13329,7 +13425,10 @@
     "text": "A strategy that looks brilliant on paper is worthless if the workforce does not believe in it."
   },
   "work_leadership.s3_2": {
-    "text": "The chief executive resigned after an internal risk assessment had been hidden from the shareholders."
+    "text": "The chief executive resigned after an internal risk assessment had been hidden from the shareholders.",
+    "alt": [
+      "After an internal risk assessment had been hidden from the shareholders, the chief executive resigned."
+    ]
   },
   "work_leadership.s3_3": {
     "text": "Before entering a niche market, you should find out whether the customers there are willing to pay more.",
@@ -13592,7 +13691,11 @@
     "text": "Residents are up in arms about the plan to build a highway through the last forest in the region."
   },
   "idioms_5.s3_7": {
-    "text": "I would like to set the record straight, because several newspapers have got the wrong end of the stick."
+    "text": "I would like to set the record straight, because several newspapers have gotten the wrong end of the stick.",
+    "alt": [
+      "I would like to set the record straight, because several newspapers have got the wrong end of the stick.",
+      "Because several newspapers have gotten the wrong end of the stick, I would like to set the record straight."
+    ]
   },
   "idioms_5.s3_8": {
     "text": "In the same breath, he praised our work and announced that half of us would lose our jobs.",
@@ -13677,7 +13780,10 @@
     "text": "The inexorable rise of the sea has already forced several destitute communities to leave their islands."
   },
   "rare_adjectives.s3_8": {
-    "text": "He was a fervent supporter of the reform, though he remained circumspect when speaking to the press."
+    "text": "He was a fervent supporter of the reform, though he remained circumspect when speaking to the press.",
+    "alt": [
+      "Though he remained circumspect when speaking to the press, he was a fervent supporter of the reform."
+    ]
   },
   "nouns_c2.s1_1": {
     "text": "There is no panacea for poverty.",
@@ -13792,13 +13898,15 @@
     "text": "The woodpecker makes a hole in the tree."
   },
   "kid_forest_animals.s2_2": {
-    "text": "The caterpillar eats green leaves all day."
+    "text": "The caterpillar eats green leaves all day.",
+    "alt": ["All day the caterpillar eats green leaves."]
   },
   "kid_forest_animals.s2_3": {
     "text": "The beaver lives near the river."
   },
   "kid_forest_animals.s2_4": {
-    "text": "Pigeons eat bread in the park."
+    "text": "Pigeons eat bread in the park.",
+    "alt": ["In the park pigeons eat bread."]
   },
   "kid_forest_animals.s2_5": {
     "text": "The mole has small eyes and big claws.",
@@ -13847,13 +13955,15 @@
     "alt": ["Every evening my father washes the dishes."]
   },
   "kid_kitchen.s2_3": {
-    "text": "We mix milk, eggs and flour."
+    "text": "We mix milk, eggs and flour.",
+    "anyOrder": ["milk", "eggs", "flour"]
   },
   "kid_kitchen.s2_4": {
     "text": "The plates are on the top shelf."
   },
   "kid_kitchen.s2_5": {
-    "text": "I peel the potatoes with my mother."
+    "text": "I peel the potatoes with my mother.",
+    "alt": ["With my mother I peel the potatoes."]
   },
   "kid_kitchen.s2_6": {
     "text": "The cake in the oven smells good."
@@ -13905,10 +14015,12 @@
     "text": "My sister is eating pink cotton candy."
   },
   "kid_party.s2_6": {
-    "text": "My brother tells funny jokes at the party."
+    "text": "My brother tells funny jokes at the party.",
+    "alt": ["At the party my brother tells funny jokes."]
   },
   "kid_party.s2_7": {
-    "text": "We can see the fireworks from our window."
+    "text": "We can see the fireworks from our window.",
+    "alt": ["From our window we can see the fireworks."]
   },
   "kid_party.s2_8": {
     "text": "The winner of the game gets a prize."
@@ -14068,7 +14180,8 @@
     "alt": ["The flowers need sunlight and water."]
   },
   "kid_garden.s2_8": {
-    "text": "I am reading a book in the hammock."
+    "text": "I am reading a book in the hammock.",
+    "alt": ["In the hammock I am reading a book."]
   },
   "kid_numbers_2.s1_1": {
     "text": "I have a pair of gloves."
@@ -14135,7 +14248,8 @@
     "text": "This toast is crunchy."
   },
   "kid_meals.s1_5": {
-    "text": "We have pie for dessert."
+    "text": "We have pie for dessert.",
+    "alt": ["For dessert we have pie."]
   },
   "kid_meals.s1_6": {
     "text": "Do you want ketchup?"
@@ -14161,8 +14275,12 @@
     "alt": ["On hot days we drink iced tea."]
   },
   "kid_meals.s2_5": {
-    "text": "There are raisins and nuts in this muffin.",
-    "alt": ["There are nuts and raisins in this muffin."]
+    "text": "There are raisins and hazelnuts in this muffin.",
+    "alt": [
+      "There are hazelnuts and raisins in this muffin.",
+      "In this muffin there are raisins and hazelnuts.",
+      "In this muffin there are hazelnuts and raisins."
+    ]
   },
   "kid_meals.s2_6": {
     "text": "Chew your food before you swallow it."
@@ -14211,7 +14329,10 @@
   },
   "kid_sea_beach.s2_4": {
     "text": "Many colorful fish live near the coral reef.",
-    "alt": ["Near the coral reef live many colorful fish."]
+    "alt": [
+      "Near the coral reef live many colorful fish.",
+      "Near the coral reef many colorful fish live."
+    ]
   },
   "kid_sea_beach.s2_5": {
     "text": "Dad sits under the beach umbrella and reads."
@@ -14263,7 +14384,10 @@
   },
   "kid_fairy_tales.s2_4": {
     "text": "The soldiers wait in front of the castle.",
-    "alt": ["In front of the castle wait the soldiers."]
+    "alt": [
+      "In front of the castle wait the soldiers.",
+      "In front of the castle the soldiers wait."
+    ]
   },
   "kid_fairy_tales.s2_5": {
     "text": "My father tells me a fairy tale every night.",
@@ -14274,7 +14398,8 @@
     "alt": ["When the sun comes up the ghost disappears."]
   },
   "kid_fairy_tales.s2_7": {
-    "text": "They fly over the city on a magic carpet."
+    "text": "They fly over the city on a magic carpet.",
+    "alt": ["On a magic carpet they fly over the city."]
   },
   "kid_fairy_tales.s2_8": {
     "text": "The wise king asks everyone a difficult riddle."
@@ -14418,7 +14543,8 @@
     "alt": ["In the quiz I made only one mistake."]
   },
   "kid_school_2.s2_3": {
-    "text": "We look up new words in the dictionary."
+    "text": "We look up new words in the dictionary.",
+    "alt": ["We look new words up in the dictionary.", "In the dictionary we look up new words."]
   },
   "kid_school_2.s2_4": {
     "text": "Our group works on a science project."
@@ -14435,7 +14561,7 @@
     "alt": ["This year my report card is very good."]
   },
   "kid_school_2.s2_8": {
-    "text": "Do not forget your textbook at home."
+    "text": "Do not leave your textbook at home."
   },
   "kid_body_2.s1_1": {
     "text": "My hair is curly."
@@ -14515,7 +14641,8 @@
     "text": "The carpet is soft."
   },
   "kid_home_2.s2_1": {
-    "text": "I set the table and my sister washes the dishes."
+    "text": "I set the table and my sister washes the dishes.",
+    "alt": ["My sister washes the dishes and I set the table."]
   },
   "kid_home_2.s2_2": {
     "text": "My brother and I sleep in a bunk bed."
@@ -14574,7 +14701,8 @@
     "alt": ["With my grandfather we built a treehouse."]
   },
   "kid_friends_games.s2_3": {
-    "text": "The roller coaster is fast and very loud."
+    "text": "The roller coaster is fast and very loud.",
+    "alt": ["The roller coaster is very loud and fast."]
   },
   "kid_friends_games.s2_4": {
     "text": "Good friends always help each other."
@@ -14652,16 +14780,22 @@
     "alt": ["I would travel to Japan if I had a lot of money."]
   },
   "kid_world_countries.s3_2": {
-    "text": "It is very hot near the equator and very cold at the poles."
+    "text": "It is very hot near the equator and very cold at the poles.",
+    "alt": ["It is very cold at the poles and very hot near the equator."]
   },
   "kid_world_countries.s3_3": {
     "text": "People in different countries speak different languages but smile in the same way."
   },
   "kid_world_countries.s3_4": {
-    "text": "During the festival, people wear traditional clothes and dance in the streets."
+    "text": "During the festival, people wear traditional clothes and dance in the streets.",
+    "alt": [
+      "People wear traditional clothes and dance in the streets during the festival.",
+      "During the festival, people dance in the streets and wear traditional clothes."
+    ]
   },
   "kid_world_countries.s3_5": {
-    "text": "My pen friend lives in Brazil, so we write to each other in English."
+    "text": "My pen pal lives in Brazil, so we write to each other in English.",
+    "alt": ["My pen friend lives in Brazil, so we write to each other in English."]
   },
   "kid_world_countries.s3_6": {
     "text": "When it is morning in Turkey, it is still night in the United States.",
@@ -14744,7 +14878,10 @@
   },
   "kid_technology.s3_5": {
     "text": "In the future, robots may help doctors and nurses in hospitals.",
-    "alt": ["Robots may help doctors and nurses in hospitals in the future."]
+    "alt": [
+      "Robots may help doctors and nurses in hospitals in the future.",
+      "In the future, robots may help nurses and doctors in hospitals."
+    ]
   },
   "kid_technology.s3_6": {
     "text": "I want to send a message, but there is no signal in the mountains."
@@ -14970,7 +15107,7 @@
     "alt": ["During the experiment wear your safety glasses."]
   },
   "kid_science.s2_7": {
-    "text": "The speed of light is faster than sound."
+    "text": "Light travels much faster than sound."
   },
   "kid_science.s2_8": {
     "text": "Steam comes out when the water boils.",
@@ -15246,6 +15383,10 @@
   },
   "kid_work_city.s3_8": {
     "text": "When I grow up, I want to design bridges and tall buildings.",
-    "alt": ["I want to design bridges and tall buildings when I grow up."]
+    "alt": [
+      "I want to design bridges and tall buildings when I grow up.",
+      "When I grow up, I want to design tall buildings and bridges.",
+      "I want to design tall buildings and bridges when I grow up."
+    ]
   }
 }

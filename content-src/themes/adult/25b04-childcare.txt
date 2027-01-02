@@ -45,7 +45,7 @@ childcare.behave|behave||davranmak|uslu durmak
 childcare.punish|punish||cezalandırmak|
 childcare.scold|scold||azarlamak|
 childcare.spoil|spoil||şımartmak|
-@kind word noun
+@kind word adjective
 childcare.naughty|naughty||yaramaz|
 childcare.obedient|obedient||uslu|söz dinleyen
 childcare.cute|cute||sevimli|tatlı

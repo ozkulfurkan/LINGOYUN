@@ -55,11 +55,11 @@ animals_1.s1_7|The turtle is slow.||Kaplumbağa yavaştır.|
 animals_1.s1_8|She has a white rabbit.||Onun beyaz bir tavşanı var.|
 
 @sentences 2
-animals_1.s2_1|We saw a giraffe and two zebras at the zoo.|At the zoo we saw a giraffe and two zebras.|Hayvanat bahçesinde bir zürafa ve iki zebra gördük.|
-animals_1.s2_2|My grandfather has goats and a donkey on his farm.|On his farm my grandfather has goats and a donkey.|Büyükbabamın çiftliğinde keçiler ve bir eşek var.|
+animals_1.s2_1|We saw a giraffe and two zebras at the zoo.|At the zoo we saw a giraffe and two zebras.;We saw two zebras and a giraffe at the zoo.;At the zoo we saw two zebras and a giraffe.|Hayvanat bahçesinde bir zürafa ve iki zebra gördük.|
+animals_1.s2_2|My grandfather has goats and a donkey on his farm.|On his farm my grandfather has goats and a donkey.;My grandfather has a donkey and goats on his farm.|Büyükbabamın çiftliğinde keçiler ve bir eşek var.|
 animals_1.s2_3|Whales and dolphins live in the sea.|Dolphins and whales live in the sea.|Balinalar ve yunuslar denizde yaşar.|
 animals_1.s2_4|There is a big spider in the bathroom.|In the bathroom there is a big spider.|Banyoda büyük bir örümcek var.|
 animals_1.s2_5|The squirrel runs up the tree very fast.||Sincap ağaca çok hızlı tırmanıyor.|
-animals_1.s2_6|Bees make honey in spring and summer.|In spring and summer bees make honey.|Arılar ilkbahar ve yaz aylarında bal yapar.|
+animals_1.s2_6|Bees make honey in spring and summer.|In spring and summer bees make honey.;Bees make honey in summer and spring.|Arılar ilkbahar ve yaz aylarında bal yapar.|
 animals_1.s2_7|Our kitten sleeps next to the puppy.||Yavru kedimiz yavru köpeğin yanında uyuyor.|
 animals_1.s2_8|You can see penguins and sharks there.|You can see sharks and penguins there.|Orada penguenler ve köpek balıkları görebilirsin.|

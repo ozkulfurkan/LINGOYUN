@@ -58,7 +58,7 @@ kid_shopping.s1_3|The store is closed.||Mağaza kapalı.|
 kid_shopping.s1_4|This toy is cheap.||Bu oyuncak ucuz.|
 kid_shopping.s1_5|I have a piggy bank.||Bir kumbaram var.|
 kid_shopping.s1_6|We pay at the checkout.||Kasada ödeme yapıyoruz.|
-kid_shopping.s1_7|Here is your change.||Para üstünüz burada.|
+kid_shopping.s1_7|Here is your change.||Buyurun, para üstünüz.|
 kid_shopping.s1_8|What size are you?||Kaç beden giyiyorsun?|
 
 @sentences 2

@@ -4,7 +4,7 @@
 
 @words
 @kind word verb
-kid_actions_2.become|become||olmak|haline gelmek
+kid_actions_2.become|become||olmak|hâline gelmek
 kid_actions_2.begin|begin||başlamak|
 action.bring # bring = getirmek
 action.send # send = göndermek

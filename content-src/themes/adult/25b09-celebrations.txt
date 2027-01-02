@@ -7,7 +7,6 @@
 celebrations.celebrate|celebrate||kutlamak|
 @kind word noun
 celebrations.celebration|celebration||kutlama|
-@kind word noun
 kid_party.invitation|invitation||davetiye|davet
 celebrations.ceremony|ceremony||tören|
 celebrations.bride|bride||gelin|
@@ -23,27 +22,26 @@ celebrations.engagement_ring|engagement ring||nişan yüzüğü|
 celebrations.graduation|graduation||mezuniyet|
 celebrations.funeral|funeral||cenaze|
 @kind phrase
-celebrations.housewarming_party|housewarming party||ev hediyesi partisi|yeni ev partisi
+celebrations.housewarming_party|housewarming party||yeni ev partisi|yeni ev kutlaması
 toy.balloon # balloon = balon
 @kind word noun
 celebrations.fireworks|fireworks||havai fişekler|
-@kind word noun
 kid_party.parade|parade||geçit töreni|
 @kind phrase
 celebrations.gift_wrap|gift wrap||hediye paketi|hediye kâğıdı
 @kind word noun
 kid_party.ribbon|ribbon||kurdele|
-@kind word noun
 kid_party.surprise|surprise||sürpriz|
 celebrations.host|host||ev sahibi|
 @kind phrase
 celebrations.religious_holiday|religious holiday||dinî bayram|bayram
 @kind word noun
-celebrations.ramadan|Ramadan||Ramazan|
+celebrations.ramadan|Ramadan||ramazan|
 @kind word verb
 celebrations.pray|pray||dua etmek|namaz kılmak
-@kind word noun
+@kind word adjective
 celebrations.holy|holy||kutsal|
+@kind word noun
 celebrations.christmas|Christmas||Noel|
 celebrations.easter|Easter||Paskalya|
 @kind phrase
@@ -58,14 +56,13 @@ celebrations.speech|speech||konuşma|
 celebrations.greeting_card|greeting card||tebrik kartı|
 @kind word verb
 kid_party.wrap|wrap||paketlemek|sarmak
-@kind word verb
 kid_actions_2.decorate|decorate||süslemek|
 celebrations.exchange_gifts|exchange gifts||hediyeleşmek|
 celebrations.throw_a_party|throw a party||parti vermek|
 celebrations.dress_up|dress up||süslenmek|şık giyinmek
 celebrations.blow_out|blow out||üflemek|söndürmek
 celebrations.make_a_wish|make a wish||dilek tutmak|
-@kind word noun
+@kind word adjective
 celebrations.traditional|traditional||geleneksel|
 @kind phrase
 celebrations.special_occasion|special occasion||özel gün|
@@ -82,7 +79,7 @@ celebrations.s1_8|He gave a short speech.||Kısa bir konuşma yaptı.|
 
 @sentences 2
 celebrations.s2_1|They went to Italy for their honeymoon.|For their honeymoon they went to Italy.|Balayı için İtalya'ya gittiler.|
-celebrations.s2_2|My grandparents fast during Ramadan every year.|Every year my grandparents fast during Ramadan.|Büyükannem ve büyükbabam her yıl Ramazan'da oruç tutar.|
+celebrations.s2_2|My grandparents fast during Ramadan every year.|Every year my grandparents fast during Ramadan.|Büyükannem ve büyükbabam her yıl ramazanda oruç tutar.|
 celebrations.s2_3|We visit our relatives on religious holidays.|On religious holidays we visit our relatives.|Bayramlarda akrabalarımızı ziyaret ederiz.|
 celebrations.s2_4|The fireworks on New Year's Eve were unforgettable.||Yılbaşı gecesindeki havai fişekler unutulmazdı.|
 celebrations.s2_5|She wore a traditional dress at the wedding.|At the wedding she wore a traditional dress.|Düğünde geleneksel bir elbise giydi.|

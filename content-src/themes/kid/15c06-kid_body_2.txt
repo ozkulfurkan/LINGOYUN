@@ -18,10 +18,14 @@ kid_body_2.eyelid|eyelid||göz kapağı|
 kid_body_2.nostril|nostril||burun deliği|
 kid_body_2.earlobe|earlobe||kulak memesi|
 kid_body_2.freckle|freckle||çil|
+@kind word adjective
 kid_body_2.curly|curly||kıvırcık|
+@kind word noun
 travel.straight # straight = düz
+@kind word adjective
 kid_body_2.blond|blond||sarışın|sarı
 kid_body_2.bald|bald||kel|
+@kind word noun
 kid_body_2.skeleton|skeleton||iskelet|
 kid_body_2.skull|skull||kafatası|
 kid_body_2.spine|spine||omurga|

@@ -5,15 +5,11 @@
 @words
 @kind phrase
 city_services.city_center|city center||şehir merkezi|
-@kind phrase
 kid_work_city.town_hall|town hall|city hall|belediye binası|
 @kind word noun
 kid_work_city.mayor|mayor||belediye başkanı|
-@kind word noun
 kid_work_city.skyscraper|skyscraper||gökdelen|
-@kind word noun
 kid_fairy_tales.tower|tower||kule|
-@kind word noun
 kid_work_city.fountain|fountain||çeşme|fıskiye
 city_services.roundabout|roundabout||döner kavşak|
 @kind phrase
@@ -54,19 +50,19 @@ city_services.shelter|shelter||barınak|
 @kind phrase
 city_services.recycling_bin|recycling bin||geri dönüşüm kutusu|
 city_services.noise_pollution|noise pollution||gürültü kirliliği|
-city_services.rush_hour|rush hour||iş çıkışı trafiği|yoğun saat
+city_services.rush_hour|rush hour||yoğun saat|yoğun saatler;iş çıkışı trafiği
 @kind word noun
 city_services.entrance|entrance||giriş|
 city_services.exit|exit||çıkış|
-@kind word noun
 kid_shopping.escalator|escalator||yürüyen merdiven|
-@kind word noun
 kid_garden.bench|bench||bank|
-city_services.block|block||sokak arası|blok
+city_services.block|block||blok|yapı adası;sokak
 city_services.outskirts|outskirts||şehrin dışı|dış mahalleler
+@kind word adjective
 city_services.lively|lively||canlı|hareketli
 
 @sentences 1
+@kind word noun
 city_services.s1_1|I got a parking ticket.||Park cezası yedim.|
 city_services.s1_2|The exit is on the left.||Çıkış solda.|
 city_services.s1_3|The city center is lively.||Şehir merkezi canlı.|

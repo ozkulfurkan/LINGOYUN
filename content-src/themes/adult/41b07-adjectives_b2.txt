@@ -56,7 +56,7 @@ adjectives_b2.s1_7|She gave a vague answer.||Belirsiz bir cevap verdi.|
 adjectives_b2.s1_8|Every snowflake is unique.||Her kar tanesi eşsizdir.|
 
 @sentences 2
-adjectives_b2.s2_1|The price seems reasonable for such an outstanding hotel.|For such an outstanding hotel the price seems reasonable.|Bu kadar üstün bir otel için fiyat makul görünüyor.|
+adjectives_b2.s2_1|The price seems reasonable for such an outstanding hotel.|For such an outstanding hotel the price seems reasonable.|Böylesine mükemmel bir otel için fiyat makul görünüyor.|
 adjectives_b2.s2_2|There was an awkward silence after his question.|After his question there was an awkward silence.|Onun sorusundan sonra tuhaf bir sessizlik oldu.|
 adjectives_b2.s2_3|The doctors did a thorough examination before the operation.|Before the operation the doctors did a thorough examination.|Doktorlar ameliyattan önce kapsamlı bir muayene yaptı.|
 adjectives_b2.s2_4|She still has vivid memories of her first day at school.||Okuldaki ilk gününe dair hâlâ capcanlı anıları var.|

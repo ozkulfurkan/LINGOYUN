@@ -61,7 +61,7 @@ verbs_c1.s2_2|The senator refused to disclose the source of the donation.||Senat
 verbs_c1.s2_3|Words alone cannot convey how grateful we are to you.||Size ne kadar minnettar olduğumuzu yalnızca sözler anlatamaz.|
 verbs_c1.s2_4|Lack of sleep can seriously impair your judgment.||Uykusuzluk muhakeme yeteneğinizi ciddi biçimde zayıflatabilir.|
 verbs_c1.s2_5|After years of saving, they embarked on a trip around the world.|They embarked on a trip around the world after years of saving.|Yıllarca para biriktirdikten sonra bir dünya turuna çıktılar.|
-verbs_c1.s2_6|He never belittles his students, even when they make silly mistakes.||Saçma hatalar yaptıklarında bile öğrencilerini asla küçümsemez.|
+verbs_c1.s2_6|He never belittles his students, even when they make silly mistakes.|Even when they make silly mistakes, he never belittles his students.|Saçma hatalar yaptıklarında bile öğrencilerini asla küçümsemez.|
 verbs_c1.s2_7|The new road will divert heavy traffic away from the village.||Yeni yol ağır trafiği köyden uzaklaştıracak.|
 verbs_c1.s2_8|Our natural resources are being depleted faster than ever before.||Doğal kaynaklarımız hiç olmadığı kadar hızlı tüketiliyor.|
 
@@ -69,8 +69,8 @@ verbs_c1.s2_8|Our natural resources are being depleted faster than ever before.|
 verbs_c1.s3_1|The long series of protests culminated in the resignation of the minister and his entire team.||Uzun süren protestolar, bakanın ve bütün ekibinin istifasıyla sonuçlandı.|
 verbs_c1.s3_2|A good school does more than teach facts; it fosters curiosity and cultivates independent thinking.||İyi bir okul bilgi öğretmekten fazlasını yapar; merakı besler ve bağımsız düşünmeyi geliştirir.|
 verbs_c1.s3_3|Before you accept the promotion, you should contemplate what the extra responsibility would actually entail.|You should contemplate what the extra responsibility would actually entail before you accept the promotion.|Terfiyi kabul etmeden önce ek sorumluluğun gerçekte neler getireceğini iyice düşünmelisin.|
-verbs_c1.s3_4|The airline was fined because it had repeatedly failed to comply with international safety standards.||Havayolu şirketi, uluslararası güvenlik standartlarına defalarca uymadığı için para cezasına çarptırıldı.|
+verbs_c1.s3_4|The airline was fined because it had repeatedly failed to comply with international safety standards.|Because it had repeatedly failed to comply with international safety standards, the airline was fined.|Havayolu şirketi, uluslararası güvenlik standartlarına defalarca uymadığı için para cezasına çarptırıldı.|
 verbs_c1.s3_5|Engineers have devised a clever system that enhances the performance of the battery without raising its cost.||Mühendisler, maliyetini artırmadan bataryanın performansını geliştiren akıllıca bir sistem tasarladı.|
 verbs_c1.s3_6|She clings to the hope that her brother, who vanished ten years ago, is still alive.||On yıl önce ortadan kaybolan erkek kardeşinin hâlâ hayatta olduğu umuduna sıkı sıkı tutunuyor.|
-verbs_c1.s3_7|Critics denounced the decision, while the business world endorsed it almost without exception.||Eleştirmenler kararı kınarken iş dünyası neredeyse istisnasız destekledi.|
+verbs_c1.s3_7|Critics denounced the decision, while the business world endorsed it almost without exception.||Eleştirenler kararı kınarken iş dünyası neredeyse istisnasız destekledi.|
 verbs_c1.s3_8|Having endured three years of war, the people were finally able to rebuild what they had lost.|The people were finally able to rebuild what they had lost having endured three years of war.|Üç yıllık savaşa katlandıktan sonra halk, kaybettiklerini nihayet yeniden inşa edebildi.|

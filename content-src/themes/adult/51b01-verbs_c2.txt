@@ -36,7 +36,7 @@ verbs_c2.disparage|disparage||küçük düşürmek|yermek
 verbs_c2.dissipate|dissipate||dağılmak|dağıtmak
 verbs_c2.eke_out|eke out||zar zor kazanmak|kıt kanaat sağlamak
 verbs_c2.emulate|emulate||örnek almak|öykünmek
-verbs_c2.encroach_on|encroach on||ihlal etmek|tecavüz etmek
+verbs_c2.encroach_on|encroach on||ihlal etmek|sınırını aşmak;el uzatmak
 verbs_c2.engender|engender||doğurmak|yol açmak
 verbs_c2.espouse|espouse||benimsemek|savunmak
 verbs_c2.eschew|eschew||kaçınmak|uzak durmak

@@ -6,15 +6,15 @@
 @kind phrase
 small_talk.my_name|my name||benim adım|
 small_talk.where_are_you_from|where are you from||nerelisin|nerelisiniz
-small_talk.how_old_are_you|how old are you||kaç yaşındasın|
-small_talk.what_do_you_do|what do you do||ne iş yapıyorsun|ne iş yaparsın
+small_talk.how_old_are_you|how old are you||kaç yaşındasın|kaç yaşındasınız
+small_talk.what_do_you_do|what do you do||ne iş yapıyorsun|ne iş yaparsın;ne iş yapıyorsunuz;ne iş yaparsınız
 small_talk.i_don_t_know|I don't know||bilmiyorum|
 small_talk.i_don_t_understand|I don't understand||anlamıyorum|
 small_talk.can_you_help_me|can you help me||bana yardım eder misin|bana yardım edebilir misiniz
 small_talk.just_a_moment|just a moment||bir dakika|bir saniye
 small_talk.see_you_tomorrow|see you tomorrow||yarın görüşürüz|
 small_talk.good_idea|good idea||iyi fikir|
-small_talk.me_neither|me neither||ben de (olumsuz)|bana da değil
+small_talk.me_neither|me neither||ben de değil|ben de;bana da değil
 small_talk.that_s_right|that's right||doğru|bu doğru
 small_talk.that_s_all|that's all||hepsi bu|
 small_talk.here_you_are|here you are||buyurun|buyur
@@ -49,7 +49,7 @@ small_talk.who_is_it|who is it||kim o|
 small_talk.s1_1|Where are you from?||Nerelisiniz?|
 small_talk.s1_2|What time is it now?||Şimdi saat kaç?|
 small_talk.s1_3|Have fun at the party!||Partide iyi eğlenceler!|
-small_talk.s1_4|Can you help me, please?|Please can you help me?|Bana yardım eder misiniz lütfen?|
+small_talk.s1_4|Can you help me, please?|Please can you help me?;Can you please help me?|Bana yardım eder misiniz lütfen?|
 small_talk.s1_5|I don't know the answer.||Cevabı bilmiyorum.|
 small_talk.s1_6|Let's go to the movies.||Hadi sinemaya gidelim.|
 small_talk.s1_7|Be careful on the stairs.||Merdivende dikkatli ol.|

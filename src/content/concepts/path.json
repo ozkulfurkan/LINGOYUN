@@ -18253,7 +18253,7 @@
     "topic": "argument_style",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["adverb"]
+    "tags": ["conjunction"]
   },
   {
     "id": "argument_style.let_alone",
@@ -21423,14 +21423,14 @@
     "topic": "clothes_2",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "clothes_2.loose",
     "topic": "clothes_2",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "clothes_2.s1_1",
@@ -21761,14 +21761,14 @@
     "topic": "home_2",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "kid_home_2.messy",
     "topic": "home_2",
     "kind": "word",
     "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "home_2.s1_1",
@@ -21947,42 +21947,42 @@
     "topic": "body_care",
     "kind": "word",
     "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "kid_body_2.blond",
     "topic": "body_care",
     "kind": "word",
     "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "kid_body_2.bald",
     "topic": "body_care",
     "kind": "word",
     "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "body_care.slim",
     "topic": "body_care",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "body_care.fat",
     "topic": "body_care",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "body_care.weak",
     "topic": "body_care",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "body_care.height",
@@ -22003,7 +22003,7 @@
     "topic": "body_care",
     "kind": "word",
     "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "body_care.sleepy",
@@ -23183,14 +23183,14 @@
     "topic": "numbers_2",
     "kind": "word",
     "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "tags": ["adverb"]
   },
   {
     "id": "kid_numbers_2.twice",
     "topic": "numbers_2",
     "kind": "word",
     "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "tags": ["adverb"]
   },
   {
     "id": "kid_numbers_2.double",
@@ -24270,7 +24270,7 @@
     "topic": "cooking_2",
     "kind": "word",
     "ageGroups": ["adult", "kid"],
-    "tags": ["verb"]
+    "tags": ["noun"]
   },
   {
     "id": "cooking_2.ground_beef",
@@ -24318,14 +24318,14 @@
     "topic": "cooking_2",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "cooking_2.tender",
     "topic": "cooking_2",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "cooking_2.s1_1",
@@ -24986,28 +24986,28 @@
     "topic": "childcare",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "childcare.obedient",
     "topic": "childcare",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "childcare.cute",
     "topic": "childcare",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "childcare.childish",
     "topic": "childcare",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "childcare.adopt",
@@ -25355,7 +25355,7 @@
     "topic": "repairs_tools",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "repairs_tools.crack",
@@ -25677,42 +25677,42 @@
     "topic": "books_movies",
     "kind": "word",
     "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "kid_books_stories.scary",
     "topic": "books_movies",
     "kind": "word",
     "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "books_movies.moving",
     "topic": "books_movies",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "books_movies.predictable",
     "topic": "books_movies",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "books_movies.disappointing",
     "topic": "books_movies",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "books_movies.brilliant",
     "topic": "books_movies",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "kid_books_stories.detective",
@@ -26016,7 +26016,7 @@
     "topic": "outdoors",
     "kind": "word",
     "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "outdoors.firewood",
@@ -26099,21 +26099,21 @@
     "topic": "outdoors",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "kid_describing_2.slippery",
     "topic": "outdoors",
     "kind": "word",
     "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "outdoors.shallow",
     "topic": "outdoors",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "outdoors.s1_1",
@@ -26284,7 +26284,7 @@
     "topic": "health_2",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "health_2.sprain",
@@ -26465,14 +26465,14 @@
     "topic": "health_2",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "health_2.deaf",
     "topic": "health_2",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "health_2.weakness",
@@ -26732,7 +26732,7 @@
     "topic": "celebrations",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "celebrations.christmas",
@@ -26834,7 +26834,7 @@
     "topic": "celebrations",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "celebrations.special_occasion",
@@ -27182,7 +27182,7 @@
     "topic": "city_services",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "city_services.s1_1",
@@ -27661,7 +27661,7 @@
     "topic": "describing_3",
     "kind": "word",
     "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "kid_feelings.cheerful",
@@ -27675,98 +27675,98 @@
     "topic": "describing_3",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "describing_3.confused",
     "topic": "describing_3",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "describing_3.cruel",
     "topic": "describing_3",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "describing_3.elderly",
     "topic": "describing_3",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "describing_3.enormous",
     "topic": "describing_3",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "describing_3.exhausted",
     "topic": "describing_3",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "describing_3.fair",
     "topic": "describing_3",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "describing_3.fake",
     "topic": "describing_3",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "describing_3.false",
     "topic": "describing_3",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "describing_3.fashionable",
     "topic": "describing_3",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "kid_describing_2.flat",
     "topic": "describing_3",
     "kind": "word",
     "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "describing_3.foolish",
     "topic": "describing_3",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "describing_3.fragile",
     "topic": "describing_3",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "describing_3.frightened",
     "topic": "describing_3",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "describing_3.gentle",
@@ -27780,161 +27780,161 @@
     "topic": "describing_3",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "kid_describing_2.helpful",
     "topic": "describing_3",
     "kind": "word",
     "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "describing_3.hopeless",
     "topic": "describing_3",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "describing_3.ideal",
     "topic": "describing_3",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "kid_describing_2.impossible",
     "topic": "describing_3",
     "kind": "word",
     "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "describing_3.incredible",
     "topic": "describing_3",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "describing_3.intelligent",
     "topic": "describing_3",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "describing_3.local",
     "topic": "describing_3",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "describing_3.massive",
     "topic": "describing_3",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "describing_3.mean",
     "topic": "describing_3",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "kid_describing_2.modern",
     "topic": "describing_3",
     "kind": "word",
     "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "describing_3.mysterious",
     "topic": "describing_3",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "describing_3.necessary",
     "topic": "describing_3",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "describing_3.obvious",
     "topic": "describing_3",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "describing_3.ordinary",
     "topic": "describing_3",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "describing_3.original",
     "topic": "describing_3",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "describing_3.pale",
     "topic": "describing_3",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "describing_3.peaceful",
     "topic": "describing_3",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "describing_3.plain",
     "topic": "describing_3",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "describing_3.pleasant",
     "topic": "describing_3",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "describing_3.popular",
     "topic": "describing_3",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "describing_3.powerful",
     "topic": "describing_3",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "describing_3.precious",
     "topic": "describing_3",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "describing_3.s1_1",
@@ -28070,7 +28070,7 @@
     "topic": "travel_problems",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "travel_problems.baggage_claim",
@@ -28122,7 +28122,7 @@
     "topic": "travel_problems",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "travel_problems.turbulence",
@@ -28232,7 +28232,7 @@
     "topic": "travel_problems",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "travel_problems.breakdown",
@@ -28561,7 +28561,7 @@
     "topic": "crime_safety",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["adjective"]
+    "tags": ["noun"]
   },
   {
     "id": "crime_safety.jail",
@@ -28693,7 +28693,7 @@
     "topic": "crime_safety",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "crime_safety.self_defense",
@@ -28893,7 +28893,7 @@
     "topic": "personality",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "personality.shyness",
@@ -28935,210 +28935,210 @@
     "topic": "personality",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "personality.pessimistic",
     "topic": "personality",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "personality.realistic",
     "topic": "personality",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "personality.sociable",
     "topic": "personality",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "personality.outgoing",
     "topic": "personality",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "personality.introverted",
     "topic": "personality",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "personality.talkative",
     "topic": "personality",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "personality.moody",
     "topic": "personality",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "personality.greedy",
     "topic": "personality",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "personality.ungrateful",
     "topic": "personality",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "personality.mature",
     "topic": "personality",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "personality.immature",
     "topic": "personality",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "personality.responsible",
     "topic": "personality",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "personality.irresponsible",
     "topic": "personality",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "personality.organized",
     "topic": "personality",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "personality.disorganized",
     "topic": "personality",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "personality.punctual",
     "topic": "personality",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "personality.absent_minded",
     "topic": "personality",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "personality.determined",
     "topic": "personality",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "personality.indecisive",
     "topic": "personality",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "personality.sensitive",
     "topic": "personality",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "personality.insensitive",
     "topic": "personality",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "personality.tolerant",
     "topic": "personality",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "personality.strict",
     "topic": "personality",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "personality.modest",
     "topic": "personality",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "personality.vain",
     "topic": "personality",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "personality.cheeky",
     "topic": "personality",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "personality.charming",
     "topic": "personality",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "personality.annoying",
     "topic": "personality",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "personality.trustworthy",
     "topic": "personality",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "personality.s1_1",
@@ -30245,7 +30245,7 @@
     "topic": "office_life",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "office_life.failure",
@@ -31749,7 +31749,7 @@
     "topic": "psychology_mind",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "psychology_mind.mood",
@@ -31865,63 +31865,63 @@
     "topic": "psychology_mind",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "psychology_mind.irritated",
     "topic": "psychology_mind",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "psychology_mind.furious",
     "topic": "psychology_mind",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "psychology_mind.terrified",
     "topic": "psychology_mind",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "psychology_mind.astonished",
     "topic": "psychology_mind",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "psychology_mind.delighted",
     "topic": "psychology_mind",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "psychology_mind.desperate",
     "topic": "psychology_mind",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "psychology_mind.homesick",
     "topic": "psychology_mind",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "psychology_mind.ashamed",
     "topic": "psychology_mind",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "psychology_mind.suspicion",
@@ -31935,7 +31935,7 @@
     "topic": "psychology_mind",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adverb"]
   },
   {
     "id": "psychology_mind.therapist",
@@ -32639,14 +32639,14 @@
     "topic": "numbers_trends",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adverb"]
   },
   {
     "id": "numbers_trends.roughly",
     "topic": "numbers_trends",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adverb"]
   },
   {
     "id": "numbers_trends.rise",
@@ -32702,42 +32702,42 @@
     "topic": "numbers_trends",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adverb"]
   },
   {
     "id": "numbers_trends.steadily",
     "topic": "numbers_trends",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adverb"]
   },
   {
     "id": "numbers_trends.significant",
     "topic": "numbers_trends",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "numbers_trends.significantly",
     "topic": "numbers_trends",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adverb"]
   },
   {
     "id": "numbers_trends.dramatic",
     "topic": "numbers_trends",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "numbers_trends.slight",
     "topic": "numbers_trends",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "numbers_trends.forecast",
@@ -32758,14 +32758,14 @@
     "topic": "numbers_trends",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "numbers_trends.short_term",
     "topic": "numbers_trends",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "numbers_trends.compared_with",
@@ -32817,28 +32817,28 @@
     "topic": "numbers_trends",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "numbers_trends.misleading",
     "topic": "numbers_trends",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "numbers_trends.evenly",
     "topic": "numbers_trends",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adverb"]
   },
   {
     "id": "numbers_trends.respectively",
     "topic": "numbers_trends",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adverb"]
   },
   {
     "id": "numbers_trends.s1_1",
@@ -32989,14 +32989,14 @@
     "topic": "arts_culture",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "arts_culture.classical",
     "topic": "arts_culture",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "arts_culture.abstract_art",
@@ -33189,14 +33189,14 @@
     "topic": "arts_culture",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "arts_culture.medieval",
     "topic": "arts_culture",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "arts_culture.archaeology",
@@ -33252,7 +33252,7 @@
     "topic": "arts_culture",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "arts_culture.s1_1",
@@ -33419,9 +33419,8 @@
   {
     "id": "food_industry.ready_meal",
     "topic": "food_industry",
-    "kind": "word",
-    "ageGroups": ["adult"],
-    "tags": ["verb"]
+    "kind": "phrase",
+    "ageGroups": ["adult"]
   },
   {
     "id": "food_industry.additive",
@@ -33530,35 +33529,35 @@
     "topic": "food_industry",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "food_industry.vegan",
     "topic": "food_industry",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "food_industry.plant_based",
     "topic": "food_industry",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "food_industry.free_range",
     "topic": "food_industry",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "food_industry.home_grown",
     "topic": "food_industry",
     "kind": "word",
     "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "food_industry.pesticide",
@@ -40094,7 +40093,7 @@
     "topic": "kid_garden",
     "kind": "word",
     "ageGroups": ["kid"],
-    "tags": ["verb"]
+    "tags": ["noun"]
   },
   {
     "id": "kid_garden.acorn",
@@ -41123,14 +41122,14 @@
     "topic": "kid_fairy_tales",
     "kind": "word",
     "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "kid_fairy_tales.evil",
     "topic": "kid_fairy_tales",
     "kind": "word",
     "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "kid_fairy_tales.rescue",
@@ -42072,7 +42071,7 @@
     "topic": "kid_home_2",
     "kind": "word",
     "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "kid_home_2.set_the_table",
@@ -42492,7 +42491,7 @@
     "topic": "kid_world_countries",
     "kind": "word",
     "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "kid_world_countries.monument",
@@ -43211,21 +43210,21 @@
     "topic": "kid_books_stories",
     "kind": "word",
     "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "kid_books_stories.real",
     "topic": "kid_books_stories",
     "kind": "word",
     "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "kid_books_stories.imaginary",
     "topic": "kid_books_stories",
     "kind": "word",
     "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "kid_books_stories.trap",
@@ -43239,7 +43238,7 @@
     "topic": "kid_books_stories",
     "kind": "word",
     "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "kid_books_stories.mummy",
@@ -43432,7 +43431,7 @@
     "topic": "kid_science",
     "kind": "word",
     "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "kid_science.shadow",
@@ -43519,7 +43518,7 @@
     "topic": "kid_science",
     "kind": "word",
     "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "kid_science.s1_1",
@@ -43877,126 +43876,126 @@
     "topic": "kid_describing_2",
     "kind": "word",
     "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "kid_describing_2.favorite",
     "topic": "kid_describing_2",
     "kind": "word",
     "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "kid_describing_2.wooden",
     "topic": "kid_describing_2",
     "kind": "word",
     "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "kid_describing_2.golden",
     "topic": "kid_describing_2",
     "kind": "word",
     "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "kid_describing_2.shiny",
     "topic": "kid_describing_2",
     "kind": "word",
     "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "kid_describing_2.round",
     "topic": "kid_describing_2",
     "kind": "word",
     "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "kid_describing_2.smooth",
     "topic": "kid_describing_2",
     "kind": "word",
     "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "kid_describing_2.rough",
     "topic": "kid_describing_2",
     "kind": "word",
     "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "kid_describing_2.pointed",
     "topic": "kid_describing_2",
     "kind": "word",
     "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "kid_describing_2.sticky",
     "topic": "kid_describing_2",
     "kind": "word",
     "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "kid_describing_2.similar",
     "topic": "kid_describing_2",
     "kind": "word",
     "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "kid_describing_2.opposite",
     "topic": "kid_describing_2",
     "kind": "word",
     "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "kid_describing_2.useless",
     "topic": "kid_describing_2",
     "kind": "word",
     "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "kid_describing_2.missing",
     "topic": "kid_describing_2",
     "kind": "word",
     "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "kid_describing_2.wild",
     "topic": "kid_describing_2",
     "kind": "word",
     "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "kid_describing_2.tame",
     "topic": "kid_describing_2",
     "kind": "word",
     "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "kid_describing_2.harmless",
     "topic": "kid_describing_2",
     "kind": "word",
     "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "kid_describing_2.elegant",
     "topic": "kid_describing_2",
     "kind": "word",
     "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "tags": ["adjective"]
   },
   {
     "id": "kid_describing_2.s1_1",
@@ -44326,5 +44325,81 @@
     "topic": "kid_work_city",
     "kind": "sentence",
     "ageGroups": ["kid"]
+  },
+  {
+    "id": "home_2.desk",
+    "topic": "home_2",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "actions_1b.love",
+    "topic": "actions_1b",
+    "kind": "word",
+    "ageGroups": ["adult"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "kid_garden.gate",
+    "topic": "kid_garden",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_numbers_2.size",
+    "topic": "kid_numbers_2",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_numbers_2.thin",
+    "topic": "kid_numbers_2",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "kid_travel.gas",
+    "topic": "kid_travel",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_school_2.subject",
+    "topic": "kid_school_2",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_school_2.raise_your_hand",
+    "topic": "kid_school_2",
+    "kind": "phrase",
+    "ageGroups": ["kid"]
+  },
+  {
+    "id": "kid_home_2.floor",
+    "topic": "kid_home_2",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["noun"]
+  },
+  {
+    "id": "kid_friends_games.cheat",
+    "topic": "kid_friends_games",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["verb"]
+  },
+  {
+    "id": "kid_friends_games.make_up",
+    "topic": "kid_friends_games",
+    "kind": "word",
+    "ageGroups": ["kid"],
+    "tags": ["verb"]
   }
 ]

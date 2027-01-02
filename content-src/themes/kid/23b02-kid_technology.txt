@@ -72,7 +72,7 @@ kid_technology.s3_1|You should not look at the screen for more than one hour.||E
 kid_technology.s3_2|The light bulb was one of the most important inventions in history.||Ampul, tarihteki en önemli icatlardan biriydi.|
 kid_technology.s3_3|If the battery is empty, you must charge your phone before we leave.|You must charge your phone before we leave if the battery is empty.|Pil bittiyse, biz çıkmadan önce telefonunu şarj etmelisin.|
 kid_technology.s3_4|My sister wrote a small program that can draw stars and circles.|My sister wrote a small program that can draw circles and stars.|Ablam yıldız ve daire çizebilen küçük bir program yazdı.|
-kid_technology.s3_5|In the future, robots may help doctors and nurses in hospitals.|Robots may help doctors and nurses in hospitals in the future.|Gelecekte robotlar hastanelerde doktorlara ve hemşirelere yardım edebilir.|
+kid_technology.s3_5|In the future, robots may help doctors and nurses in hospitals.|Robots may help doctors and nurses in hospitals in the future.;In the future, robots may help nurses and doctors in hospitals.|Gelecekte robotlar hastanelerde doktorlara ve hemşirelere yardım edebilir.|
 kid_technology.s3_6|I want to send a message, but there is no signal in the mountains.||Mesaj göndermek istiyorum ama dağlarda sinyal yok.|
 kid_technology.s3_7|We turned off our phones because we wanted to talk to each other.|Because we wanted to talk to each other we turned off our phones.|Birbirimizle konuşmak istediğimiz için telefonlarımızı kapattık.|
 kid_technology.s3_8|Artificial intelligence can answer questions, but it can also make mistakes.||Yapay zekâ soruları cevaplayabilir ama hata da yapabilir.|

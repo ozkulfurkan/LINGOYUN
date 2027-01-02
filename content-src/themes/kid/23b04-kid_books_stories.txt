@@ -30,12 +30,16 @@ arts_literature.narrator # narrator = anlatıcı
 @kind word noun
 kid_books_stories.dialogue|dialogue|dialog|diyalog|konuşma
 kid_books_stories.imagination|imagination||hayal gücü|
+@kind word adjective
 kid_books_stories.true|true||doğru|gerçek
 kid_books_stories.real|real||gerçek|
-kid_books_stories.imaginary|imaginary||hayali|
+kid_books_stories.imaginary|imaginary||hayalî|hayali
+@kind word noun
 describing.strange # strange = garip
+@kind word adjective
 kid_books_stories.scary|scary||korkutucu|korkunç
 kid_books_stories.exciting|exciting||heyecan verici|heyecanlı
+@kind word noun
 quality.interesting # interesting = ilginç
 quality.boring # boring = sıkıcı
 actions_3.describe # describe = betimlemek
@@ -46,7 +50,9 @@ kid_books_stories.solve|solve||çözmek|
 kid_books_stories.escape|escape||kaçmak|
 @kind word noun
 kid_books_stories.trap|trap||tuzak|
+@kind word adjective
 kid_books_stories.ancient|ancient||çok eski|antik
+@kind word noun
 kid_books_stories.mummy|mummy||mumya|
 
 @sentences 1

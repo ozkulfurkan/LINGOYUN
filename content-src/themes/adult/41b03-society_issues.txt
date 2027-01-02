@@ -32,7 +32,7 @@ society_issues.strike|strike||grev|
 @kind phrase
 society_issues.labor_union|labor union|trade union|sendika|
 society_issues.child_labor|child labor||çocuk işçiliği|
-society_issues.human_trafficking|human trafficking||insan kaçakçılığı|insan ticareti
+society_issues.human_trafficking|human trafficking||insan ticareti|
 society_issues.aging_population|aging population||yaşlanan nüfus|
 society_issues.birth_rate|birth rate||doğum oranı|
 society_issues.life_expectancy|life expectancy||ortalama yaşam süresi|beklenen yaşam süresi
@@ -83,4 +83,4 @@ society_issues.s3_4|Children of immigrants often speak one language at home and 
 society_issues.s3_5|The local community showed great solidarity and rebuilt the school within three months of the flood.||Yerel halk büyük bir dayanışma gösterdi ve okulu selden sonraki üç ay içinde yeniden inşa etti.|
 society_issues.s3_6|Gender equality is not only a question of law but also of how we raise our children.||Cinsiyet eşitliği yalnızca yasalarla değil, çocuklarımızı nasıl yetiştirdiğimizle de ilgilidir.|
 society_issues.s3_7|Living in a multicultural neighborhood has taught me more about the world than any book.||Çok kültürlü bir mahallede yaşamak bana dünya hakkında her kitaptan daha çok şey öğretti.|
-society_issues.s3_8|The union called off the strike after the company agreed to improve safety and raise salaries.||Şirket güvenliği iyileştirmeyi ve maaşları artırmayı kabul edince sendika grevi iptal etti.|
+society_issues.s3_8|The union called off the strike after the company agreed to improve safety and raise salaries.|After the company agreed to improve safety and raise salaries, the union called off the strike.|Şirket güvenliği iyileştirmeyi ve maaşları artırmayı kabul edince sendika grevi iptal etti.|

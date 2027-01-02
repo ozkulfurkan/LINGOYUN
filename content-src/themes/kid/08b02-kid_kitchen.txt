@@ -59,9 +59,9 @@ kid_kitchen.s1_8|Open the drawer, please.|Please open the drawer.|Çekmeceyi aç
 @sentences 2
 kid_kitchen.s2_1|There are two slices of bread on the plate.|On the plate there are two slices of bread.|Tabakta iki dilim ekmek var.|
 kid_kitchen.s2_2|My father washes the dishes every evening.|Every evening my father washes the dishes.|Babam her akşam bulaşıkları yıkar.|
-kid_kitchen.s2_3|We mix milk, eggs and flour.||Süt, yumurta ve unu karıştırıyoruz.|
+kid_kitchen.s2_3|We mix milk, eggs and flour.||Süt, yumurta ve unu karıştırıyoruz.||milk;eggs;flour
 kid_kitchen.s2_4|The plates are on the top shelf.||Tabaklar en üst rafta.|
-kid_kitchen.s2_5|I peel the potatoes with my mother.||Annemle patates soyuyorum.|
+kid_kitchen.s2_5|I peel the potatoes with my mother.|With my mother I peel the potatoes.|Annemle patates soyuyorum.|
 kid_kitchen.s2_6|The cake in the oven smells good.||Fırındaki kek güzel kokuyor.|
 kid_kitchen.s2_7|Be careful, the pan is very hot!||Dikkat et, tava çok sıcak!|
 kid_kitchen.s2_8|Pour the milk into the blue jug.||Sütü mavi sürahiye dök.|

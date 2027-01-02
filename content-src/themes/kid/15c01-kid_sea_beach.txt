@@ -23,7 +23,7 @@ kid_sea_beach.captain|captain||kaptan|
 kid_sea_beach.sailor|sailor||denizci|
 kid_sea_beach.crew|crew||mürettebat|tayfa
 kid_sea_beach.pirate|pirate||korsan|
-kid_sea_beach.treasure|treasure|treasure chest|hazine|
+kid_sea_beach.treasure|treasure||hazine|
 @kind phrase
 kid_sea_beach.treasure_map|treasure map||hazine haritası|
 @kind word noun
@@ -51,7 +51,7 @@ kid_sea_beach.surfboard|surfboard||sörf tahtası|
 kid_sea_beach.life_jacket|life jacket||can yeleği|
 @kind word noun
 kid_sea_beach.pebble|pebble||çakıl taşı|çakıl
-kid_sea_beach.cliff|cliff||uçurum|yalı
+kid_sea_beach.cliff|cliff||uçurum|yalıyar;yar
 kid_sea_beach.shore|shore||sahil|kıyı
 @kind phrase
 kid_sea_beach.salt_water|salt water||tuzlu su|
@@ -72,7 +72,7 @@ kid_sea_beach.s1_8|Where is my sunscreen?||Güneş kremim nerede?|
 kid_sea_beach.s2_1|The lighthouse helps the ships at night.|At night the lighthouse helps the ships.|Deniz feneri geceleri gemilere yardım eder.|
 kid_sea_beach.s2_2|My uncle has a small fishing boat in the harbor.|In the harbor my uncle has a small fishing boat.|Dayımın limanda küçük bir balıkçı teknesi var.|
 kid_sea_beach.s2_3|We collect white pebbles on the shore.|On the shore we collect white pebbles.|Sahilde beyaz çakıl taşları topluyoruz.|
-kid_sea_beach.s2_4|Many colorful fish live near the coral reef.|Near the coral reef live many colorful fish.|Mercan resifinin yakınında birçok renkli balık yaşar.|
+kid_sea_beach.s2_4|Many colorful fish live near the coral reef.|Near the coral reef live many colorful fish.;Near the coral reef many colorful fish live.|Mercan resifinin yakınında birçok renkli balık yaşar.|
 kid_sea_beach.s2_5|Dad sits under the beach umbrella and reads.||Babam plaj şemsiyesinin altında oturup kitap okur.|
 kid_sea_beach.s2_6|I can dive with my goggles and flippers.|I can dive with my flippers and goggles.|Deniz gözlüğüm ve paletlerimle dalabilirim.|
 kid_sea_beach.s2_7|The waves destroyed our sandcastle in the evening.|In the evening the waves destroyed our sandcastle.|Akşam dalgalar kumdan kalemizi yıktı.|

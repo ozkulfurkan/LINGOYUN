@@ -28,29 +28,20 @@ kid_space.sunrise # sunrise = gün doğumu
 kid_space.sunset # sunset = gün batımı
 shape.star # star = yıldız
 kid_space.space # space = uzay
-@kind word noun
 kid_garden.rose|rose||gül|
-@kind word noun
 kid_garden.daisy|daisy||papatya|
-@kind word noun
 kid_garden.tulip|tulip||lale|
 vegetable.mushroom # mushroom = mantar
 kid_pets_farm.feather # feather = tüy
 kid_nature.nest # nest = yuva
 animal.worm # worm = solucan
 animal.snail # snail = salyangoz
-@kind word noun
 kid_garden.sunlight|sunlight||güneş ışığı|
-@kind word noun
 kid_garden.shade|shade||gölge|
 kid_months_weather.snowman # snowman = kardan adam
-@kind word noun
 kid_garden.puddle|puddle||su birikintisi|
-@kind word noun
 kid_garden.path|path||yol|patika
-@kind word noun
 kid_garden.soil|soil||toprak|
-@kind word noun
 kid_environment.nature|nature||doğa|
 nature_1.air|air||hava|
 
@@ -67,7 +58,7 @@ nature_1.s1_8|The cave is dark and cold.|The cave is cold and dark.|Mağara kara
 @sentences 2
 nature_1.s2_1|We walk up the hill every Sunday morning.|Every Sunday morning we walk up the hill.|Her pazar sabahı tepeye yürürüz.|
 nature_1.s2_2|There is a small pond behind our house.|Behind our house there is a small pond.|Evimizin arkasında küçük bir gölet var.|
-nature_1.s2_3|She has red roses and white daisies in her garden.|In her garden she has red roses and white daisies.|Bahçesinde kırmızı güller ve beyaz papatyalar var.|
+nature_1.s2_3|She has red roses and white daisies in her garden.|In her garden she has red roses and white daisies.;She has white daisies and red roses in her garden.;In her garden she has white daisies and red roses.|Bahçesinde kırmızı güller ve beyaz papatyalar var.|
 nature_1.s2_4|It is very hot in the desert during the day.|During the day it is very hot in the desert.|Çölde gündüzleri hava çok sıcaktır.|
 nature_1.s2_5|The bird has a nest on this branch.||Kuşun bu dalda bir yuvası var.|
 nature_1.s2_6|The path goes through the forest to the waterfall.||Patika ormanın içinden şelaleye gider.|

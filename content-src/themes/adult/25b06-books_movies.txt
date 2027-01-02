@@ -5,26 +5,16 @@
 @words
 @kind word noun
 kid_books_stories.author|author||yazar|
-@kind word noun
 kid_books_stories.novel|novel||roman|
 kid_music_art.poet # poet = şair
-@kind word noun
 kid_books_stories.chapter|chapter||bölüm|
-@kind word noun
 kid_books_stories.title|title||başlık|kitap adı
-@kind word noun
 kid_books_stories.plot|plot||olay örgüsü|
-@kind word noun
 kid_friends_games.character|character||karakter|
-@kind word noun
 kid_fairy_tales.hero|hero||kahraman|
-@kind word noun
 kid_fairy_tales.villain|villain||kötü adam|
-@kind word noun
 kid_books_stories.beginning|beginning||başlangıç|
-@kind word noun
 kid_books_stories.ending|ending||son|bitiş
-@kind word noun
 kid_books_stories.scene|scene||sahne|
 books_movies.script|script||senaryo|
 books_movies.role|role||rol|
@@ -41,7 +31,6 @@ books_movies.science_fiction|science fiction||bilim kurgu|
 @kind word noun
 books_movies.fantasy|fantasy||fantastik|fantastik tür
 books_movies.action|action||aksiyon|aksiyon türü
-@kind word noun
 kid_books_stories.mystery|mystery||gizem|polisiye
 books_movies.biography|biography||biyografi|
 @kind phrase
@@ -52,9 +41,8 @@ books_movies.sequel|sequel||devam filmi|devam kitabı
 @kind phrase
 books_movies.based_on|based on||-e dayanan|uyarlanan
 books_movies.true_story|true story||gerçek hikâye|
-@kind word noun
+@kind word adjective
 kid_books_stories.exciting|exciting||heyecan verici|heyecanlı
-@kind word noun
 kid_books_stories.scary|scary||korkutucu|korkunç
 books_movies.moving|moving||dokunaklı|
 books_movies.predictable|predictable||tahmin edilebilir|
@@ -62,9 +50,7 @@ books_movies.disappointing|disappointing||hayal kırıklığı yaratan|
 books_movies.brilliant|brilliant||harika|parlak
 @kind word noun
 kid_books_stories.detective|detective||dedektif|
-@kind word noun
 kid_fairy_tales.ghost|ghost||hayalet|
-@kind word noun
 kid_fairy_tales.monster|monster||canavar|
 @kind phrase
 kid_friends_games.comic_book|comic book||çizgi roman|

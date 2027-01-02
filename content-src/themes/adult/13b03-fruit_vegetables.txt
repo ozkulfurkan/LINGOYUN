@@ -20,7 +20,6 @@ kid_fruits_vegetables.coconut # coconut = Hindistan cevizi
 kid_fruits_vegetables.kiwi # kiwi = kivi
 @kind word noun
 kid_meals.mango|mango||mango|
-@kind word noun
 kid_meals.avocado|avocado||avokado|
 kid_fruits_vegetables.spinach # spinach = ıspanak
 kid_fruits_vegetables.broccoli # broccoli = brokoli
@@ -31,13 +30,10 @@ vegetable.corn # corn = mısır
 vegetable.peas # peas = bezelye
 kid_fruits_vegetables.garlic # garlic = sarımsak
 kid_fruits_vegetables.eggplant # eggplant = patlıcan
-@kind word noun
 kid_meals.zucchini|zucchini|courgette|kabak|
-@kind word noun
 kid_meals.cauliflower|cauliflower||karnabahar|
 fruit_vegetables.celery|celery||kereviz|
 fruit_vegetables.radish|radish||turp|
-@kind word noun
 kid_meals.beans|beans||fasulye|fasulyeler
 fruit_vegetables.parsley|parsley||maydanoz|
 fruit_vegetables.mint|mint||nane|
@@ -45,7 +41,6 @@ kid_fruits_vegetables.walnut # walnut = ceviz
 fruit.hazelnut # hazelnut = fındık
 fruit_vegetables.almond|almond||badem|
 fruit_vegetables.peanut|peanut||yer fıstığı|
-@kind word noun
 kid_meals.raisin|raisin||kuru üzüm|
 fruit_vegetables.beet|beet|beetroot|pancar|
 fruit_vegetables.leek|leek||pırasa|
@@ -62,10 +57,10 @@ fruit_vegetables.s1_8|The cherries are fresh.||Kirazlar taze.|
 
 @sentences 2
 fruit_vegetables.s2_1|I want a slice of melon, please.||Bir dilim kavun istiyorum lütfen.|
-fruit_vegetables.s2_2|My mother cooks beans with tomato and garlic.||Annem fasulyeyi domates ve sarımsakla pişirir.|
+fruit_vegetables.s2_2|My mother cooks beans with tomato and garlic.|My mother cooks beans with garlic and tomato.|Annem fasulyeyi domates ve sarımsakla pişirir.|
 fruit_vegetables.s2_3|There are walnuts and raisins in this cake.|There are raisins and walnuts in this cake.|Bu kekte ceviz ve kuru üzüm var.|
-fruit_vegetables.s2_4|We grow corn and pumpkins on our farm.|On our farm we grow corn and pumpkins.|Çiftliğimizde mısır ve bal kabağı yetiştiriyoruz.|
+fruit_vegetables.s2_4|We grow corn and pumpkins on our farm.|On our farm we grow corn and pumpkins.;We grow pumpkins and corn on our farm.;On our farm we grow pumpkins and corn.|Çiftliğimizde mısır ve balkabağı yetiştiriyoruz.|
 fruit_vegetables.s2_5|Peel the potatoes and wash the lettuce.|Wash the lettuce and peel the potatoes.|Patatesleri soy ve marulu yıka.|
 fruit_vegetables.s2_6|The market sells fresh figs in August.|In August the market sells fresh figs.|Pazarda ağustosta taze incir satılır.|
-fruit_vegetables.s2_7|I eat an apple or a pear every day.|Every day I eat an apple or a pear.|Her gün bir elma ya da armut yerim.|
+fruit_vegetables.s2_7|I eat an apple or a pear every day.|Every day I eat an apple or a pear.;I eat a pear or an apple every day.;Every day I eat a pear or an apple.|Her gün bir elma ya da armut yerim.|
 fruit_vegetables.s2_8|Put some parsley on the soup.||Çorbanın üstüne biraz maydanoz koy.|
