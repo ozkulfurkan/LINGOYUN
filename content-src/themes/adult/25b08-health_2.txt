@@ -1,0 +1,83 @@
+@theme adult.health_2
+@title health_2
+@band A2
+
+@words
+@kind phrase
+health_2.stuffy_nose|stuffy nose||tıkalı burun|burun tıkanıklığı
+health_2.food_poisoning|food poisoning||gıda zehirlenmesi|
+@kind word noun
+health_2.burn|burn||yanık|
+@kind word noun
+kid_bathroom.bruise|bruise||morluk|çürük
+@kind word noun
+kid_bathroom.scratch|scratch||çizik|tırmık
+health_2.wound|wound||yara|
+@kind word verb
+health_2.bleed|bleed||kanamak|
+health_2.faint|faint||bayılmak|
+health_2.vomit|vomit||kusmak|
+health_2.itch|itch||kaşınmak|
+@kind word noun
+health_2.swollen|swollen||şişmiş|şiş
+@kind word verb
+health_2.sprain|sprain||burkmak|
+@kind phrase
+health_2.broken_arm|broken arm||kırık kol|
+@kind word noun
+health_2.cast|cast|plaster|alçı|
+health_2.crutches|crutches||koltuk değneği|
+health_2.stitches|stitches||dikiş|
+@kind word noun
+kid_bathroom.thermometer|thermometer||termometre|
+health_2.syringe|syringe||şırınga|enjektör
+health_2.injection|injection|shot|iğne|enjeksiyon
+health_2.ointment|ointment||merhem|
+@kind phrase
+health_2.cough_syrup|cough syrup||öksürük şurubu|
+health_2.eye_drops|eye drops||göz damlası|
+health_2.first_aid|first aid||ilk yardım|
+health_2.first_aid_kit|first aid kit||ilk yardım çantası|
+health_2.emergency_room|emergency room||acil servis|
+@kind word noun
+health_2.operation|operation||ameliyat|
+@kind phrase
+health_2.waiting_room|waiting room||bekleme odası|
+@kind word noun
+health_2.stretcher|stretcher||sedye|
+health_2.wheelchair|wheelchair||tekerlekli sandalye|
+health_2.cavity|cavity||çürük|diş çürüğü
+health_2.filling|filling||dolgu|
+health_2.braces|braces||diş teli|
+@kind word verb
+health_2.recover|recover||iyileşmek|
+@kind word noun
+health_2.rash|rash||döküntü|kızarıklık
+health_2.asthma|asthma||astım|
+health_2.diabetes|diabetes||şeker hastalığı|diyabet
+@kind phrase
+health_2.heart_attack|heart attack||kalp krizi|
+@kind word noun
+health_2.blind|blind||kör|görme engelli
+health_2.deaf|deaf||sağır|işitme engelli
+health_2.weakness|weakness||hâlsizlik|güçsüzlük
+
+@sentences 1
+health_2.s1_1|My ankle is swollen.||Ayak bileğim şişmiş.|
+health_2.s1_2|The wound is bleeding.||Yara kanıyor.|
+health_2.s1_3|He fainted on the bus.|On the bus he fainted.|Otobüste bayıldı.|
+health_2.s1_4|I have a cavity.||Çürük bir dişim var.|
+health_2.s1_5|She is allergic to eggs.||Onun yumurtaya alerjisi var.|
+health_2.s1_6|Where is the emergency room?||Acil servis nerede?|
+health_2.s1_7|My eyes are itching.||Gözlerim kaşınıyor.|
+health_2.s1_8|The operation went well.||Ameliyat iyi geçti.|
+
+@sentences 2
+health_2.s2_1|I burned my hand, so I need some ointment.||Elimi yaktım, bu yüzden biraz merheme ihtiyacım var.|
+health_2.s2_2|She has a cast on her arm for six weeks.||Kolu altı haftalığına alçıda.|
+health_2.s2_3|Take this cough syrup three times a day after meals.|After meals take this cough syrup three times a day.|Bu öksürük şurubunu günde üç kez yemeklerden sonra iç.|
+health_2.s2_4|He is walking with crutches because he sprained his ankle.|Because he sprained his ankle he is walking with crutches.|Ayak bileğini burktuğu için koltuk değneğiyle yürüyor.|
+health_2.s2_5|We keep a first aid kit in the car.|In the car we keep a first aid kit.|Arabada ilk yardım çantası bulunduruyoruz.|
+health_2.s2_6|It took him two weeks to recover from the flu.||Gripten iyileşmesi iki hafta sürdü.|
+health_2.s2_7|The nurse gave my son an injection.||Hemşire oğluma iğne yaptı.|
+health_2.s2_8|We waited for an hour in the waiting room.|In the waiting room we waited for an hour.|Bekleme odasında bir saat bekledik.|

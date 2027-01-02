@@ -1,0 +1,92 @@
+@theme adult.food_industry
+@title food_industry
+@band B2
+
+@words
+@kind phrase
+food_industry.balanced_diet|balanced diet||dengeli beslenme|
+food_industry.processed_food|processed food||işlenmiş gıda|
+food_industry.fast_food|fast food||fast food|hızlı yemek
+@kind word verb
+food_industry.ready_meal|ready meal||hazır yemek|
+@kind word noun
+food_industry.additive|additive||katkı maddesi|
+food_industry.preservative|preservative||koruyucu madde|
+@kind phrase
+food_industry.artificial_flavor|artificial flavor||yapay aroma|
+@kind word noun
+food_industry.sweetener|sweetener||tatlandırıcı|
+food_industry.carbohydrate|carbohydrate||karbonhidrat|
+food_industry.fiber|fiber||lif|
+@kind phrase
+food_industry.saturated_fat|saturated fat||doymuş yağ|
+@kind word noun
+food_industry.cholesterol|cholesterol||kolesterol|
+@kind word noun
+kid_science.mineral|mineral||mineral|
+@kind phrase
+food_industry.iron_deficiency|iron deficiency||demir eksikliği|
+@kind word noun
+food_industry.supplement|supplement||takviye|besin takviyesi
+food_industry.metabolism|metabolism||metabolizma|
+@kind word verb
+food_industry.digest|digest||sindirmek|
+@kind word noun
+food_industry.digestion|digestion||sindirim|
+food_industry.intolerance|intolerance||intolerans|hassasiyet
+food_industry.lactose_free|lactose-free||laktozsuz|
+food_industry.vegan|vegan||vegan|
+food_industry.plant_based|plant-based||bitkisel|bitki bazlı
+food_industry.free_range|free-range||serbest gezen|gezen
+food_industry.home_grown|home-grown||evde yetiştirilmiş|yerli
+food_industry.pesticide|pesticide||tarım ilacı|böcek ilacı
+food_industry.fertilizer|fertilizer||gübre|
+food_industry.livestock|livestock||çiftlik hayvanları|besi hayvanları
+food_industry.crop|crop||ekin|mahsul
+food_industry.harvest|harvest||hasat|
+food_industry.orchard|orchard||meyve bahçesi|
+food_industry.vineyard|vineyard||bağ|üzüm bağı
+@kind word noun
+kid_garden.greenhouse|greenhouse||sera|
+@kind phrase
+food_industry.food_waste|food waste||gıda israfı|
+food_industry.expiry_date|expiry date|expiration date|son kullanma tarihi|
+food_industry.shelf_life|shelf life||raf ömrü|
+@kind word noun
+food_industry.label|label||etiket|
+@kind phrase
+food_industry.nutritional_value|nutritional value||besin değeri|
+@kind word noun
+food_industry.serving|serving||porsiyon|servis
+food_industry.craving|craving||aşerme|canı çekme
+food_industry.appetite|appetite||iştah|
+
+@sentences 1
+food_industry.s1_1|Never skip breakfast.||Kahvaltıyı asla atlama.|
+food_industry.s1_2|Check the expiration date.||Son kullanma tarihine bak.|
+food_industry.s1_3|The milk has gone off.||Süt bozulmuş.|
+food_industry.s1_4|My son has a big appetite.||Oğlumun iştahı çok iyi.|
+food_industry.s1_5|She has been vegan since March.|Since March she has been vegan.|Marttan beri vegan.|
+food_industry.s1_6|This yogurt is lactose-free.||Bu yoğurt laktozsuz.|
+food_industry.s1_7|The harvest was poor this year.|This year the harvest was poor.|Bu yıl hasat kötüydü.|
+food_industry.s1_8|Read the label carefully.||Etiketi dikkatle oku.|
+
+@sentences 2
+food_industry.s2_1|A balanced diet includes fiber, protein and healthy fats.||Dengeli beslenme lif, protein ve sağlıklı yağlar içerir.|
+food_industry.s2_2|I have a craving for chocolate every afternoon.|Every afternoon I have a craving for chocolate.|Her öğleden sonra canım çikolata çekiyor.|
+food_industry.s2_3|The doctor recommended an iron supplement for a few months.|For a few months the doctor recommended an iron supplement.|Doktor birkaç ay için demir takviyesi önerdi.|
+food_industry.s2_4|Free-range eggs cost more but they taste better.||Gezen tavuk yumurtası daha pahalı ama daha lezzetli.|
+food_industry.s2_5|You can eat almost anything in moderation.|In moderation you can eat almost anything.|Ölçülü olmak şartıyla neredeyse her şeyi yiyebilirsin.|
+food_industry.s2_6|Processed food often contains too much salt and sugar.|Processed food often contains too much sugar and salt.|İşlenmiş gıda çoğu zaman fazla tuz ve şeker içerir.|
+food_industry.s2_7|These preservatives give the bread a longer shelf life.||Bu koruyucu maddeler ekmeğe daha uzun raf ömrü sağlıyor.|
+food_industry.s2_8|The farmers use less pesticide than they did before.||Çiftçiler eskisinden daha az tarım ilacı kullanıyor.|
+
+@sentences 3
+food_industry.s3_1|About a third of all the food produced in the world ends up as food waste.||Dünyada üretilen bütün gıdanın yaklaşık üçte biri çöpe gidiyor.|
+food_industry.s3_2|Although ready meals are convenient, their nutritional value is often much lower than that of home cooking.|Their nutritional value is often much lower than that of home cooking although ready meals are convenient.|Hazır yemekler pratik olsa da besin değerleri çoğu zaman ev yemeklerinden çok daha düşüktür.|
+food_industry.s3_3|The long drought destroyed the crops and led to famine in several parts of the country.||Uzun süren kuraklık ekinleri yok etti ve ülkenin çeşitli yerlerinde kıtlığa yol açtı.|
+food_industry.s3_4|My grandparents have an orchard, so we never have to buy apples or cherries in summer.||Büyükannemle büyükbabamın meyve bahçesi var, bu yüzden yazın hiç elma ya da kiraz almak zorunda kalmıyoruz.|
+food_industry.s3_5|If your body cannot digest milk properly, you may have a lactose intolerance.|You may have a lactose intolerance if your body cannot digest milk properly.|Vücudun sütü düzgün sindiremiyorsa laktoz intoleransın olabilir.|
+food_industry.s3_6|More and more people are choosing plant-based products for the sake of their health and the planet.||Giderek daha çok insan sağlığı ve gezegen için bitkisel ürünleri tercih ediyor.|
+food_industry.s3_7|Experts argue that raising livestock uses far more water and land than growing vegetables.||Uzmanlar, çiftlik hayvanı yetiştirmenin sebze yetiştirmekten çok daha fazla su ve arazi kullandığını savunuyor.|
+food_industry.s3_8|People who skip meals during the day tend to binge on unhealthy snacks late at night.||Gün içinde öğün atlayanlar gece geç saatte sağlıksız atıştırmalıklara yüklenme eğilimindedir.|

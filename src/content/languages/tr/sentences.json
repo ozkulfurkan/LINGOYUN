@@ -8265,5 +8265,4421 @@
   },
   "powerful_verbs.s3_elicit": {
     "text": "Usta bir görüşmeci, uzun bir sessizliğin çoğu zaman yeni bir sorudan daha dürüst bir cevap ortaya çıkaracağını bilir."
+  },
+  "animals_1.s1_1": {
+    "text": "Maymun ağaçta."
+  },
+  "animals_1.s1_2": {
+    "text": "İki evcil hayvanım var."
+  },
+  "animals_1.s1_3": {
+    "text": "Aslanlar et yer."
+  },
+  "animals_1.s1_4": {
+    "text": "Ayı çok büyük."
+  },
+  "animals_1.s1_5": {
+    "text": "Papağanımız konuşabiliyor."
+  },
+  "animals_1.s1_6": {
+    "text": "Yılanlardan korkarım."
+  },
+  "animals_1.s1_7": {
+    "text": "Kaplumbağa yavaştır."
+  },
+  "animals_1.s1_8": {
+    "text": "Onun beyaz bir tavşanı var."
+  },
+  "animals_1.s2_1": {
+    "text": "Hayvanat bahçesinde bir zürafa ve iki zebra gördük."
+  },
+  "animals_1.s2_2": {
+    "text": "Büyükbabamın çiftliğinde keçiler ve bir eşek var."
+  },
+  "animals_1.s2_3": {
+    "text": "Balinalar ve yunuslar denizde yaşar."
+  },
+  "animals_1.s2_4": {
+    "text": "Banyoda büyük bir örümcek var."
+  },
+  "animals_1.s2_5": {
+    "text": "Sincap ağaca çok hızlı tırmanıyor."
+  },
+  "animals_1.s2_6": {
+    "text": "Arılar ilkbahar ve yaz aylarında bal yapar."
+  },
+  "animals_1.s2_7": {
+    "text": "Yavru kedimiz yavru köpeğin yanında uyuyor."
+  },
+  "animals_1.s2_8": {
+    "text": "Orada penguenler ve köpek balıkları görebilirsin."
+  },
+  "nature_1.s1_1": {
+    "text": "Gün batımı çok güzel."
+  },
+  "nature_1.s1_2": {
+    "text": "Çok yıldız var."
+  },
+  "nature_1.s1_3": {
+    "text": "Yapraklar sarı."
+  },
+  "nature_1.s1_4": {
+    "text": "Gölgede oturuyoruz."
+  },
+  "nature_1.s1_5": {
+    "text": "Doğayı severim."
+  },
+  "nature_1.s1_6": {
+    "text": "Kum sıcak."
+  },
+  "nature_1.s1_7": {
+    "text": "Bitkilerin suya ihtiyacı var."
+  },
+  "nature_1.s1_8": {
+    "text": "Mağara karanlık ve soğuk."
+  },
+  "nature_1.s2_1": {
+    "text": "Her pazar sabahı tepeye yürürüz."
+  },
+  "nature_1.s2_2": {
+    "text": "Evimizin arkasında küçük bir gölet var."
+  },
+  "nature_1.s2_3": {
+    "text": "Bahçesinde kırmızı güller ve beyaz papatyalar var."
+  },
+  "nature_1.s2_4": {
+    "text": "Çölde gündüzleri hava çok sıcaktır."
+  },
+  "nature_1.s2_5": {
+    "text": "Kuşun bu dalda bir yuvası var."
+  },
+  "nature_1.s2_6": {
+    "text": "Patika ormanın içinden şelaleye gider."
+  },
+  "nature_1.s2_7": {
+    "text": "Gün doğumunu plajdan izledik."
+  },
+  "nature_1.s2_8": {
+    "text": "Okyanusun yakınında yaşamak istiyorum."
+  },
+  "fruit_vegetables.s1_1": {
+    "text": "Bu çilekler tatlı."
+  },
+  "fruit_vegetables.s1_2": {
+    "text": "Sarımsak sevmem."
+  },
+  "fruit_vegetables.s1_3": {
+    "text": "Şeftali olgun."
+  },
+  "fruit_vegetables.s1_4": {
+    "text": "Ispanağa ihtiyacımız var."
+  },
+  "fruit_vegetables.s1_5": {
+    "text": "Patlıcan yer misin?"
+  },
+  "fruit_vegetables.s1_6": {
+    "text": "Karpuz en sevdiğim meyve."
+  },
+  "fruit_vegetables.s1_7": {
+    "text": "O iki armut alıyor."
+  },
+  "fruit_vegetables.s1_8": {
+    "text": "Kirazlar taze."
+  },
+  "fruit_vegetables.s2_1": {
+    "text": "Bir dilim kavun istiyorum lütfen."
+  },
+  "fruit_vegetables.s2_2": {
+    "text": "Annem fasulyeyi domates ve sarımsakla pişirir."
+  },
+  "fruit_vegetables.s2_3": {
+    "text": "Bu kekte ceviz ve kuru üzüm var."
+  },
+  "fruit_vegetables.s2_4": {
+    "text": "Çiftliğimizde mısır ve bal kabağı yetiştiriyoruz."
+  },
+  "fruit_vegetables.s2_5": {
+    "text": "Patatesleri soy ve marulu yıka."
+  },
+  "fruit_vegetables.s2_6": {
+    "text": "Pazarda ağustosta taze incir satılır."
+  },
+  "fruit_vegetables.s2_7": {
+    "text": "Her gün bir elma ya da armut yerim."
+  },
+  "fruit_vegetables.s2_8": {
+    "text": "Çorbanın üstüne biraz maydanoz koy."
+  },
+  "kitchen_1.s1_1": {
+    "text": "Su ısıtıcısı sıcak."
+  },
+  "kitchen_1.s1_2": {
+    "text": "Kapak nerede?"
+  },
+  "kitchen_1.s1_3": {
+    "text": "Temiz bir tavaya ihtiyacım var."
+  },
+  "kitchen_1.s1_4": {
+    "text": "Kupa masada."
+  },
+  "kitchen_1.s1_5": {
+    "text": "Hiç unumuz yok."
+  },
+  "kitchen_1.s1_6": {
+    "text": "Sütü sürahiye koy."
+  },
+  "kitchen_1.s1_7": {
+    "text": "Dolap boş."
+  },
+  "kitchen_1.s1_8": {
+    "text": "Bu kurabiye lezzetli."
+  },
+  "kitchen_1.s2_1": {
+    "text": "Yumurtaları ve unu büyük bir kâsede karıştır."
+  },
+  "kitchen_1.s2_2": {
+    "text": "Suyu kaynat ve biraz çay yap."
+  },
+  "kitchen_1.s2_3": {
+    "text": "Ben bulaşıkları yıkarım, kocam yemek yapar."
+  },
+  "kitchen_1.s2_4": {
+    "text": "Fırında iki pizza var."
+  },
+  "kitchen_1.s2_5": {
+    "text": "Oğlum akşam yemeğinden sonra dondurma istiyor."
+  },
+  "kitchen_1.s2_6": {
+    "text": "Pazar günleri kahvaltıda krep yapar."
+  },
+  "kitchen_1.s2_7": {
+    "text": "Kahveme bir çay kaşığı şeker koy."
+  },
+  "kitchen_1.s2_8": {
+    "text": "Bardaklar büyük kavanozun yanında."
+  },
+  "clothes_2.s1_1": {
+    "text": "Botlarım kirli."
+  },
+  "clothes_2.s1_2": {
+    "text": "O siyah bir kravat takar."
+  },
+  "clothes_2.s1_3": {
+    "text": "Bu kot pantolon çok dar."
+  },
+  "clothes_2.s1_4": {
+    "text": "Gözlüğüm nerede?"
+  },
+  "clothes_2.s1_5": {
+    "text": "Kolyeni beğendim."
+  },
+  "clothes_2.s1_6": {
+    "text": "Bu takım elbise pahalı."
+  },
+  "clothes_2.s1_7": {
+    "text": "Gömleğin cebi yok."
+  },
+  "clothes_2.s1_8": {
+    "text": "Yağmurluğunu giy."
+  },
+  "clothes_2.s2_1": {
+    "text": "Ayakkabılarını çıkar ve bu terlikleri giy."
+  },
+  "clothes_2.s2_2": {
+    "text": "Babası için deri bir kemer aldı."
+  },
+  "clothes_2.s2_3": {
+    "text": "Yazın spor ayakkabı ve şort giyerim."
+  },
+  "clothes_2.s2_4": {
+    "text": "Kızımın gümüş küpeleri ve altın bir yüzüğü var."
+  },
+  "clothes_2.s2_5": {
+    "text": "Öğrenciler okulda mavi bir üniforma giyer."
+  },
+  "clothes_2.s2_6": {
+    "text": "Montumun bir düğmesi eksik."
+  },
+  "clothes_2.s2_7": {
+    "text": "Bu kazak yün olduğu için sıcak tutuyor."
+  },
+  "clothes_2.s2_8": {
+    "text": "O dar kıyafetleri sevmez."
+  },
+  "home_2.s1_1": {
+    "text": "Vazo çalışma masasında."
+  },
+  "home_2.s1_2": {
+    "text": "Odan dağınık."
+  },
+  "home_2.s1_3": {
+    "text": "Çalar saatim bozuk."
+  },
+  "home_2.s1_4": {
+    "text": "Araba garajda."
+  },
+  "home_2.s1_5": {
+    "text": "Yeni bir ampule ihtiyacımız var."
+  },
+  "home_2.s1_6": {
+    "text": "Çocuklar üst katta."
+  },
+  "home_2.s1_7": {
+    "text": "Dışarısı soğuk."
+  },
+  "home_2.s1_8": {
+    "text": "Tavan beyaz."
+  },
+  "home_2.s2_1": {
+    "text": "Yatakta temiz çarşaflar var."
+  },
+  "home_2.s2_2": {
+    "text": "Her akşam bu koltukta kitap okurum."
+  },
+  "home_2.s2_3": {
+    "text": "Şampuanımız var ama diş macununa ihtiyacımız var."
+  },
+  "home_2.s2_4": {
+    "text": "Bana çekici ve iki çivi ver."
+  },
+  "home_2.s2_5": {
+    "text": "Banyo alt katta, mutfağın yanında."
+  },
+  "home_2.s2_6": {
+    "text": "Komşumun bahçesinin etrafında beyaz bir çit var."
+  },
+  "home_2.s2_7": {
+    "text": "Posta kutusunda sana bir mektup var."
+  },
+  "home_2.s2_8": {
+    "text": "Oturma odamız küçük ama çok düzenli."
+  },
+  "body_care.s1_1": {
+    "text": "Boğazım ağrıyor."
+  },
+  "body_care.s1_2": {
+    "text": "Onun kıvırcık saçı var."
+  },
+  "body_care.s1_3": {
+    "text": "Amcam kel."
+  },
+  "body_care.s1_4": {
+    "text": "Karnım ağrıyor."
+  },
+  "body_care.s1_5": {
+    "text": "Cildin çok yumuşak."
+  },
+  "body_care.s1_6": {
+    "text": "O her sabah tıraş olur."
+  },
+  "body_care.s1_7": {
+    "text": "Bu parfüm güzel kokuyor."
+  },
+  "body_care.s1_8": {
+    "text": "Boyun kaç?"
+  },
+  "body_care.s2_1": {
+    "text": "Yazı yazınca bileğim ağrıyor."
+  },
+  "body_care.s2_2": {
+    "text": "Kırmızı ruj sürer ama başka makyaj yapmaz."
+  },
+  "body_care.s2_3": {
+    "text": "Düğünden önce saçımı kestirmem gerek."
+  },
+  "body_care.s2_4": {
+    "text": "Bebek uykulu ve aç."
+  },
+  "body_care.s2_5": {
+    "text": "Babamın bıyığı var ama sakalı yok."
+  },
+  "body_care.s2_6": {
+    "text": "Kuru ellerin için bu kremi kullan."
+  },
+  "body_care.s2_7": {
+    "text": "Kuaför yediye kadar açık."
+  },
+  "body_care.s2_8": {
+    "text": "Onun güçlü kemikleri ve kasları var."
+  },
+  "sports_1.s1_1": {
+    "text": "Cuma günleri tenis oynarım."
+  },
+  "sports_1.s1_2": {
+    "text": "Maç sekizde başlıyor."
+  },
+  "sports_1.s1_3": {
+    "text": "O iyi bir kaleci."
+  },
+  "sports_1.s1_4": {
+    "text": "Spor salonuna gideriz."
+  },
+  "sports_1.s1_5": {
+    "text": "Ata binebilir misin?"
+  },
+  "sports_1.s1_6": {
+    "text": "O altın madalya kazandı."
+  },
+  "sports_1.s1_7": {
+    "text": "Yüzmek eğlenceli."
+  },
+  "sports_1.s1_8": {
+    "text": "Antrenör kızgın."
+  },
+  "sports_1.s2_1": {
+    "text": "Oğlum okuldan sonra basketbol oynar."
+  },
+  "sports_1.s2_2": {
+    "text": "Takımımız maçı bir golle kazandı."
+  },
+  "sports_1.s2_3": {
+    "text": "Akşamları satranç ya da kâğıt oynarız."
+  },
+  "sports_1.s2_4": {
+    "text": "Bugün stadyumda çok taraftar var."
+  },
+  "sports_1.s2_5": {
+    "text": "Bisiklete binerken her zaman kask tak."
+  },
+  "sports_1.s2_6": {
+    "text": "Bu yıl karate öğrenmek istiyorum."
+  },
+  "sports_1.s2_7": {
+    "text": "Yüzme havuzu pazartesi günleri kapalı."
+  },
+  "sports_1.s2_8": {
+    "text": "Yarışın galibi daha on altı yaşında."
+  },
+  "jobs_1.s1_1": {
+    "text": "Kız kardeşim pilot."
+  },
+  "jobs_1.s1_2": {
+    "text": "Fırıncı erken kalkar."
+  },
+  "jobs_1.s1_3": {
+    "text": "O bahçıvan olarak çalışıyor."
+  },
+  "jobs_1.s1_4": {
+    "text": "Tamirci araba tamir eder."
+  },
+  "jobs_1.s1_5": {
+    "text": "O ünlü bir şarkıcı."
+  },
+  "jobs_1.s1_6": {
+    "text": "Bir mimara ihtiyacımız var."
+  },
+  "jobs_1.s1_7": {
+    "text": "Müzisyen misin?"
+  },
+  "jobs_1.s1_8": {
+    "text": "Veteriner çok nazik."
+  },
+  "jobs_1.s2_1": {
+    "text": "Babam yirmi yıl askerlik yaptı."
+  },
+  "jobs_1.s2_2": {
+    "text": "İtfaiyeciler beş dakikada geldi."
+  },
+  "jobs_1.s2_3": {
+    "text": "Terzi takım elbisemi cuma günü bitirecek."
+  },
+  "jobs_1.s2_4": {
+    "text": "Kocası kamyon şoförü ve geceleri çalışıyor."
+  },
+  "jobs_1.s2_5": {
+    "text": "Fotoğrafçı düğünlerde resim çeker."
+  },
+  "jobs_1.s2_6": {
+    "text": "Kuzenim oyuncu olmak istiyor."
+  },
+  "jobs_1.s2_7": {
+    "text": "Kütüphaneci öğrencilerin kitap bulmasına yardım eder."
+  },
+  "jobs_1.s2_8": {
+    "text": "Ayda bir kez berbere giderim."
+  },
+  "vehicles_1.s1_1": {
+    "text": "İşe otobüsle giderim."
+  },
+  "vehicles_1.s1_2": {
+    "text": "Tünel çok uzun."
+  },
+  "vehicles_1.s1_3": {
+    "text": "Emniyet kemerini bağla."
+  },
+  "vehicles_1.s1_4": {
+    "text": "Feribot bugün gecikti."
+  },
+  "vehicles_1.s1_5": {
+    "text": "Bir sonraki durakta in."
+  },
+  "vehicles_1.s1_6": {
+    "text": "Tren garı yakın."
+  },
+  "vehicles_1.s1_7": {
+    "text": "Okula yürüyerek gideriz."
+  },
+  "vehicles_1.s1_8": {
+    "text": "Arabama yeni lastik lazım."
+  },
+  "vehicles_1.s2_1": {
+    "text": "Otoyolda bir benzin istasyonu var."
+  },
+  "vehicles_1.s2_2": {
+    "text": "Caddeyi yaya geçidinden geç."
+  },
+  "vehicles_1.s2_3": {
+    "text": "Minibüsü otelin önüne park ettik."
+  },
+  "vehicles_1.s2_4": {
+    "text": "Feribot günde iki kez adaya gider."
+  },
+  "vehicles_1.s2_5": {
+    "text": "Ehliyetim yok."
+  },
+  "vehicles_1.s2_6": {
+    "text": "Dur tabelasından sola dön."
+  },
+  "vehicles_1.s2_7": {
+    "text": "Helikopter çatıya iniyor."
+  },
+  "vehicles_1.s2_8": {
+    "text": "Otopark süpermarketin arkasında."
+  },
+  "small_talk.s1_1": {
+    "text": "Nerelisiniz?"
+  },
+  "small_talk.s1_2": {
+    "text": "Şimdi saat kaç?"
+  },
+  "small_talk.s1_3": {
+    "text": "Partide iyi eğlenceler!"
+  },
+  "small_talk.s1_4": {
+    "text": "Bana yardım eder misiniz lütfen?"
+  },
+  "small_talk.s1_5": {
+    "text": "Cevabı bilmiyorum."
+  },
+  "small_talk.s1_6": {
+    "text": "Hadi sinemaya gidelim."
+  },
+  "small_talk.s1_7": {
+    "text": "Merdivende dikkatli ol."
+  },
+  "small_talk.s1_8": {
+    "text": "İçeri gel ve otur."
+  },
+  "small_talk.s2_1": {
+    "text": "Şu anda bir bankada çalışıyorum."
+  },
+  "small_talk.s2_2": {
+    "text": "Merak etme, otobüs geliyor."
+  },
+  "small_talk.s2_3": {
+    "text": "Özür dilerim, sorunuzu anlamıyorum."
+  },
+  "small_talk.s2_4": {
+    "text": "Bir dakika, montuma ihtiyacım var."
+  },
+  "small_talk.s2_5": {
+    "text": "Eve varınca beni ara."
+  },
+  "small_talk.s2_6": {
+    "text": "Erkek kardeşim her zamanki gibi geç kaldı."
+  },
+  "small_talk.s2_7": {
+    "text": "Önemli değil, vaktimiz var."
+  },
+  "small_talk.s2_8": {
+    "text": "Bu iyi bir fikir, hadi yapalım."
+  },
+  "numbers_2.s1_1": {
+    "text": "Biraz süte ihtiyacım var."
+  },
+  "numbers_2.s1_2": {
+    "text": "İkimiz de çay severiz."
+  },
+  "numbers_2.s1_3": {
+    "text": "Beş kilometre uzakta."
+  },
+  "numbers_2.s1_4": {
+    "text": "Hiç sorunuz var mı?"
+  },
+  "numbers_2.s1_5": {
+    "text": "Bir kahve daha istiyorum."
+  },
+  "numbers_2.s1_6": {
+    "text": "Bu benim onuncu kitabım."
+  },
+  "numbers_2.s1_7": {
+    "text": "Kutu en altta."
+  },
+  "numbers_2.s1_8": {
+    "text": "Daha az şeker ye."
+  },
+  "numbers_2.s2_1": {
+    "text": "Haftada iki kez spor salonuna giderim."
+  },
+  "numbers_2.s2_2": {
+    "text": "İki kilo elma ve bir litre süt lütfen."
+  },
+  "numbers_2.s2_3": {
+    "text": "Bütün öğrencilerde aynı kitap var."
+  },
+  "numbers_2.s2_4": {
+    "text": "Bir çift siyah ayakkabı aldı."
+  },
+  "numbers_2.s2_5": {
+    "text": "Her bilet on beş dolar."
+  },
+  "numbers_2.s2_6": {
+    "text": "Odada yalnızca birkaç sandalye var."
+  },
+  "numbers_2.s2_7": {
+    "text": "Diğer anahtarlar en üst rafta."
+  },
+  "numbers_2.s2_8": {
+    "text": "Bu masa kalın ama şu ince."
+  },
+  "actions_1b.s1_1": {
+    "text": "Televizyonu kapat."
+  },
+  "actions_1b.s1_2": {
+    "text": "Yardımına ihtiyacım var."
+  },
+  "actions_1b.s1_3": {
+    "text": "Bu fotoğrafa bak."
+  },
+  "actions_1b.s1_4": {
+    "text": "On birde yatarız."
+  },
+  "actions_1b.s1_5": {
+    "text": "O işini seviyor."
+  },
+  "actions_1b.s1_6": {
+    "text": "Otur lütfen."
+  },
+  "actions_1b.s1_7": {
+    "text": "Mayısta doğdum."
+  },
+  "actions_1b.s1_8": {
+    "text": "Onlar evlenmek istiyor."
+  },
+  "actions_1b.s2_1": {
+    "text": "Araba anahtarlarımı arıyorum."
+  },
+  "actions_1b.s2_2": {
+    "text": "Ankara trenini bekliyoruz."
+  },
+  "actions_1b.s2_3": {
+    "text": "Öbür odada telefon çalıyor."
+  },
+  "actions_1b.s2_4": {
+    "text": "Televizyonun karşısında uyuyakaldı."
+  },
+  "actions_1b.s2_5": {
+    "text": "Çantanı sandalyeye koy."
+  },
+  "actions_1b.s2_6": {
+    "text": "Bu sabah kapıyı kilitledin mi?"
+  },
+  "actions_1b.s2_7": {
+    "text": "İşten çok geç döndü."
+  },
+  "actions_1b.s2_8": {
+    "text": "Kedimi günde iki kez beslerim."
+  },
+  "music_arts.s1_1": {
+    "text": "O çok iyi keman çalar."
+  },
+  "music_arts.s1_2": {
+    "text": "Grup sahnede."
+  },
+  "music_arts.s1_3": {
+    "text": "Çizimleri çok yaratıcı."
+  },
+  "music_arts.s1_4": {
+    "text": "Halk müziği severim."
+  },
+  "music_arts.s1_5": {
+    "text": "Galeri onda açılıyor."
+  },
+  "music_arts.s1_6": {
+    "text": "Bütün şarkı sözlerini biliyorlar."
+  },
+  "music_arts.s1_7": {
+    "text": "Bu gece provamız var."
+  },
+  "music_arts.s1_8": {
+    "text": "Komedi gerçekten komikti."
+  },
+  "music_arts.s2_1": {
+    "text": "Kızım üç yıldır piyano çalıyor."
+  },
+  "music_arts.s2_2": {
+    "text": "Seyirciler beş dakikadan fazla alkışladı."
+  },
+  "music_arts.s2_3": {
+    "text": "Meydanda ünlü bir şairin heykeli var."
+  },
+  "music_arts.s2_4": {
+    "text": "Şarkıcının yeni albümü eskisinden daha iyi."
+  },
+  "music_arts.s2_5": {
+    "text": "Geçen yıl annesinin portresini yaptı."
+  },
+  "music_arts.s2_6": {
+    "text": "Temmuzdaki caz festivaline bilet aldık."
+  },
+  "music_arts.s2_7": {
+    "text": "Cumartesi günleri çömlek kursuna gidiyor."
+  },
+  "music_arts.s2_8": {
+    "text": "Bu müzikaldeki kostümler harika."
+  },
+  "cooking_2.s1_1": {
+    "text": "Önce soğanları doğra."
+  },
+  "cooking_2.s1_2": {
+    "text": "Tavuk hâlâ çiğ."
+  },
+  "cooking_2.s1_3": {
+    "text": "Biraz karabiber ekle."
+  },
+  "cooking_2.s1_4": {
+    "text": "Ekmek yanmış."
+  },
+  "cooking_2.s1_5": {
+    "text": "Tavanın üstünü bir kapakla ört."
+  },
+  "cooking_2.s1_6": {
+    "text": "Bu limon çok ekşi."
+  },
+  "cooking_2.s1_7": {
+    "text": "Fırını 200 dereceye ısıt."
+  },
+  "cooking_2.s1_8": {
+    "text": "Asla deniz ürünü yemem."
+  },
+  "cooking_2.s2_1": {
+    "text": "Ekmek sıcakken üstüne tereyağı sür."
+  },
+  "cooking_2.s2_2": {
+    "text": "Büyükannem mercimeği kimyon ve zeytinyağıyla pişirir."
+  },
+  "cooking_2.s2_3": {
+    "text": "Üç yumurta çırp ve bir bardak süt ekle."
+  },
+  "cooking_2.s2_4": {
+    "text": "Kabartma tozumuz bitti, o yüzden kek yok."
+  },
+  "cooking_2.s2_5": {
+    "text": "Buzunu çözmek için eti dondurucudan çıkar."
+  },
+  "cooking_2.s2_6": {
+    "text": "Kuzu eti yumuşacıktı ve salata tazeydi."
+  },
+  "cooking_2.s2_7": {
+    "text": "Makarnayı süz ve tekrar tencereye koy."
+  },
+  "cooking_2.s2_8": {
+    "text": "Servis etmeden önce üstüne biraz tarçın serp."
+  },
+  "countries.s1_1": {
+    "text": "O İspanyolca ve Fransızca konuşur."
+  },
+  "countries.s1_2": {
+    "text": "Uyruğunuz nedir?"
+  },
+  "countries.s1_3": {
+    "text": "Japonya'nın başkenti Tokyo'dur."
+  },
+  "countries.s1_4": {
+    "text": "Onun Alman aksanı var."
+  },
+  "countries.s1_5": {
+    "text": "Onlar savaş değil, barış istiyor."
+  },
+  "countries.s1_6": {
+    "text": "Saray bugün açık."
+  },
+  "countries.s1_7": {
+    "text": "Hiç Afrika'ya gitmedim."
+  },
+  "countries.s1_8": {
+    "text": "Bu eski bir gelenek."
+  },
+  "countries.s2_1": {
+    "text": "İstanbul iki kıta üzerindeki tek şehirdir."
+  },
+  "countries.s2_2": {
+    "text": "Çin'in nüfusu bir milyardan fazla."
+  },
+  "countries.s2_3": {
+    "text": "Kuzenim geçen yıl Türkiye'den Hollanda'ya taşındı."
+  },
+  "countries.s2_4": {
+    "text": "İspanya'da bir kaleyi ve iki kiliseyi ziyaret ettik."
+  },
+  "countries.s2_5": {
+    "text": "Yabancıların bu ülkeye girmek için vizeye ihtiyacı var."
+  },
+  "countries.s2_6": {
+    "text": "Cumhurbaşkanı gelecek hafta kralla görüşecek."
+  },
+  "countries.s2_7": {
+    "text": "Arapça sağdan sola yazılır."
+  },
+  "countries.s2_8": {
+    "text": "Diğer kültürler ve diller hakkında bir şeyler öğrenmeyi çok seviyorum."
+  },
+  "childcare.s1_1": {
+    "text": "Bebek artık emekliyor."
+  },
+  "childcare.s1_2": {
+    "text": "Emzik nerede?"
+  },
+  "childcare.s1_3": {
+    "text": "Daha fazla beze ihtiyacımız var."
+  },
+  "childcare.s1_4": {
+    "text": "O yaramaz bir çocuk."
+  },
+  "childcare.s1_5": {
+    "text": "Bebeğin çok tatlı!"
+  },
+  "childcare.s1_6": {
+    "text": "İkizler uyuyor."
+  },
+  "childcare.s1_7": {
+    "text": "Bir köyde büyüdüm."
+  },
+  "childcare.s1_8": {
+    "text": "Lütfen yemekte uslu dur."
+  },
+  "childcare.s2_1": {
+    "text": "Biz çalışırken kızımıza annem bakıyor."
+  },
+  "childcare.s2_2": {
+    "text": "Yatma vaktinde oğluma ninni söylerim."
+  },
+  "childcare.s2_3": {
+    "text": "Gelecek yıl bir çocuk evlat edinecekler."
+  },
+  "childcare.s2_4": {
+    "text": "Çocuklar salıncaklarda ve kaydırakta oynuyor."
+  },
+  "childcare.s2_5": {
+    "text": "Büyükanne ve büyükbabalar sık sık torunlarını şımartır."
+  },
+  "childcare.s2_6": {
+    "text": "Deniz kenarında mutlu bir çocukluk geçirdi."
+  },
+  "childcare.s2_7": {
+    "text": "Yenidoğan günde on altı saat uyur."
+  },
+  "childcare.s2_8": {
+    "text": "Kreşimiz resmî tatillerde kapalı."
+  },
+  "repairs_tools.s1_1": {
+    "text": "Vida gevşek."
+  },
+  "repairs_tools.s1_2": {
+    "text": "Gömleğimde bir leke var."
+  },
+  "repairs_tools.s1_3": {
+    "text": "Gider yine tıkandı."
+  },
+  "repairs_tools.s1_4": {
+    "text": "Ev işinden nefret ederim."
+  },
+  "repairs_tools.s1_5": {
+    "text": "Kapı sıkışmış."
+  },
+  "repairs_tools.s1_6": {
+    "text": "Bu resmi asabilir misin?"
+  },
+  "repairs_tools.s1_7": {
+    "text": "Bu anahtar eski ve paslı."
+  },
+  "repairs_tools.s1_8": {
+    "text": "Masayı sil lütfen."
+  },
+  "repairs_tools.s2_1": {
+    "text": "Lambayı asmak için bir merdivene ve bir matkaba ihtiyacımız var."
+  },
+  "repairs_tools.s2_2": {
+    "text": "Oğlum iki haftada bir çimleri biçer."
+  },
+  "repairs_tools.s2_3": {
+    "text": "Banyo duvarında bir çatlak var."
+  },
+  "repairs_tools.s2_4": {
+    "text": "Bu gardırobu kurmak iki saat sürdü."
+  },
+  "repairs_tools.s2_5": {
+    "text": "Dün takım elbisemi kuru temizlemeye götürdüm."
+  },
+  "repairs_tools.s2_6": {
+    "text": "Renkli çamaşırlarda çamaşır suyu kullanma."
+  },
+  "repairs_tools.s2_7": {
+    "text": "Duvar kâğıdını almadan önce duvarı ölç."
+  },
+  "repairs_tools.s2_8": {
+    "text": "O kıyafetleri katlar, ben gömlekleri ütülerim."
+  },
+  "books_movies.s1_1": {
+    "text": "Sonu çok üzücüydü."
+  },
+  "books_movies.s1_2": {
+    "text": "Yönetmeni kim?"
+  },
+  "books_movies.s1_3": {
+    "text": "Asla korku filmi izlemem."
+  },
+  "books_movies.s1_4": {
+    "text": "Konusu fazla tahmin edilebilir."
+  },
+  "books_movies.s1_5": {
+    "text": "O günlük tutar."
+  },
+  "books_movies.s1_6": {
+    "text": "Fragman heyecan verici görünüyor."
+  },
+  "books_movies.s1_7": {
+    "text": "O üç ödül kazandı."
+  },
+  "books_movies.s1_8": {
+    "text": "Bu gerçek bir hikâye."
+  },
+  "books_movies.s2_1": {
+    "text": "Film, Türk bir yazarın romanından uyarlanmış."
+  },
+  "books_movies.s2_2": {
+    "text": "Yabancı filmleri altyazılı izlemeyi tercih ederim."
+  },
+  "books_movies.s2_3": {
+    "text": "Ana karakter, uyuyamayan bir dedektif."
+  },
+  "books_movies.s2_4": {
+    "text": "Her gece yatmadan önce bir bölüm okur."
+  },
+  "books_movies.s2_5": {
+    "text": "Son sahne o kadar dokunaklıydı ki herkes ağladı."
+  },
+  "books_movies.s2_6": {
+    "text": "Devam filmi ilk film kadar iyi değildi."
+  },
+  "books_movies.s2_7": {
+    "text": "En sevdiğim bilim kurgu yazarının yeni bir kitabı çıktı."
+  },
+  "books_movies.s2_8": {
+    "text": "Bilim insanının biyografisi çok satanlar arasına girdi."
+  },
+  "outdoors.s1_1": {
+    "text": "Hava kararmadan çadırı kurduk."
+  },
+  "outdoors.s1_2": {
+    "text": "Patika çok dik."
+  },
+  "outdoors.s1_3": {
+    "text": "Beni sivrisinek ısırdı."
+  },
+  "outdoors.s1_4": {
+    "text": "Su burada sığ."
+  },
+  "outdoors.s1_5": {
+    "text": "Biraz güneş kremi sür."
+  },
+  "outdoors.s1_6": {
+    "text": "Kayalar kaygan."
+  },
+  "outdoors.s1_7": {
+    "text": "Büyük bir balık yakaladım."
+  },
+  "outdoors.s1_8": {
+    "text": "Pusulayı unutma."
+  },
+  "outdoors.s2_1": {
+    "text": "Kamp ateşinin etrafında oturup hikâyeler anlattık."
+  },
+  "outdoors.s2_2": {
+    "text": "Kanoda can yeleği giymek zorundasın."
+  },
+  "outdoors.s2_3": {
+    "text": "Altı saat sonra zirveye ulaştılar."
+  },
+  "outdoors.s2_4": {
+    "text": "Bu ormandaki bazı mantarlar zehirli."
+  },
+  "outdoors.s2_5": {
+    "text": "Biz yürüyüş yaparken fırtına başladı."
+  },
+  "outdoors.s2_6": {
+    "text": "İlk gün güneşten fena yandı."
+  },
+  "outdoors.s2_7": {
+    "text": "Bu dürbünle kartalları görebilirsin."
+  },
+  "outdoors.s2_8": {
+    "text": "Bu millî parkta kamp yapmak yasak."
+  },
+  "health_2.s1_1": {
+    "text": "Ayak bileğim şişmiş."
+  },
+  "health_2.s1_2": {
+    "text": "Yara kanıyor."
+  },
+  "health_2.s1_3": {
+    "text": "Otobüste bayıldı."
+  },
+  "health_2.s1_4": {
+    "text": "Çürük bir dişim var."
+  },
+  "health_2.s1_5": {
+    "text": "Onun yumurtaya alerjisi var."
+  },
+  "health_2.s1_6": {
+    "text": "Acil servis nerede?"
+  },
+  "health_2.s1_7": {
+    "text": "Gözlerim kaşınıyor."
+  },
+  "health_2.s1_8": {
+    "text": "Ameliyat iyi geçti."
+  },
+  "health_2.s2_1": {
+    "text": "Elimi yaktım, bu yüzden biraz merheme ihtiyacım var."
+  },
+  "health_2.s2_2": {
+    "text": "Kolu altı haftalığına alçıda."
+  },
+  "health_2.s2_3": {
+    "text": "Bu öksürük şurubunu günde üç kez yemeklerden sonra iç."
+  },
+  "health_2.s2_4": {
+    "text": "Ayak bileğini burktuğu için koltuk değneğiyle yürüyor."
+  },
+  "health_2.s2_5": {
+    "text": "Arabada ilk yardım çantası bulunduruyoruz."
+  },
+  "health_2.s2_6": {
+    "text": "Gripten iyileşmesi iki hafta sürdü."
+  },
+  "health_2.s2_7": {
+    "text": "Hemşire oğluma iğne yaptı."
+  },
+  "health_2.s2_8": {
+    "text": "Bekleme odasında bir saat bekledik."
+  },
+  "celebrations.s1_1": {
+    "text": "Gelin çok gergin."
+  },
+  "celebrations.s1_2": {
+    "text": "Gece yarısına kadar kutladık."
+  },
+  "celebrations.s1_3": {
+    "text": "O sürprizlere bayılır."
+  },
+  "celebrations.s1_4": {
+    "text": "Mumları üfle!"
+  },
+  "celebrations.s1_5": {
+    "text": "Tören altıda başlıyor."
+  },
+  "celebrations.s1_6": {
+    "text": "Parti veriyoruz."
+  },
+  "celebrations.s1_7": {
+    "text": "Davetin için teşekkürler."
+  },
+  "celebrations.s1_8": {
+    "text": "Kısa bir konuşma yaptı."
+  },
+  "celebrations.s2_1": {
+    "text": "Balayı için İtalya'ya gittiler."
+  },
+  "celebrations.s2_2": {
+    "text": "Büyükannem ve büyükbabam her yıl Ramazan'da oruç tutar."
+  },
+  "celebrations.s2_3": {
+    "text": "Bayramlarda akrabalarımızı ziyaret ederiz."
+  },
+  "celebrations.s2_4": {
+    "text": "Yılbaşı gecesindeki havai fişekler unutulmazdı."
+  },
+  "celebrations.s2_5": {
+    "text": "Düğünde geleneksel bir elbise giydi."
+  },
+  "celebrations.s2_6": {
+    "text": "Bu hediyeyi paketlemek için biraz kurdeleye ihtiyacım var."
+  },
+  "celebrations.s2_7": {
+    "text": "Mezuniyetine bütün aile geldi."
+  },
+  "celebrations.s2_8": {
+    "text": "Evi balonlar ve mumlarla süsledik."
+  },
+  "city_services.s1_1": {
+    "text": "Park cezası yedim."
+  },
+  "city_services.s1_2": {
+    "text": "Çıkış solda."
+  },
+  "city_services.s1_3": {
+    "text": "Şehir merkezi canlı."
+  },
+  "city_services.s1_4": {
+    "text": "Trafikte sıkıştık."
+  },
+  "city_services.s1_5": {
+    "text": "Giriş ücretsiz."
+  },
+  "city_services.s1_6": {
+    "text": "Buraya yakın bir fırın var mı?"
+  },
+  "city_services.s1_7": {
+    "text": "Kule çok eski."
+  },
+  "city_services.s1_8": {
+    "text": "Bisiklet yolunu kullanın lütfen."
+  },
+  "city_services.s2_1": {
+    "text": "Yoğun saatlerde metroya binmem."
+  },
+  "city_services.s2_2": {
+    "text": "Belediye başkanı daha çok bisiklet yolu yapma sözü verdi."
+  },
+  "city_services.s2_3": {
+    "text": "İnşaat yüzünden trafik sıkışmıştı."
+  },
+  "city_services.s2_4": {
+    "text": "Pasaportunu kaybedersen büyükelçiliğini aramalısın."
+  },
+  "city_services.s2_5": {
+    "text": "Şehrin dışında sessiz bir bölgede yaşıyorlar."
+  },
+  "city_services.s2_6": {
+    "text": "Çantana dikkat et, burada yankesiciler var."
+  },
+  "city_services.s2_7": {
+    "text": "Nalburda boya ve ampul satılıyor."
+  },
+  "city_services.s2_8": {
+    "text": "Cam şişeler yeşil geri dönüşüm kutusuna atılır."
+  },
+  "actions_4.s1_1": {
+    "text": "Bu çanta bana ait."
+  },
+  "actions_4.s1_2": {
+    "text": "Beni görmezden gelme!"
+  },
+  "actions_4.s1_3": {
+    "text": "Fiyatlar yine artıyor."
+  },
+  "actions_4.s1_4": {
+    "text": "O sana yalan söylüyor."
+  },
+  "actions_4.s1_5": {
+    "text": "Hava durumuna bağlı."
+  },
+  "actions_4.s1_6": {
+    "text": "Size çay teklif edebilir miyim?"
+  },
+  "actions_4.s1_7": {
+    "text": "Telefonu yüzüme kapattı."
+  },
+  "actions_4.s1_8": {
+    "text": "Bu şişeyi suyla doldur."
+  },
+  "actions_4.s2_1": {
+    "text": "Fiyata kahvaltı dâhil değil."
+  },
+  "actions_4.s2_2": {
+    "text": "Seni annemle babamla tanıştırayım."
+  },
+  "actions_4.s2_3": {
+    "text": "Kaza için onu suçladılar ama o masumdu."
+  },
+  "actions_4.s2_4": {
+    "text": "Kedi uyuyormuş gibi yaptı."
+  },
+  "actions_4.s2_5": {
+    "text": "Babam yemeği ödemekte ısrar etti."
+  },
+  "actions_4.s2_6": {
+    "text": "İkiz oldukları için isimlerini hep karıştırırım."
+  },
+  "actions_4.s2_7": {
+    "text": "Yağmur durduktan sonra yürüyüşümüze devam ettik."
+  },
+  "actions_4.s2_8": {
+    "text": "Bu fabrika haftada iki bin araba üretiyor."
+  },
+  "describing_3.s1_1": {
+    "text": "Cam çok kırılgan."
+  },
+  "describing_3.s1_2": {
+    "text": "Bugün bitkinim."
+  },
+  "describing_3.s1_3": {
+    "text": "Köy o kadar huzurlu ki."
+  },
+  "describing_3.s1_4": {
+    "text": "Bu adil değil!"
+  },
+  "describing_3.s1_5": {
+    "text": "Solgun görünüyorsun."
+  },
+  "describing_3.s1_6": {
+    "text": "Bu yüzük sahte."
+  },
+  "describing_3.s1_7": {
+    "text": "Cevap apaçık."
+  },
+  "describing_3.s1_8": {
+    "text": "Yumurtalar çürük."
+  },
+  "describing_3.s2_1": {
+    "text": "O neşeli ve zeki bir kadın."
+  },
+  "describing_3.s2_2": {
+    "text": "Bütün yardımın için minnettarız."
+  },
+  "describing_3.s2_3": {
+    "text": "Cumartesi günleri buraya park etmek neredeyse imkânsız."
+  },
+  "describing_3.s2_4": {
+    "text": "Saatim su geçirmez, bu yüzden onunla yüzebilirim."
+  },
+  "describing_3.s2_5": {
+    "text": "Kimsenin yazamadığı alışılmadık bir adı var."
+  },
+  "describing_3.s2_6": {
+    "text": "Bu sadece yaz için geçici bir iş."
+  },
+  "describing_3.s2_7": {
+    "text": "Film popülerdi ama ben onu sıradan buldum."
+  },
+  "describing_3.s2_8": {
+    "text": "Bu ceket iş görüşmesi için uygun mu?"
+  },
+  "travel_problems.s1_1": {
+    "text": "Uçuşumuza fazla rezervasyon yapılmıştı."
+  },
+  "travel_problems.s1_2": {
+    "text": "Eski şehirde kaybolduk."
+  },
+  "travel_problems.s1_3": {
+    "text": "Her zaman koridor koltuğu isterim."
+  },
+  "travel_problems.s1_4": {
+    "text": "Otoyolda lastiğimiz patladı."
+  },
+  "travel_problems.s1_5": {
+    "text": "Bu gece boş odanız var mı?"
+  },
+  "travel_problems.s1_6": {
+    "text": "Gün doğmadan yola çıktık."
+  },
+  "travel_problems.s1_7": {
+    "text": "Onu küçük teknelerde deniz tutar."
+  },
+  "travel_problems.s1_8": {
+    "text": "Bagaj alım yeri alt katta."
+  },
+  "travel_problems.s2_1": {
+    "text": "Fırtına yüzünden aktarma uçuşumuzu kaçırdık."
+  },
+  "travel_problems.s2_2": {
+    "text": "Saat farkı yorgunluğunu atmam üç gün sürdü."
+  },
+  "travel_problems.s2_3": {
+    "text": "Sezon dışında oteller çok daha ucuz."
+  },
+  "travel_problems.s2_4": {
+    "text": "Taksi şoförü ilk günümüzde bizi kazıkladı."
+  },
+  "travel_problems.s2_5": {
+    "text": "Öğleden önce otelden çıkış yapmanız gerekiyor."
+  },
+  "travel_problems.s2_6": {
+    "text": "İki gün boyunca havaalanında mahsur kaldılar."
+  },
+  "travel_problems.s2_7": {
+    "text": "Araba kiralayıp bozulmamış köyleri keşfettik."
+  },
+  "travel_problems.s2_8": {
+    "text": "Bütün ailem beni uğurlamak için havaalanına geldi."
+  },
+  "travel_problems.s3_1": {
+    "text": "Seyahat sigortası yaptırsaydın kayıp bavulun parasını kendin ödemezdin."
+  },
+  "travel_problems.s3_2": {
+    "text": "Beyan edecek hiçbir şeyimiz olmamasına rağmen gümrük memuru bütün çantaları açmamızı istedi."
+  },
+  "travel_problems.s3_3": {
+    "text": "Uçak şiddetli türbülansa girince hostesler herkese yerinde kalmasını söyledi."
+  },
+  "travel_problems.s3_4": {
+    "text": "Bir köprü selde hasar gördüğü için dağlardan uzun bir dolambaçlı yola girmek zorunda kaldık."
+  },
+  "travel_problems.s3_5": {
+    "text": "Hostel o kadar gürültülüydü ki ertesi sabah limanın yakınındaki küçük bir pansiyona geçtik."
+  },
+  "travel_problems.s3_6": {
+    "text": "Çoğu turist yalnızca ünlü yapıları gezer ve yerel halkın yaşadığı sessiz sokakları hiç görmez."
+  },
+  "travel_problems.s3_7": {
+    "text": "Çölün ortasında araçları bozulunca başka bir sürücünün geçmesi için altı saat beklediler."
+  },
+  "travel_problems.s3_8": {
+    "text": "Bütün gezi planını kendisi yaptı ama müzelerin pazartesi günleri açık olup olmadığına bakmayı unuttu."
+  },
+  "crime_safety.s1_1": {
+    "text": "Biri evimize zorla girdi."
+  },
+  "crime_safety.s1_2": {
+    "text": "Şüpheli her şeyi inkâr etti."
+  },
+  "crime_safety.s1_3": {
+    "text": "Alarm gece yarısı çaldı."
+  },
+  "crime_safety.s1_4": {
+    "text": "Hız yaptığı için para cezası ödedi."
+  },
+  "crime_safety.s1_5": {
+    "text": "Hırsız sonunda itiraf etti."
+  },
+  "crime_safety.s1_6": {
+    "text": "Polisi aramakla tehdit ettiler."
+  },
+  "crime_safety.s1_7": {
+    "text": "Polis iki ipucu buldu."
+  },
+  "crime_safety.s1_8": {
+    "text": "Öz savunma dersi aldı."
+  },
+  "crime_safety.s2_1": {
+    "text": "Güvenlik kamerası soygunu baştan sona kaydetti."
+  },
+  "crime_safety.s2_2": {
+    "text": "Dedektif kırık pencerede bir parmak izi buldu."
+  },
+  "crime_safety.s2_3": {
+    "text": "Komşum bütün birikimini bir internet dolandırıcılığında kaybetti."
+  },
+  "crime_safety.s2_4": {
+    "text": "Polis bizi istasyon yakınındaki yankesiciler konusunda uyardı."
+  },
+  "crime_safety.s2_5": {
+    "text": "İşlemediği bir suçla suçlandı."
+  },
+  "crime_safety.s2_6": {
+    "text": "Dün gece hapishaneden iki mahkûm kaçtı."
+  },
+  "crime_safety.s2_7": {
+    "text": "Hâkim ona beş yıl ceza verdi."
+  },
+  "crime_safety.s2_8": {
+    "text": "Bir memur rüşvet aldığı için tutuklandı."
+  },
+  "crime_safety.s3_1": {
+    "text": "Hırsızlar ailenin tatilde olduğunu biliyordu, bu yüzden acele etmediler."
+  },
+  "crime_safety.s3_2": {
+    "text": "Tanık polisi aramasaydı soyguncular paçayı kurtaracaktı."
+  },
+  "crime_safety.s3_3": {
+    "text": "Katil, üç gün ormanda saklandıktan sonra en yakın karakola giderek teslim oldu."
+  },
+  "crime_safety.s3_4": {
+    "text": "Kaçıranlar çok büyük bir fidye istedi ama aile bir şey ödemeden rehine kurtarıldı."
+  },
+  "crime_safety.s3_5": {
+    "text": "Banka bilgilerinizi asla telefonda paylaşmayın, çünkü dolandırıcılar sık sık bankanızda çalışıyormuş gibi davranır."
+  },
+  "crime_safety.s3_6": {
+    "text": "Soruşturma iki yıl sürdü ve birkaç görevlinin kaçakçılığa karıştığını ortaya çıkardı."
+  },
+  "crime_safety.s3_7": {
+    "text": "Trende şüpheli bir şey görürseniz lütfen hemen makiniste ya da bir polise haber verin."
+  },
+  "crime_safety.s3_8": {
+    "text": "Meşru müdafaada bulunduğunu iddia etti ama silahtaki parmak izleri başka bir hikâye anlatıyordu."
+  },
+  "personality.s1_1": {
+    "text": "Patronum her zaman dakiktir."
+  },
+  "personality.s1_2": {
+    "text": "Bu kadar açgözlü olma!"
+  },
+  "personality.s1_3": {
+    "text": "Harika bir mizah anlayışı var."
+  },
+  "personality.s1_4": {
+    "text": "O fazla kararsız."
+  },
+  "personality.s1_5": {
+    "text": "Öğretmenlik çok sabır ister."
+  },
+  "personality.s1_6": {
+    "text": "Çocukken oldukça utangaçtım."
+  },
+  "personality.s1_7": {
+    "text": "Babam çok katıydı."
+  },
+  "personality.s1_8": {
+    "text": "O hiç sözünü tutmaz."
+  },
+  "personality.s2_1": {
+    "text": "Kız kardeşim dışa dönük ama ben oldukça içe dönüğüm."
+  },
+  "personality.s2_2": {
+    "text": "O kadar dalgın ki sık sık anahtarlarını unutuyor."
+  },
+  "personality.s2_3": {
+    "text": "Haksız olduğunu kabul etmek cesaret ister."
+  },
+  "personality.s2_4": {
+    "text": "En zor aylarda bile iyimser kaldı."
+  },
+  "personality.s2_5": {
+    "text": "Oda arkadaşım sinir bozucu, çünkü hiç susmuyor."
+  },
+  "personality.s2_6": {
+    "text": "Bu iş için sorumluluk sahibi ve düzenli birine ihtiyacımız var."
+  },
+  "personality.s2_7": {
+    "text": "On beş yaşında bir kıza göre çok olgun."
+  },
+  "personality.s2_8": {
+    "text": "Büyükbabam acıkınca huysuzlaşır."
+  },
+  "personality.s3_1": {
+    "text": "İlk başta soğuk görünse de tanıdığım en iyi kalpli insanlardan biridir."
+  },
+  "personality.s3_2": {
+    "text": "Kazadan sonra özgüvenini kaybetti ama zamanla ve sabırla yeniden araba kullanmayı öğrendi."
+  },
+  "personality.s3_3": {
+    "text": "Hassas insanlar, çevrelerindekilerin ruh hâlindeki küçük değişiklikleri çoğu zaman fark eder."
+  },
+  "personality.s3_4": {
+    "text": "Bir çocuğa verdiğin sözü tutmazsan güvenini yeniden kazanmak uzun sürebilir."
+  },
+  "personality.s3_5": {
+    "text": "Başarısı konusunda mütevazıdır ve bunun hep ekip çalışmasının sonucu olduğunu söyler."
+  },
+  "personality.s3_6": {
+    "text": "Gerçekçi olmak karamsar olmak demek değildir; hem sorunları hem de fırsatları görmek demektir."
+  },
+  "personality.s3_7": {
+    "text": "Öğretmenim katı ama adildi, ona bu kadar saygı duymamızın sebebi de buydu."
+  },
+  "personality.s3_8": {
+    "text": "Merak, bütün büyük bilim insanlarının ve sanatçıların ortak özelliği gibi görünüyor."
+  },
+  "phrasal_verbs_1.s1_1": {
+    "text": "Yavaşla lütfen!"
+  },
+  "phrasal_verbs_1.s1_2": {
+    "text": "O babasına çekmiş."
+  },
+  "phrasal_verbs_1.s1_3": {
+    "text": "Her cuma dışarıda yemek yeriz."
+  },
+  "phrasal_verbs_1.s1_4": {
+    "text": "Dikkat et, araba var!"
+  },
+  "phrasal_verbs_1.s1_5": {
+    "text": "Geçen yıl sigarayı bıraktı."
+  },
+  "phrasal_verbs_1.s1_6": {
+    "text": "Haftada üç kez egzersiz yaparım."
+  },
+  "phrasal_verbs_1.s1_7": {
+    "text": "Neşelen, bu sadece bir oyun."
+  },
+  "phrasal_verbs_1.s1_8": {
+    "text": "Dün arabamız bozuldu."
+  },
+  "phrasal_verbs_1.s2_1": {
+    "text": "Gerçeği tesadüfen öğrendim."
+  },
+  "phrasal_verbs_1.s2_2": {
+    "text": "Ödevini cumadan önce teslim etmek zorundasın."
+  },
+  "phrasal_verbs_1.s2_3": {
+    "text": "Bir saat bekledik ama kimse gelmedi."
+  },
+  "phrasal_verbs_1.s2_4": {
+    "text": "Bilmiyorsan kelimeyi sözlükte ara."
+  },
+  "phrasal_verbs_1.s2_5": {
+    "text": "Bu sabah alarmım çalmadı."
+  },
+  "phrasal_verbs_1.s2_6": {
+    "text": "Çocuklar maçı izlemek için geç saate kadar oturdu."
+  },
+  "phrasal_verbs_1.s2_7": {
+    "text": "Unutmadan önce adresi yaz."
+  },
+  "phrasal_verbs_1.s2_8": {
+    "text": "Bütün eski okul defterlerini attı."
+  },
+  "phrasal_verbs_1.s3_1": {
+    "text": "Uçak havalanır havalanmaz küçük oğlum omzumda uyuyakaldı."
+  },
+  "phrasal_verbs_1.s3_2": {
+    "text": "İki yıl önce ayrıldılar ama hâlâ aynı arkadaş grubuyla takılıyorlar."
+  },
+  "phrasal_verbs_1.s3_3": {
+    "text": "Müşterilere dağıtmadan önce raporu bir kez daha gözden geçirir misin?"
+  },
+  "phrasal_verbs_1.s3_4": {
+    "text": "Tırtıl bir kelebeğe dönüşür ve çocuklar bunu gördüklerinde hep hayret eder."
+  },
+  "phrasal_verbs_1.s3_5": {
+    "text": "Ayakkabılar olmazsa otuz gün içinde mağazaya geri götürebilirsin."
+  },
+  "phrasal_verbs_1.s3_6": {
+    "text": "Son iki faturayı ödemeyi unuttuğumuz için telefon şirketi hattımızı kesti."
+  },
+  "phrasal_verbs_1.s3_7": {
+    "text": "Odadaki herkes açıkça yorgun olmasına ve gitmek istemesine rağmen konuşmaya devam etti."
+  },
+  "phrasal_verbs_1.s3_8": {
+    "text": "Aletlerle işin bitince lütfen garajı topla ve her şeyi yerine koy."
+  },
+  "nature_science.s1_1": {
+    "text": "Balinalar balık değil, memelidir."
+  },
+  "nature_science.s1_2": {
+    "text": "Hortum köyü yıktı."
+  },
+  "nature_science.s1_3": {
+    "text": "Bitkiler oksijen üretir."
+  },
+  "nature_science.s1_4": {
+    "text": "Dün tutulmayı gördük."
+  },
+  "nature_science.s1_5": {
+    "text": "Kimya en sevdiğim dersti."
+  },
+  "nature_science.s1_6": {
+    "text": "Sonuçlar şaşırtıcıydı."
+  },
+  "nature_science.s1_7": {
+    "text": "Burada nem çok yüksek."
+  },
+  "nature_science.s1_8": {
+    "text": "Bir dinozor fosili buldular."
+  },
+  "nature_science.s2_1": {
+    "text": "Ay, yer çekimi sayesinde Dünya'nın etrafında döner."
+  },
+  "nature_science.s2_2": {
+    "text": "Bilim insanları teorinin doğru olduğunu kanıtlayamadı."
+  },
+  "nature_science.s2_3": {
+    "text": "Çığ, dağ yolunu bir hafta kapattı."
+  },
+  "nature_science.s2_4": {
+    "text": "Yılanlar sürüngendir ve güneşin ısısına ihtiyaç duyar."
+  },
+  "nature_science.s2_5": {
+    "text": "Su kaynayınca buhara dönüşür."
+  },
+  "nature_science.s2_6": {
+    "text": "Güneş sistemimiz galaksinin küçücük bir parçasıdır."
+  },
+  "nature_science.s2_7": {
+    "text": "Ağaçlar toprağı erozyondan korur."
+  },
+  "nature_science.s2_8": {
+    "text": "Astronotlar uzayda altı ay geçirdi."
+  },
+  "nature_science.s3_1": {
+    "text": "Kuzey yarım kürede yazken Avustralya ve Güney Amerika'da kıştır."
+  },
+  "nature_science.s3_2": {
+    "text": "Patlama o kadar güçlüydü ki küller yüzlerce kilometre uzaktaki şehirleri kapladı."
+  },
+  "nature_science.s3_3": {
+    "text": "Kurt gibi yırtıcılar olmasa ormandaki geyik sayısı çok hızlı artardı."
+  },
+  "nature_science.s3_4": {
+    "text": "Galileo gezegenleri gözlemlemek için basit bir teleskop kullandı ve evrene bakışımızı değiştirdi."
+  },
+  "nature_science.s3_5": {
+    "text": "Kasırga kıyıya ulaşmadan önce binlerce insan evlerini terk etmek zorunda kaldı."
+  },
+  "nature_science.s3_6": {
+    "text": "İnsan vücudunun trilyonlarca küçücük hücreden oluştuğu bilimsel bir gerçektir."
+  },
+  "nature_science.s3_7": {
+    "text": "Yer çekimi olmasaydı gezegendeki her şey uzaya savrulurdu."
+  },
+  "nature_science.s3_8": {
+    "text": "Bilim insanları, yaklaşık altmış altı milyon yıl önce dinozorların yok olmasına dev bir asteroidin yol açtığını düşünüyor."
+  },
+  "office_life.s1_1": {
+    "text": "Öğle molasındayım."
+  },
+  "office_life.s1_2": {
+    "text": "O maaş zammı istedi."
+  },
+  "office_life.s1_3": {
+    "text": "Yarın izin günüm."
+  },
+  "office_life.s1_4": {
+    "text": "O gece vardiyasında çalışıyor."
+  },
+  "office_life.s1_5": {
+    "text": "Bütün bu evrak işinden nefret ediyorum."
+  },
+  "office_life.s1_6": {
+    "text": "Lütfen e-postama cevap ver."
+  },
+  "office_life.s1_7": {
+    "text": "Buyurun kartvizitim."
+  },
+  "office_life.s1_8": {
+    "text": "Basit bir çözüm bulduk."
+  },
+  "office_life.s2_1": {
+    "text": "Resepsiyonist sizi toplantı odasına götürecek."
+  },
+  "office_life.s2_2": {
+    "text": "Mart sonuna kadar doğum izninde."
+  },
+  "office_life.s2_3": {
+    "text": "Bu faturayı müşterimize iletir misin?"
+  },
+  "office_life.s2_4": {
+    "text": "Yüksek ateşim olduğu için hastalık izni aldım."
+  },
+  "office_life.s2_5": {
+    "text": "Ekibimiz hedefine iki hafta erken ulaştı."
+  },
+  "office_life.s2_6": {
+    "text": "Ayda en az bir kez iş seyahatine çıkıyor."
+  },
+  "office_life.s2_7": {
+    "text": "Asistanım gelecek salıya bir toplantı ayarlayacak."
+  },
+  "office_life.s2_8": {
+    "text": "Bu projenin başarısı iyi bir ekip çalışmasına bağlı."
+  },
+  "office_life.s3_1": {
+    "text": "Şirket esnek çalışma saatlerine geçtiğinden beri çalışanlar daha mutlu ve daha verimli oldu."
+  },
+  "office_life.s3_2": {
+    "text": "Geçen hafta işlerimde geri kaldım, o yüzden arayı kapatmak için bu akşam geç saate kadar kalıyorum."
+  },
+  "office_life.s3_3": {
+    "text": "Zamanını daha çok kendisi yönetmek istediği için masa başı işini bırakıp serbest çalışmaya başladı."
+  },
+  "office_life.s3_4": {
+    "text": "Stajyerler herkesle aynı saatlerde çalışır ama çok daha az para alır."
+  },
+  "office_life.s3_5": {
+    "text": "Önerileriniz varsa lütfen yazıp ekip liderinize verin."
+  },
+  "office_life.s3_6": {
+    "text": "İnsan kaynakları hafta sonundan önce en iyi üç adayla iletişime geçecek."
+  },
+  "office_life.s3_7": {
+    "text": "Şirket rekor kâr ettiği için geçen yıl ofisteki herkes prim aldı."
+  },
+  "office_life.s3_8": {
+    "text": "Araştırmalar, aynı anda birden çok iş yapmaya çalışanların işleri tek tek yapanlardan daha çok hata yaptığını gösteriyor."
+  },
+  "sports_fitness.s1_1": {
+    "text": "Maç berabere bitti."
+  },
+  "sports_fitness.s1_2": {
+    "text": "O dünya rekorunu kırdı."
+  },
+  "sports_fitness.s1_3": {
+    "text": "Tamamen formdan düştüm."
+  },
+  "sports_fitness.s1_4": {
+    "text": "Bizi üçe bir yendiler."
+  },
+  "sports_fitness.s1_5": {
+    "text": "Günde elli şınav çekiyor."
+  },
+  "sports_fitness.s1_6": {
+    "text": "Kalabalık çıldırdı."
+  },
+  "sports_fitness.s1_7": {
+    "text": "Bugün bacaklarım ağrıyor."
+  },
+  "sports_fitness.s1_8": {
+    "text": "Yoga rahatlamama yardım ediyor."
+  },
+  "sports_fitness.s2_1": {
+    "text": "Antrenman sırasında bacağımda bir kasımı zorladım."
+  },
+  "sports_fitness.s2_2": {
+    "text": "Hakem son dakikada penaltı verdi."
+  },
+  "sports_fitness.s2_3": {
+    "text": "Ekimdeki ilk maratonuna hazırlanıyor."
+  },
+  "sports_fitness.s2_4": {
+    "text": "Spor salonu üyeliğim çok pahalı, o yüzden onun yerine koşuya çıkıyorum."
+  },
+  "sports_fitness.s2_5": {
+    "text": "Daha az kalori alarak kilo verdi."
+  },
+  "sports_fitness.s2_6": {
+    "text": "Takımımızın ligi kazanmak için bir galibiyete daha ihtiyacı var."
+  },
+  "sports_fitness.s2_7": {
+    "text": "Yeterince su iç, yoksa susuz kalırsın."
+  },
+  "sports_fitness.s2_8": {
+    "text": "Turnuvaya seksen ülkeden sporcu katıldı."
+  },
+  "sports_fitness.s3_1": {
+    "text": "Devre arasında yenik olmalarına rağmen geri döndüler ve finali uzatmalarda kazandılar."
+  },
+  "sports_fitness.s3_2": {
+    "text": "Özel antrenörüm, sakatlanmamak için her antrenmandan önce ve sonra esneme hareketi yapmamı söyledi."
+  },
+  "sports_fitness.s3_3": {
+    "text": "Kazanmak önemlidir ama gerçek sportmenlik, yenildikten sonra bile rakibine saygı göstermektir."
+  },
+  "sports_fitness.s3_4": {
+    "text": "Daha önce dövüş sanatlarını hiç denememişti ama kırk yaşında bir denemeye karar verdi."
+  },
+  "sports_fitness.s3_5": {
+    "text": "Yedek oyuncu on dakikada iki gol attı ve şampiyonanın kahramanı oldu."
+  },
+  "sports_fitness.s3_6": {
+    "text": "Kondisyonunu geliştirmek istiyorsan yavaş başlamalı ve düzenli antrenman yapmalısın."
+  },
+  "sports_fitness.s3_7": {
+    "text": "Ev sahibi takım son saniyede gol atınca elli binden fazla seyirci tezahürat yaptı."
+  },
+  "sports_fitness.s3_8": {
+    "text": "Doktorlar, her gün yarım saat yürümenin haftada bir yapılan ağır bir antrenmandan daha iyi olduğunu söylüyor."
+  },
+  "linking_2.s1_1": {
+    "text": "Bunu kazara yaptım."
+  },
+  "linking_2.s1_2": {
+    "text": "Maalesef dükkân kapalıydı."
+  },
+  "linking_2.s1_3": {
+    "text": "Seni zar zor duyuyorum."
+  },
+  "linking_2.s1_4": {
+    "text": "Şu ana kadar her şey yolunda."
+  },
+  "linking_2.s1_5": {
+    "text": "Yağmura rağmen geldi."
+  },
+  "linking_2.s1_6": {
+    "text": "Her şeyi biliyormuş gibi konuşuyor."
+  },
+  "linking_2.s1_7": {
+    "text": "Bundan sonra para biriktireceğim."
+  },
+  "linking_2.s1_8": {
+    "text": "Odadan birer birer çıktılar."
+  },
+  "linking_2.s2_1": {
+    "text": "Maç kötü hava nedeniyle iptal edildi."
+  },
+  "linking_2.s2_2": {
+    "text": "Belki yağmur yağar diye yanına şemsiye al."
+  },
+  "linking_2.s2_3": {
+    "text": "İstediğin sürece burada kalabilirsin."
+  },
+  "linking_2.s2_4": {
+    "text": "Varır varmaz seni arayacağım."
+  },
+  "linking_2.s2_5": {
+    "text": "Araba kullanmak yerine trene bindik."
+  },
+  "linking_2.s2_6": {
+    "text": "Erkek kardeşim hariç herkes zamanında geldi."
+  },
+  "linking_2.s2_7": {
+    "text": "Acele et, yoksa otobüsü kaçıracağız."
+  },
+  "linking_2.s2_8": {
+    "text": "Dün tesadüfen eski bir arkadaşıma rastladım."
+  },
+  "linking_2.s3_1": {
+    "text": "Şimdi çalışmaya başlamazsan haziranda sınavı geçemeyeceksin."
+  },
+  "linking_2.s3_2": {
+    "text": "Orada on yıl yaşamış olmasına rağmen dili neredeyse hiç konuşamıyordu."
+  },
+  "linking_2.s3_3": {
+    "text": "İlk başta şehri sevmedim ama yavaş yavaş ona âşık oldum."
+  },
+  "linking_2.s3_4": {
+    "text": "Yeni başlayanlar bile ne dediğini anlayabilsin diye yavaş ve net konuşur."
+  },
+  "linking_2.s3_5": {
+    "text": "Fabrika kapandı ve sonuç olarak iki yüzden fazla kişi işini kaybetti."
+  },
+  "linking_2.s3_6": {
+    "text": "Ben yemeği hazırlarım, sen de bu arada sofrayı kurup pencereyi açabilirsin."
+  },
+  "linking_2.s3_7": {
+    "text": "Günümüzde insanlar, belki çok özel günler dışında, nadiren elle mektup yazıyor."
+  },
+  "linking_2.s3_8": {
+    "text": "İlkokulun ilk gününde tanıştığımızdan beri en yakın arkadaşız."
+  },
+  "phrasal_verbs_2.s1_1": {
+    "text": "Bana her zaman güvenebilirsin."
+  },
+  "phrasal_verbs_2.s1_2": {
+    "text": "Toplantı saatlerce uzayıp gitti."
+  },
+  "phrasal_verbs_2.s1_3": {
+    "text": "Bu harf ne anlama geliyor?"
+  },
+  "phrasal_verbs_2.s1_4": {
+    "text": "Seyahat planlarımız suya düştü."
+  },
+  "phrasal_verbs_2.s1_5": {
+    "text": "Onu almam için beni ikna etti."
+  },
+  "phrasal_verbs_2.s1_6": {
+    "text": "Eski bir sınıf arkadaşıma rastladım."
+  },
+  "phrasal_verbs_2.s1_7": {
+    "text": "Ağrı kesicinin etkisi geçiyor."
+  },
+  "phrasal_verbs_2.s1_8": {
+    "text": "Elli işçiyi işten çıkardılar."
+  },
+  "phrasal_verbs_2.s2_1": {
+    "text": "Yolculuktan önce Fransızcamı tazelemem gerekiyor."
+  },
+  "phrasal_verbs_2.s2_2": {
+    "text": "İyice düşün ve cevabını pazartesi ver."
+  },
+  "phrasal_verbs_2.s2_3": {
+    "text": "Düğünden iki gün önce gribe yakalandı."
+  },
+  "phrasal_verbs_2.s2_4": {
+    "text": "Alıcı son dakikada vazgeçti."
+  },
+  "phrasal_verbs_2.s2_5": {
+    "text": "Mutfağı boyamaya hâlâ fırsat bulamadım."
+  },
+  "phrasal_verbs_2.s2_6": {
+    "text": "Su korkusu, çocukluğunda geçirdiği bir kazadan kaynaklanıyor."
+  },
+  "phrasal_verbs_2.s2_7": {
+    "text": "Beklersen harika bir fırsatı kaçıracaksın."
+  },
+  "phrasal_verbs_2.s2_8": {
+    "text": "Hükûmet 2035'e kadar kömürü aşamalı olarak kaldıracak."
+  },
+  "phrasal_verbs_2.s3_1": {
+    "text": "Sorunların çoğunu gidermeyi başardık, bu yüzden projeyi mayısta uygulamaya koyabiliriz."
+  },
+  "phrasal_verbs_2.s3_2": {
+    "text": "Her şey, iki tarafın birbirine güvenmeye istekli olup olmadığına dayanıyor."
+  },
+  "phrasal_verbs_2.s3_3": {
+    "text": "Şirket veri ihlalini önemsiz göstermeye çalıştı ama ayrıntılar basında ortaya çıktı."
+  },
+  "phrasal_verbs_2.s3_4": {
+    "text": "Öğrencilik günlerime dönüp baktığımda ne kadar az parayla ne kadar kolay geçindiğimizi fark ediyorum."
+  },
+  "phrasal_verbs_2.s3_5": {
+    "text": "Polis, yangının kasten çıkarılmış olabileceği ihtimalini elemedi."
+  },
+  "phrasal_verbs_2.s3_6": {
+    "text": "Yıllarca içine attıktan sonra sonunda babasının kaybı hakkında içini döktü."
+  },
+  "phrasal_verbs_2.s3_7": {
+    "text": "Arkadaşlarım beni istifa etmekten vazgeçirmeye çalıştı ama ben çoktan bir iş planı hazırlamıştım."
+  },
+  "phrasal_verbs_2.s3_8": {
+    "text": "Karmaşık fikirleri basit sözlerle anlatabildiği için onlarca aday arasından öne çıktı."
+  },
+  "psychology_mind.s1_1": {
+    "text": "Ona bunu söylediğime pişmanım."
+  },
+  "psychology_mind.s1_2": {
+    "text": "O uykusuzluk çekiyor."
+  },
+  "psychology_mind.s1_3": {
+    "text": "Ne büyük rahatlama!"
+  },
+  "psychology_mind.s1_4": {
+    "text": "Annem çok öfkeliydi."
+  },
+  "psychology_mind.s1_5": {
+    "text": "İçgüdüne güven."
+  },
+  "psychology_mind.s1_6": {
+    "text": "O bir mükemmeliyetçi."
+  },
+  "psychology_mind.s1_7": {
+    "text": "İlk başta memleketimi özledim."
+  },
+  "psychology_mind.s1_8": {
+    "text": "Aklıma hiçbir şey gelmiyor."
+  },
+  "psychology_mind.s2_1": {
+    "text": "Duygularını içine atma, biriyle konuş."
+  },
+  "psychology_mind.s2_2": {
+    "text": "İlk panik atağını kalabalık bir trende geçirdi."
+  },
+  "psychology_mind.s2_3": {
+    "text": "Sigarayı bırakmak çok irade ister."
+  },
+  "psychology_mind.s2_4": {
+    "text": "Davranış biçiminden utanıyordu."
+  },
+  "psychology_mind.s2_5": {
+    "text": "Bu sabah seni terslediğim için özür dilerim."
+  },
+  "psychology_mind.s2_6": {
+    "text": "Eski bir alışkanlığı bırakmak yenisine başlamaktan daha zordur."
+  },
+  "psychology_mind.s2_7": {
+    "text": "Ülkeyi terk ettiğini duyunca çok şaşırdık."
+  },
+  "psychology_mind.s2_8": {
+    "text": "Terapi, suçluluk duygusuyla baş etmesine yardım etti."
+  },
+  "psychology_mind.s3_1": {
+    "text": "Telefonum dikkatimi o kadar dağıtıyor ki ders çalışırken onu başka bir odada bırakmak zorunda kalıyorum."
+  },
+  "psychology_mind.s3_2": {
+    "text": "Her sabah on dakika meditasyon yapmak hem ruh hâlimi hem de dikkatimi iyileştirdi."
+  },
+  "psychology_mind.s3_3": {
+    "text": "Sakin görünse de o kadar korkmuştu ki mikrofonu zor tutuyordu."
+  },
+  "psychology_mind.s3_4": {
+    "text": "Herkesin en az onun kadar gergin olduğunu anlayınca özgüveni arttı."
+  },
+  "psychology_mind.s3_5": {
+    "text": "Hayranlıkla haset arasında ince bir çizgi vardır ve sosyal medya bu çizgiyi daha da inceltir."
+  },
+  "psychology_mind.s3_6": {
+    "text": "İlk seferinde başarısız olursan cesaretini kaybetme; başarılı insanların çoğu defalarca başarısız olmuştur."
+  },
+  "psychology_mind.s3_7": {
+    "text": "Taze ekmek kokusu bana hep büyükannemi hatırlatır ve mutlu anıları geri getirir."
+  },
+  "psychology_mind.s3_8": {
+    "text": "Depremden sonra hayatta kalanların çoğu, yasla ve kontrolü kaybetme korkusuyla baş etmek için psikolojik desteğe ihtiyaç duydu."
+  },
+  "society_issues.s1_1": {
+    "text": "Yiyecek ve battaniye bağışladılar."
+  },
+  "society_issues.s1_2": {
+    "text": "İşçiler greve gitti."
+  },
+  "society_issues.s1_3": {
+    "text": "Dilekçeyi bir milyondan fazla kişi imzaladı."
+  },
+  "society_issues.s1_4": {
+    "text": "Irkçılığın burada yeri yok."
+  },
+  "society_issues.s1_5": {
+    "text": "O bir hayır kurumunda çalışıyor."
+  },
+  "society_issues.s1_6": {
+    "text": "Anne babalar örnek olmalı."
+  },
+  "society_issues.s1_7": {
+    "text": "Doğum oranı düşüyor."
+  },
+  "society_issues.s1_8": {
+    "text": "Kendini hep dışlanmış hissetti."
+  },
+  "society_issues.s2_1": {
+    "text": "Irkçılığa karşı gösteriye binlerce insan katıldı."
+  },
+  "society_issues.s2_2": {
+    "text": "Mülteciler yeni bir ülkede iş bulmakta çoğu zaman zorlanıyor."
+  },
+  "society_issues.s2_3": {
+    "text": "Ortalama yaşam süresi 1970'ten bu yana on yıl arttı."
+  },
+  "society_issues.s2_4": {
+    "text": "Okul, zorbalığı durdurmak için bir kampanya başlattı."
+  },
+  "society_issues.s2_5": {
+    "text": "Bir şey haksız geliyorsa sesini yükseltmelisin."
+  },
+  "society_issues.s2_6": {
+    "text": "İfade özgürlüğü anayasayla korunur."
+  },
+  "society_issues.s2_7": {
+    "text": "Yaşlanan nüfusun daha çok doktora ve hemşireye ihtiyacı var."
+  },
+  "society_issues.s2_8": {
+    "text": "Kimsenin başkalarını hor görmeye hakkı yok."
+  },
+  "society_issues.s3_1": {
+    "text": "Zenginle yoksul arasındaki uçurum o kadar büyüdü ki orta sınıf bile zorlanıyor."
+  },
+  "society_issues.s3_2": {
+    "text": "Belgesel, ünlü markalara giysi üreten fabrikalardaki çocuk işçiliği konusunda farkındalık yarattı."
+  },
+  "society_issues.s3_3": {
+    "text": "Daha çok aile şehirlere taşındıkça kentleşme insanların yaşama ve çalışma biçimini değiştiriyor."
+  },
+  "society_issues.s3_4": {
+    "text": "Göçmen çocukları uyum sağlamak için çoğu zaman evde bir dil, okulda başka bir dil konuşur."
+  },
+  "society_issues.s3_5": {
+    "text": "Yerel halk büyük bir dayanışma gösterdi ve okulu selden sonraki üç ay içinde yeniden inşa etti."
+  },
+  "society_issues.s3_6": {
+    "text": "Cinsiyet eşitliği yalnızca yasalarla değil, çocuklarımızı nasıl yetiştirdiğimizle de ilgilidir."
+  },
+  "society_issues.s3_7": {
+    "text": "Çok kültürlü bir mahallede yaşamak bana dünya hakkında her kitaptan daha çok şey öğretti."
+  },
+  "society_issues.s3_8": {
+    "text": "Şirket güvenliği iyileştirmeyi ve maaşları artırmayı kabul edince sendika grevi iptal etti."
+  },
+  "numbers_trends.s1_1": {
+    "text": "Satışlar geçen ay hızla düştü."
+  },
+  "numbers_trends.s1_2": {
+    "text": "Fiyat sabit kaldı."
+  },
+  "numbers_trends.s1_3": {
+    "text": "Bu grafik yanıltıcı."
+  },
+  "numbers_trends.s1_4": {
+    "text": "Maliyet bütçemizi aştı."
+  },
+  "numbers_trends.s1_5": {
+    "text": "Nüfus iki katına çıktı."
+  },
+  "numbers_trends.s1_6": {
+    "text": "Tahmin doğruydu."
+  },
+  "numbers_trends.s1_7": {
+    "text": "Ortalama olarak yedi saat uyuyoruz."
+  },
+  "numbers_trends.s1_8": {
+    "text": "Geleceği kimse tahmin edemez."
+  },
+  "numbers_trends.s2_1": {
+    "text": "Ankete göre çoğu insan evden çalışmayı tercih ediyor."
+  },
+  "numbers_trends.s2_2": {
+    "text": "Ev fiyatları son on yılda istikrarlı biçimde yükseldi."
+  },
+  "numbers_trends.s2_3": {
+    "text": "Çizelge her ayın ortalama sıcaklığını gösteriyor."
+  },
+  "numbers_trends.s2_4": {
+    "text": "Müşterilerimizin aşağı yukarı üçte biri öğrenci."
+  },
+  "numbers_trends.s2_5": {
+    "text": "Petrol fiyatları siyasi duruma göre dalgalanıyor."
+  },
+  "numbers_trends.s2_6": {
+    "text": "Ziyaretçi sayısı ağustosta en yüksek noktasına ulaştı."
+  },
+  "numbers_trends.s2_7": {
+    "text": "İşsizlikte yalnızca hafif bir azalma oldu."
+  },
+  "numbers_trends.s2_8": {
+    "text": "Şirketimizdeki kadınların oranı artıyor."
+  },
+  "numbers_trends.s3_1": {
+    "text": "Geçen yıla kıyasla internet satışları yüzde kırk artarken mağaza satışları geriledi."
+  },
+  "numbers_trends.s3_2": {
+    "text": "Ankette yaşlar on sekizden yetmişe kadar değişiyordu ve toplamda iki binden fazla kişi katıldı."
+  },
+  "numbers_trends.s3_3": {
+    "text": "Uzmanlar elektrikli araba talebinin önümüzdeki beş yıl içinde iki katına çıkacağını öngörüyor."
+  },
+  "numbers_trends.s3_4": {
+    "text": "Rakamlar bir bakışta etkileyici görünüyor ama bölgeler arasındaki önemli farkları gizliyor."
+  },
+  "numbers_trends.s3_5": {
+    "text": "Son istatistiklere göre Londra ve Paris sırasıyla yirmi ve on yedi milyon turist ağırladı."
+  },
+  "numbers_trends.s3_6": {
+    "text": "Büyüme bu hızda devam ederse şirketin yüz kişi daha işe alması gerekecek."
+  },
+  "numbers_trends.s3_7": {
+    "text": "Uzun vadeli eğilim olumlu kaldığı sürece kârdaki kısa vadeli düşüş kabul edilebilir."
+  },
+  "numbers_trends.s3_8": {
+    "text": "Maliyet dökümü, bütçemizin yaklaşık yarısını reklama harcadığımızı gösteriyor."
+  },
+  "arts_culture.s1_1": {
+    "text": "Film tam bir fiyaskoydu."
+  },
+  "arts_culture.s1_2": {
+    "text": "Bu halı el yapımı."
+  },
+  "arts_culture.s1_3": {
+    "text": "Kadın oyuncunun sahne korkusu var."
+  },
+  "arts_culture.s1_4": {
+    "text": "Film müziği çok güzel."
+  },
+  "arts_culture.s1_5": {
+    "text": "Ayakta alkışlandılar."
+  },
+  "arts_culture.s1_6": {
+    "text": "Deniz resimlerime ilham veriyor."
+  },
+  "arts_culture.s1_7": {
+    "text": "Harabeleri gün batımında gezdik."
+  },
+  "arts_culture.s1_8": {
+    "text": "Oyun düşündürücüydü."
+  },
+  "arts_culture.s2_1": {
+    "text": "Müze, çağdaş Türk sanatçıların eserlerini sergileyecek."
+  },
+  "arts_culture.s2_2": {
+    "text": "Vazo bir müzayedede rekor fiyata satıldı."
+  },
+  "arts_culture.s2_3": {
+    "text": "Amcam boş zamanlarında antika mobilyaları onarır."
+  },
+  "arts_culture.s2_4": {
+    "text": "İstanbul'daki galaya bütün oyuncu kadrosu geldi."
+  },
+  "arts_culture.s2_5": {
+    "text": "Perde arasında lobide kahve içtik."
+  },
+  "arts_culture.s2_6": {
+    "text": "Özel efektler etkileyiciydi ama hikâye zayıftı."
+  },
+  "arts_culture.s2_7": {
+    "text": "Ustalar burada yüzyıllardır halı dokuyor."
+  },
+  "arts_culture.s2_8": {
+    "text": "O, gelecek vadeden en umut verici yönetmenlerden biri."
+  },
+  "arts_culture.s3_1": {
+    "text": "Orta Çağ'dan kalma kalenin restorasyonu on iki yıl sürdü ve herkesin beklediğinden çok daha pahalıya mal oldu."
+  },
+  "arts_culture.s3_2": {
+    "text": "Kazı sırasında arkeologlar iki bin yıldan eski sikkeler ve mücevherler buldu."
+  },
+  "arts_culture.s3_3": {
+    "text": "Eleştirmenlerin övgüsünü kazanmasına rağmen film gişede başarılı olamadı."
+  },
+  "arts_culture.s3_4": {
+    "text": "Konser, müziği nesiller boyu genç müzisyenlere ilham veren bir besteciyi andı."
+  },
+  "arts_culture.s3_5": {
+    "text": "Bugün çocuklarımıza anlattığımız hikâyelerin çoğu antik mitolojiden ve folklordan gelir."
+  },
+  "arts_culture.s3_6": {
+    "text": "Modern mimari genellikle cam ve çelik kullanır, buradaki eski yapılar ise taştan oyulmuştur."
+  },
+  "arts_culture.s3_7": {
+    "text": "Oyun yazarı başrolü, daha önce hiç sahneye çıkmamış bir arkadaşı için yazdı."
+  },
+  "arts_culture.s3_8": {
+    "text": "Kültürel mirasımızı korumak yalnızca müzelerin işi değildir, herkesin sorumluluğudur."
+  },
+  "food_industry.s1_1": {
+    "text": "Kahvaltıyı asla atlama."
+  },
+  "food_industry.s1_2": {
+    "text": "Son kullanma tarihine bak."
+  },
+  "food_industry.s1_3": {
+    "text": "Süt bozulmuş."
+  },
+  "food_industry.s1_4": {
+    "text": "Oğlumun iştahı çok iyi."
+  },
+  "food_industry.s1_5": {
+    "text": "Marttan beri vegan."
+  },
+  "food_industry.s1_6": {
+    "text": "Bu yoğurt laktozsuz."
+  },
+  "food_industry.s1_7": {
+    "text": "Bu yıl hasat kötüydü."
+  },
+  "food_industry.s1_8": {
+    "text": "Etiketi dikkatle oku."
+  },
+  "food_industry.s2_1": {
+    "text": "Dengeli beslenme lif, protein ve sağlıklı yağlar içerir."
+  },
+  "food_industry.s2_2": {
+    "text": "Her öğleden sonra canım çikolata çekiyor."
+  },
+  "food_industry.s2_3": {
+    "text": "Doktor birkaç ay için demir takviyesi önerdi."
+  },
+  "food_industry.s2_4": {
+    "text": "Gezen tavuk yumurtası daha pahalı ama daha lezzetli."
+  },
+  "food_industry.s2_5": {
+    "text": "Ölçülü olmak şartıyla neredeyse her şeyi yiyebilirsin."
+  },
+  "food_industry.s2_6": {
+    "text": "İşlenmiş gıda çoğu zaman fazla tuz ve şeker içerir."
+  },
+  "food_industry.s2_7": {
+    "text": "Bu koruyucu maddeler ekmeğe daha uzun raf ömrü sağlıyor."
+  },
+  "food_industry.s2_8": {
+    "text": "Çiftçiler eskisinden daha az tarım ilacı kullanıyor."
+  },
+  "food_industry.s3_1": {
+    "text": "Dünyada üretilen bütün gıdanın yaklaşık üçte biri çöpe gidiyor."
+  },
+  "food_industry.s3_2": {
+    "text": "Hazır yemekler pratik olsa da besin değerleri çoğu zaman ev yemeklerinden çok daha düşüktür."
+  },
+  "food_industry.s3_3": {
+    "text": "Uzun süren kuraklık ekinleri yok etti ve ülkenin çeşitli yerlerinde kıtlığa yol açtı."
+  },
+  "food_industry.s3_4": {
+    "text": "Büyükannemle büyükbabamın meyve bahçesi var, bu yüzden yazın hiç elma ya da kiraz almak zorunda kalmıyoruz."
+  },
+  "food_industry.s3_5": {
+    "text": "Vücudun sütü düzgün sindiremiyorsa laktoz intoleransın olabilir."
+  },
+  "food_industry.s3_6": {
+    "text": "Giderek daha çok insan sağlığı ve gezegen için bitkisel ürünleri tercih ediyor."
+  },
+  "food_industry.s3_7": {
+    "text": "Uzmanlar, çiftlik hayvanı yetiştirmenin sebze yetiştirmekten çok daha fazla su ve arazi kullandığını savunuyor."
+  },
+  "food_industry.s3_8": {
+    "text": "Gün içinde öğün atlayanlar gece geç saatte sağlıksız atıştırmalıklara yüklenme eğilimindedir."
+  },
+  "adjectives_b2.s1_1": {
+    "text": "Manzara nefes kesiciydi."
+  },
+  "adjectives_b2.s1_2": {
+    "text": "O bahane gülünç."
+  },
+  "adjectives_b2.s1_3": {
+    "text": "Sıcak dayanılmazdı."
+  },
+  "adjectives_b2.s1_4": {
+    "text": "Anlattığı hikâye çok komikti."
+  },
+  "adjectives_b2.s1_5": {
+    "text": "Değişim kaçınılmazdır."
+  },
+  "adjectives_b2.s1_6": {
+    "text": "Ufak bir sorunumuz oldu."
+  },
+  "adjectives_b2.s1_7": {
+    "text": "Belirsiz bir cevap verdi."
+  },
+  "adjectives_b2.s1_8": {
+    "text": "Her kar tanesi eşsizdir."
+  },
+  "adjectives_b2.s2_1": {
+    "text": "Bu kadar üstün bir otel için fiyat makul görünüyor."
+  },
+  "adjectives_b2.s2_2": {
+    "text": "Onun sorusundan sonra tuhaf bir sessizlik oldu."
+  },
+  "adjectives_b2.s2_3": {
+    "text": "Doktorlar ameliyattan önce kapsamlı bir muayene yaptı."
+  },
+  "adjectives_b2.s2_4": {
+    "text": "Okuldaki ilk gününe dair hâlâ capcanlı anıları var."
+  },
+  "adjectives_b2.s2_5": {
+    "text": "Temiz su, köyün sağlığı için hayati önem taşıyor."
+  },
+  "adjectives_b2.s2_6": {
+    "text": "İki şirket birbiriyle şiddetli bir rekabet içinde."
+  },
+  "adjectives_b2.s2_7": {
+    "text": "Çalışmamıza samimi bir ilgi gösterdi."
+  },
+  "adjectives_b2.s2_8": {
+    "text": "Anlık bir karardı ama pişman değilim."
+  },
+  "adjectives_b2.s3_1": {
+    "text": "Konuşması, felakette bir yakınını kaybeden herkes üzerinde derin bir etki bıraktı."
+  },
+  "adjectives_b2.s3_2": {
+    "text": "İş zorlu ve ücreti düşük olsa da gönüllülerin çoğu buna değdiğini söyledi."
+  },
+  "adjectives_b2.s3_3": {
+    "text": "Eski okuldaki kurallar o kadar katıydı ki öğrencilerin koridorlarda gülmesine izin verilmezdi."
+  },
+  "adjectives_b2.s3_4": {
+    "text": "Hâkimden dava boyunca tarafsız kalması ve önemsiz ayrıntıları göz ardı etmesi beklenir."
+  },
+  "adjectives_b2.s3_5": {
+    "text": "Kırsalda yaşam bazılarına sıkıcı gelebilir ama ben tarlaların sessizliğini muhteşem buluyorum."
+  },
+  "adjectives_b2.s3_6": {
+    "text": "Üç haftadan uzun süren inatçı bir öksürük asla önemsiz bir sorun gibi görülmemelidir."
+  },
+  "adjectives_b2.s3_7": {
+    "text": "Resimlerini bu kadar çarpıcı yapan şey, narin çizgileri cesur renklerle birleştirme biçimidir."
+  },
+  "adjectives_b2.s3_8": {
+    "text": "Tepeden uçsuz bucaksız bir orman ve şehrin belli belirsiz ışıkları görülür."
+  },
+  "verbs_b2.s1_1": {
+    "text": "Yardımını gerçekten takdir ediyorum."
+  },
+  "verbs_b2.s1_2": {
+    "text": "Ekip altı kişiden oluşuyor."
+  },
+  "verbs_b2.s1_3": {
+    "text": "Burada sigara içmek yasak."
+  },
+  "verbs_b2.s1_4": {
+    "text": "Daveti geri çevirdi."
+  },
+  "verbs_b2.s1_5": {
+    "text": "Fiyatlar şehirden şehre değişir."
+  },
+  "verbs_b2.s1_6": {
+    "text": "Müzik dikkatimi dağıttı."
+  },
+  "verbs_b2.s1_7": {
+    "text": "O müdür olarak atandı."
+  },
+  "verbs_b2.s1_8": {
+    "text": "Lütfen adresinizi onaylayın."
+  },
+  "verbs_b2.s2_1": {
+    "text": "Yeni okula uyum sağlaması aylar sürdü."
+  },
+  "verbs_b2.s2_2": {
+    "text": "Rapor, şirketin işçilerini nasıl sömürdüğünü ortaya koyuyor."
+  },
+  "verbs_b2.s2_3": {
+    "text": "Öğretmenim müzik alanında kariyer yapmam için beni teşvik etti."
+  },
+  "verbs_b2.s2_4": {
+    "text": "Yoğun kar bütün ülkede trafiği aksattı."
+  },
+  "verbs_b2.s2_5": {
+    "text": "İş çok seyahat ve uzun saatler gerektiriyor."
+  },
+  "verbs_b2.s2_6": {
+    "text": "İş yüzünden sağlığını ihmal etme."
+  },
+  "verbs_b2.s2_7": {
+    "text": "Kaza bu sabah altı buçukta meydana geldi."
+  },
+  "verbs_b2.s2_8": {
+    "text": "Çocuklar reklamları gerçek hikâyelerden ayırt etmekte zorlanır."
+  },
+  "verbs_b2.s3_1": {
+    "text": "Yeni uygulama, öğretmenlerin ek evrak işi olmadan her öğrencinin ilerlemesini izlemesini sağlıyor."
+  },
+  "verbs_b2.s3_2": {
+    "text": "Araştırmaya katılan herkese cevaplarının gizli kalacağı konusunda güvence verilecek."
+  },
+  "verbs_b2.s3_3": {
+    "text": "Kurul, bütün kanıtları değerlendirdikten sonra kazanın önlenebileceği sonucuna vardı."
+  },
+  "verbs_b2.s3_4": {
+    "text": "Bu ormanları korumak istiyorsak kaçak yapılaşma sorununu hemen ele almalıyız."
+  },
+  "verbs_b2.s3_5": {
+    "text": "Sonuçlar farklı şekillerde yorumlanabilir ama uykunun belleği güçlendirdiğini açıkça gösteriyor."
+  },
+  "verbs_b2.s3_6": {
+    "text": "Uzaktan bir arkadaşlığı sürdürmek çoğu insanın beklediğinden daha fazla çaba gerektirir."
+  },
+  "verbs_b2.s3_7": {
+    "text": "Yenidoğanla baş etmekte zorlanan anne babalar, utanmadan yardım istemeleri için teşvik edilmelidir."
+  },
+  "verbs_b2.s3_8": {
+    "text": "Şehir yirmili yıllarda binlerce sanatçıyı kendine çekti ve bir kültür başkentine dönüştü."
+  },
+  "verbs_c1.s1_1": {
+    "text": "Bütün üyeler kurallara uymak zorundadır."
+  },
+  "verbs_c1.s1_2": {
+    "text": "Öfkesini gizleyemedi."
+  },
+  "verbs_c1.s1_3": {
+    "text": "Bu kasabada küçük işletmeler gelişiyor."
+  },
+  "verbs_c1.s1_4": {
+    "text": "Sağlığı hızla kötüleşiyor."
+  },
+  "verbs_c1.s1_5": {
+    "text": "Soru beni tamamen şaşırttı."
+  },
+  "verbs_c1.s1_6": {
+    "text": "Uzun dostluğumuzun üzerine titriyorum."
+  },
+  "verbs_c1.s1_7": {
+    "text": "Bir felaketi kıl payı önlediler."
+  },
+  "verbs_c1.s1_8": {
+    "text": "Çatışmalar nihayet durdu."
+  },
+  "verbs_c1.s2_1": {
+    "text": "Para konusunu nasıl açacağını kimse bilmiyordu."
+  },
+  "verbs_c1.s2_2": {
+    "text": "Senatör bağışın kaynağını açıklamayı reddetti."
+  },
+  "verbs_c1.s2_3": {
+    "text": "Size ne kadar minnettar olduğumuzu yalnızca sözler anlatamaz."
+  },
+  "verbs_c1.s2_4": {
+    "text": "Uykusuzluk muhakeme yeteneğinizi ciddi biçimde zayıflatabilir."
+  },
+  "verbs_c1.s2_5": {
+    "text": "Yıllarca para biriktirdikten sonra bir dünya turuna çıktılar."
+  },
+  "verbs_c1.s2_6": {
+    "text": "Saçma hatalar yaptıklarında bile öğrencilerini asla küçümsemez."
+  },
+  "verbs_c1.s2_7": {
+    "text": "Yeni yol ağır trafiği köyden uzaklaştıracak."
+  },
+  "verbs_c1.s2_8": {
+    "text": "Doğal kaynaklarımız hiç olmadığı kadar hızlı tüketiliyor."
+  },
+  "verbs_c1.s3_1": {
+    "text": "Uzun süren protestolar, bakanın ve bütün ekibinin istifasıyla sonuçlandı."
+  },
+  "verbs_c1.s3_2": {
+    "text": "İyi bir okul bilgi öğretmekten fazlasını yapar; merakı besler ve bağımsız düşünmeyi geliştirir."
+  },
+  "verbs_c1.s3_3": {
+    "text": "Terfiyi kabul etmeden önce ek sorumluluğun gerçekte neler getireceğini iyice düşünmelisin."
+  },
+  "verbs_c1.s3_4": {
+    "text": "Havayolu şirketi, uluslararası güvenlik standartlarına defalarca uymadığı için para cezasına çarptırıldı."
+  },
+  "verbs_c1.s3_5": {
+    "text": "Mühendisler, maliyetini artırmadan bataryanın performansını geliştiren akıllıca bir sistem tasarladı."
+  },
+  "verbs_c1.s3_6": {
+    "text": "On yıl önce ortadan kaybolan erkek kardeşinin hâlâ hayatta olduğu umuduna sıkı sıkı tutunuyor."
+  },
+  "verbs_c1.s3_7": {
+    "text": "Eleştirmenler kararı kınarken iş dünyası neredeyse istisnasız destekledi."
+  },
+  "verbs_c1.s3_8": {
+    "text": "Üç yıllık savaşa katlandıktan sonra halk, kaybettiklerini nihayet yeniden inşa edebildi."
+  },
+  "idioms_4.s1_1": {
+    "text": "Adı dilimin ucunda."
+  },
+  "idioms_4.s1_2": {
+    "text": "Durup dururken beni aradı."
+  },
+  "idioms_4.s1_3": {
+    "text": "Hırsız suçüstü yakalandı."
+  },
+  "idioms_4.s1_4": {
+    "text": "İki yakamızı zor bir araya getiriyoruz."
+  },
+  "idioms_4.s1_5": {
+    "text": "Büyükannem turp gibi."
+  },
+  "idioms_4.s1_6": {
+    "text": "Lütfen acele davranma."
+  },
+  "idioms_4.s1_7": {
+    "text": "İkizler bir elmanın iki yarısı gibi."
+  },
+  "idioms_4.s1_8": {
+    "text": "Bir gece düşüneyim."
+  },
+  "idioms_4.s2_1": {
+    "text": "Stres atmak için işten sonra koşuya çıkıyorum."
+  },
+  "idioms_4.s2_2": {
+    "text": "Başka bir şehre taşınma konusunda tereddüt etmeye başladı."
+  },
+  "idioms_4.s2_3": {
+    "text": "İlişkimiz kötü başladı ama şimdi arkadaşız."
+  },
+  "idioms_4.s2_4": {
+    "text": "Ali baklayı ağzından çıkarana kadar bu bir sürpriz partiydi."
+  },
+  "idioms_4.s2_5": {
+    "text": "Kısacası, daha fazla zamana ve paraya ihtiyacımız var."
+  },
+  "idioms_4.s2_6": {
+    "text": "Restoran kulaktan kulağa yayılarak ünlendi."
+  },
+  "idioms_4.s2_7": {
+    "text": "Patron kızgınken herkes diken üstünde."
+  },
+  "idioms_4.s2_8": {
+    "text": "İyi günde kötü günde birbirlerine destek oldular."
+  },
+  "idioms_4.s3_1": {
+    "text": "Her şeyi tek bir şirkete yatırmak bütün yumurtaları aynı sepete koymak demektir, bu da nadiren akıllıcadır."
+  },
+  "idioms_4.s3_2": {
+    "text": "Müşteri tasarımımızı tamamen reddetti, bu yüzden sil baştan yapmamız gerekiyor."
+  },
+  "idioms_4.s3_3": {
+    "text": "Haftada üç gün evden çalışmak bana her iki dünyanın da en iyisini sunuyor."
+  },
+  "idioms_4.s3_4": {
+    "text": "Uçuş iptal edildi, üstüne tuz biber eker gibi otel de paramızı iade etmeyi reddetti."
+  },
+  "idioms_4.s3_5": {
+    "text": "Olmuş bitmişe üzülmek yerine hâlâ neyi kurtarabileceğimizi konuşalım."
+  },
+  "idioms_4.s3_6": {
+    "text": "Aylarca süren sıkı çalışmanın ardından ekip nihayet tünelin ucundaki ışığı görebiliyor."
+  },
+  "idioms_4.s3_7": {
+    "text": "Ailesiyle ilgili sözü belli ki bam teline bastı, çünkü tek kelime etmeden odadan çıktı."
+  },
+  "idioms_4.s3_8": {
+    "text": "İyi niyetli olduğunu varsay; bu kadar geç kalmasının geçerli bir nedeni olabilir."
+  },
+  "science_society.s1_1": {
+    "text": "Aşı klinik deney aşamasında."
+  },
+  "science_society.s1_2": {
+    "text": "Çalışan bir prototip yaptık."
+  },
+  "science_society.s1_3": {
+    "text": "Ormansızlaşma birçok türü tehdit ediyor."
+  },
+  "science_society.s1_4": {
+    "text": "Örneklem büyüklüğü çok küçüktü."
+  },
+  "science_society.s1_5": {
+    "text": "Her teknoloji bir ödün içerir."
+  },
+  "science_society.s1_6": {
+    "text": "Patent başvurusu yaptılar."
+  },
+  "science_society.s1_7": {
+    "text": "Nükleer enerji kamuoyunu ikiye bölüyor."
+  },
+  "science_society.s1_8": {
+    "text": "Yanlış bilgi gerçeklerden daha hızlı yayılır."
+  },
+  "science_society.s2_1": {
+    "text": "Kontrol grubuna ilaç yerine plasebo verildi."
+  },
+  "science_society.s2_2": {
+    "text": "Havaalanlarındaki yüz tanıma sistemi mahremiyet konusunda ciddi sorular doğuruyor."
+  },
+  "science_society.s2_3": {
+    "text": "Fosil yakıt kullanmak sera etkisini güçlendirir."
+  },
+  "science_society.s2_4": {
+    "text": "Sonuç hata payı içinde kalıyor."
+  },
+  "science_society.s2_5": {
+    "text": "Etik kurul deneyi henüz onaylamadı."
+  },
+  "science_society.s2_6": {
+    "text": "Sosyal medya kolayca bir yankı odasına dönüşebilir."
+  },
+  "science_society.s2_7": {
+    "text": "Mutasyon, virüsü tedaviye karşı daha dirençli hâle getiriyor."
+  },
+  "science_society.s2_8": {
+    "text": "Yetersiz internet erişimi bölgeler arasındaki dijital uçurumu büyütüyor."
+  },
+  "science_society.s3_1": {
+    "text": "Arıları kaybedersek bütün ekosistem, geri dönüşü olmayan bir kırılma noktasına gelebilir."
+  },
+  "science_society.s3_2": {
+    "text": "Gen düzenleme nadir hastalıklara çare vaat ediyor ama bizi sınırın nerede olması gerektiğini sormaya da zorluyor."
+  },
+  "science_society.s3_3": {
+    "text": "İki bin aileyi izleyen uzun süreli bir araştırma, çocukluğun yetişkin sağlığını ne kadar güçlü biçimde şekillendirdiğini gösterdi."
+  },
+  "science_society.s3_4": {
+    "text": "Makine öğrenmesi ancak arkasındaki veri kadar iyidir ve o veri çoğu zaman insan önyargısını yansıtır."
+  },
+  "science_society.s3_5": {
+    "text": "Eleştirmenler, sürekli gözetimin saklayacak bir şeyi olmayan insanların bile davranışını değiştirdiği konusunda uyarıyor."
+  },
+  "science_society.s3_6": {
+    "text": "Keşif bir paradigma değişimi olarak karşılansa da diğer laboratuvarlar sonuçları tekrarlayamadı."
+  },
+  "science_society.s3_7": {
+    "text": "Biyoçeşitliliği korumak bugün para gerektiriyor ama onu kaybetmek gelecek nesillere çok daha pahalıya mal olacak."
+  },
+  "science_society.s3_8": {
+    "text": "Şirket, gönüllülerin kendi mühendislerinden daha hızlı geliştireceği umuduyla yazılımını açık kaynak olarak yayımladı."
+  },
+  "nouns_c1.s1_1": {
+    "text": "Bu tamamen tesadüftü."
+  },
+  "nouns_c1.s1_2": {
+    "text": "Gülme cüretini gösterdi."
+  },
+  "nouns_c1.s1_3": {
+    "text": "O soğukkanlılığını hiç kaybetmez."
+  },
+  "nouns_c1.s1_4": {
+    "text": "Şehir kaos içindeydi."
+  },
+  "nouns_c1.s1_5": {
+    "text": "Para onun asıl teşvik kaynağı değil."
+  },
+  "nouns_c1.s1_6": {
+    "text": "Karar büyük bir tartışmaya yol açtı."
+  },
+  "nouns_c1.s1_7": {
+    "text": "Bu zafer bizim için bir dönüm noktası."
+  },
+  "nouns_c1.s1_8": {
+    "text": "Kampanya ivme kaybediyor."
+  },
+  "nouns_c1.s2_1": {
+    "text": "Geriye dönüp bakınca evi daha erken satmalıymışız."
+  },
+  "nouns_c1.s2_2": {
+    "text": "Kaza tamamen ihmalin sonucuydu."
+  },
+  "nouns_c1.s2_3": {
+    "text": "Aktör, kadınlarla ilgili sözlerinden sonra sert tepkiyle karşılaştı."
+  },
+  "nouns_c1.s2_4": {
+    "text": "Dillere ve matematiğe doğal bir yatkınlığı var."
+  },
+  "nouns_c1.s2_5": {
+    "text": "Yazar hayatının son yıllarını sürgünde geçirdi."
+  },
+  "nouns_c1.s2_6": {
+    "text": "Güvenilirliği olmayan bir tanık bütün davayı mahvedebilir."
+  },
+  "nouns_c1.s2_7": {
+    "text": "Rapor, kentsel ve kırsal okullar arasındaki eşitsizliği vurguluyor."
+  },
+  "nouns_c1.s2_8": {
+    "text": "Birkaç aksiliğe rağmen köprü zamanında açıldı."
+  },
+  "nouns_c1.s3_1": {
+    "text": "Depremin ardından yerel halkın dayanıklılığı bütün dünyayı etkiledi."
+  },
+  "nouns_c1.s3_2": {
+    "text": "Onun bıraktığı miras kurduğu şirket değil, ilham verdiği mühendis kuşağıdır."
+  },
+  "nouns_c1.s3_3": {
+    "text": "Beni en çok kaygılandıran açık düşmanlık değil, başını çevirip geçenlerin sessiz kayıtsızlığı."
+  },
+  "nouns_c1.s3_4": {
+    "text": "Belgesel, topraklarını çöle kaptıran çiftçilerin içler acısı durumuna dikkat çekiyor."
+  },
+  "nouns_c1.s3_5": {
+    "text": "Karşı tarafa karşı elinde çok az koz olduğunu bilerek görüşmelere ihtiyatla yaklaştı."
+  },
+  "nouns_c1.s3_6": {
+    "text": "Yıllar süren siyasi çalkantı, genç kuşağı geleceğe dair oldukça karamsar bir bakış açısıyla baş başa bıraktı."
+  },
+  "nouns_c1.s3_7": {
+    "text": "İş yazışmalarında kısalık bir erdemdir, çünkü meşgul bir okur nadiren ilk paragrafın ötesine geçer."
+  },
+  "nouns_c1.s3_8": {
+    "text": "Başarı çoğu zaman yetenekten çok, zorluklar karşısında gösterilen azme borçludur."
+  },
+  "work_leadership.s1_1": {
+    "text": "Yedek bir plana ihtiyacımız var."
+  },
+  "work_leadership.s1_2": {
+    "text": "Güçlü liderlik becerileri var."
+  },
+  "work_leadership.s1_3": {
+    "text": "Birleşme dün onaylandı."
+  },
+  "work_leadership.s1_4": {
+    "text": "Deneme sürem mayısta bitiyor."
+  },
+  "work_leadership.s1_5": {
+    "text": "İşletme giderlerimiz fazlasıyla yüksek."
+  },
+  "work_leadership.s1_6": {
+    "text": "Bu açık bir çıkar çatışması."
+  },
+  "work_leadership.s1_7": {
+    "text": "Nakit akışı en büyük sorunumuz."
+  },
+  "work_leadership.s1_8": {
+    "text": "O yetenek avcısı olarak çalışıyor."
+  },
+  "work_leadership.s2_1": {
+    "text": "Yönetim kurulu yarın satın almayı oylayacak."
+  },
+  "work_leadership.s2_2": {
+    "text": "Çalışanlar iş güvencesine yüksek maaştan daha çok değer veriyor."
+  },
+  "work_leadership.s2_3": {
+    "text": "Yapıcı eleştiri insanları kırmadan gelişmelerine yardım eder."
+  },
+  "work_leadership.s2_4": {
+    "text": "Bir ihbarcı, bilançonun gerçek dışı olduğunu ortaya çıkardı."
+  },
+  "work_leadership.s2_5": {
+    "text": "Rekabet üstünlükleri mükemmel pazar araştırmasından geliyor."
+  },
+  "work_leadership.s2_6": {
+    "text": "Aşırı denetimci yönetim, iyi çalışanları kaybetmenin en hızlı yoludur."
+  },
+  "work_leadership.s2_7": {
+    "text": "Yirmi yılın ardından cömert bir kıdem tazminatı aldı."
+  },
+  "work_leadership.s2_8": {
+    "text": "Yeniden yapılanma toplantısına bütün paydaşlar davet edildi."
+  },
+  "work_leadership.s3_1": {
+    "text": "Kâğıt üzerinde parlak görünen bir strateji, çalışanlar ona inanmıyorsa değersizdir."
+  },
+  "work_leadership.s3_2": {
+    "text": "İç risk değerlendirmesinin hissedarlardan gizlendiği ortaya çıkınca genel müdür istifa etti."
+  },
+  "work_leadership.s3_3": {
+    "text": "Niş bir pazara girmeden önce oradaki müşterilerin daha fazla ödemeye istekli olup olmadığını öğrenmelisin."
+  },
+  "work_leadership.s3_4": {
+    "text": "İş-yaşam dengesini ciddiye alan şirketlerin maliyetleri daha düşük, çalışanları daha bağlı olma eğilimindedir."
+  },
+  "work_leadership.s3_5": {
+    "text": "Ortak girişim, iki ortağın karar alma konusunda bambaşka fikirleri olduğu için başarısız oldu."
+  },
+  "work_leadership.s3_6": {
+    "text": "Ana konuşmacımız, kurum kültürünün duvardaki her misyon bildirgesinden daha önemli olduğunu savundu."
+  },
+  "work_leadership.s3_7": {
+    "text": "Küçülme bu yıl bilançoyu iyileştirebilir ama çoğu zaman yılların deneyimini yok eder."
+  },
+  "work_leadership.s3_8": {
+    "text": "Sonuç olarak yatırımın getirisi, yatırımcılara vaat edilenin çok altında kaldı."
+  },
+  "adjectives_c1.s1_1": {
+    "text": "Değişim çok aniydi."
+  },
+  "adjectives_c1.s1_2": {
+    "text": "O tutkulu bir okur."
+  },
+  "adjectives_c1.s1_3": {
+    "text": "E-postalarını kısa ve öz tut."
+  },
+  "adjectives_c1.s1_4": {
+    "text": "Görev göz korkutucu görünüyordu."
+  },
+  "adjectives_c1.s1_5": {
+    "text": "Görünüş aldatıcı olabilir."
+  },
+  "adjectives_c1.s1_6": {
+    "text": "Dobraydı ama dürüsttü."
+  },
+  "adjectives_c1.s1_7": {
+    "text": "Tehlike eli kulağında."
+  },
+  "adjectives_c1.s1_8": {
+    "text": "Yardımın vazgeçilmezdi."
+  },
+  "adjectives_c1.s2_1": {
+    "text": "Tren kalkmadan önce bol bol vaktimiz var."
+  },
+  "adjectives_c1.s2_2": {
+    "text": "İndirimden yalnızca yirmi beş yaşın altındaki öğrenciler yararlanabilir."
+  },
+  "adjectives_c1.s2_3": {
+    "text": "Yanardağ üç yüz yıldır uyku hâlinde."
+  },
+  "adjectives_c1.s2_4": {
+    "text": "Ona her şeyi anlatabilirsin, çünkü ağzı çok sıkıdır."
+  },
+  "adjectives_c1.s2_5": {
+    "text": "Hâkim genç sürücüye şaşırtıcı derecede yumuşak davrandı."
+  },
+  "adjectives_c1.s2_6": {
+    "text": "Metruk fabrikayı modern bir sanat galerisine dönüştürdüler."
+  },
+  "adjectives_c1.s2_7": {
+    "text": "İlacın karaciğer üzerinde olumsuz etkileri olabilir."
+  },
+  "adjectives_c1.s2_8": {
+    "text": "Kazadan beri araba kullanışı düzensizleşti."
+  },
+  "adjectives_c1.s3_1": {
+    "text": "Avukat o kadar ikna edici bir savunma yaptı ki jürinin en şüpheci üyeleri bile ikna oldu."
+  },
+  "adjectives_c1.s3_2": {
+    "text": "Bu istemeden yapılan bir hata değil, yatırımcıları yanıltmaya yönelik kasıtlı bir girişimdi."
+  },
+  "adjectives_c1.s3_3": {
+    "text": "Ay sonundan önce yağmur yağmazsa bölgenin geleceği kasvetli görünmeye devam ediyor."
+  },
+  "adjectives_c1.s3_4": {
+    "text": "Gazeteciler tarafsız olmalı ve yayımladıkları her iddianın hesabını verebilmelidir."
+  },
+  "adjectives_c1.s3_5": {
+    "text": "Bir zamanların kötü şöhretli mahallesi, şehrin en varlıklı bölgelerinden biri oldu."
+  },
+  "adjectives_c1.s3_6": {
+    "text": "Köy yaşamının sıradan ayrıntılarını okurların elinden bırakamadığı bir romana dönüştürdü."
+  },
+  "adjectives_c1.s3_7": {
+    "text": "Bir zamanlar her mutfakta bulunan kimyasallar artık tehlikeli ve büyük ölçüde eskimiş sayılıyor."
+  },
+  "adjectives_c1.s3_8": {
+    "text": "Kendini iyi ifade eden bir konuşmacı, şüpheli bir fikri bile son derece makul gösterebilir."
+  },
+  "verbs_c2.s1_1": {
+    "text": "Fırtına nihayet dindi."
+  },
+  "verbs_c2.s1_2": {
+    "text": "Şaşırmış gibi yaptı."
+  },
+  "verbs_c2.s1_3": {
+    "text": "Şiddetin her türünden tiksinirim."
+  },
+  "verbs_c2.s1_4": {
+    "text": "Meslektaşları tarafından dışlandı."
+  },
+  "verbs_c2.s1_5": {
+    "text": "Nehir vadi boyunca kıvrıla kıvrıla akıyor."
+  },
+  "verbs_c2.s1_6": {
+    "text": "Bütün güvenlik kurallarını hiçe saydılar."
+  },
+  "verbs_c2.s1_7": {
+    "text": "Sayman parayla birlikte kaçtı."
+  },
+  "verbs_c2.s1_8": {
+    "text": "Sis yavaş yavaş dağıldı."
+  },
+  "verbs_c2.s2_1": {
+    "text": "Zamdan sonra ofis şikâyet yağmuruna tutuldu."
+  },
+  "verbs_c2.s2_2": {
+    "text": "Bütün kütüphanesini vasiyetle köy okuluna bıraktı."
+  },
+  "verbs_c2.s2_3": {
+    "text": "Parayı benim çaldığımı mı ima ediyorsun?"
+  },
+  "verbs_c2.s2_4": {
+    "text": "Dil dökerek babasını arabayı ona ödünç vermeye razı etti."
+  },
+  "verbs_c2.s2_5": {
+    "text": "Bakan, erken uyarıları göz ardı ettiği için sertçe eleştirildi."
+  },
+  "verbs_c2.s2_6": {
+    "text": "Söyleyeceği hiçbir şey onun suçluluk duygusunu yatıştırmayacak."
+  },
+  "verbs_c2.s2_7": {
+    "text": "Çiftçiler kuru ve taşlı topraklarda kıt kanaat geçiniyor."
+  },
+  "verbs_c2.s2_8": {
+    "text": "Kibri en sadık destekçilerini bile ondan uzaklaştırdı."
+  },
+  "verbs_c2.s3_1": {
+    "text": "Hükûmet, gerçekleştirmeye hiç niyeti olmayan reformlar vaat ederek protestoların önüne geçmeye çalıştı."
+  },
+  "verbs_c2.s3_2": {
+    "text": "Korkunun suyuna giden siyasetçiler, onu dağıtabilecek gerçeklerden nadiren söz etme zahmetine girer."
+  },
+  "verbs_c2.s3_3": {
+    "text": "Eski mektuplardan derlenen birkaç ayrıntı, tarihçinin kuşatmanın son haftalarını yeniden kurgulamasını sağladı."
+  },
+  "verbs_c2.s3_4": {
+    "text": "Başkalarının işini yermek, eleştirilmeye değer bir şeyi kendin ortaya koymaktan daha kolaydır."
+  },
+  "verbs_c2.s3_5": {
+    "text": "Tebeşir kokusu, okumayı öğrendiğim soğuk sınıfları bir anda gözümde canlandırır."
+  },
+  "verbs_c2.s3_6": {
+    "text": "Masum insanlar hapiste çürürken kanıtları uyduran görevliler sessizce terfi ettirildi."
+  },
+  "verbs_c2.s3_7": {
+    "text": "Hayatı boyunca şöhretten uzak durdu ve onuruna diktikleri heykelden kesinlikle nefret ederdi."
+  },
+  "verbs_c2.s3_8": {
+    "text": "Yapılanları hiçbir özür telafi edemez ama sessizlik yalnızca daha fazla kırgınlık doğurur."
+  },
+  "idioms_5.s1_1": {
+    "text": "Pireyi deve yapmayı bırak."
+  },
+  "idioms_5.s1_2": {
+    "text": "Hayatı pamuk ipliğine bağlı."
+  },
+  "idioms_5.s1_3": {
+    "text": "Fırtına kıyıda ortalığı kasıp kavurdu."
+  },
+  "idioms_5.s1_4": {
+    "text": "Filmi çok az parayla çektiler."
+  },
+  "idioms_5.s1_5": {
+    "text": "O bildiğinden şaşmadı."
+  },
+  "idioms_5.s1_6": {
+    "text": "Muhasebeci hesaplarda oynama yapıyordu."
+  },
+  "idioms_5.s1_7": {
+    "text": "Ne yapıp edip bitireceğiz."
+  },
+  "idioms_5.s1_8": {
+    "text": "İki erkek kardeş anlaşmazlık içinde."
+  },
+  "idioms_5.s2_1": {
+    "text": "Yeni yasanın işe yarayıp yaramadığı henüz belli değil."
+  },
+  "idioms_5.s2_2": {
+    "text": "Kılavuzu iki kez okudum ve hiçbir şey anlamadım."
+  },
+  "idioms_5.s2_3": {
+    "text": "Sorun daha başlamadan önlenmeliydi."
+  },
+  "idioms_5.s2_4": {
+    "text": "Sözde eşitliği destekliyor ama hiç kadın işe almıyor."
+  },
+  "idioms_5.s2_5": {
+    "text": "Son zamanlarda kendini çok yoruyorsun."
+  },
+  "idioms_5.s2_6": {
+    "text": "Bu karar sağduyuya açıkça ters düşüyor."
+  },
+  "idioms_5.s2_7": {
+    "text": "Böyle gecikmeler burada beklenen şeylerdir."
+  },
+  "idioms_5.s2_8": {
+    "text": "Yatırımcılar haziranda projenin fişini çekti."
+  },
+  "idioms_5.s3_1": {
+    "text": "Şimdi sürdüğü sakin hayatın, rock yıldızı olduğu yıllarla uzaktan yakından ilgisi yok."
+  },
+  "idioms_5.s3_2": {
+    "text": "Siyasetçinin kendi e-postaları kamuoyuna sızdırılınca gazetelere gün doğdu."
+  },
+  "idioms_5.s3_3": {
+    "text": "Evi satın almadan perde seçmek işe tersinden başlamaktır."
+  },
+  "idioms_5.s3_4": {
+    "text": "Sonuçta bir ürünün tutunup tutunmayacağına müşteriler karar verir."
+  },
+  "idioms_5.s3_5": {
+    "text": "Şampiyon elde ettikleriyle yetinmedi, altın madalyayı kazandıktan sonra daha da sıkı çalıştı."
+  },
+  "idioms_5.s3_6": {
+    "text": "Bölge sakinleri, bölgedeki son ormanın içinden otoyol geçirme planına karşı ayağa kalktı."
+  },
+  "idioms_5.s3_7": {
+    "text": "İşin doğrusunu anlatmak istiyorum, çünkü birkaç gazete olayı yanlış anlamış."
+  },
+  "idioms_5.s3_8": {
+    "text": "Aynı solukta hem çalışmamızı övdü hem de yarımızın işini kaybedeceğini duyurdu."
+  },
+  "rare_adjectives.s1_1": {
+    "text": "Kira tek kelimeyle fahiş."
+  },
+  "rare_adjectives.s1_2": {
+    "text": "Sorusu epey saçmaydı."
+  },
+  "rare_adjectives.s1_3": {
+    "text": "Mutfağı tertemiz tutardı."
+  },
+  "rare_adjectives.s1_4": {
+    "text": "Açıklama gereksiz yere dolambaçlıydı."
+  },
+  "rare_adjectives.s1_5": {
+    "text": "Boşanmaları uzun ve kırıcı oldu."
+  },
+  "rare_adjectives.s1_6": {
+    "text": "Bana şifreli bir mesaj bıraktı."
+  },
+  "rare_adjectives.s1_7": {
+    "text": "Gürültü aralıksızdı."
+  },
+  "rare_adjectives.s1_8": {
+    "text": "Amcam aksi ama iyi yürekli."
+  },
+  "rare_adjectives.s2_1": {
+    "text": "Avukat sözleşmeye yalnızca üstünkörü bir göz atmıştı."
+  },
+  "rare_adjectives.s2_2": {
+    "text": "Çocukların dünyaya karşı doymak bilmez bir merakı vardır."
+  },
+  "rare_adjectives.s2_3": {
+    "text": "Maaşı deneyimiyle orantılı değil."
+  },
+  "rare_adjectives.s2_4": {
+    "text": "Film çok fazla gereksiz şiddet içeriyor."
+  },
+  "rare_adjectives.s2_5": {
+    "text": "İşini ve evini kaybedince umutsuzluğa kapıldı."
+  },
+  "rare_adjectives.s2_6": {
+    "text": "Konuşma sırasında saatine kaçamak bir bakış attı."
+  },
+  "rare_adjectives.s2_7": {
+    "text": "Yolculuk hepimizde silinmez bir iz bıraktı."
+  },
+  "rare_adjectives.s2_8": {
+    "text": "Görüşmeler boyunca iki taraf da uzlaşmaz kaldı."
+  },
+  "rare_adjectives.s3_1": {
+    "text": "Kral ile dilencinin hikâyesi muhtemelen uydurma ama bize dönem hakkında çok şey anlatıyor."
+  },
+  "rare_adjectives.s3_2": {
+    "text": "Şirkette kimsenin arızalı frenlerden haberi olmadığını iddia etmek samimiyetsizlik olur."
+  },
+  "rare_adjectives.s3_3": {
+    "text": "Geveze ve neşeli tavrının ardında, yalnız bırakılmaya dair sinsi bir korku vardı."
+  },
+  "rare_adjectives.s3_4": {
+    "text": "Profesör o kadar bilgiliydi ki öğrenciler, dersleri anlaşılmaz hâle geldiğinde bile sözünü kesmeye çekinirdi."
+  },
+  "rare_adjectives.s3_5": {
+    "text": "Eleştirmenler, yönetmeni beylik bir konuyu alıp ona kendine özgü bir çekicilik kattığı için övdü."
+  },
+  "rare_adjectives.s3_6": {
+    "text": "Kısa ve öz cevabı, daha coşkulu bir şey uman muhabirleri hayal kırıklığına uğrattı."
+  },
+  "rare_adjectives.s3_7": {
+    "text": "Denizin önlenemez yükselişi şimdiden birçok yoksul topluluğu adalarını terk etmeye zorladı."
+  },
+  "rare_adjectives.s3_8": {
+    "text": "Reformun ateşli bir savunucusuydu, yine de basınla konuşurken temkinli davranıyordu."
+  },
+  "nouns_c2.s1_1": {
+    "text": "Yoksulluğun her derde deva bir çaresi yok."
+  },
+  "nouns_c2.s1_2": {
+    "text": "Görüşmeler çıkmaza girdi."
+  },
+  "nouns_c2.s1_3": {
+    "text": "O, görgünün en iyi örneğidir."
+  },
+  "nouns_c2.s1_4": {
+    "text": "Lansman tam bir fiyaskoydu."
+  },
+  "nouns_c2.s1_5": {
+    "text": "Sorumluluk satıcıda."
+  },
+  "nouns_c2.s1_6": {
+    "text": "Şevkle kabul etti."
+  },
+  "nouns_c2.s1_7": {
+    "text": "Tıp jargonu çoğu hastanın kafasını karıştırır."
+  },
+  "nouns_c2.s1_8": {
+    "text": "Grup müziğe ara verdi."
+  },
+  "nouns_c2.s2_1": {
+    "text": "Bu bir canavar değil, onun hayal ürünüydü."
+  },
+  "nouns_c2.s2_2": {
+    "text": "Sakin tavrı derin bir huzursuzluğu gizliyordu."
+  },
+  "nouns_c2.s2_3": {
+    "text": "Sözcüğün çağdaş İngilizcede olumsuz bir çağrışımı var."
+  },
+  "nouns_c2.s2_4": {
+    "text": "Seçmen ilgisizliği her siyasi partiden daha tehlikelidir."
+  },
+  "nouns_c2.s2_5": {
+    "text": "Ev sahibimin adını unutarak pot kırdım."
+  },
+  "nouns_c2.s2_6": {
+    "text": "Azıcık aklı olan herkes reddederdi."
+  },
+  "nouns_c2.s2_7": {
+    "text": "Doktorun hiçbir eğitimi olmayan bir şarlatan olduğu ortaya çıktı."
+  },
+  "nouns_c2.s2_8": {
+    "text": "İlk coşkunun ardından gerçekler çabucak geri döndü."
+  },
+  "nouns_c2.s3_1": {
+    "text": "İkincil hasar, yalnızca yol üstünde bulunan sıradan insanların ölümü için kullanılan ürpertici bir örtmecedir."
+  },
+  "nouns_c2.s3_2": {
+    "text": "Birçoklarının ebedî sandığı bir imparatorluğun sonunu getiren şey kötü şans değil, aşırı kibirdi."
+  },
+  "nouns_c2.s3_3": {
+    "text": "Yazar, iyi ile kötü arasındaki basit ikiliği reddeder ve bize her karakterin zaaflarını gösterir."
+  },
+  "nouns_c2.s3_4": {
+    "text": "Madenin kapanması, bir zamanlar canlı olan kasabayı neredeyse bomboş bırakan toplu bir göçü tetikledi."
+  },
+  "nouns_c2.s3_5": {
+    "text": "Hastalığını, geri kalanımızı utandıran bir metanet ve serinkanlılıkla karşıladı."
+  },
+  "nouns_c2.s3_6": {
+    "text": "Bu kritik dönemeçte tek bir yanlış söz, kırılgan barışı kargaşaya çevirebilir."
+  },
+  "nouns_c2.s3_7": {
+    "text": "Bankanın şık dış görünüşünün ardında müfettişler yıllarca süren açgözlülüğü ve ikiyüzlülüğü ortaya çıkardı."
+  },
+  "nouns_c2.s3_8": {
+    "text": "Uzun keşif gezisi boyunca gelişen yoldaşlık, ekibe devam etmek için itici güç verdi."
+  },
+  "kid_forest_animals.s1_1": {
+    "text": "Yarasa mağarada uyur."
+  },
+  "kid_forest_animals.s1_2": {
+    "text": "Midillim kahverengi."
+  },
+  "kid_forest_animals.s1_3": {
+    "text": "Kuğu beyaz."
+  },
+  "kid_forest_animals.s1_4": {
+    "text": "Bir karga görüyorum."
+  },
+  "kid_forest_animals.s1_5": {
+    "text": "Leyleğin kırmızı bir gagası var."
+  },
+  "kid_forest_animals.s1_6": {
+    "text": "Bu yeşil bir kertenkele."
+  },
+  "kid_forest_animals.s1_7": {
+    "text": "Boğanın iki boynuzu var."
+  },
+  "kid_forest_animals.s1_8": {
+    "text": "Denizatı çok küçük."
+  },
+  "kid_forest_animals.s2_1": {
+    "text": "Ağaçkakan ağaçta bir delik açar."
+  },
+  "kid_forest_animals.s2_2": {
+    "text": "Tırtıl bütün gün yeşil yaprak yer."
+  },
+  "kid_forest_animals.s2_3": {
+    "text": "Kunduz nehrin yakınında yaşar."
+  },
+  "kid_forest_animals.s2_4": {
+    "text": "Güvercinler parkta ekmek yer."
+  },
+  "kid_forest_animals.s2_5": {
+    "text": "Köstebeğin küçük gözleri ve büyük pençeleri var."
+  },
+  "kid_forest_animals.s2_6": {
+    "text": "Bukalemun rengini değiştirebilir."
+  },
+  "kid_forest_animals.s2_7": {
+    "text": "Ayı iki yavrusuyla oynuyor."
+  },
+  "kid_forest_animals.s2_8": {
+    "text": "Martı mavi denizin üstünde uçuyor."
+  },
+  "kid_kitchen.s1_1": {
+    "text": "Tencere sıcak."
+  },
+  "kid_kitchen.s1_2": {
+    "text": "Bıçak nerede?"
+  },
+  "kid_kitchen.s1_3": {
+    "text": "Büyük bir kupa istiyorum."
+  },
+  "kid_kitchen.s1_4": {
+    "text": "Kavanoz boş."
+  },
+  "kid_kitchen.s1_5": {
+    "text": "Onu tepsiye koy."
+  },
+  "kid_kitchen.s1_6": {
+    "text": "Şekere ihtiyacımız var."
+  },
+  "kid_kitchen.s1_7": {
+    "text": "Sepet dolu."
+  },
+  "kid_kitchen.s1_8": {
+    "text": "Çekmeceyi aç lütfen."
+  },
+  "kid_kitchen.s2_1": {
+    "text": "Tabakta iki dilim ekmek var."
+  },
+  "kid_kitchen.s2_2": {
+    "text": "Babam her akşam bulaşıkları yıkar."
+  },
+  "kid_kitchen.s2_3": {
+    "text": "Süt, yumurta ve unu karıştırıyoruz."
+  },
+  "kid_kitchen.s2_4": {
+    "text": "Tabaklar en üst rafta."
+  },
+  "kid_kitchen.s2_5": {
+    "text": "Annemle patates soyuyorum."
+  },
+  "kid_kitchen.s2_6": {
+    "text": "Fırındaki kek güzel kokuyor."
+  },
+  "kid_kitchen.s2_7": {
+    "text": "Dikkat et, tava çok sıcak!"
+  },
+  "kid_kitchen.s2_8": {
+    "text": "Sütü mavi sürahiye dök."
+  },
+  "kid_party.s1_1": {
+    "text": "Bu hediye senin için."
+  },
+  "kid_party.s1_2": {
+    "text": "Mumları üfle!"
+  },
+  "kid_party.s1_3": {
+    "text": "Bir dilek tut!"
+  },
+  "kid_party.s1_4": {
+    "text": "Palyaço komik."
+  },
+  "kid_party.s1_5": {
+    "text": "Sürprizleri severim."
+  },
+  "kid_party.s1_6": {
+    "text": "Onun tacı altın."
+  },
+  "kid_party.s1_7": {
+    "text": "Herkes burada."
+  },
+  "kid_party.s1_8": {
+    "text": "Lolipop ister misin?"
+  },
+  "kid_party.s2_1": {
+    "text": "Pastamın üstünde yedi mum var."
+  },
+  "kid_party.s2_2": {
+    "text": "Bütün arkadaşlarımı partime davet ediyorum."
+  },
+  "kid_party.s2_3": {
+    "text": "Sihirbazın şapkasında bir tavşan var."
+  },
+  "kid_party.s2_4": {
+    "text": "Hediyeyi kırmızı bir kurdeleyle paketliyoruz."
+  },
+  "kid_party.s2_5": {
+    "text": "Kız kardeşim pembe pamuk şeker yiyor."
+  },
+  "kid_party.s2_6": {
+    "text": "Erkek kardeşim partide komik şakalar yapıyor."
+  },
+  "kid_party.s2_7": {
+    "text": "Havai fişekleri penceremizden görebiliyoruz."
+  },
+  "kid_party.s2_8": {
+    "text": "Oyunun kazananı bir ödül alır."
+  },
+  "kid_bathroom.s1_1": {
+    "text": "Dişlerimi fırçalarım."
+  },
+  "kid_bathroom.s1_2": {
+    "text": "Tarağım nerede?"
+  },
+  "kid_bathroom.s1_3": {
+    "text": "Onun ateşi var."
+  },
+  "kid_bathroom.s1_4": {
+    "text": "Şimdi daha iyi hissediyorum."
+  },
+  "kid_bathroom.s1_5": {
+    "text": "Şampuan güzel kokuyor."
+  },
+  "kid_bathroom.s1_6": {
+    "text": "Süt sağlıklıdır."
+  },
+  "kid_bathroom.s1_7": {
+    "text": "Musluğu kapat."
+  },
+  "kid_bathroom.s1_8": {
+    "text": "Başım ağrıyor."
+  },
+  "kid_bathroom.s2_1": {
+    "text": "Akşam yemeğinden önce ellerimizi yıkarız."
+  },
+  "kid_bathroom.s2_2": {
+    "text": "Bugün karnım ağrıyor."
+  },
+  "kid_bathroom.s2_3": {
+    "text": "Hemşire dizime yara bandı yapıştırıyor."
+  },
+  "kid_bathroom.s2_4": {
+    "text": "Bu ilacı kahvaltıdan sonra al."
+  },
+  "kid_bathroom.s2_5": {
+    "text": "Küçük kardeşim hasta ve yatakta kalıyor."
+  },
+  "kid_bathroom.s2_6": {
+    "text": "Kirli ellerde çok mikrop vardır."
+  },
+  "kid_bathroom.s2_7": {
+    "text": "Her pazar akşamı banyo yaparım."
+  },
+  "kid_bathroom.s2_8": {
+    "text": "Egzersiz kalbin için iyidir."
+  },
+  "kid_feelings.s1_1": {
+    "text": "Çok heyecanlıyım!"
+  },
+  "kid_feelings.s1_2": {
+    "text": "Sıkıldın mı?"
+  },
+  "kid_feelings.s1_3": {
+    "text": "O çok utangaç."
+  },
+  "kid_feelings.s1_4": {
+    "text": "Annem benimle gurur duyuyor."
+  },
+  "kid_feelings.s1_5": {
+    "text": "Büyükannemi özlüyorum."
+  },
+  "kid_feelings.s1_6": {
+    "text": "Öğretmenimiz nazik."
+  },
+  "kid_feelings.s1_7": {
+    "text": "Bu bizim sırrımız."
+  },
+  "kid_feelings.s1_8": {
+    "text": "Endişelenme!"
+  },
+  "kid_feelings.s2_1": {
+    "text": "Arkadaşlarım uzaktayken kendimi yalnız hissediyorum."
+  },
+  "kid_feelings.s2_2": {
+    "text": "En iyi arkadaşım dürüst ve cana yakın."
+  },
+  "kid_feelings.s2_3": {
+    "text": "Dün gece harika bir rüya gördüm."
+  },
+  "kid_feelings.s2_4": {
+    "text": "Kedi kutuyu merak ediyor."
+  },
+  "kid_feelings.s2_5": {
+    "text": "Büyük hediyeye şaşırdı."
+  },
+  "kid_feelings.s2_6": {
+    "text": "İlk konserimden önce gerginim."
+  },
+  "kid_feelings.s2_7": {
+    "text": "Kibar ol ve teşekkür et."
+  },
+  "kid_feelings.s2_8": {
+    "text": "Ödevime yardım edeceğine söz verdi."
+  },
+  "kid_garden.s1_1": {
+    "text": "Gül kırmızı."
+  },
+  "kid_garden.s1_2": {
+    "text": "Toprağı kazıyoruz."
+  },
+  "kid_garden.s1_3": {
+    "text": "Bitkileri sularım."
+  },
+  "kid_garden.s1_4": {
+    "text": "Gölgede otur."
+  },
+  "kid_garden.s1_5": {
+    "text": "Laleler sarı."
+  },
+  "kid_garden.s1_6": {
+    "text": "Merdiven uzun."
+  },
+  "kid_garden.s1_7": {
+    "text": "Ayçiçeğine bak!"
+  },
+  "kid_garden.s1_8": {
+    "text": "Bank yeşil."
+  },
+  "kid_garden.s2_1": {
+    "text": "Büyükbabamın bahçesinde güller var."
+  },
+  "kid_garden.s2_2": {
+    "text": "Çocuklar su birikintilerinde zıplıyor."
+  },
+  "kid_garden.s2_3": {
+    "text": "Ağaçta küçük bir kuş evi var."
+  },
+  "kid_garden.s2_4": {
+    "text": "Olgun domatesleri sabah toplarız."
+  },
+  "kid_garden.s2_5": {
+    "text": "Sincabın patilerinde bir meşe palamudu var."
+  },
+  "kid_garden.s2_6": {
+    "text": "Yol eski kapıya gider."
+  },
+  "kid_garden.s2_7": {
+    "text": "Çiçeklerin suya ve güneş ışığına ihtiyacı var."
+  },
+  "kid_garden.s2_8": {
+    "text": "Hamakta kitap okuyorum."
+  },
+  "kid_numbers_2.s1_1": {
+    "text": "Bir çift eldivenim var."
+  },
+  "kid_numbers_2.s1_2": {
+    "text": "Kutu kocaman."
+  },
+  "kid_numbers_2.s1_3": {
+    "text": "Karınca minik."
+  },
+  "kid_numbers_2.s1_4": {
+    "text": "Üçüncü kapı."
+  },
+  "kid_numbers_2.s1_5": {
+    "text": "Sırada beşinciyim."
+  },
+  "kid_numbers_2.s1_6": {
+    "text": "Daha fazla kâğıda ihtiyacımız var."
+  },
+  "kid_numbers_2.s1_7": {
+    "text": "Nehir derin."
+  },
+  "kid_numbers_2.s1_8": {
+    "text": "Yeterli mi?"
+  },
+  "kid_numbers_2.s2_1": {
+    "text": "Bu masa iki metre uzunluğunda."
+  },
+  "kid_numbers_2.s2_2": {
+    "text": "Günde iki kez dişlerimi fırçalarım."
+  },
+  "kid_numbers_2.s2_3": {
+    "text": "Bir kilogram elmaya ihtiyacımız var."
+  },
+  "kid_numbers_2.s2_4": {
+    "text": "Birinci kitap kalın, ikincisi ince."
+  },
+  "kid_numbers_2.s2_5": {
+    "text": "Köprü yüksek ve dar."
+  },
+  "kid_numbers_2.s2_6": {
+    "text": "Yedi bulmak için iki ile beşi topla."
+  },
+  "kid_numbers_2.s2_7": {
+    "text": "Kutuda bir düzine yumurta var."
+  },
+  "kid_numbers_2.s2_8": {
+    "text": "En sevdiğim sayıyı tahmin edebilir misin?"
+  },
+  "kid_meals.s1_1": {
+    "text": "Çorba lezzetli."
+  },
+  "kid_meals.s1_2": {
+    "text": "Limonlar ekşidir."
+  },
+  "kid_meals.s1_3": {
+    "text": "Baharatlı yemek severim."
+  },
+  "kid_meals.s1_4": {
+    "text": "Bu tost çıtır."
+  },
+  "kid_meals.s1_5": {
+    "text": "Tatlı olarak turta var."
+  },
+  "kid_meals.s1_6": {
+    "text": "Ketçap ister misin?"
+  },
+  "kid_meals.s1_7": {
+    "text": "Sahanda yumurta istiyorum."
+  },
+  "kid_meals.s1_8": {
+    "text": "Atıştırmalığım bir elma."
+  },
+  "kid_meals.s2_1": {
+    "text": "Kahvaltıda haşlanmış yumurta yerim."
+  },
+  "kid_meals.s2_2": {
+    "text": "En iyi mercimek çorbasını büyükannem yapar."
+  },
+  "kid_meals.s2_3": {
+    "text": "Kahvaltı günün ilk öğünüdür."
+  },
+  "kid_meals.s2_4": {
+    "text": "Sıcak günlerde buzlu çay içeriz."
+  },
+  "kid_meals.s2_5": {
+    "text": "Bu muffinde kuru üzüm ve fındık var."
+  },
+  "kid_meals.s2_6": {
+    "text": "Yemeğini yutmadan önce çiğne."
+  },
+  "kid_meals.s2_7": {
+    "text": "Çorba tuzlu ama leziz."
+  },
+  "kid_meals.s2_8": {
+    "text": "Küçük kız kardeşim patates püresine bayılır."
+  },
+  "kid_sea_beach.s1_1": {
+    "text": "Korsanların bir hazine haritası var."
+  },
+  "kid_sea_beach.s1_2": {
+    "text": "Büyük bir kumdan kale yapıyoruz."
+  },
+  "kid_sea_beach.s1_3": {
+    "text": "Kaptan gemide."
+  },
+  "kid_sea_beach.s1_4": {
+    "text": "Dalgıç bir inci görüyor."
+  },
+  "kid_sea_beach.s1_5": {
+    "text": "Can yeleğini giy!"
+  },
+  "kid_sea_beach.s1_6": {
+    "text": "Yelkenli çok hızlı."
+  },
+  "kid_sea_beach.s1_7": {
+    "text": "Tuzlu suyu severim."
+  },
+  "kid_sea_beach.s1_8": {
+    "text": "Güneş kremim nerede?"
+  },
+  "kid_sea_beach.s2_1": {
+    "text": "Deniz feneri geceleri gemilere yardım eder."
+  },
+  "kid_sea_beach.s2_2": {
+    "text": "Dayımın limanda küçük bir balıkçı teknesi var."
+  },
+  "kid_sea_beach.s2_3": {
+    "text": "Sahilde beyaz çakıl taşları topluyoruz."
+  },
+  "kid_sea_beach.s2_4": {
+    "text": "Mercan resifinin yakınında birçok renkli balık yaşar."
+  },
+  "kid_sea_beach.s2_5": {
+    "text": "Babam plaj şemsiyesinin altında oturup kitap okur."
+  },
+  "kid_sea_beach.s2_6": {
+    "text": "Deniz gözlüğüm ve paletlerimle dalabilirim."
+  },
+  "kid_sea_beach.s2_7": {
+    "text": "Akşam dalgalar kumdan kalemizi yıktı."
+  },
+  "kid_sea_beach.s2_8": {
+    "text": "Denizciler çapayı kaldırıp limandan ayrılıyor."
+  },
+  "kid_fairy_tales.s1_1": {
+    "text": "Kral bir sarayda yaşar."
+  },
+  "kid_fairy_tales.s1_2": {
+    "text": "Ejderha uyuyor."
+  },
+  "kid_fairy_tales.s1_3": {
+    "text": "Cadının siyah bir kedisi var."
+  },
+  "kid_fairy_tales.s1_4": {
+    "text": "Prens beyaz bir ata biner."
+  },
+  "kid_fairy_tales.s1_5": {
+    "text": "Dev çok aç."
+  },
+  "kid_fairy_tales.s1_6": {
+    "text": "Perinin sihirli bir değneği var."
+  },
+  "kid_fairy_tales.s1_7": {
+    "text": "Kraliçe altın bir taç takar."
+  },
+  "kid_fairy_tales.s1_8": {
+    "text": "Şövalye cesur."
+  },
+  "kid_fairy_tales.s2_1": {
+    "text": "Kahraman, prensesi ejderhadan kurtarır."
+  },
+  "kid_fairy_tales.s2_2": {
+    "text": "Büyücü büyük bir tencerede iksir yapar."
+  },
+  "kid_fairy_tales.s2_3": {
+    "text": "Yedi cüce ormandaki bir evde yaşar."
+  },
+  "kid_fairy_tales.s2_4": {
+    "text": "Askerler kalenin önünde bekliyor."
+  },
+  "kid_fairy_tales.s2_5": {
+    "text": "Babam bana her gece bir masal anlatır."
+  },
+  "kid_fairy_tales.s2_6": {
+    "text": "Güneş doğunca hayalet kaybolur."
+  },
+  "kid_fairy_tales.s2_7": {
+    "text": "Uçan halıyla şehrin üstünde uçuyorlar."
+  },
+  "kid_fairy_tales.s2_8": {
+    "text": "Bilge kral herkese zor bir bilmece sorar."
+  },
+  "kid_shopping.s1_1": {
+    "text": "Bu ne kadar?"
+  },
+  "kid_shopping.s1_2": {
+    "text": "On lira."
+  },
+  "kid_shopping.s1_3": {
+    "text": "Mağaza kapalı."
+  },
+  "kid_shopping.s1_4": {
+    "text": "Bu oyuncak ucuz."
+  },
+  "kid_shopping.s1_5": {
+    "text": "Bir kumbaram var."
+  },
+  "kid_shopping.s1_6": {
+    "text": "Kasada ödeme yapıyoruz."
+  },
+  "kid_shopping.s1_7": {
+    "text": "Para üstünüz burada."
+  },
+  "kid_shopping.s1_8": {
+    "text": "Kaç beden giyiyorsun?"
+  },
+  "kid_shopping.s2_1": {
+    "text": "Paramı kumbaramda biriktiriyorum."
+  },
+  "kid_shopping.s2_2": {
+    "text": "Pazara gitmeden önce alışveriş listesi yazarız."
+  },
+  "kid_shopping.s2_3": {
+    "text": "Bu kırmızı ayakkabılar benim için çok pahalı."
+  },
+  "kid_shopping.s2_4": {
+    "text": "Mağazada mavi bir elbise deniyor."
+  },
+  "kid_shopping.s2_5": {
+    "text": "Annem fırından taze ekmek alır."
+  },
+  "kid_shopping.s2_6": {
+    "text": "Vitrindeki oyuncaklar indirimde."
+  },
+  "kid_shopping.s2_7": {
+    "text": "Yürüyen merdivenle ikinci kata çıkıyoruz."
+  },
+  "kid_shopping.s2_8": {
+    "text": "Erkek kardeşim için bir hediye seçebilirim."
+  },
+  "kid_travel.s1_1": {
+    "text": "Pasaportum nerede?"
+  },
+  "kid_travel.s1_2": {
+    "text": "Tren öğlen varıyor."
+  },
+  "kid_travel.s1_3": {
+    "text": "Çadırda uyuyoruz."
+  },
+  "kid_travel.s1_4": {
+    "text": "Tünel karanlık."
+  },
+  "kid_travel.s1_5": {
+    "text": "Koltuğum pencerenin yanında."
+  },
+  "kid_travel.s1_6": {
+    "text": "Bir el fenerine ihtiyacım var."
+  },
+  "kid_travel.s1_7": {
+    "text": "Yazın teyzemi ziyaret ederiz."
+  },
+  "kid_travel.s1_8": {
+    "text": "Uçak pistte."
+  },
+  "kid_travel.s2_1": {
+    "text": "Kamp ateşinin etrafında oturup şarkı söylüyoruz."
+  },
+  "kid_travel.s2_2": {
+    "text": "Uçak sabah yedide kalkıyor."
+  },
+  "kid_travel.s2_3": {
+    "text": "Pusula her zaman kuzeyi gösterir."
+  },
+  "kid_travel.s2_4": {
+    "text": "Yolculuğumuzdan önce kıyafetlerimi topluyorum."
+  },
+  "kid_travel.s2_5": {
+    "text": "Turistler eski kalenin fotoğraflarını çekiyor."
+  },
+  "kid_travel.s2_6": {
+    "text": "Aslanlar ve filler Afrika'da yaşar."
+  },
+  "kid_travel.s2_7": {
+    "text": "Babam bavulları bagaja koyuyor."
+  },
+  "kid_travel.s2_8": {
+    "text": "Tren istasyonuna çok erken varıyoruz."
+  },
+  "kid_school_2.s1_1": {
+    "text": "Cevabı biliyorum."
+  },
+  "kid_school_2.s1_2": {
+    "text": "Bu cümle yanlış."
+  },
+  "kid_school_2.s1_3": {
+    "text": "Öğretmenine sor."
+  },
+  "kid_school_2.s1_4": {
+    "text": "En sevdiğim ders tarih."
+  },
+  "kid_school_2.s1_5": {
+    "text": "Yeni bir şarkı öğreniyoruz."
+  },
+  "kid_school_2.s1_6": {
+    "text": "Benden sonra tekrar et lütfen."
+  },
+  "kid_school_2.s1_7": {
+    "text": "Sınav dokuzda başlıyor."
+  },
+  "kid_school_2.s1_8": {
+    "text": "Anlamıyorum."
+  },
+  "kid_school_2.s2_1": {
+    "text": "Okul servisi her sabah sekizde gelir."
+  },
+  "kid_school_2.s2_2": {
+    "text": "Kısa sınavda sadece bir hata yaptım."
+  },
+  "kid_school_2.s2_3": {
+    "text": "Yeni kelimelere sözlükten bakarız."
+  },
+  "kid_school_2.s2_4": {
+    "text": "Grubumuz bir fen projesi üzerinde çalışıyor."
+  },
+  "kid_school_2.s2_5": {
+    "text": "Öğretmen oyunun kurallarını açıklıyor."
+  },
+  "kid_school_2.s2_6": {
+    "text": "İngiliz alfabesinde yirmi altı harf var."
+  },
+  "kid_school_2.s2_7": {
+    "text": "Karnem bu yıl çok iyi."
+  },
+  "kid_school_2.s2_8": {
+    "text": "Ders kitabını evde unutma."
+  },
+  "kid_body_2.s1_1": {
+    "text": "Saçım kıvırcık."
+  },
+  "kid_body_2.s1_2": {
+    "text": "Ayak parmaklarına dokun."
+  },
+  "kid_body_2.s1_3": {
+    "text": "Büyükbabamın sakalı var."
+  },
+  "kid_body_2.s1_4": {
+    "text": "Sol kolunu kaldır."
+  },
+  "kid_body_2.s1_5": {
+    "text": "Bebek emekleyebiliyor."
+  },
+  "kid_body_2.s1_6": {
+    "text": "Sesin çok güzel."
+  },
+  "kid_body_2.s1_7": {
+    "text": "Tek ayak üstünde dur."
+  },
+  "kid_body_2.s1_8": {
+    "text": "Onun çok çili var."
+  },
+  "kid_body_2.s2_1": {
+    "text": "Kalp bütün vücuda kan gönderir."
+  },
+  "kid_body_2.s2_2": {
+    "text": "İki akciğerimiz ve iki böbreğimiz var."
+  },
+  "kid_body_2.s2_3": {
+    "text": "Yarıştan sonra kalp atışım hızlı."
+  },
+  "kid_body_2.s2_4": {
+    "text": "Derin bir nefes al ve gözlerini kapat."
+  },
+  "kid_body_2.s2_5": {
+    "text": "Kafatası beyni korur."
+  },
+  "kid_body_2.s2_6": {
+    "text": "Kütüphanede fısıldarız."
+  },
+  "kid_body_2.s2_7": {
+    "text": "Köpeklerin koku duyusu insanlarınkinden daha iyidir."
+  },
+  "kid_body_2.s2_8": {
+    "text": "Boyum yüz otuz santimetre."
+  },
+  "kid_home_2.s1_1": {
+    "text": "Odam dağınık."
+  },
+  "kid_home_2.s1_2": {
+    "text": "Kapı zili çalıyor."
+  },
+  "kid_home_2.s1_3": {
+    "text": "Kediyi beslerim."
+  },
+  "kid_home_2.s1_4": {
+    "text": "Yeri süpür lütfen."
+  },
+  "kid_home_2.s1_5": {
+    "text": "Vazo rafta."
+  },
+  "kid_home_2.s1_6": {
+    "text": "Araba garajda."
+  },
+  "kid_home_2.s1_7": {
+    "text": "Yeni bir ampule ihtiyacımız var."
+  },
+  "kid_home_2.s1_8": {
+    "text": "Halı yumuşak."
+  },
+  "kid_home_2.s2_1": {
+    "text": "Ben sofrayı kurarım, kız kardeşim bulaşıkları yıkar."
+  },
+  "kid_home_2.s2_2": {
+    "text": "Erkek kardeşimle ben ranzada uyuruz."
+  },
+  "kid_home_2.s2_3": {
+    "text": "Kirli kıyafetlerini çamaşır sepetine koy."
+  },
+  "kid_home_2.s2_4": {
+    "text": "Soğuk gecelerde şöminenin yanında otururuz."
+  },
+  "kid_home_2.s2_5": {
+    "text": "En sevdiğim ev işi temiz çarşafları katlamak."
+  },
+  "kid_home_2.s2_6": {
+    "text": "Kumanda pilsiz çalışmaz."
+  },
+  "kid_home_2.s2_7": {
+    "text": "Tavan arasında eski oyuncaklar var."
+  },
+  "kid_home_2.s2_8": {
+    "text": "Babam bodrumdaki çamaşır makinesini tamir ediyor."
+  },
+  "kid_friends_games.s1_1": {
+    "text": "Hobim resim yapmak."
+  },
+  "kid_friends_games.s1_2": {
+    "text": "Hadi dışarıda oynayalım!"
+  },
+  "kid_friends_games.s1_3": {
+    "text": "O eski pulları biriktirir."
+  },
+  "kid_friends_games.s1_4": {
+    "text": "Tahterevalli boş."
+  },
+  "kid_friends_games.s1_5": {
+    "text": "Süper kahramanlar uçabilir."
+  },
+  "kid_friends_games.s1_6": {
+    "text": "Oyunda hile yapma."
+  },
+  "kid_friends_games.s1_7": {
+    "text": "Okuldan sonra buluşuruz."
+  },
+  "kid_friends_games.s1_8": {
+    "text": "Sirk şehirde."
+  },
+  "kid_friends_games.s2_1": {
+    "text": "Çizgi romanını ödünç alabilir miyim?"
+  },
+  "kid_friends_games.s2_2": {
+    "text": "Büyükbabamla bir ağaç ev yaptık."
+  },
+  "kid_friends_games.s2_3": {
+    "text": "Hız treni hızlı ve çok gürültülü."
+  },
+  "kid_friends_games.s2_4": {
+    "text": "İyi arkadaşlar her zaman birbirine yardım eder."
+  },
+  "kid_friends_games.s2_5": {
+    "text": "Arkadaşımın pijama partisinde çizgi film izliyoruz."
+  },
+  "kid_friends_games.s2_6": {
+    "text": "Köpek parkta topu kovalıyor."
+  },
+  "kid_friends_games.s2_7": {
+    "text": "Bir günlüğüne süper kahraman olduğunu hayal et."
+  },
+  "kid_friends_games.s2_8": {
+    "text": "Koleksiyonumda otuz kart var."
+  },
+  "kid_world_countries.s1_1": {
+    "text": "Kuzenim Almanya'da yaşıyor."
+  },
+  "kid_world_countries.s1_2": {
+    "text": "Türkiye'nin başkenti Ankara'dır."
+  },
+  "kid_world_countries.s1_3": {
+    "text": "Bayrak kırmızı ve beyaz."
+  },
+  "kid_world_countries.s1_4": {
+    "text": "İtalya pizzasıyla ünlüdür."
+  },
+  "kid_world_countries.s1_5": {
+    "text": "O üç dil konuşuyor."
+  },
+  "kid_world_countries.s1_6": {
+    "text": "Piramitler Mısır'da."
+  },
+  "kid_world_countries.s1_7": {
+    "text": "Dünyada barış istiyoruz."
+  },
+  "kid_world_countries.s1_8": {
+    "text": "Japonya'nın birçok adası var."
+  },
+  "kid_world_countries.s2_1": {
+    "text": "Penguenler Güney Kutbu'nun yakınında yaşar."
+  },
+  "kid_world_countries.s2_2": {
+    "text": "Bana dünya haritasında Kanada'yı göster."
+  },
+  "kid_world_countries.s2_3": {
+    "text": "Her ülkenin kendi kültürü ve gelenekleri vardır."
+  },
+  "kid_world_countries.s2_4": {
+    "text": "Geçen yaz Yunanistan'da eski bir tapınağı ziyaret ettik."
+  },
+  "kid_world_countries.s2_5": {
+    "text": "Cumhurbaşkanı başkentte yaşar."
+  },
+  "kid_world_countries.s2_6": {
+    "text": "İspanyalı arkadaşım Türkçe öğreniyor."
+  },
+  "kid_world_countries.s2_7": {
+    "text": "Çin'in çok büyük bir nüfusu var."
+  },
+  "kid_world_countries.s2_8": {
+    "text": "Şehir meydanında ünlü bir heykel var."
+  },
+  "kid_world_countries.s3_1": {
+    "text": "Çok param olsaydı Japonya'ya seyahat ederdim."
+  },
+  "kid_world_countries.s3_2": {
+    "text": "Ekvatorun yakını çok sıcak, kutuplar ise çok soğuktur."
+  },
+  "kid_world_countries.s3_3": {
+    "text": "Farklı ülkelerdeki insanlar farklı diller konuşur ama aynı şekilde gülümser."
+  },
+  "kid_world_countries.s3_4": {
+    "text": "Festival sırasında insanlar geleneksel kıyafetler giyip sokaklarda dans eder."
+  },
+  "kid_world_countries.s3_5": {
+    "text": "Mektup arkadaşım Brezilya'da yaşıyor, bu yüzden birbirimize İngilizce yazıyoruz."
+  },
+  "kid_world_countries.s3_6": {
+    "text": "Türkiye'de sabahken Amerika Birleşik Devletleri'nde hâlâ gecedir."
+  },
+  "kid_world_countries.s3_7": {
+    "text": "Çin Seddi o kadar uzundur ki birçok dağı aşar."
+  },
+  "kid_world_countries.s3_8": {
+    "text": "Bu ay okulda yirmi ülkenin adını ve bayrağını öğrendik."
+  },
+  "kid_technology.s1_1": {
+    "text": "Bilgisayarı kapat."
+  },
+  "kid_technology.s1_2": {
+    "text": "Şifremi unuttum."
+  },
+  "kid_technology.s1_3": {
+    "text": "Bu uygulama ücretsiz."
+  },
+  "kid_technology.s1_4": {
+    "text": "Mavi düğmeye tıkla."
+  },
+  "kid_technology.s1_5": {
+    "text": "Ekran çok parlak."
+  },
+  "kid_technology.s1_6": {
+    "text": "Tabletimin şarj aletine ihtiyacı var."
+  },
+  "kid_technology.s1_7": {
+    "text": "O kodlama öğreniyor."
+  },
+  "kid_technology.s1_8": {
+    "text": "Dron üstümüzde uçuyor."
+  },
+  "kid_technology.s2_1": {
+    "text": "Şifreni asla bir yabancıya söyleme."
+  },
+  "kid_technology.s2_2": {
+    "text": "Dün kuzenlerimizle görüntülü konuştuk."
+  },
+  "kid_technology.s2_3": {
+    "text": "Bu düğmeye basınca robot hareket eder."
+  },
+  "kid_technology.s2_4": {
+    "text": "Oyunun son seviyesine ulaştım."
+  },
+  "kid_technology.s2_5": {
+    "text": "Bilgiyi internette ararız."
+  },
+  "kid_technology.s2_6": {
+    "text": "Elektrik olmadan makineler çalışmaz."
+  },
+  "kid_technology.s2_7": {
+    "text": "Babam dizüstü bilgisayarından eski dosyaları sildi."
+  },
+  "kid_technology.s2_8": {
+    "text": "Akıllı saat her gün adımlarını sayar."
+  },
+  "kid_technology.s3_1": {
+    "text": "Ekrana bir saatten fazla bakmamalısın."
+  },
+  "kid_technology.s3_2": {
+    "text": "Ampul, tarihteki en önemli icatlardan biriydi."
+  },
+  "kid_technology.s3_3": {
+    "text": "Pil bittiyse, biz çıkmadan önce telefonunu şarj etmelisin."
+  },
+  "kid_technology.s3_4": {
+    "text": "Ablam yıldız ve daire çizebilen küçük bir program yazdı."
+  },
+  "kid_technology.s3_5": {
+    "text": "Gelecekte robotlar hastanelerde doktorlara ve hemşirelere yardım edebilir."
+  },
+  "kid_technology.s3_6": {
+    "text": "Mesaj göndermek istiyorum ama dağlarda sinyal yok."
+  },
+  "kid_technology.s3_7": {
+    "text": "Birbirimizle konuşmak istediğimiz için telefonlarımızı kapattık."
+  },
+  "kid_technology.s3_8": {
+    "text": "Yapay zekâ soruları cevaplayabilir ama hata da yapabilir."
+  },
+  "kid_environment.s1_1": {
+    "text": "Plastik şişeleri geri dönüştürürüz."
+  },
+  "kid_environment.s1_2": {
+    "text": "Suyu boşa harcama."
+  },
+  "kid_environment.s1_3": {
+    "text": "Buz eriyor."
+  },
+  "kid_environment.s1_4": {
+    "text": "Pandaların nesli tükenmekte."
+  },
+  "kid_environment.s1_5": {
+    "text": "Ormanları koruyun!"
+  },
+  "kid_environment.s1_6": {
+    "text": "Temiz havayı severim."
+  },
+  "kid_environment.s1_7": {
+    "text": "Ağaçlar bizim için önemli."
+  },
+  "kid_environment.s1_8": {
+    "text": "Çöp kutusunu kullan lütfen."
+  },
+  "kid_environment.s2_1": {
+    "text": "Dinozorların nesli uzun zaman önce tükendi."
+  },
+  "kid_environment.s2_2": {
+    "text": "Güneş panelleri güneş ışığından elektrik üretir."
+  },
+  "kid_environment.s2_3": {
+    "text": "Sınıfımız geçen bahar elli ağaç dikti."
+  },
+  "kid_environment.s2_4": {
+    "text": "Plastik poşetler deniz kaplumbağaları için tehlikelidir."
+  },
+  "kid_environment.s2_5": {
+    "text": "Fabrikaların dumanı havayı kirletir."
+  },
+  "kid_environment.s2_6": {
+    "text": "Kutup ayıları yaşam alanlarını kaybediyor."
+  },
+  "kid_environment.s2_7": {
+    "text": "Eski kavanozları saksı olarak tekrar kullanabiliriz."
+  },
+  "kid_environment.s2_8": {
+    "text": "Suyun her damlası önemlidir."
+  },
+  "kid_environment.s3_1": {
+    "text": "Yağmur ormanlarını korumazsak birçok hayvan yuvasını kaybedecek."
+  },
+  "kid_environment.s3_2": {
+    "text": "Arabalar havayı kirlettiği için okula bisikletle gidiyoruz."
+  },
+  "kid_environment.s3_3": {
+    "text": "Gönüllüler plajdaki bütün çöpleri iki saatte topladı."
+  },
+  "kid_environment.s3_4": {
+    "text": "Enerji tasarrufu için odadan çıkarken ışıkları kapat."
+  },
+  "kid_environment.s3_5": {
+    "text": "Gezegenimiz ısındığı için buzullar küçülüyor."
+  },
+  "kid_environment.s3_6": {
+    "text": "Denize ya da ormana asla çöp atmamalısın."
+  },
+  "kid_environment.s3_7": {
+    "text": "Elektrikli araba, benzinli arabadan daha sessiz ve daha temizdir."
+  },
+  "kid_environment.s3_8": {
+    "text": "Orman yangınından sonra ülkenin her yerinden insanlar hayvanlara yardım etti."
+  },
+  "kid_books_stories.s1_1": {
+    "text": "Bu kitap ilginç."
+  },
+  "kid_books_stories.s1_2": {
+    "text": "Dedektif bir ipucu buldu."
+  },
+  "kid_books_stories.s1_3": {
+    "text": "Bu gerçek bir hikâye mi?"
+  },
+  "kid_books_stories.s1_4": {
+    "text": "Günlüğüme yazarım."
+  },
+  "kid_books_stories.s1_5": {
+    "text": "Sonu üzücüydü."
+  },
+  "kid_books_stories.s1_6": {
+    "text": "Yazarı kim?"
+  },
+  "kid_books_stories.s1_7": {
+    "text": "Film korkutucuydu."
+  },
+  "kid_books_stories.s1_8": {
+    "text": "Hırsız gece kaçtı."
+  },
+  "kid_books_stories.s2_1": {
+    "text": "Her gece yatmadan önce bir bölüm okurum."
+  },
+  "kid_books_stories.s2_2": {
+    "text": "Ana karakter, sihirli ayakkabıları olan bir kız."
+  },
+  "kid_books_stories.s2_3": {
+    "text": "Dedektif gizemi bir günde çözdü."
+  },
+  "kid_books_stories.s2_4": {
+    "text": "Piramitte çok eski bir mumya keşfettiler."
+  },
+  "kid_books_stories.s2_5": {
+    "text": "Hayal gücünü kullan ve kısa bir hikâye yaz."
+  },
+  "kid_books_stories.s2_6": {
+    "text": "Bu romanın kapağı çok güzel."
+  },
+  "kid_books_stories.s2_7": {
+    "text": "Birdenbire kapı açıldı ve ışık söndü."
+  },
+  "kid_books_stories.s2_8": {
+    "text": "Kitap ayracım son iki sayfanın arasında."
+  },
+  "kid_books_stories.s3_1": {
+    "text": "Hikâye o kadar heyecanlıydı ki kitabı bir akşamda bitirdim."
+  },
+  "kid_books_stories.s3_2": {
+    "text": "Hikâyenin başında casus önemli bir mektubu kaybeder."
+  },
+  "kid_books_stories.s3_3": {
+    "text": "Bu kitaptaki resimler ünlü bir sanatçı tarafından yapılmış."
+  },
+  "kid_books_stories.s3_4": {
+    "text": "Fabllarda hayvanlar insanlar gibi konuşur ve bize önemli bir şey öğretir."
+  },
+  "kid_books_stories.s3_5": {
+    "text": "Yeri iyi anlatırsan okur onu zihninde görebilir."
+  },
+  "kid_books_stories.s3_6": {
+    "text": "Çocuklar tuzağı buldu ama mağaradan kaçamadılar."
+  },
+  "kid_books_stories.s3_7": {
+    "text": "Hayaletlere inanmam ama korkutucu hikâyelere bayılırım."
+  },
+  "kid_books_stories.s3_8": {
+    "text": "Sonunda kahraman eve döndü ve bütün köy mutlu oldu."
+  },
+  "kid_science.s1_1": {
+    "text": "Su bir sıvıdır."
+  },
+  "kid_science.s1_2": {
+    "text": "Taş hızla batar."
+  },
+  "kid_science.s1_3": {
+    "text": "Hava görünmezdir."
+  },
+  "kid_science.s1_4": {
+    "text": "Su sıfır derecede donar."
+  },
+  "kid_science.s1_5": {
+    "text": "Balinalar memelidir."
+  },
+  "kid_science.s1_6": {
+    "text": "Mıknatıs çiviyi çeker."
+  },
+  "kid_science.s1_7": {
+    "text": "Karıncaları gözlemliyoruz."
+  },
+  "kid_science.s1_8": {
+    "text": "Yılanlar sürüngendir."
+  },
+  "kid_science.s2_1": {
+    "text": "Yanardağ patladı ve lav çok sıcaktı."
+  },
+  "kid_science.s2_2": {
+    "text": "Kayada bir balık fosili bulduk."
+  },
+  "kid_science.s2_3": {
+    "text": "Gölgelerimiz akşamları uzundur."
+  },
+  "kid_science.s2_4": {
+    "text": "Mikroskopla küçük hücreleri görebilirsin."
+  },
+  "kid_science.s2_5": {
+    "text": "Civciv üç hafta sonra yumurtadan çıkar."
+  },
+  "kid_science.s2_6": {
+    "text": "Deney sırasında koruyucu gözlüğünü tak."
+  },
+  "kid_science.s2_7": {
+    "text": "Işığın hızı sesten daha yüksektir."
+  },
+  "kid_science.s2_8": {
+    "text": "Su kaynayınca buhar çıkar."
+  },
+  "kid_science.s3_1": {
+    "text": "Buzu ısıtınca erir ve suya dönüşür."
+  },
+  "kid_science.s3_2": {
+    "text": "Bukalemun kamuflaj kullanır, bu yüzden avı onu göremez."
+  },
+  "kid_science.s3_3": {
+    "text": "Ayın ışığı yoktur, güneşin ışığını yansıtır."
+  },
+  "kid_science.s3_4": {
+    "text": "Tahta sudan hafif olduğu için suda yüzer."
+  },
+  "kid_science.s3_5": {
+    "text": "Besin zincirinde büyük balık küçük balığı yer."
+  },
+  "kid_science.s3_6": {
+    "text": "Suyun sıcaklığını ölçtükten sonra sonuçları yazarız."
+  },
+  "kid_science.s3_7": {
+    "text": "Kurbağalar amfibidir, bu yüzden suda da karada da yaşayabilirler."
+  },
+  "kid_science.s3_8": {
+    "text": "Bilim insanları henüz keşfetmediğimiz milyonlarca tür olduğunu düşünüyor."
+  },
+  "kid_actions_2.s1_1": {
+    "text": "Montunu giy."
+  },
+  "kid_actions_2.s1_2": {
+    "text": "Telefonumu düşürdüm."
+  },
+  "kid_actions_2.s1_3": {
+    "text": "Ayakkabılarını bağladı."
+  },
+  "kid_actions_2.s1_4": {
+    "text": "Biri kapıyı çalıyor."
+  },
+  "kid_actions_2.s1_5": {
+    "text": "Kırmızı düğmeye bas."
+  },
+  "kid_actions_2.s1_6": {
+    "text": "O kâğıdı yırttı."
+  },
+  "kid_actions_2.s1_7": {
+    "text": "Çabuk geri gel!"
+  },
+  "kid_actions_2.s1_8": {
+    "text": "Fırına dokunma."
+  },
+  "kid_actions_2.s2_1": {
+    "text": "Öbür eldivenimi arıyorum."
+  },
+  "kid_actions_2.s2_2": {
+    "text": "Bir sonraki durakta otobüsten iniyoruz."
+  },
+  "kid_actions_2.s2_3": {
+    "text": "Buzda kaydı ve düştü."
+  },
+  "kid_actions_2.s2_4": {
+    "text": "Hafta sonları kedimize teyzem bakar."
+  },
+  "kid_actions_2.s2_5": {
+    "text": "Sınıfı parti için süsledik."
+  },
+  "kid_actions_2.s2_6": {
+    "text": "Lütfen oyuncaklarını yerden topla."
+  },
+  "kid_actions_2.s2_7": {
+    "text": "Yeni elbisesine portakal suyu döktü."
+  },
+  "kid_actions_2.s2_8": {
+    "text": "Bir gün pilot olmak istiyorum."
+  },
+  "kid_actions_2.s3_1": {
+    "text": "Zil çalınca herkes ayağa kalkıp bahçeye çıkar."
+  },
+  "kid_actions_2.s3_2": {
+    "text": "Kavanozu açmaya çalıştım ama yeterince güçlü değildim."
+  },
+  "kid_actions_2.s3_3": {
+    "text": "Annem cumartesi geceleri geç yatmama izin verir."
+  },
+  "kid_actions_2.s3_4": {
+    "text": "Misafirler evimize gelmeden önce her şeyi hazırladık."
+  },
+  "kid_actions_2.s3_5": {
+    "text": "Arkasında garip bir ses duyduğu için döndü."
+  },
+  "kid_actions_2.s3_6": {
+    "text": "Bütün adımları tamamlarsan altın bir yıldız kazanacaksın."
+  },
+  "kid_actions_2.s3_7": {
+    "text": "Üç portakal sıktı ve bana bir bardak taze meyve suyu verdi."
+  },
+  "kid_actions_2.s3_8": {
+    "text": "Hava çok güzel olduğu için eve yürümeye karar verdik."
+  },
+  "kid_describing_2.s1_1": {
+    "text": "Yer kaygan."
+  },
+  "kid_describing_2.s1_2": {
+    "text": "Fikrin inanılmaz."
+  },
+  "kid_describing_2.s1_3": {
+    "text": "Masa yuvarlak."
+  },
+  "kid_describing_2.s1_4": {
+    "text": "Bu mantar zehirli mi?"
+  },
+  "kid_describing_2.s1_5": {
+    "text": "Yatağım rahat."
+  },
+  "kid_describing_2.s1_6": {
+    "text": "Yapıştırıcı yapışkan."
+  },
+  "kid_describing_2.s1_7": {
+    "text": "Bir parça eksik."
+  },
+  "kid_describing_2.s1_8": {
+    "text": "Hiçbir şey imkânsız değildir."
+  },
+  "kid_describing_2.s2_1": {
+    "text": "İkizler aynı görünüyor ama çok farklılar."
+  },
+  "kid_describing_2.s2_2": {
+    "text": "Pazar kurulduğu gün sokaklar kalabalıktır."
+  },
+  "kid_describing_2.s2_3": {
+    "text": "Vahşi bir hayvan iyi bir evcil hayvan değildir."
+  },
+  "kid_describing_2.s2_4": {
+    "text": "Bu harita yolculuğumuz için faydalı."
+  },
+  "kid_describing_2.s2_5": {
+    "text": "Taş pürüzsüz ve parlak."
+  },
+  "kid_describing_2.s2_6": {
+    "text": "Bozuk bisikletim garajda."
+  },
+  "kid_describing_2.s2_7": {
+    "text": "Yeni öğrencilere her zaman yardımseverdir."
+  },
+  "kid_describing_2.s2_8": {
+    "text": "Eski ahşap köprü güvenli değil."
+  },
+  "kid_describing_2.s3_1": {
+    "text": "Fil, uzun yürüyüşten sonra güçsüz ve yorgun görünüyordu."
+  },
+  "kid_describing_2.s3_2": {
+    "text": "Sorular o kadar basitti ki herkes erken bitirdi."
+  },
+  "kid_describing_2.s3_3": {
+    "text": "Ayakkabılarım seninkilere benziyor ama benimkiler biraz daha büyük."
+  },
+  "kid_describing_2.s3_4": {
+    "text": "Bıçağa dikkat et, çünkü çok keskin."
+  },
+  "kid_describing_2.s3_5": {
+    "text": "Bu, bütün evdeki en rahat sandalye."
+  },
+  "kid_describing_2.s3_6": {
+    "text": "Bazı yılanlar zehirlidir ama çoğu zararsızdır."
+  },
+  "kid_describing_2.s3_7": {
+    "text": "Dikkatsizdi ve yeni ceketini otobüste unuttu."
+  },
+  "kid_describing_2.s3_8": {
+    "text": "Kale çok eski ama etrafındaki evler modern."
+  },
+  "kid_work_city.s1_1": {
+    "text": "Belediye başkanı belediye binasında çalışır."
+  },
+  "kid_work_city.s1_2": {
+    "text": "Babam elektrikçi."
+  },
+  "kid_work_city.s1_3": {
+    "text": "Vinç çok yüksek."
+  },
+  "kid_work_city.s1_4": {
+    "text": "Kaldırımda yürü."
+  },
+  "kid_work_city.s1_5": {
+    "text": "Cerrah çok yorgun."
+  },
+  "kid_work_city.s1_6": {
+    "text": "Adresin ne?"
+  },
+  "kid_work_city.s1_7": {
+    "text": "Aktör ünlü."
+  },
+  "kid_work_city.s1_8": {
+    "text": "Bir siren duyuyorum."
+  },
+  "kid_work_city.s2_1": {
+    "text": "Mimar yeni bir okulun planlarını çiziyor."
+  },
+  "kid_work_city.s2_2": {
+    "text": "Tesisatçı mutfağımızdaki boruları tamir ediyor."
+  },
+  "kid_work_city.s2_3": {
+    "text": "Apartmanımızın sekiz katı var."
+  },
+  "kid_work_city.s2_4": {
+    "text": "Caddeyi geçmek için her zaman yaya geçidini kullan."
+  },
+  "kid_work_city.s2_5": {
+    "text": "Muhabir belediye başkanına üç soru sordu."
+  },
+  "kid_work_city.s2_6": {
+    "text": "Gökdelen eski kuleden daha uzun."
+  },
+  "kid_work_city.s2_7": {
+    "text": "Annemin bugün önemli bir toplantısı var."
+  },
+  "kid_work_city.s2_8": {
+    "text": "Meydanda büyük bir fıskiye var."
+  },
+  "kid_work_city.s3_1": {
+    "text": "Yazılımcı, çocukların matematik öğrenmesine yardım eden bir oyun yazdı."
+  },
+  "kid_work_city.s3_2": {
+    "text": "Acil bir durumda sakin kalmalı ve yardım çağırmalısın."
+  },
+  "kid_work_city.s3_3": {
+    "text": "Şantiye tehlikeli olduğu için işçiler kask takar."
+  },
+  "kid_work_city.s3_4": {
+    "text": "Şehir merkezindeki bir şirkette gazeteci olarak çalışıyor."
+  },
+  "kid_work_city.s3_5": {
+    "text": "Kurtarma ekibi kayıp yürüyüşçüleri gün batımından önce dağlarda buldu."
+  },
+  "kid_work_city.s3_6": {
+    "text": "Amcam kamyon sürüyor, bu yüzden sık sık evden uzakta oluyor."
+  },
+  "kid_work_city.s3_7": {
+    "text": "Yönetmen yeni filmi için okulumuzdan iki çocuk seçti."
+  },
+  "kid_work_city.s3_8": {
+    "text": "Büyüyünce köprüler ve yüksek binalar tasarlamak istiyorum."
   }
 }

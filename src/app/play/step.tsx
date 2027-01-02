@@ -363,7 +363,7 @@ function Step(props: StepProps) {
     setTypingResult(null);
     setMissed(false);
     if (isOutOfHearts(session)) {
-      recordFailedStep({ profileId, courseId, progress, current });
+      recordFailedStep({ profileId, courseId, profileType, progress, current });
       setPhase('outOfHearts');
       return;
     }

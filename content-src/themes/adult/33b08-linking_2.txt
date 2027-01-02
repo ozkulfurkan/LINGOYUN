@@ -1,0 +1,76 @@
+@theme adult.linking_2
+@title linking_2
+@band B1
+
+@words
+@kind word adverb
+linking_2.despite|despite|in spite of|-e rağmen|
+linking_2.because_of|because of||yüzünden|
+linking_2.due_to|due to||nedeniyle|-den dolayı
+linking_2.as_soon_as|as soon as||-er -mez|olur olmaz
+linking_2.unless|unless||-medikçe|-mezse
+linking_2.as_long_as|as long as||-dığı sürece|
+linking_2.in_case|in case||-ması ihtimaline karşı|belki diye
+linking_2.even_if|even if||-se bile|
+linking_2.instead_of|instead of||yerine|
+linking_2.besides|besides||ayrıca|üstelik
+linking_2.in_addition|in addition||buna ek olarak|ayrıca
+linking_2.as_well_as|as well as||-in yanı sıra|hem de
+linking_2.except|except||hariç|dışında
+linking_2.otherwise|otherwise||aksi takdirde|yoksa
+linking_2.as_a_result|as a result||sonuç olarak|
+linking_2.for_this_reason|for this reason||bu nedenle|bu sebeple
+linking_2.in_order_to|in order to||-mek için|amacıyla
+linking_2.so_that|so that||-sın diye|böylece
+linking_2.meanwhile|meanwhile||bu arada|
+linking_2.eventually|eventually||sonunda|en sonunda
+linking_2.immediately|immediately||hemen|derhâl
+linking_2.gradually|gradually||yavaş yavaş|giderek
+linking_2.occasionally|occasionally||ara sıra|bazen
+linking_2.frequently|frequently||sık sık|sıklıkla
+linking_2.constantly|constantly||sürekli|durmadan
+linking_2.lately|lately||son zamanlarda|
+linking_2.nowadays|nowadays||günümüzde|bugünlerde
+linking_2.previously|previously||daha önce|önceden
+linking_2.at_first|at first||ilk başta|başta
+linking_2.in_the_meantime|in the meantime||bu süre içinde|bu arada
+linking_2.from_now_on|from now on||bundan sonra|artık
+linking_2.so_far|so far||şimdiye kadar|şu ana kadar
+linking_2.ever_since|ever since||o zamandan beri|
+linking_2.by_then|by then||o zamana kadar|
+linking_2.at_the_same_time|at the same time||aynı zamanda|aynı anda
+linking_2.one_by_one|one by one||birer birer|teker teker
+linking_2.on_purpose|on purpose||kasten|bilerek
+linking_2.by_accident|by accident||kazara|yanlışlıkla
+linking_2.by_chance|by chance||tesadüfen|şans eseri
+linking_2.as_if|as if||sanki|-mış gibi
+
+@sentences 1
+linking_2.s1_1|I did it by accident.|By accident I did it.|Bunu kazara yaptım.|
+linking_2.s1_2|Unfortunately, the shop was closed.||Maalesef dükkân kapalıydı.|
+linking_2.s1_3|I can hardly hear you.||Seni zar zor duyuyorum.|
+linking_2.s1_4|So far, everything is fine.|Everything is fine so far.|Şu ana kadar her şey yolunda.|
+linking_2.s1_5|She came in spite of the rain.|In spite of the rain she came.|Yağmura rağmen geldi.|
+linking_2.s1_6|He speaks as if he knows everything.||Her şeyi biliyormuş gibi konuşuyor.|
+linking_2.s1_7|From now on, I will save money.|I will save money from now on.|Bundan sonra para biriktireceğim.|
+linking_2.s1_8|They left the room one by one.|One by one they left the room.|Odadan birer birer çıktılar.|
+
+@sentences 2
+linking_2.s2_1|The match was canceled due to bad weather.|Due to bad weather the match was canceled.|Maç kötü hava nedeniyle iptal edildi.|
+linking_2.s2_2|Take an umbrella in case it rains.|In case it rains take an umbrella.|Belki yağmur yağar diye yanına şemsiye al.|
+linking_2.s2_3|You can stay here as long as you want.|As long as you want you can stay here.|İstediğin sürece burada kalabilirsin.|
+linking_2.s2_4|I will call you as soon as I arrive.|As soon as I arrive I will call you.|Varır varmaz seni arayacağım.|
+linking_2.s2_5|We took the train instead of driving.|Instead of driving we took the train.|Araba kullanmak yerine trene bindik.|
+linking_2.s2_6|Everyone was on time except my brother.|Except my brother everyone was on time.|Erkek kardeşim hariç herkes zamanında geldi.|
+linking_2.s2_7|Hurry up, otherwise we will miss the bus.||Acele et, yoksa otobüsü kaçıracağız.|
+linking_2.s2_8|I met an old friend by chance yesterday.|Yesterday I met an old friend by chance.|Dün tesadüfen eski bir arkadaşıma rastladım.|
+
+@sentences 3
+linking_2.s3_1|Unless you start studying now, you will not be able to pass the exam in June.|You will not be able to pass the exam in June unless you start studying now.|Şimdi çalışmaya başlamazsan haziranda sınavı geçemeyeceksin.|
+linking_2.s3_2|Even though he had lived there for ten years, he could hardly speak the language.|He could hardly speak the language even though he had lived there for ten years.|Orada on yıl yaşamış olmasına rağmen dili neredeyse hiç konuşamıyordu.|
+linking_2.s3_3|At first I did not like the city, but I gradually fell in love with it.||İlk başta şehri sevmedim ama yavaş yavaş ona âşık oldum.|
+linking_2.s3_4|She speaks slowly and clearly so that even beginners can understand what she is saying.||Yeni başlayanlar bile ne dediğini anlayabilsin diye yavaş ve net konuşur.|
+linking_2.s3_5|The factory closed and, as a result, more than two hundred people lost their jobs.||Fabrika kapandı ve sonuç olarak iki yüzden fazla kişi işini kaybetti.|
+linking_2.s3_6|I will make dinner, and in the meantime you can set the table and open the window.||Ben yemeği hazırlarım, sen de bu arada sofrayı kurup pencereyi açabilirsin.|
+linking_2.s3_7|Nowadays people rarely write letters by hand, except perhaps on very special occasions.||Günümüzde insanlar, belki çok özel günler dışında, nadiren elle mektup yazıyor.|
+linking_2.s3_8|We have been best friends ever since we met on the first day of primary school.|Ever since we met on the first day of primary school we have been best friends.|İlkokulun ilk gününde tanıştığımızdan beri en yakın arkadaşız.|

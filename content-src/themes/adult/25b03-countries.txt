@@ -1,0 +1,90 @@
+@theme adult.countries
+@title countries
+@band A2
+
+@words
+@kind word noun
+kid_world_countries.germany|Germany||Almanya|
+@kind word noun
+kid_world_countries.france|France||Fransa|
+@kind word noun
+kid_world_countries.italy|Italy||İtalya|
+@kind word noun
+kid_world_countries.spain|Spain||İspanya|
+@kind word noun
+kid_world_countries.greece|Greece||Yunanistan|
+countries.netherlands|Netherlands|the Netherlands|Hollanda|
+@kind word noun
+kid_world_countries.japan|Japan||Japonya|
+@kind word noun
+kid_world_countries.china|China||Çin|
+@kind word noun
+kid_world_countries.india|India||Hindistan|
+@kind word noun
+kid_world_countries.egypt|Egypt||Mısır|
+@kind word noun
+kid_world_countries.russia|Russia||Rusya|
+countries.the_united_states|the United States|United States|Amerika Birleşik Devletleri|
+countries.the_united_kingdom|the United Kingdom|United Kingdom|Birleşik Krallık|
+countries.turkish|Turkish||Türkçe|
+countries.german|German||Almanca|
+countries.french|French||Fransızca|
+countries.spanish|Spanish||İspanyolca|
+countries.arabic|Arabic||Arapça|
+countries.chinese|Chinese||Çince|
+@kind word noun
+kid_travel.europe|Europe||Avrupa|
+@kind word noun
+kid_travel.asia|Asia||Asya|
+@kind word noun
+kid_travel.africa|Africa||Afrika|
+countries.america|America||Amerika|
+@kind word noun
+kid_travel.continent|continent||kıta|
+@kind word noun
+kid_world_countries.capital|capital||başkent|
+@kind word noun
+kid_world_countries.flag|flag||bayrak|
+@kind word noun
+kid_world_countries.nation|nation||ulus|millet
+@kind word noun
+kid_world_countries.culture|culture||kültür|
+countries.foreigner|foreigner||yabancı|
+@kind word noun
+kid_world_countries.population|population||nüfus|
+countries.accent|accent||aksan|şive
+countries.custom|custom||gelenek|âdet
+countries.nationality|nationality||uyruk|milliyet
+@kind word noun
+kid_world_countries.president|president||cumhurbaşkanı|başkan
+countries.minister|minister||bakan|
+@kind word noun
+kid_fairy_tales.king|king||kral|
+@kind word noun
+kid_fairy_tales.queen|queen||kraliçe|
+@kind word noun
+kid_world_countries.peace|peace||barış|
+@kind word noun
+kid_world_countries.war|war||savaş|
+@kind word noun
+kid_world_countries.church|church||kilise|
+
+@sentences 1
+countries.s1_1|She speaks Spanish and French.|She speaks French and Spanish.|O İspanyolca ve Fransızca konuşur.|
+countries.s1_2|What is your nationality?||Uyruğunuz nedir?|
+countries.s1_3|The capital of Japan is Tokyo.|Tokyo is the capital of Japan.|Japonya'nın başkenti Tokyo'dur.|
+countries.s1_4|He has a German accent.||Onun Alman aksanı var.|
+countries.s1_5|They want peace, not war.||Onlar savaş değil, barış istiyor.|
+countries.s1_6|The palace is open today.|Today the palace is open.|Saray bugün açık.|
+countries.s1_7|I have never been to Africa.||Hiç Afrika'ya gitmedim.|
+countries.s1_8|This is an old custom.||Bu eski bir gelenek.|
+
+@sentences 2
+countries.s2_1|Istanbul is the only city on two continents.||İstanbul iki kıta üzerindeki tek şehirdir.|
+countries.s2_2|The population of China is more than one billion.||Çin'in nüfusu bir milyardan fazla.|
+countries.s2_3|My cousin moved from Turkey to the Netherlands last year.|Last year my cousin moved from Turkey to the Netherlands.|Kuzenim geçen yıl Türkiye'den Hollanda'ya taşındı.|
+countries.s2_4|We visited a castle and two churches in Spain.|In Spain we visited a castle and two churches.|İspanya'da bir kaleyi ve iki kiliseyi ziyaret ettik.|
+countries.s2_5|Foreigners need a visa to enter this country.||Yabancıların bu ülkeye girmek için vizeye ihtiyacı var.|
+countries.s2_6|The president will meet the king next week.|Next week the president will meet the king.|Cumhurbaşkanı gelecek hafta kralla görüşecek.|
+countries.s2_7|Arabic is written from right to left.||Arapça sağdan sola yazılır.|
+countries.s2_8|I love learning about other cultures and languages.|I love learning about other languages and cultures.|Diğer kültürler ve diller hakkında bir şeyler öğrenmeyi çok seviyorum.|

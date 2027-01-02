@@ -1,0 +1,87 @@
+@theme adult.sports_fitness
+@title sports_fitness
+@band B1
+
+@words
+@kind word noun
+sports_fitness.athlete|athlete||sporcu|atlet
+sports_fitness.opponent|opponent||rakip|
+sports_fitness.tournament|tournament||turnuva|
+sports_fitness.league|league||lig|
+sports_fitness.championship|championship||şampiyona|
+sports_fitness.final|final||final|
+sports_fitness.defeat|defeat||yenilgi|mağlubiyet
+sports_fitness.victory|victory||zafer|galibiyet
+sports_fitness.record|record||rekor|
+sports_fitness.penalty|penalty||penaltı|ceza
+sports_fitness.foul|foul||faul|
+sports_fitness.offside|offside||ofsayt|
+sports_fitness.substitute|substitute||yedek oyuncu|
+sports_fitness.halftime|halftime||devre arası|
+@kind phrase
+sports_fitness.extra_time|extra time|overtime|uzatma|uzatma dakikaları
+@kind word noun
+sports_fitness.spectator|spectator||seyirci|
+sports_fitness.crowd|crowd||kalabalık|seyirci
+@kind word verb
+sports_fitness.cheer|cheer||tezahürat yapmak|
+@kind phrase
+sports_fitness.training_session|training session||antrenman|
+sports_fitness.personal_trainer|personal trainer||özel antrenör|kişisel antrenör
+sports_fitness.gym_membership|gym membership||spor salonu üyeliği|
+@kind word verb
+sports_fitness.stretch|stretch||esneme hareketi yapmak|gerinmek
+@kind word noun
+sports_fitness.push_up|push-up||şınav|
+sports_fitness.sit_up|sit-up||mekik|
+sports_fitness.weightlifting|weightlifting||halter|ağırlık kaldırma
+sports_fitness.jogging|jogging||hafif koşu|koşu
+sports_fitness.sprint|sprint||depar|kısa mesafe koşusu
+sports_fitness.marathon|marathon||maraton|
+sports_fitness.treadmill|treadmill||koşu bandı|
+sports_fitness.yoga|yoga||yoga|
+@kind phrase
+sports_fitness.martial_arts|martial arts||dövüş sanatları|
+@kind word noun
+sports_fitness.fencing|fencing||eskrim|
+sports_fitness.rowing|rowing||kürek sporu|kürek
+sports_fitness.stamina|stamina||dayanıklılık|kondisyon
+@kind phrase
+sports_fitness.in_shape|in shape||formda|
+sports_fitness.out_of_shape|out of shape||formsuz|formdan düşmüş
+@kind word verb
+sports_fitness.lose_weight|lose weight||kilo vermek|
+sports_fitness.gain_weight|gain weight||kilo almak|
+@kind word noun
+sports_fitness.diet|diet||diyet|
+sports_fitness.calorie|calorie||kalori|
+
+@sentences 1
+sports_fitness.s1_1|The match ended in a draw.||Maç berabere bitti.|
+sports_fitness.s1_2|She broke the world record.||O dünya rekorunu kırdı.|
+sports_fitness.s1_3|I am totally out of shape.||Tamamen formdan düştüm.|
+sports_fitness.s1_4|They beat us three to one.||Bizi üçe bir yendiler.|
+sports_fitness.s1_5|He does fifty push-ups daily.||Günde elli şınav çekiyor.|
+sports_fitness.s1_6|The crowd went crazy.||Kalabalık çıldırdı.|
+sports_fitness.s1_7|My legs are sore today.|Today my legs are sore.|Bugün bacaklarım ağrıyor.|
+sports_fitness.s1_8|Yoga helps me relax.||Yoga rahatlamama yardım ediyor.|
+
+@sentences 2
+sports_fitness.s2_1|I pulled a muscle in my leg during the training session.|During the training session I pulled a muscle in my leg.|Antrenman sırasında bacağımda bir kasımı zorladım.|
+sports_fitness.s2_2|The referee gave a penalty in the last minute.|In the last minute the referee gave a penalty.|Hakem son dakikada penaltı verdi.|
+sports_fitness.s2_3|She is preparing for her first marathon in October.||Ekimdeki ilk maratonuna hazırlanıyor.|
+sports_fitness.s2_4|My gym membership is too expensive, so I go jogging instead.||Spor salonu üyeliğim çok pahalı, o yüzden onun yerine koşuya çıkıyorum.|
+sports_fitness.s2_5|He lost weight by eating fewer calories.|By eating fewer calories he lost weight.|Daha az kalori alarak kilo verdi.|
+sports_fitness.s2_6|Our team needs one more victory to win the league.|To win the league our team needs one more victory.|Takımımızın ligi kazanmak için bir galibiyete daha ihtiyacı var.|
+sports_fitness.s2_7|Drink enough water or you will get dehydrated.||Yeterince su iç, yoksa susuz kalırsın.|
+sports_fitness.s2_8|Athletes from eighty countries took part in the tournament.||Turnuvaya seksen ülkeden sporcu katıldı.|
+
+@sentences 3
+sports_fitness.s3_1|Although they were losing at halftime, they came back and won the final in extra time.|They came back and won the final in extra time although they were losing at halftime.|Devre arasında yenik olmalarına rağmen geri döndüler ve finali uzatmalarda kazandılar.|
+sports_fitness.s3_2|My personal trainer told me to stretch before and after every workout to avoid injuries.||Özel antrenörüm, sakatlanmamak için her antrenmandan önce ve sonra esneme hareketi yapmamı söyledi.|
+sports_fitness.s3_3|Winning is important, but good sportsmanship means respecting your opponent even after a defeat.||Kazanmak önemlidir ama gerçek sportmenlik, yenildikten sonra bile rakibine saygı göstermektir.|
+sports_fitness.s3_4|She had never tried martial arts before, but she decided to give it a try at forty.||Daha önce dövüş sanatlarını hiç denememişti ama kırk yaşında bir denemeye karar verdi.|
+sports_fitness.s3_5|The substitute scored two goals in ten minutes and became the hero of the championship.||Yedek oyuncu on dakikada iki gol attı ve şampiyonanın kahramanı oldu.|
+sports_fitness.s3_6|If you want to build up your stamina, you should start slowly and train regularly.|You should start slowly and train regularly if you want to build up your stamina.|Kondisyonunu geliştirmek istiyorsan yavaş başlamalı ve düzenli antrenman yapmalısın.|
+sports_fitness.s3_7|More than fifty thousand spectators cheered when the home team scored in the last second.|When the home team scored in the last second more than fifty thousand spectators cheered.|Ev sahibi takım son saniyede gol atınca elli binden fazla seyirci tezahürat yaptı.|
+sports_fitness.s3_8|Doctors say that walking for half an hour every day is better than one hard workout a week.||Doktorlar, her gün yarım saat yürümenin haftada bir yapılan ağır bir antrenmandan daha iyi olduğunu söylüyor.|

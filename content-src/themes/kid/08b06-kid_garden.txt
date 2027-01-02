@@ -1,0 +1,78 @@
+@theme kid.kid_garden
+@title kid_garden
+@band L1
+
+@words
+@kind word noun
+kid_garden.soil|soil||toprak|
+kid_garden.hose|hose||hortum|
+@kind phrase
+kid_garden.watering_can|watering can||sulama kabı|süzgeçli kova
+@kind word noun
+kid_garden.rake|rake||tırmık|
+kid_garden.fence|fence||çit|
+travel.gate # gate = biniş kapısı
+kid_garden.bench|bench||bank|
+kid_garden.rose|rose||gül|
+kid_garden.tulip|tulip||lale|
+kid_garden.daisy|daisy||papatya|
+kid_garden.sunflower|sunflower||ayçiçeği|
+kid_garden.ivy|ivy||sarmaşık|
+kid_garden.weed|weed||yabani ot|ot
+@kind phrase
+kid_garden.pumpkin_seed|pumpkin seed||kabak çekirdeği|
+kid_garden.vegetable_garden|vegetable garden||sebze bahçesi|
+@kind word noun
+kid_garden.greenhouse|greenhouse||sera|
+kid_garden.wheelbarrow|wheelbarrow||el arabası|
+kid_garden.flowerpot|flowerpot||saksı|
+kid_garden.stem|stem||sap|gövde
+kid_garden.petal|petal||taç yaprağı|taç yaprak
+@kind word verb
+kid_garden.pick|pick||toplamak|koparmak
+kid_garden.dig|dig||kazmak|
+@kind word noun
+kid_garden.shade|shade||gölge|
+kid_garden.sunlight|sunlight||güneş ışığı|
+kid_garden.stone|stone||taş|
+kid_garden.path|path||yol|patika
+kid_garden.ladder|ladder||merdiven|
+kid_garden.shed|shed||kulübe|baraka
+kid_garden.birdhouse|birdhouse||kuş evi|
+@kind word verb
+kid_garden.hammock|hammock||hamak|
+@kind word noun
+kid_garden.barbecue|barbecue||mangal|
+kid_garden.tent|tent||çadır|
+kid_garden.acorn|acorn||meşe palamudu|
+@kind phrase
+kid_garden.pine_cone|pine cone||kozalak|
+@kind word noun
+kid_garden.puddle|puddle||su birikintisi|
+kid_garden.stick|stick||çubuk|sopa
+kid_garden.log|log||kütük|
+kid_garden.basketful|basketful||sepet dolusu|
+@kind word adjective
+kid_garden.ripe|ripe||olgun|
+@kind word verb
+kid_garden.grow_up|grow up||büyümek|
+
+@sentences 1
+kid_garden.s1_1|The rose is red.||Gül kırmızı.|
+kid_garden.s1_2|We dig in the soil.||Toprağı kazıyoruz.|
+kid_garden.s1_3|I water the plants.||Bitkileri sularım.|
+kid_garden.s1_4|Sit in the shade.||Gölgede otur.|
+kid_garden.s1_5|The tulips are yellow.||Laleler sarı.|
+kid_garden.s1_6|The ladder is tall.||Merdiven uzun.|
+kid_garden.s1_7|Look at the sunflower!||Ayçiçeğine bak!|
+kid_garden.s1_8|The bench is green.||Bank yeşil.|
+
+@sentences 2
+kid_garden.s2_1|My grandfather has roses in his garden.||Büyükbabamın bahçesinde güller var.|
+kid_garden.s2_2|The children jump in the puddles.||Çocuklar su birikintilerinde zıplıyor.|
+kid_garden.s2_3|There is a small birdhouse in the tree.|In the tree there is a small birdhouse.|Ağaçta küçük bir kuş evi var.|
+kid_garden.s2_4|We pick the ripe tomatoes in the morning.|In the morning we pick the ripe tomatoes.|Olgun domatesleri sabah toplarız.|
+kid_garden.s2_5|The squirrel has an acorn in its paws.||Sincabın patilerinde bir meşe palamudu var.|
+kid_garden.s2_6|The path goes to the old gate.||Yol eski kapıya gider.|
+kid_garden.s2_7|The flowers need water and sunlight.|The flowers need sunlight and water.|Çiçeklerin suya ve güneş ışığına ihtiyacı var.|
+kid_garden.s2_8|I am reading a book in the hammock.||Hamakta kitap okuyorum.|

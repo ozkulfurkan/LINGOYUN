@@ -1,0 +1,76 @@
+@theme adult.adjectives_b2
+@title adjectives_b2
+@band B2
+
+@words
+@kind word adjective
+adjectives_b2.astonishing|astonishing||hayret verici|şaşırtıcı
+adjectives_b2.breathtaking|breathtaking||nefes kesici|
+adjectives_b2.dreadful|dreadful||berbat|korkunç
+adjectives_b2.exceptional|exceptional||olağanüstü|istisnai
+adjectives_b2.fierce|fierce||şiddetli|azılı
+adjectives_b2.genuine|genuine||gerçek|samimi
+adjectives_b2.gorgeous|gorgeous||muhteşem|çok güzel
+adjectives_b2.hilarious|hilarious||çok komik|gülmekten kırıp geçiren
+adjectives_b2.hostile|hostile||düşmanca|düşman
+adjectives_b2.inadequate|inadequate||yetersiz|
+adjectives_b2.inevitable|inevitable||kaçınılmaz|
+adjectives_b2.inferior|inferior||aşağı|daha düşük nitelikli
+adjectives_b2.superior|superior||üstün|
+adjectives_b2.keen|keen||istekli|hevesli
+adjectives_b2.legitimate|legitimate||meşru|geçerli
+adjectives_b2.minor|minor||önemsiz|küçük
+adjectives_b2.major|major||büyük|önemli
+adjectives_b2.neutral|neutral||tarafsız|nötr
+adjectives_b2.odd|odd||tuhaf|garip
+adjectives_b2.persistent|persistent||ısrarcı|inatçı
+adjectives_b2.profound|profound||derin|köklü
+adjectives_b2.reasonable|reasonable||makul|
+adjectives_b2.remarkable|remarkable||dikkat çekici|kayda değer
+adjectives_b2.ridiculous|ridiculous||gülünç|saçma
+adjectives_b2.rigid|rigid||katı|esnemez
+adjectives_b2.rural|rural||kırsal|
+adjectives_b2.urban|urban||kentsel|
+adjectives_b2.severe|severe||ağır|ciddi
+adjectives_b2.spontaneous|spontaneous||anlık|içinden geldiği gibi
+adjectives_b2.stable|stable||istikrarlı|sabit
+adjectives_b2.striking|striking||çarpıcı|
+adjectives_b2.thorough|thorough||titiz|kapsamlı
+adjectives_b2.tough|tough||zorlu|dayanıklı
+adjectives_b2.unbearable|unbearable||dayanılmaz|çekilmez
+adjectives_b2.unique|unique||eşsiz|benzersiz
+adjectives_b2.vague|vague||belirsiz|muğlak
+adjectives_b2.vast|vast||uçsuz bucaksız|engin
+adjectives_b2.vital|vital||hayati|çok önemli
+adjectives_b2.vivid|vivid||canlı|capcanlı
+adjectives_b2.widespread|widespread||yaygın|
+
+@sentences 1
+adjectives_b2.s1_1|The view was breathtaking.||Manzara nefes kesiciydi.|
+adjectives_b2.s1_2|That excuse is ridiculous.||O bahane gülünç.|
+adjectives_b2.s1_3|The heat was unbearable.||Sıcak dayanılmazdı.|
+adjectives_b2.s1_4|His story was hilarious.||Anlattığı hikâye çok komikti.|
+adjectives_b2.s1_5|Change is inevitable.||Değişim kaçınılmazdır.|
+adjectives_b2.s1_6|We had a minor problem.||Ufak bir sorunumuz oldu.|
+adjectives_b2.s1_7|She gave a vague answer.||Belirsiz bir cevap verdi.|
+adjectives_b2.s1_8|Every snowflake is unique.||Her kar tanesi eşsizdir.|
+
+@sentences 2
+adjectives_b2.s2_1|The price seems reasonable for such an outstanding hotel.|For such an outstanding hotel the price seems reasonable.|Bu kadar üstün bir otel için fiyat makul görünüyor.|
+adjectives_b2.s2_2|There was an awkward silence after his question.|After his question there was an awkward silence.|Onun sorusundan sonra tuhaf bir sessizlik oldu.|
+adjectives_b2.s2_3|The doctors did a thorough examination before the operation.|Before the operation the doctors did a thorough examination.|Doktorlar ameliyattan önce kapsamlı bir muayene yaptı.|
+adjectives_b2.s2_4|She still has vivid memories of her first day at school.||Okuldaki ilk gününe dair hâlâ capcanlı anıları var.|
+adjectives_b2.s2_5|Clean water is vital for the health of the village.|For the health of the village clean water is vital.|Temiz su, köyün sağlığı için hayati önem taşıyor.|
+adjectives_b2.s2_6|The two companies are in fierce competition with each other.||İki şirket birbiriyle şiddetli bir rekabet içinde.|
+adjectives_b2.s2_7|He showed a genuine interest in our work.||Çalışmamıza samimi bir ilgi gösterdi.|
+adjectives_b2.s2_8|It was a spontaneous decision, but I do not regret it.||Anlık bir karardı ama pişman değilim.|
+
+@sentences 3
+adjectives_b2.s3_1|Her speech had a profound effect on everyone who had lost a relative in the disaster.||Konuşması, felakette bir yakınını kaybeden herkes üzerinde derin bir etki bıraktı.|
+adjectives_b2.s3_2|Although the work was tough and badly paid, most volunteers said it had been worthwhile.|Most volunteers said it had been worthwhile although the work was tough and badly paid.|İş zorlu ve ücreti düşük olsa da gönüllülerin çoğu buna değdiğini söyledi.|
+adjectives_b2.s3_3|The rules in the old school were so rigid that students were not allowed to laugh in the corridors.||Eski okuldaki kurallar o kadar katıydı ki öğrencilerin koridorlarda gülmesine izin verilmezdi.|
+adjectives_b2.s3_4|The judge is expected to remain neutral and to ignore trivial details during the trial.||Hâkimden dava boyunca tarafsız kalması ve önemsiz ayrıntıları göz ardı etmesi beklenir.|
+adjectives_b2.s3_5|Life in rural areas may look dull to some, but I find the silence of the fields gorgeous.||Kırsalda yaşam bazılarına sıkıcı gelebilir ama ben tarlaların sessizliğini muhteşem buluyorum.|
+adjectives_b2.s3_6|A persistent cough that lasts for more than three weeks should never be treated as a minor issue.||Üç haftadan uzun süren inatçı bir öksürük asla önemsiz bir sorun gibi görülmemelidir.|
+adjectives_b2.s3_7|What makes her paintings so striking is the way she combines delicate lines with bold colors.||Resimlerini bu kadar çarpıcı yapan şey, narin çizgileri cesur renklerle birleştirme biçimidir.|
+adjectives_b2.s3_8|From the top of the hill, you can see a vast forest and the faint lights of the city.|You can see a vast forest and the faint lights of the city from the top of the hill.|Tepeden uçsuz bucaksız bir orman ve şehrin belli belirsiz ışıkları görülür.|

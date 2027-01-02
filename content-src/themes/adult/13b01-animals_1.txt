@@ -1,0 +1,65 @@
+@theme adult.animals_1
+@title animals_1
+@band A1
+
+@words
+animal.lion # lion = aslan
+animal.tiger # tiger = kaplan
+animal.elephant # elephant = fil
+animal.monkey # monkey = maymun
+animal.bear # bear = ayı
+animal.wolf # wolf = kurt
+animal.fox # fox = tilki
+animal.rabbit # rabbit = tavşan
+animal.mouse # mouse = fare
+animal.snake # snake = yılan
+animal.frog # frog = kurbağa
+animal.duck # duck = ördek
+kid_pets_farm.goose # goose = kaz
+kid_pets_farm.turkey # turkey = hindi
+animal.goat # goat = keçi
+animal.donkey # donkey = eşek
+animal.camel # camel = deve
+animal.deer # deer = geyik
+animal.giraffe # giraffe = zürafa
+animal.zebra # zebra = zebra
+animal.kangaroo # kangaroo = kanguru
+animal.crocodile # crocodile = timsah
+animal.shark # shark = köpek balığı
+animal.whale # whale = balina
+animal.dolphin # dolphin = yunus
+animal.octopus # octopus = ahtapot
+animal.crab # crab = yengeç
+animal.turtle # turtle = kaplumbağa
+animal.spider # spider = örümcek
+animal.ant # ant = karınca
+animal.bee # bee = arı
+animal.butterfly # butterfly = kelebek
+animal.eagle # eagle = kartal
+animal.owl # owl = baykuş
+animal.parrot # parrot = papağan
+animal.penguin # penguin = penguen
+animal.squirrel # squirrel = sincap
+animal.hedgehog # hedgehog = kirpi
+kid_pets_farm.pet # pet = evcil hayvan
+kid_pets_farm.tail # tail = kuyruk
+
+@sentences 1
+animals_1.s1_1|The monkey is in the tree.||Maymun ağaçta.|
+animals_1.s1_2|I have two pets.||İki evcil hayvanım var.|
+animals_1.s1_3|Lions eat meat.||Aslanlar et yer.|
+animals_1.s1_4|The bear is very big.||Ayı çok büyük.|
+animals_1.s1_5|Our parrot can speak.||Papağanımız konuşabiliyor.|
+animals_1.s1_6|I am afraid of snakes.||Yılanlardan korkarım.|
+animals_1.s1_7|The turtle is slow.||Kaplumbağa yavaştır.|
+animals_1.s1_8|She has a white rabbit.||Onun beyaz bir tavşanı var.|
+
+@sentences 2
+animals_1.s2_1|We saw a giraffe and two zebras at the zoo.|At the zoo we saw a giraffe and two zebras.|Hayvanat bahçesinde bir zürafa ve iki zebra gördük.|
+animals_1.s2_2|My grandfather has goats and a donkey on his farm.|On his farm my grandfather has goats and a donkey.|Büyükbabamın çiftliğinde keçiler ve bir eşek var.|
+animals_1.s2_3|Whales and dolphins live in the sea.|Dolphins and whales live in the sea.|Balinalar ve yunuslar denizde yaşar.|
+animals_1.s2_4|There is a big spider in the bathroom.|In the bathroom there is a big spider.|Banyoda büyük bir örümcek var.|
+animals_1.s2_5|The squirrel runs up the tree very fast.||Sincap ağaca çok hızlı tırmanıyor.|
+animals_1.s2_6|Bees make honey in spring and summer.|In spring and summer bees make honey.|Arılar ilkbahar ve yaz aylarında bal yapar.|
+animals_1.s2_7|Our kitten sleeps next to the puppy.||Yavru kedimiz yavru köpeğin yanında uyuyor.|
+animals_1.s2_8|You can see penguins and sharks there.|You can see sharks and penguins there.|Orada penguenler ve köpek balıkları görebilirsin.|

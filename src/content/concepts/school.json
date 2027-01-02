@@ -73,7 +73,7 @@
     "id": "school.language",
     "topic": "school",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["noun"]
   },
   {

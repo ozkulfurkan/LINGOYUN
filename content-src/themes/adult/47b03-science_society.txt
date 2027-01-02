@@ -1,0 +1,76 @@
+@theme adult.science_society
+@title science_society
+@band C1
+
+@words
+@kind word noun
+science_society.clinical_trial|clinical trial||klinik deney|klinik araştırma
+science_society.genetic_engineering|genetic engineering||genetik mühendisliği|
+science_society.cloning|cloning||klonlama|
+science_society.stem_cell|stem cell||kök hücre|
+science_society.gene_editing|gene editing||gen düzenleme|
+science_society.pathogen|pathogen||patojen|hastalık yapıcı mikrop
+science_society.mutation|mutation||mutasyon|
+science_society.outbreak|outbreak||salgın|ani salgın
+science_society.herd_immunity|herd immunity||toplum bağışıklığı|sürü bağışıklığı
+science_society.biodiversity|biodiversity||biyoçeşitlilik|
+science_society.ecosystem|ecosystem||ekosistem|
+science_society.deforestation|deforestation||ormansızlaşma|
+science_society.greenhouse_effect|greenhouse effect||sera etkisi|
+science_society.carbon_neutrality|carbon neutrality||karbon nötrlüğü|
+science_society.fossil_fuel|fossil fuel||fosil yakıt|
+science_society.nuclear_power|nuclear power||nükleer enerji|
+science_society.radiation|radiation||radyasyon|
+science_society.semiconductor|semiconductor||yarı iletken|
+science_society.quantum_computing|quantum computing||kuantum bilişim|
+science_society.machine_learning|machine learning||makine öğrenmesi|
+science_society.neural_network|neural network||sinir ağı|yapay sinir ağı
+science_society.data_mining|data mining||veri madenciliği|
+science_society.surveillance|surveillance||gözetim|gözetleme
+science_society.facial_recognition|facial recognition||yüz tanıma|
+science_society.biometrics|biometrics||biyometri|
+science_society.cybersecurity|cybersecurity||siber güvenlik|
+science_society.patent|patent||patent|
+science_society.intellectual_property|intellectual property||fikrî mülkiyet|fikri mülkiyet
+science_society.open_source|open source||açık kaynak|
+science_society.prototype|prototype||prototip|ilk örnek
+science_society.feasibility|feasibility||yapılabilirlik|fizibilite
+science_society.obsolescence|obsolescence||eskime|modası geçme
+science_society.by_product|by-product||yan ürün|
+science_society.trade_off|trade-off||ödünleşme|ödün
+science_society.tipping_point|tipping point||kırılma noktası|dönüm noktası
+science_society.paradigm_shift|paradigm shift||paradigma değişimi|
+science_society.margin_of_error|margin of error||hata payı|
+science_society.control_group|control group||kontrol grubu|
+science_society.double_blind_study|double-blind study||çift kör çalışma|
+science_society.sample_size|sample size||örneklem büyüklüğü|
+
+@sentences 1
+science_society.s1_1|The vaccine is in clinical trials.||Aşı klinik deney aşamasında.|
+science_society.s1_2|We built a working prototype.||Çalışan bir prototip yaptık.|
+science_society.s1_3|Deforestation threatens many species.||Ormansızlaşma birçok türü tehdit ediyor.|
+science_society.s1_4|The sample size was too small.||Örneklem büyüklüğü çok küçüktü.|
+science_society.s1_5|Every technology involves a trade-off.||Her teknoloji bir ödün içerir.|
+science_society.s1_6|They applied for a patent.||Patent başvurusu yaptılar.|
+science_society.s1_7|Nuclear power divides public opinion.||Nükleer enerji kamuoyunu ikiye bölüyor.|
+science_society.s1_8|Misinformation spreads faster than facts.||Yanlış bilgi gerçeklerden daha hızlı yayılır.|
+
+@sentences 2
+science_society.s2_1|The control group received a placebo instead of the drug.|Instead of the drug the control group received a placebo.|Kontrol grubuna ilaç yerine plasebo verildi.|
+science_society.s2_2|Facial recognition at airports raises serious questions about privacy.||Havaalanlarındaki yüz tanıma sistemi mahremiyet konusunda ciddi sorular doğuruyor.|
+science_society.s2_3|Burning fossil fuels strengthens the greenhouse effect.||Fosil yakıt kullanmak sera etkisini güçlendirir.|
+science_society.s2_4|The result falls within the margin of error.||Sonuç hata payı içinde kalıyor.|
+science_society.s2_5|The ethics committee has not approved the experiment yet.||Etik kurul deneyi henüz onaylamadı.|
+science_society.s2_6|Social media can easily become an echo chamber.||Sosyal medya kolayca bir yankı odasına dönüşebilir.|
+science_society.s2_7|The mutation makes the virus more resistant to treatment.||Mutasyon, virüsü tedaviye karşı daha dirençli hâle getiriyor.|
+science_society.s2_8|Poor internet access widens the digital divide between regions.||Yetersiz internet erişimi bölgeler arasındaki dijital uçurumu büyütüyor.|
+
+@sentences 3
+science_society.s3_1|If we lose the bees, the entire ecosystem could reach a tipping point from which it cannot recover.|The entire ecosystem could reach a tipping point from which it cannot recover if we lose the bees.|Arıları kaybedersek bütün ekosistem, geri dönüşü olmayan bir kırılma noktasına gelebilir.|
+science_society.s3_2|Gene editing promises cures for rare diseases, yet it also forces us to ask where the limits should be.||Gen düzenleme nadir hastalıklara çare vaat ediyor ama bizi sınırın nerede olması gerektiğini sormaya da zorluyor.|
+science_society.s3_3|A longitudinal study that followed two thousand families showed how strongly childhood shapes adult health.||İki bin aileyi izleyen uzun süreli bir araştırma, çocukluğun yetişkin sağlığını ne kadar güçlü biçimde şekillendirdiğini gösterdi.|
+science_society.s3_4|Machine learning is only as good as the data behind it, and that data often reflects human prejudice.||Makine öğrenmesi ancak arkasındaki veri kadar iyidir ve o veri çoğu zaman insan önyargısını yansıtır.|
+science_society.s3_5|Critics warn that constant surveillance changes the way people behave, even when they have nothing to hide.||Eleştirmenler, sürekli gözetimin saklayacak bir şeyi olmayan insanların bile davranışını değiştirdiği konusunda uyarıyor.|
+science_society.s3_6|Although the discovery was hailed as a paradigm shift, other laboratories have been unable to repeat the results.|Other laboratories have been unable to repeat the results although the discovery was hailed as a paradigm shift.|Keşif bir paradigma değişimi olarak karşılansa da diğer laboratuvarlar sonuçları tekrarlayamadı.|
+science_society.s3_7|Protecting biodiversity costs money today, but losing it will cost future generations far more.||Biyoçeşitliliği korumak bugün para gerektiriyor ama onu kaybetmek gelecek nesillere çok daha pahalıya mal olacak.|
+science_society.s3_8|The company released its software as open source, hoping that volunteers would improve it faster than its own engineers.||Şirket, gönüllülerin kendi mühendislerinden daha hızlı geliştireceği umuduyla yazılımını açık kaynak olarak yayımladı.|

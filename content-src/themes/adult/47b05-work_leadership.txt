@@ -1,0 +1,76 @@
+@theme adult.work_leadership
+@title work_leadership
+@band C1
+
+@words
+@kind word noun
+work_leadership.leadership|leadership||liderlik|
+work_leadership.strategy|strategy||strateji|
+work_leadership.mission_statement|mission statement||misyon bildirgesi|misyon beyanı
+work_leadership.long_term_vision|long-term vision||uzun vadeli vizyon|
+work_leadership.decision_making|decision-making||karar verme|karar alma
+work_leadership.chain_of_command|chain of command||emir komuta zinciri|
+work_leadership.micromanagement|micromanagement||aşırı denetimci yönetim|mikro yönetim
+work_leadership.succession_plan|succession plan||halef planı|yedekleme planı
+work_leadership.stakeholder|stakeholder||paydaş|
+work_leadership.board_of_directors|board of directors||yönetim kurulu|
+work_leadership.chief_executive|chief executive||genel müdür|icra kurulu başkanı
+work_leadership.acquisition|acquisition||satın alma|devralma
+work_leadership.merger|merger||birleşme|şirket birleşmesi
+work_leadership.takeover|takeover||ele geçirme|devralma
+work_leadership.subsidiary|subsidiary||bağlı şirket|yan kuruluş
+work_leadership.joint_venture|joint venture||ortak girişim|
+work_leadership.competitive_edge|competitive edge||rekabet üstünlüğü|
+work_leadership.niche_market|niche market||niş pazar|
+work_leadership.market_research|market research||pazar araştırması|
+work_leadership.feasibility_study|feasibility study||fizibilite çalışması|yapılabilirlik çalışması
+work_leadership.risk_assessment|risk assessment||risk değerlendirmesi|
+work_leadership.contingency_plan|contingency plan||acil durum planı|yedek plan
+work_leadership.damage_control|damage control||hasar kontrolü|
+work_leadership.benchmark|benchmark||ölçüt|karşılaştırma ölçütü
+work_leadership.turnover|turnover||ciro|personel devir hızı
+work_leadership.overheads|overheads||genel giderler|işletme giderleri
+work_leadership.cash_flow|cash flow||nakit akışı|
+work_leadership.balance_sheet|balance sheet||bilanço|
+work_leadership.net_profit|net profit||net kâr|
+work_leadership.return_on_investment|return on investment||yatırım getirisi|
+work_leadership.shortfall|shortfall||açık|eksik miktar
+work_leadership.downsizing|downsizing||küçülme|küçülmeye gitme
+work_leadership.restructuring|restructuring||yeniden yapılanma|
+work_leadership.severance_pay|severance pay||kıdem tazminatı|
+work_leadership.job_security|job security||iş güvencesi|
+work_leadership.work_life_balance|work-life balance||iş-yaşam dengesi|
+work_leadership.workforce|workforce||iş gücü|işgücü
+work_leadership.headhunter|headhunter||kelle avcısı|yetenek avcısı
+work_leadership.probation_period|probation period||deneme süresi|
+work_leadership.performance_review|performance review||performans değerlendirmesi|
+
+@sentences 1
+work_leadership.s1_1|We need a contingency plan.||Yedek bir plana ihtiyacımız var.|
+work_leadership.s1_2|She has strong leadership skills.||Güçlü liderlik becerileri var.|
+work_leadership.s1_3|The merger was approved yesterday.|Yesterday the merger was approved.|Birleşme dün onaylandı.|
+work_leadership.s1_4|My probation period ends in May.|In May my probation period ends.|Deneme sürem mayısta bitiyor.|
+work_leadership.s1_5|Our overheads are far too high.||İşletme giderlerimiz fazlasıyla yüksek.|
+work_leadership.s1_6|That is a clear conflict of interest.||Bu açık bir çıkar çatışması.|
+work_leadership.s1_7|Cash flow is our biggest problem.|Our biggest problem is cash flow.|Nakit akışı en büyük sorunumuz.|
+work_leadership.s1_8|He works as a headhunter.||O yetenek avcısı olarak çalışıyor.|
+
+@sentences 2
+work_leadership.s2_1|The board of directors will vote on the acquisition tomorrow.|Tomorrow the board of directors will vote on the acquisition.|Yönetim kurulu yarın satın almayı oylayacak.|
+work_leadership.s2_2|Employees value job security more than a high salary.||Çalışanlar iş güvencesine yüksek maaştan daha çok değer veriyor.|
+work_leadership.s2_3|Constructive criticism helps people grow without hurting them.||Yapıcı eleştiri insanları kırmadan gelişmelerine yardım eder.|
+work_leadership.s2_4|A whistleblower revealed that the balance sheet was false.||Bir ihbarcı, bilançonun gerçek dışı olduğunu ortaya çıkardı.|
+work_leadership.s2_5|Their competitive edge comes from excellent market research.||Rekabet üstünlükleri mükemmel pazar araştırmasından geliyor.|
+work_leadership.s2_6|Micromanagement is the fastest way to lose good people.||Aşırı denetimci yönetim, iyi çalışanları kaybetmenin en hızlı yoludur.|
+work_leadership.s2_7|He received generous severance pay after twenty years.|After twenty years he received generous severance pay.|Yirmi yılın ardından cömert bir kıdem tazminatı aldı.|
+work_leadership.s2_8|All stakeholders were invited to the meeting about restructuring.||Yeniden yapılanma toplantısına bütün paydaşlar davet edildi.|
+
+@sentences 3
+work_leadership.s3_1|A strategy that looks brilliant on paper is worthless if the workforce does not believe in it.||Kâğıt üzerinde parlak görünen bir strateji, çalışanlar ona inanmıyorsa değersizdir.|
+work_leadership.s3_2|The chief executive resigned after an internal risk assessment had been hidden from the shareholders.||İç risk değerlendirmesinin hissedarlardan gizlendiği ortaya çıkınca genel müdür istifa etti.|
+work_leadership.s3_3|Before entering a niche market, you should find out whether the customers there are willing to pay more.|You should find out whether the customers there are willing to pay more before entering a niche market.|Niş bir pazara girmeden önce oradaki müşterilerin daha fazla ödemeye istekli olup olmadığını öğrenmelisin.|
+work_leadership.s3_4|Companies that take work-life balance seriously tend to have lower costs and a more loyal workforce.|Companies that take work-life balance seriously tend to have a more loyal workforce and lower costs.|İş-yaşam dengesini ciddiye alan şirketlerin maliyetleri daha düşük, çalışanları daha bağlı olma eğilimindedir.|
+work_leadership.s3_5|The joint venture failed because the two partners had completely different ideas about decision-making.|Because the two partners had completely different ideas about decision-making the joint venture failed.|Ortak girişim, iki ortağın karar alma konusunda bambaşka fikirleri olduğu için başarısız oldu.|
+work_leadership.s3_6|Our keynote speaker argued that corporate culture matters more than any mission statement on the wall.||Ana konuşmacımız, kurum kültürünün duvardaki her misyon bildirgesinden daha önemli olduğunu savundu.|
+work_leadership.s3_7|Downsizing may improve the balance sheet this year, but it often destroys years of experience.||Küçülme bu yıl bilançoyu iyileştirebilir ama çoğu zaman yılların deneyimini yok eder.|
+work_leadership.s3_8|The bottom line is that the return on investment was far below what the investors had been promised.||Sonuç olarak yatırımın getirisi, yatırımcılara vaat edilenin çok altında kaldı.|

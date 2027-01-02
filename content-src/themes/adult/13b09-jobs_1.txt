@@ -1,0 +1,80 @@
+@theme adult.jobs_1
+@title jobs_1
+@band A1
+
+@words
+kid_jobs.baker # baker = fırıncı
+kid_jobs.builder # builder = inşaat işçisi
+kid_jobs.mechanic # mechanic = tamirci
+kid_jobs.pilot # pilot = pilot
+kid_jobs.firefighter # firefighter = itfaiyeci
+kid_jobs.photographer # photographer = fotoğrafçı
+kid_music_art.painter # painter = ressam
+kid_music_art.singer # singer = şarkıcı
+kid_music_art.musician # musician = müzisyen
+kid_music_art.dancer # dancer = dansçı
+kid_jobs.writer # writer = yazar
+kid_jobs.tailor # tailor = terzi
+kid_jobs.gardener # gardener = bahçıvan
+kid_jobs.fisherman # fisherman = balıkçı
+kid_jobs.vet # vet = veteriner
+kid_jobs.pharmacist # pharmacist = eczacı
+kid_jobs.librarian # librarian = kütüphaneci
+kid_jobs.mail_carrier # mail carrier = postacı
+@kind word noun
+kid_work_city.actor|actor||erkek oyuncu|aktör
+@kind word noun
+kid_work_city.actress|actress||kadın oyuncu|aktris
+@kind word noun
+kid_work_city.secretary|secretary||sekreter|
+@kind word noun
+kid_work_city.architect|architect||mimar|
+@kind word noun
+kid_work_city.barber|barber||berber|
+@kind word noun
+kid_fairy_tales.soldier|soldier||asker|
+@kind word noun
+kid_work_city.guard|guard||güvenlik görevlisi|bekçi
+@kind word noun
+kid_work_city.cleaner|cleaner||temizlik görevlisi|
+@kind phrase
+jobs_1.flight_attendant|flight attendant||hostes|uçuş görevlisi
+@kind phrase
+kid_work_city.truck_driver|truck driver||kamyon şoförü|
+@kind word noun
+kid_work_city.surgeon|surgeon||cerrah|
+@kind word noun
+kid_work_city.designer|designer||tasarımcı|
+jobs_1.director|director||müdür|yönetmen
+jobs_1.babysitter|babysitter||bebek bakıcısı|
+kid_jobs.carpenter # carpenter = marangoz
+kid_jobs.worker # worker = işçi
+kid_jobs.shepherd # shepherd = çoban
+kid_jobs.inventor # inventor = mucit
+jobs_1.model|model||manken|
+@kind word noun
+kid_work_city.programmer|programmer||yazılımcı|programcı
+@kind word noun
+kid_work_city.businessman|businessman||iş adamı|
+@kind word noun
+kid_work_city.businesswoman|businesswoman||iş kadını|
+
+@sentences 1
+jobs_1.s1_1|My sister is a pilot.||Kız kardeşim pilot.|
+jobs_1.s1_2|The baker gets up early.||Fırıncı erken kalkar.|
+jobs_1.s1_3|He works as a gardener.||O bahçıvan olarak çalışıyor.|
+jobs_1.s1_4|The mechanic fixes cars.||Tamirci araba tamir eder.|
+jobs_1.s1_5|She is a famous singer.||O ünlü bir şarkıcı.|
+jobs_1.s1_6|We need an architect.||Bir mimara ihtiyacımız var.|
+jobs_1.s1_7|Are you a musician?||Müzisyen misin?|
+jobs_1.s1_8|The vet is very kind.||Veteriner çok nazik.|
+
+@sentences 2
+jobs_1.s2_1|My father was a soldier for twenty years.|For twenty years my father was a soldier.|Babam yirmi yıl askerlik yaptı.|
+jobs_1.s2_2|The firefighters arrived in five minutes.|In five minutes the firefighters arrived.|İtfaiyeciler beş dakikada geldi.|
+jobs_1.s2_3|The tailor will finish my suit on Friday.|On Friday the tailor will finish my suit.|Terzi takım elbisemi cuma günü bitirecek.|
+jobs_1.s2_4|Her husband is a truck driver and works at night.||Kocası kamyon şoförü ve geceleri çalışıyor.|
+jobs_1.s2_5|The photographer takes pictures at weddings.|At weddings the photographer takes pictures.|Fotoğrafçı düğünlerde resim çeker.|
+jobs_1.s2_6|My cousin wants to be an actress.||Kuzenim oyuncu olmak istiyor.|
+jobs_1.s2_7|The librarian helps the students find books.||Kütüphaneci öğrencilerin kitap bulmasına yardım eder.|
+jobs_1.s2_8|I go to the barber once a month.|Once a month I go to the barber.|Ayda bir kez berbere giderim.|

@@ -1,0 +1,71 @@
+@theme adult.actions_4
+@title actions_4
+@band A2
+
+@words
+@kind word verb
+actions_4.believe_in|believe in||inanmak|
+actions_4.belong|belong||ait olmak|
+actions_4.blame|blame||suçlamak|
+@kind word verb
+kid_bathroom.breathe|breathe||nefes almak|
+actions_4.bury|bury||gömmek|
+actions_4.calculate|calculate||hesaplamak|
+actions_4.chase|chase||kovalamak|
+actions_4.connect|connect||bağlamak|
+actions_4.contain|contain||içermek|
+actions_4.continue|continue||devam etmek|
+actions_4.control|control||kontrol etmek|
+actions_4.copy|copy||kopyalamak|
+actions_4.create|create||yaratmak|oluşturmak
+actions_4.defend|defend||savunmak|
+actions_4.depend|depend||bağlı olmak|
+actions_4.develop|develop||geliştirmek|gelişmek
+actions_4.disagree|disagree||katılmamak|aynı fikirde olmamak
+@kind word verb
+kid_fairy_tales.disappear|disappear||kaybolmak|yok olmak
+@kind word verb
+kid_books_stories.discover|discover||keşfetmek|
+actions_4.divide|divide||bölmek|
+@kind word verb
+kid_books_stories.escape|escape||kaçmak|
+actions_4.exist|exist||var olmak|
+actions_4.fill|fill||doldurmak|
+actions_4.gather|gather||toplamak|toplanmak
+actions_4.hang_up|hang up||telefonu kapatmak|
+actions_4.ignore|ignore||görmezden gelmek|
+actions_4.include|include||kapsamak|dâhil etmek
+actions_4.increase|increase||artmak|artırmak
+actions_4.insist|insist||ısrar etmek|
+actions_4.introduce|introduce||tanıştırmak|tanıtmak
+actions_4.invent|invent||icat etmek|
+actions_4.lead|lead||yönetmek|liderlik etmek
+actions_4.lie|lie||yalan söylemek|
+actions_4.mention|mention||bahsetmek|değinmek
+actions_4.mix_up|mix up||karıştırmak|
+actions_4.obey|obey||itaat etmek|uymak
+@kind word verb
+kid_science.observe|observe||gözlemlemek|
+actions_4.offer|offer||teklif etmek|
+actions_4.pretend|pretend||-mış gibi yapmak|numara yapmak
+actions_4.produce|produce||üretmek|
+
+@sentences 1
+actions_4.s1_1|This bag belongs to me.||Bu çanta bana ait.|
+actions_4.s1_2|Do not ignore me!||Beni görmezden gelme!|
+actions_4.s1_3|Prices are increasing again.|Again prices are increasing.|Fiyatlar yine artıyor.|
+actions_4.s1_4|He is lying to you.||O sana yalan söylüyor.|
+actions_4.s1_5|It depends on the weather.||Hava durumuna bağlı.|
+actions_4.s1_6|Can I offer you some tea?||Size çay teklif edebilir miyim?|
+actions_4.s1_7|She hung up on me.||Telefonu yüzüme kapattı.|
+actions_4.s1_8|Fill this bottle with water.||Bu şişeyi suyla doldur.|
+
+@sentences 2
+actions_4.s2_1|The price does not include breakfast.||Fiyata kahvaltı dâhil değil.|
+actions_4.s2_2|Let me introduce you to my parents.||Seni annemle babamla tanıştırayım.|
+actions_4.s2_3|They blamed him for the accident but he was innocent.||Kaza için onu suçladılar ama o masumdu.|
+actions_4.s2_4|The cat pretended to be asleep.||Kedi uyuyormuş gibi yaptı.|
+actions_4.s2_5|My father insisted on paying for dinner.||Babam yemeği ödemekte ısrar etti.|
+actions_4.s2_6|I always mix up their names because they are twins.|Because they are twins I always mix up their names.|İkiz oldukları için isimlerini hep karıştırırım.|
+actions_4.s2_7|We continued our walk after the rain stopped.|After the rain stopped we continued our walk.|Yağmur durduktan sonra yürüyüşümüze devam ettik.|
+actions_4.s2_8|This factory produces two thousand cars a week.||Bu fabrika haftada iki bin araba üretiyor.|

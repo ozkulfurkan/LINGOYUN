@@ -214,7 +214,7 @@ function DifficultyPicker({ profile }: { profile: Profile }) {
       }))}
       selected={difficulty}
       onSelect={(next) => {
-        savePath(profile.id, profile.courseId, setDifficulty(loadPath(profile), next));
+        savePath(profile, setDifficulty(loadPath(profile), next));
         setChosen(next);
       }}
     />

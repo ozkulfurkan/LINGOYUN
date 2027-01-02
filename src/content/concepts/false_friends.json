@@ -59,7 +59,7 @@
     "id": "false_friend.toast",
     "topic": "false_friend",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["false-friend"]
   },
   {
@@ -73,7 +73,7 @@
     "id": "false_friend.nervous",
     "topic": "false_friend",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["false-friend"]
   },
   {
@@ -94,7 +94,7 @@
     "id": "false_friend.billion",
     "topic": "false_friend",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["false-friend"]
   },
   {

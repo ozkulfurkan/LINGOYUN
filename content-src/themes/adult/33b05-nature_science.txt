@@ -1,0 +1,91 @@
+@theme adult.nature_science
+@title nature_science
+@band B1
+
+@words
+kid_space.universe # universe = evren
+kid_space.galaxy # galaxy = galaksi
+kid_space.solar_system # solar system = Güneş Sistemi
+kid_space.astronaut # astronaut = astronot
+kid_space.telescope # telescope = teleskop
+kid_space.gravity # gravity = yer çekimi
+kid_space.orbit # orbit = yörünge
+kid_space.spaceship # spaceship = uzay gemisi
+@kind word noun
+nature_science.eclipse|eclipse||tutulma|
+kid_space.oxygen # oxygen = oksijen
+@kind word noun
+kid_science.atom|atom||atom|
+@kind word noun
+kid_science.cell|cell||hücre|
+nature_science.gene|gene||gen|
+@kind word noun
+kid_science.liquid|liquid||sıvı|
+@kind word noun
+kid_science.solid|solid||katı|
+nature_science.pressure|pressure||basınç|
+@kind word noun
+kid_science.magnet|magnet||mıknatıs|
+@kind word noun
+kid_science.chemical|chemical||kimyasal|kimyasal madde
+nature_science.chemistry|chemistry||kimya|
+nature_science.physics|physics||fizik|
+nature_science.biology|biology||biyoloji|
+@kind word noun
+kid_science.fossil|fossil||fosil|
+kid_toys.dinosaur # dinosaur = dinozor
+nature_science.evolution|evolution||evrim|
+@kind word noun
+kid_science.mammal|mammal||memeli|
+@kind word noun
+kid_science.reptile|reptile||sürüngen|
+@kind word noun
+kid_science.predator|predator||yırtıcı|avcı
+@kind word noun
+kid_science.prey|prey||av|
+@kind word noun
+kid_environment.habitat|habitat||yaşam alanı|doğal yaşam alanı
+nature_science.erosion|erosion||erozyon|
+nature_science.eruption|eruption||yanardağ patlaması|patlama
+@kind word noun
+kid_science.lava|lava||lav|
+nature_science.hurricane|hurricane||kasırga|
+nature_science.tornado|tornado||hortum|
+nature_science.avalanche|avalanche||çığ|
+nature_science.humidity|humidity||nem|
+nature_science.frost|frost||don|kırağı
+@kind word noun
+kid_world_countries.equator|equator||ekvator|
+nature_science.hemisphere|hemisphere||yarım küre|yarımküre
+@kind word noun
+kid_science.result|result||sonuç|
+
+@sentences 1
+nature_science.s1_1|Whales are mammals, not fish.||Balinalar balık değil, memelidir.|
+nature_science.s1_2|The tornado destroyed the village.||Hortum köyü yıktı.|
+nature_science.s1_3|Plants produce oxygen.||Bitkiler oksijen üretir.|
+nature_science.s1_4|We saw the eclipse yesterday.|Yesterday we saw the eclipse.|Dün tutulmayı gördük.|
+nature_science.s1_5|Chemistry was my favorite subject.||Kimya en sevdiğim dersti.|
+nature_science.s1_6|The results were surprising.||Sonuçlar şaşırtıcıydı.|
+nature_science.s1_7|The humidity is very high here.|Here the humidity is very high.|Burada nem çok yüksek.|
+nature_science.s1_8|They found a dinosaur fossil.||Bir dinozor fosili buldular.|
+
+@sentences 2
+nature_science.s2_1|The moon goes around the Earth because of gravity.|Because of gravity the moon goes around the Earth.|Ay, yer çekimi sayesinde Dünya'nın etrafında döner.|
+nature_science.s2_2|Scientists could not prove that the theory was right.||Bilim insanları teorinin doğru olduğunu kanıtlayamadı.|
+nature_science.s2_3|The avalanche closed the mountain road for a week.|For a week the avalanche closed the mountain road.|Çığ, dağ yolunu bir hafta kapattı.|
+nature_science.s2_4|Snakes are reptiles and need the heat of the sun.||Yılanlar sürüngendir ve güneşin ısısına ihtiyaç duyar.|
+nature_science.s2_5|Water turns into steam when it boils.|When it boils water turns into steam.|Su kaynayınca buhara dönüşür.|
+nature_science.s2_6|Our solar system is a tiny part of the galaxy.||Güneş sistemimiz galaksinin küçücük bir parçasıdır.|
+nature_science.s2_7|Trees protect the soil from erosion.||Ağaçlar toprağı erozyondan korur.|
+nature_science.s2_8|The astronauts spent six months in space.||Astronotlar uzayda altı ay geçirdi.|
+
+@sentences 3
+nature_science.s3_1|When it is summer in the northern hemisphere, it is winter in Australia and South America.|It is winter in Australia and South America when it is summer in the northern hemisphere.|Kuzey yarım kürede yazken Avustralya ve Güney Amerika'da kıştır.|
+nature_science.s3_2|The eruption was so powerful that ash covered cities hundreds of kilometers away.||Patlama o kadar güçlüydü ki küller yüzlerce kilometre uzaktaki şehirleri kapladı.|
+nature_science.s3_3|Without predators such as wolves, the number of deer in the forest would grow too fast.|The number of deer in the forest would grow too fast without predators such as wolves.|Kurt gibi yırtıcılar olmasa ormandaki geyik sayısı çok hızlı artardı.|
+nature_science.s3_4|Galileo used a simple telescope to observe the planets and changed our view of the universe.||Galileo gezegenleri gözlemlemek için basit bir teleskop kullandı ve evrene bakışımızı değiştirdi.|
+nature_science.s3_5|Thousands of people had to leave their homes before the hurricane reached the coast.|Before the hurricane reached the coast thousands of people had to leave their homes.|Kasırga kıyıya ulaşmadan önce binlerce insan evlerini terk etmek zorunda kaldı.|
+nature_science.s3_6|It is a scientific fact that the human body is made up of trillions of tiny cells.||İnsan vücudunun trilyonlarca küçücük hücreden oluştuğu bilimsel bir gerçektir.|
+nature_science.s3_7|If there were no gravity, everything on the planet would float away into space.|Everything on the planet would float away into space if there were no gravity.|Yer çekimi olmasaydı gezegendeki her şey uzaya savrulurdu.|
+nature_science.s3_8|Scientists believe that a huge asteroid caused the dinosaurs to disappear about sixty-six million years ago.||Bilim insanları, yaklaşık altmış altı milyon yıl önce dinozorların yok olmasına dev bir asteroidin yol açtığını düşünüyor.|

@@ -108,56 +108,56 @@
     "id": "quality.expensive",
     "topic": "quality",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["adjective"]
   },
   {
     "id": "quality.cheap",
     "topic": "quality",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["adjective"]
   },
   {
     "id": "quality.busy",
     "topic": "quality",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["adjective"]
   },
   {
     "id": "quality.correct",
     "topic": "quality",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["adjective"]
   },
   {
     "id": "quality.wrong",
     "topic": "quality",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["adjective"]
   },
   {
     "id": "quality.important",
     "topic": "quality",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["adjective"]
   },
   {
     "id": "quality.interesting",
     "topic": "quality",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["adjective"]
   },
   {
     "id": "quality.boring",
     "topic": "quality",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["adjective"]
   },
   {
@@ -178,21 +178,21 @@
     "id": "quality.possible",
     "topic": "quality",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["adjective"]
   },
   {
     "id": "quality.different",
     "topic": "quality",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["adjective"]
   },
   {
     "id": "quality.same",
     "topic": "quality",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["adjective"]
   },
   {
@@ -227,14 +227,14 @@
     "id": "quality.wide",
     "topic": "quality",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["adjective"]
   },
   {
     "id": "quality.narrow",
     "topic": "quality",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["adjective"]
   },
   {
@@ -269,21 +269,21 @@
     "id": "quality.salty",
     "topic": "quality",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["adjective"]
   },
   {
     "id": "quality.delicious",
     "topic": "quality",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["adjective"]
   },
   {
     "id": "quality.fresh",
     "topic": "quality",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["adjective"]
   },
   {
@@ -318,7 +318,7 @@
     "id": "quality.ugly",
     "topic": "quality",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["adjective"]
   },
   {
@@ -339,14 +339,14 @@
     "id": "quality.famous",
     "topic": "quality",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["adjective"]
   },
   {
     "id": "quality.free",
     "topic": "quality",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["adjective"]
   },
   {

@@ -1,0 +1,70 @@
+@theme kid.kid_fairy_tales
+@title kid_fairy_tales
+@band L2
+
+@words
+@kind phrase
+kid_fairy_tales.fairy_tale|fairy tale||masal|
+@kind word noun
+kid_fairy_tales.fairy|fairy||peri|
+kid_fairy_tales.king|king||kral|
+kid_fairy_tales.queen|queen||kraliçe|
+kid_fairy_tales.prince|prince||prens|
+kid_fairy_tales.princess|princess||prenses|
+kid_fairy_tales.castle|castle||kale|şato
+kid_fairy_tales.knight|knight||şövalye|
+kid_fairy_tales.dragon|dragon||ejderha|
+kid_fairy_tales.sword|sword||kılıç|
+kid_fairy_tales.shield|shield||kalkan|
+kid_fairy_tales.giant|giant||dev|
+kid_fairy_tales.dwarf|dwarf||cüce|
+kid_fairy_tales.witch|witch||cadı|
+kid_fairy_tales.wizard|wizard||büyücü|
+kid_fairy_tales.wand|wand||değnek|sihirli değnek
+@kind phrase
+kid_fairy_tales.magic_carpet|magic carpet||uçan halı|
+@kind word noun
+kid_fairy_tales.genie|genie||cin|
+kid_fairy_tales.mermaid|mermaid||deniz kızı|
+kid_fairy_tales.unicorn|unicorn||tek boynuzlu at|
+kid_fairy_tales.monster|monster||canavar|
+kid_fairy_tales.ghost|ghost||hayalet|
+kid_fairy_tales.hero|hero||kahraman|
+kid_fairy_tales.villain|villain||kötü adam|
+kid_fairy_tales.palace|palace||saray|
+kid_fairy_tales.throne|throne||taht|
+kid_fairy_tales.tower|tower||kule|
+kid_fairy_tales.kingdom|kingdom||krallık|
+kid_fairy_tales.spell|spell||büyü|
+kid_fairy_tales.potion|potion||iksir|
+kid_fairy_tales.curse|curse||lanet|
+kid_fairy_tales.legend|legend||efsane|
+kid_fairy_tales.adventure|adventure||macera|
+kid_fairy_tales.servant|servant||hizmetçi|
+kid_fairy_tales.soldier|soldier||asker|
+kid_fairy_tales.wise|wise||bilge|
+kid_fairy_tales.evil|evil||kötü kalpli|kötü
+@kind word verb
+kid_fairy_tales.rescue|rescue||kurtarmak|
+kid_fairy_tales.fight|fight||dövüşmek|savaşmak
+kid_fairy_tales.disappear|disappear||kaybolmak|yok olmak
+
+@sentences 1
+kid_fairy_tales.s1_1|The king lives in a palace.||Kral bir sarayda yaşar.|
+kid_fairy_tales.s1_2|The dragon is asleep.||Ejderha uyuyor.|
+kid_fairy_tales.s1_3|The witch has a black cat.||Cadının siyah bir kedisi var.|
+kid_fairy_tales.s1_4|The prince rides a white horse.||Prens beyaz bir ata biner.|
+kid_fairy_tales.s1_5|The giant is very hungry.||Dev çok aç.|
+kid_fairy_tales.s1_6|The fairy has a magic wand.||Perinin sihirli bir değneği var.|
+kid_fairy_tales.s1_7|The queen wears a gold crown.||Kraliçe altın bir taç takar.|
+kid_fairy_tales.s1_8|The knight is brave.||Şövalye cesur.|
+
+@sentences 2
+kid_fairy_tales.s2_1|The hero rescues the princess from the dragon.||Kahraman, prensesi ejderhadan kurtarır.|
+kid_fairy_tales.s2_2|The wizard makes a potion in a big pot.||Büyücü büyük bir tencerede iksir yapar.|
+kid_fairy_tales.s2_3|Seven dwarfs live in a house in the forest.|In a house in the forest live seven dwarfs.|Yedi cüce ormandaki bir evde yaşar.|
+kid_fairy_tales.s2_4|The soldiers wait in front of the castle.|In front of the castle wait the soldiers.|Askerler kalenin önünde bekliyor.|
+kid_fairy_tales.s2_5|My father tells me a fairy tale every night.|Every night my father tells me a fairy tale.|Babam bana her gece bir masal anlatır.|
+kid_fairy_tales.s2_6|The ghost disappears when the sun comes up.|When the sun comes up the ghost disappears.|Güneş doğunca hayalet kaybolur.|
+kid_fairy_tales.s2_7|They fly over the city on a magic carpet.||Uçan halıyla şehrin üstünde uçuyorlar.|
+kid_fairy_tales.s2_8|The wise king asks everyone a difficult riddle.||Bilge kral herkese zor bir bilmece sorar.|

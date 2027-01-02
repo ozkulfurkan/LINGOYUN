@@ -1,0 +1,69 @@
+@theme kid.kid_body_2
+@title kid_body_2
+@band L2
+
+@words
+health.blood # blood = kan
+science_health.lung # lung = akciğer
+health.stomach # stomach = mide
+science_health.kidney # kidney = böbrek
+person.beard # beard = sakal
+@kind word noun
+kid_body_2.mustache|mustache||bıyık|
+kid_body_2.palm|palm||avuç|avuç içi
+kid_body_2.fist|fist||yumruk|
+kid_body_2.knuckle|knuckle||parmak boğumu|
+kid_body_2.jaw|jaw||çene|çene kemiği
+kid_body_2.eyelid|eyelid||göz kapağı|
+kid_body_2.nostril|nostril||burun deliği|
+kid_body_2.earlobe|earlobe||kulak memesi|
+kid_body_2.freckle|freckle||çil|
+kid_body_2.curly|curly||kıvırcık|
+travel.straight # straight = düz
+kid_body_2.blond|blond||sarışın|sarı
+kid_body_2.bald|bald||kel|
+kid_body_2.skeleton|skeleton||iskelet|
+kid_body_2.skull|skull||kafatası|
+kid_body_2.spine|spine||omurga|
+kid_body_2.rib|rib||kaburga|
+kid_body_2.hearing|hearing||işitme|duyma
+kid_body_2.sight|sight||görme|
+@kind word verb
+kid_body_2.touch|touch||dokunmak|
+@kind word noun
+kid_body_2.voice|voice||ses|
+kid_body_2.breath|breath||nefes|
+kid_body_2.heartbeat|heartbeat||kalp atışı|
+kid_body_2.pulse|pulse||nabız|
+@kind word verb
+kid_body_2.bend|bend||eğilmek|bükmek
+kid_body_2.lift|lift||kaldırmak|
+action.stand # stand = ayakta durmak
+actions_2.lie_down # lie down = uzanmak
+kid_body_2.crawl|crawl||emeklemek|
+kid_body_2.hop|hop||sekmek|zıplamak
+kid_body_2.whisper|whisper||fısıldamak|
+kid_body_2.blink|blink||göz kırpmak|
+kid_body_2.shake|shake||sallamak|
+kid_body_2.point|point||işaret etmek|göstermek
+kid_body_2.nod|nod||başını sallamak|
+
+@sentences 1
+kid_body_2.s1_1|My hair is curly.||Saçım kıvırcık.|
+kid_body_2.s1_2|Touch your toes.||Ayak parmaklarına dokun.|
+kid_body_2.s1_3|My grandfather has a beard.||Büyükbabamın sakalı var.|
+kid_body_2.s1_4|Lift your left arm.||Sol kolunu kaldır.|
+kid_body_2.s1_5|The baby can crawl.||Bebek emekleyebiliyor.|
+kid_body_2.s1_6|Your voice is beautiful.||Sesin çok güzel.|
+kid_body_2.s1_7|Stand on one foot.||Tek ayak üstünde dur.|
+kid_body_2.s1_8|He has many freckles.||Onun çok çili var.|
+
+@sentences 2
+kid_body_2.s2_1|The heart sends blood to the whole body.||Kalp bütün vücuda kan gönderir.|
+kid_body_2.s2_2|We have two lungs and two kidneys.|We have two kidneys and two lungs.|İki akciğerimiz ve iki böbreğimiz var.|
+kid_body_2.s2_3|My heartbeat is fast after the race.|After the race my heartbeat is fast.|Yarıştan sonra kalp atışım hızlı.|
+kid_body_2.s2_4|Take a deep breath and close your eyes.|Close your eyes and take a deep breath.|Derin bir nefes al ve gözlerini kapat.|
+kid_body_2.s2_5|The skull protects the brain.||Kafatası beyni korur.|
+kid_body_2.s2_6|We whisper in the library.|In the library we whisper.|Kütüphanede fısıldarız.|
+kid_body_2.s2_7|Dogs have a better sense of smell than people.||Köpeklerin koku duyusu insanlarınkinden daha iyidir.|
+kid_body_2.s2_8|My height is one hundred and thirty centimeters.||Boyum yüz otuz santimetre.|

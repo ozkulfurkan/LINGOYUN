@@ -1,0 +1,74 @@
+@theme adult.describing_3
+@title describing_3
+@band A2
+
+@words
+@kind word noun
+kid_describing_2.careless|careless||dikkatsiz|
+@kind word adjective
+kid_feelings.cheerful|cheerful||neşeli|
+@kind word noun
+describing_3.clumsy|clumsy||sakar|
+describing_3.confused|confused||kafası karışmış|şaşkın
+describing_3.cruel|cruel||zalim|acımasız
+describing_3.elderly|elderly||yaşlı|
+describing_3.enormous|enormous||devasa|
+describing_3.exhausted|exhausted||bitkin|çok yorgun
+describing_3.fair|fair||adil|
+describing_3.fake|fake||sahte|
+describing_3.false|false||yanlış|
+describing_3.fashionable|fashionable||modaya uygun|moda
+@kind word noun
+kid_describing_2.flat|flat||düz|yassı
+describing_3.foolish|foolish||aptalca|akılsız
+describing_3.fragile|fragile||kırılgan|
+describing_3.frightened|frightened||korkmuş|
+@kind word adjective
+describing_3.gentle|gentle||nazik|yumuşak
+@kind word noun
+describing_3.grateful|grateful||minnettar|
+@kind word noun
+kid_describing_2.helpful|helpful||yardımsever|
+describing_3.hopeless|hopeless||umutsuz|
+describing_3.ideal|ideal||ideal|
+@kind word noun
+kid_describing_2.impossible|impossible||imkânsız|imkansız
+describing_3.incredible|incredible||inanılmaz|
+describing_3.intelligent|intelligent||zeki|
+describing_3.local|local||yerel|
+describing_3.massive|massive||çok büyük|muazzam
+describing_3.mean|mean||kötü niyetli|kaba
+@kind word noun
+kid_describing_2.modern|modern||modern|
+describing_3.mysterious|mysterious||gizemli|
+describing_3.necessary|necessary||gerekli|
+describing_3.obvious|obvious||apaçık|belli
+describing_3.ordinary|ordinary||sıradan|
+describing_3.original|original||özgün|orijinal
+describing_3.pale|pale||solgun|
+describing_3.peaceful|peaceful||huzurlu|
+describing_3.plain|plain||sade|
+describing_3.pleasant|pleasant||hoş|
+describing_3.popular|popular||popüler|sevilen
+describing_3.powerful|powerful||güçlü|
+describing_3.precious|precious||değerli|kıymetli
+
+@sentences 1
+describing_3.s1_1|The glass is very fragile.||Cam çok kırılgan.|
+describing_3.s1_2|I am exhausted today.|Today I am exhausted.|Bugün bitkinim.|
+describing_3.s1_3|The village is so peaceful.||Köy o kadar huzurlu ki.|
+describing_3.s1_4|That is not fair!||Bu adil değil!|
+describing_3.s1_5|You look pale.||Solgun görünüyorsun.|
+describing_3.s1_6|This ring is fake.||Bu yüzük sahte.|
+describing_3.s1_7|The answer is obvious.||Cevap apaçık.|
+describing_3.s1_8|The eggs are rotten.||Yumurtalar çürük.|
+
+@sentences 2
+describing_3.s2_1|She is a cheerful and intelligent woman.|She is an intelligent and cheerful woman.|O neşeli ve zeki bir kadın.|
+describing_3.s2_2|We are grateful for all your help.|For all your help we are grateful.|Bütün yardımın için minnettarız.|
+describing_3.s2_3|It is almost impossible to park here on Saturdays.|On Saturdays it is almost impossible to park here.|Cumartesi günleri buraya park etmek neredeyse imkânsız.|
+describing_3.s2_4|My watch is waterproof, so I can swim with it.||Saatim su geçirmez, bu yüzden onunla yüzebilirim.|
+describing_3.s2_5|He has an unusual name that nobody can spell.||Kimsenin yazamadığı alışılmadık bir adı var.|
+describing_3.s2_6|This is only a temporary job for the summer.||Bu sadece yaz için geçici bir iş.|
+describing_3.s2_7|The movie was popular but I found it ordinary.||Film popülerdi ama ben onu sıradan buldum.|
+describing_3.s2_8|Is this jacket suitable for a job interview?||Bu ceket iş görüşmesi için uygun mu?|

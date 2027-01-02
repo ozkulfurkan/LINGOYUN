@@ -1,0 +1,76 @@
+@theme adult.idioms_5
+@title idioms_5
+@band C2
+
+@words
+@kind idiom
+idioms_5.at_loggerheads|at loggerheads||papaz olmuş|anlaşmazlık içinde
+idioms_5.be_a_far_cry_from|be a far cry from||-le uzaktan yakından ilgisi olmamak|çok farklı olmak
+idioms_5.be_none_the_wiser|be none the wiser||hiçbir şey anlamamış olmak|
+idioms_5.be_up_in_arms|be up in arms||ayağa kalkmak|isyan etmek
+idioms_5.beggar_belief|beggar belief||akıl almaz olmak|
+idioms_5.beyond_the_pale|beyond the pale||kabul edilemez|haddini aşan
+idioms_5.bite_the_bullet|bite the bullet||dişini sıkmak|acı ilacı içmek
+idioms_5.blow_hot_and_cold|blow hot and cold||bir öyle bir böyle davranmak|
+idioms_5.burn_the_candle_at_both_ends|burn the candle at both ends||kendini çok yormak|gece gündüz demeden koşturmak
+idioms_5.by_hook_or_by_crook|by hook or by crook||öyle ya da böyle|ne yapıp edip
+idioms_5.carry_the_can|carry the can||suçu üstlenmek|faturayı ödemek
+idioms_5.carte_blanche|carte blanche||tam yetki|açık çek
+idioms_5.champ_at_the_bit|champ at the bit||sabırsızlanmak|yerinde duramamak
+idioms_5.chip_off_the_old_block|chip off the old block||hık demiş burnundan düşmüş|babasının oğlu
+idioms_5.come_out_of_the_woodwork|come out of the woodwork||birden ortaya çıkmak|türemek
+idioms_5.cook_the_books|cook the books||hesaplarda oynama yapmak|
+idioms_5.cut_and_dried|cut and dried||kesin|tartışmasız
+idioms_5.cut_the_gordian_knot|cut the Gordian knot||Gordion düğümünü çözmek|kestirip atmak
+idioms_5.dyed_in_the_wool|dyed-in-the-wool||iflah olmaz|koyu
+idioms_5.fly_in_the_face_of|fly in the face of||açıkça karşı çıkmak|meydan okumak
+idioms_5.get_a_grip|get a grip||kendine gel|kendini topla
+idioms_5.get_the_wrong_end_of_the_stick|get the wrong end of the stick||yanlış anlamak|tersinden anlamak
+idioms_5.give_short_shrift|give short shrift||pek kulak asmamak|önemsememek
+idioms_5.go_for_the_jugular|go for the jugular||can alıcı noktadan vurmak|
+idioms_5.grasp_at_straws|grasp at straws||denize düşen yılana sarılır|her çareye sarılmak
+idioms_5.hang_by_a_thread|hang by a thread||pamuk ipliğine bağlı olmak|
+idioms_5.have_a_bone_to_pick|have a bone to pick||görülecek hesabı olmak|paylaşılacak kozu olmak
+idioms_5.have_a_field_day|have a field day||bayram etmek|gün doğmak
+idioms_5.hedge_your_bets|hedge your bets||işi sağlama almak|riski dağıtmak
+idioms_5.hoist_by_your_own_petard|hoist by your own petard||kendi kazdığı kuyuya düşmek|
+idioms_5.in_the_same_breath|in the same breath||aynı solukta|aynı anda
+idioms_5.keep_the_wolf_from_the_door|keep the wolf from the door||karnını doyuracak kadar kazanmak|aç kalmamak
+idioms_5.know_the_ropes|know the ropes||işin inceliklerini bilmek|
+idioms_5.lay_it_on_thick|lay it on thick||ballandıra ballandıra anlatmak|abartmak
+idioms_5.lead_up_the_garden_path|lead up the garden path||kandırmak|yanlış yönlendirmek
+idioms_5.make_a_mountain_out_of_a_molehill|make a mountain out of a molehill||pireyi deve yapmak|
+idioms_5.make_no_bones_about|make no bones about||açık açık söylemek|saklamamak
+idioms_5.nip_in_the_bud|nip in the bud||daha başlamadan önlemek|başını ezmek
+idioms_5.on_a_shoestring|on a shoestring||çok az parayla|kısıtlı bütçeyle
+idioms_5.par_for_the_course|par for the course||beklenen bir şey|her zamanki hâl
+
+@sentences 1
+idioms_5.s1_1|Stop making a mountain out of a molehill.||Pireyi deve yapmayı bırak.|
+idioms_5.s1_2|His life is hanging by a thread.||Hayatı pamuk ipliğine bağlı.|
+idioms_5.s1_3|The storm wreaked havoc on the coast.|On the coast the storm wreaked havoc.|Fırtına kıyıda ortalığı kasıp kavurdu.|
+idioms_5.s1_4|They made the film on a shoestring.||Filmi çok az parayla çektiler.|
+idioms_5.s1_5|She stuck to her guns.||O bildiğinden şaşmadı.|
+idioms_5.s1_6|The accountant was cooking the books.||Muhasebeci hesaplarda oynama yapıyordu.|
+idioms_5.s1_7|We will finish by hook or by crook.|By hook or by crook we will finish.|Ne yapıp edip bitireceğiz.|
+idioms_5.s1_8|The two brothers are at loggerheads.||İki erkek kardeş anlaşmazlık içinde.|
+
+@sentences 2
+idioms_5.s2_1|The jury is still out on whether the new law works.||Yeni yasanın işe yarayıp yaramadığı henüz belli değil.|
+idioms_5.s2_2|I read the manual twice and was none the wiser.||Kılavuzu iki kez okudum ve hiçbir şey anlamadım.|
+idioms_5.s2_3|The problem should have been nipped in the bud.||Sorun daha başlamadan önlenmeliydi.|
+idioms_5.s2_4|He pays lip service to equality but never hires women.||Sözde eşitliği destekliyor ama hiç kadın işe almıyor.|
+idioms_5.s2_5|You have been burning the candle at both ends lately.|Lately you have been burning the candle at both ends.|Son zamanlarda kendini çok yoruyorsun.|
+idioms_5.s2_6|This decision flies in the face of common sense.||Bu karar sağduyuya açıkça ters düşüyor.|
+idioms_5.s2_7|Delays like this are par for the course here.|Here delays like this are par for the course.|Böyle gecikmeler burada beklenen şeylerdir.|
+idioms_5.s2_8|The investors pulled the plug on the project in June.|In June the investors pulled the plug on the project.|Yatırımcılar haziranda projenin fişini çekti.|
+
+@sentences 3
+idioms_5.s3_1|The quiet life she leads now is a far cry from her years as a rock star.||Şimdi sürdüğü sakin hayatın, rock yıldızı olduğu yıllarla uzaktan yakından ilgisi yok.|
+idioms_5.s3_2|The newspapers had a field day when the politician's own emails were leaked to the public.|When the politician's own emails were leaked to the public the newspapers had a field day.|Siyasetçinin kendi e-postaları kamuoyuna sızdırılınca gazetelere gün doğdu.|
+idioms_5.s3_3|Choosing the curtains before you have bought the house is putting the cart before the horse.||Evi satın almadan perde seçmek işe tersinden başlamaktır.|
+idioms_5.s3_4|When all is said and done, it is the customers who decide whether a product survives.|It is the customers who decide whether a product survives when all is said and done.|Sonuçta bir ürünün tutunup tutunmayacağına müşteriler karar verir.|
+idioms_5.s3_5|The champion did not rest on her laurels but trained even harder after winning the gold medal.||Şampiyon elde ettikleriyle yetinmedi, altın madalyayı kazandıktan sonra daha da sıkı çalıştı.|
+idioms_5.s3_6|Residents are up in arms about the plan to build a highway through the last forest in the region.||Bölge sakinleri, bölgedeki son ormanın içinden otoyol geçirme planına karşı ayağa kalktı.|
+idioms_5.s3_7|I would like to set the record straight, because several newspapers have got the wrong end of the stick.||İşin doğrusunu anlatmak istiyorum, çünkü birkaç gazete olayı yanlış anlamış.|
+idioms_5.s3_8|In the same breath, he praised our work and announced that half of us would lose our jobs.|He praised our work and announced that half of us would lose our jobs in the same breath.|Aynı solukta hem çalışmamızı övdü hem de yarımızın işini kaybedeceğini duyurdu.|

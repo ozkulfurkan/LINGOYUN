@@ -1,0 +1,76 @@
+@theme adult.phrasal_verbs_2
+@title phrasal_verbs_2
+@band B2
+
+@words
+@kind word verb
+phrasal_verbs_2.account_for|account for||açıklamak|oluşturmak
+phrasal_verbs_2.back_out|back out||vazgeçmek|caymak
+phrasal_verbs_2.bail_out|bail out||kurtarmak|finansal olarak kurtarmak
+phrasal_verbs_2.blow_over|blow over||yatışmak|geçip gitmek
+phrasal_verbs_2.boil_down_to|boil down to||-e indirgenmek|özü şu olmak
+phrasal_verbs_2.break_out|break out||patlak vermek|çıkmak
+phrasal_verbs_2.brush_up_on|brush up on||tazelemek|bilgisini tazelemek
+phrasal_verbs_2.bump_into|bump into||rastlamak|karşılaşmak
+phrasal_verbs_2.call_off|call off||iptal etmek|
+phrasal_verbs_2.catch_on|catch on||tutulmak|yaygınlaşmak
+phrasal_verbs_2.come_down_with|come down with||hastalanmak|yakalanmak
+phrasal_verbs_2.count_on|count on||güvenmek|bel bağlamak
+phrasal_verbs_2.crack_down_on|crack down on||sıkı önlem almak|üstüne gitmek
+phrasal_verbs_2.cut_back_on|cut back on||azaltmak|kısmak
+phrasal_verbs_2.do_without|do without||-sız idare etmek|onsuz yapmak
+phrasal_verbs_2.drag_on|drag on||uzayıp gitmek|uzamak
+phrasal_verbs_2.draw_up|draw up||hazırlamak|kaleme almak
+phrasal_verbs_2.drop_by|drop by||uğramak|
+phrasal_verbs_2.fall_for|fall for||kanmak|âşık olmak
+phrasal_verbs_2.fall_through|fall through||suya düşmek|gerçekleşmemek
+phrasal_verbs_2.get_across|get across||anlatabilmek|aktarmak
+phrasal_verbs_2.get_around_to|get around to||fırsat bulup yapmak|vakit bulmak
+phrasal_verbs_2.get_by|get by||idare etmek|geçinmek
+phrasal_verbs_2.go_ahead_with|go ahead with||sürdürmek|uygulamaya koymak
+phrasal_verbs_2.grow_out_of|grow out of||zamanla bırakmak|büyüyüp vazgeçmek
+phrasal_verbs_2.iron_out|iron out||gidermek|pürüzleri gidermek
+phrasal_verbs_2.keep_track_of|keep track of||takip etmek|kaydını tutmak
+phrasal_verbs_2.lay_off|lay off||işten çıkarmak|
+phrasal_verbs_2.leave_behind|leave behind||geride bırakmak|
+phrasal_verbs_2.look_back_on|look back on||geçmişe dönüp bakmak|hatırlamak
+phrasal_verbs_2.make_out|make out||seçebilmek|ayırt etmek
+phrasal_verbs_2.miss_out_on|miss out on||kaçırmak|fırsatı kaçırmak
+phrasal_verbs_2.open_up|open up||içini dökmek|açılmak
+phrasal_verbs_2.phase_out|phase out||aşamalı olarak kaldırmak|
+phrasal_verbs_2.play_down|play down||önemsiz göstermek|hafife almak
+phrasal_verbs_2.rule_out|rule out||elemek|ihtimal dışı bırakmak
+phrasal_verbs_2.run_up_against|run up against||karşılaşmak|toslamak
+phrasal_verbs_2.sign_up_for|sign up for||kaydolmak|yazılmak
+phrasal_verbs_2.single_out|single out||ayrı tutmak|tek tek seçmek
+phrasal_verbs_2.stand_for|stand for||anlamına gelmek|temsil etmek
+
+@sentences 1
+phrasal_verbs_2.s1_1|You can always count on me.||Bana her zaman güvenebilirsin.|
+phrasal_verbs_2.s1_2|The meeting dragged on for hours.|For hours the meeting dragged on.|Toplantı saatlerce uzayıp gitti.|
+phrasal_verbs_2.s1_3|What does this letter stand for?||Bu harf ne anlama geliyor?|
+phrasal_verbs_2.s1_4|Our travel plans fell through.||Seyahat planlarımız suya düştü.|
+phrasal_verbs_2.s1_5|She talked me into buying it.||Onu almam için beni ikna etti.|
+phrasal_verbs_2.s1_6|I bumped into an old classmate.||Eski bir sınıf arkadaşıma rastladım.|
+phrasal_verbs_2.s1_7|The painkiller is wearing off.||Ağrı kesicinin etkisi geçiyor.|
+phrasal_verbs_2.s1_8|They laid off fifty workers.||Elli işçiyi işten çıkardılar.|
+
+@sentences 2
+phrasal_verbs_2.s2_1|I need to brush up on my French before the trip.|Before the trip I need to brush up on my French.|Yolculuktan önce Fransızcamı tazelemem gerekiyor.|
+phrasal_verbs_2.s2_2|Think it over and give me your answer on Monday.||İyice düşün ve cevabını pazartesi ver.|
+phrasal_verbs_2.s2_3|She came down with the flu two days before the wedding.|Two days before the wedding she came down with the flu.|Düğünden iki gün önce gribe yakalandı.|
+phrasal_verbs_2.s2_4|The buyer backed out at the last minute.|At the last minute the buyer backed out.|Alıcı son dakikada vazgeçti.|
+phrasal_verbs_2.s2_5|I still have not got around to painting the kitchen.||Mutfağı boyamaya hâlâ fırsat bulamadım.|
+phrasal_verbs_2.s2_6|His fear of water stems from an accident in his childhood.||Su korkusu, çocukluğunda geçirdiği bir kazadan kaynaklanıyor.|
+phrasal_verbs_2.s2_7|You will miss out on a great opportunity if you wait.|If you wait you will miss out on a great opportunity.|Beklersen harika bir fırsatı kaçıracaksın.|
+phrasal_verbs_2.s2_8|The government is going to phase out coal by 2035.|By 2035 the government is going to phase out coal.|Hükûmet 2035'e kadar kömürü aşamalı olarak kaldıracak.|
+
+@sentences 3
+phrasal_verbs_2.s3_1|We managed to iron out most of the problems, so we can go ahead with the project in May.||Sorunların çoğunu gidermeyi başardık, bu yüzden projeyi mayısta uygulamaya koyabiliriz.|
+phrasal_verbs_2.s3_2|It all boils down to whether the two sides are willing to trust each other.||Her şey, iki tarafın birbirine güvenmeye istekli olup olmadığına dayanıyor.|
+phrasal_verbs_2.s3_3|The company tried to play down the data breach, but the details turned up in the press.||Şirket veri ihlalini önemsiz göstermeye çalıştı ama ayrıntılar basında ortaya çıktı.|
+phrasal_verbs_2.s3_4|When I look back on my student days, I realize how easily we got by on very little money.|I realize how easily we got by on very little money when I look back on my student days.|Öğrencilik günlerime dönüp baktığımda ne kadar az parayla ne kadar kolay geçindiğimizi fark ediyorum.|
+phrasal_verbs_2.s3_5|Police have not ruled out the possibility that the fire was started on purpose.||Polis, yangının kasten çıkarılmış olabileceği ihtimalini elemedi.|
+phrasal_verbs_2.s3_6|She finally opened up about the loss of her father after years of keeping it to herself.||Yıllarca içine attıktan sonra sonunda babasının kaybı hakkında içini döktü.|
+phrasal_verbs_2.s3_7|My friends tried to talk me out of quitting, but I had already drawn up a business plan.||Arkadaşlarım beni istifa etmekten vazgeçirmeye çalıştı ama ben çoktan bir iş planı hazırlamıştım.|
+phrasal_verbs_2.s3_8|Among dozens of applicants, she stood out because she could explain complex ideas in simple words.|She stood out because she could explain complex ideas in simple words among dozens of applicants.|Karmaşık fikirleri basit sözlerle anlatabildiği için onlarca aday arasından öne çıktı.|

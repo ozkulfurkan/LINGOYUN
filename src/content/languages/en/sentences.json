@@ -10258,5 +10258,4994 @@
   },
   "powerful_verbs.s3_elicit": {
     "text": "A skilled interviewer knows that a long silence will often elicit a more honest answer than another question."
+  },
+  "animals_1.s1_1": {
+    "text": "The monkey is in the tree."
+  },
+  "animals_1.s1_2": {
+    "text": "I have two pets."
+  },
+  "animals_1.s1_3": {
+    "text": "Lions eat meat."
+  },
+  "animals_1.s1_4": {
+    "text": "The bear is very big."
+  },
+  "animals_1.s1_5": {
+    "text": "Our parrot can speak."
+  },
+  "animals_1.s1_6": {
+    "text": "I am afraid of snakes."
+  },
+  "animals_1.s1_7": {
+    "text": "The turtle is slow."
+  },
+  "animals_1.s1_8": {
+    "text": "She has a white rabbit."
+  },
+  "animals_1.s2_1": {
+    "text": "We saw a giraffe and two zebras at the zoo.",
+    "alt": ["At the zoo we saw a giraffe and two zebras."]
+  },
+  "animals_1.s2_2": {
+    "text": "My grandfather has goats and a donkey on his farm.",
+    "alt": ["On his farm my grandfather has goats and a donkey."]
+  },
+  "animals_1.s2_3": {
+    "text": "Whales and dolphins live in the sea.",
+    "alt": ["Dolphins and whales live in the sea."]
+  },
+  "animals_1.s2_4": {
+    "text": "There is a big spider in the bathroom.",
+    "alt": ["In the bathroom there is a big spider."]
+  },
+  "animals_1.s2_5": {
+    "text": "The squirrel runs up the tree very fast."
+  },
+  "animals_1.s2_6": {
+    "text": "Bees make honey in spring and summer.",
+    "alt": ["In spring and summer bees make honey."]
+  },
+  "animals_1.s2_7": {
+    "text": "Our kitten sleeps next to the puppy."
+  },
+  "animals_1.s2_8": {
+    "text": "You can see penguins and sharks there.",
+    "alt": ["You can see sharks and penguins there."]
+  },
+  "nature_1.s1_1": {
+    "text": "The sunset is beautiful."
+  },
+  "nature_1.s1_2": {
+    "text": "There are many stars."
+  },
+  "nature_1.s1_3": {
+    "text": "The leaves are yellow."
+  },
+  "nature_1.s1_4": {
+    "text": "We sit in the shade."
+  },
+  "nature_1.s1_5": {
+    "text": "I love nature."
+  },
+  "nature_1.s1_6": {
+    "text": "The sand is hot."
+  },
+  "nature_1.s1_7": {
+    "text": "Plants need water."
+  },
+  "nature_1.s1_8": {
+    "text": "The cave is dark and cold.",
+    "alt": ["The cave is cold and dark."]
+  },
+  "nature_1.s2_1": {
+    "text": "We walk up the hill every Sunday morning.",
+    "alt": ["Every Sunday morning we walk up the hill."]
+  },
+  "nature_1.s2_2": {
+    "text": "There is a small pond behind our house.",
+    "alt": ["Behind our house there is a small pond."]
+  },
+  "nature_1.s2_3": {
+    "text": "She has red roses and white daisies in her garden.",
+    "alt": ["In her garden she has red roses and white daisies."]
+  },
+  "nature_1.s2_4": {
+    "text": "It is very hot in the desert during the day.",
+    "alt": ["During the day it is very hot in the desert."]
+  },
+  "nature_1.s2_5": {
+    "text": "The bird has a nest on this branch."
+  },
+  "nature_1.s2_6": {
+    "text": "The path goes through the forest to the waterfall."
+  },
+  "nature_1.s2_7": {
+    "text": "We watched the sunrise from the beach.",
+    "alt": ["From the beach we watched the sunrise."]
+  },
+  "nature_1.s2_8": {
+    "text": "I want to live near the ocean."
+  },
+  "fruit_vegetables.s1_1": {
+    "text": "These strawberries are sweet."
+  },
+  "fruit_vegetables.s1_2": {
+    "text": "I do not like garlic."
+  },
+  "fruit_vegetables.s1_3": {
+    "text": "The peach is ripe."
+  },
+  "fruit_vegetables.s1_4": {
+    "text": "We need spinach."
+  },
+  "fruit_vegetables.s1_5": {
+    "text": "Do you eat eggplant?"
+  },
+  "fruit_vegetables.s1_6": {
+    "text": "Watermelon is my favorite fruit."
+  },
+  "fruit_vegetables.s1_7": {
+    "text": "She buys two pears."
+  },
+  "fruit_vegetables.s1_8": {
+    "text": "The cherries are fresh."
+  },
+  "fruit_vegetables.s2_1": {
+    "text": "I want a slice of melon, please."
+  },
+  "fruit_vegetables.s2_2": {
+    "text": "My mother cooks beans with tomato and garlic."
+  },
+  "fruit_vegetables.s2_3": {
+    "text": "There are walnuts and raisins in this cake.",
+    "alt": ["There are raisins and walnuts in this cake."]
+  },
+  "fruit_vegetables.s2_4": {
+    "text": "We grow corn and pumpkins on our farm.",
+    "alt": ["On our farm we grow corn and pumpkins."]
+  },
+  "fruit_vegetables.s2_5": {
+    "text": "Peel the potatoes and wash the lettuce.",
+    "alt": ["Wash the lettuce and peel the potatoes."]
+  },
+  "fruit_vegetables.s2_6": {
+    "text": "The market sells fresh figs in August.",
+    "alt": ["In August the market sells fresh figs."]
+  },
+  "fruit_vegetables.s2_7": {
+    "text": "I eat an apple or a pear every day.",
+    "alt": ["Every day I eat an apple or a pear."]
+  },
+  "fruit_vegetables.s2_8": {
+    "text": "Put some parsley on the soup."
+  },
+  "kitchen_1.s1_1": {
+    "text": "The kettle is hot."
+  },
+  "kitchen_1.s1_2": {
+    "text": "Where is the lid?"
+  },
+  "kitchen_1.s1_3": {
+    "text": "I need a clean pan."
+  },
+  "kitchen_1.s1_4": {
+    "text": "The mug is on the table."
+  },
+  "kitchen_1.s1_5": {
+    "text": "We have no flour."
+  },
+  "kitchen_1.s1_6": {
+    "text": "Put the milk in the jug."
+  },
+  "kitchen_1.s1_7": {
+    "text": "The cupboard is empty."
+  },
+  "kitchen_1.s1_8": {
+    "text": "This cookie is delicious."
+  },
+  "kitchen_1.s2_1": {
+    "text": "Mix the eggs and the flour in a big bowl.",
+    "alt": ["In a big bowl mix the eggs and the flour."]
+  },
+  "kitchen_1.s2_2": {
+    "text": "Boil the water and make some tea."
+  },
+  "kitchen_1.s2_3": {
+    "text": "I wash the dishes and my husband cooks."
+  },
+  "kitchen_1.s2_4": {
+    "text": "There are two pizzas in the oven.",
+    "alt": ["In the oven there are two pizzas."]
+  },
+  "kitchen_1.s2_5": {
+    "text": "My son wants ice cream after dinner.",
+    "alt": ["After dinner my son wants ice cream."]
+  },
+  "kitchen_1.s2_6": {
+    "text": "She makes pancakes for breakfast on Sundays.",
+    "alt": ["On Sundays she makes pancakes for breakfast."]
+  },
+  "kitchen_1.s2_7": {
+    "text": "Put one teaspoon of sugar in my coffee."
+  },
+  "kitchen_1.s2_8": {
+    "text": "The glasses are next to the big jar."
+  },
+  "clothes_2.s1_1": {
+    "text": "My boots are dirty."
+  },
+  "clothes_2.s1_2": {
+    "text": "He wears a black tie."
+  },
+  "clothes_2.s1_3": {
+    "text": "These jeans are too tight."
+  },
+  "clothes_2.s1_4": {
+    "text": "Where are my glasses?"
+  },
+  "clothes_2.s1_5": {
+    "text": "I like your necklace."
+  },
+  "clothes_2.s1_6": {
+    "text": "This suit is expensive."
+  },
+  "clothes_2.s1_7": {
+    "text": "The shirt has no pockets."
+  },
+  "clothes_2.s1_8": {
+    "text": "Put on your raincoat.",
+    "alt": ["Put your raincoat on."]
+  },
+  "clothes_2.s2_1": {
+    "text": "Take off your shoes and wear these slippers."
+  },
+  "clothes_2.s2_2": {
+    "text": "She bought a leather belt for her father.",
+    "alt": ["For her father she bought a leather belt."]
+  },
+  "clothes_2.s2_3": {
+    "text": "I wear sneakers and shorts in summer.",
+    "alt": ["In summer I wear sneakers and shorts."]
+  },
+  "clothes_2.s2_4": {
+    "text": "My daughter has silver earrings and a gold ring.",
+    "alt": ["My daughter has a gold ring and silver earrings."]
+  },
+  "clothes_2.s2_5": {
+    "text": "The students wear a blue uniform at school.",
+    "alt": ["At school the students wear a blue uniform."]
+  },
+  "clothes_2.s2_6": {
+    "text": "There is a button missing on my coat."
+  },
+  "clothes_2.s2_7": {
+    "text": "This sweater is warm because it is wool.",
+    "alt": ["Because it is wool this sweater is warm."]
+  },
+  "clothes_2.s2_8": {
+    "text": "He does not like tight clothes."
+  },
+  "home_2.s1_1": {
+    "text": "The vase is on the desk."
+  },
+  "home_2.s1_2": {
+    "text": "Your room is messy."
+  },
+  "home_2.s1_3": {
+    "text": "My alarm clock is broken."
+  },
+  "home_2.s1_4": {
+    "text": "The car is in the garage."
+  },
+  "home_2.s1_5": {
+    "text": "We need a new light bulb."
+  },
+  "home_2.s1_6": {
+    "text": "The children are upstairs."
+  },
+  "home_2.s1_7": {
+    "text": "It is cold outside.",
+    "alt": ["Outside it is cold."]
+  },
+  "home_2.s1_8": {
+    "text": "The ceiling is white."
+  },
+  "home_2.s2_1": {
+    "text": "There are clean sheets on the bed.",
+    "alt": ["On the bed there are clean sheets."]
+  },
+  "home_2.s2_2": {
+    "text": "I read in this armchair every evening.",
+    "alt": ["Every evening I read in this armchair."]
+  },
+  "home_2.s2_3": {
+    "text": "We have shampoo but we need toothpaste."
+  },
+  "home_2.s2_4": {
+    "text": "Give me the hammer and two nails."
+  },
+  "home_2.s2_5": {
+    "text": "The bathroom is downstairs next to the kitchen."
+  },
+  "home_2.s2_6": {
+    "text": "My neighbor has a white fence around his yard."
+  },
+  "home_2.s2_7": {
+    "text": "There is a letter for you in the mailbox.",
+    "alt": ["In the mailbox there is a letter for you."]
+  },
+  "home_2.s2_8": {
+    "text": "Our living room is small but very tidy."
+  },
+  "body_care.s1_1": {
+    "text": "My throat hurts."
+  },
+  "body_care.s1_2": {
+    "text": "She has curly hair."
+  },
+  "body_care.s1_3": {
+    "text": "My uncle is bald."
+  },
+  "body_care.s1_4": {
+    "text": "I have a stomachache."
+  },
+  "body_care.s1_5": {
+    "text": "Your skin is very soft."
+  },
+  "body_care.s1_6": {
+    "text": "He shaves every morning.",
+    "alt": ["Every morning he shaves."]
+  },
+  "body_care.s1_7": {
+    "text": "This perfume smells good."
+  },
+  "body_care.s1_8": {
+    "text": "What is your height?"
+  },
+  "body_care.s2_1": {
+    "text": "My wrist hurts when I write.",
+    "alt": ["When I write my wrist hurts."]
+  },
+  "body_care.s2_2": {
+    "text": "She wears red lipstick but no other makeup."
+  },
+  "body_care.s2_3": {
+    "text": "I need a haircut before the wedding.",
+    "alt": ["Before the wedding I need a haircut."]
+  },
+  "body_care.s2_4": {
+    "text": "The baby is sleepy and hungry.",
+    "alt": ["The baby is hungry and sleepy."]
+  },
+  "body_care.s2_5": {
+    "text": "My father has a mustache but no beard."
+  },
+  "body_care.s2_6": {
+    "text": "Use this cream for your dry hands.",
+    "alt": ["For your dry hands use this cream."]
+  },
+  "body_care.s2_7": {
+    "text": "The hairdresser is open until seven."
+  },
+  "body_care.s2_8": {
+    "text": "He has strong bones and muscles.",
+    "alt": ["He has strong muscles and bones."]
+  },
+  "sports_1.s1_1": {
+    "text": "I play tennis on Fridays.",
+    "alt": ["On Fridays I play tennis."]
+  },
+  "sports_1.s1_2": {
+    "text": "The match starts at eight.",
+    "alt": ["At eight the match starts."]
+  },
+  "sports_1.s1_3": {
+    "text": "He is a good goalkeeper."
+  },
+  "sports_1.s1_4": {
+    "text": "We go to the gym."
+  },
+  "sports_1.s1_5": {
+    "text": "Can you ride a horse?"
+  },
+  "sports_1.s1_6": {
+    "text": "She won a gold medal."
+  },
+  "sports_1.s1_7": {
+    "text": "Swimming is fun."
+  },
+  "sports_1.s1_8": {
+    "text": "The coach is angry."
+  },
+  "sports_1.s2_1": {
+    "text": "My son plays basketball after school.",
+    "alt": ["After school my son plays basketball."]
+  },
+  "sports_1.s2_2": {
+    "text": "Our team won the match by one goal."
+  },
+  "sports_1.s2_3": {
+    "text": "We play chess or cards in the evening.",
+    "alt": ["In the evening we play chess or cards."]
+  },
+  "sports_1.s2_4": {
+    "text": "There are many fans at the stadium today.",
+    "alt": ["Today there are many fans at the stadium."]
+  },
+  "sports_1.s2_5": {
+    "text": "Always wear a helmet when you ride a bicycle.",
+    "alt": ["When you ride a bicycle always wear a helmet."]
+  },
+  "sports_1.s2_6": {
+    "text": "I want to learn karate this year.",
+    "alt": ["This year I want to learn karate."]
+  },
+  "sports_1.s2_7": {
+    "text": "The swimming pool is closed on Mondays.",
+    "alt": ["On Mondays the swimming pool is closed."]
+  },
+  "sports_1.s2_8": {
+    "text": "The winner of the race is only sixteen."
+  },
+  "jobs_1.s1_1": {
+    "text": "My sister is a pilot."
+  },
+  "jobs_1.s1_2": {
+    "text": "The baker gets up early."
+  },
+  "jobs_1.s1_3": {
+    "text": "He works as a gardener."
+  },
+  "jobs_1.s1_4": {
+    "text": "The mechanic fixes cars."
+  },
+  "jobs_1.s1_5": {
+    "text": "She is a famous singer."
+  },
+  "jobs_1.s1_6": {
+    "text": "We need an architect."
+  },
+  "jobs_1.s1_7": {
+    "text": "Are you a musician?"
+  },
+  "jobs_1.s1_8": {
+    "text": "The vet is very kind."
+  },
+  "jobs_1.s2_1": {
+    "text": "My father was a soldier for twenty years.",
+    "alt": ["For twenty years my father was a soldier."]
+  },
+  "jobs_1.s2_2": {
+    "text": "The firefighters arrived in five minutes.",
+    "alt": ["In five minutes the firefighters arrived."]
+  },
+  "jobs_1.s2_3": {
+    "text": "The tailor will finish my suit on Friday.",
+    "alt": ["On Friday the tailor will finish my suit."]
+  },
+  "jobs_1.s2_4": {
+    "text": "Her husband is a truck driver and works at night."
+  },
+  "jobs_1.s2_5": {
+    "text": "The photographer takes pictures at weddings.",
+    "alt": ["At weddings the photographer takes pictures."]
+  },
+  "jobs_1.s2_6": {
+    "text": "My cousin wants to be an actress."
+  },
+  "jobs_1.s2_7": {
+    "text": "The librarian helps the students find books."
+  },
+  "jobs_1.s2_8": {
+    "text": "I go to the barber once a month.",
+    "alt": ["Once a month I go to the barber."]
+  },
+  "vehicles_1.s1_1": {
+    "text": "I go to work by bus."
+  },
+  "vehicles_1.s1_2": {
+    "text": "The tunnel is very long."
+  },
+  "vehicles_1.s1_3": {
+    "text": "Fasten your seat belt."
+  },
+  "vehicles_1.s1_4": {
+    "text": "The ferry is late today.",
+    "alt": ["Today the ferry is late."]
+  },
+  "vehicles_1.s1_5": {
+    "text": "Get off at the next stop.",
+    "alt": ["At the next stop get off."]
+  },
+  "vehicles_1.s1_6": {
+    "text": "The train station is near."
+  },
+  "vehicles_1.s1_7": {
+    "text": "We go to school on foot."
+  },
+  "vehicles_1.s1_8": {
+    "text": "My car needs new tires."
+  },
+  "vehicles_1.s2_1": {
+    "text": "There is a gas station on the highway.",
+    "alt": ["On the highway there is a gas station."]
+  },
+  "vehicles_1.s2_2": {
+    "text": "Cross the street at the crosswalk.",
+    "alt": ["At the crosswalk cross the street."]
+  },
+  "vehicles_1.s2_3": {
+    "text": "We parked the van in front of the hotel.",
+    "alt": ["In front of the hotel we parked the van."]
+  },
+  "vehicles_1.s2_4": {
+    "text": "The ferry goes to the island twice a day.",
+    "alt": ["Twice a day the ferry goes to the island."]
+  },
+  "vehicles_1.s2_5": {
+    "text": "I do not have a driver's license."
+  },
+  "vehicles_1.s2_6": {
+    "text": "Turn left at the stop sign.",
+    "alt": ["At the stop sign turn left."]
+  },
+  "vehicles_1.s2_7": {
+    "text": "The helicopter is landing on the roof."
+  },
+  "vehicles_1.s2_8": {
+    "text": "The parking lot is behind the supermarket."
+  },
+  "small_talk.s1_1": {
+    "text": "Where are you from?"
+  },
+  "small_talk.s1_2": {
+    "text": "What time is it now?"
+  },
+  "small_talk.s1_3": {
+    "text": "Have fun at the party!"
+  },
+  "small_talk.s1_4": {
+    "text": "Can you help me, please?",
+    "alt": ["Please can you help me?"]
+  },
+  "small_talk.s1_5": {
+    "text": "I don't know the answer."
+  },
+  "small_talk.s1_6": {
+    "text": "Let's go to the movies."
+  },
+  "small_talk.s1_7": {
+    "text": "Be careful on the stairs."
+  },
+  "small_talk.s1_8": {
+    "text": "Come in and sit down."
+  },
+  "small_talk.s2_1": {
+    "text": "I work in a bank at the moment.",
+    "alt": ["At the moment I work in a bank."]
+  },
+  "small_talk.s2_2": {
+    "text": "Don't worry, the bus is coming."
+  },
+  "small_talk.s2_3": {
+    "text": "I'm sorry, I don't understand your question."
+  },
+  "small_talk.s2_4": {
+    "text": "Just a moment, I need my coat."
+  },
+  "small_talk.s2_5": {
+    "text": "Call me when you get home.",
+    "alt": ["When you get home call me."]
+  },
+  "small_talk.s2_6": {
+    "text": "My brother is late as usual.",
+    "alt": ["As usual my brother is late."]
+  },
+  "small_talk.s2_7": {
+    "text": "It doesn't matter, we have time."
+  },
+  "small_talk.s2_8": {
+    "text": "That's a good idea, let's do it."
+  },
+  "numbers_2.s1_1": {
+    "text": "I need some milk."
+  },
+  "numbers_2.s1_2": {
+    "text": "We both like tea."
+  },
+  "numbers_2.s1_3": {
+    "text": "It is five kilometers away."
+  },
+  "numbers_2.s1_4": {
+    "text": "Do you have any questions?"
+  },
+  "numbers_2.s1_5": {
+    "text": "I want another coffee."
+  },
+  "numbers_2.s1_6": {
+    "text": "This is my tenth book."
+  },
+  "numbers_2.s1_7": {
+    "text": "The box is at the bottom."
+  },
+  "numbers_2.s1_8": {
+    "text": "Eat less sugar."
+  },
+  "numbers_2.s2_1": {
+    "text": "I go to the gym twice a week.",
+    "alt": ["Twice a week I go to the gym."]
+  },
+  "numbers_2.s2_2": {
+    "text": "Two kilograms of apples and one liter of milk, please.",
+    "alt": ["One liter of milk and two kilograms of apples, please."]
+  },
+  "numbers_2.s2_3": {
+    "text": "All the students have the same book."
+  },
+  "numbers_2.s2_4": {
+    "text": "She bought a pair of black shoes."
+  },
+  "numbers_2.s2_5": {
+    "text": "Each ticket costs fifteen dollars."
+  },
+  "numbers_2.s2_6": {
+    "text": "There are only a few chairs in the room.",
+    "alt": ["In the room there are only a few chairs."]
+  },
+  "numbers_2.s2_7": {
+    "text": "The other keys are on the top shelf."
+  },
+  "numbers_2.s2_8": {
+    "text": "This table is thick but that one is thin."
+  },
+  "actions_1b.s1_1": {
+    "text": "Turn off the TV.",
+    "alt": ["Turn the TV off."]
+  },
+  "actions_1b.s1_2": {
+    "text": "I need your help."
+  },
+  "actions_1b.s1_3": {
+    "text": "Look at this photo."
+  },
+  "actions_1b.s1_4": {
+    "text": "We go to bed at eleven.",
+    "alt": ["At eleven we go to bed."]
+  },
+  "actions_1b.s1_5": {
+    "text": "She loves her job."
+  },
+  "actions_1b.s1_6": {
+    "text": "Sit down, please.",
+    "alt": ["Please sit down."]
+  },
+  "actions_1b.s1_7": {
+    "text": "I was born in May."
+  },
+  "actions_1b.s1_8": {
+    "text": "They want to marry."
+  },
+  "actions_1b.s2_1": {
+    "text": "I am looking for my car keys."
+  },
+  "actions_1b.s2_2": {
+    "text": "We are waiting for the train to Ankara."
+  },
+  "actions_1b.s2_3": {
+    "text": "The phone is ringing in the other room.",
+    "alt": ["In the other room the phone is ringing."]
+  },
+  "actions_1b.s2_4": {
+    "text": "He fell asleep in front of the television.",
+    "alt": ["In front of the television he fell asleep."]
+  },
+  "actions_1b.s2_5": {
+    "text": "Put your bag on the chair."
+  },
+  "actions_1b.s2_6": {
+    "text": "Did you lock the door this morning?"
+  },
+  "actions_1b.s2_7": {
+    "text": "She came back from work very late."
+  },
+  "actions_1b.s2_8": {
+    "text": "I feed my cat twice a day.",
+    "alt": ["Twice a day I feed my cat."]
+  },
+  "music_arts.s1_1": {
+    "text": "She plays the violin very well."
+  },
+  "music_arts.s1_2": {
+    "text": "The band is on the stage.",
+    "alt": ["On the stage is the band."]
+  },
+  "music_arts.s1_3": {
+    "text": "His drawings are very creative."
+  },
+  "music_arts.s1_4": {
+    "text": "I like folk music."
+  },
+  "music_arts.s1_5": {
+    "text": "The gallery opens at ten.",
+    "alt": ["At ten the gallery opens."]
+  },
+  "music_arts.s1_6": {
+    "text": "They know all the lyrics."
+  },
+  "music_arts.s1_7": {
+    "text": "We have rehearsal tonight.",
+    "alt": ["Tonight we have rehearsal."]
+  },
+  "music_arts.s1_8": {
+    "text": "The comedy was really funny."
+  },
+  "music_arts.s2_1": {
+    "text": "My daughter has been playing the piano for three years.",
+    "alt": ["For three years my daughter has been playing the piano."]
+  },
+  "music_arts.s2_2": {
+    "text": "The audience clapped for more than five minutes."
+  },
+  "music_arts.s2_3": {
+    "text": "There is a statue of a famous poet in the square.",
+    "alt": ["In the square there is a statue of a famous poet."]
+  },
+  "music_arts.s2_4": {
+    "text": "The singer's new album is better than the old one."
+  },
+  "music_arts.s2_5": {
+    "text": "He painted a portrait of his mother last year.",
+    "alt": ["Last year he painted a portrait of his mother."]
+  },
+  "music_arts.s2_6": {
+    "text": "We bought tickets for the jazz festival in July."
+  },
+  "music_arts.s2_7": {
+    "text": "She is taking a pottery class on Saturdays.",
+    "alt": ["On Saturdays she is taking a pottery class."]
+  },
+  "music_arts.s2_8": {
+    "text": "The costumes in this musical are amazing."
+  },
+  "cooking_2.s1_1": {
+    "text": "Chop the onions first.",
+    "alt": ["First chop the onions."]
+  },
+  "cooking_2.s1_2": {
+    "text": "The chicken is still raw."
+  },
+  "cooking_2.s1_3": {
+    "text": "Add some black pepper."
+  },
+  "cooking_2.s1_4": {
+    "text": "The bread is burnt."
+  },
+  "cooking_2.s1_5": {
+    "text": "Cover the pan with a lid."
+  },
+  "cooking_2.s1_6": {
+    "text": "This lemon is very sour."
+  },
+  "cooking_2.s1_7": {
+    "text": "Heat the oven to 200 degrees."
+  },
+  "cooking_2.s1_8": {
+    "text": "I never eat seafood."
+  },
+  "cooking_2.s2_1": {
+    "text": "Spread the butter on the bread while it is hot.",
+    "alt": ["While it is hot spread the butter on the bread."]
+  },
+  "cooking_2.s2_2": {
+    "text": "My grandmother cooks lentils with cumin and olive oil.",
+    "alt": ["My grandmother cooks lentils with olive oil and cumin."]
+  },
+  "cooking_2.s2_3": {
+    "text": "Beat three eggs and add a glass of milk."
+  },
+  "cooking_2.s2_4": {
+    "text": "We ran out of baking powder, so there is no cake."
+  },
+  "cooking_2.s2_5": {
+    "text": "Take the meat out of the freezer to defrost it.",
+    "alt": ["To defrost it take the meat out of the freezer."]
+  },
+  "cooking_2.s2_6": {
+    "text": "The lamb was tender and the salad was fresh.",
+    "alt": ["The salad was fresh and the lamb was tender."]
+  },
+  "cooking_2.s2_7": {
+    "text": "Drain the pasta and put it back in the pan."
+  },
+  "cooking_2.s2_8": {
+    "text": "Sprinkle some cinnamon on top before you serve it.",
+    "alt": ["Before you serve it sprinkle some cinnamon on top."]
+  },
+  "countries.s1_1": {
+    "text": "She speaks Spanish and French.",
+    "alt": ["She speaks French and Spanish."]
+  },
+  "countries.s1_2": {
+    "text": "What is your nationality?"
+  },
+  "countries.s1_3": {
+    "text": "The capital of Japan is Tokyo.",
+    "alt": ["Tokyo is the capital of Japan."]
+  },
+  "countries.s1_4": {
+    "text": "He has a German accent."
+  },
+  "countries.s1_5": {
+    "text": "They want peace, not war."
+  },
+  "countries.s1_6": {
+    "text": "The palace is open today.",
+    "alt": ["Today the palace is open."]
+  },
+  "countries.s1_7": {
+    "text": "I have never been to Africa."
+  },
+  "countries.s1_8": {
+    "text": "This is an old custom."
+  },
+  "countries.s2_1": {
+    "text": "Istanbul is the only city on two continents."
+  },
+  "countries.s2_2": {
+    "text": "The population of China is more than one billion."
+  },
+  "countries.s2_3": {
+    "text": "My cousin moved from Turkey to the Netherlands last year.",
+    "alt": ["Last year my cousin moved from Turkey to the Netherlands."]
+  },
+  "countries.s2_4": {
+    "text": "We visited a castle and two churches in Spain.",
+    "alt": ["In Spain we visited a castle and two churches."]
+  },
+  "countries.s2_5": {
+    "text": "Foreigners need a visa to enter this country."
+  },
+  "countries.s2_6": {
+    "text": "The president will meet the king next week.",
+    "alt": ["Next week the president will meet the king."]
+  },
+  "countries.s2_7": {
+    "text": "Arabic is written from right to left."
+  },
+  "countries.s2_8": {
+    "text": "I love learning about other cultures and languages.",
+    "alt": ["I love learning about other languages and cultures."]
+  },
+  "childcare.s1_1": {
+    "text": "The baby is crawling now.",
+    "alt": ["Now the baby is crawling."]
+  },
+  "childcare.s1_2": {
+    "text": "Where is the pacifier?"
+  },
+  "childcare.s1_3": {
+    "text": "We need more diapers."
+  },
+  "childcare.s1_4": {
+    "text": "He is a naughty boy."
+  },
+  "childcare.s1_5": {
+    "text": "Your baby is so cute!"
+  },
+  "childcare.s1_6": {
+    "text": "The twins are asleep."
+  },
+  "childcare.s1_7": {
+    "text": "I grew up in a village."
+  },
+  "childcare.s1_8": {
+    "text": "Please behave at dinner.",
+    "alt": ["Behave at dinner, please."]
+  },
+  "childcare.s2_1": {
+    "text": "My mother looks after our daughter while we work.",
+    "alt": ["While we work my mother looks after our daughter."]
+  },
+  "childcare.s2_2": {
+    "text": "I sing a lullaby to my son at bedtime.",
+    "alt": ["At bedtime I sing a lullaby to my son."]
+  },
+  "childcare.s2_3": {
+    "text": "They are going to adopt a child next year.",
+    "alt": ["Next year they are going to adopt a child."]
+  },
+  "childcare.s2_4": {
+    "text": "The children are playing on the swings and the slide.",
+    "alt": ["The children are playing on the slide and the swings."]
+  },
+  "childcare.s2_5": {
+    "text": "Grandparents often spoil their grandchildren."
+  },
+  "childcare.s2_6": {
+    "text": "She had a happy childhood by the sea."
+  },
+  "childcare.s2_7": {
+    "text": "The newborn sleeps sixteen hours a day."
+  },
+  "childcare.s2_8": {
+    "text": "Our daycare is closed on public holidays.",
+    "alt": ["On public holidays our daycare is closed."]
+  },
+  "repairs_tools.s1_1": {
+    "text": "The screw is loose."
+  },
+  "repairs_tools.s1_2": {
+    "text": "There is a stain on my shirt.",
+    "alt": ["On my shirt there is a stain."]
+  },
+  "repairs_tools.s1_3": {
+    "text": "The drain is blocked again.",
+    "alt": ["Again the drain is blocked."]
+  },
+  "repairs_tools.s1_4": {
+    "text": "I hate housework."
+  },
+  "repairs_tools.s1_5": {
+    "text": "The door is stuck."
+  },
+  "repairs_tools.s1_6": {
+    "text": "Can you hang this picture?"
+  },
+  "repairs_tools.s1_7": {
+    "text": "This key is old and rusty.",
+    "alt": ["This key is rusty and old."]
+  },
+  "repairs_tools.s1_8": {
+    "text": "Wipe the table, please.",
+    "alt": ["Please wipe the table."]
+  },
+  "repairs_tools.s2_1": {
+    "text": "We need a ladder and a drill to hang the lamp.",
+    "alt": ["To hang the lamp we need a ladder and a drill."]
+  },
+  "repairs_tools.s2_2": {
+    "text": "My son mows the lawn every two weeks.",
+    "alt": ["Every two weeks my son mows the lawn."]
+  },
+  "repairs_tools.s2_3": {
+    "text": "There is a crack in the bathroom wall.",
+    "alt": ["In the bathroom wall there is a crack."]
+  },
+  "repairs_tools.s2_4": {
+    "text": "It took two hours to assemble this wardrobe."
+  },
+  "repairs_tools.s2_5": {
+    "text": "I took my suit to the dry cleaner yesterday.",
+    "alt": ["Yesterday I took my suit to the dry cleaner."]
+  },
+  "repairs_tools.s2_6": {
+    "text": "Do not use bleach on colored clothes.",
+    "alt": ["On colored clothes do not use bleach."]
+  },
+  "repairs_tools.s2_7": {
+    "text": "Measure the wall before you buy the wallpaper.",
+    "alt": ["Before you buy the wallpaper measure the wall."]
+  },
+  "repairs_tools.s2_8": {
+    "text": "He folds the clothes and I iron the shirts.",
+    "alt": ["I iron the shirts and he folds the clothes."]
+  },
+  "books_movies.s1_1": {
+    "text": "The ending was very sad."
+  },
+  "books_movies.s1_2": {
+    "text": "Who is the director?"
+  },
+  "books_movies.s1_3": {
+    "text": "I never watch horror movies."
+  },
+  "books_movies.s1_4": {
+    "text": "The plot is too predictable."
+  },
+  "books_movies.s1_5": {
+    "text": "She keeps a diary."
+  },
+  "books_movies.s1_6": {
+    "text": "The trailer looks exciting."
+  },
+  "books_movies.s1_7": {
+    "text": "He won three awards."
+  },
+  "books_movies.s1_8": {
+    "text": "This is a true story."
+  },
+  "books_movies.s2_1": {
+    "text": "The movie is based on a novel by a Turkish author."
+  },
+  "books_movies.s2_2": {
+    "text": "I prefer watching foreign movies with subtitles."
+  },
+  "books_movies.s2_3": {
+    "text": "The main character is a detective who cannot sleep."
+  },
+  "books_movies.s2_4": {
+    "text": "She reads a chapter every night before bed.",
+    "alt": ["Every night before bed she reads a chapter."]
+  },
+  "books_movies.s2_5": {
+    "text": "The last scene was so moving that everyone cried."
+  },
+  "books_movies.s2_6": {
+    "text": "The sequel was not as good as the first movie."
+  },
+  "books_movies.s2_7": {
+    "text": "My favorite science fiction writer has a new book."
+  },
+  "books_movies.s2_8": {
+    "text": "The biography of the scientist became a best seller."
+  },
+  "outdoors.s1_1": {
+    "text": "We put up the tent before dark.",
+    "alt": ["Before dark we put up the tent."]
+  },
+  "outdoors.s1_2": {
+    "text": "The trail is very steep."
+  },
+  "outdoors.s1_3": {
+    "text": "A mosquito bit me."
+  },
+  "outdoors.s1_4": {
+    "text": "The water is shallow here.",
+    "alt": ["Here the water is shallow."]
+  },
+  "outdoors.s1_5": {
+    "text": "Put on some sunscreen."
+  },
+  "outdoors.s1_6": {
+    "text": "The rocks are slippery."
+  },
+  "outdoors.s1_7": {
+    "text": "I caught a big fish."
+  },
+  "outdoors.s1_8": {
+    "text": "Do not forget the compass."
+  },
+  "outdoors.s2_1": {
+    "text": "We sat around the campfire and told stories."
+  },
+  "outdoors.s2_2": {
+    "text": "You must wear a life jacket in the canoe.",
+    "alt": ["In the canoe you must wear a life jacket."]
+  },
+  "outdoors.s2_3": {
+    "text": "They reached the peak after six hours.",
+    "alt": ["After six hours they reached the peak."]
+  },
+  "outdoors.s2_4": {
+    "text": "Some mushrooms in this forest are poisonous."
+  },
+  "outdoors.s2_5": {
+    "text": "The thunderstorm started while we were hiking.",
+    "alt": ["While we were hiking the thunderstorm started."]
+  },
+  "outdoors.s2_6": {
+    "text": "He got a bad sunburn on the first day.",
+    "alt": ["On the first day he got a bad sunburn."]
+  },
+  "outdoors.s2_7": {
+    "text": "You can see eagles with these binoculars.",
+    "alt": ["With these binoculars you can see eagles."]
+  },
+  "outdoors.s2_8": {
+    "text": "Camping is forbidden in this national park.",
+    "alt": ["In this national park camping is forbidden."]
+  },
+  "health_2.s1_1": {
+    "text": "My ankle is swollen."
+  },
+  "health_2.s1_2": {
+    "text": "The wound is bleeding."
+  },
+  "health_2.s1_3": {
+    "text": "He fainted on the bus.",
+    "alt": ["On the bus he fainted."]
+  },
+  "health_2.s1_4": {
+    "text": "I have a cavity."
+  },
+  "health_2.s1_5": {
+    "text": "She is allergic to eggs."
+  },
+  "health_2.s1_6": {
+    "text": "Where is the emergency room?"
+  },
+  "health_2.s1_7": {
+    "text": "My eyes are itching."
+  },
+  "health_2.s1_8": {
+    "text": "The operation went well."
+  },
+  "health_2.s2_1": {
+    "text": "I burned my hand, so I need some ointment."
+  },
+  "health_2.s2_2": {
+    "text": "She has a cast on her arm for six weeks."
+  },
+  "health_2.s2_3": {
+    "text": "Take this cough syrup three times a day after meals.",
+    "alt": ["After meals take this cough syrup three times a day."]
+  },
+  "health_2.s2_4": {
+    "text": "He is walking with crutches because he sprained his ankle.",
+    "alt": ["Because he sprained his ankle he is walking with crutches."]
+  },
+  "health_2.s2_5": {
+    "text": "We keep a first aid kit in the car.",
+    "alt": ["In the car we keep a first aid kit."]
+  },
+  "health_2.s2_6": {
+    "text": "It took him two weeks to recover from the flu."
+  },
+  "health_2.s2_7": {
+    "text": "The nurse gave my son an injection."
+  },
+  "health_2.s2_8": {
+    "text": "We waited for an hour in the waiting room.",
+    "alt": ["In the waiting room we waited for an hour."]
+  },
+  "celebrations.s1_1": {
+    "text": "The bride is very nervous."
+  },
+  "celebrations.s1_2": {
+    "text": "We celebrated until midnight."
+  },
+  "celebrations.s1_3": {
+    "text": "She loves surprises."
+  },
+  "celebrations.s1_4": {
+    "text": "Blow out the candles!"
+  },
+  "celebrations.s1_5": {
+    "text": "The ceremony starts at six.",
+    "alt": ["At six the ceremony starts."]
+  },
+  "celebrations.s1_6": {
+    "text": "We are throwing a party."
+  },
+  "celebrations.s1_7": {
+    "text": "Thank you for the invitation."
+  },
+  "celebrations.s1_8": {
+    "text": "He gave a short speech."
+  },
+  "celebrations.s2_1": {
+    "text": "They went to Italy for their honeymoon.",
+    "alt": ["For their honeymoon they went to Italy."]
+  },
+  "celebrations.s2_2": {
+    "text": "My grandparents fast during Ramadan every year.",
+    "alt": ["Every year my grandparents fast during Ramadan."]
+  },
+  "celebrations.s2_3": {
+    "text": "We visit our relatives on religious holidays.",
+    "alt": ["On religious holidays we visit our relatives."]
+  },
+  "celebrations.s2_4": {
+    "text": "The fireworks on New Year's Eve were unforgettable."
+  },
+  "celebrations.s2_5": {
+    "text": "She wore a traditional dress at the wedding.",
+    "alt": ["At the wedding she wore a traditional dress."]
+  },
+  "celebrations.s2_6": {
+    "text": "I need some ribbon to wrap this present.",
+    "alt": ["To wrap this present I need some ribbon."]
+  },
+  "celebrations.s2_7": {
+    "text": "The whole family came to her graduation."
+  },
+  "celebrations.s2_8": {
+    "text": "We decorated the house with balloons and candles.",
+    "alt": ["We decorated the house with candles and balloons."]
+  },
+  "city_services.s1_1": {
+    "text": "I got a parking ticket."
+  },
+  "city_services.s1_2": {
+    "text": "The exit is on the left."
+  },
+  "city_services.s1_3": {
+    "text": "The city center is lively."
+  },
+  "city_services.s1_4": {
+    "text": "We are stuck in traffic."
+  },
+  "city_services.s1_5": {
+    "text": "The entrance is free."
+  },
+  "city_services.s1_6": {
+    "text": "Is there a bakery near here?"
+  },
+  "city_services.s1_7": {
+    "text": "The tower is very old."
+  },
+  "city_services.s1_8": {
+    "text": "Use the bike lane, please.",
+    "alt": ["Please use the bike lane."]
+  },
+  "city_services.s2_1": {
+    "text": "I avoid the subway during rush hour.",
+    "alt": ["During rush hour I avoid the subway."]
+  },
+  "city_services.s2_2": {
+    "text": "The mayor promised to build more bike lanes."
+  },
+  "city_services.s2_3": {
+    "text": "There was a traffic jam because of the construction.",
+    "alt": ["Because of the construction there was a traffic jam."]
+  },
+  "city_services.s2_4": {
+    "text": "You should call your embassy if you lose your passport.",
+    "alt": ["If you lose your passport you should call your embassy."]
+  },
+  "city_services.s2_5": {
+    "text": "They live in a quiet area on the outskirts."
+  },
+  "city_services.s2_6": {
+    "text": "Be careful with your bag, there are pickpockets here."
+  },
+  "city_services.s2_7": {
+    "text": "The hardware store sells paint and light bulbs.",
+    "alt": ["The hardware store sells light bulbs and paint."]
+  },
+  "city_services.s2_8": {
+    "text": "Glass bottles go in the green recycling bin."
+  },
+  "actions_4.s1_1": {
+    "text": "This bag belongs to me."
+  },
+  "actions_4.s1_2": {
+    "text": "Do not ignore me!"
+  },
+  "actions_4.s1_3": {
+    "text": "Prices are increasing again.",
+    "alt": ["Again prices are increasing."]
+  },
+  "actions_4.s1_4": {
+    "text": "He is lying to you."
+  },
+  "actions_4.s1_5": {
+    "text": "It depends on the weather."
+  },
+  "actions_4.s1_6": {
+    "text": "Can I offer you some tea?"
+  },
+  "actions_4.s1_7": {
+    "text": "She hung up on me."
+  },
+  "actions_4.s1_8": {
+    "text": "Fill this bottle with water."
+  },
+  "actions_4.s2_1": {
+    "text": "The price does not include breakfast."
+  },
+  "actions_4.s2_2": {
+    "text": "Let me introduce you to my parents."
+  },
+  "actions_4.s2_3": {
+    "text": "They blamed him for the accident but he was innocent."
+  },
+  "actions_4.s2_4": {
+    "text": "The cat pretended to be asleep."
+  },
+  "actions_4.s2_5": {
+    "text": "My father insisted on paying for dinner."
+  },
+  "actions_4.s2_6": {
+    "text": "I always mix up their names because they are twins.",
+    "alt": ["Because they are twins I always mix up their names."]
+  },
+  "actions_4.s2_7": {
+    "text": "We continued our walk after the rain stopped.",
+    "alt": ["After the rain stopped we continued our walk."]
+  },
+  "actions_4.s2_8": {
+    "text": "This factory produces two thousand cars a week."
+  },
+  "describing_3.s1_1": {
+    "text": "The glass is very fragile."
+  },
+  "describing_3.s1_2": {
+    "text": "I am exhausted today.",
+    "alt": ["Today I am exhausted."]
+  },
+  "describing_3.s1_3": {
+    "text": "The village is so peaceful."
+  },
+  "describing_3.s1_4": {
+    "text": "That is not fair!"
+  },
+  "describing_3.s1_5": {
+    "text": "You look pale."
+  },
+  "describing_3.s1_6": {
+    "text": "This ring is fake."
+  },
+  "describing_3.s1_7": {
+    "text": "The answer is obvious."
+  },
+  "describing_3.s1_8": {
+    "text": "The eggs are rotten."
+  },
+  "describing_3.s2_1": {
+    "text": "She is a cheerful and intelligent woman.",
+    "alt": ["She is an intelligent and cheerful woman."]
+  },
+  "describing_3.s2_2": {
+    "text": "We are grateful for all your help.",
+    "alt": ["For all your help we are grateful."]
+  },
+  "describing_3.s2_3": {
+    "text": "It is almost impossible to park here on Saturdays.",
+    "alt": ["On Saturdays it is almost impossible to park here."]
+  },
+  "describing_3.s2_4": {
+    "text": "My watch is waterproof, so I can swim with it."
+  },
+  "describing_3.s2_5": {
+    "text": "He has an unusual name that nobody can spell."
+  },
+  "describing_3.s2_6": {
+    "text": "This is only a temporary job for the summer."
+  },
+  "describing_3.s2_7": {
+    "text": "The movie was popular but I found it ordinary."
+  },
+  "describing_3.s2_8": {
+    "text": "Is this jacket suitable for a job interview?"
+  },
+  "travel_problems.s1_1": {
+    "text": "Our flight was overbooked."
+  },
+  "travel_problems.s1_2": {
+    "text": "We got lost in the old town.",
+    "alt": ["In the old town we got lost."]
+  },
+  "travel_problems.s1_3": {
+    "text": "I always ask for an aisle seat."
+  },
+  "travel_problems.s1_4": {
+    "text": "We had a flat tire on the highway.",
+    "alt": ["On the highway we had a flat tire."]
+  },
+  "travel_problems.s1_5": {
+    "text": "Do you have any vacancies tonight?"
+  },
+  "travel_problems.s1_6": {
+    "text": "We set off before sunrise.",
+    "alt": ["Before sunrise we set off."]
+  },
+  "travel_problems.s1_7": {
+    "text": "She gets seasick on small boats.",
+    "alt": ["On small boats she gets seasick."]
+  },
+  "travel_problems.s1_8": {
+    "text": "The baggage claim is downstairs."
+  },
+  "travel_problems.s2_1": {
+    "text": "We missed our connecting flight because of the storm.",
+    "alt": ["Because of the storm we missed our connecting flight."]
+  },
+  "travel_problems.s2_2": {
+    "text": "It took me three days to get over the jet lag."
+  },
+  "travel_problems.s2_3": {
+    "text": "Hotels are much cheaper in the off season.",
+    "alt": ["In the off season hotels are much cheaper."]
+  },
+  "travel_problems.s2_4": {
+    "text": "The taxi driver ripped us off on our first day.",
+    "alt": ["On our first day the taxi driver ripped us off."]
+  },
+  "travel_problems.s2_5": {
+    "text": "You have to check out of the hotel before noon.",
+    "alt": ["Before noon you have to check out of the hotel."]
+  },
+  "travel_problems.s2_6": {
+    "text": "They were stranded at the airport for two days.",
+    "alt": ["For two days they were stranded at the airport."]
+  },
+  "travel_problems.s2_7": {
+    "text": "We rented a car and explored the unspoiled villages."
+  },
+  "travel_problems.s2_8": {
+    "text": "My whole family came to the airport to see me off."
+  },
+  "travel_problems.s3_1": {
+    "text": "If you had bought travel insurance, you would not have paid for the lost luggage yourself.",
+    "alt": [
+      "You would not have paid for the lost luggage yourself if you had bought travel insurance."
+    ]
+  },
+  "travel_problems.s3_2": {
+    "text": "The customs officer asked us to open every bag, even though we had nothing to declare."
+  },
+  "travel_problems.s3_3": {
+    "text": "When the plane flew into heavy turbulence, the flight attendants told everyone to stay in their seats.",
+    "alt": [
+      "The flight attendants told everyone to stay in their seats when the plane flew into heavy turbulence."
+    ]
+  },
+  "travel_problems.s3_4": {
+    "text": "We had to take a long detour through the mountains because a bridge had been damaged by the flood.",
+    "alt": [
+      "Because a bridge had been damaged by the flood we had to take a long detour through the mountains."
+    ]
+  },
+  "travel_problems.s3_5": {
+    "text": "The hostel was so noisy that we moved to a small guesthouse near the harbor the next morning."
+  },
+  "travel_problems.s3_6": {
+    "text": "Most tourists only visit the famous landmarks and never see the quiet streets where local people live."
+  },
+  "travel_problems.s3_7": {
+    "text": "After a breakdown in the middle of the desert, they waited six hours for another driver to pass.",
+    "alt": [
+      "They waited six hours for another driver to pass after a breakdown in the middle of the desert."
+    ]
+  },
+  "travel_problems.s3_8": {
+    "text": "He planned the whole itinerary himself, but he forgot to check whether the museums were open on Mondays."
+  },
+  "crime_safety.s1_1": {
+    "text": "Someone broke into our house."
+  },
+  "crime_safety.s1_2": {
+    "text": "The suspect denied everything."
+  },
+  "crime_safety.s1_3": {
+    "text": "The alarm went off at midnight.",
+    "alt": ["At midnight the alarm went off."]
+  },
+  "crime_safety.s1_4": {
+    "text": "He paid a fine for speeding."
+  },
+  "crime_safety.s1_5": {
+    "text": "The thief finally confessed.",
+    "alt": ["Finally the thief confessed."]
+  },
+  "crime_safety.s1_6": {
+    "text": "They threatened to call the police."
+  },
+  "crime_safety.s1_7": {
+    "text": "The police found two clues."
+  },
+  "crime_safety.s1_8": {
+    "text": "She took a self-defense class."
+  },
+  "crime_safety.s2_1": {
+    "text": "The security camera recorded the robbery from start to finish."
+  },
+  "crime_safety.s2_2": {
+    "text": "The detective found a fingerprint on the broken window.",
+    "alt": ["On the broken window the detective found a fingerprint."]
+  },
+  "crime_safety.s2_3": {
+    "text": "My neighbor lost all his savings in an online scam.",
+    "alt": ["In an online scam my neighbor lost all his savings."]
+  },
+  "crime_safety.s2_4": {
+    "text": "The police warned us about pickpockets near the station."
+  },
+  "crime_safety.s2_5": {
+    "text": "He was accused of a crime he did not commit."
+  },
+  "crime_safety.s2_6": {
+    "text": "Two prisoners escaped from the jail last night.",
+    "alt": ["Last night two prisoners escaped from the jail."]
+  },
+  "crime_safety.s2_7": {
+    "text": "The judge gave him a sentence of five years."
+  },
+  "crime_safety.s2_8": {
+    "text": "An officer was arrested for taking a bribe."
+  },
+  "crime_safety.s3_1": {
+    "text": "The burglars knew that the family was on vacation, so they took their time."
+  },
+  "crime_safety.s3_2": {
+    "text": "If the witness had not called the police, the robbers would have got away with it.",
+    "alt": ["The robbers would have got away with it if the witness had not called the police."]
+  },
+  "crime_safety.s3_3": {
+    "text": "After hiding in the forest for three days, the murderer turned himself in at the nearest police station.",
+    "alt": [
+      "The murderer turned himself in at the nearest police station after hiding in the forest for three days."
+    ]
+  },
+  "crime_safety.s3_4": {
+    "text": "The kidnappers demanded a huge ransom, but the hostage was rescued before the family paid anything."
+  },
+  "crime_safety.s3_5": {
+    "text": "Never share your bank details by phone, because con artists often pretend to work for your bank."
+  },
+  "crime_safety.s3_6": {
+    "text": "The investigation lasted two years and showed that several officials had been involved in the smuggling."
+  },
+  "crime_safety.s3_7": {
+    "text": "If you see anything suspicious on the train, please tell the driver or a police officer immediately.",
+    "alt": [
+      "Please tell the driver or a police officer immediately if you see anything suspicious on the train."
+    ]
+  },
+  "crime_safety.s3_8": {
+    "text": "He claimed that he had acted in self-defense, but the fingerprints on the gun told another story."
+  },
+  "personality.s1_1": {
+    "text": "My boss is always punctual."
+  },
+  "personality.s1_2": {
+    "text": "Do not be so greedy!"
+  },
+  "personality.s1_3": {
+    "text": "He has a great sense of humor."
+  },
+  "personality.s1_4": {
+    "text": "She is too indecisive."
+  },
+  "personality.s1_5": {
+    "text": "Teaching needs a lot of patience."
+  },
+  "personality.s1_6": {
+    "text": "I was quite shy as a child.",
+    "alt": ["As a child I was quite shy."]
+  },
+  "personality.s1_7": {
+    "text": "My father was very strict."
+  },
+  "personality.s1_8": {
+    "text": "He never keeps his promises."
+  },
+  "personality.s2_1": {
+    "text": "My sister is outgoing, but I am rather introverted."
+  },
+  "personality.s2_2": {
+    "text": "He is so absent-minded that he often forgets his keys."
+  },
+  "personality.s2_3": {
+    "text": "It takes courage to admit that you are wrong."
+  },
+  "personality.s2_4": {
+    "text": "She stayed optimistic even during the hardest months.",
+    "alt": ["Even during the hardest months she stayed optimistic."]
+  },
+  "personality.s2_5": {
+    "text": "My roommate is annoying because he never stops talking.",
+    "alt": ["Because he never stops talking my roommate is annoying."]
+  },
+  "personality.s2_6": {
+    "text": "We need someone responsible and organized for this job.",
+    "alt": ["For this job we need someone responsible and organized."]
+  },
+  "personality.s2_7": {
+    "text": "She is very mature for a girl of fifteen.",
+    "alt": ["For a girl of fifteen she is very mature."]
+  },
+  "personality.s2_8": {
+    "text": "Grandpa gets grumpy when he is hungry.",
+    "alt": ["When he is hungry grandpa gets grumpy."]
+  },
+  "personality.s3_1": {
+    "text": "Although he seems cold at first, he is one of the kindest people I have ever met.",
+    "alt": ["He is one of the kindest people I have ever met although he seems cold at first."]
+  },
+  "personality.s3_2": {
+    "text": "She lost her confidence after the accident, but with time and patience she learned to drive again."
+  },
+  "personality.s3_3": {
+    "text": "People who are sensitive often notice small changes in the mood of the people around them."
+  },
+  "personality.s3_4": {
+    "text": "If you break a promise to a child, it may take a long time to win back their trust.",
+    "alt": ["It may take a long time to win back their trust if you break a promise to a child."]
+  },
+  "personality.s3_5": {
+    "text": "He is modest about his success and always says that it was the result of teamwork."
+  },
+  "personality.s3_6": {
+    "text": "Being realistic does not mean being pessimistic; it means seeing both the problems and the chances."
+  },
+  "personality.s3_7": {
+    "text": "My teacher was strict but fair, and that is why we all respected her so much."
+  },
+  "personality.s3_8": {
+    "text": "Curiosity is the characteristic that all great scientists and artists seem to have in common."
+  },
+  "phrasal_verbs_1.s1_1": {
+    "text": "Slow down, please!",
+    "alt": ["Please slow down!"]
+  },
+  "phrasal_verbs_1.s1_2": {
+    "text": "She takes after her father."
+  },
+  "phrasal_verbs_1.s1_3": {
+    "text": "We eat out every Friday.",
+    "alt": ["Every Friday we eat out."]
+  },
+  "phrasal_verbs_1.s1_4": {
+    "text": "Look out, there is a car!"
+  },
+  "phrasal_verbs_1.s1_5": {
+    "text": "He gave up smoking last year.",
+    "alt": ["Last year he gave up smoking."]
+  },
+  "phrasal_verbs_1.s1_6": {
+    "text": "I work out three times a week.",
+    "alt": ["Three times a week I work out."]
+  },
+  "phrasal_verbs_1.s1_7": {
+    "text": "Cheer up, it is only a game."
+  },
+  "phrasal_verbs_1.s1_8": {
+    "text": "Our car broke down yesterday.",
+    "alt": ["Yesterday our car broke down."]
+  },
+  "phrasal_verbs_1.s2_1": {
+    "text": "I found out the truth by accident.",
+    "alt": ["By accident I found out the truth."]
+  },
+  "phrasal_verbs_1.s2_2": {
+    "text": "You have to hand in your homework before Friday.",
+    "alt": ["Before Friday you have to hand in your homework."]
+  },
+  "phrasal_verbs_1.s2_3": {
+    "text": "We waited for an hour but nobody showed up."
+  },
+  "phrasal_verbs_1.s2_4": {
+    "text": "Look up the word if you do not know it.",
+    "alt": ["If you do not know it look up the word."]
+  },
+  "phrasal_verbs_1.s2_5": {
+    "text": "My alarm did not go off this morning.",
+    "alt": ["This morning my alarm did not go off."]
+  },
+  "phrasal_verbs_1.s2_6": {
+    "text": "The children stayed up late to watch the match.",
+    "alt": ["To watch the match the children stayed up late."]
+  },
+  "phrasal_verbs_1.s2_7": {
+    "text": "Write down the address before you forget it.",
+    "alt": ["Before you forget it write down the address."]
+  },
+  "phrasal_verbs_1.s2_8": {
+    "text": "She threw away all her old school notebooks."
+  },
+  "phrasal_verbs_1.s3_1": {
+    "text": "As soon as the plane took off, my little son fell asleep on my shoulder.",
+    "alt": ["My little son fell asleep on my shoulder as soon as the plane took off."]
+  },
+  "phrasal_verbs_1.s3_2": {
+    "text": "They broke up two years ago, but they still hang out with the same group of friends."
+  },
+  "phrasal_verbs_1.s3_3": {
+    "text": "Could you go over the report once more before we hand it out to the customers?"
+  },
+  "phrasal_verbs_1.s3_4": {
+    "text": "The caterpillar turns into a butterfly, and children are always amazed when they see it."
+  },
+  "phrasal_verbs_1.s3_5": {
+    "text": "If the shoes do not fit, you can take them back to the store within thirty days.",
+    "alt": ["You can take them back to the store within thirty days if the shoes do not fit."]
+  },
+  "phrasal_verbs_1.s3_6": {
+    "text": "The phone company cut off our line because we had forgotten to pay the last two bills."
+  },
+  "phrasal_verbs_1.s3_7": {
+    "text": "He kept on talking even though everyone in the room was clearly tired and wanted to leave."
+  },
+  "phrasal_verbs_1.s3_8": {
+    "text": "When you have finished with the tools, please clean up the garage and put everything away.",
+    "alt": [
+      "Please clean up the garage and put everything away when you have finished with the tools."
+    ]
+  },
+  "nature_science.s1_1": {
+    "text": "Whales are mammals, not fish."
+  },
+  "nature_science.s1_2": {
+    "text": "The tornado destroyed the village."
+  },
+  "nature_science.s1_3": {
+    "text": "Plants produce oxygen."
+  },
+  "nature_science.s1_4": {
+    "text": "We saw the eclipse yesterday.",
+    "alt": ["Yesterday we saw the eclipse."]
+  },
+  "nature_science.s1_5": {
+    "text": "Chemistry was my favorite subject."
+  },
+  "nature_science.s1_6": {
+    "text": "The results were surprising."
+  },
+  "nature_science.s1_7": {
+    "text": "The humidity is very high here.",
+    "alt": ["Here the humidity is very high."]
+  },
+  "nature_science.s1_8": {
+    "text": "They found a dinosaur fossil."
+  },
+  "nature_science.s2_1": {
+    "text": "The moon goes around the Earth because of gravity.",
+    "alt": ["Because of gravity the moon goes around the Earth."]
+  },
+  "nature_science.s2_2": {
+    "text": "Scientists could not prove that the theory was right."
+  },
+  "nature_science.s2_3": {
+    "text": "The avalanche closed the mountain road for a week.",
+    "alt": ["For a week the avalanche closed the mountain road."]
+  },
+  "nature_science.s2_4": {
+    "text": "Snakes are reptiles and need the heat of the sun."
+  },
+  "nature_science.s2_5": {
+    "text": "Water turns into steam when it boils.",
+    "alt": ["When it boils water turns into steam."]
+  },
+  "nature_science.s2_6": {
+    "text": "Our solar system is a tiny part of the galaxy."
+  },
+  "nature_science.s2_7": {
+    "text": "Trees protect the soil from erosion."
+  },
+  "nature_science.s2_8": {
+    "text": "The astronauts spent six months in space."
+  },
+  "nature_science.s3_1": {
+    "text": "When it is summer in the northern hemisphere, it is winter in Australia and South America.",
+    "alt": [
+      "It is winter in Australia and South America when it is summer in the northern hemisphere."
+    ]
+  },
+  "nature_science.s3_2": {
+    "text": "The eruption was so powerful that ash covered cities hundreds of kilometers away."
+  },
+  "nature_science.s3_3": {
+    "text": "Without predators such as wolves, the number of deer in the forest would grow too fast.",
+    "alt": [
+      "The number of deer in the forest would grow too fast without predators such as wolves."
+    ]
+  },
+  "nature_science.s3_4": {
+    "text": "Galileo used a simple telescope to observe the planets and changed our view of the universe."
+  },
+  "nature_science.s3_5": {
+    "text": "Thousands of people had to leave their homes before the hurricane reached the coast.",
+    "alt": ["Before the hurricane reached the coast thousands of people had to leave their homes."]
+  },
+  "nature_science.s3_6": {
+    "text": "It is a scientific fact that the human body is made up of trillions of tiny cells."
+  },
+  "nature_science.s3_7": {
+    "text": "If there were no gravity, everything on the planet would float away into space.",
+    "alt": ["Everything on the planet would float away into space if there were no gravity."]
+  },
+  "nature_science.s3_8": {
+    "text": "Scientists believe that a huge asteroid caused the dinosaurs to disappear about sixty-six million years ago."
+  },
+  "office_life.s1_1": {
+    "text": "I am on my lunch break."
+  },
+  "office_life.s1_2": {
+    "text": "She asked for a pay raise."
+  },
+  "office_life.s1_3": {
+    "text": "Tomorrow is my day off."
+  },
+  "office_life.s1_4": {
+    "text": "He works the night shift."
+  },
+  "office_life.s1_5": {
+    "text": "I hate all this paperwork."
+  },
+  "office_life.s1_6": {
+    "text": "Please reply to my email.",
+    "alt": ["Reply to my email, please."]
+  },
+  "office_life.s1_7": {
+    "text": "Here is my business card."
+  },
+  "office_life.s1_8": {
+    "text": "We found a simple solution."
+  },
+  "office_life.s2_1": {
+    "text": "The receptionist will take you to the meeting room."
+  },
+  "office_life.s2_2": {
+    "text": "She is on maternity leave until the end of March.",
+    "alt": ["Until the end of March she is on maternity leave."]
+  },
+  "office_life.s2_3": {
+    "text": "Could you forward this invoice to our client?"
+  },
+  "office_life.s2_4": {
+    "text": "I called in sick because I had a high fever.",
+    "alt": ["Because I had a high fever I called in sick."]
+  },
+  "office_life.s2_5": {
+    "text": "Our team reached its target two weeks early.",
+    "alt": ["Two weeks early our team reached its target."]
+  },
+  "office_life.s2_6": {
+    "text": "He goes on a business trip at least once a month.",
+    "alt": ["At least once a month he goes on a business trip."]
+  },
+  "office_life.s2_7": {
+    "text": "My assistant will arrange a meeting for next Tuesday."
+  },
+  "office_life.s2_8": {
+    "text": "The success of this project depends on good teamwork."
+  },
+  "office_life.s3_1": {
+    "text": "Since the company introduced flexible hours, employees have become happier and more productive.",
+    "alt": [
+      "Employees have become happier and more productive since the company introduced flexible hours."
+    ]
+  },
+  "office_life.s3_2": {
+    "text": "I fell behind with my work last week, so I am staying late tonight to catch up."
+  },
+  "office_life.s3_3": {
+    "text": "She quit her desk job and became a freelancer because she wanted more control over her time."
+  },
+  "office_life.s3_4": {
+    "text": "Trainees have the same working hours as everyone else, but they are paid much less."
+  },
+  "office_life.s3_5": {
+    "text": "If you have any suggestions, please write them down and give them to your team leader.",
+    "alt": ["Please write them down and give them to your team leader if you have any suggestions."]
+  },
+  "office_life.s3_6": {
+    "text": "Human resources will contact the three best applicants before the end of the week.",
+    "alt": ["Before the end of the week human resources will contact the three best applicants."]
+  },
+  "office_life.s3_7": {
+    "text": "Everyone in the office got a bonus last year because the company had made a record profit."
+  },
+  "office_life.s3_8": {
+    "text": "Studies show that people who try to multitask make more mistakes than those who do one thing at a time."
+  },
+  "sports_fitness.s1_1": {
+    "text": "The match ended in a draw."
+  },
+  "sports_fitness.s1_2": {
+    "text": "She broke the world record."
+  },
+  "sports_fitness.s1_3": {
+    "text": "I am totally out of shape."
+  },
+  "sports_fitness.s1_4": {
+    "text": "They beat us three to one."
+  },
+  "sports_fitness.s1_5": {
+    "text": "He does fifty push-ups daily."
+  },
+  "sports_fitness.s1_6": {
+    "text": "The crowd went crazy."
+  },
+  "sports_fitness.s1_7": {
+    "text": "My legs are sore today.",
+    "alt": ["Today my legs are sore."]
+  },
+  "sports_fitness.s1_8": {
+    "text": "Yoga helps me relax."
+  },
+  "sports_fitness.s2_1": {
+    "text": "I pulled a muscle in my leg during the training session.",
+    "alt": ["During the training session I pulled a muscle in my leg."]
+  },
+  "sports_fitness.s2_2": {
+    "text": "The referee gave a penalty in the last minute.",
+    "alt": ["In the last minute the referee gave a penalty."]
+  },
+  "sports_fitness.s2_3": {
+    "text": "She is preparing for her first marathon in October."
+  },
+  "sports_fitness.s2_4": {
+    "text": "My gym membership is too expensive, so I go jogging instead."
+  },
+  "sports_fitness.s2_5": {
+    "text": "He lost weight by eating fewer calories.",
+    "alt": ["By eating fewer calories he lost weight."]
+  },
+  "sports_fitness.s2_6": {
+    "text": "Our team needs one more victory to win the league.",
+    "alt": ["To win the league our team needs one more victory."]
+  },
+  "sports_fitness.s2_7": {
+    "text": "Drink enough water or you will get dehydrated."
+  },
+  "sports_fitness.s2_8": {
+    "text": "Athletes from eighty countries took part in the tournament."
+  },
+  "sports_fitness.s3_1": {
+    "text": "Although they were losing at halftime, they came back and won the final in extra time.",
+    "alt": ["They came back and won the final in extra time although they were losing at halftime."]
+  },
+  "sports_fitness.s3_2": {
+    "text": "My personal trainer told me to stretch before and after every workout to avoid injuries."
+  },
+  "sports_fitness.s3_3": {
+    "text": "Winning is important, but good sportsmanship means respecting your opponent even after a defeat."
+  },
+  "sports_fitness.s3_4": {
+    "text": "She had never tried martial arts before, but she decided to give it a try at forty."
+  },
+  "sports_fitness.s3_5": {
+    "text": "The substitute scored two goals in ten minutes and became the hero of the championship."
+  },
+  "sports_fitness.s3_6": {
+    "text": "If you want to build up your stamina, you should start slowly and train regularly.",
+    "alt": ["You should start slowly and train regularly if you want to build up your stamina."]
+  },
+  "sports_fitness.s3_7": {
+    "text": "More than fifty thousand spectators cheered when the home team scored in the last second.",
+    "alt": [
+      "When the home team scored in the last second more than fifty thousand spectators cheered."
+    ]
+  },
+  "sports_fitness.s3_8": {
+    "text": "Doctors say that walking for half an hour every day is better than one hard workout a week."
+  },
+  "linking_2.s1_1": {
+    "text": "I did it by accident.",
+    "alt": ["By accident I did it."]
+  },
+  "linking_2.s1_2": {
+    "text": "Unfortunately, the shop was closed."
+  },
+  "linking_2.s1_3": {
+    "text": "I can hardly hear you."
+  },
+  "linking_2.s1_4": {
+    "text": "So far, everything is fine.",
+    "alt": ["Everything is fine so far."]
+  },
+  "linking_2.s1_5": {
+    "text": "She came in spite of the rain.",
+    "alt": ["In spite of the rain she came."]
+  },
+  "linking_2.s1_6": {
+    "text": "He speaks as if he knows everything."
+  },
+  "linking_2.s1_7": {
+    "text": "From now on, I will save money.",
+    "alt": ["I will save money from now on."]
+  },
+  "linking_2.s1_8": {
+    "text": "They left the room one by one.",
+    "alt": ["One by one they left the room."]
+  },
+  "linking_2.s2_1": {
+    "text": "The match was canceled due to bad weather.",
+    "alt": ["Due to bad weather the match was canceled."]
+  },
+  "linking_2.s2_2": {
+    "text": "Take an umbrella in case it rains.",
+    "alt": ["In case it rains take an umbrella."]
+  },
+  "linking_2.s2_3": {
+    "text": "You can stay here as long as you want.",
+    "alt": ["As long as you want you can stay here."]
+  },
+  "linking_2.s2_4": {
+    "text": "I will call you as soon as I arrive.",
+    "alt": ["As soon as I arrive I will call you."]
+  },
+  "linking_2.s2_5": {
+    "text": "We took the train instead of driving.",
+    "alt": ["Instead of driving we took the train."]
+  },
+  "linking_2.s2_6": {
+    "text": "Everyone was on time except my brother.",
+    "alt": ["Except my brother everyone was on time."]
+  },
+  "linking_2.s2_7": {
+    "text": "Hurry up, otherwise we will miss the bus."
+  },
+  "linking_2.s2_8": {
+    "text": "I met an old friend by chance yesterday.",
+    "alt": ["Yesterday I met an old friend by chance."]
+  },
+  "linking_2.s3_1": {
+    "text": "Unless you start studying now, you will not be able to pass the exam in June.",
+    "alt": ["You will not be able to pass the exam in June unless you start studying now."]
+  },
+  "linking_2.s3_2": {
+    "text": "Even though he had lived there for ten years, he could hardly speak the language.",
+    "alt": ["He could hardly speak the language even though he had lived there for ten years."]
+  },
+  "linking_2.s3_3": {
+    "text": "At first I did not like the city, but I gradually fell in love with it."
+  },
+  "linking_2.s3_4": {
+    "text": "She speaks slowly and clearly so that even beginners can understand what she is saying."
+  },
+  "linking_2.s3_5": {
+    "text": "The factory closed and, as a result, more than two hundred people lost their jobs."
+  },
+  "linking_2.s3_6": {
+    "text": "I will make dinner, and in the meantime you can set the table and open the window."
+  },
+  "linking_2.s3_7": {
+    "text": "Nowadays people rarely write letters by hand, except perhaps on very special occasions."
+  },
+  "linking_2.s3_8": {
+    "text": "We have been best friends ever since we met on the first day of primary school.",
+    "alt": ["Ever since we met on the first day of primary school we have been best friends."]
+  },
+  "phrasal_verbs_2.s1_1": {
+    "text": "You can always count on me."
+  },
+  "phrasal_verbs_2.s1_2": {
+    "text": "The meeting dragged on for hours.",
+    "alt": ["For hours the meeting dragged on."]
+  },
+  "phrasal_verbs_2.s1_3": {
+    "text": "What does this letter stand for?"
+  },
+  "phrasal_verbs_2.s1_4": {
+    "text": "Our travel plans fell through."
+  },
+  "phrasal_verbs_2.s1_5": {
+    "text": "She talked me into buying it."
+  },
+  "phrasal_verbs_2.s1_6": {
+    "text": "I bumped into an old classmate."
+  },
+  "phrasal_verbs_2.s1_7": {
+    "text": "The painkiller is wearing off."
+  },
+  "phrasal_verbs_2.s1_8": {
+    "text": "They laid off fifty workers."
+  },
+  "phrasal_verbs_2.s2_1": {
+    "text": "I need to brush up on my French before the trip.",
+    "alt": ["Before the trip I need to brush up on my French."]
+  },
+  "phrasal_verbs_2.s2_2": {
+    "text": "Think it over and give me your answer on Monday."
+  },
+  "phrasal_verbs_2.s2_3": {
+    "text": "She came down with the flu two days before the wedding.",
+    "alt": ["Two days before the wedding she came down with the flu."]
+  },
+  "phrasal_verbs_2.s2_4": {
+    "text": "The buyer backed out at the last minute.",
+    "alt": ["At the last minute the buyer backed out."]
+  },
+  "phrasal_verbs_2.s2_5": {
+    "text": "I still have not got around to painting the kitchen."
+  },
+  "phrasal_verbs_2.s2_6": {
+    "text": "His fear of water stems from an accident in his childhood."
+  },
+  "phrasal_verbs_2.s2_7": {
+    "text": "You will miss out on a great opportunity if you wait.",
+    "alt": ["If you wait you will miss out on a great opportunity."]
+  },
+  "phrasal_verbs_2.s2_8": {
+    "text": "The government is going to phase out coal by 2035.",
+    "alt": ["By 2035 the government is going to phase out coal."]
+  },
+  "phrasal_verbs_2.s3_1": {
+    "text": "We managed to iron out most of the problems, so we can go ahead with the project in May."
+  },
+  "phrasal_verbs_2.s3_2": {
+    "text": "It all boils down to whether the two sides are willing to trust each other."
+  },
+  "phrasal_verbs_2.s3_3": {
+    "text": "The company tried to play down the data breach, but the details turned up in the press."
+  },
+  "phrasal_verbs_2.s3_4": {
+    "text": "When I look back on my student days, I realize how easily we got by on very little money.",
+    "alt": [
+      "I realize how easily we got by on very little money when I look back on my student days."
+    ]
+  },
+  "phrasal_verbs_2.s3_5": {
+    "text": "Police have not ruled out the possibility that the fire was started on purpose."
+  },
+  "phrasal_verbs_2.s3_6": {
+    "text": "She finally opened up about the loss of her father after years of keeping it to herself."
+  },
+  "phrasal_verbs_2.s3_7": {
+    "text": "My friends tried to talk me out of quitting, but I had already drawn up a business plan."
+  },
+  "phrasal_verbs_2.s3_8": {
+    "text": "Among dozens of applicants, she stood out because she could explain complex ideas in simple words.",
+    "alt": [
+      "She stood out because she could explain complex ideas in simple words among dozens of applicants."
+    ]
+  },
+  "psychology_mind.s1_1": {
+    "text": "I regret saying that to her."
+  },
+  "psychology_mind.s1_2": {
+    "text": "He suffers from insomnia."
+  },
+  "psychology_mind.s1_3": {
+    "text": "What a relief!"
+  },
+  "psychology_mind.s1_4": {
+    "text": "My mother was furious."
+  },
+  "psychology_mind.s1_5": {
+    "text": "Trust your gut feeling."
+  },
+  "psychology_mind.s1_6": {
+    "text": "She is a perfectionist."
+  },
+  "psychology_mind.s1_7": {
+    "text": "I felt homesick at first.",
+    "alt": ["At first I felt homesick."]
+  },
+  "psychology_mind.s1_8": {
+    "text": "Nothing comes to mind."
+  },
+  "psychology_mind.s2_1": {
+    "text": "Do not bottle up your emotions; talk to someone."
+  },
+  "psychology_mind.s2_2": {
+    "text": "He had his first panic attack on a crowded train.",
+    "alt": ["On a crowded train he had his first panic attack."]
+  },
+  "psychology_mind.s2_3": {
+    "text": "It takes a lot of willpower to quit smoking."
+  },
+  "psychology_mind.s2_4": {
+    "text": "She was ashamed of the way she had behaved."
+  },
+  "psychology_mind.s2_5": {
+    "text": "I am sorry I snapped at you this morning."
+  },
+  "psychology_mind.s2_6": {
+    "text": "Breaking an old habit is harder than starting a new one."
+  },
+  "psychology_mind.s2_7": {
+    "text": "We were astonished to hear that he had left the country."
+  },
+  "psychology_mind.s2_8": {
+    "text": "Therapy helped her to deal with her feelings of guilt."
+  },
+  "psychology_mind.s3_1": {
+    "text": "My phone is such a distraction that I have to leave it in another room when I study."
+  },
+  "psychology_mind.s3_2": {
+    "text": "Ten minutes of meditation every morning has improved both my mood and my concentration.",
+    "alt": [
+      "Ten minutes of meditation every morning has improved both my concentration and my mood."
+    ]
+  },
+  "psychology_mind.s3_3": {
+    "text": "Although she looked calm, she was so terrified that she could hardly hold the microphone.",
+    "alt": [
+      "She was so terrified that she could hardly hold the microphone although she looked calm."
+    ]
+  },
+  "psychology_mind.s3_4": {
+    "text": "Her self-confidence grew once she realized that everyone else was just as nervous as she was.",
+    "alt": [
+      "Once she realized that everyone else was just as nervous as she was her self-confidence grew."
+    ]
+  },
+  "psychology_mind.s3_5": {
+    "text": "There is a fine line between admiration and envy, and social media makes it even thinner."
+  },
+  "psychology_mind.s3_6": {
+    "text": "Do not lose heart if you fail the first time; most successful people have failed many times."
+  },
+  "psychology_mind.s3_7": {
+    "text": "The smell of fresh bread always reminds me of my grandmother and brings back happy memories."
+  },
+  "psychology_mind.s3_8": {
+    "text": "After the earthquake, many survivors needed counseling to deal with grief and the fear of losing control.",
+    "alt": [
+      "Many survivors needed counseling to deal with grief and the fear of losing control after the earthquake."
+    ]
+  },
+  "society_issues.s1_1": {
+    "text": "They donated food and blankets.",
+    "alt": ["They donated blankets and food."]
+  },
+  "society_issues.s1_2": {
+    "text": "The workers went on strike."
+  },
+  "society_issues.s1_3": {
+    "text": "Over a million people signed the petition."
+  },
+  "society_issues.s1_4": {
+    "text": "Racism has no place here."
+  },
+  "society_issues.s1_5": {
+    "text": "She works for a charity."
+  },
+  "society_issues.s1_6": {
+    "text": "Parents should set an example."
+  },
+  "society_issues.s1_7": {
+    "text": "The birth rate is falling."
+  },
+  "society_issues.s1_8": {
+    "text": "He always felt left out."
+  },
+  "society_issues.s2_1": {
+    "text": "Thousands of people joined the demonstration against racism."
+  },
+  "society_issues.s2_2": {
+    "text": "Refugees often struggle to find work in a new country."
+  },
+  "society_issues.s2_3": {
+    "text": "Life expectancy has risen by ten years since 1970.",
+    "alt": ["Since 1970 life expectancy has risen by ten years."]
+  },
+  "society_issues.s2_4": {
+    "text": "The school started a campaign to stop bullying."
+  },
+  "society_issues.s2_5": {
+    "text": "You should speak up if something feels unfair.",
+    "alt": ["If something feels unfair you should speak up."]
+  },
+  "society_issues.s2_6": {
+    "text": "Freedom of speech is protected by the constitution."
+  },
+  "society_issues.s2_7": {
+    "text": "An aging population needs more doctors and nurses.",
+    "alt": ["An aging population needs more nurses and doctors."]
+  },
+  "society_issues.s2_8": {
+    "text": "Nobody has the right to look down on others."
+  },
+  "society_issues.s3_1": {
+    "text": "The gap between rich and poor has grown so wide that even the middle class is struggling."
+  },
+  "society_issues.s3_2": {
+    "text": "The documentary raised awareness of child labor in factories that make clothes for famous brands."
+  },
+  "society_issues.s3_3": {
+    "text": "As more families move to the cities, urbanization is changing the way people live and work.",
+    "alt": [
+      "Urbanization is changing the way people live and work as more families move to the cities."
+    ]
+  },
+  "society_issues.s3_4": {
+    "text": "Children of immigrants often speak one language at home and another one at school to fit in."
+  },
+  "society_issues.s3_5": {
+    "text": "The local community showed great solidarity and rebuilt the school within three months of the flood."
+  },
+  "society_issues.s3_6": {
+    "text": "Gender equality is not only a question of law but also of how we raise our children."
+  },
+  "society_issues.s3_7": {
+    "text": "Living in a multicultural neighborhood has taught me more about the world than any book."
+  },
+  "society_issues.s3_8": {
+    "text": "The union called off the strike after the company agreed to improve safety and raise salaries."
+  },
+  "numbers_trends.s1_1": {
+    "text": "Sales dropped sharply last month.",
+    "alt": ["Last month sales dropped sharply."]
+  },
+  "numbers_trends.s1_2": {
+    "text": "The price remained stable."
+  },
+  "numbers_trends.s1_3": {
+    "text": "This graph is misleading."
+  },
+  "numbers_trends.s1_4": {
+    "text": "The cost exceeded our budget."
+  },
+  "numbers_trends.s1_5": {
+    "text": "The population has doubled."
+  },
+  "numbers_trends.s1_6": {
+    "text": "The estimate was accurate."
+  },
+  "numbers_trends.s1_7": {
+    "text": "On average, we sleep seven hours.",
+    "alt": ["We sleep seven hours on average."]
+  },
+  "numbers_trends.s1_8": {
+    "text": "Nobody can predict the future."
+  },
+  "numbers_trends.s2_1": {
+    "text": "According to the survey, most people prefer working from home.",
+    "alt": ["Most people prefer working from home according to the survey."]
+  },
+  "numbers_trends.s2_2": {
+    "text": "House prices have risen steadily over the past decade.",
+    "alt": ["Over the past decade house prices have risen steadily."]
+  },
+  "numbers_trends.s2_3": {
+    "text": "The chart shows the average temperature for each month."
+  },
+  "numbers_trends.s2_4": {
+    "text": "Roughly a third of our customers are students."
+  },
+  "numbers_trends.s2_5": {
+    "text": "Oil prices fluctuate depending on the political situation."
+  },
+  "numbers_trends.s2_6": {
+    "text": "The number of visitors reached its peak in August.",
+    "alt": ["In August the number of visitors reached its peak."]
+  },
+  "numbers_trends.s2_7": {
+    "text": "There was only a slight decrease in unemployment."
+  },
+  "numbers_trends.s2_8": {
+    "text": "The proportion of women in our company is growing."
+  },
+  "numbers_trends.s3_1": {
+    "text": "Compared with last year, online sales have risen by forty percent while store sales have declined.",
+    "alt": [
+      "Online sales have risen by forty percent while store sales have declined compared with last year."
+    ]
+  },
+  "numbers_trends.s3_2": {
+    "text": "Ages in the survey ranged from eighteen to seventy, and over two thousand respondents took part in total."
+  },
+  "numbers_trends.s3_3": {
+    "text": "Experts predict that the demand for electric cars will double within the next five years."
+  },
+  "numbers_trends.s3_4": {
+    "text": "The figures look impressive at a glance, but they hide significant differences between the regions."
+  },
+  "numbers_trends.s3_5": {
+    "text": "London and Paris welcomed twenty and seventeen million tourists respectively, according to the latest statistics.",
+    "alt": [
+      "According to the latest statistics London and Paris welcomed twenty and seventeen million tourists respectively."
+    ]
+  },
+  "numbers_trends.s3_6": {
+    "text": "If growth continues at this rate, the company will need to hire a hundred more people.",
+    "alt": ["The company will need to hire a hundred more people if growth continues at this rate."]
+  },
+  "numbers_trends.s3_7": {
+    "text": "A short-term drop in profits is acceptable as long as the long-term trend remains positive.",
+    "alt": [
+      "As long as the long-term trend remains positive a short-term drop in profits is acceptable."
+    ]
+  },
+  "numbers_trends.s3_8": {
+    "text": "The breakdown of costs shows that we spend approximately half of our budget on advertising."
+  },
+  "arts_culture.s1_1": {
+    "text": "The film was a complete flop."
+  },
+  "arts_culture.s1_2": {
+    "text": "This carpet is handmade."
+  },
+  "arts_culture.s1_3": {
+    "text": "The actress has stage fright."
+  },
+  "arts_culture.s1_4": {
+    "text": "The soundtrack is beautiful."
+  },
+  "arts_culture.s1_5": {
+    "text": "They got a standing ovation."
+  },
+  "arts_culture.s1_6": {
+    "text": "The sea inspires my paintings."
+  },
+  "arts_culture.s1_7": {
+    "text": "We visited the ruins at sunset.",
+    "alt": ["At sunset we visited the ruins."]
+  },
+  "arts_culture.s1_8": {
+    "text": "The play was thought-provoking."
+  },
+  "arts_culture.s2_1": {
+    "text": "The museum will exhibit works by contemporary Turkish artists."
+  },
+  "arts_culture.s2_2": {
+    "text": "The vase was sold at an auction for a record price.",
+    "alt": ["At an auction the vase was sold for a record price."]
+  },
+  "arts_culture.s2_3": {
+    "text": "My uncle restores antique furniture in his spare time.",
+    "alt": ["In his spare time my uncle restores antique furniture."]
+  },
+  "arts_culture.s2_4": {
+    "text": "The whole cast came to the premiere in Istanbul."
+  },
+  "arts_culture.s2_5": {
+    "text": "During the intermission we had a coffee in the lobby.",
+    "alt": ["We had a coffee in the lobby during the intermission."]
+  },
+  "arts_culture.s2_6": {
+    "text": "The special effects were impressive but the story was weak.",
+    "alt": ["The story was weak but the special effects were impressive."]
+  },
+  "arts_culture.s2_7": {
+    "text": "Craftsmen have been weaving carpets here for centuries.",
+    "alt": ["For centuries craftsmen have been weaving carpets here."]
+  },
+  "arts_culture.s2_8": {
+    "text": "She is one of the most promising up-and-coming directors."
+  },
+  "arts_culture.s3_1": {
+    "text": "The restoration of the medieval castle took twelve years and cost far more than anyone had expected."
+  },
+  "arts_culture.s3_2": {
+    "text": "During the excavation, archaeologists found coins and jewelry that were more than two thousand years old.",
+    "alt": [
+      "Archaeologists found coins and jewelry that were more than two thousand years old during the excavation."
+    ]
+  },
+  "arts_culture.s3_3": {
+    "text": "Despite winning critical acclaim, the film was not a success at the box office.",
+    "alt": ["The film was not a success at the box office despite winning critical acclaim."]
+  },
+  "arts_culture.s3_4": {
+    "text": "The concert paid tribute to a composer whose music has inspired generations of young musicians."
+  },
+  "arts_culture.s3_5": {
+    "text": "Many of the stories we tell our children today come from ancient mythology and folklore."
+  },
+  "arts_culture.s3_6": {
+    "text": "Modern architecture often uses glass and steel, whereas older buildings here were carved out of stone."
+  },
+  "arts_culture.s3_7": {
+    "text": "The playwright wrote the leading role for a friend who had never acted on a stage before."
+  },
+  "arts_culture.s3_8": {
+    "text": "Protecting our cultural heritage is not the job of museums alone; it is everyone's responsibility."
+  },
+  "food_industry.s1_1": {
+    "text": "Never skip breakfast."
+  },
+  "food_industry.s1_2": {
+    "text": "Check the expiration date."
+  },
+  "food_industry.s1_3": {
+    "text": "The milk has gone off."
+  },
+  "food_industry.s1_4": {
+    "text": "My son has a big appetite."
+  },
+  "food_industry.s1_5": {
+    "text": "She has been vegan since March.",
+    "alt": ["Since March she has been vegan."]
+  },
+  "food_industry.s1_6": {
+    "text": "This yogurt is lactose-free."
+  },
+  "food_industry.s1_7": {
+    "text": "The harvest was poor this year.",
+    "alt": ["This year the harvest was poor."]
+  },
+  "food_industry.s1_8": {
+    "text": "Read the label carefully."
+  },
+  "food_industry.s2_1": {
+    "text": "A balanced diet includes fiber, protein and healthy fats."
+  },
+  "food_industry.s2_2": {
+    "text": "I have a craving for chocolate every afternoon.",
+    "alt": ["Every afternoon I have a craving for chocolate."]
+  },
+  "food_industry.s2_3": {
+    "text": "The doctor recommended an iron supplement for a few months.",
+    "alt": ["For a few months the doctor recommended an iron supplement."]
+  },
+  "food_industry.s2_4": {
+    "text": "Free-range eggs cost more but they taste better."
+  },
+  "food_industry.s2_5": {
+    "text": "You can eat almost anything in moderation.",
+    "alt": ["In moderation you can eat almost anything."]
+  },
+  "food_industry.s2_6": {
+    "text": "Processed food often contains too much salt and sugar.",
+    "alt": ["Processed food often contains too much sugar and salt."]
+  },
+  "food_industry.s2_7": {
+    "text": "These preservatives give the bread a longer shelf life."
+  },
+  "food_industry.s2_8": {
+    "text": "The farmers use less pesticide than they did before."
+  },
+  "food_industry.s3_1": {
+    "text": "About a third of all the food produced in the world ends up as food waste."
+  },
+  "food_industry.s3_2": {
+    "text": "Although ready meals are convenient, their nutritional value is often much lower than that of home cooking.",
+    "alt": [
+      "Their nutritional value is often much lower than that of home cooking although ready meals are convenient."
+    ]
+  },
+  "food_industry.s3_3": {
+    "text": "The long drought destroyed the crops and led to famine in several parts of the country."
+  },
+  "food_industry.s3_4": {
+    "text": "My grandparents have an orchard, so we never have to buy apples or cherries in summer."
+  },
+  "food_industry.s3_5": {
+    "text": "If your body cannot digest milk properly, you may have a lactose intolerance.",
+    "alt": ["You may have a lactose intolerance if your body cannot digest milk properly."]
+  },
+  "food_industry.s3_6": {
+    "text": "More and more people are choosing plant-based products for the sake of their health and the planet."
+  },
+  "food_industry.s3_7": {
+    "text": "Experts argue that raising livestock uses far more water and land than growing vegetables."
+  },
+  "food_industry.s3_8": {
+    "text": "People who skip meals during the day tend to binge on unhealthy snacks late at night."
+  },
+  "adjectives_b2.s1_1": {
+    "text": "The view was breathtaking."
+  },
+  "adjectives_b2.s1_2": {
+    "text": "That excuse is ridiculous."
+  },
+  "adjectives_b2.s1_3": {
+    "text": "The heat was unbearable."
+  },
+  "adjectives_b2.s1_4": {
+    "text": "His story was hilarious."
+  },
+  "adjectives_b2.s1_5": {
+    "text": "Change is inevitable."
+  },
+  "adjectives_b2.s1_6": {
+    "text": "We had a minor problem."
+  },
+  "adjectives_b2.s1_7": {
+    "text": "She gave a vague answer."
+  },
+  "adjectives_b2.s1_8": {
+    "text": "Every snowflake is unique."
+  },
+  "adjectives_b2.s2_1": {
+    "text": "The price seems reasonable for such an outstanding hotel.",
+    "alt": ["For such an outstanding hotel the price seems reasonable."]
+  },
+  "adjectives_b2.s2_2": {
+    "text": "There was an awkward silence after his question.",
+    "alt": ["After his question there was an awkward silence."]
+  },
+  "adjectives_b2.s2_3": {
+    "text": "The doctors did a thorough examination before the operation.",
+    "alt": ["Before the operation the doctors did a thorough examination."]
+  },
+  "adjectives_b2.s2_4": {
+    "text": "She still has vivid memories of her first day at school."
+  },
+  "adjectives_b2.s2_5": {
+    "text": "Clean water is vital for the health of the village.",
+    "alt": ["For the health of the village clean water is vital."]
+  },
+  "adjectives_b2.s2_6": {
+    "text": "The two companies are in fierce competition with each other."
+  },
+  "adjectives_b2.s2_7": {
+    "text": "He showed a genuine interest in our work."
+  },
+  "adjectives_b2.s2_8": {
+    "text": "It was a spontaneous decision, but I do not regret it."
+  },
+  "adjectives_b2.s3_1": {
+    "text": "Her speech had a profound effect on everyone who had lost a relative in the disaster."
+  },
+  "adjectives_b2.s3_2": {
+    "text": "Although the work was tough and badly paid, most volunteers said it had been worthwhile.",
+    "alt": [
+      "Most volunteers said it had been worthwhile although the work was tough and badly paid."
+    ]
+  },
+  "adjectives_b2.s3_3": {
+    "text": "The rules in the old school were so rigid that students were not allowed to laugh in the corridors."
+  },
+  "adjectives_b2.s3_4": {
+    "text": "The judge is expected to remain neutral and to ignore trivial details during the trial."
+  },
+  "adjectives_b2.s3_5": {
+    "text": "Life in rural areas may look dull to some, but I find the silence of the fields gorgeous."
+  },
+  "adjectives_b2.s3_6": {
+    "text": "A persistent cough that lasts for more than three weeks should never be treated as a minor issue."
+  },
+  "adjectives_b2.s3_7": {
+    "text": "What makes her paintings so striking is the way she combines delicate lines with bold colors."
+  },
+  "adjectives_b2.s3_8": {
+    "text": "From the top of the hill, you can see a vast forest and the faint lights of the city.",
+    "alt": ["You can see a vast forest and the faint lights of the city from the top of the hill."]
+  },
+  "verbs_b2.s1_1": {
+    "text": "I really appreciate your help."
+  },
+  "verbs_b2.s1_2": {
+    "text": "The team consists of six people."
+  },
+  "verbs_b2.s1_3": {
+    "text": "Smoking is banned here.",
+    "alt": ["Here smoking is banned."]
+  },
+  "verbs_b2.s1_4": {
+    "text": "She declined the invitation."
+  },
+  "verbs_b2.s1_5": {
+    "text": "Prices vary from city to city."
+  },
+  "verbs_b2.s1_6": {
+    "text": "The music distracted me."
+  },
+  "verbs_b2.s1_7": {
+    "text": "He was appointed as manager."
+  },
+  "verbs_b2.s1_8": {
+    "text": "Please confirm your address.",
+    "alt": ["Confirm your address, please."]
+  },
+  "verbs_b2.s2_1": {
+    "text": "It took her months to adapt to the new school."
+  },
+  "verbs_b2.s2_2": {
+    "text": "The report reveals how the company exploited its workers."
+  },
+  "verbs_b2.s2_3": {
+    "text": "My teacher encouraged me to pursue a career in music."
+  },
+  "verbs_b2.s2_4": {
+    "text": "Heavy snow disrupted traffic across the whole country.",
+    "alt": ["Across the whole country heavy snow disrupted traffic."]
+  },
+  "verbs_b2.s2_5": {
+    "text": "The job involves a lot of travel and long hours.",
+    "alt": ["The job involves long hours and a lot of travel."]
+  },
+  "verbs_b2.s2_6": {
+    "text": "Do not neglect your health because of work.",
+    "alt": ["Because of work do not neglect your health."]
+  },
+  "verbs_b2.s2_7": {
+    "text": "The accident occurred at half past six this morning.",
+    "alt": ["This morning the accident occurred at half past six."]
+  },
+  "verbs_b2.s2_8": {
+    "text": "Children find it hard to distinguish ads from real stories."
+  },
+  "verbs_b2.s3_1": {
+    "text": "The new app enables teachers to monitor the progress of each student without extra paperwork."
+  },
+  "verbs_b2.s3_2": {
+    "text": "Everyone who participates in the study will be assured that their answers will remain private."
+  },
+  "verbs_b2.s3_3": {
+    "text": "After evaluating all the evidence, the committee concluded that the accident could have been prevented.",
+    "alt": [
+      "The committee concluded that the accident could have been prevented after evaluating all the evidence."
+    ]
+  },
+  "verbs_b2.s3_4": {
+    "text": "If we want to preserve these forests, we must tackle the problem of illegal building immediately.",
+    "alt": [
+      "We must tackle the problem of illegal building immediately if we want to preserve these forests."
+    ]
+  },
+  "verbs_b2.s3_5": {
+    "text": "The results can be interpreted in different ways, but they clearly demonstrate that sleep boosts memory."
+  },
+  "verbs_b2.s3_6": {
+    "text": "Maintaining a friendship over a long distance involves more effort than most people anticipate."
+  },
+  "verbs_b2.s3_7": {
+    "text": "Parents who struggle to cope with a newborn should be encouraged to ask for help without shame."
+  },
+  "verbs_b2.s3_8": {
+    "text": "The city attracted thousands of artists in the twenties and was transformed into a cultural capital.",
+    "alt": [
+      "In the twenties the city attracted thousands of artists and was transformed into a cultural capital."
+    ]
+  },
+  "verbs_c1.s1_1": {
+    "text": "All members must abide by the rules."
+  },
+  "verbs_c1.s1_2": {
+    "text": "She could not conceal her anger."
+  },
+  "verbs_c1.s1_3": {
+    "text": "Small businesses flourish in this town.",
+    "alt": ["In this town small businesses flourish."]
+  },
+  "verbs_c1.s1_4": {
+    "text": "His health is deteriorating quickly."
+  },
+  "verbs_c1.s1_5": {
+    "text": "The question completely baffled me."
+  },
+  "verbs_c1.s1_6": {
+    "text": "I cherish our long friendship."
+  },
+  "verbs_c1.s1_7": {
+    "text": "They narrowly averted a disaster."
+  },
+  "verbs_c1.s1_8": {
+    "text": "The fighting has finally ceased.",
+    "alt": ["Finally the fighting has ceased."]
+  },
+  "verbs_c1.s2_1": {
+    "text": "Nobody knew how to broach the subject of money."
+  },
+  "verbs_c1.s2_2": {
+    "text": "The senator refused to disclose the source of the donation."
+  },
+  "verbs_c1.s2_3": {
+    "text": "Words alone cannot convey how grateful we are to you."
+  },
+  "verbs_c1.s2_4": {
+    "text": "Lack of sleep can seriously impair your judgment."
+  },
+  "verbs_c1.s2_5": {
+    "text": "After years of saving, they embarked on a trip around the world.",
+    "alt": ["They embarked on a trip around the world after years of saving."]
+  },
+  "verbs_c1.s2_6": {
+    "text": "He never belittles his students, even when they make silly mistakes."
+  },
+  "verbs_c1.s2_7": {
+    "text": "The new road will divert heavy traffic away from the village."
+  },
+  "verbs_c1.s2_8": {
+    "text": "Our natural resources are being depleted faster than ever before."
+  },
+  "verbs_c1.s3_1": {
+    "text": "The long series of protests culminated in the resignation of the minister and his entire team."
+  },
+  "verbs_c1.s3_2": {
+    "text": "A good school does more than teach facts; it fosters curiosity and cultivates independent thinking."
+  },
+  "verbs_c1.s3_3": {
+    "text": "Before you accept the promotion, you should contemplate what the extra responsibility would actually entail.",
+    "alt": [
+      "You should contemplate what the extra responsibility would actually entail before you accept the promotion."
+    ]
+  },
+  "verbs_c1.s3_4": {
+    "text": "The airline was fined because it had repeatedly failed to comply with international safety standards."
+  },
+  "verbs_c1.s3_5": {
+    "text": "Engineers have devised a clever system that enhances the performance of the battery without raising its cost."
+  },
+  "verbs_c1.s3_6": {
+    "text": "She clings to the hope that her brother, who vanished ten years ago, is still alive."
+  },
+  "verbs_c1.s3_7": {
+    "text": "Critics denounced the decision, while the business world endorsed it almost without exception."
+  },
+  "verbs_c1.s3_8": {
+    "text": "Having endured three years of war, the people were finally able to rebuild what they had lost.",
+    "alt": [
+      "The people were finally able to rebuild what they had lost having endured three years of war."
+    ]
+  },
+  "idioms_4.s1_1": {
+    "text": "Her name is on the tip of my tongue."
+  },
+  "idioms_4.s1_2": {
+    "text": "He called me out of the blue.",
+    "alt": ["Out of the blue he called me."]
+  },
+  "idioms_4.s1_3": {
+    "text": "The thief was caught red-handed."
+  },
+  "idioms_4.s1_4": {
+    "text": "We can barely make ends meet."
+  },
+  "idioms_4.s1_5": {
+    "text": "My grandmother is as fit as a fiddle."
+  },
+  "idioms_4.s1_6": {
+    "text": "Please do not jump the gun."
+  },
+  "idioms_4.s1_7": {
+    "text": "The twins are like two peas in a pod."
+  },
+  "idioms_4.s1_8": {
+    "text": "Let me sleep on it."
+  },
+  "idioms_4.s2_1": {
+    "text": "I go running after work to blow off steam.",
+    "alt": ["To blow off steam I go running after work."]
+  },
+  "idioms_4.s2_2": {
+    "text": "She is having second thoughts about moving to another city."
+  },
+  "idioms_4.s2_3": {
+    "text": "We got off on the wrong foot, but now we are friends."
+  },
+  "idioms_4.s2_4": {
+    "text": "It was a surprise party until Ali let the cat out of the bag.",
+    "alt": ["Until Ali let the cat out of the bag it was a surprise party."]
+  },
+  "idioms_4.s2_5": {
+    "text": "In a nutshell, we need more time and more money.",
+    "alt": ["In a nutshell, we need more money and more time."]
+  },
+  "idioms_4.s2_6": {
+    "text": "The restaurant became popular by word of mouth.",
+    "alt": ["By word of mouth the restaurant became popular."]
+  },
+  "idioms_4.s2_7": {
+    "text": "Everyone walks on eggshells when the boss is angry.",
+    "alt": ["When the boss is angry everyone walks on eggshells."]
+  },
+  "idioms_4.s2_8": {
+    "text": "They have supported each other through thick and thin.",
+    "alt": ["Through thick and thin they have supported each other."]
+  },
+  "idioms_4.s3_1": {
+    "text": "Investing everything in one company means putting all your eggs in one basket, which is rarely wise."
+  },
+  "idioms_4.s3_2": {
+    "text": "The client rejected our design completely, so we have to go back to the drawing board."
+  },
+  "idioms_4.s3_3": {
+    "text": "Working from home three days a week gives me the best of both worlds."
+  },
+  "idioms_4.s3_4": {
+    "text": "The flight was canceled and, to add insult to injury, the hotel refused to give our money back."
+  },
+  "idioms_4.s3_5": {
+    "text": "Instead of crying over spilled milk, let us talk about what we can still save.",
+    "alt": ["Let us talk about what we can still save instead of crying over spilled milk."]
+  },
+  "idioms_4.s3_6": {
+    "text": "After months of hard work, the team can finally see the light at the end of the tunnel.",
+    "alt": [
+      "The team can finally see the light at the end of the tunnel after months of hard work."
+    ]
+  },
+  "idioms_4.s3_7": {
+    "text": "His comment about her family clearly hit a nerve, because she left the room without a word."
+  },
+  "idioms_4.s3_8": {
+    "text": "Give him the benefit of the doubt; he may have had a good reason for being so late."
+  },
+  "science_society.s1_1": {
+    "text": "The vaccine is in clinical trials."
+  },
+  "science_society.s1_2": {
+    "text": "We built a working prototype."
+  },
+  "science_society.s1_3": {
+    "text": "Deforestation threatens many species."
+  },
+  "science_society.s1_4": {
+    "text": "The sample size was too small."
+  },
+  "science_society.s1_5": {
+    "text": "Every technology involves a trade-off."
+  },
+  "science_society.s1_6": {
+    "text": "They applied for a patent."
+  },
+  "science_society.s1_7": {
+    "text": "Nuclear power divides public opinion."
+  },
+  "science_society.s1_8": {
+    "text": "Misinformation spreads faster than facts."
+  },
+  "science_society.s2_1": {
+    "text": "The control group received a placebo instead of the drug.",
+    "alt": ["Instead of the drug the control group received a placebo."]
+  },
+  "science_society.s2_2": {
+    "text": "Facial recognition at airports raises serious questions about privacy."
+  },
+  "science_society.s2_3": {
+    "text": "Burning fossil fuels strengthens the greenhouse effect."
+  },
+  "science_society.s2_4": {
+    "text": "The result falls within the margin of error."
+  },
+  "science_society.s2_5": {
+    "text": "The ethics committee has not approved the experiment yet."
+  },
+  "science_society.s2_6": {
+    "text": "Social media can easily become an echo chamber."
+  },
+  "science_society.s2_7": {
+    "text": "The mutation makes the virus more resistant to treatment."
+  },
+  "science_society.s2_8": {
+    "text": "Poor internet access widens the digital divide between regions."
+  },
+  "science_society.s3_1": {
+    "text": "If we lose the bees, the entire ecosystem could reach a tipping point from which it cannot recover.",
+    "alt": [
+      "The entire ecosystem could reach a tipping point from which it cannot recover if we lose the bees."
+    ]
+  },
+  "science_society.s3_2": {
+    "text": "Gene editing promises cures for rare diseases, yet it also forces us to ask where the limits should be."
+  },
+  "science_society.s3_3": {
+    "text": "A longitudinal study that followed two thousand families showed how strongly childhood shapes adult health."
+  },
+  "science_society.s3_4": {
+    "text": "Machine learning is only as good as the data behind it, and that data often reflects human prejudice."
+  },
+  "science_society.s3_5": {
+    "text": "Critics warn that constant surveillance changes the way people behave, even when they have nothing to hide."
+  },
+  "science_society.s3_6": {
+    "text": "Although the discovery was hailed as a paradigm shift, other laboratories have been unable to repeat the results.",
+    "alt": [
+      "Other laboratories have been unable to repeat the results although the discovery was hailed as a paradigm shift."
+    ]
+  },
+  "science_society.s3_7": {
+    "text": "Protecting biodiversity costs money today, but losing it will cost future generations far more."
+  },
+  "science_society.s3_8": {
+    "text": "The company released its software as open source, hoping that volunteers would improve it faster than its own engineers."
+  },
+  "nouns_c1.s1_1": {
+    "text": "It was a pure coincidence."
+  },
+  "nouns_c1.s1_2": {
+    "text": "He had the audacity to laugh."
+  },
+  "nouns_c1.s1_3": {
+    "text": "She never loses her composure."
+  },
+  "nouns_c1.s1_4": {
+    "text": "The city was in chaos."
+  },
+  "nouns_c1.s1_5": {
+    "text": "Money is not his main incentive."
+  },
+  "nouns_c1.s1_6": {
+    "text": "The decision caused a huge controversy."
+  },
+  "nouns_c1.s1_7": {
+    "text": "This victory is a milestone for us.",
+    "alt": ["For us this victory is a milestone."]
+  },
+  "nouns_c1.s1_8": {
+    "text": "The campaign is losing momentum."
+  },
+  "nouns_c1.s2_1": {
+    "text": "With hindsight, we should have sold the house earlier.",
+    "alt": ["We should have sold the house earlier with hindsight."]
+  },
+  "nouns_c1.s2_2": {
+    "text": "The accident was the result of pure negligence."
+  },
+  "nouns_c1.s2_3": {
+    "text": "The actor faced a backlash after his comments about women.",
+    "alt": ["After his comments about women the actor faced a backlash."]
+  },
+  "nouns_c1.s2_4": {
+    "text": "She has a natural aptitude for languages and mathematics.",
+    "alt": ["She has a natural aptitude for mathematics and languages."]
+  },
+  "nouns_c1.s2_5": {
+    "text": "The writer spent the last years of his life in exile."
+  },
+  "nouns_c1.s2_6": {
+    "text": "A witness with no credibility can ruin the whole case."
+  },
+  "nouns_c1.s2_7": {
+    "text": "The report highlights the disparity between urban and rural schools.",
+    "alt": ["The report highlights the disparity between rural and urban schools."]
+  },
+  "nouns_c1.s2_8": {
+    "text": "Despite several setbacks, the bridge opened on time.",
+    "alt": ["The bridge opened on time despite several setbacks."]
+  },
+  "nouns_c1.s3_1": {
+    "text": "In the aftermath of the earthquake, the resilience of the local people impressed the whole world.",
+    "alt": [
+      "The resilience of the local people impressed the whole world in the aftermath of the earthquake."
+    ]
+  },
+  "nouns_c1.s3_2": {
+    "text": "Her legacy is not the company she founded but the generation of engineers she inspired."
+  },
+  "nouns_c1.s3_3": {
+    "text": "What worries me most is not open animosity but the quiet indifference of those who simply look away."
+  },
+  "nouns_c1.s3_4": {
+    "text": "The documentary draws attention to the plight of farmers who have lost their land to the desert."
+  },
+  "nouns_c1.s3_5": {
+    "text": "He approached the negotiations with caution, knowing that he had very little leverage over the other side."
+  },
+  "nouns_c1.s3_6": {
+    "text": "Years of political turmoil have left the younger generation with a rather gloomy outlook on the future."
+  },
+  "nouns_c1.s3_7": {
+    "text": "Brevity is a virtue in business writing, because a busy reader rarely gets beyond the first paragraph."
+  },
+  "nouns_c1.s3_8": {
+    "text": "Success often owes less to talent than to persistence in the face of adversity."
+  },
+  "work_leadership.s1_1": {
+    "text": "We need a contingency plan."
+  },
+  "work_leadership.s1_2": {
+    "text": "She has strong leadership skills."
+  },
+  "work_leadership.s1_3": {
+    "text": "The merger was approved yesterday.",
+    "alt": ["Yesterday the merger was approved."]
+  },
+  "work_leadership.s1_4": {
+    "text": "My probation period ends in May.",
+    "alt": ["In May my probation period ends."]
+  },
+  "work_leadership.s1_5": {
+    "text": "Our overheads are far too high."
+  },
+  "work_leadership.s1_6": {
+    "text": "That is a clear conflict of interest."
+  },
+  "work_leadership.s1_7": {
+    "text": "Cash flow is our biggest problem.",
+    "alt": ["Our biggest problem is cash flow."]
+  },
+  "work_leadership.s1_8": {
+    "text": "He works as a headhunter."
+  },
+  "work_leadership.s2_1": {
+    "text": "The board of directors will vote on the acquisition tomorrow.",
+    "alt": ["Tomorrow the board of directors will vote on the acquisition."]
+  },
+  "work_leadership.s2_2": {
+    "text": "Employees value job security more than a high salary."
+  },
+  "work_leadership.s2_3": {
+    "text": "Constructive criticism helps people grow without hurting them."
+  },
+  "work_leadership.s2_4": {
+    "text": "A whistleblower revealed that the balance sheet was false."
+  },
+  "work_leadership.s2_5": {
+    "text": "Their competitive edge comes from excellent market research."
+  },
+  "work_leadership.s2_6": {
+    "text": "Micromanagement is the fastest way to lose good people."
+  },
+  "work_leadership.s2_7": {
+    "text": "He received generous severance pay after twenty years.",
+    "alt": ["After twenty years he received generous severance pay."]
+  },
+  "work_leadership.s2_8": {
+    "text": "All stakeholders were invited to the meeting about restructuring."
+  },
+  "work_leadership.s3_1": {
+    "text": "A strategy that looks brilliant on paper is worthless if the workforce does not believe in it."
+  },
+  "work_leadership.s3_2": {
+    "text": "The chief executive resigned after an internal risk assessment had been hidden from the shareholders."
+  },
+  "work_leadership.s3_3": {
+    "text": "Before entering a niche market, you should find out whether the customers there are willing to pay more.",
+    "alt": [
+      "You should find out whether the customers there are willing to pay more before entering a niche market."
+    ]
+  },
+  "work_leadership.s3_4": {
+    "text": "Companies that take work-life balance seriously tend to have lower costs and a more loyal workforce.",
+    "alt": [
+      "Companies that take work-life balance seriously tend to have a more loyal workforce and lower costs."
+    ]
+  },
+  "work_leadership.s3_5": {
+    "text": "The joint venture failed because the two partners had completely different ideas about decision-making.",
+    "alt": [
+      "Because the two partners had completely different ideas about decision-making the joint venture failed."
+    ]
+  },
+  "work_leadership.s3_6": {
+    "text": "Our keynote speaker argued that corporate culture matters more than any mission statement on the wall."
+  },
+  "work_leadership.s3_7": {
+    "text": "Downsizing may improve the balance sheet this year, but it often destroys years of experience."
+  },
+  "work_leadership.s3_8": {
+    "text": "The bottom line is that the return on investment was far below what the investors had been promised."
+  },
+  "adjectives_c1.s1_1": {
+    "text": "The change was very abrupt."
+  },
+  "adjectives_c1.s1_2": {
+    "text": "She is an avid reader."
+  },
+  "adjectives_c1.s1_3": {
+    "text": "Keep your emails concise."
+  },
+  "adjectives_c1.s1_4": {
+    "text": "The task looked daunting."
+  },
+  "adjectives_c1.s1_5": {
+    "text": "Appearances can be deceptive."
+  },
+  "adjectives_c1.s1_6": {
+    "text": "He was blunt but honest.",
+    "alt": ["He was honest but blunt."]
+  },
+  "adjectives_c1.s1_7": {
+    "text": "The danger is imminent."
+  },
+  "adjectives_c1.s1_8": {
+    "text": "Your help was indispensable."
+  },
+  "adjectives_c1.s2_1": {
+    "text": "We have ample time before the train leaves.",
+    "alt": ["Before the train leaves we have ample time."]
+  },
+  "adjectives_c1.s2_2": {
+    "text": "Only students under twenty-five are eligible for the discount."
+  },
+  "adjectives_c1.s2_3": {
+    "text": "The volcano has been dormant for three hundred years.",
+    "alt": ["For three hundred years the volcano has been dormant."]
+  },
+  "adjectives_c1.s2_4": {
+    "text": "You can tell him anything because he is very discreet.",
+    "alt": ["Because he is very discreet you can tell him anything."]
+  },
+  "adjectives_c1.s2_5": {
+    "text": "The judge was surprisingly lenient with the young driver."
+  },
+  "adjectives_c1.s2_6": {
+    "text": "They turned the derelict factory into a modern art gallery."
+  },
+  "adjectives_c1.s2_7": {
+    "text": "The drug can have adverse effects on the liver."
+  },
+  "adjectives_c1.s2_8": {
+    "text": "His driving has become erratic since the accident.",
+    "alt": ["Since the accident his driving has become erratic."]
+  },
+  "adjectives_c1.s3_1": {
+    "text": "The lawyer presented such a compelling argument that even the most skeptical members of the jury were convinced."
+  },
+  "adjectives_c1.s3_2": {
+    "text": "It was not an inadvertent error but a deliberate attempt to mislead the investors."
+  },
+  "adjectives_c1.s3_3": {
+    "text": "The outlook for the region remains bleak unless rain arrives before the end of the month.",
+    "alt": [
+      "Unless rain arrives before the end of the month the outlook for the region remains bleak."
+    ]
+  },
+  "adjectives_c1.s3_4": {
+    "text": "Journalists must be impartial, and they should be accountable for every claim they publish."
+  },
+  "adjectives_c1.s3_5": {
+    "text": "The once notorious neighborhood has become one of the most affluent areas of the city."
+  },
+  "adjectives_c1.s3_6": {
+    "text": "She turned the mundane details of village life into a novel that readers could not put down."
+  },
+  "adjectives_c1.s3_7": {
+    "text": "Chemicals that were once found in every kitchen are now considered hazardous and largely obsolete."
+  },
+  "adjectives_c1.s3_8": {
+    "text": "An articulate speaker can make even a dubious idea sound perfectly reasonable."
+  },
+  "verbs_c2.s1_1": {
+    "text": "The storm finally abated.",
+    "alt": ["Finally the storm abated."]
+  },
+  "verbs_c2.s1_2": {
+    "text": "He feigned surprise."
+  },
+  "verbs_c2.s1_3": {
+    "text": "I abhor every form of violence."
+  },
+  "verbs_c2.s1_4": {
+    "text": "She was ostracized by her colleagues."
+  },
+  "verbs_c2.s1_5": {
+    "text": "The river meanders through the valley."
+  },
+  "verbs_c2.s1_6": {
+    "text": "They flouted every safety rule."
+  },
+  "verbs_c2.s1_7": {
+    "text": "The treasurer absconded with the money."
+  },
+  "verbs_c2.s1_8": {
+    "text": "The fog slowly dissipated.",
+    "alt": ["Slowly the fog dissipated."]
+  },
+  "verbs_c2.s2_1": {
+    "text": "The office was inundated with complaints after the price increase.",
+    "alt": ["After the price increase the office was inundated with complaints."]
+  },
+  "verbs_c2.s2_2": {
+    "text": "She bequeathed her entire library to the village school."
+  },
+  "verbs_c2.s2_3": {
+    "text": "Are you insinuating that I stole the money?"
+  },
+  "verbs_c2.s2_4": {
+    "text": "He managed to cajole his father into lending him the car."
+  },
+  "verbs_c2.s2_5": {
+    "text": "The minister was castigated for ignoring the early warnings."
+  },
+  "verbs_c2.s2_6": {
+    "text": "Nothing he says will assuage her sense of guilt."
+  },
+  "verbs_c2.s2_7": {
+    "text": "The farmers eke out a living on dry, stony land."
+  },
+  "verbs_c2.s2_8": {
+    "text": "His arrogance alienated even his most loyal supporters."
+  },
+  "verbs_c2.s3_1": {
+    "text": "The government tried to forestall the protests by promising reforms it had no intention of carrying out."
+  },
+  "verbs_c2.s3_2": {
+    "text": "Politicians who pander to fear rarely bother to mention the facts that might dissipate it."
+  },
+  "verbs_c2.s3_3": {
+    "text": "A few details gleaned from old letters allowed the historian to reconstruct the last weeks of the siege."
+  },
+  "verbs_c2.s3_4": {
+    "text": "It is easier to disparage the work of others than to produce something worthy of criticism yourself."
+  },
+  "verbs_c2.s3_5": {
+    "text": "The smell of chalk instantly conjures up the cold classrooms in which I learned to read."
+  },
+  "verbs_c2.s3_6": {
+    "text": "While innocent men languished in prison, the officials who had concocted the evidence were quietly promoted.",
+    "alt": [
+      "The officials who had concocted the evidence were quietly promoted while innocent men languished in prison."
+    ]
+  },
+  "verbs_c2.s3_7": {
+    "text": "She eschewed fame all her life and would surely have hated the statue they erected in her honor."
+  },
+  "verbs_c2.s3_8": {
+    "text": "No apology can atone for what was done, but silence would only engender more bitterness."
+  },
+  "idioms_5.s1_1": {
+    "text": "Stop making a mountain out of a molehill."
+  },
+  "idioms_5.s1_2": {
+    "text": "His life is hanging by a thread."
+  },
+  "idioms_5.s1_3": {
+    "text": "The storm wreaked havoc on the coast.",
+    "alt": ["On the coast the storm wreaked havoc."]
+  },
+  "idioms_5.s1_4": {
+    "text": "They made the film on a shoestring."
+  },
+  "idioms_5.s1_5": {
+    "text": "She stuck to her guns."
+  },
+  "idioms_5.s1_6": {
+    "text": "The accountant was cooking the books."
+  },
+  "idioms_5.s1_7": {
+    "text": "We will finish by hook or by crook.",
+    "alt": ["By hook or by crook we will finish."]
+  },
+  "idioms_5.s1_8": {
+    "text": "The two brothers are at loggerheads."
+  },
+  "idioms_5.s2_1": {
+    "text": "The jury is still out on whether the new law works."
+  },
+  "idioms_5.s2_2": {
+    "text": "I read the manual twice and was none the wiser."
+  },
+  "idioms_5.s2_3": {
+    "text": "The problem should have been nipped in the bud."
+  },
+  "idioms_5.s2_4": {
+    "text": "He pays lip service to equality but never hires women."
+  },
+  "idioms_5.s2_5": {
+    "text": "You have been burning the candle at both ends lately.",
+    "alt": ["Lately you have been burning the candle at both ends."]
+  },
+  "idioms_5.s2_6": {
+    "text": "This decision flies in the face of common sense."
+  },
+  "idioms_5.s2_7": {
+    "text": "Delays like this are par for the course here.",
+    "alt": ["Here delays like this are par for the course."]
+  },
+  "idioms_5.s2_8": {
+    "text": "The investors pulled the plug on the project in June.",
+    "alt": ["In June the investors pulled the plug on the project."]
+  },
+  "idioms_5.s3_1": {
+    "text": "The quiet life she leads now is a far cry from her years as a rock star."
+  },
+  "idioms_5.s3_2": {
+    "text": "The newspapers had a field day when the politician's own emails were leaked to the public.",
+    "alt": [
+      "When the politician's own emails were leaked to the public the newspapers had a field day."
+    ]
+  },
+  "idioms_5.s3_3": {
+    "text": "Choosing the curtains before you have bought the house is putting the cart before the horse."
+  },
+  "idioms_5.s3_4": {
+    "text": "When all is said and done, it is the customers who decide whether a product survives.",
+    "alt": ["It is the customers who decide whether a product survives when all is said and done."]
+  },
+  "idioms_5.s3_5": {
+    "text": "The champion did not rest on her laurels but trained even harder after winning the gold medal."
+  },
+  "idioms_5.s3_6": {
+    "text": "Residents are up in arms about the plan to build a highway through the last forest in the region."
+  },
+  "idioms_5.s3_7": {
+    "text": "I would like to set the record straight, because several newspapers have got the wrong end of the stick."
+  },
+  "idioms_5.s3_8": {
+    "text": "In the same breath, he praised our work and announced that half of us would lose our jobs.",
+    "alt": [
+      "He praised our work and announced that half of us would lose our jobs in the same breath."
+    ]
+  },
+  "rare_adjectives.s1_1": {
+    "text": "The rent is simply exorbitant."
+  },
+  "rare_adjectives.s1_2": {
+    "text": "His question was rather inane."
+  },
+  "rare_adjectives.s1_3": {
+    "text": "She kept the kitchen immaculate."
+  },
+  "rare_adjectives.s1_4": {
+    "text": "The explanation was needlessly convoluted."
+  },
+  "rare_adjectives.s1_5": {
+    "text": "Their divorce was long and acrimonious."
+  },
+  "rare_adjectives.s1_6": {
+    "text": "He left me a cryptic message."
+  },
+  "rare_adjectives.s1_7": {
+    "text": "The noise was incessant."
+  },
+  "rare_adjectives.s1_8": {
+    "text": "My uncle is cantankerous but kind.",
+    "alt": ["My uncle is kind but cantankerous."]
+  },
+  "rare_adjectives.s2_1": {
+    "text": "The contract had received only a cursory glance from the lawyer."
+  },
+  "rare_adjectives.s2_2": {
+    "text": "Children have an insatiable curiosity about the world."
+  },
+  "rare_adjectives.s2_3": {
+    "text": "Her salary is not commensurate with her experience."
+  },
+  "rare_adjectives.s2_4": {
+    "text": "The film contains a lot of gratuitous violence."
+  },
+  "rare_adjectives.s2_5": {
+    "text": "He became despondent after losing his job and his home.",
+    "alt": ["After losing his job and his home he became despondent."]
+  },
+  "rare_adjectives.s2_6": {
+    "text": "She cast a furtive glance at her watch during the speech.",
+    "alt": ["During the speech she cast a furtive glance at her watch."]
+  },
+  "rare_adjectives.s2_7": {
+    "text": "The journey left an indelible impression on all of us."
+  },
+  "rare_adjectives.s2_8": {
+    "text": "Both sides remained intransigent throughout the negotiations.",
+    "alt": ["Throughout the negotiations both sides remained intransigent."]
+  },
+  "rare_adjectives.s3_1": {
+    "text": "The story about the king and the beggar is probably apocryphal, but it tells us a great deal about the era."
+  },
+  "rare_adjectives.s3_2": {
+    "text": "It would be disingenuous to claim that nobody in the company knew about the faulty brakes."
+  },
+  "rare_adjectives.s3_3": {
+    "text": "Behind his garrulous and jovial manner, there was an insidious fear of being left alone.",
+    "alt": [
+      "There was an insidious fear of being left alone behind his garrulous and jovial manner."
+    ]
+  },
+  "rare_adjectives.s3_4": {
+    "text": "The professor was so erudite that students hesitated to interrupt him, even when his lectures became esoteric."
+  },
+  "rare_adjectives.s3_5": {
+    "text": "Critics praised the director for taking a hackneyed plot and giving it an idiosyncratic charm."
+  },
+  "rare_adjectives.s3_6": {
+    "text": "Her laconic reply disappointed the reporters, who had hoped for something more effusive."
+  },
+  "rare_adjectives.s3_7": {
+    "text": "The inexorable rise of the sea has already forced several destitute communities to leave their islands."
+  },
+  "rare_adjectives.s3_8": {
+    "text": "He was a fervent supporter of the reform, though he remained circumspect when speaking to the press."
+  },
+  "nouns_c2.s1_1": {
+    "text": "There is no panacea for poverty.",
+    "alt": ["For poverty there is no panacea."]
+  },
+  "nouns_c2.s1_2": {
+    "text": "The talks have reached an impasse."
+  },
+  "nouns_c2.s1_3": {
+    "text": "He is the epitome of good manners."
+  },
+  "nouns_c2.s1_4": {
+    "text": "The launch was a total debacle."
+  },
+  "nouns_c2.s1_5": {
+    "text": "The onus is on the seller."
+  },
+  "nouns_c2.s1_6": {
+    "text": "She accepted with alacrity."
+  },
+  "nouns_c2.s1_7": {
+    "text": "Medical jargon confuses most patients."
+  },
+  "nouns_c2.s1_8": {
+    "text": "The band is on hiatus."
+  },
+  "nouns_c2.s2_1": {
+    "text": "It was not a monster but a figment of his imagination."
+  },
+  "nouns_c2.s2_2": {
+    "text": "Her calm demeanor hid a deep sense of discord."
+  },
+  "nouns_c2.s2_3": {
+    "text": "The word has a negative connotation in modern English.",
+    "alt": ["In modern English the word has a negative connotation."]
+  },
+  "nouns_c2.s2_4": {
+    "text": "Voter apathy is more dangerous than any political party."
+  },
+  "nouns_c2.s2_5": {
+    "text": "I committed a faux pas by forgetting the name of my host.",
+    "alt": ["By forgetting the name of my host I committed a faux pas."]
+  },
+  "nouns_c2.s2_6": {
+    "text": "Anyone with a modicum of sense would have refused."
+  },
+  "nouns_c2.s2_7": {
+    "text": "The doctor turned out to be a charlatan without any training."
+  },
+  "nouns_c2.s2_8": {
+    "text": "After the initial euphoria, reality quickly returned.",
+    "alt": ["Reality quickly returned after the initial euphoria."]
+  },
+  "nouns_c2.s3_1": {
+    "text": "Collateral damage is a chilling euphemism for the death of ordinary people who were simply in the way."
+  },
+  "nouns_c2.s3_2": {
+    "text": "It was hubris, not bad luck, that led to the demise of an empire many had thought eternal."
+  },
+  "nouns_c2.s3_3": {
+    "text": "The author rejects the simple dichotomy between good and evil and shows us the foibles of every character."
+  },
+  "nouns_c2.s3_4": {
+    "text": "The closure of the mine triggered an exodus that left the once lively town almost empty."
+  },
+  "nouns_c2.s3_5": {
+    "text": "She faced her illness with a fortitude and equanimity that put the rest of us to shame.",
+    "alt": [
+      "She faced her illness with an equanimity and fortitude that put the rest of us to shame."
+    ]
+  },
+  "nouns_c2.s3_6": {
+    "text": "At this critical juncture, a single ill-chosen word could turn a fragile peace into mayhem.",
+    "alt": [
+      "A single ill-chosen word could turn a fragile peace into mayhem at this critical juncture."
+    ]
+  },
+  "nouns_c2.s3_7": {
+    "text": "Behind the elegant facade of the bank, investigators discovered years of avarice and duplicity.",
+    "alt": [
+      "Investigators discovered years of avarice and duplicity behind the elegant facade of the bank."
+    ]
+  },
+  "nouns_c2.s3_8": {
+    "text": "The camaraderie that had grown during the long expedition gave the team the impetus to go on."
+  },
+  "kid_forest_animals.s1_1": {
+    "text": "The bat sleeps in a cave."
+  },
+  "kid_forest_animals.s1_2": {
+    "text": "My pony is brown."
+  },
+  "kid_forest_animals.s1_3": {
+    "text": "The swan is white."
+  },
+  "kid_forest_animals.s1_4": {
+    "text": "I see a crow."
+  },
+  "kid_forest_animals.s1_5": {
+    "text": "The stork has a red beak."
+  },
+  "kid_forest_animals.s1_6": {
+    "text": "This is a green lizard."
+  },
+  "kid_forest_animals.s1_7": {
+    "text": "The bull has two horns."
+  },
+  "kid_forest_animals.s1_8": {
+    "text": "The seahorse is very small."
+  },
+  "kid_forest_animals.s2_1": {
+    "text": "The woodpecker makes a hole in the tree."
+  },
+  "kid_forest_animals.s2_2": {
+    "text": "The caterpillar eats green leaves all day."
+  },
+  "kid_forest_animals.s2_3": {
+    "text": "The beaver lives near the river."
+  },
+  "kid_forest_animals.s2_4": {
+    "text": "Pigeons eat bread in the park."
+  },
+  "kid_forest_animals.s2_5": {
+    "text": "The mole has small eyes and big claws.",
+    "alt": ["The mole has big claws and small eyes."]
+  },
+  "kid_forest_animals.s2_6": {
+    "text": "A chameleon can change its color."
+  },
+  "kid_forest_animals.s2_7": {
+    "text": "The bear plays with her two cubs."
+  },
+  "kid_forest_animals.s2_8": {
+    "text": "The seagull flies over the blue sea."
+  },
+  "kid_kitchen.s1_1": {
+    "text": "The pot is hot."
+  },
+  "kid_kitchen.s1_2": {
+    "text": "Where is the knife?"
+  },
+  "kid_kitchen.s1_3": {
+    "text": "I want a big mug."
+  },
+  "kid_kitchen.s1_4": {
+    "text": "The jar is empty."
+  },
+  "kid_kitchen.s1_5": {
+    "text": "Put it on the tray."
+  },
+  "kid_kitchen.s1_6": {
+    "text": "We need sugar."
+  },
+  "kid_kitchen.s1_7": {
+    "text": "The basket is full."
+  },
+  "kid_kitchen.s1_8": {
+    "text": "Open the drawer, please.",
+    "alt": ["Please open the drawer."]
+  },
+  "kid_kitchen.s2_1": {
+    "text": "There are two slices of bread on the plate.",
+    "alt": ["On the plate there are two slices of bread."]
+  },
+  "kid_kitchen.s2_2": {
+    "text": "My father washes the dishes every evening.",
+    "alt": ["Every evening my father washes the dishes."]
+  },
+  "kid_kitchen.s2_3": {
+    "text": "We mix milk, eggs and flour."
+  },
+  "kid_kitchen.s2_4": {
+    "text": "The plates are on the top shelf."
+  },
+  "kid_kitchen.s2_5": {
+    "text": "I peel the potatoes with my mother."
+  },
+  "kid_kitchen.s2_6": {
+    "text": "The cake in the oven smells good."
+  },
+  "kid_kitchen.s2_7": {
+    "text": "Be careful, the pan is very hot!"
+  },
+  "kid_kitchen.s2_8": {
+    "text": "Pour the milk into the blue jug."
+  },
+  "kid_party.s1_1": {
+    "text": "This gift is for you."
+  },
+  "kid_party.s1_2": {
+    "text": "Blow out the candles!"
+  },
+  "kid_party.s1_3": {
+    "text": "Make a wish!"
+  },
+  "kid_party.s1_4": {
+    "text": "The clown is funny."
+  },
+  "kid_party.s1_5": {
+    "text": "I love surprises."
+  },
+  "kid_party.s1_6": {
+    "text": "Her crown is gold."
+  },
+  "kid_party.s1_7": {
+    "text": "Everyone is here."
+  },
+  "kid_party.s1_8": {
+    "text": "Do you want a lollipop?"
+  },
+  "kid_party.s2_1": {
+    "text": "There are seven candles on my cake.",
+    "alt": ["On my cake there are seven candles."]
+  },
+  "kid_party.s2_2": {
+    "text": "I invite all my friends to my party."
+  },
+  "kid_party.s2_3": {
+    "text": "The magician has a rabbit in his hat."
+  },
+  "kid_party.s2_4": {
+    "text": "We wrap the gift with a red ribbon."
+  },
+  "kid_party.s2_5": {
+    "text": "My sister is eating pink cotton candy."
+  },
+  "kid_party.s2_6": {
+    "text": "My brother tells funny jokes at the party."
+  },
+  "kid_party.s2_7": {
+    "text": "We can see the fireworks from our window."
+  },
+  "kid_party.s2_8": {
+    "text": "The winner of the game gets a prize."
+  },
+  "kid_bathroom.s1_1": {
+    "text": "I brush my teeth."
+  },
+  "kid_bathroom.s1_2": {
+    "text": "Where is my comb?"
+  },
+  "kid_bathroom.s1_3": {
+    "text": "She has a fever."
+  },
+  "kid_bathroom.s1_4": {
+    "text": "I feel better now.",
+    "alt": ["Now I feel better."]
+  },
+  "kid_bathroom.s1_5": {
+    "text": "The shampoo smells good."
+  },
+  "kid_bathroom.s1_6": {
+    "text": "Milk is healthy."
+  },
+  "kid_bathroom.s1_7": {
+    "text": "Turn off the faucet."
+  },
+  "kid_bathroom.s1_8": {
+    "text": "My head hurts."
+  },
+  "kid_bathroom.s2_1": {
+    "text": "We wash our hands before dinner.",
+    "alt": ["Before dinner we wash our hands."]
+  },
+  "kid_bathroom.s2_2": {
+    "text": "I have a stomachache today.",
+    "alt": ["Today I have a stomachache."]
+  },
+  "kid_bathroom.s2_3": {
+    "text": "The nurse puts a bandage on my knee."
+  },
+  "kid_bathroom.s2_4": {
+    "text": "Take this medicine after breakfast.",
+    "alt": ["After breakfast take this medicine."]
+  },
+  "kid_bathroom.s2_5": {
+    "text": "My little brother is sick and stays in bed."
+  },
+  "kid_bathroom.s2_6": {
+    "text": "There are many germs on dirty hands.",
+    "alt": ["On dirty hands there are many germs."]
+  },
+  "kid_bathroom.s2_7": {
+    "text": "I take a bath every Sunday evening.",
+    "alt": ["Every Sunday evening I take a bath."]
+  },
+  "kid_bathroom.s2_8": {
+    "text": "Exercise is good for your heart."
+  },
+  "kid_feelings.s1_1": {
+    "text": "I am so excited!"
+  },
+  "kid_feelings.s1_2": {
+    "text": "Are you bored?"
+  },
+  "kid_feelings.s1_3": {
+    "text": "He is very shy."
+  },
+  "kid_feelings.s1_4": {
+    "text": "My mother is proud of me."
+  },
+  "kid_feelings.s1_5": {
+    "text": "I miss my grandmother."
+  },
+  "kid_feelings.s1_6": {
+    "text": "Our teacher is kind."
+  },
+  "kid_feelings.s1_7": {
+    "text": "This is our secret."
+  },
+  "kid_feelings.s1_8": {
+    "text": "Don't worry!"
+  },
+  "kid_feelings.s2_1": {
+    "text": "I feel lonely when my friends are away.",
+    "alt": ["When my friends are away I feel lonely."]
+  },
+  "kid_feelings.s2_2": {
+    "text": "My best friend is honest and friendly.",
+    "alt": ["My best friend is friendly and honest."]
+  },
+  "kid_feelings.s2_3": {
+    "text": "I had a wonderful dream last night.",
+    "alt": ["Last night I had a wonderful dream."]
+  },
+  "kid_feelings.s2_4": {
+    "text": "The cat is curious about the box."
+  },
+  "kid_feelings.s2_5": {
+    "text": "She is surprised by the big gift."
+  },
+  "kid_feelings.s2_6": {
+    "text": "I am nervous before my first concert.",
+    "alt": ["Before my first concert I am nervous."]
+  },
+  "kid_feelings.s2_7": {
+    "text": "Be polite and say thank you."
+  },
+  "kid_feelings.s2_8": {
+    "text": "He promised to help me with my homework."
+  },
+  "kid_garden.s1_1": {
+    "text": "The rose is red."
+  },
+  "kid_garden.s1_2": {
+    "text": "We dig in the soil."
+  },
+  "kid_garden.s1_3": {
+    "text": "I water the plants."
+  },
+  "kid_garden.s1_4": {
+    "text": "Sit in the shade."
+  },
+  "kid_garden.s1_5": {
+    "text": "The tulips are yellow."
+  },
+  "kid_garden.s1_6": {
+    "text": "The ladder is tall."
+  },
+  "kid_garden.s1_7": {
+    "text": "Look at the sunflower!"
+  },
+  "kid_garden.s1_8": {
+    "text": "The bench is green."
+  },
+  "kid_garden.s2_1": {
+    "text": "My grandfather has roses in his garden."
+  },
+  "kid_garden.s2_2": {
+    "text": "The children jump in the puddles."
+  },
+  "kid_garden.s2_3": {
+    "text": "There is a small birdhouse in the tree.",
+    "alt": ["In the tree there is a small birdhouse."]
+  },
+  "kid_garden.s2_4": {
+    "text": "We pick the ripe tomatoes in the morning.",
+    "alt": ["In the morning we pick the ripe tomatoes."]
+  },
+  "kid_garden.s2_5": {
+    "text": "The squirrel has an acorn in its paws."
+  },
+  "kid_garden.s2_6": {
+    "text": "The path goes to the old gate."
+  },
+  "kid_garden.s2_7": {
+    "text": "The flowers need water and sunlight.",
+    "alt": ["The flowers need sunlight and water."]
+  },
+  "kid_garden.s2_8": {
+    "text": "I am reading a book in the hammock."
+  },
+  "kid_numbers_2.s1_1": {
+    "text": "I have a pair of gloves."
+  },
+  "kid_numbers_2.s1_2": {
+    "text": "The box is huge."
+  },
+  "kid_numbers_2.s1_3": {
+    "text": "The ant is tiny."
+  },
+  "kid_numbers_2.s1_4": {
+    "text": "It is the third door."
+  },
+  "kid_numbers_2.s1_5": {
+    "text": "I am the fifth in line."
+  },
+  "kid_numbers_2.s1_6": {
+    "text": "We need more paper."
+  },
+  "kid_numbers_2.s1_7": {
+    "text": "The river is deep."
+  },
+  "kid_numbers_2.s1_8": {
+    "text": "Is it enough?"
+  },
+  "kid_numbers_2.s2_1": {
+    "text": "This table is two meters long."
+  },
+  "kid_numbers_2.s2_2": {
+    "text": "I brush my teeth twice a day.",
+    "alt": ["Twice a day I brush my teeth."]
+  },
+  "kid_numbers_2.s2_3": {
+    "text": "We need one kilogram of apples."
+  },
+  "kid_numbers_2.s2_4": {
+    "text": "The first book is thick and the second is thin."
+  },
+  "kid_numbers_2.s2_5": {
+    "text": "The bridge is high and narrow.",
+    "alt": ["The bridge is narrow and high."]
+  },
+  "kid_numbers_2.s2_6": {
+    "text": "Add two and five to get seven.",
+    "alt": ["Add five and two to get seven."]
+  },
+  "kid_numbers_2.s2_7": {
+    "text": "There are a dozen eggs in the box.",
+    "alt": ["In the box there are a dozen eggs."]
+  },
+  "kid_numbers_2.s2_8": {
+    "text": "Can you guess my favorite number?"
+  },
+  "kid_meals.s1_1": {
+    "text": "The soup is delicious."
+  },
+  "kid_meals.s1_2": {
+    "text": "Lemons are sour."
+  },
+  "kid_meals.s1_3": {
+    "text": "I like spicy food."
+  },
+  "kid_meals.s1_4": {
+    "text": "This toast is crunchy."
+  },
+  "kid_meals.s1_5": {
+    "text": "We have pie for dessert."
+  },
+  "kid_meals.s1_6": {
+    "text": "Do you want ketchup?"
+  },
+  "kid_meals.s1_7": {
+    "text": "I want a fried egg."
+  },
+  "kid_meals.s1_8": {
+    "text": "My snack is an apple."
+  },
+  "kid_meals.s2_1": {
+    "text": "I eat a boiled egg for breakfast.",
+    "alt": ["For breakfast I eat a boiled egg."]
+  },
+  "kid_meals.s2_2": {
+    "text": "My grandmother makes the best lentil soup."
+  },
+  "kid_meals.s2_3": {
+    "text": "Breakfast is the first meal of the day."
+  },
+  "kid_meals.s2_4": {
+    "text": "We drink iced tea on hot days.",
+    "alt": ["On hot days we drink iced tea."]
+  },
+  "kid_meals.s2_5": {
+    "text": "There are raisins and nuts in this muffin.",
+    "alt": ["There are nuts and raisins in this muffin."]
+  },
+  "kid_meals.s2_6": {
+    "text": "Chew your food before you swallow it."
+  },
+  "kid_meals.s2_7": {
+    "text": "The soup is salty but tasty."
+  },
+  "kid_meals.s2_8": {
+    "text": "My little sister loves mashed potatoes."
+  },
+  "kid_sea_beach.s1_1": {
+    "text": "The pirates have a treasure map."
+  },
+  "kid_sea_beach.s1_2": {
+    "text": "We build a big sandcastle."
+  },
+  "kid_sea_beach.s1_3": {
+    "text": "The captain is on the ship."
+  },
+  "kid_sea_beach.s1_4": {
+    "text": "The diver sees a pearl."
+  },
+  "kid_sea_beach.s1_5": {
+    "text": "Wear your life jacket!"
+  },
+  "kid_sea_beach.s1_6": {
+    "text": "The sailboat is very fast."
+  },
+  "kid_sea_beach.s1_7": {
+    "text": "I like the salt water."
+  },
+  "kid_sea_beach.s1_8": {
+    "text": "Where is my sunscreen?"
+  },
+  "kid_sea_beach.s2_1": {
+    "text": "The lighthouse helps the ships at night.",
+    "alt": ["At night the lighthouse helps the ships."]
+  },
+  "kid_sea_beach.s2_2": {
+    "text": "My uncle has a small fishing boat in the harbor.",
+    "alt": ["In the harbor my uncle has a small fishing boat."]
+  },
+  "kid_sea_beach.s2_3": {
+    "text": "We collect white pebbles on the shore.",
+    "alt": ["On the shore we collect white pebbles."]
+  },
+  "kid_sea_beach.s2_4": {
+    "text": "Many colorful fish live near the coral reef.",
+    "alt": ["Near the coral reef live many colorful fish."]
+  },
+  "kid_sea_beach.s2_5": {
+    "text": "Dad sits under the beach umbrella and reads."
+  },
+  "kid_sea_beach.s2_6": {
+    "text": "I can dive with my goggles and flippers.",
+    "alt": ["I can dive with my flippers and goggles."]
+  },
+  "kid_sea_beach.s2_7": {
+    "text": "The waves destroyed our sandcastle in the evening.",
+    "alt": ["In the evening the waves destroyed our sandcastle."]
+  },
+  "kid_sea_beach.s2_8": {
+    "text": "The sailors raise the anchor and leave the harbor."
+  },
+  "kid_fairy_tales.s1_1": {
+    "text": "The king lives in a palace."
+  },
+  "kid_fairy_tales.s1_2": {
+    "text": "The dragon is asleep."
+  },
+  "kid_fairy_tales.s1_3": {
+    "text": "The witch has a black cat."
+  },
+  "kid_fairy_tales.s1_4": {
+    "text": "The prince rides a white horse."
+  },
+  "kid_fairy_tales.s1_5": {
+    "text": "The giant is very hungry."
+  },
+  "kid_fairy_tales.s1_6": {
+    "text": "The fairy has a magic wand."
+  },
+  "kid_fairy_tales.s1_7": {
+    "text": "The queen wears a gold crown."
+  },
+  "kid_fairy_tales.s1_8": {
+    "text": "The knight is brave."
+  },
+  "kid_fairy_tales.s2_1": {
+    "text": "The hero rescues the princess from the dragon."
+  },
+  "kid_fairy_tales.s2_2": {
+    "text": "The wizard makes a potion in a big pot."
+  },
+  "kid_fairy_tales.s2_3": {
+    "text": "Seven dwarfs live in a house in the forest.",
+    "alt": ["In a house in the forest live seven dwarfs."]
+  },
+  "kid_fairy_tales.s2_4": {
+    "text": "The soldiers wait in front of the castle.",
+    "alt": ["In front of the castle wait the soldiers."]
+  },
+  "kid_fairy_tales.s2_5": {
+    "text": "My father tells me a fairy tale every night.",
+    "alt": ["Every night my father tells me a fairy tale."]
+  },
+  "kid_fairy_tales.s2_6": {
+    "text": "The ghost disappears when the sun comes up.",
+    "alt": ["When the sun comes up the ghost disappears."]
+  },
+  "kid_fairy_tales.s2_7": {
+    "text": "They fly over the city on a magic carpet."
+  },
+  "kid_fairy_tales.s2_8": {
+    "text": "The wise king asks everyone a difficult riddle."
+  },
+  "kid_shopping.s1_1": {
+    "text": "How much is this?"
+  },
+  "kid_shopping.s1_2": {
+    "text": "It is ten liras."
+  },
+  "kid_shopping.s1_3": {
+    "text": "The store is closed."
+  },
+  "kid_shopping.s1_4": {
+    "text": "This toy is cheap."
+  },
+  "kid_shopping.s1_5": {
+    "text": "I have a piggy bank."
+  },
+  "kid_shopping.s1_6": {
+    "text": "We pay at the checkout."
+  },
+  "kid_shopping.s1_7": {
+    "text": "Here is your change."
+  },
+  "kid_shopping.s1_8": {
+    "text": "What size are you?"
+  },
+  "kid_shopping.s2_1": {
+    "text": "I save my money in my piggy bank."
+  },
+  "kid_shopping.s2_2": {
+    "text": "We write a shopping list before we go to the market.",
+    "alt": ["Before we go to the market we write a shopping list."]
+  },
+  "kid_shopping.s2_3": {
+    "text": "These red shoes are too expensive for me."
+  },
+  "kid_shopping.s2_4": {
+    "text": "She tries on a blue dress at the store.",
+    "alt": ["At the store she tries on a blue dress."]
+  },
+  "kid_shopping.s2_5": {
+    "text": "My mother buys fresh bread from the bakery."
+  },
+  "kid_shopping.s2_6": {
+    "text": "The toys in the shop window are on sale."
+  },
+  "kid_shopping.s2_7": {
+    "text": "We take the escalator to the second floor."
+  },
+  "kid_shopping.s2_8": {
+    "text": "I can choose one gift for my brother.",
+    "alt": ["For my brother I can choose one gift."]
+  },
+  "kid_travel.s1_1": {
+    "text": "Where is my passport?"
+  },
+  "kid_travel.s1_2": {
+    "text": "The train arrives at noon.",
+    "alt": ["At noon the train arrives."]
+  },
+  "kid_travel.s1_3": {
+    "text": "We sleep in a tent."
+  },
+  "kid_travel.s1_4": {
+    "text": "The tunnel is dark."
+  },
+  "kid_travel.s1_5": {
+    "text": "My seat is near the window."
+  },
+  "kid_travel.s1_6": {
+    "text": "I need a flashlight."
+  },
+  "kid_travel.s1_7": {
+    "text": "We visit my aunt in summer.",
+    "alt": ["In summer we visit my aunt."]
+  },
+  "kid_travel.s1_8": {
+    "text": "The plane is on the runway."
+  },
+  "kid_travel.s2_1": {
+    "text": "We sit around the campfire and sing songs."
+  },
+  "kid_travel.s2_2": {
+    "text": "The plane takes off at seven in the morning.",
+    "alt": ["At seven in the morning the plane takes off."]
+  },
+  "kid_travel.s2_3": {
+    "text": "A compass always shows the north."
+  },
+  "kid_travel.s2_4": {
+    "text": "I pack my clothes before our trip.",
+    "alt": ["Before our trip I pack my clothes."]
+  },
+  "kid_travel.s2_5": {
+    "text": "The tourists take photos of the old castle."
+  },
+  "kid_travel.s2_6": {
+    "text": "Lions and elephants live in Africa.",
+    "alt": ["Elephants and lions live in Africa."]
+  },
+  "kid_travel.s2_7": {
+    "text": "My father puts the luggage in the trunk."
+  },
+  "kid_travel.s2_8": {
+    "text": "We arrive at the train station very early."
+  },
+  "kid_school_2.s1_1": {
+    "text": "I know the answer."
+  },
+  "kid_school_2.s1_2": {
+    "text": "This sentence is wrong."
+  },
+  "kid_school_2.s1_3": {
+    "text": "Ask your teacher."
+  },
+  "kid_school_2.s1_4": {
+    "text": "My favorite subject is history."
+  },
+  "kid_school_2.s1_5": {
+    "text": "We learn a new song."
+  },
+  "kid_school_2.s1_6": {
+    "text": "Repeat after me, please.",
+    "alt": ["Please repeat after me."]
+  },
+  "kid_school_2.s1_7": {
+    "text": "The exam starts at nine.",
+    "alt": ["At nine the exam starts."]
+  },
+  "kid_school_2.s1_8": {
+    "text": "I do not understand."
+  },
+  "kid_school_2.s2_1": {
+    "text": "The school bus comes at eight every morning.",
+    "alt": ["Every morning the school bus comes at eight."]
+  },
+  "kid_school_2.s2_2": {
+    "text": "I made only one mistake in the quiz.",
+    "alt": ["In the quiz I made only one mistake."]
+  },
+  "kid_school_2.s2_3": {
+    "text": "We look up new words in the dictionary."
+  },
+  "kid_school_2.s2_4": {
+    "text": "Our group works on a science project."
+  },
+  "kid_school_2.s2_5": {
+    "text": "The teacher explains the rules of the game."
+  },
+  "kid_school_2.s2_6": {
+    "text": "There are twenty-six letters in the English alphabet.",
+    "alt": ["In the English alphabet there are twenty-six letters."]
+  },
+  "kid_school_2.s2_7": {
+    "text": "My report card is very good this year.",
+    "alt": ["This year my report card is very good."]
+  },
+  "kid_school_2.s2_8": {
+    "text": "Do not forget your textbook at home."
+  },
+  "kid_body_2.s1_1": {
+    "text": "My hair is curly."
+  },
+  "kid_body_2.s1_2": {
+    "text": "Touch your toes."
+  },
+  "kid_body_2.s1_3": {
+    "text": "My grandfather has a beard."
+  },
+  "kid_body_2.s1_4": {
+    "text": "Lift your left arm."
+  },
+  "kid_body_2.s1_5": {
+    "text": "The baby can crawl."
+  },
+  "kid_body_2.s1_6": {
+    "text": "Your voice is beautiful."
+  },
+  "kid_body_2.s1_7": {
+    "text": "Stand on one foot."
+  },
+  "kid_body_2.s1_8": {
+    "text": "He has many freckles."
+  },
+  "kid_body_2.s2_1": {
+    "text": "The heart sends blood to the whole body."
+  },
+  "kid_body_2.s2_2": {
+    "text": "We have two lungs and two kidneys.",
+    "alt": ["We have two kidneys and two lungs."]
+  },
+  "kid_body_2.s2_3": {
+    "text": "My heartbeat is fast after the race.",
+    "alt": ["After the race my heartbeat is fast."]
+  },
+  "kid_body_2.s2_4": {
+    "text": "Take a deep breath and close your eyes.",
+    "alt": ["Close your eyes and take a deep breath."]
+  },
+  "kid_body_2.s2_5": {
+    "text": "The skull protects the brain."
+  },
+  "kid_body_2.s2_6": {
+    "text": "We whisper in the library.",
+    "alt": ["In the library we whisper."]
+  },
+  "kid_body_2.s2_7": {
+    "text": "Dogs have a better sense of smell than people."
+  },
+  "kid_body_2.s2_8": {
+    "text": "My height is one hundred and thirty centimeters."
+  },
+  "kid_home_2.s1_1": {
+    "text": "My room is messy."
+  },
+  "kid_home_2.s1_2": {
+    "text": "The doorbell is ringing."
+  },
+  "kid_home_2.s1_3": {
+    "text": "I feed the cat."
+  },
+  "kid_home_2.s1_4": {
+    "text": "Sweep the floor, please.",
+    "alt": ["Please sweep the floor."]
+  },
+  "kid_home_2.s1_5": {
+    "text": "The vase is on the shelf."
+  },
+  "kid_home_2.s1_6": {
+    "text": "The car is in the garage."
+  },
+  "kid_home_2.s1_7": {
+    "text": "We need a new light bulb."
+  },
+  "kid_home_2.s1_8": {
+    "text": "The carpet is soft."
+  },
+  "kid_home_2.s2_1": {
+    "text": "I set the table and my sister washes the dishes."
+  },
+  "kid_home_2.s2_2": {
+    "text": "My brother and I sleep in a bunk bed."
+  },
+  "kid_home_2.s2_3": {
+    "text": "Put your dirty clothes in the laundry basket."
+  },
+  "kid_home_2.s2_4": {
+    "text": "We sit by the fireplace on cold nights.",
+    "alt": ["On cold nights we sit by the fireplace."]
+  },
+  "kid_home_2.s2_5": {
+    "text": "My favorite chore is folding the clean sheets."
+  },
+  "kid_home_2.s2_6": {
+    "text": "The remote control does not work without batteries.",
+    "alt": ["Without batteries the remote control does not work."]
+  },
+  "kid_home_2.s2_7": {
+    "text": "There are old toys in the attic.",
+    "alt": ["In the attic there are old toys."]
+  },
+  "kid_home_2.s2_8": {
+    "text": "My father fixes the washing machine in the basement."
+  },
+  "kid_friends_games.s1_1": {
+    "text": "My hobby is drawing."
+  },
+  "kid_friends_games.s1_2": {
+    "text": "Let's play outside!"
+  },
+  "kid_friends_games.s1_3": {
+    "text": "He collects old stamps."
+  },
+  "kid_friends_games.s1_4": {
+    "text": "The seesaw is free."
+  },
+  "kid_friends_games.s1_5": {
+    "text": "Superheroes can fly."
+  },
+  "kid_friends_games.s1_6": {
+    "text": "Don't cheat in the game."
+  },
+  "kid_friends_games.s1_7": {
+    "text": "We meet after school.",
+    "alt": ["After school we meet."]
+  },
+  "kid_friends_games.s1_8": {
+    "text": "The circus is in town."
+  },
+  "kid_friends_games.s2_1": {
+    "text": "Can I borrow your comic book?"
+  },
+  "kid_friends_games.s2_2": {
+    "text": "We built a treehouse with my grandfather.",
+    "alt": ["With my grandfather we built a treehouse."]
+  },
+  "kid_friends_games.s2_3": {
+    "text": "The roller coaster is fast and very loud."
+  },
+  "kid_friends_games.s2_4": {
+    "text": "Good friends always help each other."
+  },
+  "kid_friends_games.s2_5": {
+    "text": "We watch cartoons at my friend's sleepover.",
+    "alt": ["At my friend's sleepover we watch cartoons."]
+  },
+  "kid_friends_games.s2_6": {
+    "text": "The dog chases the ball across the park."
+  },
+  "kid_friends_games.s2_7": {
+    "text": "Imagine you are a superhero for one day."
+  },
+  "kid_friends_games.s2_8": {
+    "text": "I have thirty cards in my collection.",
+    "alt": ["In my collection I have thirty cards."]
+  },
+  "kid_world_countries.s1_1": {
+    "text": "My cousin lives in Germany."
+  },
+  "kid_world_countries.s1_2": {
+    "text": "The capital of Turkey is Ankara.",
+    "alt": ["Ankara is the capital of Turkey."]
+  },
+  "kid_world_countries.s1_3": {
+    "text": "The flag is red and white.",
+    "alt": ["The flag is white and red."]
+  },
+  "kid_world_countries.s1_4": {
+    "text": "Italy is famous for its pizza."
+  },
+  "kid_world_countries.s1_5": {
+    "text": "She speaks three languages."
+  },
+  "kid_world_countries.s1_6": {
+    "text": "The pyramids are in Egypt."
+  },
+  "kid_world_countries.s1_7": {
+    "text": "We want peace in the world."
+  },
+  "kid_world_countries.s1_8": {
+    "text": "Japan has many islands."
+  },
+  "kid_world_countries.s2_1": {
+    "text": "Penguins live near the South Pole."
+  },
+  "kid_world_countries.s2_2": {
+    "text": "Show me Canada on the world map.",
+    "alt": ["On the world map show me Canada."]
+  },
+  "kid_world_countries.s2_3": {
+    "text": "Every country has its own culture and traditions.",
+    "alt": ["Every country has its own traditions and culture."]
+  },
+  "kid_world_countries.s2_4": {
+    "text": "We visited an old temple in Greece last summer.",
+    "alt": ["Last summer we visited an old temple in Greece."]
+  },
+  "kid_world_countries.s2_5": {
+    "text": "The president lives in the capital city."
+  },
+  "kid_world_countries.s2_6": {
+    "text": "My friend from Spain is learning Turkish."
+  },
+  "kid_world_countries.s2_7": {
+    "text": "China has a very large population."
+  },
+  "kid_world_countries.s2_8": {
+    "text": "There is a famous statue in the city square.",
+    "alt": ["In the city square there is a famous statue."]
+  },
+  "kid_world_countries.s3_1": {
+    "text": "If I had a lot of money, I would travel to Japan.",
+    "alt": ["I would travel to Japan if I had a lot of money."]
+  },
+  "kid_world_countries.s3_2": {
+    "text": "It is very hot near the equator and very cold at the poles."
+  },
+  "kid_world_countries.s3_3": {
+    "text": "People in different countries speak different languages but smile in the same way."
+  },
+  "kid_world_countries.s3_4": {
+    "text": "During the festival, people wear traditional clothes and dance in the streets."
+  },
+  "kid_world_countries.s3_5": {
+    "text": "My pen friend lives in Brazil, so we write to each other in English."
+  },
+  "kid_world_countries.s3_6": {
+    "text": "When it is morning in Turkey, it is still night in the United States.",
+    "alt": ["It is still night in the United States when it is morning in Turkey."]
+  },
+  "kid_world_countries.s3_7": {
+    "text": "The Great Wall of China is so long that it crosses many mountains."
+  },
+  "kid_world_countries.s3_8": {
+    "text": "We learned the names and flags of twenty countries at school this month.",
+    "alt": ["This month we learned the names and flags of twenty countries at school."]
+  },
+  "kid_technology.s1_1": {
+    "text": "Turn off the computer.",
+    "alt": ["Turn the computer off."]
+  },
+  "kid_technology.s1_2": {
+    "text": "I forgot my password."
+  },
+  "kid_technology.s1_3": {
+    "text": "This app is free."
+  },
+  "kid_technology.s1_4": {
+    "text": "Click on the blue button."
+  },
+  "kid_technology.s1_5": {
+    "text": "The screen is too bright."
+  },
+  "kid_technology.s1_6": {
+    "text": "My tablet needs a charger."
+  },
+  "kid_technology.s1_7": {
+    "text": "She is learning coding."
+  },
+  "kid_technology.s1_8": {
+    "text": "The drone flies over us."
+  },
+  "kid_technology.s2_1": {
+    "text": "Never tell your password to a stranger."
+  },
+  "kid_technology.s2_2": {
+    "text": "We had a video call with our cousins yesterday.",
+    "alt": ["Yesterday we had a video call with our cousins."]
+  },
+  "kid_technology.s2_3": {
+    "text": "The robot moves when you press this button.",
+    "alt": ["When you press this button the robot moves."]
+  },
+  "kid_technology.s2_4": {
+    "text": "I reached the last level of the game."
+  },
+  "kid_technology.s2_5": {
+    "text": "We search for information on the internet.",
+    "alt": ["On the internet we search for information."]
+  },
+  "kid_technology.s2_6": {
+    "text": "Without electricity, the machines do not work.",
+    "alt": ["The machines do not work without electricity."]
+  },
+  "kid_technology.s2_7": {
+    "text": "My father deleted the old files from his laptop."
+  },
+  "kid_technology.s2_8": {
+    "text": "The smartwatch counts your steps every day.",
+    "alt": ["Every day the smartwatch counts your steps."]
+  },
+  "kid_technology.s3_1": {
+    "text": "You should not look at the screen for more than one hour."
+  },
+  "kid_technology.s3_2": {
+    "text": "The light bulb was one of the most important inventions in history."
+  },
+  "kid_technology.s3_3": {
+    "text": "If the battery is empty, you must charge your phone before we leave.",
+    "alt": ["You must charge your phone before we leave if the battery is empty."]
+  },
+  "kid_technology.s3_4": {
+    "text": "My sister wrote a small program that can draw stars and circles.",
+    "alt": ["My sister wrote a small program that can draw circles and stars."]
+  },
+  "kid_technology.s3_5": {
+    "text": "In the future, robots may help doctors and nurses in hospitals.",
+    "alt": ["Robots may help doctors and nurses in hospitals in the future."]
+  },
+  "kid_technology.s3_6": {
+    "text": "I want to send a message, but there is no signal in the mountains."
+  },
+  "kid_technology.s3_7": {
+    "text": "We turned off our phones because we wanted to talk to each other.",
+    "alt": ["Because we wanted to talk to each other we turned off our phones."]
+  },
+  "kid_technology.s3_8": {
+    "text": "Artificial intelligence can answer questions, but it can also make mistakes."
+  },
+  "kid_environment.s1_1": {
+    "text": "We recycle plastic bottles."
+  },
+  "kid_environment.s1_2": {
+    "text": "Do not waste water."
+  },
+  "kid_environment.s1_3": {
+    "text": "The ice is melting."
+  },
+  "kid_environment.s1_4": {
+    "text": "Pandas are endangered."
+  },
+  "kid_environment.s1_5": {
+    "text": "Protect the forests!"
+  },
+  "kid_environment.s1_6": {
+    "text": "I like fresh air."
+  },
+  "kid_environment.s1_7": {
+    "text": "Trees are important for us.",
+    "alt": ["For us trees are important."]
+  },
+  "kid_environment.s1_8": {
+    "text": "Use the garbage can, please.",
+    "alt": ["Please use the garbage can."]
+  },
+  "kid_environment.s2_1": {
+    "text": "Dinosaurs became extinct a long time ago.",
+    "alt": ["A long time ago dinosaurs became extinct."]
+  },
+  "kid_environment.s2_2": {
+    "text": "Solar panels make electricity from sunlight."
+  },
+  "kid_environment.s2_3": {
+    "text": "Our class planted fifty trees last spring.",
+    "alt": ["Last spring our class planted fifty trees."]
+  },
+  "kid_environment.s2_4": {
+    "text": "Plastic bags are dangerous for sea turtles.",
+    "alt": ["For sea turtles plastic bags are dangerous."]
+  },
+  "kid_environment.s2_5": {
+    "text": "Smoke from factories makes the air dirty."
+  },
+  "kid_environment.s2_6": {
+    "text": "Polar bears are losing their habitat."
+  },
+  "kid_environment.s2_7": {
+    "text": "We can reuse old jars as flowerpots."
+  },
+  "kid_environment.s2_8": {
+    "text": "Every drop of water is important."
+  },
+  "kid_environment.s3_1": {
+    "text": "If we do not protect the rainforest, many animals will lose their homes.",
+    "alt": ["Many animals will lose their homes if we do not protect the rainforest."]
+  },
+  "kid_environment.s3_2": {
+    "text": "We ride our bicycles to school because cars make the air dirty.",
+    "alt": ["Because cars make the air dirty we ride our bicycles to school."]
+  },
+  "kid_environment.s3_3": {
+    "text": "The volunteers picked up all the garbage on the beach in two hours.",
+    "alt": ["In two hours the volunteers picked up all the garbage on the beach."]
+  },
+  "kid_environment.s3_4": {
+    "text": "Turn off the lights when you leave the room to save energy.",
+    "alt": ["To save energy turn off the lights when you leave the room."]
+  },
+  "kid_environment.s3_5": {
+    "text": "The glaciers are getting smaller because our planet is getting warmer.",
+    "alt": ["Because our planet is getting warmer the glaciers are getting smaller."]
+  },
+  "kid_environment.s3_6": {
+    "text": "You should never throw garbage in the sea or in the forest.",
+    "alt": ["You should never throw garbage in the forest or in the sea."]
+  },
+  "kid_environment.s3_7": {
+    "text": "An electric car is quieter and cleaner than a car that uses gas.",
+    "alt": ["An electric car is cleaner and quieter than a car that uses gas."]
+  },
+  "kid_environment.s3_8": {
+    "text": "After the wildfire, people from all over the country helped the animals.",
+    "alt": ["People from all over the country helped the animals after the wildfire."]
+  },
+  "kid_books_stories.s1_1": {
+    "text": "This book is interesting."
+  },
+  "kid_books_stories.s1_2": {
+    "text": "The detective found a clue."
+  },
+  "kid_books_stories.s1_3": {
+    "text": "Is it a true story?"
+  },
+  "kid_books_stories.s1_4": {
+    "text": "I write in my diary."
+  },
+  "kid_books_stories.s1_5": {
+    "text": "The ending was sad."
+  },
+  "kid_books_stories.s1_6": {
+    "text": "Who is the author?"
+  },
+  "kid_books_stories.s1_7": {
+    "text": "The movie was scary."
+  },
+  "kid_books_stories.s1_8": {
+    "text": "The thief escaped at night.",
+    "alt": ["At night the thief escaped."]
+  },
+  "kid_books_stories.s2_1": {
+    "text": "I read one chapter before bed every night.",
+    "alt": ["Every night I read one chapter before bed."]
+  },
+  "kid_books_stories.s2_2": {
+    "text": "The main character is a girl with magic shoes."
+  },
+  "kid_books_stories.s2_3": {
+    "text": "The detective solved the mystery in one day.",
+    "alt": ["In one day the detective solved the mystery."]
+  },
+  "kid_books_stories.s2_4": {
+    "text": "They discovered an ancient mummy in the pyramid.",
+    "alt": ["In the pyramid they discovered an ancient mummy."]
+  },
+  "kid_books_stories.s2_5": {
+    "text": "Use your imagination and write a short story."
+  },
+  "kid_books_stories.s2_6": {
+    "text": "The cover of this novel is very beautiful."
+  },
+  "kid_books_stories.s2_7": {
+    "text": "Suddenly the door opened and the light went out.",
+    "alt": ["Suddenly the light went out and the door opened."]
+  },
+  "kid_books_stories.s2_8": {
+    "text": "My bookmark is between the last two pages."
+  },
+  "kid_books_stories.s3_1": {
+    "text": "The story was so exciting that I finished the book in one evening."
+  },
+  "kid_books_stories.s3_2": {
+    "text": "At the beginning of the story, the spy loses an important letter.",
+    "alt": ["The spy loses an important letter at the beginning of the story."]
+  },
+  "kid_books_stories.s3_3": {
+    "text": "The illustrations in this book were painted by a famous artist."
+  },
+  "kid_books_stories.s3_4": {
+    "text": "In fables, animals talk like people and teach us something important.",
+    "alt": ["Animals talk like people and teach us something important in fables."]
+  },
+  "kid_books_stories.s3_5": {
+    "text": "If you describe the place well, the reader can see it in his mind.",
+    "alt": ["The reader can see it in his mind if you describe the place well."]
+  },
+  "kid_books_stories.s3_6": {
+    "text": "The children found the trap, but they could not escape from the cave."
+  },
+  "kid_books_stories.s3_7": {
+    "text": "I do not believe in ghosts, but I love scary stories."
+  },
+  "kid_books_stories.s3_8": {
+    "text": "Finally the hero came home, and the whole village was happy."
+  },
+  "kid_science.s1_1": {
+    "text": "Water is a liquid."
+  },
+  "kid_science.s1_2": {
+    "text": "The stone sinks quickly."
+  },
+  "kid_science.s1_3": {
+    "text": "Air is invisible."
+  },
+  "kid_science.s1_4": {
+    "text": "Water freezes at zero degrees.",
+    "alt": ["At zero degrees water freezes."]
+  },
+  "kid_science.s1_5": {
+    "text": "Whales are mammals."
+  },
+  "kid_science.s1_6": {
+    "text": "The magnet pulls the nail."
+  },
+  "kid_science.s1_7": {
+    "text": "We observe the ants."
+  },
+  "kid_science.s1_8": {
+    "text": "Snakes are reptiles."
+  },
+  "kid_science.s2_1": {
+    "text": "The volcano erupted and the lava was very hot."
+  },
+  "kid_science.s2_2": {
+    "text": "We found a fossil of a fish in the rock.",
+    "alt": ["In the rock we found a fossil of a fish."]
+  },
+  "kid_science.s2_3": {
+    "text": "Our shadows are long in the evening.",
+    "alt": ["In the evening our shadows are long."]
+  },
+  "kid_science.s2_4": {
+    "text": "You can see small cells with a microscope.",
+    "alt": ["With a microscope you can see small cells."]
+  },
+  "kid_science.s2_5": {
+    "text": "The chick hatches from the egg after three weeks.",
+    "alt": ["After three weeks the chick hatches from the egg."]
+  },
+  "kid_science.s2_6": {
+    "text": "Wear your safety glasses during the experiment.",
+    "alt": ["During the experiment wear your safety glasses."]
+  },
+  "kid_science.s2_7": {
+    "text": "The speed of light is faster than sound."
+  },
+  "kid_science.s2_8": {
+    "text": "Steam comes out when the water boils.",
+    "alt": ["When the water boils steam comes out."]
+  },
+  "kid_science.s3_1": {
+    "text": "When you heat ice, it melts and turns into water."
+  },
+  "kid_science.s3_2": {
+    "text": "A chameleon uses camouflage, so its prey cannot see it."
+  },
+  "kid_science.s3_3": {
+    "text": "The moon has no light; it reflects the light of the sun."
+  },
+  "kid_science.s3_4": {
+    "text": "Wood floats on water because it is lighter than water.",
+    "alt": ["Because it is lighter than water wood floats on water."]
+  },
+  "kid_science.s3_5": {
+    "text": "In the food chain, the big fish eats the small fish.",
+    "alt": ["The big fish eats the small fish in the food chain."]
+  },
+  "kid_science.s3_6": {
+    "text": "We write down the results after we measure the temperature of the water.",
+    "alt": ["After we measure the temperature of the water we write down the results."]
+  },
+  "kid_science.s3_7": {
+    "text": "Frogs are amphibians, so they can live in water and on land.",
+    "alt": ["Frogs are amphibians, so they can live on land and in water."]
+  },
+  "kid_science.s3_8": {
+    "text": "Scientists think that there are millions of species we have not discovered."
+  },
+  "kid_actions_2.s1_1": {
+    "text": "Put on your coat.",
+    "alt": ["Put your coat on."]
+  },
+  "kid_actions_2.s1_2": {
+    "text": "I dropped my phone."
+  },
+  "kid_actions_2.s1_3": {
+    "text": "She tied her shoes."
+  },
+  "kid_actions_2.s1_4": {
+    "text": "Someone is knocking on the door."
+  },
+  "kid_actions_2.s1_5": {
+    "text": "Press the red button."
+  },
+  "kid_actions_2.s1_6": {
+    "text": "He tore the paper."
+  },
+  "kid_actions_2.s1_7": {
+    "text": "Come back soon!"
+  },
+  "kid_actions_2.s1_8": {
+    "text": "Do not touch the oven."
+  },
+  "kid_actions_2.s2_1": {
+    "text": "I am looking for my other glove."
+  },
+  "kid_actions_2.s2_2": {
+    "text": "We get off the bus at the next stop.",
+    "alt": ["At the next stop we get off the bus."]
+  },
+  "kid_actions_2.s2_3": {
+    "text": "He slipped on the ice and fell down."
+  },
+  "kid_actions_2.s2_4": {
+    "text": "My aunt looks after our cat on weekends.",
+    "alt": ["On weekends my aunt looks after our cat."]
+  },
+  "kid_actions_2.s2_5": {
+    "text": "We decorated the classroom for the party.",
+    "alt": ["For the party we decorated the classroom."]
+  },
+  "kid_actions_2.s2_6": {
+    "text": "Please pick up your toys from the floor.",
+    "alt": ["Pick up your toys from the floor, please."]
+  },
+  "kid_actions_2.s2_7": {
+    "text": "She spilled orange juice on her new dress."
+  },
+  "kid_actions_2.s2_8": {
+    "text": "I want to become a pilot one day.",
+    "alt": ["One day I want to become a pilot."]
+  },
+  "kid_actions_2.s3_1": {
+    "text": "When the bell rings, everyone stands up and goes out to the playground.",
+    "alt": ["Everyone stands up and goes out to the playground when the bell rings."]
+  },
+  "kid_actions_2.s3_2": {
+    "text": "I tried to open the jar, but I was not strong enough."
+  },
+  "kid_actions_2.s3_3": {
+    "text": "My mother lets me stay up late on Saturday nights.",
+    "alt": ["On Saturday nights my mother lets me stay up late."]
+  },
+  "kid_actions_2.s3_4": {
+    "text": "We prepared everything before the guests arrived at our house.",
+    "alt": ["Before the guests arrived at our house we prepared everything."]
+  },
+  "kid_actions_2.s3_5": {
+    "text": "He turned around because he heard a strange noise behind him.",
+    "alt": ["Because he heard a strange noise behind him he turned around."]
+  },
+  "kid_actions_2.s3_6": {
+    "text": "If you complete all the steps, you will win a gold star.",
+    "alt": ["You will win a gold star if you complete all the steps."]
+  },
+  "kid_actions_2.s3_7": {
+    "text": "She squeezed three oranges and gave me a glass of fresh juice."
+  },
+  "kid_actions_2.s3_8": {
+    "text": "We decided to walk home because the weather was so nice.",
+    "alt": ["Because the weather was so nice we decided to walk home."]
+  },
+  "kid_describing_2.s1_1": {
+    "text": "The floor is slippery."
+  },
+  "kid_describing_2.s1_2": {
+    "text": "Your idea is amazing."
+  },
+  "kid_describing_2.s1_3": {
+    "text": "The table is round."
+  },
+  "kid_describing_2.s1_4": {
+    "text": "Is this mushroom poisonous?"
+  },
+  "kid_describing_2.s1_5": {
+    "text": "My bed is comfortable."
+  },
+  "kid_describing_2.s1_6": {
+    "text": "The glue is sticky."
+  },
+  "kid_describing_2.s1_7": {
+    "text": "One piece is missing."
+  },
+  "kid_describing_2.s1_8": {
+    "text": "Nothing is impossible."
+  },
+  "kid_describing_2.s2_1": {
+    "text": "The twins look the same but they are very different."
+  },
+  "kid_describing_2.s2_2": {
+    "text": "The streets are crowded on market day.",
+    "alt": ["On market day the streets are crowded."]
+  },
+  "kid_describing_2.s2_3": {
+    "text": "A wild animal is not a good pet."
+  },
+  "kid_describing_2.s2_4": {
+    "text": "This map is useful for our trip.",
+    "alt": ["For our trip this map is useful."]
+  },
+  "kid_describing_2.s2_5": {
+    "text": "The stone is smooth and shiny.",
+    "alt": ["The stone is shiny and smooth."]
+  },
+  "kid_describing_2.s2_6": {
+    "text": "My broken bicycle is in the garage."
+  },
+  "kid_describing_2.s2_7": {
+    "text": "She is always helpful to new students.",
+    "alt": ["To new students she is always helpful."]
+  },
+  "kid_describing_2.s2_8": {
+    "text": "The old wooden bridge is not safe."
+  },
+  "kid_describing_2.s3_1": {
+    "text": "The elephant looked weak and tired after the long walk.",
+    "alt": ["After the long walk the elephant looked weak and tired."]
+  },
+  "kid_describing_2.s3_2": {
+    "text": "The questions were so simple that everyone finished early."
+  },
+  "kid_describing_2.s3_3": {
+    "text": "My shoes are similar to yours, but mine are a little bigger."
+  },
+  "kid_describing_2.s3_4": {
+    "text": "Be careful with the knife because it is very sharp.",
+    "alt": ["Because it is very sharp be careful with the knife."]
+  },
+  "kid_describing_2.s3_5": {
+    "text": "This is the most comfortable chair in the whole house.",
+    "alt": ["In the whole house this is the most comfortable chair."]
+  },
+  "kid_describing_2.s3_6": {
+    "text": "Some snakes are poisonous, but most of them are harmless."
+  },
+  "kid_describing_2.s3_7": {
+    "text": "He was careless and left his new jacket on the bus."
+  },
+  "kid_describing_2.s3_8": {
+    "text": "The castle is ancient, but the houses around it are modern."
+  },
+  "kid_work_city.s1_1": {
+    "text": "The mayor works at city hall.",
+    "alt": ["At city hall the mayor works."]
+  },
+  "kid_work_city.s1_2": {
+    "text": "My father is an electrician."
+  },
+  "kid_work_city.s1_3": {
+    "text": "The crane is very high."
+  },
+  "kid_work_city.s1_4": {
+    "text": "Walk on the sidewalk."
+  },
+  "kid_work_city.s1_5": {
+    "text": "The surgeon is very tired."
+  },
+  "kid_work_city.s1_6": {
+    "text": "What is your address?"
+  },
+  "kid_work_city.s1_7": {
+    "text": "The actor is famous."
+  },
+  "kid_work_city.s1_8": {
+    "text": "I hear a siren."
+  },
+  "kid_work_city.s2_1": {
+    "text": "The architect draws plans for a new school."
+  },
+  "kid_work_city.s2_2": {
+    "text": "The plumber fixes the pipes in our kitchen."
+  },
+  "kid_work_city.s2_3": {
+    "text": "Our apartment building has eight floors."
+  },
+  "kid_work_city.s2_4": {
+    "text": "Always use the crosswalk to cross the street.",
+    "alt": ["To cross the street always use the crosswalk."]
+  },
+  "kid_work_city.s2_5": {
+    "text": "The reporter asked the mayor three questions."
+  },
+  "kid_work_city.s2_6": {
+    "text": "The skyscraper is taller than the old tower."
+  },
+  "kid_work_city.s2_7": {
+    "text": "My mother has an important meeting today.",
+    "alt": ["Today my mother has an important meeting."]
+  },
+  "kid_work_city.s2_8": {
+    "text": "There is a big fountain in the square.",
+    "alt": ["In the square there is a big fountain."]
+  },
+  "kid_work_city.s3_1": {
+    "text": "The programmer wrote a game that helps children learn math."
+  },
+  "kid_work_city.s3_2": {
+    "text": "In an emergency, you should stay calm and call for help.",
+    "alt": ["You should stay calm and call for help in an emergency."]
+  },
+  "kid_work_city.s3_3": {
+    "text": "The workers wear helmets because the construction site is dangerous.",
+    "alt": ["Because the construction site is dangerous the workers wear helmets."]
+  },
+  "kid_work_city.s3_4": {
+    "text": "She works as a journalist for a company in the city center."
+  },
+  "kid_work_city.s3_5": {
+    "text": "The rescue team found the lost hikers in the mountains before sunset.",
+    "alt": ["Before sunset the rescue team found the lost hikers in the mountains."]
+  },
+  "kid_work_city.s3_6": {
+    "text": "My uncle drives a truck, so he is often away from home."
+  },
+  "kid_work_city.s3_7": {
+    "text": "The director chose two children from our school for her new film.",
+    "alt": ["For her new film the director chose two children from our school."]
+  },
+  "kid_work_city.s3_8": {
+    "text": "When I grow up, I want to design bridges and tall buildings.",
+    "alt": ["I want to design bridges and tall buildings when I grow up."]
   }
 }

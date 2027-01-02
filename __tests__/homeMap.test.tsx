@@ -65,7 +65,7 @@ describe('learning path home', () => {
 
   it('opens a reached theme with its five steps', async () => {
     const profile = seedProfile('adult', 'A1');
-    savePath(profile.id, 'tr-en', { ...loadPath(profile), themeIndex: 1, stepIndex: 2 });
+    savePath(profile, { ...loadPath(profile), themeIndex: 1, stepIndex: 2 });
     await renderRouter(ROUTES);
     await press(/^2\. Kişiler ve aile: şu anki seviye/);
     await press('Temayı aç');
@@ -76,7 +76,7 @@ describe('learning path home', () => {
 
   it('starts a long map just above the current theme, earlier ones on request', async () => {
     const profile = seedProfile('adult', 'C1');
-    savePath(profile.id, 'tr-en', { ...loadPath(profile), themeIndex: 41 });
+    savePath(profile, { ...loadPath(profile), themeIndex: 41 });
     await renderRouter(ROUTES);
     expect(screen.queryByLabelText(/^1\. Selamlaşma/)).toBeNull();
     expect(screen.getByLabelText(/^40\. .*: tamamlandı/)).toBeTruthy();

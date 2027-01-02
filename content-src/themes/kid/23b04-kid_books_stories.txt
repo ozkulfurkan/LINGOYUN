@@ -1,0 +1,80 @@
+@theme kid.kid_books_stories
+@title kid_books_stories
+@band L3
+
+@words
+@kind word noun
+kid_books_stories.author|author||yazar|
+kid_books_stories.title|title||başlık|kitap adı
+kid_books_stories.chapter|chapter||bölüm|
+kid_books_stories.cover|cover||kapak|
+kid_books_stories.illustration|illustration||resim|çizim
+kid_books_stories.novel|novel||roman|
+kid_books_stories.mystery|mystery||gizem|polisiye
+kid_books_stories.detective|detective||dedektif|
+kid_books_stories.clue|clue||ipucu|
+law_official.thief # thief = hırsız
+kid_books_stories.spy|spy||casus|
+kid_books_stories.diary|diary||günlük|
+leisure.newspaper # newspaper = gazete
+leisure.magazine # magazine = dergi
+media_news.article # article = makale
+kid_books_stories.beginning|beginning||başlangıç|
+kid_books_stories.middle|middle||orta|
+kid_books_stories.ending|ending||son|bitiş
+kid_books_stories.plot|plot||olay örgüsü|
+kid_books_stories.scene|scene||sahne|
+@kind phrase
+kid_books_stories.main_character|main character||ana karakter|başkahraman
+arts_literature.narrator # narrator = anlatıcı
+@kind word noun
+kid_books_stories.dialogue|dialogue|dialog|diyalog|konuşma
+kid_books_stories.imagination|imagination||hayal gücü|
+kid_books_stories.true|true||doğru|gerçek
+kid_books_stories.real|real||gerçek|
+kid_books_stories.imaginary|imaginary||hayali|
+describing.strange # strange = garip
+kid_books_stories.scary|scary||korkutucu|korkunç
+kid_books_stories.exciting|exciting||heyecan verici|heyecanlı
+quality.interesting # interesting = ilginç
+quality.boring # boring = sıkıcı
+actions_3.describe # describe = betimlemek
+action.believe # believe = inanmak
+@kind word verb
+kid_books_stories.discover|discover||keşfetmek|
+kid_books_stories.solve|solve||çözmek|
+kid_books_stories.escape|escape||kaçmak|
+@kind word noun
+kid_books_stories.trap|trap||tuzak|
+kid_books_stories.ancient|ancient||çok eski|antik
+kid_books_stories.mummy|mummy||mumya|
+
+@sentences 1
+kid_books_stories.s1_1|This book is interesting.||Bu kitap ilginç.|
+kid_books_stories.s1_2|The detective found a clue.||Dedektif bir ipucu buldu.|
+kid_books_stories.s1_3|Is it a true story?||Bu gerçek bir hikâye mi?|
+kid_books_stories.s1_4|I write in my diary.||Günlüğüme yazarım.|
+kid_books_stories.s1_5|The ending was sad.||Sonu üzücüydü.|
+kid_books_stories.s1_6|Who is the author?||Yazarı kim?|
+kid_books_stories.s1_7|The movie was scary.||Film korkutucuydu.|
+kid_books_stories.s1_8|The thief escaped at night.|At night the thief escaped.|Hırsız gece kaçtı.|
+
+@sentences 2
+kid_books_stories.s2_1|I read one chapter before bed every night.|Every night I read one chapter before bed.|Her gece yatmadan önce bir bölüm okurum.|
+kid_books_stories.s2_2|The main character is a girl with magic shoes.||Ana karakter, sihirli ayakkabıları olan bir kız.|
+kid_books_stories.s2_3|The detective solved the mystery in one day.|In one day the detective solved the mystery.|Dedektif gizemi bir günde çözdü.|
+kid_books_stories.s2_4|They discovered an ancient mummy in the pyramid.|In the pyramid they discovered an ancient mummy.|Piramitte çok eski bir mumya keşfettiler.|
+kid_books_stories.s2_5|Use your imagination and write a short story.||Hayal gücünü kullan ve kısa bir hikâye yaz.|
+kid_books_stories.s2_6|The cover of this novel is very beautiful.||Bu romanın kapağı çok güzel.|
+kid_books_stories.s2_7|Suddenly the door opened and the light went out.|Suddenly the light went out and the door opened.|Birdenbire kapı açıldı ve ışık söndü.|
+kid_books_stories.s2_8|My bookmark is between the last two pages.||Kitap ayracım son iki sayfanın arasında.|
+
+@sentences 3
+kid_books_stories.s3_1|The story was so exciting that I finished the book in one evening.||Hikâye o kadar heyecanlıydı ki kitabı bir akşamda bitirdim.|
+kid_books_stories.s3_2|At the beginning of the story, the spy loses an important letter.|The spy loses an important letter at the beginning of the story.|Hikâyenin başında casus önemli bir mektubu kaybeder.|
+kid_books_stories.s3_3|The illustrations in this book were painted by a famous artist.||Bu kitaptaki resimler ünlü bir sanatçı tarafından yapılmış.|
+kid_books_stories.s3_4|In fables, animals talk like people and teach us something important.|Animals talk like people and teach us something important in fables.|Fabllarda hayvanlar insanlar gibi konuşur ve bize önemli bir şey öğretir.|
+kid_books_stories.s3_5|If you describe the place well, the reader can see it in his mind.|The reader can see it in his mind if you describe the place well.|Yeri iyi anlatırsan okur onu zihninde görebilir.|
+kid_books_stories.s3_6|The children found the trap, but they could not escape from the cave.||Çocuklar tuzağı buldu ama mağaradan kaçamadılar.|
+kid_books_stories.s3_7|I do not believe in ghosts, but I love scary stories.||Hayaletlere inanmam ama korkutucu hikâyelere bayılırım.|
+kid_books_stories.s3_8|Finally the hero came home, and the whole village was happy.||Sonunda kahraman eve döndü ve bütün köy mutlu oldu.|

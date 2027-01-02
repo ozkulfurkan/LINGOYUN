@@ -1,0 +1,76 @@
+@theme kid.kid_bathroom
+@title kid_bathroom
+@band L1
+
+@words
+@kind word noun
+kid_bathroom.shampoo|shampoo||şampuan|
+kid_bathroom.toothpaste|toothpaste||diş macunu|
+kid_bathroom.comb|comb||tarak|
+kid_bathroom.hairbrush|hairbrush||saç fırçası|
+kid_bathroom.tissue|tissue||kâğıt mendil|mendil
+kid_bathroom.bubble|bubble||köpük|
+kid_bathroom.faucet|faucet|tap|musluk|
+kid_bathroom.bathrobe|bathrobe||bornoz|
+@kind phrase
+kid_bathroom.toilet_paper|toilet paper||tuvalet kâğıdı|
+health.bandage # bandage = bandaj
+health.medicine # medicine = ilaç
+health.fever # fever = ateş
+health.cough # cough = öksürük
+health.sneeze # sneeze = hapşırmak
+health.headache # headache = baş ağrısı
+health.toothache # toothache = diş ağrısı
+@kind word noun
+kid_bathroom.stomachache|stomachache||karın ağrısı|mide ağrısı
+health.healthy # healthy = sağlıklı
+health.sick # sick = hasta
+health.rest # rest = dinlenmek
+kid_bathroom.germ|germ||mikrop|
+@kind word verb
+kid_bathroom.brush|brush||fırçalamak|
+kid_bathroom.rinse|rinse||durulamak|
+kid_bathroom.dry_off|dry off||kurulanmak|
+health.hurt # hurt = ağrımak
+quality.fresh # fresh = taze
+@kind word noun
+kid_bathroom.scratch|scratch||çizik|tırmık
+kid_bathroom.bruise|bruise||morluk|çürük
+kid_bathroom.thermometer|thermometer||termometre|
+science_health.vaccine # vaccine = aşı
+kid_bathroom.vitamin|vitamin||vitamin|
+health.exercise # exercise = egzersiz
+health.pill # pill = hap
+@kind phrase
+kid_bathroom.towel_rack|towel rack||havluluk|
+@kind word noun
+kid_bathroom.cotton|cotton||pamuk|
+action.feel # feel = hissetmek
+@kind word adjective
+kid_bathroom.better|better||daha iyi|
+@kind word verb
+kid_bathroom.stretch|stretch||esnemek|gerinmek
+@kind word noun
+kid_bathroom.sweat|sweat||ter|
+@kind word verb
+kid_bathroom.breathe|breathe||nefes almak|
+
+@sentences 1
+kid_bathroom.s1_1|I brush my teeth.||Dişlerimi fırçalarım.|
+kid_bathroom.s1_2|Where is my comb?||Tarağım nerede?|
+kid_bathroom.s1_3|She has a fever.||Onun ateşi var.|
+kid_bathroom.s1_4|I feel better now.|Now I feel better.|Şimdi daha iyi hissediyorum.|
+kid_bathroom.s1_5|The shampoo smells good.||Şampuan güzel kokuyor.|
+kid_bathroom.s1_6|Milk is healthy.||Süt sağlıklıdır.|
+kid_bathroom.s1_7|Turn off the faucet.||Musluğu kapat.|
+kid_bathroom.s1_8|My head hurts.||Başım ağrıyor.|
+
+@sentences 2
+kid_bathroom.s2_1|We wash our hands before dinner.|Before dinner we wash our hands.|Akşam yemeğinden önce ellerimizi yıkarız.|
+kid_bathroom.s2_2|I have a stomachache today.|Today I have a stomachache.|Bugün karnım ağrıyor.|
+kid_bathroom.s2_3|The nurse puts a bandage on my knee.||Hemşire dizime yara bandı yapıştırıyor.|
+kid_bathroom.s2_4|Take this medicine after breakfast.|After breakfast take this medicine.|Bu ilacı kahvaltıdan sonra al.|
+kid_bathroom.s2_5|My little brother is sick and stays in bed.||Küçük kardeşim hasta ve yatakta kalıyor.|
+kid_bathroom.s2_6|There are many germs on dirty hands.|On dirty hands there are many germs.|Kirli ellerde çok mikrop vardır.|
+kid_bathroom.s2_7|I take a bath every Sunday evening.|Every Sunday evening I take a bath.|Her pazar akşamı banyo yaparım.|
+kid_bathroom.s2_8|Exercise is good for your heart.||Egzersiz kalbin için iyidir.|

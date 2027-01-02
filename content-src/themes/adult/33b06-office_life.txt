@@ -1,0 +1,91 @@
+@theme adult.office_life
+@title office_life
+@band B1
+
+@words
+@kind phrase
+office_life.desk_job|desk job||masa başı iş|
+@kind word noun
+office_life.paperwork|paperwork||evrak işi|
+office_life.spreadsheet|spreadsheet||elektronik tablo|hesap tablosu
+office_life.photocopy|photocopy||fotokopi|
+@kind word noun
+kid_school_2.stapler|stapler||zımba|
+@kind word noun
+kid_school_2.folder|folder||dosya|klasör
+@kind word verb
+office_life.reply|reply||yanıtlamak|cevap vermek
+office_life.forward|forward||iletmek|yönlendirmek
+office_life.arrange|arrange||ayarlamak|düzenlemek
+office_life.assist|assist||yardım etmek|
+@kind word noun
+office_life.assistant|assistant||asistan|yardımcı
+office_life.receptionist|receptionist||resepsiyonist|danışma görevlisi
+office_life.co_worker|co-worker||iş arkadaşı|
+@kind phrase
+office_life.team_leader|team leader||ekip lideri|takım lideri
+office_life.human_resources|human resources||insan kaynakları|
+@kind word noun
+office_life.reception|reception||danışma|resepsiyon
+@kind phrase
+office_life.business_trip|business trip||iş seyahati|
+office_life.business_card|business card||kartvizit|
+@kind word noun
+office_life.conference|conference||konferans|
+office_life.client|client||müşteri|
+office_life.invoice|invoice||fatura|
+office_life.suggestion|suggestion||öneri|
+office_life.solution|solution||çözüm|
+@kind word verb
+kid_books_stories.solve|solve||çözmek|
+@kind word noun
+office_life.target|target||hedef|
+office_life.success|success||başarı|
+office_life.successful|successful||başarılı|
+office_life.failure|failure||başarısızlık|
+@kind phrase
+office_life.break_room|break room||dinlenme odası|mola odası
+office_life.lunch_break|lunch break||öğle molası|
+office_life.day_off|day off||izin günü|
+office_life.sick_leave|sick leave||hastalık izni|
+office_life.paid_leave|paid leave||ücretli izin|
+office_life.maternity_leave|maternity leave||doğum izni|
+office_life.pay_raise|pay raise||maaş zammı|zam
+@kind word noun
+office_life.bonus|bonus||prim|ikramiye
+@kind phrase
+office_life.night_shift|night shift||gece vardiyası|
+office_life.working_hours|working hours||çalışma saatleri|mesai saatleri
+office_life.flexible_hours|flexible hours||esnek çalışma saatleri|
+@kind word noun
+office_life.freelancer|freelancer||serbest çalışan|
+
+@sentences 1
+office_life.s1_1|I am on my lunch break.||Öğle molasındayım.|
+office_life.s1_2|She asked for a pay raise.||O maaş zammı istedi.|
+office_life.s1_3|Tomorrow is my day off.||Yarın izin günüm.|
+office_life.s1_4|He works the night shift.||O gece vardiyasında çalışıyor.|
+office_life.s1_5|I hate all this paperwork.||Bütün bu evrak işinden nefret ediyorum.|
+office_life.s1_6|Please reply to my email.|Reply to my email, please.|Lütfen e-postama cevap ver.|
+office_life.s1_7|Here is my business card.||Buyurun kartvizitim.|
+office_life.s1_8|We found a simple solution.||Basit bir çözüm bulduk.|
+
+@sentences 2
+office_life.s2_1|The receptionist will take you to the meeting room.||Resepsiyonist sizi toplantı odasına götürecek.|
+office_life.s2_2|She is on maternity leave until the end of March.|Until the end of March she is on maternity leave.|Mart sonuna kadar doğum izninde.|
+office_life.s2_3|Could you forward this invoice to our client?||Bu faturayı müşterimize iletir misin?|
+office_life.s2_4|I called in sick because I had a high fever.|Because I had a high fever I called in sick.|Yüksek ateşim olduğu için hastalık izni aldım.|
+office_life.s2_5|Our team reached its target two weeks early.|Two weeks early our team reached its target.|Ekibimiz hedefine iki hafta erken ulaştı.|
+office_life.s2_6|He goes on a business trip at least once a month.|At least once a month he goes on a business trip.|Ayda en az bir kez iş seyahatine çıkıyor.|
+office_life.s2_7|My assistant will arrange a meeting for next Tuesday.||Asistanım gelecek salıya bir toplantı ayarlayacak.|
+office_life.s2_8|The success of this project depends on good teamwork.||Bu projenin başarısı iyi bir ekip çalışmasına bağlı.|
+
+@sentences 3
+office_life.s3_1|Since the company introduced flexible hours, employees have become happier and more productive.|Employees have become happier and more productive since the company introduced flexible hours.|Şirket esnek çalışma saatlerine geçtiğinden beri çalışanlar daha mutlu ve daha verimli oldu.|
+office_life.s3_2|I fell behind with my work last week, so I am staying late tonight to catch up.||Geçen hafta işlerimde geri kaldım, o yüzden arayı kapatmak için bu akşam geç saate kadar kalıyorum.|
+office_life.s3_3|She quit her desk job and became a freelancer because she wanted more control over her time.||Zamanını daha çok kendisi yönetmek istediği için masa başı işini bırakıp serbest çalışmaya başladı.|
+office_life.s3_4|Trainees have the same working hours as everyone else, but they are paid much less.||Stajyerler herkesle aynı saatlerde çalışır ama çok daha az para alır.|
+office_life.s3_5|If you have any suggestions, please write them down and give them to your team leader.|Please write them down and give them to your team leader if you have any suggestions.|Önerileriniz varsa lütfen yazıp ekip liderinize verin.|
+office_life.s3_6|Human resources will contact the three best applicants before the end of the week.|Before the end of the week human resources will contact the three best applicants.|İnsan kaynakları hafta sonundan önce en iyi üç adayla iletişime geçecek.|
+office_life.s3_7|Everyone in the office got a bonus last year because the company had made a record profit.||Şirket rekor kâr ettiği için geçen yıl ofisteki herkes prim aldı.|
+office_life.s3_8|Studies show that people who try to multitask make more mistakes than those who do one thing at a time.||Araştırmalar, aynı anda birden çok iş yapmaya çalışanların işleri tek tek yapanlardan daha çok hata yaptığını gösteriyor.|

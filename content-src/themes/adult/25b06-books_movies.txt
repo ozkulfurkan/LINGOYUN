@@ -1,0 +1,90 @@
+@theme adult.books_movies
+@title books_movies
+@band A2
+
+@words
+@kind word noun
+kid_books_stories.author|author||yazar|
+@kind word noun
+kid_books_stories.novel|novel||roman|
+kid_music_art.poet # poet = şair
+@kind word noun
+kid_books_stories.chapter|chapter||bölüm|
+@kind word noun
+kid_books_stories.title|title||başlık|kitap adı
+@kind word noun
+kid_books_stories.plot|plot||olay örgüsü|
+@kind word noun
+kid_friends_games.character|character||karakter|
+@kind word noun
+kid_fairy_tales.hero|hero||kahraman|
+@kind word noun
+kid_fairy_tales.villain|villain||kötü adam|
+@kind word noun
+kid_books_stories.beginning|beginning||başlangıç|
+@kind word noun
+kid_books_stories.ending|ending||son|bitiş
+@kind word noun
+kid_books_stories.scene|scene||sahne|
+books_movies.script|script||senaryo|
+books_movies.role|role||rol|
+@kind phrase
+books_movies.main_role|main role||başrol|başrol oyunculuğu
+@kind word noun
+books_movies.trailer|trailer||fragman|
+books_movies.subtitles|subtitles||altyazı|
+books_movies.horror|horror||korku|korku türü
+books_movies.thriller|thriller||gerilim|gerilim filmi
+books_movies.romance|romance||romantik film|aşk türü
+@kind phrase
+books_movies.science_fiction|science fiction||bilim kurgu|
+@kind word noun
+books_movies.fantasy|fantasy||fantastik|fantastik tür
+books_movies.action|action||aksiyon|aksiyon türü
+@kind word noun
+kid_books_stories.mystery|mystery||gizem|polisiye
+books_movies.biography|biography||biyografi|
+@kind phrase
+books_movies.best_seller|best seller||çok satan|çok satan kitap
+@kind word noun
+books_movies.award|award||ödül|
+books_movies.sequel|sequel||devam filmi|devam kitabı
+@kind phrase
+books_movies.based_on|based on||-e dayanan|uyarlanan
+books_movies.true_story|true story||gerçek hikâye|
+@kind word noun
+kid_books_stories.exciting|exciting||heyecan verici|heyecanlı
+@kind word noun
+kid_books_stories.scary|scary||korkutucu|korkunç
+books_movies.moving|moving||dokunaklı|
+books_movies.predictable|predictable||tahmin edilebilir|
+books_movies.disappointing|disappointing||hayal kırıklığı yaratan|
+books_movies.brilliant|brilliant||harika|parlak
+@kind word noun
+kid_books_stories.detective|detective||dedektif|
+@kind word noun
+kid_fairy_tales.ghost|ghost||hayalet|
+@kind word noun
+kid_fairy_tales.monster|monster||canavar|
+@kind phrase
+kid_friends_games.comic_book|comic book||çizgi roman|
+
+@sentences 1
+books_movies.s1_1|The ending was very sad.||Sonu çok üzücüydü.|
+books_movies.s1_2|Who is the director?||Yönetmeni kim?|
+books_movies.s1_3|I never watch horror movies.||Asla korku filmi izlemem.|
+books_movies.s1_4|The plot is too predictable.||Konusu fazla tahmin edilebilir.|
+books_movies.s1_5|She keeps a diary.||O günlük tutar.|
+books_movies.s1_6|The trailer looks exciting.||Fragman heyecan verici görünüyor.|
+books_movies.s1_7|He won three awards.||O üç ödül kazandı.|
+books_movies.s1_8|This is a true story.||Bu gerçek bir hikâye.|
+
+@sentences 2
+books_movies.s2_1|The movie is based on a novel by a Turkish author.||Film, Türk bir yazarın romanından uyarlanmış.|
+books_movies.s2_2|I prefer watching foreign movies with subtitles.||Yabancı filmleri altyazılı izlemeyi tercih ederim.|
+books_movies.s2_3|The main character is a detective who cannot sleep.||Ana karakter, uyuyamayan bir dedektif.|
+books_movies.s2_4|She reads a chapter every night before bed.|Every night before bed she reads a chapter.|Her gece yatmadan önce bir bölüm okur.|
+books_movies.s2_5|The last scene was so moving that everyone cried.||Son sahne o kadar dokunaklıydı ki herkes ağladı.|
+books_movies.s2_6|The sequel was not as good as the first movie.||Devam filmi ilk film kadar iyi değildi.|
+books_movies.s2_7|My favorite science fiction writer has a new book.||En sevdiğim bilim kurgu yazarının yeni bir kitabı çıktı.|
+books_movies.s2_8|The biography of the scientist became a best seller.||Bilim insanının biyografisi çok satanlar arasına girdi.|

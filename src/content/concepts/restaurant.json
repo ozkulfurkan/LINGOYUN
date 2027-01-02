@@ -10,7 +10,7 @@
     "id": "restaurant.dessert",
     "topic": "restaurant",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["noun"]
   },
   {
@@ -31,7 +31,7 @@
     "id": "restaurant.napkin",
     "topic": "restaurant",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["noun"]
   },
   {
@@ -45,7 +45,7 @@
     "id": "restaurant.sauce",
     "topic": "restaurant",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["noun"]
   },
   {
@@ -66,7 +66,7 @@
     "id": "restaurant.spicy",
     "topic": "restaurant",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["adjective"]
   },
   {
@@ -80,7 +80,7 @@
     "id": "restaurant.fried",
     "topic": "restaurant",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["adjective"]
   },
   {
@@ -189,7 +189,7 @@
     "id": "restaurant.recipe",
     "topic": "restaurant",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["noun"]
   },
   {

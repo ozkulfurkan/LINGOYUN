@@ -38,7 +38,7 @@
     "id": "person.kind",
     "topic": "person",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["adjective"]
   },
   {
@@ -52,35 +52,35 @@
     "id": "person.clever",
     "topic": "person",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["adjective"]
   },
   {
     "id": "person.lazy",
     "topic": "person",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["adjective"]
   },
   {
     "id": "person.shy",
     "topic": "person",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["adjective"]
   },
   {
     "id": "person.friendly",
     "topic": "person",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["adjective"]
   },
   {
     "id": "person.honest",
     "topic": "person",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["adjective"]
   },
   {
@@ -94,7 +94,7 @@
     "id": "person.rude",
     "topic": "person",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["adjective"]
   },
   {
@@ -122,7 +122,7 @@
     "id": "person.thin",
     "topic": "person",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["adjective"]
   },
   {
@@ -136,7 +136,7 @@
     "id": "person.beard",
     "topic": "person",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["noun"]
   }
 ]

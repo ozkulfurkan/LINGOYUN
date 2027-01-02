@@ -1,0 +1,88 @@
+@theme kid.kid_environment
+@title kid_environment
+@band L3
+
+@words
+nature.environment # environment = çevre
+environment.pollution # pollution = kirlilik
+environment.recycle # recycle = geri dönüştürmek
+environment.plastic # plastic = plastik
+environment.waste # waste = atık
+@kind word noun
+kid_environment.nature|nature||doğa|
+environment.natural # natural = doğal
+actions_3.protect # protect = korumak
+environment.climate # climate = iklim
+environment.melt # melt = erimek
+environment.flood # flood = sel
+environment.earthquake # earthquake = deprem
+environment.smoke # smoke = duman
+kid_environment.garbage|garbage||çöp|
+@kind phrase
+kid_environment.trash_can|trash can|garbage can|çöp kutusu|
+@kind word verb
+kid_environment.litter|litter||yere çöp atmak|
+environment.solar_panel # solar panel = güneş paneli
+@kind phrase
+kid_environment.wind_turbine|wind turbine||rüzgâr türbini|rüzgar türbini
+environment.reuse # reuse = yeniden kullanmak
+environment.reduce # reduce = azaltmak
+environment.wildlife # wildlife = yaban hayatı
+environment.endangered # endangered = nesli tükenmekte olan
+environment.extinct # extinct = nesli tükenmiş
+environment.rainforest # rainforest = yağmur ormanı
+@kind word noun
+kid_environment.iceberg|iceberg||buzdağı|
+kid_environment.glacier|glacier||buzul|
+environment.plastic_bag # plastic bag = plastik poşet
+@kind phrase
+kid_environment.clean_energy|clean energy||temiz enerji|
+restaurant_2.tap_water # tap water = musluk suyu
+@kind word noun
+kid_environment.drop|drop||damla|
+@kind phrase
+kid_environment.tree_planting|tree planting||ağaç dikme|
+@kind word noun
+kid_environment.habitat|habitat||yaşam alanı|doğal yaşam alanı
+kid_environment.hunter|hunter||avcı|
+@kind word verb
+kid_environment.hunt|hunt||avlamak|
+@kind word noun
+kid_environment.wood|wood||odun|tahta
+kid_environment.metal|metal||metal|
+@kind phrase
+kid_environment.electric_car|electric car||elektrikli araba|
+@kind word noun
+kid_environment.compost|compost||kompost|
+kid_environment.insect|insect||böcek|
+quality.important # important = önemli
+
+@sentences 1
+kid_environment.s1_1|We recycle plastic bottles.||Plastik şişeleri geri dönüştürürüz.|
+kid_environment.s1_2|Do not waste water.||Suyu boşa harcama.|
+kid_environment.s1_3|The ice is melting.||Buz eriyor.|
+kid_environment.s1_4|Pandas are endangered.||Pandaların nesli tükenmekte.|
+kid_environment.s1_5|Protect the forests!||Ormanları koruyun!|
+kid_environment.s1_6|I like fresh air.||Temiz havayı severim.|
+kid_environment.s1_7|Trees are important for us.|For us trees are important.|Ağaçlar bizim için önemli.|
+kid_environment.s1_8|Use the garbage can, please.|Please use the garbage can.|Çöp kutusunu kullan lütfen.|
+
+@sentences 2
+kid_environment.s2_1|Dinosaurs became extinct a long time ago.|A long time ago dinosaurs became extinct.|Dinozorların nesli uzun zaman önce tükendi.|
+kid_environment.s2_2|Solar panels make electricity from sunlight.||Güneş panelleri güneş ışığından elektrik üretir.|
+kid_environment.s2_3|Our class planted fifty trees last spring.|Last spring our class planted fifty trees.|Sınıfımız geçen bahar elli ağaç dikti.|
+kid_environment.s2_4|Plastic bags are dangerous for sea turtles.|For sea turtles plastic bags are dangerous.|Plastik poşetler deniz kaplumbağaları için tehlikelidir.|
+kid_environment.s2_5|Smoke from factories makes the air dirty.||Fabrikaların dumanı havayı kirletir.|
+kid_environment.s2_6|Polar bears are losing their habitat.||Kutup ayıları yaşam alanlarını kaybediyor.|
+kid_environment.s2_7|We can reuse old jars as flowerpots.||Eski kavanozları saksı olarak tekrar kullanabiliriz.|
+kid_environment.s2_8|Every drop of water is important.||Suyun her damlası önemlidir.|
+
+@sentences 3
+kid_environment.s3_1|If we do not protect the rainforest, many animals will lose their homes.|Many animals will lose their homes if we do not protect the rainforest.|Yağmur ormanlarını korumazsak birçok hayvan yuvasını kaybedecek.|
+kid_environment.s3_2|We ride our bicycles to school because cars make the air dirty.|Because cars make the air dirty we ride our bicycles to school.|Arabalar havayı kirlettiği için okula bisikletle gidiyoruz.|
+kid_environment.s3_3|The volunteers picked up all the garbage on the beach in two hours.|In two hours the volunteers picked up all the garbage on the beach.|Gönüllüler plajdaki bütün çöpleri iki saatte topladı.|
+kid_environment.s3_4|Turn off the lights when you leave the room to save energy.|To save energy turn off the lights when you leave the room.|Enerji tasarrufu için odadan çıkarken ışıkları kapat.|
+kid_environment.s3_5|The glaciers are getting smaller because our planet is getting warmer.|Because our planet is getting warmer the glaciers are getting smaller.|Gezegenimiz ısındığı için buzullar küçülüyor.|
+kid_environment.s3_6|You should never throw garbage in the sea or in the forest.|You should never throw garbage in the forest or in the sea.|Denize ya da ormana asla çöp atmamalısın.|
+kid_environment.s3_7|An electric car is quieter and cleaner than a car that uses gas.|An electric car is cleaner and quieter than a car that uses gas.|Elektrikli araba, benzinli arabadan daha sessiz ve daha temizdir.|
+kid_environment.s3_8|After the wildfire, people from all over the country helped the animals.|People from all over the country helped the animals after the wildfire.|Orman yangınından sonra ülkenin her yerinden insanlar hayvanlara yardım etti.|

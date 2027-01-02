@@ -8647,5 +8647,7434 @@
   "idioms_3.pass_the_buck": {
     "text": "sorumluluğu başkasına atmak",
     "alt": ["topu başkasına atmak"]
+  },
+  "kid_garden.stone": {
+    "text": "taş"
+  },
+  "kid_garden.rose": {
+    "text": "gül"
+  },
+  "kid_garden.daisy": {
+    "text": "papatya"
+  },
+  "kid_garden.tulip": {
+    "text": "lale"
+  },
+  "kid_garden.sunlight": {
+    "text": "güneş ışığı"
+  },
+  "kid_garden.shade": {
+    "text": "gölge"
+  },
+  "kid_garden.puddle": {
+    "text": "su birikintisi"
+  },
+  "kid_garden.path": {
+    "text": "yol",
+    "alt": ["patika"]
+  },
+  "kid_garden.soil": {
+    "text": "toprak"
+  },
+  "kid_environment.nature": {
+    "text": "doğa"
+  },
+  "nature_1.air": {
+    "text": "hava"
+  },
+  "kid_meals.mango": {
+    "text": "mango"
+  },
+  "kid_meals.avocado": {
+    "text": "avokado"
+  },
+  "kid_meals.zucchini": {
+    "text": "kabak"
+  },
+  "kid_meals.cauliflower": {
+    "text": "karnabahar"
+  },
+  "fruit_vegetables.celery": {
+    "text": "kereviz"
+  },
+  "fruit_vegetables.radish": {
+    "text": "turp"
+  },
+  "kid_meals.beans": {
+    "text": "fasulye",
+    "alt": ["fasulyeler"]
+  },
+  "fruit_vegetables.parsley": {
+    "text": "maydanoz"
+  },
+  "fruit_vegetables.mint": {
+    "text": "nane"
+  },
+  "fruit_vegetables.almond": {
+    "text": "badem"
+  },
+  "fruit_vegetables.peanut": {
+    "text": "yer fıstığı"
+  },
+  "kid_meals.raisin": {
+    "text": "kuru üzüm"
+  },
+  "fruit_vegetables.beet": {
+    "text": "pancar"
+  },
+  "fruit_vegetables.leek": {
+    "text": "pırasa"
+  },
+  "kid_kitchen.pot": {
+    "text": "tencere"
+  },
+  "kid_kitchen.pan": {
+    "text": "tava"
+  },
+  "kid_kitchen.kettle": {
+    "text": "su ısıtıcısı"
+  },
+  "kitchen_1.teapot": {
+    "text": "demlik",
+    "alt": ["çaydanlık"]
+  },
+  "kid_kitchen.jar": {
+    "text": "kavanoz"
+  },
+  "kid_kitchen.tray": {
+    "text": "tepsi"
+  },
+  "kid_kitchen.jug": {
+    "text": "sürahi"
+  },
+  "kid_kitchen.teaspoon": {
+    "text": "çay kaşığı"
+  },
+  "kitchen_1.tablespoon": {
+    "text": "yemek kaşığı"
+  },
+  "kid_kitchen.lid": {
+    "text": "kapak"
+  },
+  "kid_kitchen.stove": {
+    "text": "ocak"
+  },
+  "kid_kitchen.microwave": {
+    "text": "mikrodalga"
+  },
+  "kid_kitchen.blender": {
+    "text": "blender",
+    "alt": ["mikser"]
+  },
+  "kid_kitchen.toaster": {
+    "text": "ekmek kızartma makinesi",
+    "alt": ["tost makinesi"]
+  },
+  "kid_kitchen.mug": {
+    "text": "kupa"
+  },
+  "kid_kitchen.flour": {
+    "text": "un"
+  },
+  "kid_kitchen.cream": {
+    "text": "krema"
+  },
+  "kitchen_1.sponge": {
+    "text": "sünger"
+  },
+  "kitchen_1.dishes": {
+    "text": "bulaşık"
+  },
+  "kid_bathroom.faucet": {
+    "text": "musluk"
+  },
+  "kid_kitchen.cupboard": {
+    "text": "dolap",
+    "alt": ["mutfak dolabı"]
+  },
+  "kid_environment.trash_can": {
+    "text": "çöp kutusu"
+  },
+  "kitchen_1.can": {
+    "text": "konserve kutusu",
+    "alt": ["teneke kutu"]
+  },
+  "kid_kitchen.boil": {
+    "text": "kaynatmak",
+    "alt": ["haşlamak"]
+  },
+  "kid_kitchen.bake": {
+    "text": "fırında pişirmek",
+    "alt": ["pişirmek"]
+  },
+  "kid_science.mix": {
+    "text": "karıştırmak"
+  },
+  "kid_kitchen.pour": {
+    "text": "dökmek"
+  },
+  "kitchen_1.fry": {
+    "text": "kızartmak"
+  },
+  "clothes_2.suit": {
+    "text": "takım elbise"
+  },
+  "clothes_2.underwear": {
+    "text": "iç çamaşırı"
+  },
+  "clothes_2.bra": {
+    "text": "sütyen"
+  },
+  "clothes_2.tights": {
+    "text": "külotlu çorap"
+  },
+  "clothes_2.high_heels": {
+    "text": "topuklu ayakkabı"
+  },
+  "clothes_2.hoodie": {
+    "text": "kapüşonlu",
+    "alt": ["kapüşonlu üst"]
+  },
+  "clothes_2.blouse": {
+    "text": "bluz"
+  },
+  "clothes_2.sleeve": {
+    "text": "kol",
+    "alt": ["yen"]
+  },
+  "clothes_2.collar": {
+    "text": "yaka"
+  },
+  "kid_bathroom.cotton": {
+    "text": "pamuk"
+  },
+  "clothes_2.leather": {
+    "text": "deri"
+  },
+  "clothes_2.silk": {
+    "text": "ipek"
+  },
+  "kid_shopping.purse": {
+    "text": "el çantası",
+    "alt": ["cüzdan"]
+  },
+  "clothes_2.shoelace": {
+    "text": "ayakkabı bağcığı"
+  },
+  "clothes_2.tight": {
+    "text": "dar",
+    "alt": ["sıkı"]
+  },
+  "clothes_2.loose": {
+    "text": "bol"
+  },
+  "kid_home_2.mattress": {
+    "text": "yatak",
+    "alt": ["şilte"]
+  },
+  "kid_home_2.sheet": {
+    "text": "çarşaf"
+  },
+  "kid_home_2.hanger": {
+    "text": "askı"
+  },
+  "home_2.rug": {
+    "text": "kilim",
+    "alt": ["küçük halı"]
+  },
+  "kid_home_2.fireplace": {
+    "text": "şömine"
+  },
+  "kid_home_2.chimney": {
+    "text": "baca"
+  },
+  "kid_home_2.garage": {
+    "text": "garaj"
+  },
+  "kid_home_2.hallway": {
+    "text": "koridor"
+  },
+  "kid_home_2.ceiling": {
+    "text": "tavan"
+  },
+  "home_2.armchair": {
+    "text": "koltuk"
+  },
+  "home_2.vase": {
+    "text": "vazo"
+  },
+  "kid_party.candle": {
+    "text": "mum"
+  },
+  "kid_home_2.light_bulb": {
+    "text": "ampul"
+  },
+  "kid_home_2.plug": {
+    "text": "fiş"
+  },
+  "kid_home_2.socket": {
+    "text": "priz"
+  },
+  "kid_home_2.fan": {
+    "text": "vantilatör"
+  },
+  "kid_home_2.heater": {
+    "text": "ısıtıcı"
+  },
+  "home_2.broom": {
+    "text": "süpürge"
+  },
+  "kid_home_2.mop": {
+    "text": "paspas"
+  },
+  "home_2.nail": {
+    "text": "çivi"
+  },
+  "home_2.screwdriver": {
+    "text": "tornavida"
+  },
+  "kid_garden.ladder": {
+    "text": "merdiven"
+  },
+  "home_2.brush": {
+    "text": "fırça"
+  },
+  "kid_garden.fence": {
+    "text": "çit"
+  },
+  "home_2.yard": {
+    "text": "avlu",
+    "alt": ["bahçe"]
+  },
+  "home_2.bookshelf": {
+    "text": "kitaplık"
+  },
+  "kid_bathroom.toothpaste": {
+    "text": "diş macunu"
+  },
+  "kid_bathroom.shampoo": {
+    "text": "şampuan"
+  },
+  "kid_bathroom.comb": {
+    "text": "tarak"
+  },
+  "kid_bathroom.toilet_paper": {
+    "text": "tuvalet kâğıdı"
+  },
+  "kid_home_2.laundry_basket": {
+    "text": "çamaşır sepeti"
+  },
+  "kid_home_2.dust": {
+    "text": "toz"
+  },
+  "home_2.tidy": {
+    "text": "düzenli",
+    "alt": ["toplu"]
+  },
+  "kid_home_2.messy": {
+    "text": "dağınık"
+  },
+  "kid_body_2.mustache": {
+    "text": "bıyık"
+  },
+  "body_care.haircut": {
+    "text": "saç kesimi",
+    "alt": ["saç tıraşı"]
+  },
+  "kid_bathroom.hairbrush": {
+    "text": "saç fırçası"
+  },
+  "body_care.hair_dryer": {
+    "text": "saç kurutma makinesi"
+  },
+  "body_care.shave": {
+    "text": "tıraş olmak"
+  },
+  "body_care.razor": {
+    "text": "tıraş bıçağı",
+    "alt": ["jilet"]
+  },
+  "body_care.makeup": {
+    "text": "makyaj"
+  },
+  "body_care.lipstick": {
+    "text": "ruj"
+  },
+  "body_care.perfume": {
+    "text": "parfüm"
+  },
+  "kid_bathroom.tissue": {
+    "text": "kâğıt mendil",
+    "alt": ["mendil"]
+  },
+  "body_care.deodorant": {
+    "text": "deodorant"
+  },
+  "kid_body_2.curly": {
+    "text": "kıvırcık"
+  },
+  "kid_body_2.blond": {
+    "text": "sarışın",
+    "alt": ["sarı"]
+  },
+  "kid_body_2.bald": {
+    "text": "kel"
+  },
+  "body_care.slim": {
+    "text": "ince",
+    "alt": ["zayıf"]
+  },
+  "body_care.fat": {
+    "text": "şişman"
+  },
+  "body_care.weak": {
+    "text": "zayıf",
+    "alt": ["güçsüz"]
+  },
+  "body_care.height": {
+    "text": "boy"
+  },
+  "body_care.weight": {
+    "text": "kilo"
+  },
+  "kid_describing_2.pretty": {
+    "text": "hoş",
+    "alt": ["güzel"]
+  },
+  "body_care.sleepy": {
+    "text": "uykulu"
+  },
+  "kid_bathroom.stomachache": {
+    "text": "karın ağrısı",
+    "alt": ["mide ağrısı"]
+  },
+  "body_care.backache": {
+    "text": "sırt ağrısı",
+    "alt": ["bel ağrısı"]
+  },
+  "body_care.runny_nose": {
+    "text": "burun akıntısı"
+  },
+  "sports_1.net": {
+    "text": "ağ",
+    "alt": ["file"]
+  },
+  "sports_1.ride": {
+    "text": "binmek",
+    "alt": ["sürmek"]
+  },
+  "sports_1.skate": {
+    "text": "kaymak",
+    "alt": ["paten kaymak"]
+  },
+  "sports_1.ski": {
+    "text": "kayak yapmak"
+  },
+  "sports_1.cards": {
+    "text": "oyun kâğıtları",
+    "alt": ["iskambil"]
+  },
+  "kid_work_city.actor": {
+    "text": "erkek oyuncu",
+    "alt": ["aktör"]
+  },
+  "kid_work_city.actress": {
+    "text": "kadın oyuncu",
+    "alt": ["aktris"]
+  },
+  "kid_work_city.secretary": {
+    "text": "sekreter"
+  },
+  "kid_work_city.architect": {
+    "text": "mimar"
+  },
+  "kid_work_city.barber": {
+    "text": "berber"
+  },
+  "kid_fairy_tales.soldier": {
+    "text": "asker"
+  },
+  "kid_work_city.guard": {
+    "text": "güvenlik görevlisi",
+    "alt": ["bekçi"]
+  },
+  "kid_work_city.cleaner": {
+    "text": "temizlik görevlisi"
+  },
+  "jobs_1.flight_attendant": {
+    "text": "hostes",
+    "alt": ["uçuş görevlisi"]
+  },
+  "kid_work_city.truck_driver": {
+    "text": "kamyon şoförü"
+  },
+  "kid_work_city.surgeon": {
+    "text": "cerrah"
+  },
+  "kid_work_city.designer": {
+    "text": "tasarımcı"
+  },
+  "jobs_1.director": {
+    "text": "müdür",
+    "alt": ["yönetmen"]
+  },
+  "jobs_1.babysitter": {
+    "text": "bebek bakıcısı"
+  },
+  "jobs_1.model": {
+    "text": "manken"
+  },
+  "kid_work_city.programmer": {
+    "text": "yazılımcı",
+    "alt": ["programcı"]
+  },
+  "kid_work_city.businessman": {
+    "text": "iş adamı"
+  },
+  "kid_work_city.businesswoman": {
+    "text": "iş kadını"
+  },
+  "vehicles_1.van": {
+    "text": "minibüs",
+    "alt": ["kamyonet"]
+  },
+  "kid_sea_beach.sailboat": {
+    "text": "yelkenli"
+  },
+  "vehicles_1.ferry": {
+    "text": "feribot",
+    "alt": ["vapur"]
+  },
+  "kid_friends_games.scooter": {
+    "text": "scooter"
+  },
+  "kid_technology.engine": {
+    "text": "motor"
+  },
+  "vehicles_1.tire": {
+    "text": "lastik"
+  },
+  "vehicles_1.brake": {
+    "text": "fren"
+  },
+  "vehicles_1.horn": {
+    "text": "korna"
+  },
+  "kid_travel.gas_station": {
+    "text": "benzin istasyonu"
+  },
+  "kid_travel.parking_lot": {
+    "text": "otopark"
+  },
+  "vehicles_1.highway": {
+    "text": "otoyol"
+  },
+  "kid_travel.tunnel": {
+    "text": "tünel"
+  },
+  "kid_work_city.crosswalk": {
+    "text": "yaya geçidi"
+  },
+  "kid_work_city.sidewalk": {
+    "text": "kaldırım"
+  },
+  "kid_travel.bus_driver": {
+    "text": "otobüs şoförü"
+  },
+  "vehicles_1.driver_s_license": {
+    "text": "ehliyet",
+    "alt": ["sürücü belgesi"]
+  },
+  "vehicles_1.timetable": {
+    "text": "sefer saatleri",
+    "alt": ["tarife"]
+  },
+  "vehicles_1.train_station": {
+    "text": "tren garı",
+    "alt": ["tren istasyonu"]
+  },
+  "kid_work_city.intersection": {
+    "text": "kavşak"
+  },
+  "kid_science.speed": {
+    "text": "hız"
+  },
+  "kid_actions_2.get_on": {
+    "text": "binmek"
+  },
+  "kid_actions_2.get_off": {
+    "text": "inmek"
+  },
+  "vehicles_1.cross": {
+    "text": "karşıya geçmek"
+  },
+  "vehicles_1.stop_sign": {
+    "text": "dur tabelası"
+  },
+  "vehicles_1.on_foot": {
+    "text": "yürüyerek",
+    "alt": ["yaya"]
+  },
+  "vehicles_1.by_bus": {
+    "text": "otobüsle"
+  },
+  "vehicles_1.by_car": {
+    "text": "arabayla"
+  },
+  "vehicles_1.by_train": {
+    "text": "trenle"
+  },
+  "vehicles_1.direction": {
+    "text": "yön"
+  },
+  "vehicles_1.distance": {
+    "text": "mesafe",
+    "alt": ["uzaklık"]
+  },
+  "vehicles_1.jet": {
+    "text": "jet"
+  },
+  "small_talk.my_name": {
+    "text": "benim adım"
+  },
+  "small_talk.where_are_you_from": {
+    "text": "nerelisin",
+    "alt": ["nerelisiniz"]
+  },
+  "small_talk.how_old_are_you": {
+    "text": "kaç yaşındasın"
+  },
+  "small_talk.what_do_you_do": {
+    "text": "ne iş yapıyorsun",
+    "alt": ["ne iş yaparsın"]
+  },
+  "small_talk.i_don_t_know": {
+    "text": "bilmiyorum"
+  },
+  "small_talk.i_don_t_understand": {
+    "text": "anlamıyorum"
+  },
+  "small_talk.can_you_help_me": {
+    "text": "bana yardım eder misin",
+    "alt": ["bana yardım edebilir misiniz"]
+  },
+  "small_talk.just_a_moment": {
+    "text": "bir dakika",
+    "alt": ["bir saniye"]
+  },
+  "small_talk.see_you_tomorrow": {
+    "text": "yarın görüşürüz"
+  },
+  "small_talk.good_idea": {
+    "text": "iyi fikir"
+  },
+  "small_talk.me_neither": {
+    "text": "ben de (olumsuz)",
+    "alt": ["bana da değil"]
+  },
+  "small_talk.that_s_right": {
+    "text": "doğru",
+    "alt": ["bu doğru"]
+  },
+  "small_talk.that_s_all": {
+    "text": "hepsi bu"
+  },
+  "small_talk.here_you_are": {
+    "text": "buyurun",
+    "alt": ["buyur"]
+  },
+  "small_talk.what_time_is_it": {
+    "text": "saat kaç"
+  },
+  "small_talk.how_is_it_going": {
+    "text": "nasıl gidiyor"
+  },
+  "small_talk.not_bad": {
+    "text": "fena değil"
+  },
+  "small_talk.long_time_no_see": {
+    "text": "uzun zamandır görüşemedik",
+    "alt": ["görüşmeyeli uzun zaman oldu"]
+  },
+  "small_talk.have_fun": {
+    "text": "iyi eğlenceler"
+  },
+  "small_talk.make_yourself_at_home": {
+    "text": "kendini evinde hisset",
+    "alt": ["kendi evin gibi davran"]
+  },
+  "small_talk.cheers": {
+    "text": "şerefe"
+  },
+  "small_talk.let_s_go": {
+    "text": "hadi gidelim",
+    "alt": ["gidelim"]
+  },
+  "small_talk.be_careful": {
+    "text": "dikkatli ol",
+    "alt": ["dikkat et"]
+  },
+  "small_talk.don_t_worry": {
+    "text": "merak etme",
+    "alt": ["endişelenme"]
+  },
+  "small_talk.i_agree": {
+    "text": "katılıyorum"
+  },
+  "small_talk.i_think_so": {
+    "text": "sanırım öyle",
+    "alt": ["öyle sanıyorum"]
+  },
+  "small_talk.i_hope_so": {
+    "text": "umarım",
+    "alt": ["umarım öyledir"]
+  },
+  "small_talk.it_doesn_t_matter": {
+    "text": "önemli değil",
+    "alt": ["fark etmez"]
+  },
+  "small_talk.as_usual": {
+    "text": "her zamanki gibi"
+  },
+  "small_talk.for_example": {
+    "text": "örneğin",
+    "alt": ["mesela"]
+  },
+  "small_talk.at_the_moment": {
+    "text": "şu anda"
+  },
+  "small_talk.all_right": {
+    "text": "tamam",
+    "alt": ["peki"]
+  },
+  "small_talk.no_thanks": {
+    "text": "hayır, teşekkürler",
+    "alt": ["yok teşekkürler"]
+  },
+  "small_talk.happy_new_year": {
+    "text": "mutlu yıllar",
+    "alt": ["yeni yılın kutlu olsun"]
+  },
+  "small_talk.have_a_good_trip": {
+    "text": "iyi yolculuklar"
+  },
+  "small_talk.sleep_well": {
+    "text": "iyi uykular"
+  },
+  "small_talk.come_in": {
+    "text": "içeri gel",
+    "alt": ["buyurun"]
+  },
+  "small_talk.wait_for_me": {
+    "text": "beni bekle"
+  },
+  "small_talk.call_me": {
+    "text": "beni ara"
+  },
+  "small_talk.who_is_it": {
+    "text": "kim o"
+  },
+  "kid_numbers_2.sixth": {
+    "text": "altıncı"
+  },
+  "kid_numbers_2.seventh": {
+    "text": "yedinci"
+  },
+  "kid_numbers_2.eighth": {
+    "text": "sekizinci"
+  },
+  "kid_numbers_2.ninth": {
+    "text": "dokuzuncu"
+  },
+  "kid_numbers_2.tenth": {
+    "text": "onuncu"
+  },
+  "kid_numbers_2.pair": {
+    "text": "çift"
+  },
+  "kid_numbers_2.dozen": {
+    "text": "düzine"
+  },
+  "kid_numbers_2.both": {
+    "text": "ikisi de"
+  },
+  "kid_numbers_2.once": {
+    "text": "bir kez"
+  },
+  "kid_numbers_2.twice": {
+    "text": "iki kez"
+  },
+  "kid_numbers_2.double": {
+    "text": "iki kat",
+    "alt": ["çift"]
+  },
+  "numbers_2.percent": {
+    "text": "yüzde"
+  },
+  "kid_numbers_2.meter": {
+    "text": "metre"
+  },
+  "kid_numbers_2.centimeter": {
+    "text": "santimetre"
+  },
+  "kid_numbers_2.kilometer": {
+    "text": "kilometre"
+  },
+  "kid_numbers_2.kilogram": {
+    "text": "kilogram",
+    "alt": ["kilo"]
+  },
+  "kid_numbers_2.gram": {
+    "text": "gram"
+  },
+  "kid_numbers_2.liter": {
+    "text": "litre"
+  },
+  "kid_numbers_2.more": {
+    "text": "daha fazla"
+  },
+  "kid_numbers_2.less": {
+    "text": "daha az"
+  },
+  "kid_numbers_2.many": {
+    "text": "çok"
+  },
+  "kid_numbers_2.few": {
+    "text": "az"
+  },
+  "numbers_2.each": {
+    "text": "her bir"
+  },
+  "numbers_2.all": {
+    "text": "bütün",
+    "alt": ["hepsi"]
+  },
+  "numbers_2.none": {
+    "text": "hiçbiri"
+  },
+  "numbers_2.some": {
+    "text": "biraz",
+    "alt": ["bazı"]
+  },
+  "numbers_2.any": {
+    "text": "hiç",
+    "alt": ["herhangi"]
+  },
+  "numbers_2.another": {
+    "text": "bir tane daha",
+    "alt": ["başka bir"]
+  },
+  "numbers_2.other": {
+    "text": "diğer",
+    "alt": ["başka"]
+  },
+  "numbers_2.extra": {
+    "text": "fazladan",
+    "alt": ["ekstra"]
+  },
+  "numbers_2.total": {
+    "text": "toplam"
+  },
+  "numbers_2.part": {
+    "text": "parça",
+    "alt": ["bölüm"]
+  },
+  "numbers_2.whole": {
+    "text": "tam",
+    "alt": ["bütün"]
+  },
+  "numbers_2.tiny": {
+    "text": "minicik",
+    "alt": ["minik"]
+  },
+  "kid_numbers_2.huge": {
+    "text": "kocaman",
+    "alt": ["devasa"]
+  },
+  "kid_numbers_2.thick": {
+    "text": "kalın"
+  },
+  "kid_actions_2.begin": {
+    "text": "başlamak"
+  },
+  "kid_party.enjoy": {
+    "text": "keyif almak",
+    "alt": ["tadını çıkarmak"]
+  },
+  "kid_actions_2.need": {
+    "text": "ihtiyacı olmak"
+  },
+  "kid_actions_2.become": {
+    "text": "olmak",
+    "alt": ["haline gelmek"]
+  },
+  "actions_1b.put": {
+    "text": "koymak"
+  },
+  "actions_1b.turn_on": {
+    "text": "açmak"
+  },
+  "actions_1b.turn_off": {
+    "text": "kapatmak"
+  },
+  "actions_1b.look_at": {
+    "text": "bakmak"
+  },
+  "kid_actions_2.look_for": {
+    "text": "aramak"
+  },
+  "actions_1b.wait_for": {
+    "text": "beklemek"
+  },
+  "actions_1b.talk": {
+    "text": "konuşmak",
+    "alt": ["sohbet etmek"]
+  },
+  "kid_actions_2.stand_up": {
+    "text": "ayağa kalkmak"
+  },
+  "kid_actions_2.sit_down": {
+    "text": "oturmak"
+  },
+  "kid_actions_2.go_out": {
+    "text": "dışarı çıkmak"
+  },
+  "kid_actions_2.come_back": {
+    "text": "geri gelmek",
+    "alt": ["dönmek"]
+  },
+  "kid_actions_2.go_to_bed": {
+    "text": "yatmak",
+    "alt": ["yatağa gitmek"]
+  },
+  "kid_actions_2.pick_up": {
+    "text": "almak",
+    "alt": ["yerden almak"]
+  },
+  "actions_1b.fall_asleep": {
+    "text": "uyuyakalmak",
+    "alt": ["uykuya dalmak"]
+  },
+  "actions_1b.dream": {
+    "text": "rüya görmek"
+  },
+  "kid_party.shout": {
+    "text": "bağırmak"
+  },
+  "kid_body_2.whisper": {
+    "text": "fısıldamak"
+  },
+  "kid_numbers_2.add": {
+    "text": "eklemek",
+    "alt": ["toplamak"]
+  },
+  "kid_actions_2.knock": {
+    "text": "kapıyı çalmak",
+    "alt": ["vurmak"]
+  },
+  "actions_1b.drop": {
+    "text": "düşürmek"
+  },
+  "kid_actions_2.press": {
+    "text": "basmak"
+  },
+  "kid_home_2.feed": {
+    "text": "beslemek"
+  },
+  "kid_body_2.shake": {
+    "text": "sallamak"
+  },
+  "kid_actions_2.lock": {
+    "text": "kilitlemek"
+  },
+  "actions_1b.hate": {
+    "text": "nefret etmek"
+  },
+  "actions_1b.guess": {
+    "text": "tahmin etmek"
+  },
+  "actions_1b.notice": {
+    "text": "fark etmek"
+  },
+  "kid_feelings.worry": {
+    "text": "endişelenmek"
+  },
+  "actions_1b.disturb": {
+    "text": "rahatsız etmek"
+  },
+  "kid_home_2.sweep": {
+    "text": "süpürmek"
+  },
+  "kid_garden.dig": {
+    "text": "kazmak"
+  },
+  "actions_1b.pick": {
+    "text": "seçmek",
+    "alt": ["toplamak"]
+  },
+  "actions_1b.marry": {
+    "text": "evlenmek"
+  },
+  "kid_world_countries.statue": {
+    "text": "heykel"
+  },
+  "music_arts.portrait": {
+    "text": "portre"
+  },
+  "music_arts.landscape": {
+    "text": "manzara",
+    "alt": ["manzara resmi"]
+  },
+  "music_arts.gallery": {
+    "text": "galeri"
+  },
+  "music_arts.frame": {
+    "text": "çerçeve"
+  },
+  "music_arts.comedy": {
+    "text": "komedi"
+  },
+  "music_arts.tragedy": {
+    "text": "trajedi"
+  },
+  "music_arts.musical": {
+    "text": "müzikal"
+  },
+  "music_arts.band": {
+    "text": "müzik grubu",
+    "alt": ["grup"]
+  },
+  "music_arts.album": {
+    "text": "albüm"
+  },
+  "music_arts.lyrics": {
+    "text": "şarkı sözleri",
+    "alt": ["söz"]
+  },
+  "music_arts.applause": {
+    "text": "alkış"
+  },
+  "music_arts.rehearsal": {
+    "text": "prova"
+  },
+  "music_arts.perform": {
+    "text": "sahneye çıkmak",
+    "alt": ["icra etmek"]
+  },
+  "kid_world_countries.festival": {
+    "text": "festival"
+  },
+  "music_arts.craft": {
+    "text": "el sanatı",
+    "alt": ["zanaat"]
+  },
+  "music_arts.pottery": {
+    "text": "çömlekçilik",
+    "alt": ["seramik"]
+  },
+  "music_arts.sketch": {
+    "text": "eskiz",
+    "alt": ["taslak"]
+  },
+  "music_arts.studio": {
+    "text": "stüdyo"
+  },
+  "cooking_2.chop": {
+    "text": "doğramak"
+  },
+  "cooking_2.slice": {
+    "text": "dilimlemek"
+  },
+  "cooking_2.grate": {
+    "text": "rendelemek"
+  },
+  "kid_kitchen.stir": {
+    "text": "karıştırmak"
+  },
+  "cooking_2.roast": {
+    "text": "fırında kızartmak",
+    "alt": ["kavurmak"]
+  },
+  "cooking_2.steam": {
+    "text": "buharda pişirmek"
+  },
+  "cooking_2.heat": {
+    "text": "ısıtmak"
+  },
+  "cooking_2.cool_down": {
+    "text": "soğumak"
+  },
+  "cooking_2.cover": {
+    "text": "üstünü örtmek",
+    "alt": ["kapatmak"]
+  },
+  "cooking_2.spread": {
+    "text": "sürmek",
+    "alt": ["yaymak"]
+  },
+  "cooking_2.sprinkle": {
+    "text": "serpmek"
+  },
+  "cooking_2.beat": {
+    "text": "çırpmak"
+  },
+  "kid_actions_2.squeeze": {
+    "text": "sıkmak"
+  },
+  "cooking_2.drain": {
+    "text": "süzmek"
+  },
+  "cooking_2.freeze": {
+    "text": "dondurmak"
+  },
+  "cooking_2.defrost": {
+    "text": "buzunu çözmek"
+  },
+  "cooking_2.oven_glove": {
+    "text": "fırın eldiveni"
+  },
+  "cooking_2.rolling_pin": {
+    "text": "oklava",
+    "alt": ["merdane"]
+  },
+  "cooking_2.frying_pan": {
+    "text": "tava",
+    "alt": ["kızartma tavası"]
+  },
+  "cooking_2.saucepan": {
+    "text": "sos tenceresi",
+    "alt": ["küçük tencere"]
+  },
+  "cooking_2.pressure_cooker": {
+    "text": "düdüklü tencere"
+  },
+  "cooking_2.food_processor": {
+    "text": "mutfak robotu"
+  },
+  "cooking_2.cutlery": {
+    "text": "çatal bıçak takımı"
+  },
+  "cooking_2.olive_oil": {
+    "text": "zeytinyağı"
+  },
+  "cooking_2.black_pepper": {
+    "text": "karabiber"
+  },
+  "cooking_2.cinnamon": {
+    "text": "tarçın"
+  },
+  "cooking_2.cumin": {
+    "text": "kimyon"
+  },
+  "cooking_2.thyme": {
+    "text": "kekik"
+  },
+  "cooking_2.yeast": {
+    "text": "maya"
+  },
+  "cooking_2.baking_powder": {
+    "text": "kabartma tozu"
+  },
+  "kid_meals.chickpea": {
+    "text": "nohut"
+  },
+  "kid_meals.lentil": {
+    "text": "mercimek"
+  },
+  "cooking_2.ground_beef": {
+    "text": "kıyma"
+  },
+  "cooking_2.breast": {
+    "text": "göğüs"
+  },
+  "cooking_2.lamb": {
+    "text": "kuzu eti",
+    "alt": ["kuzu"]
+  },
+  "cooking_2.seafood": {
+    "text": "deniz ürünleri"
+  },
+  "cooking_2.pastry": {
+    "text": "hamur işi",
+    "alt": ["börek"]
+  },
+  "cooking_2.crust": {
+    "text": "kabuk"
+  },
+  "cooking_2.raw": {
+    "text": "çiğ"
+  },
+  "cooking_2.tender": {
+    "text": "yumuşak",
+    "alt": ["lokum gibi"]
+  },
+  "kid_world_countries.germany": {
+    "text": "Almanya"
+  },
+  "kid_world_countries.france": {
+    "text": "Fransa"
+  },
+  "kid_world_countries.italy": {
+    "text": "İtalya"
+  },
+  "kid_world_countries.spain": {
+    "text": "İspanya"
+  },
+  "kid_world_countries.greece": {
+    "text": "Yunanistan"
+  },
+  "countries.netherlands": {
+    "text": "Hollanda"
+  },
+  "kid_world_countries.japan": {
+    "text": "Japonya"
+  },
+  "kid_world_countries.china": {
+    "text": "Çin"
+  },
+  "kid_world_countries.india": {
+    "text": "Hindistan"
+  },
+  "kid_world_countries.egypt": {
+    "text": "Mısır"
+  },
+  "kid_world_countries.russia": {
+    "text": "Rusya"
+  },
+  "countries.the_united_states": {
+    "text": "Amerika Birleşik Devletleri"
+  },
+  "countries.the_united_kingdom": {
+    "text": "Birleşik Krallık"
+  },
+  "countries.turkish": {
+    "text": "Türkçe"
+  },
+  "countries.german": {
+    "text": "Almanca"
+  },
+  "countries.french": {
+    "text": "Fransızca"
+  },
+  "countries.spanish": {
+    "text": "İspanyolca"
+  },
+  "countries.arabic": {
+    "text": "Arapça"
+  },
+  "countries.chinese": {
+    "text": "Çince"
+  },
+  "kid_travel.europe": {
+    "text": "Avrupa"
+  },
+  "kid_travel.asia": {
+    "text": "Asya"
+  },
+  "kid_travel.africa": {
+    "text": "Afrika"
+  },
+  "countries.america": {
+    "text": "Amerika"
+  },
+  "kid_travel.continent": {
+    "text": "kıta"
+  },
+  "kid_world_countries.capital": {
+    "text": "başkent"
+  },
+  "kid_world_countries.flag": {
+    "text": "bayrak"
+  },
+  "kid_world_countries.nation": {
+    "text": "ulus",
+    "alt": ["millet"]
+  },
+  "kid_world_countries.culture": {
+    "text": "kültür"
+  },
+  "countries.foreigner": {
+    "text": "yabancı"
+  },
+  "kid_world_countries.population": {
+    "text": "nüfus"
+  },
+  "countries.accent": {
+    "text": "aksan",
+    "alt": ["şive"]
+  },
+  "countries.custom": {
+    "text": "gelenek",
+    "alt": ["âdet"]
+  },
+  "countries.nationality": {
+    "text": "uyruk",
+    "alt": ["milliyet"]
+  },
+  "kid_world_countries.president": {
+    "text": "cumhurbaşkanı",
+    "alt": ["başkan"]
+  },
+  "countries.minister": {
+    "text": "bakan"
+  },
+  "kid_fairy_tales.king": {
+    "text": "kral"
+  },
+  "kid_fairy_tales.queen": {
+    "text": "kraliçe"
+  },
+  "kid_world_countries.peace": {
+    "text": "barış"
+  },
+  "kid_world_countries.war": {
+    "text": "savaş"
+  },
+  "kid_world_countries.church": {
+    "text": "kilise"
+  },
+  "childcare.diaper": {
+    "text": "bebek bezi"
+  },
+  "childcare.crib": {
+    "text": "beşik",
+    "alt": ["bebek yatağı"]
+  },
+  "childcare.pacifier": {
+    "text": "emzik"
+  },
+  "childcare.baby_bottle": {
+    "text": "biberon"
+  },
+  "childcare.baby_food": {
+    "text": "mama"
+  },
+  "childcare.bib": {
+    "text": "önlük",
+    "alt": ["mama önlüğü"]
+  },
+  "childcare.toddler": {
+    "text": "yeni yürüyen çocuk"
+  },
+  "childcare.newborn": {
+    "text": "yenidoğan"
+  },
+  "childcare.nanny": {
+    "text": "dadı"
+  },
+  "childcare.daycare": {
+    "text": "kreş"
+  },
+  "childcare.lullaby": {
+    "text": "ninni"
+  },
+  "kid_fairy_tales.fairy_tale": {
+    "text": "masal"
+  },
+  "kid_body_2.crawl": {
+    "text": "emeklemek"
+  },
+  "childcare.giggle": {
+    "text": "kıkırdamak"
+  },
+  "childcare.burp": {
+    "text": "geğirmek"
+  },
+  "childcare.cuddle": {
+    "text": "sarılmak",
+    "alt": ["kucaklamak"]
+  },
+  "childcare.change_a_diaper": {
+    "text": "bez değiştirmek"
+  },
+  "childcare.breastfeed": {
+    "text": "emzirmek"
+  },
+  "childcare.teenager": {
+    "text": "ergen",
+    "alt": ["genç"]
+  },
+  "childcare.childhood": {
+    "text": "çocukluk"
+  },
+  "childcare.adult": {
+    "text": "yetişkin"
+  },
+  "kid_garden.grow_up": {
+    "text": "büyümek"
+  },
+  "childcare.behave": {
+    "text": "davranmak",
+    "alt": ["uslu durmak"]
+  },
+  "childcare.punish": {
+    "text": "cezalandırmak"
+  },
+  "childcare.scold": {
+    "text": "azarlamak"
+  },
+  "childcare.spoil": {
+    "text": "şımartmak"
+  },
+  "childcare.naughty": {
+    "text": "yaramaz"
+  },
+  "childcare.obedient": {
+    "text": "uslu",
+    "alt": ["söz dinleyen"]
+  },
+  "childcare.cute": {
+    "text": "sevimli",
+    "alt": ["tatlı"]
+  },
+  "childcare.childish": {
+    "text": "çocukça"
+  },
+  "childcare.adopt": {
+    "text": "evlat edinmek"
+  },
+  "repairs_tools.screw": {
+    "text": "vida"
+  },
+  "repairs_tools.drill": {
+    "text": "matkap"
+  },
+  "repairs_tools.saw": {
+    "text": "testere"
+  },
+  "repairs_tools.pliers": {
+    "text": "pense"
+  },
+  "repairs_tools.wrench": {
+    "text": "İngiliz anahtarı"
+  },
+  "repairs_tools.tape_measure": {
+    "text": "şerit metre",
+    "alt": ["metre"]
+  },
+  "kid_school_2.tape": {
+    "text": "bant"
+  },
+  "repairs_tools.rope": {
+    "text": "ip",
+    "alt": ["halat"]
+  },
+  "repairs_tools.wire": {
+    "text": "tel",
+    "alt": ["kablo"]
+  },
+  "repairs_tools.wood": {
+    "text": "tahta",
+    "alt": ["odun"]
+  },
+  "kid_environment.metal": {
+    "text": "metal"
+  },
+  "repairs_tools.brick": {
+    "text": "tuğla"
+  },
+  "repairs_tools.cement": {
+    "text": "çimento"
+  },
+  "repairs_tools.tile": {
+    "text": "fayans",
+    "alt": ["karo"]
+  },
+  "repairs_tools.flush": {
+    "text": "sifonu çekmek"
+  },
+  "repairs_tools.wallpaper": {
+    "text": "duvar kâğıdı"
+  },
+  "repairs_tools.roller": {
+    "text": "rulo",
+    "alt": ["boya rulosu"]
+  },
+  "kid_garden.hose": {
+    "text": "hortum"
+  },
+  "repairs_tools.gardening": {
+    "text": "bahçıvanlık",
+    "alt": ["bahçe işleri"]
+  },
+  "repairs_tools.lawn": {
+    "text": "çim",
+    "alt": ["çimenlik"]
+  },
+  "repairs_tools.mow": {
+    "text": "biçmek",
+    "alt": ["çim biçmek"]
+  },
+  "repairs_tools.hang": {
+    "text": "asmak"
+  },
+  "repairs_tools.assemble": {
+    "text": "monte etmek",
+    "alt": ["kurmak"]
+  },
+  "repairs_tools.scrub": {
+    "text": "ovmak",
+    "alt": ["fırçalamak"]
+  },
+  "repairs_tools.wipe": {
+    "text": "silmek"
+  },
+  "repairs_tools.polish": {
+    "text": "cilalamak",
+    "alt": ["parlatmak"]
+  },
+  "kid_home_2.fold": {
+    "text": "katlamak"
+  },
+  "repairs_tools.stain": {
+    "text": "leke"
+  },
+  "repairs_tools.bleach": {
+    "text": "çamaşır suyu"
+  },
+  "repairs_tools.detergent": {
+    "text": "deterjan"
+  },
+  "repairs_tools.fabric_softener": {
+    "text": "yumuşatıcı"
+  },
+  "repairs_tools.clothesline": {
+    "text": "çamaşır ipi"
+  },
+  "repairs_tools.dry_cleaner": {
+    "text": "kuru temizleme",
+    "alt": ["kuru temizlemeci"]
+  },
+  "repairs_tools.housework": {
+    "text": "ev işi"
+  },
+  "repairs_tools.rusty": {
+    "text": "paslı"
+  },
+  "repairs_tools.crack": {
+    "text": "çatlak"
+  },
+  "repairs_tools.hole": {
+    "text": "delik"
+  },
+  "repairs_tools.switch": {
+    "text": "düğme",
+    "alt": ["anahtar"]
+  },
+  "kid_books_stories.author": {
+    "text": "yazar"
+  },
+  "kid_books_stories.novel": {
+    "text": "roman"
+  },
+  "kid_books_stories.chapter": {
+    "text": "bölüm"
+  },
+  "kid_books_stories.title": {
+    "text": "başlık",
+    "alt": ["kitap adı"]
+  },
+  "kid_books_stories.plot": {
+    "text": "olay örgüsü"
+  },
+  "kid_friends_games.character": {
+    "text": "karakter"
+  },
+  "kid_fairy_tales.hero": {
+    "text": "kahraman"
+  },
+  "kid_fairy_tales.villain": {
+    "text": "kötü adam"
+  },
+  "kid_books_stories.beginning": {
+    "text": "başlangıç"
+  },
+  "kid_books_stories.ending": {
+    "text": "son",
+    "alt": ["bitiş"]
+  },
+  "kid_books_stories.scene": {
+    "text": "sahne"
+  },
+  "books_movies.script": {
+    "text": "senaryo"
+  },
+  "books_movies.role": {
+    "text": "rol"
+  },
+  "books_movies.main_role": {
+    "text": "başrol",
+    "alt": ["başrol oyunculuğu"]
+  },
+  "books_movies.trailer": {
+    "text": "fragman"
+  },
+  "books_movies.subtitles": {
+    "text": "altyazı"
+  },
+  "books_movies.horror": {
+    "text": "korku",
+    "alt": ["korku türü"]
+  },
+  "books_movies.thriller": {
+    "text": "gerilim",
+    "alt": ["gerilim filmi"]
+  },
+  "books_movies.romance": {
+    "text": "romantik film",
+    "alt": ["aşk türü"]
+  },
+  "books_movies.science_fiction": {
+    "text": "bilim kurgu"
+  },
+  "books_movies.fantasy": {
+    "text": "fantastik",
+    "alt": ["fantastik tür"]
+  },
+  "books_movies.action": {
+    "text": "aksiyon",
+    "alt": ["aksiyon türü"]
+  },
+  "kid_books_stories.mystery": {
+    "text": "gizem",
+    "alt": ["polisiye"]
+  },
+  "books_movies.biography": {
+    "text": "biyografi"
+  },
+  "books_movies.best_seller": {
+    "text": "çok satan",
+    "alt": ["çok satan kitap"]
+  },
+  "books_movies.award": {
+    "text": "ödül"
+  },
+  "books_movies.sequel": {
+    "text": "devam filmi",
+    "alt": ["devam kitabı"]
+  },
+  "books_movies.based_on": {
+    "text": "-e dayanan",
+    "alt": ["uyarlanan"]
+  },
+  "books_movies.true_story": {
+    "text": "gerçek hikâye"
+  },
+  "kid_books_stories.exciting": {
+    "text": "heyecan verici",
+    "alt": ["heyecanlı"]
+  },
+  "kid_books_stories.scary": {
+    "text": "korkutucu",
+    "alt": ["korkunç"]
+  },
+  "books_movies.moving": {
+    "text": "dokunaklı"
+  },
+  "books_movies.predictable": {
+    "text": "tahmin edilebilir"
+  },
+  "books_movies.disappointing": {
+    "text": "hayal kırıklığı yaratan"
+  },
+  "books_movies.brilliant": {
+    "text": "harika",
+    "alt": ["parlak"]
+  },
+  "kid_books_stories.detective": {
+    "text": "dedektif"
+  },
+  "kid_fairy_tales.ghost": {
+    "text": "hayalet"
+  },
+  "kid_fairy_tales.monster": {
+    "text": "canavar"
+  },
+  "kid_friends_games.comic_book": {
+    "text": "çizgi roman"
+  },
+  "kid_travel.camp": {
+    "text": "kamp"
+  },
+  "outdoors.camping": {
+    "text": "kamp yapma",
+    "alt": ["kampçılık"]
+  },
+  "kid_garden.tent": {
+    "text": "çadır"
+  },
+  "kid_travel.sleeping_bag": {
+    "text": "uyku tulumu"
+  },
+  "kid_travel.campfire": {
+    "text": "kamp ateşi"
+  },
+  "kid_travel.compass": {
+    "text": "pusula"
+  },
+  "kid_travel.binoculars": {
+    "text": "dürbün"
+  },
+  "outdoors.trail": {
+    "text": "patika",
+    "alt": ["yürüyüş yolu"]
+  },
+  "outdoors.hike": {
+    "text": "doğa yürüyüşü yapmak"
+  },
+  "outdoors.fishing": {
+    "text": "balık tutma",
+    "alt": ["balıkçılık"]
+  },
+  "kid_sea_beach.fishing_rod": {
+    "text": "olta"
+  },
+  "outdoors.hunting": {
+    "text": "avcılık",
+    "alt": ["av"]
+  },
+  "outdoors.sailing": {
+    "text": "yelkencilik",
+    "alt": ["yelken"]
+  },
+  "outdoors.diving": {
+    "text": "dalış",
+    "alt": ["dalma"]
+  },
+  "outdoors.surfing": {
+    "text": "sörf"
+  },
+  "outdoors.rafting": {
+    "text": "rafting"
+  },
+  "outdoors.canoe": {
+    "text": "kano"
+  },
+  "kid_sea_beach.life_jacket": {
+    "text": "can yeleği"
+  },
+  "kid_sea_beach.sunscreen": {
+    "text": "güneş kremi"
+  },
+  "kid_sea_beach.sunburn": {
+    "text": "güneş yanığı"
+  },
+  "kid_sea_beach.sunbathe": {
+    "text": "güneşlenmek"
+  },
+  "kid_forest_animals.mosquito": {
+    "text": "sivrisinek"
+  },
+  "kid_environment.insect": {
+    "text": "böcek"
+  },
+  "outdoors.sting": {
+    "text": "sokmak"
+  },
+  "outdoors.bite": {
+    "text": "ısırmak"
+  },
+  "kid_describing_2.poisonous": {
+    "text": "zehirli"
+  },
+  "outdoors.firewood": {
+    "text": "odun"
+  },
+  "kid_garden.barbecue": {
+    "text": "mangal"
+  },
+  "outdoors.cooler": {
+    "text": "buz kutusu",
+    "alt": ["soğutucu çanta"]
+  },
+  "outdoors.peak": {
+    "text": "zirve"
+  },
+  "kid_sea_beach.cliff": {
+    "text": "uçurum",
+    "alt": ["yalı"]
+  },
+  "outdoors.canyon": {
+    "text": "kanyon"
+  },
+  "kid_environment.glacier": {
+    "text": "buzul"
+  },
+  "outdoors.shore": {
+    "text": "kıyı",
+    "alt": ["sahil"]
+  },
+  "kid_sea_beach.tide": {
+    "text": "gelgit"
+  },
+  "outdoors.national_park": {
+    "text": "millî park",
+    "alt": ["milli park"]
+  },
+  "outdoors.ranger": {
+    "text": "park görevlisi",
+    "alt": ["korucu"]
+  },
+  "outdoors.steep": {
+    "text": "dik"
+  },
+  "kid_describing_2.slippery": {
+    "text": "kaygan"
+  },
+  "outdoors.shallow": {
+    "text": "sığ"
+  },
+  "health_2.stuffy_nose": {
+    "text": "tıkalı burun",
+    "alt": ["burun tıkanıklığı"]
+  },
+  "health_2.food_poisoning": {
+    "text": "gıda zehirlenmesi"
+  },
+  "health_2.burn": {
+    "text": "yanık"
+  },
+  "kid_bathroom.bruise": {
+    "text": "morluk",
+    "alt": ["çürük"]
+  },
+  "kid_bathroom.scratch": {
+    "text": "çizik",
+    "alt": ["tırmık"]
+  },
+  "health_2.wound": {
+    "text": "yara"
+  },
+  "health_2.bleed": {
+    "text": "kanamak"
+  },
+  "health_2.faint": {
+    "text": "bayılmak"
+  },
+  "health_2.vomit": {
+    "text": "kusmak"
+  },
+  "health_2.itch": {
+    "text": "kaşınmak"
+  },
+  "health_2.swollen": {
+    "text": "şişmiş",
+    "alt": ["şiş"]
+  },
+  "health_2.sprain": {
+    "text": "burkmak"
+  },
+  "health_2.broken_arm": {
+    "text": "kırık kol"
+  },
+  "health_2.cast": {
+    "text": "alçı"
+  },
+  "health_2.crutches": {
+    "text": "koltuk değneği"
+  },
+  "health_2.stitches": {
+    "text": "dikiş"
+  },
+  "kid_bathroom.thermometer": {
+    "text": "termometre"
+  },
+  "health_2.syringe": {
+    "text": "şırınga",
+    "alt": ["enjektör"]
+  },
+  "health_2.injection": {
+    "text": "iğne",
+    "alt": ["enjeksiyon"]
+  },
+  "health_2.ointment": {
+    "text": "merhem"
+  },
+  "health_2.cough_syrup": {
+    "text": "öksürük şurubu"
+  },
+  "health_2.eye_drops": {
+    "text": "göz damlası"
+  },
+  "health_2.first_aid": {
+    "text": "ilk yardım"
+  },
+  "health_2.first_aid_kit": {
+    "text": "ilk yardım çantası"
+  },
+  "health_2.emergency_room": {
+    "text": "acil servis"
+  },
+  "health_2.operation": {
+    "text": "ameliyat"
+  },
+  "health_2.waiting_room": {
+    "text": "bekleme odası"
+  },
+  "health_2.stretcher": {
+    "text": "sedye"
+  },
+  "health_2.wheelchair": {
+    "text": "tekerlekli sandalye"
+  },
+  "health_2.cavity": {
+    "text": "çürük",
+    "alt": ["diş çürüğü"]
+  },
+  "health_2.filling": {
+    "text": "dolgu"
+  },
+  "health_2.braces": {
+    "text": "diş teli"
+  },
+  "health_2.recover": {
+    "text": "iyileşmek"
+  },
+  "health_2.rash": {
+    "text": "döküntü",
+    "alt": ["kızarıklık"]
+  },
+  "health_2.asthma": {
+    "text": "astım"
+  },
+  "health_2.diabetes": {
+    "text": "şeker hastalığı",
+    "alt": ["diyabet"]
+  },
+  "health_2.heart_attack": {
+    "text": "kalp krizi"
+  },
+  "health_2.blind": {
+    "text": "kör",
+    "alt": ["görme engelli"]
+  },
+  "health_2.deaf": {
+    "text": "sağır",
+    "alt": ["işitme engelli"]
+  },
+  "health_2.weakness": {
+    "text": "hâlsizlik",
+    "alt": ["güçsüzlük"]
+  },
+  "celebrations.celebrate": {
+    "text": "kutlamak"
+  },
+  "celebrations.celebration": {
+    "text": "kutlama"
+  },
+  "kid_party.invitation": {
+    "text": "davetiye",
+    "alt": ["davet"]
+  },
+  "celebrations.ceremony": {
+    "text": "tören"
+  },
+  "celebrations.bride": {
+    "text": "gelin"
+  },
+  "celebrations.groom": {
+    "text": "damat"
+  },
+  "celebrations.wedding_dress": {
+    "text": "gelinlik"
+  },
+  "celebrations.honeymoon": {
+    "text": "balayı"
+  },
+  "celebrations.best_man": {
+    "text": "sağdıç"
+  },
+  "celebrations.engagement_ring": {
+    "text": "nişan yüzüğü"
+  },
+  "celebrations.graduation": {
+    "text": "mezuniyet"
+  },
+  "celebrations.funeral": {
+    "text": "cenaze"
+  },
+  "celebrations.housewarming_party": {
+    "text": "ev hediyesi partisi",
+    "alt": ["yeni ev partisi"]
+  },
+  "celebrations.fireworks": {
+    "text": "havai fişekler"
+  },
+  "kid_party.parade": {
+    "text": "geçit töreni"
+  },
+  "celebrations.gift_wrap": {
+    "text": "hediye paketi",
+    "alt": ["hediye kâğıdı"]
+  },
+  "kid_party.ribbon": {
+    "text": "kurdele"
+  },
+  "kid_party.surprise": {
+    "text": "sürpriz"
+  },
+  "celebrations.host": {
+    "text": "ev sahibi"
+  },
+  "celebrations.religious_holiday": {
+    "text": "dinî bayram",
+    "alt": ["bayram"]
+  },
+  "celebrations.ramadan": {
+    "text": "Ramazan"
+  },
+  "celebrations.pray": {
+    "text": "dua etmek",
+    "alt": ["namaz kılmak"]
+  },
+  "celebrations.holy": {
+    "text": "kutsal"
+  },
+  "celebrations.christmas": {
+    "text": "Noel"
+  },
+  "celebrations.easter": {
+    "text": "Paskalya"
+  },
+  "celebrations.new_year_s_eve": {
+    "text": "yılbaşı gecesi"
+  },
+  "celebrations.resolution": {
+    "text": "yeni yıl kararı"
+  },
+  "celebrations.costume_party": {
+    "text": "kostüm partisi"
+  },
+  "celebrations.speech": {
+    "text": "konuşma"
+  },
+  "celebrations.greeting_card": {
+    "text": "tebrik kartı"
+  },
+  "kid_party.wrap": {
+    "text": "paketlemek",
+    "alt": ["sarmak"]
+  },
+  "kid_actions_2.decorate": {
+    "text": "süslemek"
+  },
+  "celebrations.exchange_gifts": {
+    "text": "hediyeleşmek"
+  },
+  "celebrations.throw_a_party": {
+    "text": "parti vermek"
+  },
+  "celebrations.dress_up": {
+    "text": "süslenmek",
+    "alt": ["şık giyinmek"]
+  },
+  "celebrations.blow_out": {
+    "text": "üflemek",
+    "alt": ["söndürmek"]
+  },
+  "celebrations.make_a_wish": {
+    "text": "dilek tutmak"
+  },
+  "celebrations.traditional": {
+    "text": "geleneksel"
+  },
+  "celebrations.special_occasion": {
+    "text": "özel gün"
+  },
+  "city_services.city_center": {
+    "text": "şehir merkezi"
+  },
+  "kid_work_city.town_hall": {
+    "text": "belediye binası"
+  },
+  "kid_work_city.mayor": {
+    "text": "belediye başkanı"
+  },
+  "kid_work_city.skyscraper": {
+    "text": "gökdelen"
+  },
+  "kid_fairy_tales.tower": {
+    "text": "kule"
+  },
+  "kid_work_city.fountain": {
+    "text": "çeşme",
+    "alt": ["fıskiye"]
+  },
+  "city_services.roundabout": {
+    "text": "döner kavşak"
+  },
+  "city_services.traffic_jam": {
+    "text": "trafik sıkışıklığı"
+  },
+  "city_services.pedestrian": {
+    "text": "yaya"
+  },
+  "city_services.cyclist": {
+    "text": "bisikletli",
+    "alt": ["bisikletçi"]
+  },
+  "city_services.bike_lane": {
+    "text": "bisiklet yolu"
+  },
+  "city_services.construction": {
+    "text": "inşaat"
+  },
+  "city_services.parking_ticket": {
+    "text": "park cezası"
+  },
+  "city_services.street_lamp": {
+    "text": "sokak lambası"
+  },
+  "kid_shopping.bakery": {
+    "text": "fırın",
+    "alt": ["pastane"]
+  },
+  "city_services.florist": {
+    "text": "çiçekçi"
+  },
+  "city_services.laundromat": {
+    "text": "çamaşırhane"
+  },
+  "city_services.hardware_store": {
+    "text": "nalbur",
+    "alt": ["hırdavatçı"]
+  },
+  "city_services.stationery_store": {
+    "text": "kırtasiye"
+  },
+  "city_services.beauty_salon": {
+    "text": "güzellik salonu"
+  },
+  "city_services.kiosk": {
+    "text": "büfe"
+  },
+  "city_services.market_stall": {
+    "text": "pazar tezgâhı"
+  },
+  "city_services.embassy": {
+    "text": "büyükelçilik",
+    "alt": ["elçilik"]
+  },
+  "city_services.consulate": {
+    "text": "konsolosluk"
+  },
+  "city_services.cemetery": {
+    "text": "mezarlık"
+  },
+  "city_services.community_center": {
+    "text": "semt evi",
+    "alt": ["toplum merkezi"]
+  },
+  "city_services.shelter": {
+    "text": "barınak"
+  },
+  "city_services.recycling_bin": {
+    "text": "geri dönüşüm kutusu"
+  },
+  "city_services.noise_pollution": {
+    "text": "gürültü kirliliği"
+  },
+  "city_services.rush_hour": {
+    "text": "iş çıkışı trafiği",
+    "alt": ["yoğun saat"]
+  },
+  "city_services.entrance": {
+    "text": "giriş"
+  },
+  "city_services.exit": {
+    "text": "çıkış"
+  },
+  "kid_shopping.escalator": {
+    "text": "yürüyen merdiven"
+  },
+  "kid_garden.bench": {
+    "text": "bank"
+  },
+  "city_services.block": {
+    "text": "sokak arası",
+    "alt": ["blok"]
+  },
+  "city_services.outskirts": {
+    "text": "şehrin dışı",
+    "alt": ["dış mahalleler"]
+  },
+  "city_services.lively": {
+    "text": "canlı",
+    "alt": ["hareketli"]
+  },
+  "actions_4.believe_in": {
+    "text": "inanmak"
+  },
+  "actions_4.belong": {
+    "text": "ait olmak"
+  },
+  "actions_4.blame": {
+    "text": "suçlamak"
+  },
+  "kid_bathroom.breathe": {
+    "text": "nefes almak"
+  },
+  "actions_4.bury": {
+    "text": "gömmek"
+  },
+  "actions_4.calculate": {
+    "text": "hesaplamak"
+  },
+  "actions_4.chase": {
+    "text": "kovalamak"
+  },
+  "actions_4.connect": {
+    "text": "bağlamak"
+  },
+  "actions_4.contain": {
+    "text": "içermek"
+  },
+  "actions_4.continue": {
+    "text": "devam etmek"
+  },
+  "actions_4.control": {
+    "text": "kontrol etmek"
+  },
+  "actions_4.copy": {
+    "text": "kopyalamak"
+  },
+  "actions_4.create": {
+    "text": "yaratmak",
+    "alt": ["oluşturmak"]
+  },
+  "actions_4.defend": {
+    "text": "savunmak"
+  },
+  "actions_4.depend": {
+    "text": "bağlı olmak"
+  },
+  "actions_4.develop": {
+    "text": "geliştirmek",
+    "alt": ["gelişmek"]
+  },
+  "actions_4.disagree": {
+    "text": "katılmamak",
+    "alt": ["aynı fikirde olmamak"]
+  },
+  "kid_fairy_tales.disappear": {
+    "text": "kaybolmak",
+    "alt": ["yok olmak"]
+  },
+  "kid_books_stories.discover": {
+    "text": "keşfetmek"
+  },
+  "actions_4.divide": {
+    "text": "bölmek"
+  },
+  "kid_books_stories.escape": {
+    "text": "kaçmak"
+  },
+  "actions_4.exist": {
+    "text": "var olmak"
+  },
+  "actions_4.fill": {
+    "text": "doldurmak"
+  },
+  "actions_4.gather": {
+    "text": "toplamak",
+    "alt": ["toplanmak"]
+  },
+  "actions_4.hang_up": {
+    "text": "telefonu kapatmak"
+  },
+  "actions_4.ignore": {
+    "text": "görmezden gelmek"
+  },
+  "actions_4.include": {
+    "text": "kapsamak",
+    "alt": ["dâhil etmek"]
+  },
+  "actions_4.increase": {
+    "text": "artmak",
+    "alt": ["artırmak"]
+  },
+  "actions_4.insist": {
+    "text": "ısrar etmek"
+  },
+  "actions_4.introduce": {
+    "text": "tanıştırmak",
+    "alt": ["tanıtmak"]
+  },
+  "actions_4.invent": {
+    "text": "icat etmek"
+  },
+  "actions_4.lead": {
+    "text": "yönetmek",
+    "alt": ["liderlik etmek"]
+  },
+  "actions_4.lie": {
+    "text": "yalan söylemek"
+  },
+  "actions_4.mention": {
+    "text": "bahsetmek",
+    "alt": ["değinmek"]
+  },
+  "actions_4.mix_up": {
+    "text": "karıştırmak"
+  },
+  "actions_4.obey": {
+    "text": "itaat etmek",
+    "alt": ["uymak"]
+  },
+  "kid_science.observe": {
+    "text": "gözlemlemek"
+  },
+  "actions_4.offer": {
+    "text": "teklif etmek"
+  },
+  "actions_4.pretend": {
+    "text": "-mış gibi yapmak",
+    "alt": ["numara yapmak"]
+  },
+  "actions_4.produce": {
+    "text": "üretmek"
+  },
+  "kid_describing_2.careless": {
+    "text": "dikkatsiz"
+  },
+  "kid_feelings.cheerful": {
+    "text": "neşeli"
+  },
+  "describing_3.clumsy": {
+    "text": "sakar"
+  },
+  "describing_3.confused": {
+    "text": "kafası karışmış",
+    "alt": ["şaşkın"]
+  },
+  "describing_3.cruel": {
+    "text": "zalim",
+    "alt": ["acımasız"]
+  },
+  "describing_3.elderly": {
+    "text": "yaşlı"
+  },
+  "describing_3.enormous": {
+    "text": "devasa"
+  },
+  "describing_3.exhausted": {
+    "text": "bitkin",
+    "alt": ["çok yorgun"]
+  },
+  "describing_3.fair": {
+    "text": "adil"
+  },
+  "describing_3.fake": {
+    "text": "sahte"
+  },
+  "describing_3.false": {
+    "text": "yanlış"
+  },
+  "describing_3.fashionable": {
+    "text": "modaya uygun",
+    "alt": ["moda"]
+  },
+  "kid_describing_2.flat": {
+    "text": "düz",
+    "alt": ["yassı"]
+  },
+  "describing_3.foolish": {
+    "text": "aptalca",
+    "alt": ["akılsız"]
+  },
+  "describing_3.fragile": {
+    "text": "kırılgan"
+  },
+  "describing_3.frightened": {
+    "text": "korkmuş"
+  },
+  "describing_3.gentle": {
+    "text": "nazik",
+    "alt": ["yumuşak"]
+  },
+  "describing_3.grateful": {
+    "text": "minnettar"
+  },
+  "kid_describing_2.helpful": {
+    "text": "yardımsever"
+  },
+  "describing_3.hopeless": {
+    "text": "umutsuz"
+  },
+  "describing_3.ideal": {
+    "text": "ideal"
+  },
+  "kid_describing_2.impossible": {
+    "text": "imkânsız",
+    "alt": ["imkansız"]
+  },
+  "describing_3.incredible": {
+    "text": "inanılmaz"
+  },
+  "describing_3.intelligent": {
+    "text": "zeki"
+  },
+  "describing_3.local": {
+    "text": "yerel"
+  },
+  "describing_3.massive": {
+    "text": "çok büyük",
+    "alt": ["muazzam"]
+  },
+  "describing_3.mean": {
+    "text": "kötü niyetli",
+    "alt": ["kaba"]
+  },
+  "kid_describing_2.modern": {
+    "text": "modern"
+  },
+  "describing_3.mysterious": {
+    "text": "gizemli"
+  },
+  "describing_3.necessary": {
+    "text": "gerekli"
+  },
+  "describing_3.obvious": {
+    "text": "apaçık",
+    "alt": ["belli"]
+  },
+  "describing_3.ordinary": {
+    "text": "sıradan"
+  },
+  "describing_3.original": {
+    "text": "özgün",
+    "alt": ["orijinal"]
+  },
+  "describing_3.pale": {
+    "text": "solgun"
+  },
+  "describing_3.peaceful": {
+    "text": "huzurlu"
+  },
+  "describing_3.plain": {
+    "text": "sade"
+  },
+  "describing_3.pleasant": {
+    "text": "hoş"
+  },
+  "describing_3.popular": {
+    "text": "popüler",
+    "alt": ["sevilen"]
+  },
+  "describing_3.powerful": {
+    "text": "güçlü"
+  },
+  "describing_3.precious": {
+    "text": "değerli",
+    "alt": ["kıymetli"]
+  },
+  "travel_problems.itinerary": {
+    "text": "gezi planı",
+    "alt": ["seyahat programı"]
+  },
+  "travel_problems.destination": {
+    "text": "varış noktası",
+    "alt": ["gidilecek yer"]
+  },
+  "travel_problems.layover": {
+    "text": "aktarma",
+    "alt": ["aktarma molası"]
+  },
+  "travel_problems.connecting_flight": {
+    "text": "aktarmalı uçuş",
+    "alt": ["bağlantılı uçuş"]
+  },
+  "travel_problems.missed_connection": {
+    "text": "kaçırılan aktarma"
+  },
+  "travel_problems.overbooked": {
+    "text": "fazla rezervasyon yapılmış"
+  },
+  "travel_problems.baggage_claim": {
+    "text": "bagaj alım yeri",
+    "alt": ["bagaj alımı"]
+  },
+  "travel_problems.carry_on": {
+    "text": "el bagajı",
+    "alt": ["kabin bagajı"]
+  },
+  "travel_problems.check_in": {
+    "text": "check-in yapmak",
+    "alt": ["giriş yapmak"]
+  },
+  "travel_problems.check_out": {
+    "text": "otelden ayrılmak",
+    "alt": ["çıkış yapmak"]
+  },
+  "travel_problems.aisle_seat": {
+    "text": "koridor koltuğu"
+  },
+  "travel_problems.window_seat": {
+    "text": "pencere kenarı koltuğu"
+  },
+  "travel_problems.jet_lag": {
+    "text": "jet lag",
+    "alt": ["saat farkı yorgunluğu"]
+  },
+  "travel_problems.seasick": {
+    "text": "deniz tutmuş"
+  },
+  "travel_problems.turbulence": {
+    "text": "türbülans"
+  },
+  "travel_problems.emergency_exit": {
+    "text": "acil çıkış"
+  },
+  "travel_problems.security_check": {
+    "text": "güvenlik kontrolü"
+  },
+  "travel_problems.customs_officer": {
+    "text": "gümrük memuru"
+  },
+  "travel_problems.travel_insurance": {
+    "text": "seyahat sigortası"
+  },
+  "travel_problems.hostel": {
+    "text": "hostel",
+    "alt": ["pansiyon"]
+  },
+  "travel_problems.guesthouse": {
+    "text": "pansiyon",
+    "alt": ["misafirhane"]
+  },
+  "travel_problems.resort": {
+    "text": "tatil köyü",
+    "alt": ["tatil beldesi"]
+  },
+  "travel_problems.single_room": {
+    "text": "tek kişilik oda"
+  },
+  "travel_problems.double_room": {
+    "text": "çift kişilik oda"
+  },
+  "travel_problems.vacancy": {
+    "text": "boş oda"
+  },
+  "travel_problems.half_board": {
+    "text": "yarım pansiyon"
+  },
+  "travel_problems.sightseeing": {
+    "text": "gezi",
+    "alt": ["şehir turu"]
+  },
+  "travel_problems.landmark": {
+    "text": "simge yapı",
+    "alt": ["önemli yapı"]
+  },
+  "travel_problems.off_season": {
+    "text": "sezon dışı",
+    "alt": ["düşük sezon"]
+  },
+  "travel_problems.peak_season": {
+    "text": "yüksek sezon"
+  },
+  "travel_problems.stranded": {
+    "text": "mahsur",
+    "alt": ["mahsur kalmış"]
+  },
+  "travel_problems.breakdown": {
+    "text": "arıza"
+  },
+  "travel_problems.flat_tire": {
+    "text": "patlak lastik"
+  },
+  "travel_problems.detour": {
+    "text": "dolambaçlı yol",
+    "alt": ["servis yolu"]
+  },
+  "travel_problems.toll": {
+    "text": "geçiş ücreti"
+  },
+  "travel_problems.rental_car": {
+    "text": "kiralık araba"
+  },
+  "travel_problems.hitchhike": {
+    "text": "otostop çekmek"
+  },
+  "travel_problems.set_off": {
+    "text": "yola çıkmak"
+  },
+  "travel_problems.get_lost": {
+    "text": "kaybolmak"
+  },
+  "travel_problems.ripped_off": {
+    "text": "kazıklanmış"
+  },
+  "crime_safety.burglar": {
+    "text": "hırsız",
+    "alt": ["ev hırsızı"]
+  },
+  "crime_safety.burglary": {
+    "text": "ev soygunu",
+    "alt": ["hırsızlık"]
+  },
+  "crime_safety.robbery": {
+    "text": "soygun"
+  },
+  "crime_safety.rob": {
+    "text": "soymak"
+  },
+  "crime_safety.murder": {
+    "text": "cinayet"
+  },
+  "crime_safety.murderer": {
+    "text": "katil"
+  },
+  "crime_safety.suspect": {
+    "text": "şüpheli"
+  },
+  "crime_safety.fingerprint": {
+    "text": "parmak izi"
+  },
+  "kid_books_stories.clue": {
+    "text": "ipucu"
+  },
+  "crime_safety.security_camera": {
+    "text": "güvenlik kamerası"
+  },
+  "crime_safety.alarm": {
+    "text": "alarm"
+  },
+  "crime_safety.investigate": {
+    "text": "soruşturmak",
+    "alt": ["araştırmak"]
+  },
+  "crime_safety.investigation": {
+    "text": "soruşturma"
+  },
+  "crime_safety.accuse": {
+    "text": "suçlamak"
+  },
+  "crime_safety.confess": {
+    "text": "itiraf etmek"
+  },
+  "crime_safety.deny": {
+    "text": "inkâr etmek",
+    "alt": ["inkar etmek"]
+  },
+  "crime_safety.sentence": {
+    "text": "ceza",
+    "alt": ["mahkûmiyet"]
+  },
+  "crime_safety.fine": {
+    "text": "para cezası"
+  },
+  "crime_safety.jail": {
+    "text": "hapishane",
+    "alt": ["cezaevi"]
+  },
+  "crime_safety.weapon": {
+    "text": "silah"
+  },
+  "crime_safety.gun": {
+    "text": "tabanca",
+    "alt": ["silah"]
+  },
+  "crime_safety.shoot": {
+    "text": "ateş etmek",
+    "alt": ["vurmak"]
+  },
+  "crime_safety.attack": {
+    "text": "saldırmak"
+  },
+  "crime_safety.threaten": {
+    "text": "tehdit etmek"
+  },
+  "crime_safety.kidnap": {
+    "text": "kaçırmak"
+  },
+  "crime_safety.blackmail": {
+    "text": "şantaj"
+  },
+  "crime_safety.fraud": {
+    "text": "dolandırıcılık"
+  },
+  "crime_safety.scam": {
+    "text": "dolandırıcılık tuzağı",
+    "alt": ["dolandırıcılık"]
+  },
+  "crime_safety.con_artist": {
+    "text": "dolandırıcı"
+  },
+  "crime_safety.pickpocket": {
+    "text": "yankesici"
+  },
+  "crime_safety.shoplifting": {
+    "text": "mağaza hırsızlığı"
+  },
+  "crime_safety.vandalism": {
+    "text": "vandallık",
+    "alt": ["vandalizm"]
+  },
+  "crime_safety.smuggling": {
+    "text": "kaçakçılık"
+  },
+  "crime_safety.break_into": {
+    "text": "zorla girmek"
+  },
+  "crime_safety.get_away_with": {
+    "text": "paçayı kurtarmak",
+    "alt": ["yanına kâr kalmak"]
+  },
+  "crime_safety.turn_yourself_in": {
+    "text": "teslim olmak"
+  },
+  "crime_safety.bulletproof": {
+    "text": "kurşungeçirmez"
+  },
+  "crime_safety.self_defense": {
+    "text": "meşru müdafaa",
+    "alt": ["öz savunma"]
+  },
+  "crime_safety.warn": {
+    "text": "uyarmak"
+  },
+  "crime_safety.warning": {
+    "text": "uyarı"
+  },
+  "personality.personality": {
+    "text": "kişilik"
+  },
+  "personality.characteristic": {
+    "text": "özellik"
+  },
+  "personality.confidence": {
+    "text": "özgüven",
+    "alt": ["güven"]
+  },
+  "personality.courage": {
+    "text": "cesaret"
+  },
+  "personality.courageous": {
+    "text": "cesur"
+  },
+  "personality.shyness": {
+    "text": "utangaçlık"
+  },
+  "personality.patience": {
+    "text": "sabır"
+  },
+  "personality.honesty": {
+    "text": "dürüstlük"
+  },
+  "personality.kindness": {
+    "text": "nezaket",
+    "alt": ["iyilik"]
+  },
+  "personality.curiosity": {
+    "text": "merak"
+  },
+  "personality.optimistic": {
+    "text": "iyimser"
+  },
+  "personality.pessimistic": {
+    "text": "karamsar",
+    "alt": ["kötümser"]
+  },
+  "personality.realistic": {
+    "text": "gerçekçi"
+  },
+  "personality.sociable": {
+    "text": "sosyal",
+    "alt": ["girişken"]
+  },
+  "personality.outgoing": {
+    "text": "dışa dönük"
+  },
+  "personality.introverted": {
+    "text": "içe dönük"
+  },
+  "personality.talkative": {
+    "text": "konuşkan"
+  },
+  "personality.moody": {
+    "text": "huysuz",
+    "alt": ["değişken ruh hâlli"]
+  },
+  "personality.greedy": {
+    "text": "açgözlü"
+  },
+  "personality.ungrateful": {
+    "text": "nankör"
+  },
+  "personality.mature": {
+    "text": "olgun"
+  },
+  "personality.immature": {
+    "text": "olgunlaşmamış",
+    "alt": ["çocukça davranan"]
+  },
+  "personality.responsible": {
+    "text": "sorumluluk sahibi",
+    "alt": ["sorumlu"]
+  },
+  "personality.irresponsible": {
+    "text": "sorumsuz"
+  },
+  "personality.organized": {
+    "text": "düzenli",
+    "alt": ["planlı"]
+  },
+  "personality.disorganized": {
+    "text": "dağınık",
+    "alt": ["düzensiz"]
+  },
+  "personality.punctual": {
+    "text": "dakik"
+  },
+  "personality.absent_minded": {
+    "text": "dalgın",
+    "alt": ["unutkan"]
+  },
+  "personality.determined": {
+    "text": "kararlı",
+    "alt": ["azimli"]
+  },
+  "personality.indecisive": {
+    "text": "kararsız"
+  },
+  "personality.sensitive": {
+    "text": "hassas",
+    "alt": ["duyarlı"]
+  },
+  "personality.insensitive": {
+    "text": "duyarsız"
+  },
+  "personality.tolerant": {
+    "text": "hoşgörülü"
+  },
+  "personality.strict": {
+    "text": "katı",
+    "alt": ["sert"]
+  },
+  "personality.modest": {
+    "text": "mütevazı"
+  },
+  "personality.vain": {
+    "text": "kibirli",
+    "alt": ["kendini beğenmiş"]
+  },
+  "personality.cheeky": {
+    "text": "arsız",
+    "alt": ["yüzsüz"]
+  },
+  "personality.charming": {
+    "text": "çekici",
+    "alt": ["cana yakın"]
+  },
+  "personality.annoying": {
+    "text": "sinir bozucu"
+  },
+  "personality.trustworthy": {
+    "text": "güvenilir"
+  },
+  "phrasal_verbs_1.look_up": {
+    "text": "aramak",
+    "alt": ["sözlükte aramak"]
+  },
+  "phrasal_verbs_1.look_out": {
+    "text": "dikkat etmek"
+  },
+  "phrasal_verbs_1.look_around": {
+    "text": "etrafa bakmak",
+    "alt": ["gezinmek"]
+  },
+  "phrasal_verbs_1.give_up": {
+    "text": "vazgeçmek",
+    "alt": ["bırakmak"]
+  },
+  "phrasal_verbs_1.give_away": {
+    "text": "bedava vermek",
+    "alt": ["ele vermek"]
+  },
+  "kid_friends_games.give_back": {
+    "text": "geri vermek"
+  },
+  "phrasal_verbs_1.put_away": {
+    "text": "yerine koymak",
+    "alt": ["kaldırmak"]
+  },
+  "phrasal_verbs_1.put_down": {
+    "text": "yere bırakmak",
+    "alt": ["indirmek"]
+  },
+  "phrasal_verbs_1.go_on": {
+    "text": "devam etmek"
+  },
+  "phrasal_verbs_1.go_over": {
+    "text": "gözden geçirmek"
+  },
+  "phrasal_verbs_1.go_off": {
+    "text": "çalmak",
+    "alt": ["bozulmak"]
+  },
+  "phrasal_verbs_1.go_back": {
+    "text": "geri dönmek"
+  },
+  "phrasal_verbs_1.come_along": {
+    "text": "birlikte gelmek"
+  },
+  "phrasal_verbs_1.come_from": {
+    "text": "-den gelmek",
+    "alt": ["-li olmak"]
+  },
+  "phrasal_verbs_1.come_out": {
+    "text": "ortaya çıkmak",
+    "alt": ["yayımlanmak"]
+  },
+  "phrasal_verbs_1.turn_up": {
+    "text": "çıkagelmek",
+    "alt": ["sesini açmak"]
+  },
+  "kid_actions_2.turn_around": {
+    "text": "arkasını dönmek"
+  },
+  "phrasal_verbs_1.turn_into": {
+    "text": "dönüşmek"
+  },
+  "phrasal_verbs_1.take_out": {
+    "text": "dışarı çıkarmak"
+  },
+  "phrasal_verbs_1.take_back": {
+    "text": "geri götürmek",
+    "alt": ["geri almak"]
+  },
+  "phrasal_verbs_1.take_after": {
+    "text": "benzemek",
+    "alt": ["çekmek"]
+  },
+  "phrasal_verbs_1.take_off": {
+    "text": "havalanmak",
+    "alt": ["çıkarmak"]
+  },
+  "phrasal_verbs_1.pick_out": {
+    "text": "seçmek"
+  },
+  "phrasal_verbs_1.set_up": {
+    "text": "kurmak"
+  },
+  "phrasal_verbs_1.cut_off": {
+    "text": "kesmek"
+  },
+  "phrasal_verbs_1.break_down": {
+    "text": "bozulmak",
+    "alt": ["arızalanmak"]
+  },
+  "phrasal_verbs_1.break_up": {
+    "text": "ayrılmak"
+  },
+  "phrasal_verbs_1.cheer_up": {
+    "text": "neşelenmek",
+    "alt": ["neşelendirmek"]
+  },
+  "phrasal_verbs_1.clean_up": {
+    "text": "temizlemek",
+    "alt": ["toplamak"]
+  },
+  "phrasal_verbs_1.eat_out": {
+    "text": "dışarıda yemek yemek"
+  },
+  "phrasal_verbs_1.fall_over": {
+    "text": "düşmek",
+    "alt": ["devrilmek"]
+  },
+  "phrasal_verbs_1.fill_up": {
+    "text": "doldurmak"
+  },
+  "phrasal_verbs_1.find_out": {
+    "text": "öğrenmek",
+    "alt": ["ortaya çıkarmak"]
+  },
+  "phrasal_verbs_1.hand_in": {
+    "text": "teslim etmek"
+  },
+  "phrasal_verbs_1.hand_out": {
+    "text": "dağıtmak"
+  },
+  "kid_friends_games.hang_out": {
+    "text": "takılmak",
+    "alt": ["vakit geçirmek"]
+  },
+  "phrasal_verbs_1.hurry_up": {
+    "text": "acele etmek"
+  },
+  "phrasal_verbs_1.knock_down": {
+    "text": "devirmek",
+    "alt": ["yıkmak"]
+  },
+  "phrasal_verbs_1.leave_out": {
+    "text": "dışarıda bırakmak",
+    "alt": ["atlamak"]
+  },
+  "phrasal_verbs_1.let_in": {
+    "text": "içeri almak"
+  },
+  "nature_science.eclipse": {
+    "text": "tutulma"
+  },
+  "kid_science.atom": {
+    "text": "atom"
+  },
+  "kid_science.cell": {
+    "text": "hücre"
+  },
+  "nature_science.gene": {
+    "text": "gen"
+  },
+  "kid_science.liquid": {
+    "text": "sıvı"
+  },
+  "kid_science.solid": {
+    "text": "katı"
+  },
+  "nature_science.pressure": {
+    "text": "basınç"
+  },
+  "kid_science.magnet": {
+    "text": "mıknatıs"
+  },
+  "kid_science.chemical": {
+    "text": "kimyasal",
+    "alt": ["kimyasal madde"]
+  },
+  "nature_science.chemistry": {
+    "text": "kimya"
+  },
+  "nature_science.physics": {
+    "text": "fizik"
+  },
+  "nature_science.biology": {
+    "text": "biyoloji"
+  },
+  "kid_science.fossil": {
+    "text": "fosil"
+  },
+  "nature_science.evolution": {
+    "text": "evrim"
+  },
+  "kid_science.mammal": {
+    "text": "memeli"
+  },
+  "kid_science.reptile": {
+    "text": "sürüngen"
+  },
+  "kid_science.predator": {
+    "text": "yırtıcı",
+    "alt": ["avcı"]
+  },
+  "kid_science.prey": {
+    "text": "av"
+  },
+  "kid_environment.habitat": {
+    "text": "yaşam alanı",
+    "alt": ["doğal yaşam alanı"]
+  },
+  "nature_science.erosion": {
+    "text": "erozyon"
+  },
+  "nature_science.eruption": {
+    "text": "yanardağ patlaması",
+    "alt": ["patlama"]
+  },
+  "kid_science.lava": {
+    "text": "lav"
+  },
+  "nature_science.hurricane": {
+    "text": "kasırga"
+  },
+  "nature_science.tornado": {
+    "text": "hortum"
+  },
+  "nature_science.avalanche": {
+    "text": "çığ"
+  },
+  "nature_science.humidity": {
+    "text": "nem"
+  },
+  "nature_science.frost": {
+    "text": "don",
+    "alt": ["kırağı"]
+  },
+  "kid_world_countries.equator": {
+    "text": "ekvator"
+  },
+  "nature_science.hemisphere": {
+    "text": "yarım küre",
+    "alt": ["yarımküre"]
+  },
+  "kid_science.result": {
+    "text": "sonuç"
+  },
+  "office_life.desk_job": {
+    "text": "masa başı iş"
+  },
+  "office_life.paperwork": {
+    "text": "evrak işi"
+  },
+  "office_life.spreadsheet": {
+    "text": "elektronik tablo",
+    "alt": ["hesap tablosu"]
+  },
+  "office_life.photocopy": {
+    "text": "fotokopi"
+  },
+  "kid_school_2.stapler": {
+    "text": "zımba"
+  },
+  "kid_school_2.folder": {
+    "text": "dosya",
+    "alt": ["klasör"]
+  },
+  "office_life.reply": {
+    "text": "yanıtlamak",
+    "alt": ["cevap vermek"]
+  },
+  "office_life.forward": {
+    "text": "iletmek",
+    "alt": ["yönlendirmek"]
+  },
+  "office_life.arrange": {
+    "text": "ayarlamak",
+    "alt": ["düzenlemek"]
+  },
+  "office_life.assist": {
+    "text": "yardım etmek"
+  },
+  "office_life.assistant": {
+    "text": "asistan",
+    "alt": ["yardımcı"]
+  },
+  "office_life.receptionist": {
+    "text": "resepsiyonist",
+    "alt": ["danışma görevlisi"]
+  },
+  "office_life.co_worker": {
+    "text": "iş arkadaşı"
+  },
+  "office_life.team_leader": {
+    "text": "ekip lideri",
+    "alt": ["takım lideri"]
+  },
+  "office_life.human_resources": {
+    "text": "insan kaynakları"
+  },
+  "office_life.reception": {
+    "text": "danışma",
+    "alt": ["resepsiyon"]
+  },
+  "office_life.business_trip": {
+    "text": "iş seyahati"
+  },
+  "office_life.business_card": {
+    "text": "kartvizit"
+  },
+  "office_life.conference": {
+    "text": "konferans"
+  },
+  "office_life.client": {
+    "text": "müşteri"
+  },
+  "office_life.invoice": {
+    "text": "fatura"
+  },
+  "office_life.suggestion": {
+    "text": "öneri"
+  },
+  "office_life.solution": {
+    "text": "çözüm"
+  },
+  "kid_books_stories.solve": {
+    "text": "çözmek"
+  },
+  "office_life.target": {
+    "text": "hedef"
+  },
+  "office_life.success": {
+    "text": "başarı"
+  },
+  "office_life.successful": {
+    "text": "başarılı"
+  },
+  "office_life.failure": {
+    "text": "başarısızlık"
+  },
+  "office_life.break_room": {
+    "text": "dinlenme odası",
+    "alt": ["mola odası"]
+  },
+  "office_life.lunch_break": {
+    "text": "öğle molası"
+  },
+  "office_life.day_off": {
+    "text": "izin günü"
+  },
+  "office_life.sick_leave": {
+    "text": "hastalık izni"
+  },
+  "office_life.paid_leave": {
+    "text": "ücretli izin"
+  },
+  "office_life.maternity_leave": {
+    "text": "doğum izni"
+  },
+  "office_life.pay_raise": {
+    "text": "maaş zammı",
+    "alt": ["zam"]
+  },
+  "office_life.bonus": {
+    "text": "prim",
+    "alt": ["ikramiye"]
+  },
+  "office_life.night_shift": {
+    "text": "gece vardiyası"
+  },
+  "office_life.working_hours": {
+    "text": "çalışma saatleri",
+    "alt": ["mesai saatleri"]
+  },
+  "office_life.flexible_hours": {
+    "text": "esnek çalışma saatleri"
+  },
+  "office_life.freelancer": {
+    "text": "serbest çalışan"
+  },
+  "sports_fitness.athlete": {
+    "text": "sporcu",
+    "alt": ["atlet"]
+  },
+  "sports_fitness.opponent": {
+    "text": "rakip"
+  },
+  "sports_fitness.tournament": {
+    "text": "turnuva"
+  },
+  "sports_fitness.league": {
+    "text": "lig"
+  },
+  "sports_fitness.championship": {
+    "text": "şampiyona"
+  },
+  "sports_fitness.final": {
+    "text": "final"
+  },
+  "sports_fitness.defeat": {
+    "text": "yenilgi",
+    "alt": ["mağlubiyet"]
+  },
+  "sports_fitness.victory": {
+    "text": "zafer",
+    "alt": ["galibiyet"]
+  },
+  "sports_fitness.record": {
+    "text": "rekor"
+  },
+  "sports_fitness.penalty": {
+    "text": "penaltı",
+    "alt": ["ceza"]
+  },
+  "sports_fitness.foul": {
+    "text": "faul"
+  },
+  "sports_fitness.offside": {
+    "text": "ofsayt"
+  },
+  "sports_fitness.substitute": {
+    "text": "yedek oyuncu"
+  },
+  "sports_fitness.halftime": {
+    "text": "devre arası"
+  },
+  "sports_fitness.extra_time": {
+    "text": "uzatma",
+    "alt": ["uzatma dakikaları"]
+  },
+  "sports_fitness.spectator": {
+    "text": "seyirci"
+  },
+  "sports_fitness.crowd": {
+    "text": "kalabalık",
+    "alt": ["seyirci"]
+  },
+  "sports_fitness.cheer": {
+    "text": "tezahürat yapmak"
+  },
+  "sports_fitness.training_session": {
+    "text": "antrenman"
+  },
+  "sports_fitness.personal_trainer": {
+    "text": "özel antrenör",
+    "alt": ["kişisel antrenör"]
+  },
+  "sports_fitness.gym_membership": {
+    "text": "spor salonu üyeliği"
+  },
+  "sports_fitness.stretch": {
+    "text": "esneme hareketi yapmak",
+    "alt": ["gerinmek"]
+  },
+  "sports_fitness.push_up": {
+    "text": "şınav"
+  },
+  "sports_fitness.sit_up": {
+    "text": "mekik"
+  },
+  "sports_fitness.weightlifting": {
+    "text": "halter",
+    "alt": ["ağırlık kaldırma"]
+  },
+  "sports_fitness.jogging": {
+    "text": "hafif koşu",
+    "alt": ["koşu"]
+  },
+  "sports_fitness.sprint": {
+    "text": "depar",
+    "alt": ["kısa mesafe koşusu"]
+  },
+  "sports_fitness.marathon": {
+    "text": "maraton"
+  },
+  "sports_fitness.treadmill": {
+    "text": "koşu bandı"
+  },
+  "sports_fitness.yoga": {
+    "text": "yoga"
+  },
+  "sports_fitness.martial_arts": {
+    "text": "dövüş sanatları"
+  },
+  "sports_fitness.fencing": {
+    "text": "eskrim"
+  },
+  "sports_fitness.rowing": {
+    "text": "kürek sporu",
+    "alt": ["kürek"]
+  },
+  "sports_fitness.stamina": {
+    "text": "dayanıklılık",
+    "alt": ["kondisyon"]
+  },
+  "sports_fitness.in_shape": {
+    "text": "formda"
+  },
+  "sports_fitness.out_of_shape": {
+    "text": "formsuz",
+    "alt": ["formdan düşmüş"]
+  },
+  "sports_fitness.lose_weight": {
+    "text": "kilo vermek"
+  },
+  "sports_fitness.gain_weight": {
+    "text": "kilo almak"
+  },
+  "sports_fitness.diet": {
+    "text": "diyet"
+  },
+  "sports_fitness.calorie": {
+    "text": "kalori"
+  },
+  "linking_2.despite": {
+    "text": "-e rağmen"
+  },
+  "linking_2.because_of": {
+    "text": "yüzünden"
+  },
+  "linking_2.due_to": {
+    "text": "nedeniyle",
+    "alt": ["-den dolayı"]
+  },
+  "linking_2.as_soon_as": {
+    "text": "-er -mez",
+    "alt": ["olur olmaz"]
+  },
+  "linking_2.unless": {
+    "text": "-medikçe",
+    "alt": ["-mezse"]
+  },
+  "linking_2.as_long_as": {
+    "text": "-dığı sürece"
+  },
+  "linking_2.in_case": {
+    "text": "-ması ihtimaline karşı",
+    "alt": ["belki diye"]
+  },
+  "linking_2.even_if": {
+    "text": "-se bile"
+  },
+  "linking_2.instead_of": {
+    "text": "yerine"
+  },
+  "linking_2.besides": {
+    "text": "ayrıca",
+    "alt": ["üstelik"]
+  },
+  "linking_2.in_addition": {
+    "text": "buna ek olarak",
+    "alt": ["ayrıca"]
+  },
+  "linking_2.as_well_as": {
+    "text": "-in yanı sıra",
+    "alt": ["hem de"]
+  },
+  "linking_2.except": {
+    "text": "hariç",
+    "alt": ["dışında"]
+  },
+  "linking_2.otherwise": {
+    "text": "aksi takdirde",
+    "alt": ["yoksa"]
+  },
+  "linking_2.as_a_result": {
+    "text": "sonuç olarak"
+  },
+  "linking_2.for_this_reason": {
+    "text": "bu nedenle",
+    "alt": ["bu sebeple"]
+  },
+  "linking_2.in_order_to": {
+    "text": "-mek için",
+    "alt": ["amacıyla"]
+  },
+  "linking_2.so_that": {
+    "text": "-sın diye",
+    "alt": ["böylece"]
+  },
+  "linking_2.meanwhile": {
+    "text": "bu arada"
+  },
+  "linking_2.eventually": {
+    "text": "sonunda",
+    "alt": ["en sonunda"]
+  },
+  "linking_2.immediately": {
+    "text": "hemen",
+    "alt": ["derhâl"]
+  },
+  "linking_2.gradually": {
+    "text": "yavaş yavaş",
+    "alt": ["giderek"]
+  },
+  "linking_2.occasionally": {
+    "text": "ara sıra",
+    "alt": ["bazen"]
+  },
+  "linking_2.frequently": {
+    "text": "sık sık",
+    "alt": ["sıklıkla"]
+  },
+  "linking_2.constantly": {
+    "text": "sürekli",
+    "alt": ["durmadan"]
+  },
+  "linking_2.lately": {
+    "text": "son zamanlarda"
+  },
+  "linking_2.nowadays": {
+    "text": "günümüzde",
+    "alt": ["bugünlerde"]
+  },
+  "linking_2.previously": {
+    "text": "daha önce",
+    "alt": ["önceden"]
+  },
+  "linking_2.at_first": {
+    "text": "ilk başta",
+    "alt": ["başta"]
+  },
+  "linking_2.in_the_meantime": {
+    "text": "bu süre içinde",
+    "alt": ["bu arada"]
+  },
+  "linking_2.from_now_on": {
+    "text": "bundan sonra",
+    "alt": ["artık"]
+  },
+  "linking_2.so_far": {
+    "text": "şimdiye kadar",
+    "alt": ["şu ana kadar"]
+  },
+  "linking_2.ever_since": {
+    "text": "o zamandan beri"
+  },
+  "linking_2.by_then": {
+    "text": "o zamana kadar"
+  },
+  "linking_2.at_the_same_time": {
+    "text": "aynı zamanda",
+    "alt": ["aynı anda"]
+  },
+  "linking_2.one_by_one": {
+    "text": "birer birer",
+    "alt": ["teker teker"]
+  },
+  "linking_2.on_purpose": {
+    "text": "kasten",
+    "alt": ["bilerek"]
+  },
+  "linking_2.by_accident": {
+    "text": "kazara",
+    "alt": ["yanlışlıkla"]
+  },
+  "linking_2.by_chance": {
+    "text": "tesadüfen",
+    "alt": ["şans eseri"]
+  },
+  "linking_2.as_if": {
+    "text": "sanki",
+    "alt": ["-mış gibi"]
+  },
+  "phrasal_verbs_2.account_for": {
+    "text": "açıklamak",
+    "alt": ["oluşturmak"]
+  },
+  "phrasal_verbs_2.back_out": {
+    "text": "vazgeçmek",
+    "alt": ["caymak"]
+  },
+  "phrasal_verbs_2.bail_out": {
+    "text": "kurtarmak",
+    "alt": ["finansal olarak kurtarmak"]
+  },
+  "phrasal_verbs_2.blow_over": {
+    "text": "yatışmak",
+    "alt": ["geçip gitmek"]
+  },
+  "phrasal_verbs_2.boil_down_to": {
+    "text": "-e indirgenmek",
+    "alt": ["özü şu olmak"]
+  },
+  "phrasal_verbs_2.break_out": {
+    "text": "patlak vermek",
+    "alt": ["çıkmak"]
+  },
+  "phrasal_verbs_2.brush_up_on": {
+    "text": "tazelemek",
+    "alt": ["bilgisini tazelemek"]
+  },
+  "phrasal_verbs_2.bump_into": {
+    "text": "rastlamak",
+    "alt": ["karşılaşmak"]
+  },
+  "phrasal_verbs_2.call_off": {
+    "text": "iptal etmek"
+  },
+  "phrasal_verbs_2.catch_on": {
+    "text": "tutulmak",
+    "alt": ["yaygınlaşmak"]
+  },
+  "phrasal_verbs_2.come_down_with": {
+    "text": "hastalanmak",
+    "alt": ["yakalanmak"]
+  },
+  "phrasal_verbs_2.count_on": {
+    "text": "güvenmek",
+    "alt": ["bel bağlamak"]
+  },
+  "phrasal_verbs_2.crack_down_on": {
+    "text": "sıkı önlem almak",
+    "alt": ["üstüne gitmek"]
+  },
+  "phrasal_verbs_2.cut_back_on": {
+    "text": "azaltmak",
+    "alt": ["kısmak"]
+  },
+  "phrasal_verbs_2.do_without": {
+    "text": "-sız idare etmek",
+    "alt": ["onsuz yapmak"]
+  },
+  "phrasal_verbs_2.drag_on": {
+    "text": "uzayıp gitmek",
+    "alt": ["uzamak"]
+  },
+  "phrasal_verbs_2.draw_up": {
+    "text": "hazırlamak",
+    "alt": ["kaleme almak"]
+  },
+  "phrasal_verbs_2.drop_by": {
+    "text": "uğramak"
+  },
+  "phrasal_verbs_2.fall_for": {
+    "text": "kanmak",
+    "alt": ["âşık olmak"]
+  },
+  "phrasal_verbs_2.fall_through": {
+    "text": "suya düşmek",
+    "alt": ["gerçekleşmemek"]
+  },
+  "phrasal_verbs_2.get_across": {
+    "text": "anlatabilmek",
+    "alt": ["aktarmak"]
+  },
+  "phrasal_verbs_2.get_around_to": {
+    "text": "fırsat bulup yapmak",
+    "alt": ["vakit bulmak"]
+  },
+  "phrasal_verbs_2.get_by": {
+    "text": "idare etmek",
+    "alt": ["geçinmek"]
+  },
+  "phrasal_verbs_2.go_ahead_with": {
+    "text": "sürdürmek",
+    "alt": ["uygulamaya koymak"]
+  },
+  "phrasal_verbs_2.grow_out_of": {
+    "text": "zamanla bırakmak",
+    "alt": ["büyüyüp vazgeçmek"]
+  },
+  "phrasal_verbs_2.iron_out": {
+    "text": "gidermek",
+    "alt": ["pürüzleri gidermek"]
+  },
+  "phrasal_verbs_2.keep_track_of": {
+    "text": "takip etmek",
+    "alt": ["kaydını tutmak"]
+  },
+  "phrasal_verbs_2.lay_off": {
+    "text": "işten çıkarmak"
+  },
+  "phrasal_verbs_2.leave_behind": {
+    "text": "geride bırakmak"
+  },
+  "phrasal_verbs_2.look_back_on": {
+    "text": "geçmişe dönüp bakmak",
+    "alt": ["hatırlamak"]
+  },
+  "phrasal_verbs_2.make_out": {
+    "text": "seçebilmek",
+    "alt": ["ayırt etmek"]
+  },
+  "phrasal_verbs_2.miss_out_on": {
+    "text": "kaçırmak",
+    "alt": ["fırsatı kaçırmak"]
+  },
+  "phrasal_verbs_2.open_up": {
+    "text": "içini dökmek",
+    "alt": ["açılmak"]
+  },
+  "phrasal_verbs_2.phase_out": {
+    "text": "aşamalı olarak kaldırmak"
+  },
+  "phrasal_verbs_2.play_down": {
+    "text": "önemsiz göstermek",
+    "alt": ["hafife almak"]
+  },
+  "phrasal_verbs_2.rule_out": {
+    "text": "elemek",
+    "alt": ["ihtimal dışı bırakmak"]
+  },
+  "phrasal_verbs_2.run_up_against": {
+    "text": "karşılaşmak",
+    "alt": ["toslamak"]
+  },
+  "phrasal_verbs_2.sign_up_for": {
+    "text": "kaydolmak",
+    "alt": ["yazılmak"]
+  },
+  "phrasal_verbs_2.single_out": {
+    "text": "ayrı tutmak",
+    "alt": ["tek tek seçmek"]
+  },
+  "phrasal_verbs_2.stand_for": {
+    "text": "anlamına gelmek",
+    "alt": ["temsil etmek"]
+  },
+  "psychology_mind.emotion": {
+    "text": "duygu"
+  },
+  "psychology_mind.emotional": {
+    "text": "duygusal"
+  },
+  "psychology_mind.mood": {
+    "text": "ruh hâli",
+    "alt": ["ruh hali"]
+  },
+  "psychology_mind.mood_swing": {
+    "text": "ruh hâli değişimi"
+  },
+  "psychology_mind.panic_attack": {
+    "text": "panik atak"
+  },
+  "psychology_mind.insomnia": {
+    "text": "uykusuzluk"
+  },
+  "psychology_mind.self_confidence": {
+    "text": "özgüven"
+  },
+  "psychology_mind.self_control": {
+    "text": "öz denetim",
+    "alt": ["irade"]
+  },
+  "psychology_mind.willpower": {
+    "text": "irade gücü",
+    "alt": ["irade"]
+  },
+  "psychology_mind.intuition": {
+    "text": "sezgi"
+  },
+  "psychology_mind.gut_feeling": {
+    "text": "içgüdü",
+    "alt": ["içine doğma"]
+  },
+  "psychology_mind.regret": {
+    "text": "pişman olmak"
+  },
+  "psychology_mind.guilt": {
+    "text": "suçluluk duygusu",
+    "alt": ["suçluluk"]
+  },
+  "psychology_mind.shame": {
+    "text": "utanç"
+  },
+  "psychology_mind.envy": {
+    "text": "kıskançlık",
+    "alt": ["haset"]
+  },
+  "psychology_mind.despair": {
+    "text": "çaresizlik",
+    "alt": ["umutsuzluk"]
+  },
+  "psychology_mind.relief": {
+    "text": "rahatlama",
+    "alt": ["ferahlama"]
+  },
+  "psychology_mind.frustration": {
+    "text": "hayal kırıklığı",
+    "alt": ["hüsran"]
+  },
+  "psychology_mind.frustrated": {
+    "text": "hüsrana uğramış",
+    "alt": ["bıkkın"]
+  },
+  "psychology_mind.irritated": {
+    "text": "sinirlenmiş",
+    "alt": ["rahatsız"]
+  },
+  "psychology_mind.furious": {
+    "text": "öfkeden deliye dönmüş",
+    "alt": ["çok öfkeli"]
+  },
+  "psychology_mind.terrified": {
+    "text": "dehşete kapılmış",
+    "alt": ["çok korkmuş"]
+  },
+  "psychology_mind.astonished": {
+    "text": "hayrete düşmüş",
+    "alt": ["çok şaşırmış"]
+  },
+  "psychology_mind.delighted": {
+    "text": "çok memnun",
+    "alt": ["çok sevinmiş"]
+  },
+  "psychology_mind.desperate": {
+    "text": "çaresiz"
+  },
+  "psychology_mind.homesick": {
+    "text": "vatan hasreti çeken",
+    "alt": ["evini özlemiş"]
+  },
+  "psychology_mind.ashamed": {
+    "text": "utanmış",
+    "alt": ["mahcup"]
+  },
+  "psychology_mind.suspicion": {
+    "text": "şüphe",
+    "alt": ["kuşku"]
+  },
+  "psychology_mind.instinctively": {
+    "text": "içgüdüsel olarak"
+  },
+  "psychology_mind.therapist": {
+    "text": "terapist"
+  },
+  "psychology_mind.therapy": {
+    "text": "terapi"
+  },
+  "psychology_mind.counseling": {
+    "text": "danışmanlık",
+    "alt": ["psikolojik destek"]
+  },
+  "psychology_mind.mindfulness": {
+    "text": "bilinçli farkındalık"
+  },
+  "psychology_mind.meditation": {
+    "text": "meditasyon"
+  },
+  "psychology_mind.long_term_memory": {
+    "text": "uzun süreli bellek"
+  },
+  "psychology_mind.memory_loss": {
+    "text": "hafıza kaybı"
+  },
+  "psychology_mind.habit": {
+    "text": "alışkanlık"
+  },
+  "psychology_mind.addiction": {
+    "text": "bağımlılık"
+  },
+  "psychology_mind.temptation": {
+    "text": "ayartma",
+    "alt": ["baştan çıkarma"]
+  },
+  "psychology_mind.distraction": {
+    "text": "dikkat dağıtıcı şey",
+    "alt": ["dikkat dağınıklığı"]
+  },
+  "society_issues.immigrant": {
+    "text": "göçmen"
+  },
+  "society_issues.immigration": {
+    "text": "göç",
+    "alt": ["göçmenlik"]
+  },
+  "society_issues.refugee": {
+    "text": "mülteci"
+  },
+  "society_issues.asylum": {
+    "text": "sığınma",
+    "alt": ["iltica"]
+  },
+  "society_issues.racism": {
+    "text": "ırkçılık"
+  },
+  "society_issues.gender_equality": {
+    "text": "cinsiyet eşitliği"
+  },
+  "society_issues.social_class": {
+    "text": "toplumsal sınıf",
+    "alt": ["sosyal sınıf"]
+  },
+  "society_issues.middle_class": {
+    "text": "orta sınıf"
+  },
+  "society_issues.gap_between_rich_and_poor": {
+    "text": "zenginle yoksul arasındaki uçurum"
+  },
+  "society_issues.homelessness": {
+    "text": "evsizlik"
+  },
+  "society_issues.charity": {
+    "text": "hayır kurumu",
+    "alt": ["hayır işi"]
+  },
+  "society_issues.donate": {
+    "text": "bağışlamak"
+  },
+  "society_issues.donation": {
+    "text": "bağış"
+  },
+  "society_issues.fundraising": {
+    "text": "bağış toplama"
+  },
+  "society_issues.community": {
+    "text": "topluluk",
+    "alt": ["toplum"]
+  },
+  "society_issues.protest": {
+    "text": "protesto"
+  },
+  "society_issues.demonstration": {
+    "text": "gösteri",
+    "alt": ["yürüyüş"]
+  },
+  "society_issues.petition": {
+    "text": "dilekçe",
+    "alt": ["imza kampanyası"]
+  },
+  "society_issues.campaign": {
+    "text": "kampanya"
+  },
+  "society_issues.activist": {
+    "text": "aktivist",
+    "alt": ["eylemci"]
+  },
+  "society_issues.strike": {
+    "text": "grev"
+  },
+  "society_issues.labor_union": {
+    "text": "sendika"
+  },
+  "society_issues.child_labor": {
+    "text": "çocuk işçiliği"
+  },
+  "society_issues.human_trafficking": {
+    "text": "insan kaçakçılığı",
+    "alt": ["insan ticareti"]
+  },
+  "society_issues.aging_population": {
+    "text": "yaşlanan nüfus"
+  },
+  "society_issues.birth_rate": {
+    "text": "doğum oranı"
+  },
+  "society_issues.life_expectancy": {
+    "text": "ortalama yaşam süresi",
+    "alt": ["beklenen yaşam süresi"]
+  },
+  "society_issues.urbanization": {
+    "text": "kentleşme"
+  },
+  "society_issues.overpopulation": {
+    "text": "aşırı nüfus"
+  },
+  "society_issues.standard_of_living": {
+    "text": "yaşam standardı"
+  },
+  "society_issues.quality_of_life": {
+    "text": "yaşam kalitesi"
+  },
+  "society_issues.social_security": {
+    "text": "sosyal güvenlik"
+  },
+  "society_issues.public_opinion": {
+    "text": "kamuoyu"
+  },
+  "society_issues.freedom_of_speech": {
+    "text": "ifade özgürlüğü",
+    "alt": ["konuşma özgürlüğü"]
+  },
+  "society_issues.censorship": {
+    "text": "sansür"
+  },
+  "society_issues.bullying": {
+    "text": "zorbalık",
+    "alt": ["akran zorbalığı"]
+  },
+  "society_issues.domestic_violence": {
+    "text": "aile içi şiddet"
+  },
+  "society_issues.raise_awareness": {
+    "text": "farkındalık yaratmak",
+    "alt": ["bilinçlendirmek"]
+  },
+  "society_issues.speak_up": {
+    "text": "sesini yükseltmek",
+    "alt": ["düşüncesini söylemek"]
+  },
+  "society_issues.look_down_on": {
+    "text": "küçümsemek",
+    "alt": ["hor görmek"]
+  },
+  "numbers_trends.trend": {
+    "text": "eğilim",
+    "alt": ["trend"]
+  },
+  "numbers_trends.graph": {
+    "text": "grafik"
+  },
+  "numbers_trends.chart": {
+    "text": "çizelge",
+    "alt": ["grafik"]
+  },
+  "numbers_trends.survey": {
+    "text": "anket"
+  },
+  "numbers_trends.statistics": {
+    "text": "istatistik"
+  },
+  "numbers_trends.average": {
+    "text": "ortalama"
+  },
+  "numbers_trends.percentage": {
+    "text": "yüzde",
+    "alt": ["yüzdelik oran"]
+  },
+  "numbers_trends.proportion": {
+    "text": "oran"
+  },
+  "numbers_trends.figure": {
+    "text": "rakam",
+    "alt": ["sayı"]
+  },
+  "numbers_trends.estimate": {
+    "text": "tahmin etmek"
+  },
+  "numbers_trends.approximately": {
+    "text": "yaklaşık olarak",
+    "alt": ["yaklaşık"]
+  },
+  "numbers_trends.roughly": {
+    "text": "aşağı yukarı",
+    "alt": ["kabaca"]
+  },
+  "numbers_trends.rise": {
+    "text": "yükselmek",
+    "alt": ["artmak"]
+  },
+  "numbers_trends.decline": {
+    "text": "azalmak",
+    "alt": ["gerilemek"]
+  },
+  "numbers_trends.decrease": {
+    "text": "azalma",
+    "alt": ["azalmak"]
+  },
+  "numbers_trends.fluctuate": {
+    "text": "dalgalanmak"
+  },
+  "numbers_trends.remain_stable": {
+    "text": "sabit kalmak"
+  },
+  "numbers_trends.halve": {
+    "text": "yarıya inmek",
+    "alt": ["yarıya indirmek"]
+  },
+  "numbers_trends.exceed": {
+    "text": "aşmak"
+  },
+  "numbers_trends.sharply": {
+    "text": "keskin biçimde",
+    "alt": ["hızla"]
+  },
+  "numbers_trends.steadily": {
+    "text": "istikrarlı biçimde",
+    "alt": ["düzenli olarak"]
+  },
+  "numbers_trends.significant": {
+    "text": "önemli",
+    "alt": ["kayda değer"]
+  },
+  "numbers_trends.significantly": {
+    "text": "önemli ölçüde"
+  },
+  "numbers_trends.dramatic": {
+    "text": "çarpıcı",
+    "alt": ["ani"]
+  },
+  "numbers_trends.slight": {
+    "text": "hafif",
+    "alt": ["küçük"]
+  },
+  "numbers_trends.forecast": {
+    "text": "öngörü",
+    "alt": ["tahmin"]
+  },
+  "numbers_trends.growth": {
+    "text": "büyüme"
+  },
+  "numbers_trends.long_term": {
+    "text": "uzun vadeli"
+  },
+  "numbers_trends.short_term": {
+    "text": "kısa vadeli"
+  },
+  "numbers_trends.compared_with": {
+    "text": "-e kıyasla",
+    "alt": ["ile karşılaştırıldığında"]
+  },
+  "numbers_trends.according_to": {
+    "text": "-e göre"
+  },
+  "numbers_trends.on_average": {
+    "text": "ortalama olarak"
+  },
+  "numbers_trends.in_total": {
+    "text": "toplamda"
+  },
+  "numbers_trends.range": {
+    "text": "aralık"
+  },
+  "numbers_trends.range_from": {
+    "text": "-den -e değişmek"
+  },
+  "numbers_trends.respondent": {
+    "text": "katılımcı",
+    "alt": ["yanıtlayan"]
+  },
+  "numbers_trends.accurate": {
+    "text": "doğru",
+    "alt": ["kesin"]
+  },
+  "numbers_trends.misleading": {
+    "text": "yanıltıcı"
+  },
+  "numbers_trends.evenly": {
+    "text": "eşit olarak"
+  },
+  "numbers_trends.respectively": {
+    "text": "sırasıyla"
+  },
+  "arts_culture.contemporary": {
+    "text": "çağdaş"
+  },
+  "arts_culture.classical": {
+    "text": "klasik"
+  },
+  "arts_culture.abstract_art": {
+    "text": "soyut sanat"
+  },
+  "arts_culture.architecture": {
+    "text": "mimari",
+    "alt": ["mimarlık"]
+  },
+  "arts_culture.exhibit": {
+    "text": "sergilemek"
+  },
+  "arts_culture.performance": {
+    "text": "gösteri",
+    "alt": ["performans"]
+  },
+  "arts_culture.live_performance": {
+    "text": "canlı performans"
+  },
+  "arts_culture.stage_fright": {
+    "text": "sahne korkusu"
+  },
+  "arts_culture.leading_role": {
+    "text": "başrol"
+  },
+  "arts_culture.playwright": {
+    "text": "oyun yazarı"
+  },
+  "arts_culture.screenplay": {
+    "text": "senaryo",
+    "alt": ["film senaryosu"]
+  },
+  "arts_culture.soundtrack": {
+    "text": "film müziği"
+  },
+  "arts_culture.special_effects": {
+    "text": "özel efektler"
+  },
+  "arts_culture.blockbuster": {
+    "text": "gişe filmi",
+    "alt": ["gişe rekortmeni"]
+  },
+  "arts_culture.box_office_hit": {
+    "text": "gişe başarısı"
+  },
+  "arts_culture.flop": {
+    "text": "fiyasko"
+  },
+  "arts_culture.critical_acclaim": {
+    "text": "eleştirmenlerin övgüsü"
+  },
+  "arts_culture.rave_review": {
+    "text": "övgü dolu eleştiri"
+  },
+  "arts_culture.standing_ovation": {
+    "text": "ayakta alkış"
+  },
+  "arts_culture.premiere": {
+    "text": "gala",
+    "alt": ["ilk gösterim"]
+  },
+  "arts_culture.intermission": {
+    "text": "perde arası",
+    "alt": ["ara"]
+  },
+  "arts_culture.opening_night": {
+    "text": "açılış gecesi",
+    "alt": ["prömiyer"]
+  },
+  "arts_culture.spotlight": {
+    "text": "sahne ışığı",
+    "alt": ["spot ışığı"]
+  },
+  "arts_culture.auction": {
+    "text": "açık artırma",
+    "alt": ["müzayede"]
+  },
+  "arts_culture.collector": {
+    "text": "koleksiyoncu"
+  },
+  "arts_culture.antique": {
+    "text": "antika"
+  },
+  "arts_culture.heritage": {
+    "text": "miras",
+    "alt": ["kültürel miras"]
+  },
+  "arts_culture.folklore": {
+    "text": "folklor",
+    "alt": ["halk bilimi"]
+  },
+  "arts_culture.myth": {
+    "text": "efsane",
+    "alt": ["mit"]
+  },
+  "arts_culture.mythology": {
+    "text": "mitoloji"
+  },
+  "arts_culture.ancient": {
+    "text": "antik",
+    "alt": ["çok eski"]
+  },
+  "arts_culture.medieval": {
+    "text": "Orta Çağ'a ait",
+    "alt": ["ortaçağ"]
+  },
+  "arts_culture.archaeology": {
+    "text": "arkeoloji"
+  },
+  "arts_culture.excavation": {
+    "text": "kazı"
+  },
+  "arts_culture.ruins": {
+    "text": "harabe",
+    "alt": ["kalıntılar"]
+  },
+  "arts_culture.restore": {
+    "text": "restore etmek",
+    "alt": ["onarmak"]
+  },
+  "arts_culture.restoration": {
+    "text": "restorasyon"
+  },
+  "arts_culture.carve": {
+    "text": "oymak"
+  },
+  "arts_culture.weave": {
+    "text": "dokumak"
+  },
+  "arts_culture.handmade": {
+    "text": "el yapımı"
+  },
+  "food_industry.balanced_diet": {
+    "text": "dengeli beslenme"
+  },
+  "food_industry.processed_food": {
+    "text": "işlenmiş gıda"
+  },
+  "food_industry.fast_food": {
+    "text": "fast food",
+    "alt": ["hızlı yemek"]
+  },
+  "food_industry.ready_meal": {
+    "text": "hazır yemek"
+  },
+  "food_industry.additive": {
+    "text": "katkı maddesi"
+  },
+  "food_industry.preservative": {
+    "text": "koruyucu madde"
+  },
+  "food_industry.artificial_flavor": {
+    "text": "yapay aroma"
+  },
+  "food_industry.sweetener": {
+    "text": "tatlandırıcı"
+  },
+  "food_industry.carbohydrate": {
+    "text": "karbonhidrat"
+  },
+  "food_industry.fiber": {
+    "text": "lif"
+  },
+  "food_industry.saturated_fat": {
+    "text": "doymuş yağ"
+  },
+  "food_industry.cholesterol": {
+    "text": "kolesterol"
+  },
+  "kid_science.mineral": {
+    "text": "mineral"
+  },
+  "food_industry.iron_deficiency": {
+    "text": "demir eksikliği"
+  },
+  "food_industry.supplement": {
+    "text": "takviye",
+    "alt": ["besin takviyesi"]
+  },
+  "food_industry.metabolism": {
+    "text": "metabolizma"
+  },
+  "food_industry.digest": {
+    "text": "sindirmek"
+  },
+  "food_industry.digestion": {
+    "text": "sindirim"
+  },
+  "food_industry.intolerance": {
+    "text": "intolerans",
+    "alt": ["hassasiyet"]
+  },
+  "food_industry.lactose_free": {
+    "text": "laktozsuz"
+  },
+  "food_industry.vegan": {
+    "text": "vegan"
+  },
+  "food_industry.plant_based": {
+    "text": "bitkisel",
+    "alt": ["bitki bazlı"]
+  },
+  "food_industry.free_range": {
+    "text": "serbest gezen",
+    "alt": ["gezen"]
+  },
+  "food_industry.home_grown": {
+    "text": "evde yetiştirilmiş",
+    "alt": ["yerli"]
+  },
+  "food_industry.pesticide": {
+    "text": "tarım ilacı",
+    "alt": ["böcek ilacı"]
+  },
+  "food_industry.fertilizer": {
+    "text": "gübre"
+  },
+  "food_industry.livestock": {
+    "text": "çiftlik hayvanları",
+    "alt": ["besi hayvanları"]
+  },
+  "food_industry.crop": {
+    "text": "ekin",
+    "alt": ["mahsul"]
+  },
+  "food_industry.harvest": {
+    "text": "hasat"
+  },
+  "food_industry.orchard": {
+    "text": "meyve bahçesi"
+  },
+  "food_industry.vineyard": {
+    "text": "bağ",
+    "alt": ["üzüm bağı"]
+  },
+  "kid_garden.greenhouse": {
+    "text": "sera"
+  },
+  "food_industry.food_waste": {
+    "text": "gıda israfı"
+  },
+  "food_industry.expiry_date": {
+    "text": "son kullanma tarihi"
+  },
+  "food_industry.shelf_life": {
+    "text": "raf ömrü"
+  },
+  "food_industry.label": {
+    "text": "etiket"
+  },
+  "food_industry.nutritional_value": {
+    "text": "besin değeri"
+  },
+  "food_industry.serving": {
+    "text": "porsiyon",
+    "alt": ["servis"]
+  },
+  "food_industry.craving": {
+    "text": "aşerme",
+    "alt": ["canı çekme"]
+  },
+  "food_industry.appetite": {
+    "text": "iştah"
+  },
+  "adjectives_b2.astonishing": {
+    "text": "hayret verici",
+    "alt": ["şaşırtıcı"]
+  },
+  "adjectives_b2.breathtaking": {
+    "text": "nefes kesici"
+  },
+  "adjectives_b2.dreadful": {
+    "text": "berbat",
+    "alt": ["korkunç"]
+  },
+  "adjectives_b2.exceptional": {
+    "text": "olağanüstü",
+    "alt": ["istisnai"]
+  },
+  "adjectives_b2.fierce": {
+    "text": "şiddetli",
+    "alt": ["azılı"]
+  },
+  "adjectives_b2.genuine": {
+    "text": "gerçek",
+    "alt": ["samimi"]
+  },
+  "adjectives_b2.gorgeous": {
+    "text": "muhteşem",
+    "alt": ["çok güzel"]
+  },
+  "adjectives_b2.hilarious": {
+    "text": "çok komik",
+    "alt": ["gülmekten kırıp geçiren"]
+  },
+  "adjectives_b2.hostile": {
+    "text": "düşmanca",
+    "alt": ["düşman"]
+  },
+  "adjectives_b2.inadequate": {
+    "text": "yetersiz"
+  },
+  "adjectives_b2.inevitable": {
+    "text": "kaçınılmaz"
+  },
+  "adjectives_b2.inferior": {
+    "text": "aşağı",
+    "alt": ["daha düşük nitelikli"]
+  },
+  "adjectives_b2.superior": {
+    "text": "üstün"
+  },
+  "adjectives_b2.keen": {
+    "text": "istekli",
+    "alt": ["hevesli"]
+  },
+  "adjectives_b2.legitimate": {
+    "text": "meşru",
+    "alt": ["geçerli"]
+  },
+  "adjectives_b2.minor": {
+    "text": "önemsiz",
+    "alt": ["küçük"]
+  },
+  "adjectives_b2.major": {
+    "text": "büyük",
+    "alt": ["önemli"]
+  },
+  "adjectives_b2.neutral": {
+    "text": "tarafsız",
+    "alt": ["nötr"]
+  },
+  "adjectives_b2.odd": {
+    "text": "tuhaf",
+    "alt": ["garip"]
+  },
+  "adjectives_b2.persistent": {
+    "text": "ısrarcı",
+    "alt": ["inatçı"]
+  },
+  "adjectives_b2.profound": {
+    "text": "derin",
+    "alt": ["köklü"]
+  },
+  "adjectives_b2.reasonable": {
+    "text": "makul"
+  },
+  "adjectives_b2.remarkable": {
+    "text": "dikkat çekici",
+    "alt": ["kayda değer"]
+  },
+  "adjectives_b2.ridiculous": {
+    "text": "gülünç",
+    "alt": ["saçma"]
+  },
+  "adjectives_b2.rigid": {
+    "text": "katı",
+    "alt": ["esnemez"]
+  },
+  "adjectives_b2.rural": {
+    "text": "kırsal"
+  },
+  "adjectives_b2.urban": {
+    "text": "kentsel"
+  },
+  "adjectives_b2.severe": {
+    "text": "ağır",
+    "alt": ["ciddi"]
+  },
+  "adjectives_b2.spontaneous": {
+    "text": "anlık",
+    "alt": ["içinden geldiği gibi"]
+  },
+  "adjectives_b2.stable": {
+    "text": "istikrarlı",
+    "alt": ["sabit"]
+  },
+  "adjectives_b2.striking": {
+    "text": "çarpıcı"
+  },
+  "adjectives_b2.thorough": {
+    "text": "titiz",
+    "alt": ["kapsamlı"]
+  },
+  "adjectives_b2.tough": {
+    "text": "zorlu",
+    "alt": ["dayanıklı"]
+  },
+  "adjectives_b2.unbearable": {
+    "text": "dayanılmaz",
+    "alt": ["çekilmez"]
+  },
+  "adjectives_b2.unique": {
+    "text": "eşsiz",
+    "alt": ["benzersiz"]
+  },
+  "adjectives_b2.vague": {
+    "text": "belirsiz",
+    "alt": ["muğlak"]
+  },
+  "adjectives_b2.vast": {
+    "text": "uçsuz bucaksız",
+    "alt": ["engin"]
+  },
+  "adjectives_b2.vital": {
+    "text": "hayati",
+    "alt": ["çok önemli"]
+  },
+  "adjectives_b2.vivid": {
+    "text": "canlı",
+    "alt": ["capcanlı"]
+  },
+  "adjectives_b2.widespread": {
+    "text": "yaygın"
+  },
+  "verbs_b2.absorb": {
+    "text": "emmek",
+    "alt": ["özümsemek"]
+  },
+  "verbs_b2.accompany": {
+    "text": "eşlik etmek"
+  },
+  "verbs_b2.accumulate": {
+    "text": "biriktirmek",
+    "alt": ["birikmek"]
+  },
+  "verbs_b2.adapt": {
+    "text": "uyum sağlamak",
+    "alt": ["uyarlamak"]
+  },
+  "verbs_b2.adjust": {
+    "text": "ayarlamak",
+    "alt": ["alışmak"]
+  },
+  "verbs_b2.anticipate": {
+    "text": "önceden görmek",
+    "alt": ["beklemek"]
+  },
+  "verbs_b2.appeal_to": {
+    "text": "hitap etmek",
+    "alt": ["çekici gelmek"]
+  },
+  "verbs_b2.appoint": {
+    "text": "atamak",
+    "alt": ["tayin etmek"]
+  },
+  "verbs_b2.appreciate": {
+    "text": "takdir etmek",
+    "alt": ["minnettar olmak"]
+  },
+  "verbs_b2.assess": {
+    "text": "değerlendirmek"
+  },
+  "verbs_b2.assure": {
+    "text": "temin etmek",
+    "alt": ["güvence vermek"]
+  },
+  "verbs_b2.attract": {
+    "text": "çekmek",
+    "alt": ["cezbetmek"]
+  },
+  "verbs_b2.ban": {
+    "text": "yasaklamak"
+  },
+  "verbs_b2.boost": {
+    "text": "artırmak",
+    "alt": ["canlandırmak"]
+  },
+  "verbs_b2.clash": {
+    "text": "çatışmak",
+    "alt": ["uyuşmamak"]
+  },
+  "verbs_b2.combine": {
+    "text": "birleştirmek"
+  },
+  "verbs_b2.conclude": {
+    "text": "sonuca varmak",
+    "alt": ["sonuçlandırmak"]
+  },
+  "verbs_b2.confirm": {
+    "text": "onaylamak",
+    "alt": ["doğrulamak"]
+  },
+  "verbs_b2.confront": {
+    "text": "yüzleşmek",
+    "alt": ["karşı karşıya gelmek"]
+  },
+  "verbs_b2.consist_of": {
+    "text": "-den oluşmak"
+  },
+  "verbs_b2.contribute": {
+    "text": "katkıda bulunmak"
+  },
+  "verbs_b2.cooperate": {
+    "text": "iş birliği yapmak"
+  },
+  "verbs_b2.cope_with": {
+    "text": "baş etmek",
+    "alt": ["başa çıkmak"]
+  },
+  "verbs_b2.declare": {
+    "text": "ilan etmek",
+    "alt": ["beyan etmek"]
+  },
+  "verbs_b2.demonstrate": {
+    "text": "göstermek",
+    "alt": ["kanıtlamak"]
+  },
+  "verbs_b2.disrupt": {
+    "text": "aksatmak",
+    "alt": ["bozmak"]
+  },
+  "verbs_b2.distinguish": {
+    "text": "ayırt etmek"
+  },
+  "verbs_b2.distract": {
+    "text": "dikkatini dağıtmak"
+  },
+  "verbs_b2.distribute": {
+    "text": "dağıtmak"
+  },
+  "verbs_b2.eliminate": {
+    "text": "ortadan kaldırmak",
+    "alt": ["elemek"]
+  },
+  "verbs_b2.enable": {
+    "text": "olanak sağlamak",
+    "alt": ["mümkün kılmak"]
+  },
+  "verbs_b2.encourage": {
+    "text": "teşvik etmek",
+    "alt": ["cesaretlendirmek"]
+  },
+  "verbs_b2.discourage": {
+    "text": "cesaretini kırmak",
+    "alt": ["vazgeçirmek"]
+  },
+  "verbs_b2.ensure": {
+    "text": "garanti etmek",
+    "alt": ["sağlamak"]
+  },
+  "verbs_b2.establish": {
+    "text": "kurmak",
+    "alt": ["tesis etmek"]
+  },
+  "verbs_b2.exclude": {
+    "text": "hariç tutmak",
+    "alt": ["dışlamak"]
+  },
+  "verbs_b2.exploit": {
+    "text": "sömürmek",
+    "alt": ["yararlanmak"]
+  },
+  "verbs_b2.expose": {
+    "text": "maruz bırakmak",
+    "alt": ["ortaya çıkarmak"]
+  },
+  "verbs_b2.generate": {
+    "text": "üretmek",
+    "alt": ["yaratmak"]
+  },
+  "verbs_b2.highlight": {
+    "text": "vurgulamak",
+    "alt": ["öne çıkarmak"]
+  },
+  "verbs_c1.abide_by": {
+    "text": "uymak",
+    "alt": ["bağlı kalmak"]
+  },
+  "verbs_c1.adhere_to": {
+    "text": "bağlı kalmak",
+    "alt": ["sadık kalmak"]
+  },
+  "verbs_c1.allay": {
+    "text": "yatıştırmak",
+    "alt": ["gidermek"]
+  },
+  "verbs_c1.amass": {
+    "text": "biriktirmek",
+    "alt": ["yığmak"]
+  },
+  "verbs_c1.articulate": {
+    "text": "açıkça dile getirmek",
+    "alt": ["net ifade etmek"]
+  },
+  "verbs_c1.ascertain": {
+    "text": "kesin olarak saptamak",
+    "alt": ["öğrenmek"]
+  },
+  "verbs_c1.avert": {
+    "text": "önlemek",
+    "alt": ["savuşturmak"]
+  },
+  "verbs_c1.baffle": {
+    "text": "şaşırtmak",
+    "alt": ["kafasını karıştırmak"]
+  },
+  "verbs_c1.belittle": {
+    "text": "küçümsemek",
+    "alt": ["küçük görmek"]
+  },
+  "verbs_c1.bestow": {
+    "text": "bahşetmek",
+    "alt": ["vermek"]
+  },
+  "verbs_c1.beware_of": {
+    "text": "sakınmak",
+    "alt": ["dikkat etmek"]
+  },
+  "verbs_c1.broach": {
+    "text": "konuyu açmak",
+    "alt": ["gündeme getirmek"]
+  },
+  "verbs_c1.cease": {
+    "text": "son vermek",
+    "alt": ["durmak"]
+  },
+  "verbs_c1.cherish": {
+    "text": "üzerine titremek",
+    "alt": ["el üstünde tutmak"]
+  },
+  "verbs_c1.cling_to": {
+    "text": "sıkı sıkı tutunmak",
+    "alt": ["sarılmak"]
+  },
+  "verbs_c1.compel": {
+    "text": "zorlamak",
+    "alt": ["mecbur etmek"]
+  },
+  "verbs_c1.conceal": {
+    "text": "gizlemek",
+    "alt": ["saklamak"]
+  },
+  "verbs_c1.contemplate": {
+    "text": "derin düşünmek",
+    "alt": ["düşünüp taşınmak"]
+  },
+  "verbs_c1.convey": {
+    "text": "iletmek",
+    "alt": ["aktarmak"]
+  },
+  "verbs_c1.culminate_in": {
+    "text": "-le sonuçlanmak",
+    "alt": ["doruğuna ulaşmak"]
+  },
+  "verbs_c1.cultivate": {
+    "text": "geliştirmek",
+    "alt": ["yetiştirmek"]
+  },
+  "verbs_c1.deceive": {
+    "text": "aldatmak",
+    "alt": ["kandırmak"]
+  },
+  "verbs_c1.deem": {
+    "text": "saymak",
+    "alt": ["addetmek"]
+  },
+  "verbs_c1.defy": {
+    "text": "karşı gelmek",
+    "alt": ["meydan okumak"]
+  },
+  "verbs_c1.denounce": {
+    "text": "kınamak",
+    "alt": ["açıkça suçlamak"]
+  },
+  "verbs_c1.deplete": {
+    "text": "tüketmek"
+  },
+  "verbs_c1.deteriorate": {
+    "text": "kötüleşmek",
+    "alt": ["bozulmak"]
+  },
+  "verbs_c1.devise": {
+    "text": "tasarlamak",
+    "alt": ["geliştirmek"]
+  },
+  "verbs_c1.diminish": {
+    "text": "azalmak",
+    "alt": ["azaltmak"]
+  },
+  "verbs_c1.discard": {
+    "text": "atmak",
+    "alt": ["ıskartaya çıkarmak"]
+  },
+  "verbs_c1.disclose": {
+    "text": "açıklamak",
+    "alt": ["ifşa etmek"]
+  },
+  "verbs_c1.disregard": {
+    "text": "göz ardı etmek",
+    "alt": ["aldırmamak"]
+  },
+  "verbs_c1.divert": {
+    "text": "yönünü değiştirmek",
+    "alt": ["başka yöne çekmek"]
+  },
+  "verbs_c1.embark_on": {
+    "text": "girişmek",
+    "alt": ["başlamak"]
+  },
+  "verbs_c1.embrace": {
+    "text": "benimsemek",
+    "alt": ["kucaklamak"]
+  },
+  "verbs_c1.endeavor": {
+    "text": "çabalamak",
+    "alt": ["gayret etmek"]
+  },
+  "verbs_c1.endorse": {
+    "text": "desteklemek",
+    "alt": ["onaylamak"]
+  },
+  "verbs_c1.endure": {
+    "text": "katlanmak",
+    "alt": ["dayanmak"]
+  },
+  "verbs_c1.engross": {
+    "text": "kendine bağlamak",
+    "alt": ["içine çekmek"]
+  },
+  "verbs_c1.entail": {
+    "text": "gerektirmek",
+    "alt": ["beraberinde getirmek"]
+  },
+  "idioms_4.add_insult_to_injury": {
+    "text": "yaraya tuz biber ekmek",
+    "alt": ["üstüne tuz biber ekmek"]
+  },
+  "idioms_4.at_the_drop_of_a_hat": {
+    "text": "en ufak bahanede",
+    "alt": ["hiç düşünmeden"]
+  },
+  "idioms_4.barking_up_the_wrong_tree": {
+    "text": "yanlış kapıyı çalmak",
+    "alt": ["yanlış yolda olmak"]
+  },
+  "idioms_4.be_over_the_moon": {
+    "text": "sevinçten havalara uçmak"
+  },
+  "idioms_4.bend_the_truth": {
+    "text": "gerçeği çarpıtmak"
+  },
+  "idioms_4.blow_off_steam": {
+    "text": "stres atmak",
+    "alt": ["deşarj olmak"]
+  },
+  "idioms_4.bring_to_the_table": {
+    "text": "katkı olarak sunmak"
+  },
+  "idioms_4.by_word_of_mouth": {
+    "text": "kulaktan kulağa",
+    "alt": ["ağızdan ağıza"]
+  },
+  "idioms_4.call_a_spade_a_spade": {
+    "text": "açık konuşmak",
+    "alt": ["eğriye eğri demek"]
+  },
+  "idioms_4.can_t_judge_a_book_by_its_cover": {
+    "text": "dış görünüşe aldanmamak",
+    "alt": ["kabuğuna bakıp karar vermemek"]
+  },
+  "idioms_4.caught_red_handed": {
+    "text": "suçüstü yakalanmış"
+  },
+  "idioms_4.clear_the_air": {
+    "text": "aradaki gerginliği gidermek"
+  },
+  "idioms_4.come_full_circle": {
+    "text": "başladığı noktaya dönmek"
+  },
+  "idioms_4.cry_over_spilled_milk": {
+    "text": "olmuş bitmişe üzülmek"
+  },
+  "idioms_4.cut_someone_some_slack": {
+    "text": "birine anlayış göstermek",
+    "alt": ["üstüne gitmemek"]
+  },
+  "idioms_4.drop_the_ball": {
+    "text": "işi berbat etmek",
+    "alt": ["elini yüzüne bulaştırmak"]
+  },
+  "idioms_4.eat_your_words": {
+    "text": "sözünü geri almak",
+    "alt": ["tükürdüğünü yalamak"]
+  },
+  "idioms_4.every_cloud_has_a_silver_lining": {
+    "text": "her işte bir hayır vardır"
+  },
+  "idioms_4.fit_as_a_fiddle": {
+    "text": "turp gibi"
+  },
+  "idioms_4.get_a_taste_of_your_own_medicine": {
+    "text": "ettiğini bulmak"
+  },
+  "idioms_4.get_off_on_the_wrong_foot": {
+    "text": "ilişkiye kötü başlamak",
+    "alt": ["yanlış başlamak"]
+  },
+  "idioms_4.get_wind_of": {
+    "text": "kokusunu almak",
+    "alt": ["duymak"]
+  },
+  "idioms_4.give_the_benefit_of_the_doubt": {
+    "text": "iyi niyetli olduğunu varsaymak",
+    "alt": ["kuşkuda lehine düşünmek"]
+  },
+  "idioms_4.go_against_the_grain": {
+    "text": "tabiatına ters gelmek"
+  },
+  "idioms_4.go_back_to_the_drawing_board": {
+    "text": "sil baştan yapmak",
+    "alt": ["en baştan başlamak"]
+  },
+  "idioms_4.have_second_thoughts": {
+    "text": "tereddüt etmek",
+    "alt": ["fikrini değiştirmeye başlamak"]
+  },
+  "idioms_4.hit_a_nerve": {
+    "text": "bam teline basmak",
+    "alt": ["hassas noktasına dokunmak"]
+  },
+  "idioms_4.in_a_nutshell": {
+    "text": "kısacası",
+    "alt": ["özetle"]
+  },
+  "idioms_4.it_takes_two_to_tango": {
+    "text": "bir elin nesi var iki elin sesi var",
+    "alt": ["kavga için iki kişi gerekir"]
+  },
+  "idioms_4.jump_the_gun": {
+    "text": "acele davranmak",
+    "alt": ["erken davranmak"]
+  },
+  "idioms_4.keep_your_chin_up": {
+    "text": "moralini bozmamak",
+    "alt": ["başını dik tutmak"]
+  },
+  "idioms_4.last_but_not_least": {
+    "text": "son ama önemli olarak"
+  },
+  "idioms_4.let_the_cat_out_of_the_bag": {
+    "text": "baklayı ağzından çıkarmak"
+  },
+  "idioms_4.like_two_peas_in_a_pod": {
+    "text": "bir elmanın iki yarısı gibi"
+  },
+  "idioms_4.live_from_hand_to_mouth": {
+    "text": "kıt kanaat geçinmek"
+  },
+  "idioms_4.long_shot": {
+    "text": "zayıf ihtimal"
+  },
+  "idioms_4.make_ends_meet": {
+    "text": "iki yakasını bir araya getirmek"
+  },
+  "idioms_4.miss_the_boat": {
+    "text": "treni kaçırmak",
+    "alt": ["fırsatı kaçırmak"]
+  },
+  "idioms_4.on_thin_ice": {
+    "text": "pamuk ipliğinde",
+    "alt": ["tehlikeli durumda"]
+  },
+  "idioms_4.on_the_tip_of_my_tongue": {
+    "text": "dilimin ucunda"
+  },
+  "science_society.clinical_trial": {
+    "text": "klinik deney",
+    "alt": ["klinik araştırma"]
+  },
+  "science_society.genetic_engineering": {
+    "text": "genetik mühendisliği"
+  },
+  "science_society.cloning": {
+    "text": "klonlama"
+  },
+  "science_society.stem_cell": {
+    "text": "kök hücre"
+  },
+  "science_society.gene_editing": {
+    "text": "gen düzenleme"
+  },
+  "science_society.pathogen": {
+    "text": "patojen",
+    "alt": ["hastalık yapıcı mikrop"]
+  },
+  "science_society.mutation": {
+    "text": "mutasyon"
+  },
+  "science_society.outbreak": {
+    "text": "salgın",
+    "alt": ["ani salgın"]
+  },
+  "science_society.herd_immunity": {
+    "text": "toplum bağışıklığı",
+    "alt": ["sürü bağışıklığı"]
+  },
+  "science_society.biodiversity": {
+    "text": "biyoçeşitlilik"
+  },
+  "science_society.ecosystem": {
+    "text": "ekosistem"
+  },
+  "science_society.deforestation": {
+    "text": "ormansızlaşma"
+  },
+  "science_society.greenhouse_effect": {
+    "text": "sera etkisi"
+  },
+  "science_society.carbon_neutrality": {
+    "text": "karbon nötrlüğü"
+  },
+  "science_society.fossil_fuel": {
+    "text": "fosil yakıt"
+  },
+  "science_society.nuclear_power": {
+    "text": "nükleer enerji"
+  },
+  "science_society.radiation": {
+    "text": "radyasyon"
+  },
+  "science_society.semiconductor": {
+    "text": "yarı iletken"
+  },
+  "science_society.quantum_computing": {
+    "text": "kuantum bilişim"
+  },
+  "science_society.machine_learning": {
+    "text": "makine öğrenmesi"
+  },
+  "science_society.neural_network": {
+    "text": "sinir ağı",
+    "alt": ["yapay sinir ağı"]
+  },
+  "science_society.data_mining": {
+    "text": "veri madenciliği"
+  },
+  "science_society.surveillance": {
+    "text": "gözetim",
+    "alt": ["gözetleme"]
+  },
+  "science_society.facial_recognition": {
+    "text": "yüz tanıma"
+  },
+  "science_society.biometrics": {
+    "text": "biyometri"
+  },
+  "science_society.cybersecurity": {
+    "text": "siber güvenlik"
+  },
+  "science_society.patent": {
+    "text": "patent"
+  },
+  "science_society.intellectual_property": {
+    "text": "fikrî mülkiyet",
+    "alt": ["fikri mülkiyet"]
+  },
+  "science_society.open_source": {
+    "text": "açık kaynak"
+  },
+  "science_society.prototype": {
+    "text": "prototip",
+    "alt": ["ilk örnek"]
+  },
+  "science_society.feasibility": {
+    "text": "yapılabilirlik",
+    "alt": ["fizibilite"]
+  },
+  "science_society.obsolescence": {
+    "text": "eskime",
+    "alt": ["modası geçme"]
+  },
+  "science_society.by_product": {
+    "text": "yan ürün"
+  },
+  "science_society.trade_off": {
+    "text": "ödünleşme",
+    "alt": ["ödün"]
+  },
+  "science_society.tipping_point": {
+    "text": "kırılma noktası",
+    "alt": ["dönüm noktası"]
+  },
+  "science_society.paradigm_shift": {
+    "text": "paradigma değişimi"
+  },
+  "science_society.margin_of_error": {
+    "text": "hata payı"
+  },
+  "science_society.control_group": {
+    "text": "kontrol grubu"
+  },
+  "science_society.double_blind_study": {
+    "text": "çift kör çalışma"
+  },
+  "science_society.sample_size": {
+    "text": "örneklem büyüklüğü"
+  },
+  "nouns_c1.abundance": {
+    "text": "bolluk",
+    "alt": ["bereket"]
+  },
+  "nouns_c1.acclaim": {
+    "text": "övgü",
+    "alt": ["takdir"]
+  },
+  "nouns_c1.adversity": {
+    "text": "zorluk",
+    "alt": ["sıkıntı"]
+  },
+  "nouns_c1.affinity": {
+    "text": "yakınlık",
+    "alt": ["doğal eğilim"]
+  },
+  "nouns_c1.aftermath": {
+    "text": "sonrası",
+    "alt": ["ardından gelen dönem"]
+  },
+  "nouns_c1.allegiance": {
+    "text": "bağlılık",
+    "alt": ["sadakat"]
+  },
+  "nouns_c1.ambiguity": {
+    "text": "belirsizlik",
+    "alt": ["muğlaklık"]
+  },
+  "nouns_c1.animosity": {
+    "text": "düşmanlık",
+    "alt": ["husumet"]
+  },
+  "nouns_c1.antagonism": {
+    "text": "karşıtlık",
+    "alt": ["düşmanlık"]
+  },
+  "nouns_c1.apprehension": {
+    "text": "endişe",
+    "alt": ["kaygı"]
+  },
+  "nouns_c1.aptitude": {
+    "text": "yetenek",
+    "alt": ["yatkınlık"]
+  },
+  "nouns_c1.aspiration": {
+    "text": "emel",
+    "alt": ["özlem"]
+  },
+  "nouns_c1.assertion": {
+    "text": "iddia",
+    "alt": ["sav"]
+  },
+  "nouns_c1.audacity": {
+    "text": "cüret",
+    "alt": ["küstahlık"]
+  },
+  "nouns_c1.backlash": {
+    "text": "sert tepki",
+    "alt": ["tepki dalgası"]
+  },
+  "nouns_c1.barrier": {
+    "text": "engel",
+    "alt": ["bariyer"]
+  },
+  "nouns_c1.bias": {
+    "text": "önyargı",
+    "alt": ["taraflılık"]
+  },
+  "nouns_c1.brevity": {
+    "text": "kısalık",
+    "alt": ["özlülük"]
+  },
+  "nouns_c1.burden": {
+    "text": "yük",
+    "alt": ["külfet"]
+  },
+  "nouns_c1.caution": {
+    "text": "ihtiyat",
+    "alt": ["dikkat"]
+  },
+  "nouns_c1.chaos": {
+    "text": "kaos",
+    "alt": ["karmaşa"]
+  },
+  "nouns_c1.charisma": {
+    "text": "karizma"
+  },
+  "nouns_c1.coincidence": {
+    "text": "tesadüf",
+    "alt": ["rastlantı"]
+  },
+  "nouns_c1.competence": {
+    "text": "yeterlilik",
+    "alt": ["yetkinlik"]
+  },
+  "nouns_c1.complexity": {
+    "text": "karmaşıklık"
+  },
+  "nouns_c1.composure": {
+    "text": "soğukkanlılık",
+    "alt": ["itidal"]
+  },
+  "nouns_c1.conformity": {
+    "text": "uyumluluk",
+    "alt": ["uyma"]
+  },
+  "nouns_c1.controversy": {
+    "text": "tartışma",
+    "alt": ["ihtilaf"]
+  },
+  "nouns_c1.conviction": {
+    "text": "inanç",
+    "alt": ["kanaat"]
+  },
+  "nouns_c1.credibility": {
+    "text": "güvenilirlik",
+    "alt": ["inandırıcılık"]
+  },
+  "nouns_c1.deception": {
+    "text": "aldatma",
+    "alt": ["aldatmaca"]
+  },
+  "nouns_c1.deterrent": {
+    "text": "caydırıcı unsur",
+    "alt": ["caydırıcı"]
+  },
+  "nouns_c1.disparity": {
+    "text": "eşitsizlik",
+    "alt": ["fark"]
+  },
+  "nouns_c1.eloquence": {
+    "text": "belagat",
+    "alt": ["güzel konuşma"]
+  },
+  "nouns_c1.endurance": {
+    "text": "dayanıklılık",
+    "alt": ["tahammül"]
+  },
+  "nouns_c1.enthusiasm": {
+    "text": "heves",
+    "alt": ["coşku"]
+  },
+  "nouns_c1.exile": {
+    "text": "sürgün"
+  },
+  "nouns_c1.foresight": {
+    "text": "öngörü",
+    "alt": ["ileri görüşlülük"]
+  },
+  "nouns_c1.frailty": {
+    "text": "zayıflık",
+    "alt": ["kırılganlık"]
+  },
+  "nouns_c1.hindsight": {
+    "text": "sonradan anlama",
+    "alt": ["geriye dönük bakış"]
+  },
+  "work_leadership.leadership": {
+    "text": "liderlik"
+  },
+  "work_leadership.strategy": {
+    "text": "strateji"
+  },
+  "work_leadership.mission_statement": {
+    "text": "misyon bildirgesi",
+    "alt": ["misyon beyanı"]
+  },
+  "work_leadership.long_term_vision": {
+    "text": "uzun vadeli vizyon"
+  },
+  "work_leadership.decision_making": {
+    "text": "karar verme",
+    "alt": ["karar alma"]
+  },
+  "work_leadership.chain_of_command": {
+    "text": "emir komuta zinciri"
+  },
+  "work_leadership.micromanagement": {
+    "text": "aşırı denetimci yönetim",
+    "alt": ["mikro yönetim"]
+  },
+  "work_leadership.succession_plan": {
+    "text": "halef planı",
+    "alt": ["yedekleme planı"]
+  },
+  "work_leadership.stakeholder": {
+    "text": "paydaş"
+  },
+  "work_leadership.board_of_directors": {
+    "text": "yönetim kurulu"
+  },
+  "work_leadership.chief_executive": {
+    "text": "genel müdür",
+    "alt": ["icra kurulu başkanı"]
+  },
+  "work_leadership.acquisition": {
+    "text": "satın alma",
+    "alt": ["devralma"]
+  },
+  "work_leadership.merger": {
+    "text": "birleşme",
+    "alt": ["şirket birleşmesi"]
+  },
+  "work_leadership.takeover": {
+    "text": "ele geçirme",
+    "alt": ["devralma"]
+  },
+  "work_leadership.subsidiary": {
+    "text": "bağlı şirket",
+    "alt": ["yan kuruluş"]
+  },
+  "work_leadership.joint_venture": {
+    "text": "ortak girişim"
+  },
+  "work_leadership.competitive_edge": {
+    "text": "rekabet üstünlüğü"
+  },
+  "work_leadership.niche_market": {
+    "text": "niş pazar"
+  },
+  "work_leadership.market_research": {
+    "text": "pazar araştırması"
+  },
+  "work_leadership.feasibility_study": {
+    "text": "fizibilite çalışması",
+    "alt": ["yapılabilirlik çalışması"]
+  },
+  "work_leadership.risk_assessment": {
+    "text": "risk değerlendirmesi"
+  },
+  "work_leadership.contingency_plan": {
+    "text": "acil durum planı",
+    "alt": ["yedek plan"]
+  },
+  "work_leadership.damage_control": {
+    "text": "hasar kontrolü"
+  },
+  "work_leadership.benchmark": {
+    "text": "ölçüt",
+    "alt": ["karşılaştırma ölçütü"]
+  },
+  "work_leadership.turnover": {
+    "text": "ciro",
+    "alt": ["personel devir hızı"]
+  },
+  "work_leadership.overheads": {
+    "text": "genel giderler",
+    "alt": ["işletme giderleri"]
+  },
+  "work_leadership.cash_flow": {
+    "text": "nakit akışı"
+  },
+  "work_leadership.balance_sheet": {
+    "text": "bilanço"
+  },
+  "work_leadership.net_profit": {
+    "text": "net kâr"
+  },
+  "work_leadership.return_on_investment": {
+    "text": "yatırım getirisi"
+  },
+  "work_leadership.shortfall": {
+    "text": "açık",
+    "alt": ["eksik miktar"]
+  },
+  "work_leadership.downsizing": {
+    "text": "küçülme",
+    "alt": ["küçülmeye gitme"]
+  },
+  "work_leadership.restructuring": {
+    "text": "yeniden yapılanma"
+  },
+  "work_leadership.severance_pay": {
+    "text": "kıdem tazminatı"
+  },
+  "work_leadership.job_security": {
+    "text": "iş güvencesi"
+  },
+  "work_leadership.work_life_balance": {
+    "text": "iş-yaşam dengesi"
+  },
+  "work_leadership.workforce": {
+    "text": "iş gücü",
+    "alt": ["işgücü"]
+  },
+  "work_leadership.headhunter": {
+    "text": "kelle avcısı",
+    "alt": ["yetenek avcısı"]
+  },
+  "work_leadership.probation_period": {
+    "text": "deneme süresi"
+  },
+  "work_leadership.performance_review": {
+    "text": "performans değerlendirmesi"
+  },
+  "adjectives_c1.abrupt": {
+    "text": "ani",
+    "alt": ["beklenmedik"]
+  },
+  "adjectives_c1.abundant": {
+    "text": "bol",
+    "alt": ["bereketli"]
+  },
+  "adjectives_c1.accountable": {
+    "text": "hesap verebilir",
+    "alt": ["sorumlu"]
+  },
+  "adjectives_c1.adept": {
+    "text": "usta",
+    "alt": ["becerikli"]
+  },
+  "adjectives_c1.adverse": {
+    "text": "olumsuz",
+    "alt": ["ters"]
+  },
+  "adjectives_c1.affluent": {
+    "text": "varlıklı",
+    "alt": ["hâli vakti yerinde"]
+  },
+  "adjectives_c1.astute": {
+    "text": "kurnaz",
+    "alt": ["zeki"]
+  },
+  "adjectives_c1.authentic": {
+    "text": "özgün",
+    "alt": ["gerçek"]
+  },
+  "adjectives_c1.avid": {
+    "text": "tutkulu",
+    "alt": ["hevesli"]
+  },
+  "adjectives_c1.barren": {
+    "text": "çorak",
+    "alt": ["kısır"]
+  },
+  "adjectives_c1.bleak": {
+    "text": "kasvetli",
+    "alt": ["umutsuz"]
+  },
+  "adjectives_c1.blunt": {
+    "text": "dobra",
+    "alt": ["lafını sakınmayan"]
+  },
+  "adjectives_c1.brisk": {
+    "text": "hızlı",
+    "alt": ["canlı"]
+  },
+  "adjectives_c1.clandestine": {
+    "text": "gizli",
+    "alt": ["el altından yapılan"]
+  },
+  "adjectives_c1.coarse": {
+    "text": "kaba",
+    "alt": ["pürüzlü"]
+  },
+  "adjectives_c1.cohesive": {
+    "text": "birbirine bağlı",
+    "alt": ["uyumlu"]
+  },
+  "adjectives_c1.compelling": {
+    "text": "ikna edici",
+    "alt": ["sürükleyici"]
+  },
+  "adjectives_c1.concise": {
+    "text": "kısa ve öz",
+    "alt": ["özlü"]
+  },
+  "adjectives_c1.conspicuous": {
+    "text": "göze batan",
+    "alt": ["dikkat çeken"]
+  },
+  "adjectives_c1.contemptuous": {
+    "text": "aşağılayıcı",
+    "alt": ["hor gören"]
+  },
+  "adjectives_c1.crucial": {
+    "text": "can alıcı",
+    "alt": ["çok önemli"]
+  },
+  "adjectives_c1.daunting": {
+    "text": "göz korkutucu",
+    "alt": ["yıldırıcı"]
+  },
+  "adjectives_c1.deceptive": {
+    "text": "aldatıcı"
+  },
+  "adjectives_c1.defiant": {
+    "text": "meydan okuyan",
+    "alt": ["karşı gelen"]
+  },
+  "adjectives_c1.deliberate": {
+    "text": "kasıtlı",
+    "alt": ["bilinçli"]
+  },
+  "adjectives_c1.derelict": {
+    "text": "metruk",
+    "alt": ["terk edilmiş"]
+  },
+  "adjectives_c1.devious": {
+    "text": "sinsi",
+    "alt": ["hilekâr"]
+  },
+  "adjectives_c1.discreet": {
+    "text": "ağzı sıkı",
+    "alt": ["ihtiyatlı"]
+  },
+  "adjectives_c1.dormant": {
+    "text": "uyku hâlinde",
+    "alt": ["etkin olmayan"]
+  },
+  "adjectives_c1.dubious": {
+    "text": "şüpheli",
+    "alt": ["kuşkulu"]
+  },
+  "adjectives_c1.elaborate": {
+    "text": "ayrıntılı",
+    "alt": ["özenli"]
+  },
+  "adjectives_c1.eligible": {
+    "text": "uygun",
+    "alt": ["hak kazanan"]
+  },
+  "adjectives_c1.eminent": {
+    "text": "seçkin",
+    "alt": ["saygın"]
+  },
+  "adjectives_c1.enigmatic": {
+    "text": "esrarengiz",
+    "alt": ["gizemli"]
+  },
+  "adjectives_c1.erratic": {
+    "text": "düzensiz",
+    "alt": ["istikrarsız"]
+  },
+  "adjectives_c1.explicit": {
+    "text": "açık",
+    "alt": ["net"]
+  },
+  "adjectives_c1.extravagant": {
+    "text": "savurgan",
+    "alt": ["abartılı"]
+  },
+  "adjectives_c1.exuberant": {
+    "text": "coşkulu",
+    "alt": ["taşkın"]
+  },
+  "adjectives_c1.feeble": {
+    "text": "cılız",
+    "alt": ["zayıf"]
+  },
+  "adjectives_c1.fickle": {
+    "text": "maymun iştahlı",
+    "alt": ["kararsız"]
+  },
+  "verbs_c2.abate": {
+    "text": "dinmek",
+    "alt": ["hafiflemek"]
+  },
+  "verbs_c2.abhor": {
+    "text": "tiksinmek",
+    "alt": ["nefret etmek"]
+  },
+  "verbs_c2.abscond": {
+    "text": "kaçıp gitmek",
+    "alt": ["firar etmek"]
+  },
+  "verbs_c2.acquiesce": {
+    "text": "boyun eğmek",
+    "alt": ["razı olmak"]
+  },
+  "verbs_c2.adjudicate": {
+    "text": "karara bağlamak",
+    "alt": ["hüküm vermek"]
+  },
+  "verbs_c2.aggrandize": {
+    "text": "yüceltmek",
+    "alt": ["büyütmek"]
+  },
+  "verbs_c2.alienate": {
+    "text": "yabancılaştırmak",
+    "alt": ["uzaklaştırmak"]
+  },
+  "verbs_c2.assuage": {
+    "text": "yatıştırmak",
+    "alt": ["hafifletmek"]
+  },
+  "verbs_c2.atone_for": {
+    "text": "telafi etmek",
+    "alt": ["kefaretini ödemek"]
+  },
+  "verbs_c2.augment": {
+    "text": "çoğaltmak",
+    "alt": ["artırmak"]
+  },
+  "verbs_c2.berate": {
+    "text": "azarlamak",
+    "alt": ["paylamak"]
+  },
+  "verbs_c2.beguile": {
+    "text": "büyülemek",
+    "alt": ["aldatmak"]
+  },
+  "verbs_c2.bequeath": {
+    "text": "vasiyetle bırakmak",
+    "alt": ["miras bırakmak"]
+  },
+  "verbs_c2.besmirch": {
+    "text": "lekelemek",
+    "alt": ["kirletmek"]
+  },
+  "verbs_c2.cajole": {
+    "text": "dil dökmek",
+    "alt": ["tatlı dille kandırmak"]
+  },
+  "verbs_c2.castigate": {
+    "text": "sertçe eleştirmek",
+    "alt": ["kınamak"]
+  },
+  "verbs_c2.coalesce": {
+    "text": "kaynaşmak",
+    "alt": ["birleşmek"]
+  },
+  "verbs_c2.commandeer": {
+    "text": "el koymak"
+  },
+  "verbs_c2.commiserate": {
+    "text": "derdini paylaşmak",
+    "alt": ["üzüntüsünü paylaşmak"]
+  },
+  "verbs_c2.concoct": {
+    "text": "uydurmak",
+    "alt": ["tertiplemek"]
+  },
+  "verbs_c2.congeal": {
+    "text": "pıhtılaşmak",
+    "alt": ["donmak"]
+  },
+  "verbs_c2.conjure_up": {
+    "text": "akla getirmek",
+    "alt": ["gözünde canlandırmak"]
+  },
+  "verbs_c2.connive": {
+    "text": "göz yummak",
+    "alt": ["gizlice anlaşmak"]
+  },
+  "verbs_c2.deign": {
+    "text": "tenezzül etmek",
+    "alt": ["lütfetmek"]
+  },
+  "verbs_c2.denigrate": {
+    "text": "karalamak",
+    "alt": ["kötülemek"]
+  },
+  "verbs_c2.deride": {
+    "text": "alay etmek",
+    "alt": ["dalga geçmek"]
+  },
+  "verbs_c2.desecrate": {
+    "text": "kutsallığını bozmak",
+    "alt": ["saygısızlık etmek"]
+  },
+  "verbs_c2.disavow": {
+    "text": "reddetmek",
+    "alt": ["tanımamak"]
+  },
+  "verbs_c2.disparage": {
+    "text": "küçük düşürmek",
+    "alt": ["yermek"]
+  },
+  "verbs_c2.dissipate": {
+    "text": "dağılmak",
+    "alt": ["dağıtmak"]
+  },
+  "verbs_c2.eke_out": {
+    "text": "zar zor kazanmak",
+    "alt": ["kıt kanaat sağlamak"]
+  },
+  "verbs_c2.emulate": {
+    "text": "örnek almak",
+    "alt": ["öykünmek"]
+  },
+  "verbs_c2.encroach_on": {
+    "text": "ihlal etmek",
+    "alt": ["tecavüz etmek"]
+  },
+  "verbs_c2.engender": {
+    "text": "doğurmak",
+    "alt": ["yol açmak"]
+  },
+  "verbs_c2.espouse": {
+    "text": "benimsemek",
+    "alt": ["savunmak"]
+  },
+  "verbs_c2.eschew": {
+    "text": "kaçınmak",
+    "alt": ["uzak durmak"]
+  },
+  "verbs_c2.exhort": {
+    "text": "öğütlemek",
+    "alt": ["yüreklendirmek"]
+  },
+  "verbs_c2.expedite": {
+    "text": "hızlandırmak"
+  },
+  "verbs_c2.extol": {
+    "text": "göklere çıkarmak",
+    "alt": ["övmek"]
+  },
+  "verbs_c2.extricate": {
+    "text": "kurtarmak",
+    "alt": ["çekip çıkarmak"]
+  },
+  "idioms_5.at_loggerheads": {
+    "text": "papaz olmuş",
+    "alt": ["anlaşmazlık içinde"]
+  },
+  "idioms_5.be_a_far_cry_from": {
+    "text": "-le uzaktan yakından ilgisi olmamak",
+    "alt": ["çok farklı olmak"]
+  },
+  "idioms_5.be_none_the_wiser": {
+    "text": "hiçbir şey anlamamış olmak"
+  },
+  "idioms_5.be_up_in_arms": {
+    "text": "ayağa kalkmak",
+    "alt": ["isyan etmek"]
+  },
+  "idioms_5.beggar_belief": {
+    "text": "akıl almaz olmak"
+  },
+  "idioms_5.beyond_the_pale": {
+    "text": "kabul edilemez",
+    "alt": ["haddini aşan"]
+  },
+  "idioms_5.bite_the_bullet": {
+    "text": "dişini sıkmak",
+    "alt": ["acı ilacı içmek"]
+  },
+  "idioms_5.blow_hot_and_cold": {
+    "text": "bir öyle bir böyle davranmak"
+  },
+  "idioms_5.burn_the_candle_at_both_ends": {
+    "text": "kendini çok yormak",
+    "alt": ["gece gündüz demeden koşturmak"]
+  },
+  "idioms_5.by_hook_or_by_crook": {
+    "text": "öyle ya da böyle",
+    "alt": ["ne yapıp edip"]
+  },
+  "idioms_5.carry_the_can": {
+    "text": "suçu üstlenmek",
+    "alt": ["faturayı ödemek"]
+  },
+  "idioms_5.carte_blanche": {
+    "text": "tam yetki",
+    "alt": ["açık çek"]
+  },
+  "idioms_5.champ_at_the_bit": {
+    "text": "sabırsızlanmak",
+    "alt": ["yerinde duramamak"]
+  },
+  "idioms_5.chip_off_the_old_block": {
+    "text": "hık demiş burnundan düşmüş",
+    "alt": ["babasının oğlu"]
+  },
+  "idioms_5.come_out_of_the_woodwork": {
+    "text": "birden ortaya çıkmak",
+    "alt": ["türemek"]
+  },
+  "idioms_5.cook_the_books": {
+    "text": "hesaplarda oynama yapmak"
+  },
+  "idioms_5.cut_and_dried": {
+    "text": "kesin",
+    "alt": ["tartışmasız"]
+  },
+  "idioms_5.cut_the_gordian_knot": {
+    "text": "Gordion düğümünü çözmek",
+    "alt": ["kestirip atmak"]
+  },
+  "idioms_5.dyed_in_the_wool": {
+    "text": "iflah olmaz",
+    "alt": ["koyu"]
+  },
+  "idioms_5.fly_in_the_face_of": {
+    "text": "açıkça karşı çıkmak",
+    "alt": ["meydan okumak"]
+  },
+  "idioms_5.get_a_grip": {
+    "text": "kendine gel",
+    "alt": ["kendini topla"]
+  },
+  "idioms_5.get_the_wrong_end_of_the_stick": {
+    "text": "yanlış anlamak",
+    "alt": ["tersinden anlamak"]
+  },
+  "idioms_5.give_short_shrift": {
+    "text": "pek kulak asmamak",
+    "alt": ["önemsememek"]
+  },
+  "idioms_5.go_for_the_jugular": {
+    "text": "can alıcı noktadan vurmak"
+  },
+  "idioms_5.grasp_at_straws": {
+    "text": "denize düşen yılana sarılır",
+    "alt": ["her çareye sarılmak"]
+  },
+  "idioms_5.hang_by_a_thread": {
+    "text": "pamuk ipliğine bağlı olmak"
+  },
+  "idioms_5.have_a_bone_to_pick": {
+    "text": "görülecek hesabı olmak",
+    "alt": ["paylaşılacak kozu olmak"]
+  },
+  "idioms_5.have_a_field_day": {
+    "text": "bayram etmek",
+    "alt": ["gün doğmak"]
+  },
+  "idioms_5.hedge_your_bets": {
+    "text": "işi sağlama almak",
+    "alt": ["riski dağıtmak"]
+  },
+  "idioms_5.hoist_by_your_own_petard": {
+    "text": "kendi kazdığı kuyuya düşmek"
+  },
+  "idioms_5.in_the_same_breath": {
+    "text": "aynı solukta",
+    "alt": ["aynı anda"]
+  },
+  "idioms_5.keep_the_wolf_from_the_door": {
+    "text": "karnını doyuracak kadar kazanmak",
+    "alt": ["aç kalmamak"]
+  },
+  "idioms_5.know_the_ropes": {
+    "text": "işin inceliklerini bilmek"
+  },
+  "idioms_5.lay_it_on_thick": {
+    "text": "ballandıra ballandıra anlatmak",
+    "alt": ["abartmak"]
+  },
+  "idioms_5.lead_up_the_garden_path": {
+    "text": "kandırmak",
+    "alt": ["yanlış yönlendirmek"]
+  },
+  "idioms_5.make_a_mountain_out_of_a_molehill": {
+    "text": "pireyi deve yapmak"
+  },
+  "idioms_5.make_no_bones_about": {
+    "text": "açık açık söylemek",
+    "alt": ["saklamamak"]
+  },
+  "idioms_5.nip_in_the_bud": {
+    "text": "daha başlamadan önlemek",
+    "alt": ["başını ezmek"]
+  },
+  "idioms_5.on_a_shoestring": {
+    "text": "çok az parayla",
+    "alt": ["kısıtlı bütçeyle"]
+  },
+  "idioms_5.par_for_the_course": {
+    "text": "beklenen bir şey",
+    "alt": ["her zamanki hâl"]
+  },
+  "rare_adjectives.abject": {
+    "text": "sefil",
+    "alt": ["acınası"]
+  },
+  "rare_adjectives.abstemious": {
+    "text": "yeme içmede ölçülü",
+    "alt": ["kanaatkâr"]
+  },
+  "rare_adjectives.acerbic": {
+    "text": "iğneleyici",
+    "alt": ["sert"]
+  },
+  "rare_adjectives.acrimonious": {
+    "text": "hırçın",
+    "alt": ["kırıcı"]
+  },
+  "rare_adjectives.ambidextrous": {
+    "text": "iki elini de kullanabilen"
+  },
+  "rare_adjectives.anachronistic": {
+    "text": "çağ dışı",
+    "alt": ["zamana aykırı"]
+  },
+  "rare_adjectives.apocryphal": {
+    "text": "uydurma",
+    "alt": ["doğruluğu şüpheli"]
+  },
+  "rare_adjectives.assiduous": {
+    "text": "çalışkan",
+    "alt": ["gayretli"]
+  },
+  "rare_adjectives.auspicious": {
+    "text": "uğurlu",
+    "alt": ["hayırlı"]
+  },
+  "rare_adjectives.banal": {
+    "text": "bayağı",
+    "alt": ["basmakalıp"]
+  },
+  "rare_adjectives.belligerent": {
+    "text": "kavgacı",
+    "alt": ["saldırgan"]
+  },
+  "rare_adjectives.benevolent": {
+    "text": "hayırsever",
+    "alt": ["iyiliksever"]
+  },
+  "rare_adjectives.bombastic": {
+    "text": "tumturaklı",
+    "alt": ["şişirme"]
+  },
+  "rare_adjectives.callous": {
+    "text": "duyarsız",
+    "alt": ["taş kalpli"]
+  },
+  "rare_adjectives.cantankerous": {
+    "text": "aksi",
+    "alt": ["geçimsiz"]
+  },
+  "rare_adjectives.capricious": {
+    "text": "kaprisli",
+    "alt": ["değişken"]
+  },
+  "rare_adjectives.caustic": {
+    "text": "yakıcı",
+    "alt": ["iğneli"]
+  },
+  "rare_adjectives.circumspect": {
+    "text": "temkinli",
+    "alt": ["ihtiyatlı"]
+  },
+  "rare_adjectives.commensurate": {
+    "text": "orantılı",
+    "alt": ["denk"]
+  },
+  "rare_adjectives.convoluted": {
+    "text": "dolambaçlı",
+    "alt": ["karmaşık"]
+  },
+  "rare_adjectives.copious": {
+    "text": "bol",
+    "alt": ["çok miktarda"]
+  },
+  "rare_adjectives.corpulent": {
+    "text": "şişman",
+    "alt": ["göbekli"]
+  },
+  "rare_adjectives.credulous": {
+    "text": "saf",
+    "alt": ["her şeye inanan"]
+  },
+  "rare_adjectives.cryptic": {
+    "text": "şifreli",
+    "alt": ["anlaşılması güç"]
+  },
+  "rare_adjectives.cursory": {
+    "text": "üstünkörü",
+    "alt": ["baştan savma"]
+  },
+  "rare_adjectives.debonair": {
+    "text": "kibar ve şık",
+    "alt": ["zarif"]
+  },
+  "rare_adjectives.decrepit": {
+    "text": "köhne",
+    "alt": ["eli ayağı tutmaz"]
+  },
+  "rare_adjectives.demure": {
+    "text": "ağırbaşlı",
+    "alt": ["çekingen"]
+  },
+  "rare_adjectives.despondent": {
+    "text": "umutsuz",
+    "alt": ["kederli"]
+  },
+  "rare_adjectives.destitute": {
+    "text": "yoksul",
+    "alt": ["muhtaç"]
+  },
+  "rare_adjectives.diffident": {
+    "text": "çekingen",
+    "alt": ["özgüvensiz"]
+  },
+  "rare_adjectives.disingenuous": {
+    "text": "samimiyetsiz",
+    "alt": ["içten olmayan"]
+  },
+  "rare_adjectives.ebullient": {
+    "text": "coşkun",
+    "alt": ["neşe dolu"]
+  },
+  "rare_adjectives.effusive": {
+    "text": "taşkın",
+    "alt": ["duygularını abartılı gösteren"]
+  },
+  "rare_adjectives.egregious": {
+    "text": "göze batacak kadar kötü",
+    "alt": ["vahim"]
+  },
+  "rare_adjectives.equivocal": {
+    "text": "iki anlamlı",
+    "alt": ["kaçamaklı"]
+  },
+  "rare_adjectives.erudite": {
+    "text": "âlim",
+    "alt": ["çok bilgili"]
+  },
+  "rare_adjectives.esoteric": {
+    "text": "yalnızca uzmanların bildiği",
+    "alt": ["ezoterik"]
+  },
+  "rare_adjectives.exorbitant": {
+    "text": "fahiş"
+  },
+  "rare_adjectives.facetious": {
+    "text": "yersiz şakacı",
+    "alt": ["ciddiyetsiz"]
+  },
+  "nouns_c2.aberration": {
+    "text": "sapma",
+    "alt": ["anormallik"]
+  },
+  "nouns_c2.accolade": {
+    "text": "övgü",
+    "alt": ["onur ödülü"]
+  },
+  "nouns_c2.acumen": {
+    "text": "keskin zekâ",
+    "alt": ["kavrayış"]
+  },
+  "nouns_c2.alacrity": {
+    "text": "şevk",
+    "alt": ["can atma"]
+  },
+  "nouns_c2.anathema": {
+    "text": "lanetlenen şey",
+    "alt": ["tiksinilen şey"]
+  },
+  "nouns_c2.anomaly": {
+    "text": "anormallik",
+    "alt": ["aykırılık"]
+  },
+  "nouns_c2.antithesis": {
+    "text": "tam zıttı",
+    "alt": ["antitez"]
+  },
+  "nouns_c2.apathy": {
+    "text": "ilgisizlik",
+    "alt": ["duyarsızlık"]
+  },
+  "nouns_c2.avarice": {
+    "text": "para hırsı",
+    "alt": ["açgözlülük"]
+  },
+  "nouns_c2.bastion": {
+    "text": "kale",
+    "alt": ["son kale"]
+  },
+  "nouns_c2.benefactor": {
+    "text": "hayırsever",
+    "alt": ["velinimet"]
+  },
+  "nouns_c2.bravado": {
+    "text": "kabadayılık",
+    "alt": ["gösterişli cesaret"]
+  },
+  "nouns_c2.cacophony": {
+    "text": "kakofoni",
+    "alt": ["ses kargaşası"]
+  },
+  "nouns_c2.camaraderie": {
+    "text": "yoldaşlık",
+    "alt": ["arkadaşlık"]
+  },
+  "nouns_c2.catharsis": {
+    "text": "arınma",
+    "alt": ["duygusal boşalma"]
+  },
+  "nouns_c2.chagrin": {
+    "text": "üzüntü",
+    "alt": ["can sıkıntısı"]
+  },
+  "nouns_c2.charlatan": {
+    "text": "şarlatan"
+  },
+  "nouns_c2.conduit": {
+    "text": "aracı",
+    "alt": ["kanal"]
+  },
+  "nouns_c2.connotation": {
+    "text": "çağrışım",
+    "alt": ["yan anlam"]
+  },
+  "nouns_c2.conundrum": {
+    "text": "muamma",
+    "alt": ["bilmece"]
+  },
+  "nouns_c2.corollary": {
+    "text": "doğal sonuç"
+  },
+  "nouns_c2.cornucopia": {
+    "text": "bolluk",
+    "alt": ["bereket boynuzu"]
+  },
+  "nouns_c2.debacle": {
+    "text": "fiyasko",
+    "alt": ["hezimet"]
+  },
+  "nouns_c2.decorum": {
+    "text": "edep",
+    "alt": ["adap"]
+  },
+  "nouns_c2.delusion": {
+    "text": "kuruntu",
+    "alt": ["sanrı"]
+  },
+  "nouns_c2.demeanor": {
+    "text": "tavır",
+    "alt": ["hâl ve tavır"]
+  },
+  "nouns_c2.demise": {
+    "text": "sonu",
+    "alt": ["yıkılışı"]
+  },
+  "nouns_c2.denouement": {
+    "text": "çözüm",
+    "alt": ["düğümün çözülmesi"]
+  },
+  "nouns_c2.deprivation": {
+    "text": "yoksunluk",
+    "alt": ["mahrumiyet"]
+  },
+  "nouns_c2.dichotomy": {
+    "text": "ikilik",
+    "alt": ["ikiye ayrılma"]
+  },
+  "nouns_c2.discord": {
+    "text": "uyuşmazlık",
+    "alt": ["geçimsizlik"]
+  },
+  "nouns_c2.disdain": {
+    "text": "küçümseme",
+    "alt": ["hor görme"]
+  },
+  "nouns_c2.duplicity": {
+    "text": "ikiyüzlülük"
+  },
+  "nouns_c2.enigma": {
+    "text": "esrar",
+    "alt": ["bilinmez"]
+  },
+  "nouns_c2.epitome": {
+    "text": "en iyi örneği",
+    "alt": ["özü"]
+  },
+  "nouns_c2.equanimity": {
+    "text": "serinkanlılık",
+    "alt": ["gönül rahatlığı"]
+  },
+  "nouns_c2.euphemism": {
+    "text": "örtmece",
+    "alt": ["hafifletilmiş söz"]
+  },
+  "nouns_c2.euphoria": {
+    "text": "aşırı mutluluk",
+    "alt": ["coşku"]
+  },
+  "nouns_c2.exodus": {
+    "text": "toplu göç",
+    "alt": ["büyük göç"]
+  },
+  "nouns_c2.facade": {
+    "text": "dış görünüş",
+    "alt": ["cephe"]
+  },
+  "kid_forest_animals.bat": {
+    "text": "yarasa"
+  },
+  "kid_forest_animals.pony": {
+    "text": "midilli"
+  },
+  "kid_forest_animals.mole": {
+    "text": "köstebek"
+  },
+  "kid_forest_animals.beaver": {
+    "text": "kunduz"
+  },
+  "kid_forest_animals.otter": {
+    "text": "su samuru"
+  },
+  "kid_forest_animals.raccoon": {
+    "text": "rakun"
+  },
+  "kid_forest_animals.skunk": {
+    "text": "kokarca"
+  },
+  "kid_forest_animals.badger": {
+    "text": "porsuk"
+  },
+  "kid_forest_animals.rat": {
+    "text": "sıçan",
+    "alt": ["fare"]
+  },
+  "kid_forest_animals.lizard": {
+    "text": "kertenkele"
+  },
+  "kid_forest_animals.pigeon": {
+    "text": "güvercin"
+  },
+  "kid_forest_animals.crow": {
+    "text": "karga"
+  },
+  "kid_forest_animals.seagull": {
+    "text": "martı"
+  },
+  "kid_forest_animals.swan": {
+    "text": "kuğu"
+  },
+  "kid_forest_animals.stork": {
+    "text": "leylek"
+  },
+  "kid_forest_animals.sparrow": {
+    "text": "serçe"
+  },
+  "kid_forest_animals.woodpecker": {
+    "text": "ağaçkakan"
+  },
+  "kid_forest_animals.fly": {
+    "text": "sinek"
+  },
+  "kid_forest_animals.wasp": {
+    "text": "yaban arısı",
+    "alt": ["eşek arısı"]
+  },
+  "kid_forest_animals.grasshopper": {
+    "text": "çekirge"
+  },
+  "kid_forest_animals.dragonfly": {
+    "text": "yusufçuk"
+  },
+  "kid_forest_animals.caterpillar": {
+    "text": "tırtıl"
+  },
+  "kid_forest_animals.bull": {
+    "text": "boğa"
+  },
+  "kid_forest_animals.llama": {
+    "text": "lama"
+  },
+  "kid_forest_animals.jaguar": {
+    "text": "jaguar"
+  },
+  "kid_forest_animals.chimpanzee": {
+    "text": "şempanze"
+  },
+  "kid_forest_animals.seahorse": {
+    "text": "denizatı"
+  },
+  "kid_forest_animals.starfish": {
+    "text": "denizyıldızı",
+    "alt": ["deniz yıldızı"]
+  },
+  "kid_forest_animals.lobster": {
+    "text": "ıstakoz"
+  },
+  "kid_forest_animals.shrimp": {
+    "text": "karides"
+  },
+  "kid_forest_animals.walrus": {
+    "text": "mors"
+  },
+  "kid_forest_animals.chameleon": {
+    "text": "bukalemun"
+  },
+  "kid_forest_animals.scorpion": {
+    "text": "akrep"
+  },
+  "kid_forest_animals.porcupine": {
+    "text": "oklu kirpi"
+  },
+  "kid_forest_animals.cub": {
+    "text": "yavru",
+    "alt": ["yavru hayvan"]
+  },
+  "kid_forest_animals.wing": {
+    "text": "kanat"
+  },
+  "kid_forest_animals.beak": {
+    "text": "gaga"
+  },
+  "kid_forest_animals.horn": {
+    "text": "boynuz"
+  },
+  "kid_forest_animals.claw": {
+    "text": "pençe"
+  },
+  "kid_kitchen.teapot": {
+    "text": "çaydanlık"
+  },
+  "kid_kitchen.oil": {
+    "text": "yağ",
+    "alt": ["sıvı yağ"]
+  },
+  "kid_kitchen.dough": {
+    "text": "hamur"
+  },
+  "kid_kitchen.syrup": {
+    "text": "şurup"
+  },
+  "kid_kitchen.crumb": {
+    "text": "kırıntı"
+  },
+  "kid_kitchen.slice": {
+    "text": "dilim"
+  },
+  "kid_kitchen.peel": {
+    "text": "soymak"
+  },
+  "kid_kitchen.burn": {
+    "text": "yanmak",
+    "alt": ["yakmak"]
+  },
+  "kid_kitchen.smell": {
+    "text": "koklamak"
+  },
+  "kid_party.decoration": {
+    "text": "süs",
+    "alt": ["süsleme"]
+  },
+  "kid_party.confetti": {
+    "text": "konfeti"
+  },
+  "kid_party.party_hat": {
+    "text": "parti şapkası"
+  },
+  "kid_party.card": {
+    "text": "kart"
+  },
+  "kid_party.clown": {
+    "text": "palyaço"
+  },
+  "kid_party.magic": {
+    "text": "sihir",
+    "alt": ["büyü"]
+  },
+  "kid_party.magician": {
+    "text": "sihirbaz"
+  },
+  "kid_party.wish": {
+    "text": "dilek"
+  },
+  "kid_party.cupcake": {
+    "text": "kap kek",
+    "alt": ["küçük kek"]
+  },
+  "kid_party.crown": {
+    "text": "taç"
+  },
+  "kid_party.bow": {
+    "text": "fiyonk"
+  },
+  "kid_party.lollipop": {
+    "text": "lolipop"
+  },
+  "kid_party.gum": {
+    "text": "sakız"
+  },
+  "kid_party.jelly": {
+    "text": "jöle",
+    "alt": ["jel"]
+  },
+  "kid_party.cotton_candy": {
+    "text": "pamuk şeker"
+  },
+  "kid_party.joke": {
+    "text": "şaka"
+  },
+  "kid_party.fun": {
+    "text": "eğlence"
+  },
+  "kid_party.laughter": {
+    "text": "kahkaha"
+  },
+  "kid_party.blow": {
+    "text": "üflemek"
+  },
+  "kid_party.fireworks": {
+    "text": "havai fişek",
+    "alt": ["havai fişekler"]
+  },
+  "kid_party.prize": {
+    "text": "ödül"
+  },
+  "kid_party.treat": {
+    "text": "ikram"
+  },
+  "kid_party.everyone": {
+    "text": "herkes"
+  },
+  "kid_party.present": {
+    "text": "armağan"
+  },
+  "kid_bathroom.bubble": {
+    "text": "köpük"
+  },
+  "kid_bathroom.bathrobe": {
+    "text": "bornoz"
+  },
+  "kid_bathroom.germ": {
+    "text": "mikrop"
+  },
+  "kid_bathroom.brush": {
+    "text": "fırçalamak"
+  },
+  "kid_bathroom.rinse": {
+    "text": "durulamak"
+  },
+  "kid_bathroom.dry_off": {
+    "text": "kurulanmak"
+  },
+  "kid_bathroom.vitamin": {
+    "text": "vitamin"
+  },
+  "kid_bathroom.towel_rack": {
+    "text": "havluluk"
+  },
+  "kid_bathroom.better": {
+    "text": "daha iyi"
+  },
+  "kid_bathroom.stretch": {
+    "text": "esnemek",
+    "alt": ["gerinmek"]
+  },
+  "kid_bathroom.sweat": {
+    "text": "ter"
+  },
+  "kid_feelings.feeling": {
+    "text": "duygu",
+    "alt": ["his"]
+  },
+  "kid_feelings.tear": {
+    "text": "gözyaşı"
+  },
+  "kid_feelings.scared": {
+    "text": "ürkmüş",
+    "alt": ["korkmuş"]
+  },
+  "kid_feelings.glad": {
+    "text": "memnun"
+  },
+  "kid_feelings.upset": {
+    "text": "üzgün",
+    "alt": ["keyifsiz"]
+  },
+  "kid_feelings.fine": {
+    "text": "iyi"
+  },
+  "kid_feelings.wonderful": {
+    "text": "harika",
+    "alt": ["şahane"]
+  },
+  "kid_feelings.silly": {
+    "text": "saçma",
+    "alt": ["şapşal"]
+  },
+  "kid_feelings.dream": {
+    "text": "rüya",
+    "alt": ["hayal"]
+  },
+  "kid_feelings.secret": {
+    "text": "sır"
+  },
+  "kid_feelings.trust": {
+    "text": "güvenmek"
+  },
+  "kid_feelings.best_friend": {
+    "text": "en iyi arkadaş"
+  },
+  "kid_feelings.wonder": {
+    "text": "merak etmek"
+  },
+  "kid_garden.watering_can": {
+    "text": "sulama kabı",
+    "alt": ["süzgeçli kova"]
+  },
+  "kid_garden.rake": {
+    "text": "tırmık"
+  },
+  "kid_garden.sunflower": {
+    "text": "ayçiçeği"
+  },
+  "kid_garden.ivy": {
+    "text": "sarmaşık"
+  },
+  "kid_garden.weed": {
+    "text": "yabani ot",
+    "alt": ["ot"]
+  },
+  "kid_garden.pumpkin_seed": {
+    "text": "kabak çekirdeği"
+  },
+  "kid_garden.vegetable_garden": {
+    "text": "sebze bahçesi"
+  },
+  "kid_garden.wheelbarrow": {
+    "text": "el arabası"
+  },
+  "kid_garden.flowerpot": {
+    "text": "saksı"
+  },
+  "kid_garden.stem": {
+    "text": "sap",
+    "alt": ["gövde"]
+  },
+  "kid_garden.petal": {
+    "text": "taç yaprağı",
+    "alt": ["taç yaprak"]
+  },
+  "kid_garden.pick": {
+    "text": "toplamak",
+    "alt": ["koparmak"]
+  },
+  "kid_garden.shed": {
+    "text": "kulübe",
+    "alt": ["baraka"]
+  },
+  "kid_garden.birdhouse": {
+    "text": "kuş evi"
+  },
+  "kid_garden.hammock": {
+    "text": "hamak"
+  },
+  "kid_garden.acorn": {
+    "text": "meşe palamudu"
+  },
+  "kid_garden.pine_cone": {
+    "text": "kozalak"
+  },
+  "kid_garden.stick": {
+    "text": "çubuk",
+    "alt": ["sopa"]
+  },
+  "kid_garden.log": {
+    "text": "kütük"
+  },
+  "kid_garden.basketful": {
+    "text": "sepet dolusu"
+  },
+  "kid_garden.ripe": {
+    "text": "olgun"
+  },
+  "kid_numbers_2.tiny": {
+    "text": "minik",
+    "alt": ["küçücük"]
+  },
+  "kid_numbers_2.equal": {
+    "text": "eşit"
+  },
+  "kid_meals.sour": {
+    "text": "ekşi"
+  },
+  "kid_meals.crunchy": {
+    "text": "çıtır",
+    "alt": ["gevrek"]
+  },
+  "kid_meals.cocoa": {
+    "text": "kakao"
+  },
+  "kid_meals.pie": {
+    "text": "turta",
+    "alt": ["börek"]
+  },
+  "kid_meals.pudding": {
+    "text": "puding"
+  },
+  "kid_meals.noodles": {
+    "text": "erişte",
+    "alt": ["noodle"]
+  },
+  "kid_meals.lentil_soup": {
+    "text": "mercimek çorbası"
+  },
+  "kid_meals.mashed_potatoes": {
+    "text": "patates püresi"
+  },
+  "kid_meals.fried_egg": {
+    "text": "sahanda yumurta"
+  },
+  "kid_meals.boiled_egg": {
+    "text": "haşlanmış yumurta"
+  },
+  "kid_meals.meatball_soup": {
+    "text": "köfteli çorba"
+  },
+  "kid_meals.ketchup": {
+    "text": "ketçap"
+  },
+  "kid_meals.mustard": {
+    "text": "hardal"
+  },
+  "kid_meals.mayonnaise": {
+    "text": "mayonez"
+  },
+  "kid_meals.vinegar": {
+    "text": "sirke"
+  },
+  "kid_meals.cranberry": {
+    "text": "kızılcık"
+  },
+  "kid_meals.raspberry": {
+    "text": "ahududu"
+  },
+  "kid_meals.milkshake": {
+    "text": "milkshake",
+    "alt": ["süt shake"]
+  },
+  "kid_meals.smoothie": {
+    "text": "smoothie"
+  },
+  "kid_meals.iced_tea": {
+    "text": "buzlu çay",
+    "alt": ["soğuk çay"]
+  },
+  "kid_meals.bagel": {
+    "text": "simit",
+    "alt": ["halka ekmek"]
+  },
+  "kid_meals.waffle": {
+    "text": "waffle"
+  },
+  "kid_meals.donut": {
+    "text": "donut",
+    "alt": ["çörek"]
+  },
+  "kid_sea_beach.coast": {
+    "text": "kıyı",
+    "alt": ["sahil"]
+  },
+  "kid_sea_beach.sandcastle": {
+    "text": "kumdan kale"
+  },
+  "kid_sea_beach.beach_umbrella": {
+    "text": "plaj şemsiyesi"
+  },
+  "kid_sea_beach.beach_ball": {
+    "text": "plaj topu"
+  },
+  "kid_sea_beach.flippers": {
+    "text": "palet",
+    "alt": ["paletler"]
+  },
+  "kid_sea_beach.snorkel": {
+    "text": "şnorkel"
+  },
+  "kid_sea_beach.goggles": {
+    "text": "deniz gözlüğü"
+  },
+  "kid_sea_beach.sail": {
+    "text": "yelken"
+  },
+  "kid_sea_beach.anchor": {
+    "text": "çapa",
+    "alt": ["demir"]
+  },
+  "kid_sea_beach.lighthouse": {
+    "text": "deniz feneri"
+  },
+  "kid_sea_beach.harbor": {
+    "text": "liman"
+  },
+  "kid_sea_beach.captain": {
+    "text": "kaptan"
+  },
+  "kid_sea_beach.sailor": {
+    "text": "denizci"
+  },
+  "kid_sea_beach.crew": {
+    "text": "mürettebat",
+    "alt": ["tayfa"]
+  },
+  "kid_sea_beach.pirate": {
+    "text": "korsan"
+  },
+  "kid_sea_beach.treasure": {
+    "text": "hazine"
+  },
+  "kid_sea_beach.treasure_map": {
+    "text": "hazine haritası"
+  },
+  "kid_sea_beach.coral": {
+    "text": "mercan"
+  },
+  "kid_sea_beach.coral_reef": {
+    "text": "mercan resifi"
+  },
+  "kid_sea_beach.seaweed": {
+    "text": "yosun",
+    "alt": ["deniz yosunu"]
+  },
+  "kid_sea_beach.squid": {
+    "text": "kalamar",
+    "alt": ["mürekkep balığı"]
+  },
+  "kid_sea_beach.clam": {
+    "text": "midye",
+    "alt": ["deniz tarağı"]
+  },
+  "kid_sea_beach.pearl": {
+    "text": "inci"
+  },
+  "kid_sea_beach.diver": {
+    "text": "dalgıç"
+  },
+  "kid_sea_beach.dive": {
+    "text": "dalmak"
+  },
+  "kid_sea_beach.tan": {
+    "text": "bronzlaşmak"
+  },
+  "kid_sea_beach.surf": {
+    "text": "sörf yapmak"
+  },
+  "kid_sea_beach.surfboard": {
+    "text": "sörf tahtası"
+  },
+  "kid_sea_beach.pebble": {
+    "text": "çakıl taşı",
+    "alt": ["çakıl"]
+  },
+  "kid_sea_beach.shore": {
+    "text": "sahil",
+    "alt": ["kıyı"]
+  },
+  "kid_sea_beach.salt_water": {
+    "text": "tuzlu su"
+  },
+  "kid_sea_beach.dolphin_show": {
+    "text": "yunus gösterisi"
+  },
+  "kid_fairy_tales.fairy": {
+    "text": "peri"
+  },
+  "kid_fairy_tales.prince": {
+    "text": "prens"
+  },
+  "kid_fairy_tales.princess": {
+    "text": "prenses"
+  },
+  "kid_fairy_tales.castle": {
+    "text": "kale",
+    "alt": ["şato"]
+  },
+  "kid_fairy_tales.knight": {
+    "text": "şövalye"
+  },
+  "kid_fairy_tales.dragon": {
+    "text": "ejderha"
+  },
+  "kid_fairy_tales.sword": {
+    "text": "kılıç"
+  },
+  "kid_fairy_tales.shield": {
+    "text": "kalkan"
+  },
+  "kid_fairy_tales.giant": {
+    "text": "dev"
+  },
+  "kid_fairy_tales.dwarf": {
+    "text": "cüce"
+  },
+  "kid_fairy_tales.witch": {
+    "text": "cadı"
+  },
+  "kid_fairy_tales.wizard": {
+    "text": "büyücü"
+  },
+  "kid_fairy_tales.wand": {
+    "text": "değnek",
+    "alt": ["sihirli değnek"]
+  },
+  "kid_fairy_tales.magic_carpet": {
+    "text": "uçan halı"
+  },
+  "kid_fairy_tales.genie": {
+    "text": "cin"
+  },
+  "kid_fairy_tales.mermaid": {
+    "text": "deniz kızı"
+  },
+  "kid_fairy_tales.unicorn": {
+    "text": "tek boynuzlu at"
+  },
+  "kid_fairy_tales.palace": {
+    "text": "saray"
+  },
+  "kid_fairy_tales.throne": {
+    "text": "taht"
+  },
+  "kid_fairy_tales.kingdom": {
+    "text": "krallık"
+  },
+  "kid_fairy_tales.spell": {
+    "text": "büyü"
+  },
+  "kid_fairy_tales.potion": {
+    "text": "iksir"
+  },
+  "kid_fairy_tales.curse": {
+    "text": "lanet"
+  },
+  "kid_fairy_tales.legend": {
+    "text": "efsane"
+  },
+  "kid_fairy_tales.adventure": {
+    "text": "macera"
+  },
+  "kid_fairy_tales.servant": {
+    "text": "hizmetçi"
+  },
+  "kid_fairy_tales.wise": {
+    "text": "bilge"
+  },
+  "kid_fairy_tales.evil": {
+    "text": "kötü kalpli",
+    "alt": ["kötü"]
+  },
+  "kid_fairy_tales.rescue": {
+    "text": "kurtarmak"
+  },
+  "kid_fairy_tales.fight": {
+    "text": "dövüşmek",
+    "alt": ["savaşmak"]
+  },
+  "kid_shopping.shopping_list": {
+    "text": "alışveriş listesi"
+  },
+  "kid_shopping.shopping_bag": {
+    "text": "alışveriş çantası",
+    "alt": ["alışveriş poşeti"]
+  },
+  "kid_shopping.shop_window": {
+    "text": "vitrin"
+  },
+  "kid_shopping.sale": {
+    "text": "indirim"
+  },
+  "kid_shopping.candy_store": {
+    "text": "şekerci"
+  },
+  "kid_shopping.gift_shop": {
+    "text": "hediyelik eşya dükkânı"
+  },
+  "kid_shopping.piggy_bank": {
+    "text": "kumbara"
+  },
+  "kid_shopping.dollar": {
+    "text": "dolar"
+  },
+  "kid_shopping.euro": {
+    "text": "avro",
+    "alt": ["euro"]
+  },
+  "kid_shopping.lira": {
+    "text": "lira"
+  },
+  "kid_travel.train_station": {
+    "text": "tren istasyonu",
+    "alt": ["tren garı"]
+  },
+  "kid_travel.camping": {
+    "text": "kamp yapmak"
+  },
+  "kid_travel.flashlight": {
+    "text": "el feneri"
+  },
+  "kid_travel.unpack": {
+    "text": "bavulu açmak"
+  },
+  "kid_travel.miss_the_bus": {
+    "text": "otobüsü kaçırmak"
+  },
+  "kid_travel.flight_attendant": {
+    "text": "uçuş görevlisi",
+    "alt": ["hostes"]
+  },
+  "kid_travel.runway": {
+    "text": "pist"
+  },
+  "kid_travel.take_off": {
+    "text": "kalkmak",
+    "alt": ["havalanmak"]
+  },
+  "kid_travel.land": {
+    "text": "inmek",
+    "alt": ["iniş yapmak"]
+  },
+  "kid_school_2.spelling": {
+    "text": "yazım",
+    "alt": ["heceleme"]
+  },
+  "kid_school_2.alphabet": {
+    "text": "alfabe"
+  },
+  "kid_school_2.sentence": {
+    "text": "cümle"
+  },
+  "kid_school_2.paragraph": {
+    "text": "paragraf"
+  },
+  "kid_school_2.history": {
+    "text": "tarih"
+  },
+  "kid_school_2.geography": {
+    "text": "coğrafya"
+  },
+  "kid_school_2.art_class": {
+    "text": "resim dersi"
+  },
+  "kid_school_2.quiz": {
+    "text": "kısa sınav"
+  },
+  "kid_school_2.textbook": {
+    "text": "ders kitabı"
+  },
+  "kid_school_2.report_card": {
+    "text": "karne"
+  },
+  "kid_school_2.timetable": {
+    "text": "ders programı"
+  },
+  "kid_school_2.school_bus": {
+    "text": "okul servisi",
+    "alt": ["okul otobüsü"]
+  },
+  "kid_school_2.cafeteria": {
+    "text": "kantin",
+    "alt": ["yemekhane"]
+  },
+  "kid_school_2.locker": {
+    "text": "okul dolabı",
+    "alt": ["dolap"]
+  },
+  "kid_school_2.paper_clip": {
+    "text": "ataş"
+  },
+  "kid_school_2.notice_board": {
+    "text": "ilan panosu",
+    "alt": ["pano"]
+  },
+  "kid_school_2.highlighter": {
+    "text": "fosforlu kalem"
+  },
+  "kid_school_2.group": {
+    "text": "grup"
+  },
+  "kid_body_2.palm": {
+    "text": "avuç",
+    "alt": ["avuç içi"]
+  },
+  "kid_body_2.fist": {
+    "text": "yumruk"
+  },
+  "kid_body_2.knuckle": {
+    "text": "parmak boğumu"
+  },
+  "kid_body_2.jaw": {
+    "text": "çene",
+    "alt": ["çene kemiği"]
+  },
+  "kid_body_2.eyelid": {
+    "text": "göz kapağı"
+  },
+  "kid_body_2.nostril": {
+    "text": "burun deliği"
+  },
+  "kid_body_2.earlobe": {
+    "text": "kulak memesi"
+  },
+  "kid_body_2.freckle": {
+    "text": "çil"
+  },
+  "kid_body_2.skeleton": {
+    "text": "iskelet"
+  },
+  "kid_body_2.skull": {
+    "text": "kafatası"
+  },
+  "kid_body_2.spine": {
+    "text": "omurga"
+  },
+  "kid_body_2.rib": {
+    "text": "kaburga"
+  },
+  "kid_body_2.hearing": {
+    "text": "işitme",
+    "alt": ["duyma"]
+  },
+  "kid_body_2.sight": {
+    "text": "görme"
+  },
+  "kid_body_2.touch": {
+    "text": "dokunmak"
+  },
+  "kid_body_2.voice": {
+    "text": "ses"
+  },
+  "kid_body_2.breath": {
+    "text": "nefes"
+  },
+  "kid_body_2.heartbeat": {
+    "text": "kalp atışı"
+  },
+  "kid_body_2.pulse": {
+    "text": "nabız"
+  },
+  "kid_body_2.bend": {
+    "text": "eğilmek",
+    "alt": ["bükmek"]
+  },
+  "kid_body_2.lift": {
+    "text": "kaldırmak"
+  },
+  "kid_body_2.hop": {
+    "text": "sekmek",
+    "alt": ["zıplamak"]
+  },
+  "kid_body_2.blink": {
+    "text": "göz kırpmak"
+  },
+  "kid_body_2.point": {
+    "text": "işaret etmek",
+    "alt": ["göstermek"]
+  },
+  "kid_body_2.nod": {
+    "text": "başını sallamak"
+  },
+  "kid_home_2.bunk_bed": {
+    "text": "ranza"
+  },
+  "kid_home_2.chore": {
+    "text": "ev işi"
+  },
+  "kid_home_2.tidy": {
+    "text": "toplamak",
+    "alt": ["düzenlemek"]
+  },
+  "kid_home_2.neat": {
+    "text": "düzenli",
+    "alt": ["derli toplu"]
+  },
+  "kid_home_2.set_the_table": {
+    "text": "sofrayı kurmak"
+  },
+  "kid_friends_games.friendship": {
+    "text": "arkadaşlık",
+    "alt": ["dostluk"]
+  },
+  "kid_friends_games.club": {
+    "text": "kulüp"
+  },
+  "kid_friends_games.collection": {
+    "text": "koleksiyon"
+  },
+  "kid_friends_games.stamp": {
+    "text": "pul"
+  },
+  "kid_friends_games.cartoon": {
+    "text": "çizgi film"
+  },
+  "kid_friends_games.superhero": {
+    "text": "süper kahraman"
+  },
+  "kid_friends_games.tag": {
+    "text": "ebelemece"
+  },
+  "kid_friends_games.seesaw": {
+    "text": "tahterevalli"
+  },
+  "kid_friends_games.sandbox": {
+    "text": "kum havuzu"
+  },
+  "kid_friends_games.monkey_bars": {
+    "text": "tırmanma demiri"
+  },
+  "kid_friends_games.treehouse": {
+    "text": "ağaç ev"
+  },
+  "kid_friends_games.fair": {
+    "text": "lunapark",
+    "alt": ["panayır"]
+  },
+  "kid_friends_games.ferris_wheel": {
+    "text": "dönme dolap"
+  },
+  "kid_friends_games.roller_coaster": {
+    "text": "hız treni",
+    "alt": ["lunapark treni"]
+  },
+  "kid_friends_games.circus": {
+    "text": "sirk"
+  },
+  "kid_friends_games.acrobat": {
+    "text": "akrobat"
+  },
+  "kid_friends_games.juggle": {
+    "text": "top çevirmek"
+  },
+  "kid_friends_games.checkers": {
+    "text": "dama"
+  },
+  "kid_friends_games.playing_card": {
+    "text": "iskambil kâğıdı",
+    "alt": ["oyun kartı"]
+  },
+  "kid_friends_games.domino": {
+    "text": "domino"
+  },
+  "kid_friends_games.darts": {
+    "text": "dart"
+  },
+  "kid_friends_games.luck": {
+    "text": "şans"
+  },
+  "kid_friends_games.help_each_other": {
+    "text": "birbirine yardım etmek"
+  },
+  "kid_friends_games.sleepover": {
+    "text": "pijama partisi"
+  },
+  "kid_friends_games.nickname": {
+    "text": "takma ad",
+    "alt": ["lakap"]
+  },
+  "kid_world_countries.england": {
+    "text": "İngiltere"
+  },
+  "kid_world_countries.brazil": {
+    "text": "Brezilya"
+  },
+  "kid_world_countries.canada": {
+    "text": "Kanada"
+  },
+  "kid_world_countries.mexico": {
+    "text": "Meksika"
+  },
+  "kid_world_countries.united_states": {
+    "text": "Amerika Birleşik Devletleri"
+  },
+  "kid_world_countries.world_map": {
+    "text": "dünya haritası"
+  },
+  "kid_world_countries.foreign": {
+    "text": "yabancı"
+  },
+  "kid_world_countries.monument": {
+    "text": "anıt"
+  },
+  "kid_world_countries.temple": {
+    "text": "tapınak"
+  },
+  "kid_world_countries.pole": {
+    "text": "kutup"
+  },
+  "kid_world_countries.north_pole": {
+    "text": "Kuzey Kutbu"
+  },
+  "kid_world_countries.south_pole": {
+    "text": "Güney Kutbu"
+  },
+  "kid_technology.tablet": {
+    "text": "tablet"
+  },
+  "kid_technology.click": {
+    "text": "tıklamak"
+  },
+  "kid_technology.type": {
+    "text": "yazmak",
+    "alt": ["klavyede yazmak"]
+  },
+  "kid_technology.search": {
+    "text": "aramak"
+  },
+  "kid_technology.machine": {
+    "text": "makine"
+  },
+  "kid_technology.switch": {
+    "text": "anahtar",
+    "alt": ["düğme"]
+  },
+  "kid_technology.cable": {
+    "text": "kablo"
+  },
+  "kid_technology.speaker": {
+    "text": "hoparlör"
+  },
+  "kid_technology.smartphone": {
+    "text": "akıllı telefon"
+  },
+  "kid_technology.smartwatch": {
+    "text": "akıllı saat"
+  },
+  "kid_technology.program": {
+    "text": "program"
+  },
+  "kid_technology.code": {
+    "text": "kod"
+  },
+  "kid_technology.coding": {
+    "text": "kodlama"
+  },
+  "kid_technology.gamer": {
+    "text": "oyuncu"
+  },
+  "kid_technology.level": {
+    "text": "seviye"
+  },
+  "kid_technology.joystick": {
+    "text": "oyun kolu"
+  },
+  "kid_environment.garbage": {
+    "text": "çöp"
+  },
+  "kid_environment.litter": {
+    "text": "yere çöp atmak"
+  },
+  "kid_environment.wind_turbine": {
+    "text": "rüzgâr türbini",
+    "alt": ["rüzgar türbini"]
+  },
+  "kid_environment.iceberg": {
+    "text": "buzdağı"
+  },
+  "kid_environment.clean_energy": {
+    "text": "temiz enerji"
+  },
+  "kid_environment.drop": {
+    "text": "damla"
+  },
+  "kid_environment.tree_planting": {
+    "text": "ağaç dikme"
+  },
+  "kid_environment.hunter": {
+    "text": "avcı"
+  },
+  "kid_environment.hunt": {
+    "text": "avlamak"
+  },
+  "kid_environment.wood": {
+    "text": "odun",
+    "alt": ["tahta"]
+  },
+  "kid_environment.electric_car": {
+    "text": "elektrikli araba"
+  },
+  "kid_environment.compost": {
+    "text": "kompost"
+  },
+  "kid_books_stories.cover": {
+    "text": "kapak"
+  },
+  "kid_books_stories.illustration": {
+    "text": "resim",
+    "alt": ["çizim"]
+  },
+  "kid_books_stories.spy": {
+    "text": "casus"
+  },
+  "kid_books_stories.diary": {
+    "text": "günlük"
+  },
+  "kid_books_stories.middle": {
+    "text": "orta"
+  },
+  "kid_books_stories.main_character": {
+    "text": "ana karakter",
+    "alt": ["başkahraman"]
+  },
+  "kid_books_stories.dialogue": {
+    "text": "diyalog",
+    "alt": ["konuşma"]
+  },
+  "kid_books_stories.imagination": {
+    "text": "hayal gücü"
+  },
+  "kid_books_stories.true": {
+    "text": "doğru",
+    "alt": ["gerçek"]
+  },
+  "kid_books_stories.real": {
+    "text": "gerçek"
+  },
+  "kid_books_stories.imaginary": {
+    "text": "hayali"
+  },
+  "kid_books_stories.trap": {
+    "text": "tuzak"
+  },
+  "kid_books_stories.ancient": {
+    "text": "çok eski",
+    "alt": ["antik"]
+  },
+  "kid_books_stories.mummy": {
+    "text": "mumya"
+  },
+  "kid_science.heat": {
+    "text": "ısı"
+  },
+  "kid_science.steam": {
+    "text": "buhar"
+  },
+  "kid_science.freeze": {
+    "text": "donmak",
+    "alt": ["dondurmak"]
+  },
+  "kid_science.force": {
+    "text": "kuvvet"
+  },
+  "kid_science.friction": {
+    "text": "sürtünme"
+  },
+  "kid_science.electric": {
+    "text": "elektrikli"
+  },
+  "kid_science.shadow": {
+    "text": "gölge"
+  },
+  "kid_science.reflection": {
+    "text": "yansıma"
+  },
+  "kid_science.fact": {
+    "text": "gerçek",
+    "alt": ["bilgi"]
+  },
+  "kid_science.crystal": {
+    "text": "kristal"
+  },
+  "kid_science.erupt": {
+    "text": "patlamak",
+    "alt": ["püskürmek"]
+  },
+  "kid_science.ash": {
+    "text": "kül"
+  },
+  "kid_science.explosion": {
+    "text": "patlama"
+  },
+  "kid_science.test_tube": {
+    "text": "deney tüpü"
+  },
+  "kid_science.safety_glasses": {
+    "text": "koruyucu gözlük"
+  },
+  "kid_science.amphibian": {
+    "text": "amfibi",
+    "alt": ["iki yaşamlı"]
+  },
+  "kid_science.food_chain": {
+    "text": "besin zinciri"
+  },
+  "kid_science.life_cycle": {
+    "text": "yaşam döngüsü"
+  },
+  "kid_science.invisible": {
+    "text": "görünmez"
+  },
+  "kid_actions_2.fall_down": {
+    "text": "düşmek"
+  },
+  "kid_actions_2.look_after": {
+    "text": "bakmak",
+    "alt": ["ilgilenmek"]
+  },
+  "kid_actions_2.unlock": {
+    "text": "kilidini açmak"
+  },
+  "kid_actions_2.catch_up": {
+    "text": "yetişmek"
+  },
+  "kid_actions_2.spill": {
+    "text": "dökmek",
+    "alt": ["dökülmek"]
+  },
+  "kid_actions_2.slip": {
+    "text": "kaymak"
+  },
+  "kid_actions_2.row": {
+    "text": "kürek çekmek"
+  },
+  "kid_actions_2.wrestle": {
+    "text": "güreşmek"
+  },
+  "kid_actions_2.complete": {
+    "text": "tamamlamak"
+  },
+  "kid_describing_2.amazing": {
+    "text": "şaşırtıcı",
+    "alt": ["inanılmaz"]
+  },
+  "kid_describing_2.favorite": {
+    "text": "en sevilen",
+    "alt": ["favori"]
+  },
+  "kid_describing_2.wooden": {
+    "text": "ahşap",
+    "alt": ["tahta"]
+  },
+  "kid_describing_2.golden": {
+    "text": "altın renkli",
+    "alt": ["altından"]
+  },
+  "kid_describing_2.shiny": {
+    "text": "parlak"
+  },
+  "kid_describing_2.round": {
+    "text": "yuvarlak"
+  },
+  "kid_describing_2.smooth": {
+    "text": "pürüzsüz"
+  },
+  "kid_describing_2.rough": {
+    "text": "pürüzlü"
+  },
+  "kid_describing_2.pointed": {
+    "text": "sivri"
+  },
+  "kid_describing_2.sticky": {
+    "text": "yapışkan"
+  },
+  "kid_describing_2.similar": {
+    "text": "benzer"
+  },
+  "kid_describing_2.opposite": {
+    "text": "zıt",
+    "alt": ["karşı"]
+  },
+  "kid_describing_2.useless": {
+    "text": "işe yaramaz"
+  },
+  "kid_describing_2.missing": {
+    "text": "eksik",
+    "alt": ["kayıp"]
+  },
+  "kid_describing_2.wild": {
+    "text": "vahşi",
+    "alt": ["yabani"]
+  },
+  "kid_describing_2.tame": {
+    "text": "evcil"
+  },
+  "kid_describing_2.harmless": {
+    "text": "zararsız"
+  },
+  "kid_describing_2.elegant": {
+    "text": "zarif",
+    "alt": ["şık"]
+  },
+  "kid_work_city.director": {
+    "text": "yönetmen"
+  },
+  "kid_work_city.comedian": {
+    "text": "komedyen"
+  },
+  "kid_work_city.delivery_person": {
+    "text": "kurye"
+  },
+  "kid_work_city.miner": {
+    "text": "madenci"
+  },
+  "kid_work_city.biologist": {
+    "text": "biyolog"
+  },
+  "kid_work_city.roundabout": {
+    "text": "göbekli kavşak",
+    "alt": ["döner kavşak"]
   }
 }

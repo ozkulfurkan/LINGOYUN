@@ -360,7 +360,7 @@
     "id": "food.sugar",
     "topic": "food",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["noun"]
   },
   {

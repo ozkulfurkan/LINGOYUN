@@ -1,0 +1,94 @@
+@theme adult.arts_culture
+@title arts_culture
+@band B2
+
+@words
+@kind word noun
+arts_culture.contemporary|contemporary||çağdaş|
+arts_culture.classical|classical||klasik|
+@kind phrase
+arts_culture.abstract_art|abstract art||soyut sanat|
+@kind word noun
+arts_culture.architecture|architecture||mimari|mimarlık
+@kind word verb
+arts_culture.exhibit|exhibit||sergilemek|
+@kind word noun
+arts_culture.performance|performance||gösteri|performans
+@kind phrase
+arts_culture.live_performance|live performance||canlı performans|
+arts_culture.stage_fright|stage fright||sahne korkusu|
+arts_culture.leading_role|leading role||başrol|
+@kind word noun
+arts_culture.playwright|playwright||oyun yazarı|
+arts_culture.screenplay|screenplay||senaryo|film senaryosu
+arts_culture.soundtrack|soundtrack||film müziği|
+@kind phrase
+arts_culture.special_effects|special effects||özel efektler|
+@kind word noun
+arts_culture.blockbuster|blockbuster||gişe filmi|gişe rekortmeni
+@kind phrase
+arts_culture.box_office_hit|box office hit||gişe başarısı|
+@kind word noun
+arts_culture.flop|flop||fiyasko|
+@kind phrase
+arts_culture.critical_acclaim|critical acclaim||eleştirmenlerin övgüsü|
+arts_culture.rave_review|rave review||övgü dolu eleştiri|
+arts_culture.standing_ovation|standing ovation||ayakta alkış|
+@kind word noun
+arts_culture.premiere|premiere||gala|ilk gösterim
+arts_culture.intermission|intermission|interval|perde arası|ara
+@kind phrase
+arts_culture.opening_night|opening night||açılış gecesi|prömiyer
+@kind word noun
+arts_culture.spotlight|spotlight||sahne ışığı|spot ışığı
+arts_culture.auction|auction||açık artırma|müzayede
+arts_culture.collector|collector||koleksiyoncu|
+arts_culture.antique|antique||antika|
+arts_culture.heritage|heritage||miras|kültürel miras
+arts_culture.folklore|folklore||folklor|halk bilimi
+arts_culture.myth|myth||efsane|mit
+arts_culture.mythology|mythology||mitoloji|
+arts_culture.ancient|ancient||antik|çok eski
+arts_culture.medieval|medieval||Orta Çağ'a ait|ortaçağ
+arts_culture.archaeology|archaeology||arkeoloji|
+arts_culture.excavation|excavation||kazı|
+arts_culture.ruins|ruins||harabe|kalıntılar
+@kind word verb
+arts_culture.restore|restore||restore etmek|onarmak
+@kind word noun
+arts_culture.restoration|restoration||restorasyon|
+@kind word verb
+arts_culture.carve|carve||oymak|
+arts_culture.weave|weave||dokumak|
+@kind word noun
+arts_culture.handmade|handmade||el yapımı|
+
+@sentences 1
+arts_culture.s1_1|The film was a complete flop.||Film tam bir fiyaskoydu.|
+arts_culture.s1_2|This carpet is handmade.||Bu halı el yapımı.|
+arts_culture.s1_3|The actress has stage fright.||Kadın oyuncunun sahne korkusu var.|
+arts_culture.s1_4|The soundtrack is beautiful.||Film müziği çok güzel.|
+arts_culture.s1_5|They got a standing ovation.||Ayakta alkışlandılar.|
+arts_culture.s1_6|The sea inspires my paintings.||Deniz resimlerime ilham veriyor.|
+arts_culture.s1_7|We visited the ruins at sunset.|At sunset we visited the ruins.|Harabeleri gün batımında gezdik.|
+arts_culture.s1_8|The play was thought-provoking.||Oyun düşündürücüydü.|
+
+@sentences 2
+arts_culture.s2_1|The museum will exhibit works by contemporary Turkish artists.||Müze, çağdaş Türk sanatçıların eserlerini sergileyecek.|
+arts_culture.s2_2|The vase was sold at an auction for a record price.|At an auction the vase was sold for a record price.|Vazo bir müzayedede rekor fiyata satıldı.|
+arts_culture.s2_3|My uncle restores antique furniture in his spare time.|In his spare time my uncle restores antique furniture.|Amcam boş zamanlarında antika mobilyaları onarır.|
+arts_culture.s2_4|The whole cast came to the premiere in Istanbul.||İstanbul'daki galaya bütün oyuncu kadrosu geldi.|
+arts_culture.s2_5|During the intermission we had a coffee in the lobby.|We had a coffee in the lobby during the intermission.|Perde arasında lobide kahve içtik.|
+arts_culture.s2_6|The special effects were impressive but the story was weak.|The story was weak but the special effects were impressive.|Özel efektler etkileyiciydi ama hikâye zayıftı.|
+arts_culture.s2_7|Craftsmen have been weaving carpets here for centuries.|For centuries craftsmen have been weaving carpets here.|Ustalar burada yüzyıllardır halı dokuyor.|
+arts_culture.s2_8|She is one of the most promising up-and-coming directors.||O, gelecek vadeden en umut verici yönetmenlerden biri.|
+
+@sentences 3
+arts_culture.s3_1|The restoration of the medieval castle took twelve years and cost far more than anyone had expected.||Orta Çağ'dan kalma kalenin restorasyonu on iki yıl sürdü ve herkesin beklediğinden çok daha pahalıya mal oldu.|
+arts_culture.s3_2|During the excavation, archaeologists found coins and jewelry that were more than two thousand years old.|Archaeologists found coins and jewelry that were more than two thousand years old during the excavation.|Kazı sırasında arkeologlar iki bin yıldan eski sikkeler ve mücevherler buldu.|
+arts_culture.s3_3|Despite winning critical acclaim, the film was not a success at the box office.|The film was not a success at the box office despite winning critical acclaim.|Eleştirmenlerin övgüsünü kazanmasına rağmen film gişede başarılı olamadı.|
+arts_culture.s3_4|The concert paid tribute to a composer whose music has inspired generations of young musicians.||Konser, müziği nesiller boyu genç müzisyenlere ilham veren bir besteciyi andı.|
+arts_culture.s3_5|Many of the stories we tell our children today come from ancient mythology and folklore.||Bugün çocuklarımıza anlattığımız hikâyelerin çoğu antik mitolojiden ve folklordan gelir.|
+arts_culture.s3_6|Modern architecture often uses glass and steel, whereas older buildings here were carved out of stone.||Modern mimari genellikle cam ve çelik kullanır, buradaki eski yapılar ise taştan oyulmuştur.|
+arts_culture.s3_7|The playwright wrote the leading role for a friend who had never acted on a stage before.||Oyun yazarı başrolü, daha önce hiç sahneye çıkmamış bir arkadaşı için yazdı.|
+arts_culture.s3_8|Protecting our cultural heritage is not the job of museums alone; it is everyone's responsibility.||Kültürel mirasımızı korumak yalnızca müzelerin işi değildir, herkesin sorumluluğudur.|

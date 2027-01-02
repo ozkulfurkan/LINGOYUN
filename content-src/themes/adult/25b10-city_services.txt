@@ -1,0 +1,87 @@
+@theme adult.city_services
+@title city_services
+@band A2
+
+@words
+@kind phrase
+city_services.city_center|city center||şehir merkezi|
+@kind phrase
+kid_work_city.town_hall|town hall|city hall|belediye binası|
+@kind word noun
+kid_work_city.mayor|mayor||belediye başkanı|
+@kind word noun
+kid_work_city.skyscraper|skyscraper||gökdelen|
+@kind word noun
+kid_fairy_tales.tower|tower||kule|
+@kind word noun
+kid_work_city.fountain|fountain||çeşme|fıskiye
+city_services.roundabout|roundabout||döner kavşak|
+@kind phrase
+city_services.traffic_jam|traffic jam||trafik sıkışıklığı|
+@kind word noun
+city_services.pedestrian|pedestrian||yaya|
+city_services.cyclist|cyclist||bisikletli|bisikletçi
+@kind phrase
+city_services.bike_lane|bike lane||bisiklet yolu|
+@kind word noun
+city_services.construction|construction||inşaat|
+@kind phrase
+city_services.parking_ticket|parking ticket||park cezası|
+city_services.street_lamp|street lamp||sokak lambası|
+@kind word noun
+kid_shopping.bakery|bakery||fırın|pastane
+kid_jobs.greengrocer # greengrocer = manav
+city_services.florist|florist||çiçekçi|
+city_services.laundromat|laundromat|launderette|çamaşırhane|
+@kind phrase
+city_services.hardware_store|hardware store||nalbur|hırdavatçı
+city_services.stationery_store|stationery store||kırtasiye|
+city_services.beauty_salon|beauty salon||güzellik salonu|
+@kind word noun
+city_services.kiosk|kiosk||büfe|
+@kind phrase
+city_services.market_stall|market stall||pazar tezgâhı|
+kid_places.police_station # police station = karakol
+kid_places.fire_station # fire station = itfaiye istasyonu
+@kind word noun
+city_services.embassy|embassy||büyükelçilik|elçilik
+city_services.consulate|consulate||konsolosluk|
+city_services.cemetery|cemetery||mezarlık|
+@kind phrase
+city_services.community_center|community center||semt evi|toplum merkezi
+@kind word noun
+city_services.shelter|shelter||barınak|
+@kind phrase
+city_services.recycling_bin|recycling bin||geri dönüşüm kutusu|
+city_services.noise_pollution|noise pollution||gürültü kirliliği|
+city_services.rush_hour|rush hour||iş çıkışı trafiği|yoğun saat
+@kind word noun
+city_services.entrance|entrance||giriş|
+city_services.exit|exit||çıkış|
+@kind word noun
+kid_shopping.escalator|escalator||yürüyen merdiven|
+@kind word noun
+kid_garden.bench|bench||bank|
+city_services.block|block||sokak arası|blok
+city_services.outskirts|outskirts||şehrin dışı|dış mahalleler
+city_services.lively|lively||canlı|hareketli
+
+@sentences 1
+city_services.s1_1|I got a parking ticket.||Park cezası yedim.|
+city_services.s1_2|The exit is on the left.||Çıkış solda.|
+city_services.s1_3|The city center is lively.||Şehir merkezi canlı.|
+city_services.s1_4|We are stuck in traffic.||Trafikte sıkıştık.|
+city_services.s1_5|The entrance is free.||Giriş ücretsiz.|
+city_services.s1_6|Is there a bakery near here?||Buraya yakın bir fırın var mı?|
+city_services.s1_7|The tower is very old.||Kule çok eski.|
+city_services.s1_8|Use the bike lane, please.|Please use the bike lane.|Bisiklet yolunu kullanın lütfen.|
+
+@sentences 2
+city_services.s2_1|I avoid the subway during rush hour.|During rush hour I avoid the subway.|Yoğun saatlerde metroya binmem.|
+city_services.s2_2|The mayor promised to build more bike lanes.||Belediye başkanı daha çok bisiklet yolu yapma sözü verdi.|
+city_services.s2_3|There was a traffic jam because of the construction.|Because of the construction there was a traffic jam.|İnşaat yüzünden trafik sıkışmıştı.|
+city_services.s2_4|You should call your embassy if you lose your passport.|If you lose your passport you should call your embassy.|Pasaportunu kaybedersen büyükelçiliğini aramalısın.|
+city_services.s2_5|They live in a quiet area on the outskirts.||Şehrin dışında sessiz bir bölgede yaşıyorlar.|
+city_services.s2_6|Be careful with your bag, there are pickpockets here.||Çantana dikkat et, burada yankesiciler var.|
+city_services.s2_7|The hardware store sells paint and light bulbs.|The hardware store sells light bulbs and paint.|Nalburda boya ve ampul satılıyor.|
+city_services.s2_8|Glass bottles go in the green recycling bin.||Cam şişeler yeşil geri dönüşüm kutusuna atılır.|

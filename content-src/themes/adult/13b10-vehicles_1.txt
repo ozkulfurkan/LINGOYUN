@@ -1,0 +1,84 @@
+@theme adult.vehicles_1
+@title vehicles_1
+@band A1
+
+@words
+vehicle.truck # truck = kamyon
+@kind word noun
+vehicles_1.van|van||minibüs|kamyonet
+vehicle.helicopter # helicopter = helikopter
+vehicle.tractor # tractor = traktör
+vehicle.police_car # police car = polis arabası
+vehicle.fire_truck # fire truck = itfaiye aracı
+vehicle.submarine # submarine = denizaltı
+vehicle.rocket # rocket = roket
+@kind word noun
+kid_sea_beach.sailboat|sailboat||yelkenli|
+vehicles_1.ferry|ferry||feribot|vapur
+@kind word noun
+kid_friends_games.scooter|scooter||scooter|
+vehicle.wheel # wheel = tekerlek
+kid_vehicles.seat_belt # seat belt = emniyet kemeri
+@kind word noun
+kid_technology.engine|engine||motor|
+vehicles_1.tire|tire|tyre|lastik|
+vehicles_1.brake|brake||fren|
+vehicles_1.horn|horn||korna|
+@kind phrase
+kid_travel.gas_station|gas station||benzin istasyonu|
+@kind phrase
+kid_travel.parking_lot|parking lot||otopark|
+@kind word noun
+vehicles_1.highway|highway|motorway|otoyol|
+@kind word noun
+kid_travel.tunnel|tunnel||tünel|
+@kind word noun
+kid_work_city.crosswalk|crosswalk|zebra crossing|yaya geçidi|
+@kind word noun
+kid_work_city.sidewalk|sidewalk|pavement|kaldırım|
+@kind phrase
+kid_travel.bus_driver|bus driver||otobüs şoförü|
+vehicles_1.driver_s_license|driver's license||ehliyet|sürücü belgesi
+@kind word noun
+vehicles_1.timetable|timetable|schedule|sefer saatleri|tarife
+@kind phrase
+vehicles_1.train_station|train station||tren garı|tren istasyonu
+@kind word noun
+kid_work_city.intersection|intersection|crossroads|kavşak|
+@kind word noun
+kid_science.speed|speed||hız|
+@kind word verb
+kid_actions_2.get_on|get on||binmek|
+@kind word verb
+kid_actions_2.get_off|get off||inmek|
+vehicles_1.cross|cross||karşıya geçmek|
+@kind phrase
+vehicles_1.stop_sign|stop sign||dur tabelası|
+vehicles_1.on_foot|on foot||yürüyerek|yaya
+vehicles_1.by_bus|by bus||otobüsle|
+vehicles_1.by_car|by car||arabayla|
+vehicles_1.by_train|by train||trenle|
+@kind word noun
+vehicles_1.direction|direction||yön|
+vehicles_1.distance|distance||mesafe|uzaklık
+vehicles_1.jet|jet||jet|
+
+@sentences 1
+vehicles_1.s1_1|I go to work by bus.||İşe otobüsle giderim.|
+vehicles_1.s1_2|The tunnel is very long.||Tünel çok uzun.|
+vehicles_1.s1_3|Fasten your seat belt.||Emniyet kemerini bağla.|
+vehicles_1.s1_4|The ferry is late today.|Today the ferry is late.|Feribot bugün gecikti.|
+vehicles_1.s1_5|Get off at the next stop.|At the next stop get off.|Bir sonraki durakta in.|
+vehicles_1.s1_6|The train station is near.||Tren garı yakın.|
+vehicles_1.s1_7|We go to school on foot.||Okula yürüyerek gideriz.|
+vehicles_1.s1_8|My car needs new tires.||Arabama yeni lastik lazım.|
+
+@sentences 2
+vehicles_1.s2_1|There is a gas station on the highway.|On the highway there is a gas station.|Otoyolda bir benzin istasyonu var.|
+vehicles_1.s2_2|Cross the street at the crosswalk.|At the crosswalk cross the street.|Caddeyi yaya geçidinden geç.|
+vehicles_1.s2_3|We parked the van in front of the hotel.|In front of the hotel we parked the van.|Minibüsü otelin önüne park ettik.|
+vehicles_1.s2_4|The ferry goes to the island twice a day.|Twice a day the ferry goes to the island.|Feribot günde iki kez adaya gider.|
+vehicles_1.s2_5|I do not have a driver's license.||Ehliyetim yok.|
+vehicles_1.s2_6|Turn left at the stop sign.|At the stop sign turn left.|Dur tabelasından sola dön.|
+vehicles_1.s2_7|The helicopter is landing on the roof.||Helikopter çatıya iniyor.|
+vehicles_1.s2_8|The parking lot is behind the supermarket.||Otopark süpermarketin arkasında.|

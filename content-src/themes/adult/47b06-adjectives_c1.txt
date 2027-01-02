@@ -1,0 +1,76 @@
+@theme adult.adjectives_c1
+@title adjectives_c1
+@band C1
+
+@words
+@kind word adjective
+adjectives_c1.abrupt|abrupt||ani|beklenmedik
+adjectives_c1.abundant|abundant||bol|bereketli
+adjectives_c1.accountable|accountable||hesap verebilir|sorumlu
+adjectives_c1.adept|adept||usta|becerikli
+adjectives_c1.adverse|adverse||olumsuz|ters
+adjectives_c1.affluent|affluent||varlıklı|hâli vakti yerinde
+adjectives_c1.astute|astute||kurnaz|zeki
+adjectives_c1.authentic|authentic||özgün|gerçek
+adjectives_c1.avid|avid||tutkulu|hevesli
+adjectives_c1.barren|barren||çorak|kısır
+adjectives_c1.bleak|bleak||kasvetli|umutsuz
+adjectives_c1.blunt|blunt||dobra|lafını sakınmayan
+adjectives_c1.brisk|brisk||hızlı|canlı
+adjectives_c1.clandestine|clandestine||gizli|el altından yapılan
+adjectives_c1.coarse|coarse||kaba|pürüzlü
+adjectives_c1.cohesive|cohesive||birbirine bağlı|uyumlu
+adjectives_c1.compelling|compelling||ikna edici|sürükleyici
+adjectives_c1.concise|concise||kısa ve öz|özlü
+adjectives_c1.conspicuous|conspicuous||göze batan|dikkat çeken
+adjectives_c1.contemptuous|contemptuous||aşağılayıcı|hor gören
+adjectives_c1.crucial|crucial||can alıcı|çok önemli
+adjectives_c1.daunting|daunting||göz korkutucu|yıldırıcı
+adjectives_c1.deceptive|deceptive||aldatıcı|
+adjectives_c1.defiant|defiant||meydan okuyan|karşı gelen
+adjectives_c1.deliberate|deliberate||kasıtlı|bilinçli
+adjectives_c1.derelict|derelict||metruk|terk edilmiş
+adjectives_c1.devious|devious||sinsi|hilekâr
+adjectives_c1.discreet|discreet||ağzı sıkı|ihtiyatlı
+adjectives_c1.dormant|dormant||uyku hâlinde|etkin olmayan
+adjectives_c1.dubious|dubious||şüpheli|kuşkulu
+adjectives_c1.elaborate|elaborate||ayrıntılı|özenli
+adjectives_c1.eligible|eligible||uygun|hak kazanan
+adjectives_c1.eminent|eminent||seçkin|saygın
+adjectives_c1.enigmatic|enigmatic||esrarengiz|gizemli
+adjectives_c1.erratic|erratic||düzensiz|istikrarsız
+adjectives_c1.explicit|explicit||açık|net
+adjectives_c1.extravagant|extravagant||savurgan|abartılı
+adjectives_c1.exuberant|exuberant||coşkulu|taşkın
+adjectives_c1.feeble|feeble||cılız|zayıf
+adjectives_c1.fickle|fickle||maymun iştahlı|kararsız
+
+@sentences 1
+adjectives_c1.s1_1|The change was very abrupt.||Değişim çok aniydi.|
+adjectives_c1.s1_2|She is an avid reader.||O tutkulu bir okur.|
+adjectives_c1.s1_3|Keep your emails concise.||E-postalarını kısa ve öz tut.|
+adjectives_c1.s1_4|The task looked daunting.||Görev göz korkutucu görünüyordu.|
+adjectives_c1.s1_5|Appearances can be deceptive.||Görünüş aldatıcı olabilir.|
+adjectives_c1.s1_6|He was blunt but honest.|He was honest but blunt.|Dobraydı ama dürüsttü.|
+adjectives_c1.s1_7|The danger is imminent.||Tehlike eli kulağında.|
+adjectives_c1.s1_8|Your help was indispensable.||Yardımın vazgeçilmezdi.|
+
+@sentences 2
+adjectives_c1.s2_1|We have ample time before the train leaves.|Before the train leaves we have ample time.|Tren kalkmadan önce bol bol vaktimiz var.|
+adjectives_c1.s2_2|Only students under twenty-five are eligible for the discount.||İndirimden yalnızca yirmi beş yaşın altındaki öğrenciler yararlanabilir.|
+adjectives_c1.s2_3|The volcano has been dormant for three hundred years.|For three hundred years the volcano has been dormant.|Yanardağ üç yüz yıldır uyku hâlinde.|
+adjectives_c1.s2_4|You can tell him anything because he is very discreet.|Because he is very discreet you can tell him anything.|Ona her şeyi anlatabilirsin, çünkü ağzı çok sıkıdır.|
+adjectives_c1.s2_5|The judge was surprisingly lenient with the young driver.||Hâkim genç sürücüye şaşırtıcı derecede yumuşak davrandı.|
+adjectives_c1.s2_6|They turned the derelict factory into a modern art gallery.||Metruk fabrikayı modern bir sanat galerisine dönüştürdüler.|
+adjectives_c1.s2_7|The drug can have adverse effects on the liver.||İlacın karaciğer üzerinde olumsuz etkileri olabilir.|
+adjectives_c1.s2_8|His driving has become erratic since the accident.|Since the accident his driving has become erratic.|Kazadan beri araba kullanışı düzensizleşti.|
+
+@sentences 3
+adjectives_c1.s3_1|The lawyer presented such a compelling argument that even the most skeptical members of the jury were convinced.||Avukat o kadar ikna edici bir savunma yaptı ki jürinin en şüpheci üyeleri bile ikna oldu.|
+adjectives_c1.s3_2|It was not an inadvertent error but a deliberate attempt to mislead the investors.||Bu istemeden yapılan bir hata değil, yatırımcıları yanıltmaya yönelik kasıtlı bir girişimdi.|
+adjectives_c1.s3_3|The outlook for the region remains bleak unless rain arrives before the end of the month.|Unless rain arrives before the end of the month the outlook for the region remains bleak.|Ay sonundan önce yağmur yağmazsa bölgenin geleceği kasvetli görünmeye devam ediyor.|
+adjectives_c1.s3_4|Journalists must be impartial, and they should be accountable for every claim they publish.||Gazeteciler tarafsız olmalı ve yayımladıkları her iddianın hesabını verebilmelidir.|
+adjectives_c1.s3_5|The once notorious neighborhood has become one of the most affluent areas of the city.||Bir zamanların kötü şöhretli mahallesi, şehrin en varlıklı bölgelerinden biri oldu.|
+adjectives_c1.s3_6|She turned the mundane details of village life into a novel that readers could not put down.||Köy yaşamının sıradan ayrıntılarını okurların elinden bırakamadığı bir romana dönüştürdü.|
+adjectives_c1.s3_7|Chemicals that were once found in every kitchen are now considered hazardous and largely obsolete.||Bir zamanlar her mutfakta bulunan kimyasallar artık tehlikeli ve büyük ölçüde eskimiş sayılıyor.|
+adjectives_c1.s3_8|An articulate speaker can make even a dubious idea sound perfectly reasonable.||Kendini iyi ifade eden bir konuşmacı, şüpheli bir fikri bile son derece makul gösterebilir.|

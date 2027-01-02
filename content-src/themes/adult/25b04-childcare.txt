@@ -1,0 +1,74 @@
+@theme adult.childcare
+@title childcare
+@band A2
+
+@words
+@kind word noun
+childcare.diaper|diaper|nappy|bebek bezi|
+kid_family.stroller # stroller = bebek arabası
+childcare.crib|crib|cot|beşik|bebek yatağı
+childcare.pacifier|pacifier|dummy|emzik|
+@kind phrase
+childcare.baby_bottle|baby bottle||biberon|
+childcare.baby_food|baby food||mama|
+@kind word noun
+childcare.bib|bib||önlük|mama önlüğü
+childcare.toddler|toddler||yeni yürüyen çocuk|
+childcare.newborn|newborn||yenidoğan|
+kid_family.twins # twins = ikizler
+kid_family.grandchild # grandchild = torun
+childcare.nanny|nanny||dadı|
+childcare.daycare|daycare|nursery|kreş|
+kid_places.playground # playground = çocuk parkı
+toy.swing # swing = salıncak
+toy.slide # slide = kaydırak
+toy.doll # doll = oyuncak bebek
+toy.blocks # blocks = oyuncak küpler
+kid_days_time.bedtime # bedtime = yatma saati
+childcare.lullaby|lullaby||ninni|
+@kind phrase
+kid_fairy_tales.fairy_tale|fairy tale||masal|
+@kind word verb
+kid_body_2.crawl|crawl||emeklemek|
+childcare.giggle|giggle||kıkırdamak|
+childcare.burp|burp||geğirmek|
+childcare.cuddle|cuddle||sarılmak|kucaklamak
+childcare.change_a_diaper|change a diaper||bez değiştirmek|
+childcare.breastfeed|breastfeed||emzirmek|
+@kind word noun
+childcare.teenager|teenager||ergen|genç
+childcare.childhood|childhood||çocukluk|
+childcare.adult|adult||yetişkin|
+@kind word verb
+kid_garden.grow_up|grow up||büyümek|
+childcare.behave|behave||davranmak|uslu durmak
+childcare.punish|punish||cezalandırmak|
+childcare.scold|scold||azarlamak|
+childcare.spoil|spoil||şımartmak|
+@kind word noun
+childcare.naughty|naughty||yaramaz|
+childcare.obedient|obedient||uslu|söz dinleyen
+childcare.cute|cute||sevimli|tatlı
+childcare.childish|childish||çocukça|
+@kind word verb
+childcare.adopt|adopt||evlat edinmek|
+
+@sentences 1
+childcare.s1_1|The baby is crawling now.|Now the baby is crawling.|Bebek artık emekliyor.|
+childcare.s1_2|Where is the pacifier?||Emzik nerede?|
+childcare.s1_3|We need more diapers.||Daha fazla beze ihtiyacımız var.|
+childcare.s1_4|He is a naughty boy.||O yaramaz bir çocuk.|
+childcare.s1_5|Your baby is so cute!||Bebeğin çok tatlı!|
+childcare.s1_6|The twins are asleep.||İkizler uyuyor.|
+childcare.s1_7|I grew up in a village.||Bir köyde büyüdüm.|
+childcare.s1_8|Please behave at dinner.|Behave at dinner, please.|Lütfen yemekte uslu dur.|
+
+@sentences 2
+childcare.s2_1|My mother looks after our daughter while we work.|While we work my mother looks after our daughter.|Biz çalışırken kızımıza annem bakıyor.|
+childcare.s2_2|I sing a lullaby to my son at bedtime.|At bedtime I sing a lullaby to my son.|Yatma vaktinde oğluma ninni söylerim.|
+childcare.s2_3|They are going to adopt a child next year.|Next year they are going to adopt a child.|Gelecek yıl bir çocuk evlat edinecekler.|
+childcare.s2_4|The children are playing on the swings and the slide.|The children are playing on the slide and the swings.|Çocuklar salıncaklarda ve kaydırakta oynuyor.|
+childcare.s2_5|Grandparents often spoil their grandchildren.||Büyükanne ve büyükbabalar sık sık torunlarını şımartır.|
+childcare.s2_6|She had a happy childhood by the sea.||Deniz kenarında mutlu bir çocukluk geçirdi.|
+childcare.s2_7|The newborn sleeps sixteen hours a day.||Yenidoğan günde on altı saat uyur.|
+childcare.s2_8|Our daycare is closed on public holidays.|On public holidays our daycare is closed.|Kreşimiz resmî tatillerde kapalı.|

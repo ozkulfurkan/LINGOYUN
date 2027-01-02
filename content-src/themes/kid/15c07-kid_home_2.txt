@@ -1,0 +1,76 @@
+@theme kid.kid_home_2
+@title kid_home_2
+@band L2
+
+@words
+home.carpet # carpet = halı
+home.curtain # curtain = perde
+home.furniture # furniture = mobilya
+home.washing_machine # washing machine = çamaşır makinesi
+home.dishwasher # dishwasher = bulaşık makinesi
+home_life.vacuum_cleaner # vacuum cleaner = elektrik süpürgesi
+home_life.iron # iron = ütü
+media_news.remote_control # remote control = kumanda
+tech.battery # battery = pil
+@kind phrase
+kid_home_2.light_bulb|light bulb||ampul|
+@kind word noun
+kid_home_2.plug|plug||fiş|
+kid_home_2.socket|socket||priz|
+kid_home_2.fan|fan||vantilatör|
+kid_home_2.heater|heater||ısıtıcı|
+kid_home_2.fireplace|fireplace||şömine|
+kid_home_2.chimney|chimney||baca|
+home_life.doorbell # doorbell = kapı zili
+home.balcony # balcony = balkon
+kid_home_2.garage|garage||garaj|
+housing.basement # basement = bodrum
+housing.attic # attic = tavan arası
+kid_home_2.hallway|hallway||koridor|
+home.floor # floor = kat
+kid_home_2.ceiling|ceiling||tavan|
+@kind phrase
+kid_home_2.bunk_bed|bunk bed||ranza|
+@kind word noun
+kid_home_2.mattress|mattress||yatak|şilte
+kid_home_2.sheet|sheet||çarşaf|
+kid_home_2.hanger|hanger||askı|
+home_life.laundry # laundry = çamaşır
+@kind phrase
+kid_home_2.laundry_basket|laundry basket||çamaşır sepeti|
+@kind word noun
+kid_home_2.mop|mop||paspas|
+kid_home_2.dust|dust||toz|
+@kind word verb
+kid_home_2.sweep|sweep||süpürmek|
+@kind word noun
+kid_home_2.chore|chore||ev işi|
+@kind word verb
+kid_home_2.tidy|tidy||toplamak|düzenlemek
+@kind word noun
+kid_home_2.messy|messy||dağınık|
+kid_home_2.neat|neat||düzenli|derli toplu
+@kind word verb
+kid_home_2.fold|fold||katlamak|
+kid_home_2.feed|feed||beslemek|
+kid_home_2.set_the_table|set the table||sofrayı kurmak|
+
+@sentences 1
+kid_home_2.s1_1|My room is messy.||Odam dağınık.|
+kid_home_2.s1_2|The doorbell is ringing.||Kapı zili çalıyor.|
+kid_home_2.s1_3|I feed the cat.||Kediyi beslerim.|
+kid_home_2.s1_4|Sweep the floor, please.|Please sweep the floor.|Yeri süpür lütfen.|
+kid_home_2.s1_5|The vase is on the shelf.||Vazo rafta.|
+kid_home_2.s1_6|The car is in the garage.||Araba garajda.|
+kid_home_2.s1_7|We need a new light bulb.||Yeni bir ampule ihtiyacımız var.|
+kid_home_2.s1_8|The carpet is soft.||Halı yumuşak.|
+
+@sentences 2
+kid_home_2.s2_1|I set the table and my sister washes the dishes.||Ben sofrayı kurarım, kız kardeşim bulaşıkları yıkar.|
+kid_home_2.s2_2|My brother and I sleep in a bunk bed.||Erkek kardeşimle ben ranzada uyuruz.|
+kid_home_2.s2_3|Put your dirty clothes in the laundry basket.||Kirli kıyafetlerini çamaşır sepetine koy.|
+kid_home_2.s2_4|We sit by the fireplace on cold nights.|On cold nights we sit by the fireplace.|Soğuk gecelerde şöminenin yanında otururuz.|
+kid_home_2.s2_5|My favorite chore is folding the clean sheets.||En sevdiğim ev işi temiz çarşafları katlamak.|
+kid_home_2.s2_6|The remote control does not work without batteries.|Without batteries the remote control does not work.|Kumanda pilsiz çalışmaz.|
+kid_home_2.s2_7|There are old toys in the attic.|In the attic there are old toys.|Tavan arasında eski oyuncaklar var.|
+kid_home_2.s2_8|My father fixes the washing machine in the basement.||Babam bodrumdaki çamaşır makinesini tamir ediyor.|

@@ -1,0 +1,71 @@
+@theme kid.kid_feelings
+@title kid_feelings
+@band L1
+
+@words
+feeling.worried # worried = endişeli
+feeling.excited # excited = heyecanlı
+feeling.bored # bored = canı sıkkın
+feeling.surprised # surprised = şaşırmış
+people_feelings.proud # proud = gururlu
+person.shy # shy = utangaç
+feeling.lonely # lonely = yalnız
+feeling.calm # calm = sakin
+people_feelings.jealous # jealous = kıskanç
+false_friend.nervous # nervous = gergin
+person.kind # kind = nazik
+person.friendly # friendly = cana yakın
+people_feelings.polite # polite = kibar
+person.rude # rude = kaba
+person.lazy # lazy = tembel
+person.clever # clever = zeki
+person.honest # honest = dürüst
+describing.careful # careful = dikkatli
+people_feelings.patient # patient = sabırlı
+@kind word noun
+kid_feelings.feeling|feeling||duygu|his
+kid_feelings.tear|tear||gözyaşı|
+@kind word adjective
+kid_feelings.scared|scared||ürkmüş|korkmuş
+kid_feelings.cheerful|cheerful||neşeli|
+people_feelings.curious # curious = meraklı
+kid_feelings.glad|glad||memnun|
+kid_feelings.upset|upset||üzgün|keyifsiz
+kid_feelings.fine|fine||iyi|
+kid_feelings.wonderful|wonderful||harika|şahane
+kid_feelings.silly|silly||saçma|şapşal
+@kind word noun
+kid_feelings.dream|dream||rüya|hayal
+kid_feelings.secret|secret||sır|
+actions_3.promise # promise = söz vermek
+actions_3.forgive # forgive = affetmek
+actions_2.miss # miss = özlemek
+@kind word verb
+kid_feelings.worry|worry||endişelenmek|
+kid_feelings.trust|trust||güvenmek|
+action.hope # hope = ummak
+@kind phrase
+kid_feelings.best_friend|best friend||en iyi arkadaş|
+time.hurry # hurry = acele etmek
+@kind word verb
+kid_feelings.wonder|wonder||merak etmek|
+
+@sentences 1
+kid_feelings.s1_1|I am so excited!||Çok heyecanlıyım!|
+kid_feelings.s1_2|Are you bored?||Sıkıldın mı?|
+kid_feelings.s1_3|He is very shy.||O çok utangaç.|
+kid_feelings.s1_4|My mother is proud of me.||Annem benimle gurur duyuyor.|
+kid_feelings.s1_5|I miss my grandmother.||Büyükannemi özlüyorum.|
+kid_feelings.s1_6|Our teacher is kind.||Öğretmenimiz nazik.|
+kid_feelings.s1_7|This is our secret.||Bu bizim sırrımız.|
+kid_feelings.s1_8|Don't worry!||Endişelenme!|
+
+@sentences 2
+kid_feelings.s2_1|I feel lonely when my friends are away.|When my friends are away I feel lonely.|Arkadaşlarım uzaktayken kendimi yalnız hissediyorum.|
+kid_feelings.s2_2|My best friend is honest and friendly.|My best friend is friendly and honest.|En iyi arkadaşım dürüst ve cana yakın.|
+kid_feelings.s2_3|I had a wonderful dream last night.|Last night I had a wonderful dream.|Dün gece harika bir rüya gördüm.|
+kid_feelings.s2_4|The cat is curious about the box.||Kedi kutuyu merak ediyor.|
+kid_feelings.s2_5|She is surprised by the big gift.||Büyük hediyeye şaşırdı.|
+kid_feelings.s2_6|I am nervous before my first concert.|Before my first concert I am nervous.|İlk konserimden önce gerginim.|
+kid_feelings.s2_7|Be polite and say thank you.||Kibar ol ve teşekkür et.|
+kid_feelings.s2_8|He promised to help me with my homework.||Ödevime yardım edeceğine söz verdi.|

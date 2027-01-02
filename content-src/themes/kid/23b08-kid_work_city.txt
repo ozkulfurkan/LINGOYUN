@@ -1,0 +1,81 @@
+@theme kid.kid_work_city
+@title kid_work_city
+@band L3
+
+@words
+work.boss # boss = patron
+work.meeting # meeting = toplantı
+work.company # company = şirket
+action.earn # earn = para kazanmak
+work.salary # salary = maaş
+media_news.journalist # journalist = gazeteci
+media_news.reporter # reporter = muhabir
+housing.plumber # plumber = tesisatçı
+housing.electrician # electrician = elektrikçi
+@kind word noun
+kid_work_city.secretary|secretary||sekreter|
+work.manager # manager = müdür
+kid_work_city.mayor|mayor||belediye başkanı|
+kid_work_city.surgeon|surgeon||cerrah|
+kid_work_city.architect|architect||mimar|
+kid_work_city.designer|designer||tasarımcı|
+kid_work_city.programmer|programmer||yazılımcı|programcı
+kid_work_city.director|director||yönetmen|
+kid_work_city.actor|actor||erkek oyuncu|aktör
+kid_work_city.actress|actress||kadın oyuncu|aktris
+kid_work_city.comedian|comedian||komedyen|
+kid_work_city.guard|guard||güvenlik görevlisi|bekçi
+kid_work_city.cleaner|cleaner||temizlik görevlisi|
+@kind phrase
+kid_work_city.delivery_person|delivery person||kurye|
+@kind word noun
+kid_work_city.barber|barber||berber|
+kid_work_city.miner|miner||madenci|
+kid_space.astronomer # astronomer = gök bilimci
+kid_work_city.biologist|biologist||biyolog|
+kid_work_city.businesswoman|businesswoman||iş kadını|
+kid_work_city.businessman|businessman||iş adamı|
+@kind phrase
+kid_work_city.truck_driver|truck driver||kamyon şoförü|
+city_directions.building # building = bina
+@kind word noun
+kid_work_city.skyscraper|skyscraper||gökdelen|
+housing.apartment_building # apartment building = apartman
+kid_work_city.sidewalk|sidewalk|pavement|kaldırım|
+kid_work_city.crosswalk|crosswalk|zebra crossing|yaya geçidi|
+kid_work_city.intersection|intersection|crossroads|kavşak|
+kid_work_city.roundabout|roundabout||göbekli kavşak|döner kavşak
+kid_work_city.fountain|fountain||çeşme|fıskiye
+@kind phrase
+kid_work_city.town_hall|town hall|city hall|belediye binası|
+restaurant.cafe # cafe = kafe
+
+@sentences 1
+kid_work_city.s1_1|The mayor works at city hall.|At city hall the mayor works.|Belediye başkanı belediye binasında çalışır.|
+kid_work_city.s1_2|My father is an electrician.||Babam elektrikçi.|
+kid_work_city.s1_3|The crane is very high.||Vinç çok yüksek.|
+kid_work_city.s1_4|Walk on the sidewalk.||Kaldırımda yürü.|
+kid_work_city.s1_5|The surgeon is very tired.||Cerrah çok yorgun.|
+kid_work_city.s1_6|What is your address?||Adresin ne?|
+kid_work_city.s1_7|The actor is famous.||Aktör ünlü.|
+kid_work_city.s1_8|I hear a siren.||Bir siren duyuyorum.|
+
+@sentences 2
+kid_work_city.s2_1|The architect draws plans for a new school.||Mimar yeni bir okulun planlarını çiziyor.|
+kid_work_city.s2_2|The plumber fixes the pipes in our kitchen.||Tesisatçı mutfağımızdaki boruları tamir ediyor.|
+kid_work_city.s2_3|Our apartment building has eight floors.||Apartmanımızın sekiz katı var.|
+kid_work_city.s2_4|Always use the crosswalk to cross the street.|To cross the street always use the crosswalk.|Caddeyi geçmek için her zaman yaya geçidini kullan.|
+kid_work_city.s2_5|The reporter asked the mayor three questions.||Muhabir belediye başkanına üç soru sordu.|
+kid_work_city.s2_6|The skyscraper is taller than the old tower.||Gökdelen eski kuleden daha uzun.|
+kid_work_city.s2_7|My mother has an important meeting today.|Today my mother has an important meeting.|Annemin bugün önemli bir toplantısı var.|
+kid_work_city.s2_8|There is a big fountain in the square.|In the square there is a big fountain.|Meydanda büyük bir fıskiye var.|
+
+@sentences 3
+kid_work_city.s3_1|The programmer wrote a game that helps children learn math.||Yazılımcı, çocukların matematik öğrenmesine yardım eden bir oyun yazdı.|
+kid_work_city.s3_2|In an emergency, you should stay calm and call for help.|You should stay calm and call for help in an emergency.|Acil bir durumda sakin kalmalı ve yardım çağırmalısın.|
+kid_work_city.s3_3|The workers wear helmets because the construction site is dangerous.|Because the construction site is dangerous the workers wear helmets.|Şantiye tehlikeli olduğu için işçiler kask takar.|
+kid_work_city.s3_4|She works as a journalist for a company in the city center.||Şehir merkezindeki bir şirkette gazeteci olarak çalışıyor.|
+kid_work_city.s3_5|The rescue team found the lost hikers in the mountains before sunset.|Before sunset the rescue team found the lost hikers in the mountains.|Kurtarma ekibi kayıp yürüyüşçüleri gün batımından önce dağlarda buldu.|
+kid_work_city.s3_6|My uncle drives a truck, so he is often away from home.||Amcam kamyon sürüyor, bu yüzden sık sık evden uzakta oluyor.|
+kid_work_city.s3_7|The director chose two children from our school for her new film.|For her new film the director chose two children from our school.|Yönetmen yeni filmi için okulumuzdan iki çocuk seçti.|
+kid_work_city.s3_8|When I grow up, I want to design bridges and tall buildings.|I want to design bridges and tall buildings when I grow up.|Büyüyünce köprüler ve yüksek binalar tasarlamak istiyorum.|

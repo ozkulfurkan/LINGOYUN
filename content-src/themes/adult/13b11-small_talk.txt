@@ -1,0 +1,66 @@
+@theme adult.small_talk
+@title small_talk
+@band A1
+
+@words
+@kind phrase
+small_talk.my_name|my name||benim adım|
+small_talk.where_are_you_from|where are you from||nerelisin|nerelisiniz
+small_talk.how_old_are_you|how old are you||kaç yaşındasın|
+small_talk.what_do_you_do|what do you do||ne iş yapıyorsun|ne iş yaparsın
+small_talk.i_don_t_know|I don't know||bilmiyorum|
+small_talk.i_don_t_understand|I don't understand||anlamıyorum|
+small_talk.can_you_help_me|can you help me||bana yardım eder misin|bana yardım edebilir misiniz
+small_talk.just_a_moment|just a moment||bir dakika|bir saniye
+small_talk.see_you_tomorrow|see you tomorrow||yarın görüşürüz|
+small_talk.good_idea|good idea||iyi fikir|
+small_talk.me_neither|me neither||ben de (olumsuz)|bana da değil
+small_talk.that_s_right|that's right||doğru|bu doğru
+small_talk.that_s_all|that's all||hepsi bu|
+small_talk.here_you_are|here you are||buyurun|buyur
+small_talk.what_time_is_it|what time is it||saat kaç|
+small_talk.how_is_it_going|how is it going||nasıl gidiyor|
+small_talk.not_bad|not bad||fena değil|
+small_talk.long_time_no_see|long time no see||uzun zamandır görüşemedik|görüşmeyeli uzun zaman oldu
+small_talk.have_fun|have fun||iyi eğlenceler|
+small_talk.make_yourself_at_home|make yourself at home||kendini evinde hisset|kendi evin gibi davran
+small_talk.cheers|cheers||şerefe|
+small_talk.let_s_go|let's go||hadi gidelim|gidelim
+small_talk.be_careful|be careful||dikkatli ol|dikkat et
+small_talk.don_t_worry|don't worry||merak etme|endişelenme
+small_talk.i_agree|I agree||katılıyorum|
+small_talk.i_think_so|I think so||sanırım öyle|öyle sanıyorum
+small_talk.i_hope_so|I hope so||umarım|umarım öyledir
+small_talk.it_doesn_t_matter|it doesn't matter||önemli değil|fark etmez
+small_talk.as_usual|as usual||her zamanki gibi|
+small_talk.for_example|for example||örneğin|mesela
+small_talk.at_the_moment|at the moment||şu anda|
+small_talk.all_right|all right||tamam|peki
+small_talk.no_thanks|no thanks||hayır, teşekkürler|yok teşekkürler
+small_talk.happy_new_year|happy new year||mutlu yıllar|yeni yılın kutlu olsun
+small_talk.have_a_good_trip|have a good trip||iyi yolculuklar|
+small_talk.sleep_well|sleep well||iyi uykular|
+small_talk.come_in|come in||içeri gel|buyurun
+small_talk.wait_for_me|wait for me||beni bekle|
+small_talk.call_me|call me||beni ara|
+small_talk.who_is_it|who is it||kim o|
+
+@sentences 1
+small_talk.s1_1|Where are you from?||Nerelisiniz?|
+small_talk.s1_2|What time is it now?||Şimdi saat kaç?|
+small_talk.s1_3|Have fun at the party!||Partide iyi eğlenceler!|
+small_talk.s1_4|Can you help me, please?|Please can you help me?|Bana yardım eder misiniz lütfen?|
+small_talk.s1_5|I don't know the answer.||Cevabı bilmiyorum.|
+small_talk.s1_6|Let's go to the movies.||Hadi sinemaya gidelim.|
+small_talk.s1_7|Be careful on the stairs.||Merdivende dikkatli ol.|
+small_talk.s1_8|Come in and sit down.||İçeri gel ve otur.|
+
+@sentences 2
+small_talk.s2_1|I work in a bank at the moment.|At the moment I work in a bank.|Şu anda bir bankada çalışıyorum.|
+small_talk.s2_2|Don't worry, the bus is coming.||Merak etme, otobüs geliyor.|
+small_talk.s2_3|I'm sorry, I don't understand your question.||Özür dilerim, sorunuzu anlamıyorum.|
+small_talk.s2_4|Just a moment, I need my coat.||Bir dakika, montuma ihtiyacım var.|
+small_talk.s2_5|Call me when you get home.|When you get home call me.|Eve varınca beni ara.|
+small_talk.s2_6|My brother is late as usual.|As usual my brother is late.|Erkek kardeşim her zamanki gibi geç kaldı.|
+small_talk.s2_7|It doesn't matter, we have time.||Önemli değil, vaktimiz var.|
+small_talk.s2_8|That's a good idea, let's do it.||Bu iyi bir fikir, hadi yapalım.|

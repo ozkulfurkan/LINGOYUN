@@ -1,0 +1,70 @@
+@theme adult.clothes_2
+@title clothes_2
+@band A1
+
+@words
+clothes.boots # boots = çizme
+kid_clothes.sandals # sandals = sandalet
+kid_clothes.sneakers # sneakers = spor ayakkabı
+clothes.slippers # slippers = terlik
+kid_clothes.jeans # jeans = kot pantolon
+clothes.shorts # shorts = şort
+clothes.swimsuit # swimsuit = mayo
+clothes.pajamas # pajamas = pijama
+clothes.raincoat # raincoat = yağmurluk
+kid_clothes.vest # vest = yelek
+kid_clothes.tie # tie = kravat
+clothes.belt # belt = kemer
+clothes.button # button = düğme
+clothes.zipper # zipper = fermuar
+kid_clothes.pocket # pocket = cep
+kid_clothes.cap # cap = kep
+clothes.glasses # glasses = gözlük
+kid_clothes.sunglasses # sunglasses = güneş gözlüğü
+kid_clothes.ring # ring = yüzük
+kid_clothes.necklace # necklace = kolye
+kid_clothes.earrings # earrings = küpe
+kid_clothes.bracelet # bracelet = bilezik
+kid_clothes.uniform # uniform = üniforma
+@kind word noun
+clothes_2.suit|suit||takım elbise|
+clothes_2.underwear|underwear||iç çamaşırı|
+clothes_2.bra|bra||sütyen|
+clothes_2.tights|tights||külotlu çorap|
+@kind phrase
+clothes_2.high_heels|high heels||topuklu ayakkabı|
+@kind word noun
+clothes_2.hoodie|hoodie||kapüşonlu|kapüşonlu üst
+clothes_2.blouse|blouse||bluz|
+clothes_2.sleeve|sleeve||kol|yen
+clothes_2.collar|collar||yaka|
+@kind word noun
+kid_bathroom.cotton|cotton||pamuk|
+clothes_2.leather|leather||deri|
+clothes_2.silk|silk||ipek|
+kid_pets_farm.wool # wool = yün
+@kind word noun
+kid_shopping.purse|purse||el çantası|cüzdan
+clothes_2.shoelace|shoelace||ayakkabı bağcığı|
+clothes_2.tight|tight||dar|sıkı
+clothes_2.loose|loose||bol|
+
+@sentences 1
+clothes_2.s1_1|My boots are dirty.||Botlarım kirli.|
+clothes_2.s1_2|He wears a black tie.||O siyah bir kravat takar.|
+clothes_2.s1_3|These jeans are too tight.||Bu kot pantolon çok dar.|
+clothes_2.s1_4|Where are my glasses?||Gözlüğüm nerede?|
+clothes_2.s1_5|I like your necklace.||Kolyeni beğendim.|
+clothes_2.s1_6|This suit is expensive.||Bu takım elbise pahalı.|
+clothes_2.s1_7|The shirt has no pockets.||Gömleğin cebi yok.|
+clothes_2.s1_8|Put on your raincoat.|Put your raincoat on.|Yağmurluğunu giy.|
+
+@sentences 2
+clothes_2.s2_1|Take off your shoes and wear these slippers.||Ayakkabılarını çıkar ve bu terlikleri giy.|
+clothes_2.s2_2|She bought a leather belt for her father.|For her father she bought a leather belt.|Babası için deri bir kemer aldı.|
+clothes_2.s2_3|I wear sneakers and shorts in summer.|In summer I wear sneakers and shorts.|Yazın spor ayakkabı ve şort giyerim.|
+clothes_2.s2_4|My daughter has silver earrings and a gold ring.|My daughter has a gold ring and silver earrings.|Kızımın gümüş küpeleri ve altın bir yüzüğü var.|
+clothes_2.s2_5|The students wear a blue uniform at school.|At school the students wear a blue uniform.|Öğrenciler okulda mavi bir üniforma giyer.|
+clothes_2.s2_6|There is a button missing on my coat.||Montumun bir düğmesi eksik.|
+clothes_2.s2_7|This sweater is warm because it is wool.|Because it is wool this sweater is warm.|Bu kazak yün olduğu için sıcak tutuyor.|
+clothes_2.s2_8|He does not like tight clothes.||O dar kıyafetleri sevmez.|

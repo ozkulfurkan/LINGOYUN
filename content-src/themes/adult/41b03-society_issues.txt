@@ -1,0 +1,86 @@
+@theme adult.society_issues
+@title society_issues
+@band B2
+
+@words
+@kind word noun
+society_issues.immigrant|immigrant||göçmen|
+society_issues.immigration|immigration||göç|göçmenlik
+society_issues.refugee|refugee||mülteci|
+society_issues.asylum|asylum||sığınma|iltica
+society_issues.racism|racism||ırkçılık|
+@kind phrase
+society_issues.gender_equality|gender equality||cinsiyet eşitliği|
+society_issues.social_class|social class||toplumsal sınıf|sosyal sınıf
+society_issues.middle_class|middle class||orta sınıf|
+society_issues.gap_between_rich_and_poor|gap between rich and poor||zenginle yoksul arasındaki uçurum|
+@kind word noun
+society_issues.homelessness|homelessness||evsizlik|
+society_issues.charity|charity||hayır kurumu|hayır işi
+@kind word verb
+society_issues.donate|donate||bağışlamak|
+@kind word noun
+society_issues.donation|donation||bağış|
+society_issues.fundraising|fundraising||bağış toplama|
+society_issues.community|community||topluluk|toplum
+society_issues.protest|protest||protesto|
+society_issues.demonstration|demonstration||gösteri|yürüyüş
+society_issues.petition|petition||dilekçe|imza kampanyası
+society_issues.campaign|campaign||kampanya|
+society_issues.activist|activist||aktivist|eylemci
+society_issues.strike|strike||grev|
+@kind phrase
+society_issues.labor_union|labor union|trade union|sendika|
+society_issues.child_labor|child labor||çocuk işçiliği|
+society_issues.human_trafficking|human trafficking||insan kaçakçılığı|insan ticareti
+society_issues.aging_population|aging population||yaşlanan nüfus|
+society_issues.birth_rate|birth rate||doğum oranı|
+society_issues.life_expectancy|life expectancy||ortalama yaşam süresi|beklenen yaşam süresi
+@kind word noun
+society_issues.urbanization|urbanization||kentleşme|
+society_issues.overpopulation|overpopulation||aşırı nüfus|
+@kind phrase
+society_issues.standard_of_living|standard of living||yaşam standardı|
+society_issues.quality_of_life|quality of life||yaşam kalitesi|
+society_issues.social_security|social security||sosyal güvenlik|
+society_issues.public_opinion|public opinion||kamuoyu|
+society_issues.freedom_of_speech|freedom of speech||ifade özgürlüğü|konuşma özgürlüğü
+@kind word noun
+society_issues.censorship|censorship||sansür|
+society_issues.bullying|bullying||zorbalık|akran zorbalığı
+@kind phrase
+society_issues.domestic_violence|domestic violence||aile içi şiddet|
+@kind word verb
+society_issues.raise_awareness|raise awareness||farkındalık yaratmak|bilinçlendirmek
+society_issues.speak_up|speak up||sesini yükseltmek|düşüncesini söylemek
+society_issues.look_down_on|look down on||küçümsemek|hor görmek
+
+@sentences 1
+society_issues.s1_1|They donated food and blankets.|They donated blankets and food.|Yiyecek ve battaniye bağışladılar.|
+society_issues.s1_2|The workers went on strike.||İşçiler greve gitti.|
+society_issues.s1_3|Over a million people signed the petition.||Dilekçeyi bir milyondan fazla kişi imzaladı.|
+society_issues.s1_4|Racism has no place here.||Irkçılığın burada yeri yok.|
+society_issues.s1_5|She works for a charity.||O bir hayır kurumunda çalışıyor.|
+society_issues.s1_6|Parents should set an example.||Anne babalar örnek olmalı.|
+society_issues.s1_7|The birth rate is falling.||Doğum oranı düşüyor.|
+society_issues.s1_8|He always felt left out.||Kendini hep dışlanmış hissetti.|
+
+@sentences 2
+society_issues.s2_1|Thousands of people joined the demonstration against racism.||Irkçılığa karşı gösteriye binlerce insan katıldı.|
+society_issues.s2_2|Refugees often struggle to find work in a new country.||Mülteciler yeni bir ülkede iş bulmakta çoğu zaman zorlanıyor.|
+society_issues.s2_3|Life expectancy has risen by ten years since 1970.|Since 1970 life expectancy has risen by ten years.|Ortalama yaşam süresi 1970'ten bu yana on yıl arttı.|
+society_issues.s2_4|The school started a campaign to stop bullying.||Okul, zorbalığı durdurmak için bir kampanya başlattı.|
+society_issues.s2_5|You should speak up if something feels unfair.|If something feels unfair you should speak up.|Bir şey haksız geliyorsa sesini yükseltmelisin.|
+society_issues.s2_6|Freedom of speech is protected by the constitution.||İfade özgürlüğü anayasayla korunur.|
+society_issues.s2_7|An aging population needs more doctors and nurses.|An aging population needs more nurses and doctors.|Yaşlanan nüfusun daha çok doktora ve hemşireye ihtiyacı var.|
+society_issues.s2_8|Nobody has the right to look down on others.||Kimsenin başkalarını hor görmeye hakkı yok.|
+
+@sentences 3
+society_issues.s3_1|The gap between rich and poor has grown so wide that even the middle class is struggling.||Zenginle yoksul arasındaki uçurum o kadar büyüdü ki orta sınıf bile zorlanıyor.|
+society_issues.s3_2|The documentary raised awareness of child labor in factories that make clothes for famous brands.||Belgesel, ünlü markalara giysi üreten fabrikalardaki çocuk işçiliği konusunda farkındalık yarattı.|
+society_issues.s3_3|As more families move to the cities, urbanization is changing the way people live and work.|Urbanization is changing the way people live and work as more families move to the cities.|Daha çok aile şehirlere taşındıkça kentleşme insanların yaşama ve çalışma biçimini değiştiriyor.|
+society_issues.s3_4|Children of immigrants often speak one language at home and another one at school to fit in.||Göçmen çocukları uyum sağlamak için çoğu zaman evde bir dil, okulda başka bir dil konuşur.|
+society_issues.s3_5|The local community showed great solidarity and rebuilt the school within three months of the flood.||Yerel halk büyük bir dayanışma gösterdi ve okulu selden sonraki üç ay içinde yeniden inşa etti.|
+society_issues.s3_6|Gender equality is not only a question of law but also of how we raise our children.||Cinsiyet eşitliği yalnızca yasalarla değil, çocuklarımızı nasıl yetiştirdiğimizle de ilgilidir.|
+society_issues.s3_7|Living in a multicultural neighborhood has taught me more about the world than any book.||Çok kültürlü bir mahallede yaşamak bana dünya hakkında her kitaptan daha çok şey öğretti.|
+society_issues.s3_8|The union called off the strike after the company agreed to improve safety and raise salaries.||Şirket güvenliği iyileştirmeyi ve maaşları artırmayı kabul edince sendika grevi iptal etti.|

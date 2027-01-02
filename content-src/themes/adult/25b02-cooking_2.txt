@@ -1,0 +1,79 @@
+@theme adult.cooking_2
+@title cooking_2
+@band A2
+
+@words
+@kind word verb
+cooking_2.chop|chop||doğramak|
+cooking_2.slice|slice||dilimlemek|
+cooking_2.grate|grate||rendelemek|
+@kind word verb
+kid_kitchen.stir|stir||karıştırmak|
+cooking_2.roast|roast||fırında kızartmak|kavurmak
+cooking_2.steam|steam||buharda pişirmek|
+cooking_2.heat|heat||ısıtmak|
+cooking_2.cool_down|cool down||soğumak|
+cooking_2.cover|cover||üstünü örtmek|kapatmak
+cooking_2.spread|spread||sürmek|yaymak
+cooking_2.sprinkle|sprinkle||serpmek|
+cooking_2.beat|beat||çırpmak|
+@kind word verb
+kid_actions_2.squeeze|squeeze||sıkmak|
+cooking_2.drain|drain||süzmek|
+cooking_2.freeze|freeze||dondurmak|
+cooking_2.defrost|defrost||buzunu çözmek|
+@kind phrase
+cooking_2.oven_glove|oven glove|oven mitt|fırın eldiveni|
+cooking_2.rolling_pin|rolling pin||oklava|merdane
+cooking_2.frying_pan|frying pan||tava|kızartma tavası
+@kind word noun
+cooking_2.saucepan|saucepan||sos tenceresi|küçük tencere
+@kind phrase
+cooking_2.pressure_cooker|pressure cooker||düdüklü tencere|
+cooking_2.food_processor|food processor||mutfak robotu|
+@kind word noun
+cooking_2.cutlery|cutlery||çatal bıçak takımı|
+@kind phrase
+cooking_2.olive_oil|olive oil||zeytinyağı|
+cooking_2.black_pepper|black pepper||karabiber|
+@kind word noun
+cooking_2.cinnamon|cinnamon||tarçın|
+cooking_2.cumin|cumin||kimyon|
+cooking_2.thyme|thyme||kekik|
+cooking_2.yeast|yeast||maya|
+@kind phrase
+cooking_2.baking_powder|baking powder||kabartma tozu|
+@kind word noun
+kid_meals.chickpea|chickpea||nohut|
+@kind word verb
+kid_meals.lentil|lentil||mercimek|
+@kind phrase
+cooking_2.ground_beef|ground beef|minced meat|kıyma|
+@kind word noun
+cooking_2.breast|breast||göğüs|
+cooking_2.lamb|lamb||kuzu eti|kuzu
+cooking_2.seafood|seafood||deniz ürünleri|
+cooking_2.pastry|pastry||hamur işi|börek
+cooking_2.crust|crust||kabuk|
+cooking_2.raw|raw||çiğ|
+cooking_2.tender|tender||yumuşak|lokum gibi
+
+@sentences 1
+cooking_2.s1_1|Chop the onions first.|First chop the onions.|Önce soğanları doğra.|
+cooking_2.s1_2|The chicken is still raw.||Tavuk hâlâ çiğ.|
+cooking_2.s1_3|Add some black pepper.||Biraz karabiber ekle.|
+cooking_2.s1_4|The bread is burnt.||Ekmek yanmış.|
+cooking_2.s1_5|Cover the pan with a lid.||Tavanın üstünü bir kapakla ört.|
+cooking_2.s1_6|This lemon is very sour.||Bu limon çok ekşi.|
+cooking_2.s1_7|Heat the oven to 200 degrees.||Fırını 200 dereceye ısıt.|
+cooking_2.s1_8|I never eat seafood.||Asla deniz ürünü yemem.|
+
+@sentences 2
+cooking_2.s2_1|Spread the butter on the bread while it is hot.|While it is hot spread the butter on the bread.|Ekmek sıcakken üstüne tereyağı sür.|
+cooking_2.s2_2|My grandmother cooks lentils with cumin and olive oil.|My grandmother cooks lentils with olive oil and cumin.|Büyükannem mercimeği kimyon ve zeytinyağıyla pişirir.|
+cooking_2.s2_3|Beat three eggs and add a glass of milk.||Üç yumurta çırp ve bir bardak süt ekle.|
+cooking_2.s2_4|We ran out of baking powder, so there is no cake.||Kabartma tozumuz bitti, o yüzden kek yok.|
+cooking_2.s2_5|Take the meat out of the freezer to defrost it.|To defrost it take the meat out of the freezer.|Buzunu çözmek için eti dondurucudan çıkar.|
+cooking_2.s2_6|The lamb was tender and the salad was fresh.|The salad was fresh and the lamb was tender.|Kuzu eti yumuşacıktı ve salata tazeydi.|
+cooking_2.s2_7|Drain the pasta and put it back in the pan.||Makarnayı süz ve tekrar tencereye koy.|
+cooking_2.s2_8|Sprinkle some cinnamon on top before you serve it.|Before you serve it sprinkle some cinnamon on top.|Servis etmeden önce üstüne biraz tarçın serp.|

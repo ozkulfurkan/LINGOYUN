@@ -1,0 +1,68 @@
+@theme adult.music_arts
+@title music_arts
+@band A2
+
+@words
+kid_toys.guitar # guitar = gitar
+kid_toys.piano # piano = piyano
+kid_music_art.violin # violin = keman
+toy.drum # drum = davul
+kid_music_art.trumpet # trumpet = trompet
+kid_music_art.flute # flute = flüt
+kid_music_art.orchestra # orchestra = orkestra
+kid_music_art.stage # stage = sahne
+kid_music_art.melody # melody = melodi
+kid_music_art.rhythm # rhythm = ritim
+kid_music_art.choir # choir = koro
+kid_music_art.microphone # microphone = mikrofon
+kid_music_art.headphones # headphones = kulaklık
+kid_music_art.ballet # ballet = bale
+kid_music_art.costume # costume = kostüm
+kid_toys.mask # mask = maske
+@kind word noun
+kid_world_countries.statue|statue||heykel|
+kid_school.paintbrush # paintbrush = boya fırçası
+kid_music_art.canvas # canvas = tuval
+kid_music_art.clay # clay = kil
+kid_music_art.palette # palette = palet
+music_arts.portrait|portrait||portre|
+music_arts.landscape|landscape||manzara|manzara resmi
+music_arts.gallery|gallery||galeri|
+music_arts.frame|frame||çerçeve|
+music_arts.comedy|comedy||komedi|
+music_arts.tragedy|tragedy||trajedi|
+music_arts.musical|musical||müzikal|
+music_arts.band|band||müzik grubu|grup
+music_arts.album|album||albüm|
+music_arts.lyrics|lyrics||şarkı sözleri|söz
+music_arts.applause|applause||alkış|
+music_arts.rehearsal|rehearsal||prova|
+@kind word verb
+music_arts.perform|perform||sahneye çıkmak|icra etmek
+kid_music_art.clap # clap = alkışlamak
+@kind word noun
+kid_world_countries.festival|festival||festival|
+music_arts.craft|craft||el sanatı|zanaat
+music_arts.pottery|pottery||çömlekçilik|seramik
+music_arts.sketch|sketch||eskiz|taslak
+music_arts.studio|studio||stüdyo|
+
+@sentences 1
+music_arts.s1_1|She plays the violin very well.||O çok iyi keman çalar.|
+music_arts.s1_2|The band is on the stage.|On the stage is the band.|Grup sahnede.|
+music_arts.s1_3|His drawings are very creative.||Çizimleri çok yaratıcı.|
+music_arts.s1_4|I like folk music.||Halk müziği severim.|
+music_arts.s1_5|The gallery opens at ten.|At ten the gallery opens.|Galeri onda açılıyor.|
+music_arts.s1_6|They know all the lyrics.||Bütün şarkı sözlerini biliyorlar.|
+music_arts.s1_7|We have rehearsal tonight.|Tonight we have rehearsal.|Bu gece provamız var.|
+music_arts.s1_8|The comedy was really funny.||Komedi gerçekten komikti.|
+
+@sentences 2
+music_arts.s2_1|My daughter has been playing the piano for three years.|For three years my daughter has been playing the piano.|Kızım üç yıldır piyano çalıyor.|
+music_arts.s2_2|The audience clapped for more than five minutes.||Seyirciler beş dakikadan fazla alkışladı.|
+music_arts.s2_3|There is a statue of a famous poet in the square.|In the square there is a statue of a famous poet.|Meydanda ünlü bir şairin heykeli var.|
+music_arts.s2_4|The singer's new album is better than the old one.||Şarkıcının yeni albümü eskisinden daha iyi.|
+music_arts.s2_5|He painted a portrait of his mother last year.|Last year he painted a portrait of his mother.|Geçen yıl annesinin portresini yaptı.|
+music_arts.s2_6|We bought tickets for the jazz festival in July.||Temmuzdaki caz festivaline bilet aldık.|
+music_arts.s2_7|She is taking a pottery class on Saturdays.|On Saturdays she is taking a pottery class.|Cumartesi günleri çömlek kursuna gidiyor.|
+music_arts.s2_8|The costumes in this musical are amazing.||Bu müzikaldeki kostümler harika.|

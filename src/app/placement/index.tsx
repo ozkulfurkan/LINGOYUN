@@ -83,8 +83,7 @@ function Test({ profileId, courseId, profileType, self }: TestProps) {
     const correct = next.placement.finished.reduce((sum, b) => sum + b.correct, 0);
     const scale = findCourse(courseId)?.levels[profileType] ?? [];
     savePath(
-      profileId,
-      courseId,
+      { id: profileId, type: profileType, courseId },
       startPath(
         pathOf(content, courseId, profileType),
         scale,

@@ -1,0 +1,86 @@
+@theme adult.numbers_trends
+@title numbers_trends
+@band B2
+
+@words
+@kind word noun
+numbers_trends.trend|trend||eğilim|trend
+numbers_trends.graph|graph||grafik|
+numbers_trends.chart|chart||çizelge|grafik
+numbers_trends.survey|survey||anket|
+numbers_trends.statistics|statistics||istatistik|
+numbers_trends.average|average||ortalama|
+numbers_trends.percentage|percentage||yüzde|yüzdelik oran
+numbers_trends.proportion|proportion||oran|
+numbers_trends.figure|figure||rakam|sayı
+@kind word verb
+numbers_trends.estimate|estimate||tahmin etmek|
+@kind word noun
+numbers_trends.approximately|approximately||yaklaşık olarak|yaklaşık
+numbers_trends.roughly|roughly||aşağı yukarı|kabaca
+@kind word verb
+numbers_trends.rise|rise||yükselmek|artmak
+numbers_trends.decline|decline||azalmak|gerilemek
+@kind word noun
+numbers_trends.decrease|decrease||azalma|azalmak
+@kind word verb
+numbers_trends.fluctuate|fluctuate||dalgalanmak|
+numbers_trends.remain_stable|remain stable||sabit kalmak|
+numbers_trends.halve|halve||yarıya inmek|yarıya indirmek
+numbers_trends.exceed|exceed||aşmak|
+@kind word noun
+numbers_trends.sharply|sharply||keskin biçimde|hızla
+numbers_trends.steadily|steadily||istikrarlı biçimde|düzenli olarak
+numbers_trends.significant|significant||önemli|kayda değer
+numbers_trends.significantly|significantly||önemli ölçüde|
+numbers_trends.dramatic|dramatic||çarpıcı|ani
+numbers_trends.slight|slight||hafif|küçük
+numbers_trends.forecast|forecast||öngörü|tahmin
+numbers_trends.growth|growth||büyüme|
+numbers_trends.long_term|long-term||uzun vadeli|
+numbers_trends.short_term|short-term||kısa vadeli|
+@kind phrase
+numbers_trends.compared_with|compared with|compared to|-e kıyasla|ile karşılaştırıldığında
+numbers_trends.according_to|according to||-e göre|
+numbers_trends.on_average|on average||ortalama olarak|
+numbers_trends.in_total|in total||toplamda|
+@kind word noun
+numbers_trends.range|range||aralık|
+@kind word verb
+numbers_trends.range_from|range from||-den -e değişmek|
+@kind word noun
+numbers_trends.respondent|respondent||katılımcı|yanıtlayan
+numbers_trends.accurate|accurate||doğru|kesin
+numbers_trends.misleading|misleading||yanıltıcı|
+numbers_trends.evenly|evenly||eşit olarak|
+numbers_trends.respectively|respectively||sırasıyla|
+
+@sentences 1
+numbers_trends.s1_1|Sales dropped sharply last month.|Last month sales dropped sharply.|Satışlar geçen ay hızla düştü.|
+numbers_trends.s1_2|The price remained stable.||Fiyat sabit kaldı.|
+numbers_trends.s1_3|This graph is misleading.||Bu grafik yanıltıcı.|
+numbers_trends.s1_4|The cost exceeded our budget.||Maliyet bütçemizi aştı.|
+numbers_trends.s1_5|The population has doubled.||Nüfus iki katına çıktı.|
+numbers_trends.s1_6|The estimate was accurate.||Tahmin doğruydu.|
+numbers_trends.s1_7|On average, we sleep seven hours.|We sleep seven hours on average.|Ortalama olarak yedi saat uyuyoruz.|
+numbers_trends.s1_8|Nobody can predict the future.||Geleceği kimse tahmin edemez.|
+
+@sentences 2
+numbers_trends.s2_1|According to the survey, most people prefer working from home.|Most people prefer working from home according to the survey.|Ankete göre çoğu insan evden çalışmayı tercih ediyor.|
+numbers_trends.s2_2|House prices have risen steadily over the past decade.|Over the past decade house prices have risen steadily.|Ev fiyatları son on yılda istikrarlı biçimde yükseldi.|
+numbers_trends.s2_3|The chart shows the average temperature for each month.||Çizelge her ayın ortalama sıcaklığını gösteriyor.|
+numbers_trends.s2_4|Roughly a third of our customers are students.||Müşterilerimizin aşağı yukarı üçte biri öğrenci.|
+numbers_trends.s2_5|Oil prices fluctuate depending on the political situation.||Petrol fiyatları siyasi duruma göre dalgalanıyor.|
+numbers_trends.s2_6|The number of visitors reached its peak in August.|In August the number of visitors reached its peak.|Ziyaretçi sayısı ağustosta en yüksek noktasına ulaştı.|
+numbers_trends.s2_7|There was only a slight decrease in unemployment.||İşsizlikte yalnızca hafif bir azalma oldu.|
+numbers_trends.s2_8|The proportion of women in our company is growing.||Şirketimizdeki kadınların oranı artıyor.|
+
+@sentences 3
+numbers_trends.s3_1|Compared with last year, online sales have risen by forty percent while store sales have declined.|Online sales have risen by forty percent while store sales have declined compared with last year.|Geçen yıla kıyasla internet satışları yüzde kırk artarken mağaza satışları geriledi.|
+numbers_trends.s3_2|Ages in the survey ranged from eighteen to seventy, and over two thousand respondents took part in total.||Ankette yaşlar on sekizden yetmişe kadar değişiyordu ve toplamda iki binden fazla kişi katıldı.|
+numbers_trends.s3_3|Experts predict that the demand for electric cars will double within the next five years.||Uzmanlar elektrikli araba talebinin önümüzdeki beş yıl içinde iki katına çıkacağını öngörüyor.|
+numbers_trends.s3_4|The figures look impressive at a glance, but they hide significant differences between the regions.||Rakamlar bir bakışta etkileyici görünüyor ama bölgeler arasındaki önemli farkları gizliyor.|
+numbers_trends.s3_5|London and Paris welcomed twenty and seventeen million tourists respectively, according to the latest statistics.|According to the latest statistics London and Paris welcomed twenty and seventeen million tourists respectively.|Son istatistiklere göre Londra ve Paris sırasıyla yirmi ve on yedi milyon turist ağırladı.|
+numbers_trends.s3_6|If growth continues at this rate, the company will need to hire a hundred more people.|The company will need to hire a hundred more people if growth continues at this rate.|Büyüme bu hızda devam ederse şirketin yüz kişi daha işe alması gerekecek.|
+numbers_trends.s3_7|A short-term drop in profits is acceptable as long as the long-term trend remains positive.|As long as the long-term trend remains positive a short-term drop in profits is acceptable.|Uzun vadeli eğilim olumlu kaldığı sürece kârdaki kısa vadeli düşüş kabul edilebilir.|
+numbers_trends.s3_8|The breakdown of costs shows that we spend approximately half of our budget on advertising.||Maliyet dökümü, bütçemizin yaklaşık yarısını reklama harcadığımızı gösteriyor.|

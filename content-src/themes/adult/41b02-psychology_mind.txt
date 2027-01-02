@@ -1,0 +1,83 @@
+@theme adult.psychology_mind
+@title psychology_mind
+@band B2
+
+@words
+@kind word noun
+psychology_mind.emotion|emotion||duygu|
+psychology_mind.emotional|emotional||duygusal|
+psychology_mind.mood|mood||ruh hâli|ruh hali
+@kind phrase
+psychology_mind.mood_swing|mood swing||ruh hâli değişimi|
+psychology_mind.panic_attack|panic attack||panik atak|
+@kind word noun
+psychology_mind.insomnia|insomnia||uykusuzluk|
+psychology_mind.self_confidence|self-confidence||özgüven|
+psychology_mind.self_control|self-control||öz denetim|irade
+psychology_mind.willpower|willpower||irade gücü|irade
+psychology_mind.intuition|intuition||sezgi|
+@kind phrase
+psychology_mind.gut_feeling|gut feeling||içgüdü|içine doğma
+@kind word verb
+psychology_mind.regret|regret||pişman olmak|
+@kind word noun
+psychology_mind.guilt|guilt||suçluluk duygusu|suçluluk
+psychology_mind.shame|shame||utanç|
+psychology_mind.envy|envy||kıskançlık|haset
+psychology_mind.despair|despair||çaresizlik|umutsuzluk
+psychology_mind.relief|relief||rahatlama|ferahlama
+psychology_mind.frustration|frustration||hayal kırıklığı|hüsran
+psychology_mind.frustrated|frustrated||hüsrana uğramış|bıkkın
+psychology_mind.irritated|irritated||sinirlenmiş|rahatsız
+psychology_mind.furious|furious||öfkeden deliye dönmüş|çok öfkeli
+psychology_mind.terrified|terrified||dehşete kapılmış|çok korkmuş
+psychology_mind.astonished|astonished||hayrete düşmüş|çok şaşırmış
+psychology_mind.delighted|delighted||çok memnun|çok sevinmiş
+psychology_mind.desperate|desperate||çaresiz|
+psychology_mind.homesick|homesick||vatan hasreti çeken|evini özlemiş
+psychology_mind.ashamed|ashamed||utanmış|mahcup
+psychology_mind.suspicion|suspicion||şüphe|kuşku
+psychology_mind.instinctively|instinctively||içgüdüsel olarak|
+psychology_mind.therapist|therapist||terapist|
+psychology_mind.therapy|therapy||terapi|
+psychology_mind.counseling|counseling||danışmanlık|psikolojik destek
+psychology_mind.mindfulness|mindfulness||bilinçli farkındalık|
+psychology_mind.meditation|meditation||meditasyon|
+@kind phrase
+psychology_mind.long_term_memory|long-term memory||uzun süreli bellek|
+psychology_mind.memory_loss|memory loss||hafıza kaybı|
+@kind word noun
+psychology_mind.habit|habit||alışkanlık|
+psychology_mind.addiction|addiction||bağımlılık|
+psychology_mind.temptation|temptation||ayartma|baştan çıkarma
+psychology_mind.distraction|distraction||dikkat dağıtıcı şey|dikkat dağınıklığı
+
+@sentences 1
+psychology_mind.s1_1|I regret saying that to her.||Ona bunu söylediğime pişmanım.|
+psychology_mind.s1_2|He suffers from insomnia.||O uykusuzluk çekiyor.|
+psychology_mind.s1_3|What a relief!||Ne büyük rahatlama!|
+psychology_mind.s1_4|My mother was furious.||Annem çok öfkeliydi.|
+psychology_mind.s1_5|Trust your gut feeling.||İçgüdüne güven.|
+psychology_mind.s1_6|She is a perfectionist.||O bir mükemmeliyetçi.|
+psychology_mind.s1_7|I felt homesick at first.|At first I felt homesick.|İlk başta memleketimi özledim.|
+psychology_mind.s1_8|Nothing comes to mind.||Aklıma hiçbir şey gelmiyor.|
+
+@sentences 2
+psychology_mind.s2_1|Do not bottle up your emotions; talk to someone.||Duygularını içine atma, biriyle konuş.|
+psychology_mind.s2_2|He had his first panic attack on a crowded train.|On a crowded train he had his first panic attack.|İlk panik atağını kalabalık bir trende geçirdi.|
+psychology_mind.s2_3|It takes a lot of willpower to quit smoking.||Sigarayı bırakmak çok irade ister.|
+psychology_mind.s2_4|She was ashamed of the way she had behaved.||Davranış biçiminden utanıyordu.|
+psychology_mind.s2_5|I am sorry I snapped at you this morning.||Bu sabah seni terslediğim için özür dilerim.|
+psychology_mind.s2_6|Breaking an old habit is harder than starting a new one.||Eski bir alışkanlığı bırakmak yenisine başlamaktan daha zordur.|
+psychology_mind.s2_7|We were astonished to hear that he had left the country.||Ülkeyi terk ettiğini duyunca çok şaşırdık.|
+psychology_mind.s2_8|Therapy helped her to deal with her feelings of guilt.||Terapi, suçluluk duygusuyla baş etmesine yardım etti.|
+
+@sentences 3
+psychology_mind.s3_1|My phone is such a distraction that I have to leave it in another room when I study.||Telefonum dikkatimi o kadar dağıtıyor ki ders çalışırken onu başka bir odada bırakmak zorunda kalıyorum.|
+psychology_mind.s3_2|Ten minutes of meditation every morning has improved both my mood and my concentration.|Ten minutes of meditation every morning has improved both my concentration and my mood.|Her sabah on dakika meditasyon yapmak hem ruh hâlimi hem de dikkatimi iyileştirdi.|
+psychology_mind.s3_3|Although she looked calm, she was so terrified that she could hardly hold the microphone.|She was so terrified that she could hardly hold the microphone although she looked calm.|Sakin görünse de o kadar korkmuştu ki mikrofonu zor tutuyordu.|
+psychology_mind.s3_4|Her self-confidence grew once she realized that everyone else was just as nervous as she was.|Once she realized that everyone else was just as nervous as she was her self-confidence grew.|Herkesin en az onun kadar gergin olduğunu anlayınca özgüveni arttı.|
+psychology_mind.s3_5|There is a fine line between admiration and envy, and social media makes it even thinner.||Hayranlıkla haset arasında ince bir çizgi vardır ve sosyal medya bu çizgiyi daha da inceltir.|
+psychology_mind.s3_6|Do not lose heart if you fail the first time; most successful people have failed many times.||İlk seferinde başarısız olursan cesaretini kaybetme; başarılı insanların çoğu defalarca başarısız olmuştur.|
+psychology_mind.s3_7|The smell of fresh bread always reminds me of my grandmother and brings back happy memories.||Taze ekmek kokusu bana hep büyükannemi hatırlatır ve mutlu anıları geri getirir.|
+psychology_mind.s3_8|After the earthquake, many survivors needed counseling to deal with grief and the fear of losing control.|Many survivors needed counseling to deal with grief and the fear of losing control after the earthquake.|Depremden sonra hayatta kalanların çoğu, yasla ve kontrolü kaybetme korkusuyla baş etmek için psikolojik desteğe ihtiyaç duydu.|

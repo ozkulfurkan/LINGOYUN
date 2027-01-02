@@ -1,0 +1,78 @@
+@theme kid.kid_travel
+@title kid_travel
+@band L2
+
+@words
+travel.trip # trip = gezi
+travel.travel # travel = seyahat etmek
+travel.passport # passport = pasaport
+travel.seat # seat = koltuk
+@kind phrase
+kid_travel.bus_driver|bus driver||otobüs şoförü|
+kid_travel.train_station|train station||tren istasyonu|tren garı
+travel.platform # platform = peron
+@kind word noun
+kid_travel.tunnel|tunnel||tünel|
+travel.luggage # luggage = bagaj
+@kind phrase
+kid_travel.gas_station|gas station||benzin istasyonu|
+housing.gas # gas = doğal gaz
+kid_travel.parking_lot|parking lot||otopark|
+@kind word noun
+kid_travel.compass|compass||pusula|
+travel.guide # guide = rehber
+travel.tourist # tourist = turist
+travel.souvenir # souvenir = hediyelik eşya
+kid_travel.camp|camp||kamp|
+@kind word verb
+kid_travel.camping|camping||kamp yapmak|
+@kind word noun
+kid_travel.campfire|campfire||kamp ateşi|
+@kind phrase
+kid_travel.sleeping_bag|sleeping bag||uyku tulumu|
+@kind word noun
+kid_travel.flashlight|flashlight|torch|el feneri|
+kid_travel.binoculars|binoculars||dürbün|
+travel.pack # pack = bavul hazırlamak
+@kind word verb
+kid_travel.unpack|unpack||bavulu açmak|
+travel.arrive # arrive = varmak
+travel.leave # leave = ayrılmak
+action.stay # stay = kalmak
+action.visit # visit = ziyaret etmek
+kid_travel.miss_the_bus|miss the bus||otobüsü kaçırmak|
+travel.flight # flight = uçuş
+@kind phrase
+kid_travel.flight_attendant|flight attendant||uçuş görevlisi|hostes
+@kind word noun
+kid_travel.runway|runway||pist|
+@kind word verb
+kid_travel.take_off|take off||kalkmak|havalanmak
+kid_travel.land|land||inmek|iniş yapmak
+travel.border # border = sınır
+travel.abroad # abroad = yurt dışı
+@kind word noun
+kid_travel.continent|continent||kıta|
+kid_travel.europe|Europe||Avrupa|
+kid_travel.asia|Asia||Asya|
+kid_travel.africa|Africa||Afrika|
+
+@sentences 1
+kid_travel.s1_1|Where is my passport?||Pasaportum nerede?|
+kid_travel.s1_2|The train arrives at noon.|At noon the train arrives.|Tren öğlen varıyor.|
+kid_travel.s1_3|We sleep in a tent.||Çadırda uyuyoruz.|
+kid_travel.s1_4|The tunnel is dark.||Tünel karanlık.|
+kid_travel.s1_5|My seat is near the window.||Koltuğum pencerenin yanında.|
+kid_travel.s1_6|I need a flashlight.||Bir el fenerine ihtiyacım var.|
+kid_travel.s1_7|We visit my aunt in summer.|In summer we visit my aunt.|Yazın teyzemi ziyaret ederiz.|
+kid_travel.s1_8|The plane is on the runway.||Uçak pistte.|
+
+@sentences 2
+kid_travel.s2_1|We sit around the campfire and sing songs.||Kamp ateşinin etrafında oturup şarkı söylüyoruz.|
+kid_travel.s2_2|The plane takes off at seven in the morning.|At seven in the morning the plane takes off.|Uçak sabah yedide kalkıyor.|
+kid_travel.s2_3|A compass always shows the north.||Pusula her zaman kuzeyi gösterir.|
+kid_travel.s2_4|I pack my clothes before our trip.|Before our trip I pack my clothes.|Yolculuğumuzdan önce kıyafetlerimi topluyorum.|
+kid_travel.s2_5|The tourists take photos of the old castle.||Turistler eski kalenin fotoğraflarını çekiyor.|
+kid_travel.s2_6|Lions and elephants live in Africa.|Elephants and lions live in Africa.|Aslanlar ve filler Afrika'da yaşar.|
+kid_travel.s2_7|My father puts the luggage in the trunk.||Babam bavulları bagaja koyuyor.|
+kid_travel.s2_8|We arrive at the train station very early.||Tren istasyonuna çok erken varıyoruz.|

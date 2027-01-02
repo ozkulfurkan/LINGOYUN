@@ -1,0 +1,76 @@
+@theme kid.kid_school_2
+@title kid_school_2
+@band L2
+
+@words
+education.grammar # grammar = dil bilgisi
+@kind word noun
+kid_school_2.spelling|spelling||yazım|heceleme
+kid_school_2.alphabet|alphabet||alfabe|
+kid_school_2.sentence|sentence||cümle|
+kid_school_2.paragraph|paragraph||paragraf|
+education.dictionary # dictionary = sözlük
+education.subject # subject = konu
+kid_school_2.history|history||tarih|
+kid_school_2.geography|geography||coğrafya|
+@kind phrase
+kid_school_2.art_class|art class||resim dersi|
+work_school.exam # exam = sınav
+@kind word noun
+kid_school_2.quiz|quiz||kısa sınav|
+education.grade # grade = not
+quality.correct # correct = doğru
+quality.wrong # wrong = yanlış
+education.mistake # mistake = hata
+action.learn # learn = öğrenmek
+action.teach # teach = öğretmek
+education.study # study = ders çalışmak
+action.understand # understand = anlamak
+action.explain # explain = açıklamak
+action.remember # remember = hatırlamak
+action.forget # forget = unutmak
+actions_2.repeat # repeat = tekrarlamak
+work_career.raise # raise = zam
+kid_school_2.textbook|textbook||ders kitabı|
+@kind phrase
+kid_school_2.report_card|report card||karne|
+@kind word noun
+kid_school_2.timetable|timetable|schedule|ders programı|
+@kind phrase
+kid_school_2.school_bus|school bus||okul servisi|okul otobüsü
+@kind word noun
+kid_school_2.cafeteria|cafeteria||kantin|yemekhane
+kid_school_2.locker|locker||okul dolabı|dolap
+kid_school_2.stapler|stapler||zımba|
+@kind phrase
+kid_school_2.paper_clip|paper clip||ataş|
+@kind word noun
+kid_school_2.tape|tape||bant|
+kid_school_2.folder|folder||dosya|klasör
+@kind phrase
+kid_school_2.notice_board|notice board||ilan panosu|pano
+@kind word noun
+kid_school_2.highlighter|highlighter||fosforlu kalem|
+work.project # project = proje
+science_health.experiment # experiment = deney
+kid_school_2.group|group||grup|
+
+@sentences 1
+kid_school_2.s1_1|I know the answer.||Cevabı biliyorum.|
+kid_school_2.s1_2|This sentence is wrong.||Bu cümle yanlış.|
+kid_school_2.s1_3|Ask your teacher.||Öğretmenine sor.|
+kid_school_2.s1_4|My favorite subject is history.||En sevdiğim ders tarih.|
+kid_school_2.s1_5|We learn a new song.||Yeni bir şarkı öğreniyoruz.|
+kid_school_2.s1_6|Repeat after me, please.|Please repeat after me.|Benden sonra tekrar et lütfen.|
+kid_school_2.s1_7|The exam starts at nine.|At nine the exam starts.|Sınav dokuzda başlıyor.|
+kid_school_2.s1_8|I do not understand.||Anlamıyorum.|
+
+@sentences 2
+kid_school_2.s2_1|The school bus comes at eight every morning.|Every morning the school bus comes at eight.|Okul servisi her sabah sekizde gelir.|
+kid_school_2.s2_2|I made only one mistake in the quiz.|In the quiz I made only one mistake.|Kısa sınavda sadece bir hata yaptım.|
+kid_school_2.s2_3|We look up new words in the dictionary.||Yeni kelimelere sözlükten bakarız.|
+kid_school_2.s2_4|Our group works on a science project.||Grubumuz bir fen projesi üzerinde çalışıyor.|
+kid_school_2.s2_5|The teacher explains the rules of the game.||Öğretmen oyunun kurallarını açıklıyor.|
+kid_school_2.s2_6|There are twenty-six letters in the English alphabet.|In the English alphabet there are twenty-six letters.|İngiliz alfabesinde yirmi altı harf var.|
+kid_school_2.s2_7|My report card is very good this year.|This year my report card is very good.|Karnem bu yıl çok iyi.|
+kid_school_2.s2_8|Do not forget your textbook at home.||Ders kitabını evde unutma.|

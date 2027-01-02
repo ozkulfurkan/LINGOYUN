@@ -40,7 +40,7 @@ export function finishPassedStep(input: Input): { reward: SessionReward; progres
   if (!current) return { reward: result.reward, progress: input.progress };
 
   const next = passStep(input.progress, { mistakes: input.mistakes, perfect: input.perfect });
-  savePath(profileId, courseId, next);
+  savePath({ id: profileId, type: profileType, courseId }, next);
   const band = pathOf(content, courseId, profileType)[next.themeIndex]?.band;
   if (band) profilesStore.update((s) => setCourseLevel(s, profileId, band));
   return { reward: result.reward, progress: next };
@@ -48,7 +48,8 @@ export function finishPassedStep(input: Input): { reward: SessionReward; progres
 
 /** Lost every heart in the current step: the step stays, a little easier. */
 export function recordFailedStep(
-  input: Pick<Input, 'profileId' | 'courseId' | 'progress' | 'current'>,
+  input: Pick<Input, 'profileId' | 'courseId' | 'profileType' | 'progress' | 'current'>,
 ) {
-  if (input.current) savePath(input.profileId, input.courseId, failStep(input.progress));
+  const { profileId, courseId, profileType, progress, current } = input;
+  if (current) savePath({ id: profileId, type: profileType, courseId }, failStep(progress));
 }

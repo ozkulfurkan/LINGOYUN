@@ -1,0 +1,74 @@
+@theme kid.kid_meals
+@title kid_meals
+@band L1
+
+@words
+false_friend.toast # toast = kızarmış ekmek
+restaurant.fried # fried = kızartma
+restaurant.spicy # spicy = acı
+quality.salty # salty = tuzlu
+quality.delicious # delicious = lezzetli
+restaurant.dessert # dessert = tatlı
+restaurant.sauce # sauce = sos
+restaurant.kebab # kebab = kebap
+restaurant.steak # steak = biftek
+@kind word adjective
+kid_meals.sour|sour||ekşi|
+kid_meals.crunchy|crunchy||çıtır|gevrek
+@kind word noun
+kid_meals.cocoa|cocoa||kakao|
+kid_meals.pie|pie||turta|börek
+kid_meals.pudding|pudding||puding|
+kid_meals.noodles|noodles||erişte|noodle
+kid_meals.beans|beans||fasulye|fasulyeler
+@kind word verb
+kid_meals.lentil|lentil||mercimek|
+@kind phrase
+kid_meals.lentil_soup|lentil soup||mercimek çorbası|
+@kind word noun
+kid_meals.chickpea|chickpea||nohut|
+@kind phrase
+kid_meals.mashed_potatoes|mashed potatoes||patates püresi|
+kid_meals.fried_egg|fried egg||sahanda yumurta|
+kid_meals.boiled_egg|boiled egg||haşlanmış yumurta|
+kid_meals.meatball_soup|meatball soup||köfteli çorba|
+@kind word noun
+kid_meals.ketchup|ketchup||ketçap|
+kid_meals.mustard|mustard||hardal|
+kid_meals.mayonnaise|mayonnaise|mayo|mayonez|
+kid_meals.vinegar|vinegar||sirke|
+kid_meals.raisin|raisin||kuru üzüm|
+kid_meals.cranberry|cranberry||kızılcık|
+kid_meals.raspberry|raspberry||ahududu|
+kid_meals.mango|mango||mango|
+kid_meals.avocado|avocado||avokado|
+kid_meals.zucchini|zucchini|courgette|kabak|
+kid_meals.cauliflower|cauliflower||karnabahar|
+kid_meals.milkshake|milkshake||milkshake|süt shake
+kid_meals.smoothie|smoothie||smoothie|
+@kind phrase
+kid_meals.iced_tea|iced tea||buzlu çay|soğuk çay
+@kind word noun
+kid_meals.bagel|bagel||simit|halka ekmek
+kid_meals.waffle|waffle||waffle|
+kid_meals.donut|donut|doughnut|donut|çörek
+
+@sentences 1
+kid_meals.s1_1|The soup is delicious.||Çorba lezzetli.|
+kid_meals.s1_2|Lemons are sour.||Limonlar ekşidir.|
+kid_meals.s1_3|I like spicy food.||Baharatlı yemek severim.|
+kid_meals.s1_4|This toast is crunchy.||Bu tost çıtır.|
+kid_meals.s1_5|We have pie for dessert.||Tatlı olarak turta var.|
+kid_meals.s1_6|Do you want ketchup?||Ketçap ister misin?|
+kid_meals.s1_7|I want a fried egg.||Sahanda yumurta istiyorum.|
+kid_meals.s1_8|My snack is an apple.||Atıştırmalığım bir elma.|
+
+@sentences 2
+kid_meals.s2_1|I eat a boiled egg for breakfast.|For breakfast I eat a boiled egg.|Kahvaltıda haşlanmış yumurta yerim.|
+kid_meals.s2_2|My grandmother makes the best lentil soup.||En iyi mercimek çorbasını büyükannem yapar.|
+kid_meals.s2_3|Breakfast is the first meal of the day.||Kahvaltı günün ilk öğünüdür.|
+kid_meals.s2_4|We drink iced tea on hot days.|On hot days we drink iced tea.|Sıcak günlerde buzlu çay içeriz.|
+kid_meals.s2_5|There are raisins and nuts in this muffin.|There are nuts and raisins in this muffin.|Bu muffinde kuru üzüm ve fındık var.|
+kid_meals.s2_6|Chew your food before you swallow it.||Yemeğini yutmadan önce çiğne.|
+kid_meals.s2_7|The soup is salty but tasty.||Çorba tuzlu ama leziz.|
+kid_meals.s2_8|My little sister loves mashed potatoes.||Küçük kız kardeşim patates püresine bayılır.|

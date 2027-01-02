@@ -1,0 +1,76 @@
+@theme adult.verbs_c2
+@title verbs_c2
+@band C2
+
+@words
+@kind word verb
+verbs_c2.abate|abate||dinmek|hafiflemek
+verbs_c2.abhor|abhor||tiksinmek|nefret etmek
+verbs_c2.abscond|abscond||kaçıp gitmek|firar etmek
+verbs_c2.acquiesce|acquiesce||boyun eğmek|razı olmak
+verbs_c2.adjudicate|adjudicate||karara bağlamak|hüküm vermek
+verbs_c2.aggrandize|aggrandize||yüceltmek|büyütmek
+verbs_c2.alienate|alienate||yabancılaştırmak|uzaklaştırmak
+verbs_c2.assuage|assuage||yatıştırmak|hafifletmek
+verbs_c2.atone_for|atone for||telafi etmek|kefaretini ödemek
+verbs_c2.augment|augment||çoğaltmak|artırmak
+verbs_c2.berate|berate||azarlamak|paylamak
+verbs_c2.beguile|beguile||büyülemek|aldatmak
+verbs_c2.bequeath|bequeath||vasiyetle bırakmak|miras bırakmak
+verbs_c2.besmirch|besmirch||lekelemek|kirletmek
+verbs_c2.cajole|cajole||dil dökmek|tatlı dille kandırmak
+verbs_c2.castigate|castigate||sertçe eleştirmek|kınamak
+verbs_c2.coalesce|coalesce||kaynaşmak|birleşmek
+verbs_c2.commandeer|commandeer||el koymak|
+verbs_c2.commiserate|commiserate||derdini paylaşmak|üzüntüsünü paylaşmak
+verbs_c2.concoct|concoct||uydurmak|tertiplemek
+verbs_c2.congeal|congeal||pıhtılaşmak|donmak
+verbs_c2.conjure_up|conjure up||akla getirmek|gözünde canlandırmak
+verbs_c2.connive|connive||göz yummak|gizlice anlaşmak
+verbs_c2.deign|deign||tenezzül etmek|lütfetmek
+verbs_c2.denigrate|denigrate||karalamak|kötülemek
+verbs_c2.deride|deride||alay etmek|dalga geçmek
+verbs_c2.desecrate|desecrate||kutsallığını bozmak|saygısızlık etmek
+verbs_c2.disavow|disavow||reddetmek|tanımamak
+verbs_c2.disparage|disparage||küçük düşürmek|yermek
+verbs_c2.dissipate|dissipate||dağılmak|dağıtmak
+verbs_c2.eke_out|eke out||zar zor kazanmak|kıt kanaat sağlamak
+verbs_c2.emulate|emulate||örnek almak|öykünmek
+verbs_c2.encroach_on|encroach on||ihlal etmek|tecavüz etmek
+verbs_c2.engender|engender||doğurmak|yol açmak
+verbs_c2.espouse|espouse||benimsemek|savunmak
+verbs_c2.eschew|eschew||kaçınmak|uzak durmak
+verbs_c2.exhort|exhort||öğütlemek|yüreklendirmek
+verbs_c2.expedite|expedite||hızlandırmak|
+verbs_c2.extol|extol||göklere çıkarmak|övmek
+verbs_c2.extricate|extricate||kurtarmak|çekip çıkarmak
+
+@sentences 1
+verbs_c2.s1_1|The storm finally abated.|Finally the storm abated.|Fırtına nihayet dindi.|
+verbs_c2.s1_2|He feigned surprise.||Şaşırmış gibi yaptı.|
+verbs_c2.s1_3|I abhor every form of violence.||Şiddetin her türünden tiksinirim.|
+verbs_c2.s1_4|She was ostracized by her colleagues.||Meslektaşları tarafından dışlandı.|
+verbs_c2.s1_5|The river meanders through the valley.||Nehir vadi boyunca kıvrıla kıvrıla akıyor.|
+verbs_c2.s1_6|They flouted every safety rule.||Bütün güvenlik kurallarını hiçe saydılar.|
+verbs_c2.s1_7|The treasurer absconded with the money.||Sayman parayla birlikte kaçtı.|
+verbs_c2.s1_8|The fog slowly dissipated.|Slowly the fog dissipated.|Sis yavaş yavaş dağıldı.|
+
+@sentences 2
+verbs_c2.s2_1|The office was inundated with complaints after the price increase.|After the price increase the office was inundated with complaints.|Zamdan sonra ofis şikâyet yağmuruna tutuldu.|
+verbs_c2.s2_2|She bequeathed her entire library to the village school.||Bütün kütüphanesini vasiyetle köy okuluna bıraktı.|
+verbs_c2.s2_3|Are you insinuating that I stole the money?||Parayı benim çaldığımı mı ima ediyorsun?|
+verbs_c2.s2_4|He managed to cajole his father into lending him the car.||Dil dökerek babasını arabayı ona ödünç vermeye razı etti.|
+verbs_c2.s2_5|The minister was castigated for ignoring the early warnings.||Bakan, erken uyarıları göz ardı ettiği için sertçe eleştirildi.|
+verbs_c2.s2_6|Nothing he says will assuage her sense of guilt.||Söyleyeceği hiçbir şey onun suçluluk duygusunu yatıştırmayacak.|
+verbs_c2.s2_7|The farmers eke out a living on dry, stony land.||Çiftçiler kuru ve taşlı topraklarda kıt kanaat geçiniyor.|
+verbs_c2.s2_8|His arrogance alienated even his most loyal supporters.||Kibri en sadık destekçilerini bile ondan uzaklaştırdı.|
+
+@sentences 3
+verbs_c2.s3_1|The government tried to forestall the protests by promising reforms it had no intention of carrying out.||Hükûmet, gerçekleştirmeye hiç niyeti olmayan reformlar vaat ederek protestoların önüne geçmeye çalıştı.|
+verbs_c2.s3_2|Politicians who pander to fear rarely bother to mention the facts that might dissipate it.||Korkunun suyuna giden siyasetçiler, onu dağıtabilecek gerçeklerden nadiren söz etme zahmetine girer.|
+verbs_c2.s3_3|A few details gleaned from old letters allowed the historian to reconstruct the last weeks of the siege.||Eski mektuplardan derlenen birkaç ayrıntı, tarihçinin kuşatmanın son haftalarını yeniden kurgulamasını sağladı.|
+verbs_c2.s3_4|It is easier to disparage the work of others than to produce something worthy of criticism yourself.||Başkalarının işini yermek, eleştirilmeye değer bir şeyi kendin ortaya koymaktan daha kolaydır.|
+verbs_c2.s3_5|The smell of chalk instantly conjures up the cold classrooms in which I learned to read.||Tebeşir kokusu, okumayı öğrendiğim soğuk sınıfları bir anda gözümde canlandırır.|
+verbs_c2.s3_6|While innocent men languished in prison, the officials who had concocted the evidence were quietly promoted.|The officials who had concocted the evidence were quietly promoted while innocent men languished in prison.|Masum insanlar hapiste çürürken kanıtları uyduran görevliler sessizce terfi ettirildi.|
+verbs_c2.s3_7|She eschewed fame all her life and would surely have hated the statue they erected in her honor.||Hayatı boyunca şöhretten uzak durdu ve onuruna diktikleri heykelden kesinlikle nefret ederdi.|
+verbs_c2.s3_8|No apology can atone for what was done, but silence would only engender more bitterness.||Yapılanları hiçbir özür telafi edemez ama sessizlik yalnızca daha fazla kırgınlık doğurur.|

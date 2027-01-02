@@ -1,0 +1,72 @@
+@theme kid.kid_shopping
+@title kid_shopping
+@band L2
+
+@words
+shopping.shopping # shopping = alışveriş
+money.money # money = para
+money.price # price = fiyat
+quality.cheap # cheap = ucuz
+quality.expensive # expensive = pahalı
+money.cash # cash = nakit
+money.coin # coin = madenî para
+money.wallet # wallet = cüzdan
+@kind word noun
+kid_shopping.purse|purse||el çantası|cüzdan
+@kind phrase
+kid_shopping.shopping_list|shopping list||alışveriş listesi|
+shopping.shopping_cart # shopping cart = alışveriş arabası
+kid_shopping.shopping_bag|shopping bag||alışveriş çantası|alışveriş poşeti
+kid_shopping.shop_window|shop window||vitrin|
+place.market # market = market
+shopping.checkout # checkout = kasa
+money.receipt # receipt = fiş
+@kind word noun
+kid_shopping.sale|sale||indirim|
+action.buy # buy = satın almak
+money.sell # sell = satmak
+money.pay # pay = ödemek
+money.cost # cost = mal olmak
+money.spend # spend = harcamak
+action.choose # choose = seçmek
+action.try_on # try on = denemek
+shopping.product # product = ürün
+kid_shopping.bakery|bakery||fırın|pastane
+shopping.bookstore # bookstore = kitapçı
+@kind phrase
+kid_shopping.candy_store|candy store||şekerci|
+kid_shopping.gift_shop|gift shop||hediyelik eşya dükkânı|
+describing.closed # closed = kapalı
+@kind word noun
+kid_shopping.escalator|escalator||yürüyen merdiven|
+home.elevator # elevator = asansör
+@kind phrase
+kid_shopping.piggy_bank|piggy bank||kumbara|
+money.save # save = biriktirmek
+shopping.change # change = para üstü
+@kind word noun
+kid_shopping.dollar|dollar||dolar|
+kid_shopping.euro|euro||avro|euro
+kid_shopping.lira|lira||lira|
+shopping.salesperson # salesperson = satış görevlisi
+shopping.mall # mall = alışveriş merkezi
+
+@sentences 1
+kid_shopping.s1_1|How much is this?||Bu ne kadar?|
+kid_shopping.s1_2|It is ten liras.||On lira.|
+kid_shopping.s1_3|The store is closed.||Mağaza kapalı.|
+kid_shopping.s1_4|This toy is cheap.||Bu oyuncak ucuz.|
+kid_shopping.s1_5|I have a piggy bank.||Bir kumbaram var.|
+kid_shopping.s1_6|We pay at the checkout.||Kasada ödeme yapıyoruz.|
+kid_shopping.s1_7|Here is your change.||Para üstünüz burada.|
+kid_shopping.s1_8|What size are you?||Kaç beden giyiyorsun?|
+
+@sentences 2
+kid_shopping.s2_1|I save my money in my piggy bank.||Paramı kumbaramda biriktiriyorum.|
+kid_shopping.s2_2|We write a shopping list before we go to the market.|Before we go to the market we write a shopping list.|Pazara gitmeden önce alışveriş listesi yazarız.|
+kid_shopping.s2_3|These red shoes are too expensive for me.||Bu kırmızı ayakkabılar benim için çok pahalı.|
+kid_shopping.s2_4|She tries on a blue dress at the store.|At the store she tries on a blue dress.|Mağazada mavi bir elbise deniyor.|
+kid_shopping.s2_5|My mother buys fresh bread from the bakery.||Annem fırından taze ekmek alır.|
+kid_shopping.s2_6|The toys in the shop window are on sale.||Vitrindeki oyuncaklar indirimde.|
+kid_shopping.s2_7|We take the escalator to the second floor.||Yürüyen merdivenle ikinci kata çıkıyoruz.|
+kid_shopping.s2_8|I can choose one gift for my brother.|For my brother I can choose one gift.|Erkek kardeşim için bir hediye seçebilirim.|

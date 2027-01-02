@@ -1,0 +1,76 @@
+@theme adult.rare_adjectives
+@title rare_adjectives
+@band C2
+
+@words
+@kind word adjective
+rare_adjectives.abject|abject||sefil|acınası
+rare_adjectives.abstemious|abstemious||yeme içmede ölçülü|kanaatkâr
+rare_adjectives.acerbic|acerbic||iğneleyici|sert
+rare_adjectives.acrimonious|acrimonious||hırçın|kırıcı
+rare_adjectives.ambidextrous|ambidextrous||iki elini de kullanabilen|
+rare_adjectives.anachronistic|anachronistic||çağ dışı|zamana aykırı
+rare_adjectives.apocryphal|apocryphal||uydurma|doğruluğu şüpheli
+rare_adjectives.assiduous|assiduous||çalışkan|gayretli
+rare_adjectives.auspicious|auspicious||uğurlu|hayırlı
+rare_adjectives.banal|banal||bayağı|basmakalıp
+rare_adjectives.belligerent|belligerent||kavgacı|saldırgan
+rare_adjectives.benevolent|benevolent||hayırsever|iyiliksever
+rare_adjectives.bombastic|bombastic||tumturaklı|şişirme
+rare_adjectives.callous|callous||duyarsız|taş kalpli
+rare_adjectives.cantankerous|cantankerous||aksi|geçimsiz
+rare_adjectives.capricious|capricious||kaprisli|değişken
+rare_adjectives.caustic|caustic||yakıcı|iğneli
+rare_adjectives.circumspect|circumspect||temkinli|ihtiyatlı
+rare_adjectives.commensurate|commensurate||orantılı|denk
+rare_adjectives.convoluted|convoluted||dolambaçlı|karmaşık
+rare_adjectives.copious|copious||bol|çok miktarda
+rare_adjectives.corpulent|corpulent||şişman|göbekli
+rare_adjectives.credulous|credulous||saf|her şeye inanan
+rare_adjectives.cryptic|cryptic||şifreli|anlaşılması güç
+rare_adjectives.cursory|cursory||üstünkörü|baştan savma
+rare_adjectives.debonair|debonair||kibar ve şık|zarif
+rare_adjectives.decrepit|decrepit||köhne|eli ayağı tutmaz
+rare_adjectives.demure|demure||ağırbaşlı|çekingen
+rare_adjectives.despondent|despondent||umutsuz|kederli
+rare_adjectives.destitute|destitute||yoksul|muhtaç
+rare_adjectives.diffident|diffident||çekingen|özgüvensiz
+rare_adjectives.disingenuous|disingenuous||samimiyetsiz|içten olmayan
+rare_adjectives.ebullient|ebullient||coşkun|neşe dolu
+rare_adjectives.effusive|effusive||taşkın|duygularını abartılı gösteren
+rare_adjectives.egregious|egregious||göze batacak kadar kötü|vahim
+rare_adjectives.equivocal|equivocal||iki anlamlı|kaçamaklı
+rare_adjectives.erudite|erudite||âlim|çok bilgili
+rare_adjectives.esoteric|esoteric||yalnızca uzmanların bildiği|ezoterik
+rare_adjectives.exorbitant|exorbitant||fahiş|
+rare_adjectives.facetious|facetious||yersiz şakacı|ciddiyetsiz
+
+@sentences 1
+rare_adjectives.s1_1|The rent is simply exorbitant.||Kira tek kelimeyle fahiş.|
+rare_adjectives.s1_2|His question was rather inane.||Sorusu epey saçmaydı.|
+rare_adjectives.s1_3|She kept the kitchen immaculate.||Mutfağı tertemiz tutardı.|
+rare_adjectives.s1_4|The explanation was needlessly convoluted.||Açıklama gereksiz yere dolambaçlıydı.|
+rare_adjectives.s1_5|Their divorce was long and acrimonious.||Boşanmaları uzun ve kırıcı oldu.|
+rare_adjectives.s1_6|He left me a cryptic message.||Bana şifreli bir mesaj bıraktı.|
+rare_adjectives.s1_7|The noise was incessant.||Gürültü aralıksızdı.|
+rare_adjectives.s1_8|My uncle is cantankerous but kind.|My uncle is kind but cantankerous.|Amcam aksi ama iyi yürekli.|
+
+@sentences 2
+rare_adjectives.s2_1|The contract had received only a cursory glance from the lawyer.||Avukat sözleşmeye yalnızca üstünkörü bir göz atmıştı.|
+rare_adjectives.s2_2|Children have an insatiable curiosity about the world.||Çocukların dünyaya karşı doymak bilmez bir merakı vardır.|
+rare_adjectives.s2_3|Her salary is not commensurate with her experience.||Maaşı deneyimiyle orantılı değil.|
+rare_adjectives.s2_4|The film contains a lot of gratuitous violence.||Film çok fazla gereksiz şiddet içeriyor.|
+rare_adjectives.s2_5|He became despondent after losing his job and his home.|After losing his job and his home he became despondent.|İşini ve evini kaybedince umutsuzluğa kapıldı.|
+rare_adjectives.s2_6|She cast a furtive glance at her watch during the speech.|During the speech she cast a furtive glance at her watch.|Konuşma sırasında saatine kaçamak bir bakış attı.|
+rare_adjectives.s2_7|The journey left an indelible impression on all of us.||Yolculuk hepimizde silinmez bir iz bıraktı.|
+rare_adjectives.s2_8|Both sides remained intransigent throughout the negotiations.|Throughout the negotiations both sides remained intransigent.|Görüşmeler boyunca iki taraf da uzlaşmaz kaldı.|
+
+@sentences 3
+rare_adjectives.s3_1|The story about the king and the beggar is probably apocryphal, but it tells us a great deal about the era.||Kral ile dilencinin hikâyesi muhtemelen uydurma ama bize dönem hakkında çok şey anlatıyor.|
+rare_adjectives.s3_2|It would be disingenuous to claim that nobody in the company knew about the faulty brakes.||Şirkette kimsenin arızalı frenlerden haberi olmadığını iddia etmek samimiyetsizlik olur.|
+rare_adjectives.s3_3|Behind his garrulous and jovial manner, there was an insidious fear of being left alone.|There was an insidious fear of being left alone behind his garrulous and jovial manner.|Geveze ve neşeli tavrının ardında, yalnız bırakılmaya dair sinsi bir korku vardı.|
+rare_adjectives.s3_4|The professor was so erudite that students hesitated to interrupt him, even when his lectures became esoteric.||Profesör o kadar bilgiliydi ki öğrenciler, dersleri anlaşılmaz hâle geldiğinde bile sözünü kesmeye çekinirdi.|
+rare_adjectives.s3_5|Critics praised the director for taking a hackneyed plot and giving it an idiosyncratic charm.||Eleştirmenler, yönetmeni beylik bir konuyu alıp ona kendine özgü bir çekicilik kattığı için övdü.|
+rare_adjectives.s3_6|Her laconic reply disappointed the reporters, who had hoped for something more effusive.||Kısa ve öz cevabı, daha coşkulu bir şey uman muhabirleri hayal kırıklığına uğrattı.|
+rare_adjectives.s3_7|The inexorable rise of the sea has already forced several destitute communities to leave their islands.||Denizin önlenemez yükselişi şimdiden birçok yoksul topluluğu adalarını terk etmeye zorladı.|
+rare_adjectives.s3_8|He was a fervent supporter of the reform, though he remained circumspect when speaking to the press.||Reformun ateşli bir savunucusuydu, yine de basınla konuşurken temkinli davranıyordu.|

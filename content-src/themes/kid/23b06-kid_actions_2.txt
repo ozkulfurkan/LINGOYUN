@@ -1,0 +1,76 @@
+@theme kid.kid_actions_2
+@title kid_actions_2
+@band L3
+
+@words
+@kind word verb
+kid_actions_2.become|become||olmak|haline gelmek
+kid_actions_2.begin|begin||başlamak|
+action.bring # bring = getirmek
+action.send # send = göndermek
+action.receive # receive = teslim almak
+action.wear # wear = giymek
+actions_3.happen # happen = meydana gelmek
+actions_2.move # move = taşınmak
+kid_actions_2.fall_down|fall down||düşmek|
+kid_actions_2.stand_up|stand up||ayağa kalkmak|
+kid_actions_2.sit_down|sit down||oturmak|
+kid_actions_2.look_for|look for||aramak|
+kid_actions_2.look_after|look after||bakmak|ilgilenmek
+kid_actions_2.pick_up|pick up||almak|yerden almak
+kid_actions_2.turn_around|turn around||arkasını dönmek|
+kid_actions_2.get_on|get on||binmek|
+kid_actions_2.get_off|get off||inmek|
+kid_actions_2.go_out|go out||dışarı çıkmak|
+kid_actions_2.come_back|come back||geri gelmek|dönmek
+kid_actions_2.go_to_bed|go to bed||yatmak|yatağa gitmek
+action.get_up # get up = kalkmak
+kid_actions_2.lock|lock||kilitlemek|
+kid_actions_2.unlock|unlock||kilidini açmak|
+kid_actions_2.knock|knock||kapıyı çalmak|vurmak
+kid_actions_2.catch_up|catch up||yetişmek|
+kid_actions_2.spill|spill||dökmek|dökülmek
+kid_actions_2.slip|slip||kaymak|
+kid_actions_2.squeeze|squeeze||sıkmak|
+kid_actions_2.press|press||basmak|
+kid_actions_2.row|row||kürek çekmek|
+kid_actions_2.wrestle|wrestle||güreşmek|
+action.prepare # prepare = hazırlamak
+kid_actions_2.decorate|decorate||süslemek|
+kid_actions_2.complete|complete||tamamlamak|
+shopping.compare # compare = karşılaştırmak
+actions_3.allow # allow = izin vermek
+action.decide # decide = karar vermek
+action.try # try = denemek
+action.use # use = kullanmak
+kid_actions_2.need|need||ihtiyacı olmak|
+
+@sentences 1
+kid_actions_2.s1_1|Put on your coat.|Put your coat on.|Montunu giy.|
+kid_actions_2.s1_2|I dropped my phone.||Telefonumu düşürdüm.|
+kid_actions_2.s1_3|She tied her shoes.||Ayakkabılarını bağladı.|
+kid_actions_2.s1_4|Someone is knocking on the door.||Biri kapıyı çalıyor.|
+kid_actions_2.s1_5|Press the red button.||Kırmızı düğmeye bas.|
+kid_actions_2.s1_6|He tore the paper.||O kâğıdı yırttı.|
+kid_actions_2.s1_7|Come back soon!||Çabuk geri gel!|
+kid_actions_2.s1_8|Do not touch the oven.||Fırına dokunma.|
+
+@sentences 2
+kid_actions_2.s2_1|I am looking for my other glove.||Öbür eldivenimi arıyorum.|
+kid_actions_2.s2_2|We get off the bus at the next stop.|At the next stop we get off the bus.|Bir sonraki durakta otobüsten iniyoruz.|
+kid_actions_2.s2_3|He slipped on the ice and fell down.||Buzda kaydı ve düştü.|
+kid_actions_2.s2_4|My aunt looks after our cat on weekends.|On weekends my aunt looks after our cat.|Hafta sonları kedimize teyzem bakar.|
+kid_actions_2.s2_5|We decorated the classroom for the party.|For the party we decorated the classroom.|Sınıfı parti için süsledik.|
+kid_actions_2.s2_6|Please pick up your toys from the floor.|Pick up your toys from the floor, please.|Lütfen oyuncaklarını yerden topla.|
+kid_actions_2.s2_7|She spilled orange juice on her new dress.||Yeni elbisesine portakal suyu döktü.|
+kid_actions_2.s2_8|I want to become a pilot one day.|One day I want to become a pilot.|Bir gün pilot olmak istiyorum.|
+
+@sentences 3
+kid_actions_2.s3_1|When the bell rings, everyone stands up and goes out to the playground.|Everyone stands up and goes out to the playground when the bell rings.|Zil çalınca herkes ayağa kalkıp bahçeye çıkar.|
+kid_actions_2.s3_2|I tried to open the jar, but I was not strong enough.||Kavanozu açmaya çalıştım ama yeterince güçlü değildim.|
+kid_actions_2.s3_3|My mother lets me stay up late on Saturday nights.|On Saturday nights my mother lets me stay up late.|Annem cumartesi geceleri geç yatmama izin verir.|
+kid_actions_2.s3_4|We prepared everything before the guests arrived at our house.|Before the guests arrived at our house we prepared everything.|Misafirler evimize gelmeden önce her şeyi hazırladık.|
+kid_actions_2.s3_5|He turned around because he heard a strange noise behind him.|Because he heard a strange noise behind him he turned around.|Arkasında garip bir ses duyduğu için döndü.|
+kid_actions_2.s3_6|If you complete all the steps, you will win a gold star.|You will win a gold star if you complete all the steps.|Bütün adımları tamamlarsan altın bir yıldız kazanacaksın.|
+kid_actions_2.s3_7|She squeezed three oranges and gave me a glass of fresh juice.||Üç portakal sıktı ve bana bir bardak taze meyve suyu verdi.|
+kid_actions_2.s3_8|We decided to walk home because the weather was so nice.|Because the weather was so nice we decided to walk home.|Hava çok güzel olduğu için eve yürümeye karar verdik.|

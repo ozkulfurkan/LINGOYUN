@@ -1,0 +1,68 @@
+@theme adult.sports_1
+@title sports_1
+@band A1
+
+@words
+kid_sports.basketball # basketball = basketbol
+kid_sports.volleyball # volleyball = voleybol
+kid_sports.tennis # tennis = tenis
+kid_sports.table_tennis # table tennis = masa tenisi
+kid_sports.baseball # baseball = beyzbol
+kid_sports.golf # golf = golf
+kid_sports.bowling # bowling = bovling
+kid_sports.swimming # swimming = yüzme
+kid_sports.running # running = koşu
+kid_sports.skiing # skiing = kayak
+kid_sports.ice_skating # ice skating = buz pateni
+kid_sports.karate # karate = karate
+kid_sports.horse_riding # horseback riding = ata binme
+kid_sports.gymnastics # gymnastics = jimnastik
+kid_sports.gym # gym = spor salonu
+kid_sports.stadium # stadium = stadyum
+kid_places.swimming_pool # swimming pool = yüzme havuzu
+toy.ball # ball = top
+kid_sports.player # player = oyuncu
+kid_sports.coach # coach = antrenör
+kid_sports.referee # referee = hakem
+kid_sports.goalkeeper # goalkeeper = kaleci
+kid_sports.score # score = skor
+kid_sports.race # race = yarış
+kid_sports.winner # winner = kazanan
+kid_sports.champion # champion = şampiyon
+kid_sports.medal # medal = madalya
+kid_sports.trophy # trophy = kupa
+kid_sports.helmet # helmet = kask
+kid_sports.racket # racket = raket
+@kind word noun
+sports_1.net|net||ağ|file
+kid_sports.kick # kick = tekmelemek
+@kind word verb
+sports_1.ride|ride||binmek|sürmek
+sports_1.skate|skate||kaymak|paten kaymak
+sports_1.ski|ski||kayak yapmak|
+kid_toys.chess # chess = satranç
+toy.puzzle # puzzle = yapboz
+@kind word noun
+sports_1.cards|cards||oyun kâğıtları|iskambil
+kid_toys.video_game # video game = video oyunu
+kid_toys.board_game # board game = kutu oyunu
+
+@sentences 1
+sports_1.s1_1|I play tennis on Fridays.|On Fridays I play tennis.|Cuma günleri tenis oynarım.|
+sports_1.s1_2|The match starts at eight.|At eight the match starts.|Maç sekizde başlıyor.|
+sports_1.s1_3|He is a good goalkeeper.||O iyi bir kaleci.|
+sports_1.s1_4|We go to the gym.||Spor salonuna gideriz.|
+sports_1.s1_5|Can you ride a horse?||Ata binebilir misin?|
+sports_1.s1_6|She won a gold medal.||O altın madalya kazandı.|
+sports_1.s1_7|Swimming is fun.||Yüzmek eğlenceli.|
+sports_1.s1_8|The coach is angry.||Antrenör kızgın.|
+
+@sentences 2
+sports_1.s2_1|My son plays basketball after school.|After school my son plays basketball.|Oğlum okuldan sonra basketbol oynar.|
+sports_1.s2_2|Our team won the match by one goal.||Takımımız maçı bir golle kazandı.|
+sports_1.s2_3|We play chess or cards in the evening.|In the evening we play chess or cards.|Akşamları satranç ya da kâğıt oynarız.|
+sports_1.s2_4|There are many fans at the stadium today.|Today there are many fans at the stadium.|Bugün stadyumda çok taraftar var.|
+sports_1.s2_5|Always wear a helmet when you ride a bicycle.|When you ride a bicycle always wear a helmet.|Bisiklete binerken her zaman kask tak.|
+sports_1.s2_6|I want to learn karate this year.|This year I want to learn karate.|Bu yıl karate öğrenmek istiyorum.|
+sports_1.s2_7|The swimming pool is closed on Mondays.|On Mondays the swimming pool is closed.|Yüzme havuzu pazartesi günleri kapalı.|
+sports_1.s2_8|The winner of the race is only sixteen.||Yarışın galibi daha on altı yaşında.|

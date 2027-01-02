@@ -1,0 +1,78 @@
+@theme kid.kid_world_countries
+@title kid_world_countries
+@band L3
+
+@words
+@kind word noun
+kid_world_countries.england|England||İngiltere|
+kid_world_countries.germany|Germany||Almanya|
+kid_world_countries.france|France||Fransa|
+kid_world_countries.italy|Italy||İtalya|
+kid_world_countries.spain|Spain||İspanya|
+kid_world_countries.greece|Greece||Yunanistan|
+kid_world_countries.japan|Japan||Japonya|
+kid_world_countries.china|China||Çin|
+kid_world_countries.india|India||Hindistan|
+kid_world_countries.egypt|Egypt||Mısır|
+kid_world_countries.brazil|Brazil||Brezilya|
+kid_world_countries.canada|Canada||Kanada|
+kid_world_countries.mexico|Mexico||Meksika|
+kid_world_countries.russia|Russia||Rusya|
+kid_world_countries.united_states|United States|the United States|Amerika Birleşik Devletleri|
+kid_world_countries.world_map|world map||dünya haritası|
+kid_world_countries.flag|flag||bayrak|
+kid_world_countries.capital|capital||başkent|
+kid_world_countries.nation|nation||ulus|millet
+school.language # language = dil
+kid_world_countries.culture|culture||kültür|
+opinions.tradition # tradition = gelenek
+kid_world_countries.festival|festival||festival|
+kid_world_countries.population|population||nüfus|
+kid_world_countries.president|president||cumhurbaşkanı|başkan
+law_official.citizen # citizen = vatandaş
+kid_world_countries.foreign|foreign||yabancı|
+quality.famous # famous = ünlü
+kid_world_countries.monument|monument||anıt|
+kid_world_countries.statue|statue||heykel|
+kid_world_countries.temple|temple||tapınak|
+city_directions.mosque # mosque = cami
+kid_world_countries.church|church||kilise|
+kid_world_countries.equator|equator||ekvator|
+kid_world_countries.pole|pole||kutup|
+@kind phrase
+kid_world_countries.north_pole|North Pole||Kuzey Kutbu|
+kid_world_countries.south_pole|South Pole||Güney Kutbu|
+@kind word noun
+kid_world_countries.peace|peace||barış|
+kid_world_countries.war|war||savaş|
+education.translate # translate = çevirmek
+
+@sentences 1
+kid_world_countries.s1_1|My cousin lives in Germany.||Kuzenim Almanya'da yaşıyor.|
+kid_world_countries.s1_2|The capital of Turkey is Ankara.|Ankara is the capital of Turkey.|Türkiye'nin başkenti Ankara'dır.|
+kid_world_countries.s1_3|The flag is red and white.|The flag is white and red.|Bayrak kırmızı ve beyaz.|
+kid_world_countries.s1_4|Italy is famous for its pizza.||İtalya pizzasıyla ünlüdür.|
+kid_world_countries.s1_5|She speaks three languages.||O üç dil konuşuyor.|
+kid_world_countries.s1_6|The pyramids are in Egypt.||Piramitler Mısır'da.|
+kid_world_countries.s1_7|We want peace in the world.||Dünyada barış istiyoruz.|
+kid_world_countries.s1_8|Japan has many islands.||Japonya'nın birçok adası var.|
+
+@sentences 2
+kid_world_countries.s2_1|Penguins live near the South Pole.||Penguenler Güney Kutbu'nun yakınında yaşar.|
+kid_world_countries.s2_2|Show me Canada on the world map.|On the world map show me Canada.|Bana dünya haritasında Kanada'yı göster.|
+kid_world_countries.s2_3|Every country has its own culture and traditions.|Every country has its own traditions and culture.|Her ülkenin kendi kültürü ve gelenekleri vardır.|
+kid_world_countries.s2_4|We visited an old temple in Greece last summer.|Last summer we visited an old temple in Greece.|Geçen yaz Yunanistan'da eski bir tapınağı ziyaret ettik.|
+kid_world_countries.s2_5|The president lives in the capital city.||Cumhurbaşkanı başkentte yaşar.|
+kid_world_countries.s2_6|My friend from Spain is learning Turkish.||İspanyalı arkadaşım Türkçe öğreniyor.|
+kid_world_countries.s2_7|China has a very large population.||Çin'in çok büyük bir nüfusu var.|
+kid_world_countries.s2_8|There is a famous statue in the city square.|In the city square there is a famous statue.|Şehir meydanında ünlü bir heykel var.|
+
+@sentences 3
+kid_world_countries.s3_1|If I had a lot of money, I would travel to Japan.|I would travel to Japan if I had a lot of money.|Çok param olsaydı Japonya'ya seyahat ederdim.|
+kid_world_countries.s3_2|It is very hot near the equator and very cold at the poles.||Ekvatorun yakını çok sıcak, kutuplar ise çok soğuktur.|
+kid_world_countries.s3_3|People in different countries speak different languages but smile in the same way.||Farklı ülkelerdeki insanlar farklı diller konuşur ama aynı şekilde gülümser.|
+kid_world_countries.s3_4|During the festival, people wear traditional clothes and dance in the streets.||Festival sırasında insanlar geleneksel kıyafetler giyip sokaklarda dans eder.|
+kid_world_countries.s3_5|My pen friend lives in Brazil, so we write to each other in English.||Mektup arkadaşım Brezilya'da yaşıyor, bu yüzden birbirimize İngilizce yazıyoruz.|
+kid_world_countries.s3_6|When it is morning in Turkey, it is still night in the United States.|It is still night in the United States when it is morning in Turkey.|Türkiye'de sabahken Amerika Birleşik Devletleri'nde hâlâ gecedir.|
+kid_world_countries.s3_7|The Great Wall of China is so long that it crosses many mountains.||Çin Seddi o kadar uzundur ki birçok dağı aşar.|
+kid_world_countries.s3_8|We learned the names and flags of twenty countries at school this month.|This month we learned the names and flags of twenty countries at school.|Bu ay okulda yirmi ülkenin adını ve bayrağını öğrendik.|

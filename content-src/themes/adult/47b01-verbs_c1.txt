@@ -1,0 +1,76 @@
+@theme adult.verbs_c1
+@title verbs_c1
+@band C1
+
+@words
+@kind word verb
+verbs_c1.abide_by|abide by||uymak|bağlı kalmak
+verbs_c1.adhere_to|adhere to||bağlı kalmak|sadık kalmak
+verbs_c1.allay|allay||yatıştırmak|gidermek
+verbs_c1.amass|amass||biriktirmek|yığmak
+verbs_c1.articulate|articulate||açıkça dile getirmek|net ifade etmek
+verbs_c1.ascertain|ascertain||kesin olarak saptamak|öğrenmek
+verbs_c1.avert|avert||önlemek|savuşturmak
+verbs_c1.baffle|baffle||şaşırtmak|kafasını karıştırmak
+verbs_c1.belittle|belittle||küçümsemek|küçük görmek
+verbs_c1.bestow|bestow||bahşetmek|vermek
+verbs_c1.beware_of|beware of||sakınmak|dikkat etmek
+verbs_c1.broach|broach||konuyu açmak|gündeme getirmek
+verbs_c1.cease|cease||son vermek|durmak
+verbs_c1.cherish|cherish||üzerine titremek|el üstünde tutmak
+verbs_c1.cling_to|cling to||sıkı sıkı tutunmak|sarılmak
+verbs_c1.compel|compel||zorlamak|mecbur etmek
+verbs_c1.conceal|conceal||gizlemek|saklamak
+verbs_c1.contemplate|contemplate||derin düşünmek|düşünüp taşınmak
+verbs_c1.convey|convey||iletmek|aktarmak
+verbs_c1.culminate_in|culminate in||-le sonuçlanmak|doruğuna ulaşmak
+verbs_c1.cultivate|cultivate||geliştirmek|yetiştirmek
+verbs_c1.deceive|deceive||aldatmak|kandırmak
+verbs_c1.deem|deem||saymak|addetmek
+verbs_c1.defy|defy||karşı gelmek|meydan okumak
+verbs_c1.denounce|denounce||kınamak|açıkça suçlamak
+verbs_c1.deplete|deplete||tüketmek|
+verbs_c1.deteriorate|deteriorate||kötüleşmek|bozulmak
+verbs_c1.devise|devise||tasarlamak|geliştirmek
+verbs_c1.diminish|diminish||azalmak|azaltmak
+verbs_c1.discard|discard||atmak|ıskartaya çıkarmak
+verbs_c1.disclose|disclose||açıklamak|ifşa etmek
+verbs_c1.disregard|disregard||göz ardı etmek|aldırmamak
+verbs_c1.divert|divert||yönünü değiştirmek|başka yöne çekmek
+verbs_c1.embark_on|embark on||girişmek|başlamak
+verbs_c1.embrace|embrace||benimsemek|kucaklamak
+verbs_c1.endeavor|endeavor||çabalamak|gayret etmek
+verbs_c1.endorse|endorse||desteklemek|onaylamak
+verbs_c1.endure|endure||katlanmak|dayanmak
+verbs_c1.engross|engross||kendine bağlamak|içine çekmek
+verbs_c1.entail|entail||gerektirmek|beraberinde getirmek
+
+@sentences 1
+verbs_c1.s1_1|All members must abide by the rules.||Bütün üyeler kurallara uymak zorundadır.|
+verbs_c1.s1_2|She could not conceal her anger.||Öfkesini gizleyemedi.|
+verbs_c1.s1_3|Small businesses flourish in this town.|In this town small businesses flourish.|Bu kasabada küçük işletmeler gelişiyor.|
+verbs_c1.s1_4|His health is deteriorating quickly.||Sağlığı hızla kötüleşiyor.|
+verbs_c1.s1_5|The question completely baffled me.||Soru beni tamamen şaşırttı.|
+verbs_c1.s1_6|I cherish our long friendship.||Uzun dostluğumuzun üzerine titriyorum.|
+verbs_c1.s1_7|They narrowly averted a disaster.||Bir felaketi kıl payı önlediler.|
+verbs_c1.s1_8|The fighting has finally ceased.|Finally the fighting has ceased.|Çatışmalar nihayet durdu.|
+
+@sentences 2
+verbs_c1.s2_1|Nobody knew how to broach the subject of money.||Para konusunu nasıl açacağını kimse bilmiyordu.|
+verbs_c1.s2_2|The senator refused to disclose the source of the donation.||Senatör bağışın kaynağını açıklamayı reddetti.|
+verbs_c1.s2_3|Words alone cannot convey how grateful we are to you.||Size ne kadar minnettar olduğumuzu yalnızca sözler anlatamaz.|
+verbs_c1.s2_4|Lack of sleep can seriously impair your judgment.||Uykusuzluk muhakeme yeteneğinizi ciddi biçimde zayıflatabilir.|
+verbs_c1.s2_5|After years of saving, they embarked on a trip around the world.|They embarked on a trip around the world after years of saving.|Yıllarca para biriktirdikten sonra bir dünya turuna çıktılar.|
+verbs_c1.s2_6|He never belittles his students, even when they make silly mistakes.||Saçma hatalar yaptıklarında bile öğrencilerini asla küçümsemez.|
+verbs_c1.s2_7|The new road will divert heavy traffic away from the village.||Yeni yol ağır trafiği köyden uzaklaştıracak.|
+verbs_c1.s2_8|Our natural resources are being depleted faster than ever before.||Doğal kaynaklarımız hiç olmadığı kadar hızlı tüketiliyor.|
+
+@sentences 3
+verbs_c1.s3_1|The long series of protests culminated in the resignation of the minister and his entire team.||Uzun süren protestolar, bakanın ve bütün ekibinin istifasıyla sonuçlandı.|
+verbs_c1.s3_2|A good school does more than teach facts; it fosters curiosity and cultivates independent thinking.||İyi bir okul bilgi öğretmekten fazlasını yapar; merakı besler ve bağımsız düşünmeyi geliştirir.|
+verbs_c1.s3_3|Before you accept the promotion, you should contemplate what the extra responsibility would actually entail.|You should contemplate what the extra responsibility would actually entail before you accept the promotion.|Terfiyi kabul etmeden önce ek sorumluluğun gerçekte neler getireceğini iyice düşünmelisin.|
+verbs_c1.s3_4|The airline was fined because it had repeatedly failed to comply with international safety standards.||Havayolu şirketi, uluslararası güvenlik standartlarına defalarca uymadığı için para cezasına çarptırıldı.|
+verbs_c1.s3_5|Engineers have devised a clever system that enhances the performance of the battery without raising its cost.||Mühendisler, maliyetini artırmadan bataryanın performansını geliştiren akıllıca bir sistem tasarladı.|
+verbs_c1.s3_6|She clings to the hope that her brother, who vanished ten years ago, is still alive.||On yıl önce ortadan kaybolan erkek kardeşinin hâlâ hayatta olduğu umuduna sıkı sıkı tutunuyor.|
+verbs_c1.s3_7|Critics denounced the decision, while the business world endorsed it almost without exception.||Eleştirmenler kararı kınarken iş dünyası neredeyse istisnasız destekledi.|
+verbs_c1.s3_8|Having endured three years of war, the people were finally able to rebuild what they had lost.|The people were finally able to rebuild what they had lost having endured three years of war.|Üç yıllık savaşa katlandıktan sonra halk, kaybettiklerini nihayet yeniden inşa edebildi.|

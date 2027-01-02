@@ -1,0 +1,87 @@
+@theme adult.actions_1b
+@title actions_1b
+@band A1
+
+@words
+@kind word verb
+kid_actions_2.begin|begin||başlamak|
+@kind word verb
+kid_party.enjoy|enjoy||keyif almak|tadını çıkarmak
+kid_family.love # love = sevgi
+@kind word verb
+kid_actions_2.need|need||ihtiyacı olmak|
+@kind word verb
+kid_actions_2.become|become||olmak|haline gelmek
+actions_1b.put|put||koymak|
+actions_1b.turn_on|turn on||açmak|
+actions_1b.turn_off|turn off||kapatmak|
+actions_1b.look_at|look at||bakmak|
+@kind word verb
+kid_actions_2.look_for|look for||aramak|
+actions_1b.wait_for|wait for||beklemek|
+actions_1b.talk|talk||konuşmak|sohbet etmek
+@kind word verb
+kid_actions_2.stand_up|stand up||ayağa kalkmak|
+@kind word verb
+kid_actions_2.sit_down|sit down||oturmak|
+@kind word verb
+kid_actions_2.go_out|go out||dışarı çıkmak|
+@kind word verb
+kid_actions_2.come_back|come back||geri gelmek|dönmek
+@kind word verb
+kid_actions_2.go_to_bed|go to bed||yatmak|yatağa gitmek
+@kind word verb
+kid_actions_2.pick_up|pick up||almak|yerden almak
+actions_1b.fall_asleep|fall asleep||uyuyakalmak|uykuya dalmak
+actions_1b.dream|dream||rüya görmek|
+@kind word verb
+kid_party.shout|shout||bağırmak|
+@kind word verb
+kid_body_2.whisper|whisper||fısıldamak|
+kid_family.hug # hug = sarılmak
+kid_family.kiss # kiss = öpmek
+@kind word verb
+kid_numbers_2.add|add||eklemek|toplamak
+@kind word verb
+kid_actions_2.knock|knock||kapıyı çalmak|vurmak
+actions_1b.drop|drop||düşürmek|
+@kind word verb
+kid_actions_2.press|press||basmak|
+@kind word verb
+kid_home_2.feed|feed||beslemek|
+@kind word verb
+kid_body_2.shake|shake||sallamak|
+@kind word verb
+kid_actions_2.lock|lock||kilitlemek|
+actions_1b.hate|hate||nefret etmek|
+actions_1b.guess|guess||tahmin etmek|
+actions_1b.notice|notice||fark etmek|
+@kind word verb
+kid_feelings.worry|worry||endişelenmek|
+actions_1b.disturb|disturb||rahatsız etmek|
+@kind word verb
+kid_home_2.sweep|sweep||süpürmek|
+@kind word verb
+kid_garden.dig|dig||kazmak|
+actions_1b.pick|pick||seçmek|toplamak
+actions_1b.marry|marry||evlenmek|
+
+@sentences 1
+actions_1b.s1_1|Turn off the TV.|Turn the TV off.|Televizyonu kapat.|
+actions_1b.s1_2|I need your help.||Yardımına ihtiyacım var.|
+actions_1b.s1_3|Look at this photo.||Bu fotoğrafa bak.|
+actions_1b.s1_4|We go to bed at eleven.|At eleven we go to bed.|On birde yatarız.|
+actions_1b.s1_5|She loves her job.||O işini seviyor.|
+actions_1b.s1_6|Sit down, please.|Please sit down.|Otur lütfen.|
+actions_1b.s1_7|I was born in May.||Mayısta doğdum.|
+actions_1b.s1_8|They want to marry.||Onlar evlenmek istiyor.|
+
+@sentences 2
+actions_1b.s2_1|I am looking for my car keys.||Araba anahtarlarımı arıyorum.|
+actions_1b.s2_2|We are waiting for the train to Ankara.||Ankara trenini bekliyoruz.|
+actions_1b.s2_3|The phone is ringing in the other room.|In the other room the phone is ringing.|Öbür odada telefon çalıyor.|
+actions_1b.s2_4|He fell asleep in front of the television.|In front of the television he fell asleep.|Televizyonun karşısında uyuyakaldı.|
+actions_1b.s2_5|Put your bag on the chair.||Çantanı sandalyeye koy.|
+actions_1b.s2_6|Did you lock the door this morning?||Bu sabah kapıyı kilitledin mi?|
+actions_1b.s2_7|She came back from work very late.||İşten çok geç döndü.|
+actions_1b.s2_8|I feed my cat twice a day.|Twice a day I feed my cat.|Kedimi günde iki kez beslerim.|

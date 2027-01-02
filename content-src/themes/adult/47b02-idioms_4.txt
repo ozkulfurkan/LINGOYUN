@@ -1,0 +1,76 @@
+@theme adult.idioms_4
+@title idioms_4
+@band C1
+
+@words
+@kind idiom
+idioms_4.add_insult_to_injury|add insult to injury||yaraya tuz biber ekmek|üstüne tuz biber ekmek
+idioms_4.at_the_drop_of_a_hat|at the drop of a hat||en ufak bahanede|hiç düşünmeden
+idioms_4.barking_up_the_wrong_tree|barking up the wrong tree||yanlış kapıyı çalmak|yanlış yolda olmak
+idioms_4.be_over_the_moon|be over the moon||sevinçten havalara uçmak|
+idioms_4.bend_the_truth|bend the truth||gerçeği çarpıtmak|
+idioms_4.blow_off_steam|blow off steam||stres atmak|deşarj olmak
+idioms_4.bring_to_the_table|bring to the table||katkı olarak sunmak|
+idioms_4.by_word_of_mouth|by word of mouth||kulaktan kulağa|ağızdan ağıza
+idioms_4.call_a_spade_a_spade|call a spade a spade||açık konuşmak|eğriye eğri demek
+idioms_4.can_t_judge_a_book_by_its_cover|can't judge a book by its cover||dış görünüşe aldanmamak|kabuğuna bakıp karar vermemek
+idioms_4.caught_red_handed|caught red-handed||suçüstü yakalanmış|
+idioms_4.clear_the_air|clear the air||aradaki gerginliği gidermek|
+idioms_4.come_full_circle|come full circle||başladığı noktaya dönmek|
+idioms_4.cry_over_spilled_milk|cry over spilled milk||olmuş bitmişe üzülmek|
+idioms_4.cut_someone_some_slack|cut someone some slack||birine anlayış göstermek|üstüne gitmemek
+idioms_4.drop_the_ball|drop the ball||işi berbat etmek|elini yüzüne bulaştırmak
+idioms_4.eat_your_words|eat your words||sözünü geri almak|tükürdüğünü yalamak
+idioms_4.every_cloud_has_a_silver_lining|every cloud has a silver lining||her işte bir hayır vardır|
+idioms_4.fit_as_a_fiddle|fit as a fiddle||turp gibi|
+idioms_4.get_a_taste_of_your_own_medicine|get a taste of your own medicine||ettiğini bulmak|
+idioms_4.get_off_on_the_wrong_foot|get off on the wrong foot||ilişkiye kötü başlamak|yanlış başlamak
+idioms_4.get_wind_of|get wind of||kokusunu almak|duymak
+idioms_4.give_the_benefit_of_the_doubt|give the benefit of the doubt||iyi niyetli olduğunu varsaymak|kuşkuda lehine düşünmek
+idioms_4.go_against_the_grain|go against the grain||tabiatına ters gelmek|
+idioms_4.go_back_to_the_drawing_board|go back to the drawing board||sil baştan yapmak|en baştan başlamak
+idioms_4.have_second_thoughts|have second thoughts||tereddüt etmek|fikrini değiştirmeye başlamak
+idioms_4.hit_a_nerve|hit a nerve||bam teline basmak|hassas noktasına dokunmak
+idioms_4.in_a_nutshell|in a nutshell||kısacası|özetle
+idioms_4.it_takes_two_to_tango|it takes two to tango||bir elin nesi var iki elin sesi var|kavga için iki kişi gerekir
+idioms_4.jump_the_gun|jump the gun||acele davranmak|erken davranmak
+idioms_4.keep_your_chin_up|keep your chin up||moralini bozmamak|başını dik tutmak
+idioms_4.last_but_not_least|last but not least||son ama önemli olarak|
+idioms_4.let_the_cat_out_of_the_bag|let the cat out of the bag||baklayı ağzından çıkarmak|
+idioms_4.like_two_peas_in_a_pod|like two peas in a pod||bir elmanın iki yarısı gibi|
+idioms_4.live_from_hand_to_mouth|live from hand to mouth||kıt kanaat geçinmek|
+idioms_4.long_shot|long shot||zayıf ihtimal|
+idioms_4.make_ends_meet|make ends meet||iki yakasını bir araya getirmek|
+idioms_4.miss_the_boat|miss the boat||treni kaçırmak|fırsatı kaçırmak
+idioms_4.on_thin_ice|on thin ice||pamuk ipliğinde|tehlikeli durumda
+idioms_4.on_the_tip_of_my_tongue|on the tip of my tongue||dilimin ucunda|
+
+@sentences 1
+idioms_4.s1_1|Her name is on the tip of my tongue.||Adı dilimin ucunda.|
+idioms_4.s1_2|He called me out of the blue.|Out of the blue he called me.|Durup dururken beni aradı.|
+idioms_4.s1_3|The thief was caught red-handed.||Hırsız suçüstü yakalandı.|
+idioms_4.s1_4|We can barely make ends meet.||İki yakamızı zor bir araya getiriyoruz.|
+idioms_4.s1_5|My grandmother is as fit as a fiddle.||Büyükannem turp gibi.|
+idioms_4.s1_6|Please do not jump the gun.||Lütfen acele davranma.|
+idioms_4.s1_7|The twins are like two peas in a pod.||İkizler bir elmanın iki yarısı gibi.|
+idioms_4.s1_8|Let me sleep on it.||Bir gece düşüneyim.|
+
+@sentences 2
+idioms_4.s2_1|I go running after work to blow off steam.|To blow off steam I go running after work.|Stres atmak için işten sonra koşuya çıkıyorum.|
+idioms_4.s2_2|She is having second thoughts about moving to another city.||Başka bir şehre taşınma konusunda tereddüt etmeye başladı.|
+idioms_4.s2_3|We got off on the wrong foot, but now we are friends.||İlişkimiz kötü başladı ama şimdi arkadaşız.|
+idioms_4.s2_4|It was a surprise party until Ali let the cat out of the bag.|Until Ali let the cat out of the bag it was a surprise party.|Ali baklayı ağzından çıkarana kadar bu bir sürpriz partiydi.|
+idioms_4.s2_5|In a nutshell, we need more time and more money.|In a nutshell, we need more money and more time.|Kısacası, daha fazla zamana ve paraya ihtiyacımız var.|
+idioms_4.s2_6|The restaurant became popular by word of mouth.|By word of mouth the restaurant became popular.|Restoran kulaktan kulağa yayılarak ünlendi.|
+idioms_4.s2_7|Everyone walks on eggshells when the boss is angry.|When the boss is angry everyone walks on eggshells.|Patron kızgınken herkes diken üstünde.|
+idioms_4.s2_8|They have supported each other through thick and thin.|Through thick and thin they have supported each other.|İyi günde kötü günde birbirlerine destek oldular.|
+
+@sentences 3
+idioms_4.s3_1|Investing everything in one company means putting all your eggs in one basket, which is rarely wise.||Her şeyi tek bir şirkete yatırmak bütün yumurtaları aynı sepete koymak demektir, bu da nadiren akıllıcadır.|
+idioms_4.s3_2|The client rejected our design completely, so we have to go back to the drawing board.||Müşteri tasarımımızı tamamen reddetti, bu yüzden sil baştan yapmamız gerekiyor.|
+idioms_4.s3_3|Working from home three days a week gives me the best of both worlds.||Haftada üç gün evden çalışmak bana her iki dünyanın da en iyisini sunuyor.|
+idioms_4.s3_4|The flight was canceled and, to add insult to injury, the hotel refused to give our money back.||Uçuş iptal edildi, üstüne tuz biber eker gibi otel de paramızı iade etmeyi reddetti.|
+idioms_4.s3_5|Instead of crying over spilled milk, let us talk about what we can still save.|Let us talk about what we can still save instead of crying over spilled milk.|Olmuş bitmişe üzülmek yerine hâlâ neyi kurtarabileceğimizi konuşalım.|
+idioms_4.s3_6|After months of hard work, the team can finally see the light at the end of the tunnel.|The team can finally see the light at the end of the tunnel after months of hard work.|Aylarca süren sıkı çalışmanın ardından ekip nihayet tünelin ucundaki ışığı görebiliyor.|
+idioms_4.s3_7|His comment about her family clearly hit a nerve, because she left the room without a word.||Ailesiyle ilgili sözü belli ki bam teline bastı, çünkü tek kelime etmeden odadan çıktı.|
+idioms_4.s3_8|Give him the benefit of the doubt; he may have had a good reason for being so late.||İyi niyetli olduğunu varsay; bu kadar geç kalmasının geçerli bir nedeni olabilir.|

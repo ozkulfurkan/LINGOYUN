@@ -1,0 +1,90 @@
+@theme adult.outdoors
+@title outdoors
+@band A2
+
+@words
+@kind word noun
+kid_travel.camp|camp||kamp|
+outdoors.camping|camping||kamp yapma|kampçılık
+@kind word noun
+kid_garden.tent|tent||çadır|
+@kind phrase
+kid_travel.sleeping_bag|sleeping bag||uyku tulumu|
+@kind word noun
+kid_travel.campfire|campfire||kamp ateşi|
+@kind word noun
+kid_travel.compass|compass||pusula|
+@kind word noun
+kid_travel.binoculars|binoculars||dürbün|
+outdoors.trail|trail||patika|yürüyüş yolu
+@kind word verb
+outdoors.hike|hike||doğa yürüyüşü yapmak|
+@kind word noun
+outdoors.fishing|fishing||balık tutma|balıkçılık
+@kind phrase
+kid_sea_beach.fishing_rod|fishing rod||olta|
+@kind word noun
+outdoors.hunting|hunting||avcılık|av
+outdoors.sailing|sailing||yelkencilik|yelken
+outdoors.diving|diving||dalış|dalma
+outdoors.surfing|surfing||sörf|
+outdoors.rafting|rafting||rafting|
+outdoors.canoe|canoe||kano|
+@kind phrase
+kid_sea_beach.life_jacket|life jacket||can yeleği|
+@kind word noun
+kid_sea_beach.sunscreen|sunscreen||güneş kremi|
+@kind word noun
+kid_sea_beach.sunburn|sunburn||güneş yanığı|
+@kind word verb
+kid_sea_beach.sunbathe|sunbathe||güneşlenmek|
+@kind word noun
+kid_forest_animals.mosquito|mosquito||sivrisinek|
+@kind word noun
+kid_environment.insect|insect||böcek|
+@kind word verb
+outdoors.sting|sting||sokmak|
+outdoors.bite|bite||ısırmak|
+@kind word noun
+kid_describing_2.poisonous|poisonous||zehirli|
+outdoors.firewood|firewood||odun|
+@kind word noun
+kid_garden.barbecue|barbecue||mangal|
+outdoors.cooler|cooler||buz kutusu|soğutucu çanta
+outdoors.peak|peak||zirve|
+@kind word noun
+kid_sea_beach.cliff|cliff||uçurum|yalı
+outdoors.canyon|canyon||kanyon|
+@kind word noun
+kid_environment.glacier|glacier||buzul|
+outdoors.shore|shore||kıyı|sahil
+@kind word noun
+kid_sea_beach.tide|tide||gelgit|
+@kind phrase
+outdoors.national_park|national park||millî park|milli park
+@kind word noun
+outdoors.ranger|ranger||park görevlisi|korucu
+outdoors.steep|steep||dik|
+@kind word noun
+kid_describing_2.slippery|slippery||kaygan|
+outdoors.shallow|shallow||sığ|
+
+@sentences 1
+outdoors.s1_1|We put up the tent before dark.|Before dark we put up the tent.|Hava kararmadan çadırı kurduk.|
+outdoors.s1_2|The trail is very steep.||Patika çok dik.|
+outdoors.s1_3|A mosquito bit me.||Beni sivrisinek ısırdı.|
+outdoors.s1_4|The water is shallow here.|Here the water is shallow.|Su burada sığ.|
+outdoors.s1_5|Put on some sunscreen.||Biraz güneş kremi sür.|
+outdoors.s1_6|The rocks are slippery.||Kayalar kaygan.|
+outdoors.s1_7|I caught a big fish.||Büyük bir balık yakaladım.|
+outdoors.s1_8|Do not forget the compass.||Pusulayı unutma.|
+
+@sentences 2
+outdoors.s2_1|We sat around the campfire and told stories.||Kamp ateşinin etrafında oturup hikâyeler anlattık.|
+outdoors.s2_2|You must wear a life jacket in the canoe.|In the canoe you must wear a life jacket.|Kanoda can yeleği giymek zorundasın.|
+outdoors.s2_3|They reached the peak after six hours.|After six hours they reached the peak.|Altı saat sonra zirveye ulaştılar.|
+outdoors.s2_4|Some mushrooms in this forest are poisonous.||Bu ormandaki bazı mantarlar zehirli.|
+outdoors.s2_5|The thunderstorm started while we were hiking.|While we were hiking the thunderstorm started.|Biz yürüyüş yaparken fırtına başladı.|
+outdoors.s2_6|He got a bad sunburn on the first day.|On the first day he got a bad sunburn.|İlk gün güneşten fena yandı.|
+outdoors.s2_7|You can see eagles with these binoculars.|With these binoculars you can see eagles.|Bu dürbünle kartalları görebilirsin.|
+outdoors.s2_8|Camping is forbidden in this national park.|In this national park camping is forbidden.|Bu millî parkta kamp yapmak yasak.|

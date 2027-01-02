@@ -1,0 +1,70 @@
+@theme kid.kid_numbers_2
+@title kid_numbers_2
+@band L1
+
+@words
+numbers.million # million = milyon
+false_friend.billion # billion = milyar
+@kind word noun
+kid_numbers_2.pair|pair||çift|
+kid_numbers_2.dozen|dozen||düzine|
+kid_numbers_2.both|both||ikisi de|
+kid_numbers_2.double|double||iki kat|çift
+kid_numbers_2.once|once||bir kez|
+kid_numbers_2.twice|twice||iki kez|
+time.last # last = geçen
+time.next # next = gelecek
+numbers.fourth # fourth = dördüncü
+numbers.fifth # fifth = beşinci
+kid_numbers_2.sixth|sixth||altıncı|
+kid_numbers_2.seventh|seventh||yedinci|
+kid_numbers_2.eighth|eighth||sekizinci|
+kid_numbers_2.ninth|ninth||dokuzuncu|
+kid_numbers_2.tenth|tenth||onuncu|
+@kind word verb
+kid_numbers_2.add|add||eklemek|toplamak
+science_health.measure # measure = ölçmek
+@kind word noun
+kid_numbers_2.meter|meter|metre|metre|
+kid_numbers_2.centimeter|centimeter|centimetre|santimetre|
+kid_numbers_2.kilometer|kilometer|kilometre|kilometre|
+kid_numbers_2.kilogram|kilogram||kilogram|kilo
+kid_numbers_2.liter|liter|litre|litre|
+kid_numbers_2.gram|gram||gram|
+money.size # size = beden
+quality.wide # wide = geniş
+quality.narrow # narrow = dar
+describing_2.deep # deep = derin
+person.thin # thin = zayıf
+@kind word adjective
+kid_numbers_2.thick|thick||kalın|
+describing.high # high = yüksek
+describing.low # low = alçak
+kid_numbers_2.tiny|tiny||minik|küçücük
+kid_numbers_2.huge|huge||kocaman|devasa
+kid_numbers_2.equal|equal||eşit|
+@kind word noun
+kid_numbers_2.more|more||daha fazla|
+kid_numbers_2.less|less||daha az|
+kid_numbers_2.many|many||çok|
+kid_numbers_2.few|few||az|
+
+@sentences 1
+kid_numbers_2.s1_1|I have a pair of gloves.||Bir çift eldivenim var.|
+kid_numbers_2.s1_2|The box is huge.||Kutu kocaman.|
+kid_numbers_2.s1_3|The ant is tiny.||Karınca minik.|
+kid_numbers_2.s1_4|It is the third door.||Üçüncü kapı.|
+kid_numbers_2.s1_5|I am the fifth in line.||Sırada beşinciyim.|
+kid_numbers_2.s1_6|We need more paper.||Daha fazla kâğıda ihtiyacımız var.|
+kid_numbers_2.s1_7|The river is deep.||Nehir derin.|
+kid_numbers_2.s1_8|Is it enough?||Yeterli mi?|
+
+@sentences 2
+kid_numbers_2.s2_1|This table is two meters long.||Bu masa iki metre uzunluğunda.|
+kid_numbers_2.s2_2|I brush my teeth twice a day.|Twice a day I brush my teeth.|Günde iki kez dişlerimi fırçalarım.|
+kid_numbers_2.s2_3|We need one kilogram of apples.||Bir kilogram elmaya ihtiyacımız var.|
+kid_numbers_2.s2_4|The first book is thick and the second is thin.||Birinci kitap kalın, ikincisi ince.|
+kid_numbers_2.s2_5|The bridge is high and narrow.|The bridge is narrow and high.|Köprü yüksek ve dar.|
+kid_numbers_2.s2_6|Add two and five to get seven.|Add five and two to get seven.|Yedi bulmak için iki ile beşi topla.|
+kid_numbers_2.s2_7|There are a dozen eggs in the box.|In the box there are a dozen eggs.|Kutuda bir düzine yumurta var.|
+kid_numbers_2.s2_8|Can you guess my favorite number?||En sevdiğim sayıyı tahmin edebilir misin?|

@@ -1,0 +1,76 @@
+@theme kid.kid_describing_2
+@title kid_describing_2
+@band L3
+
+@words
+@kind word noun
+kid_describing_2.amazing|amazing||şaşırtıcı|inanılmaz
+describing.perfect # perfect = mükemmel
+describing.special # special = özel
+kid_describing_2.favorite|favorite|favourite|en sevilen|favori
+kid_describing_2.modern|modern||modern|
+kid_describing_2.wooden|wooden||ahşap|tahta
+kid_describing_2.golden|golden||altın renkli|altından
+kid_describing_2.shiny|shiny||parlak|
+kid_describing_2.round|round||yuvarlak|
+kid_describing_2.flat|flat||düz|yassı
+kid_describing_2.smooth|smooth||pürüzsüz|
+kid_describing_2.rough|rough||pürüzlü|
+describing_2.sharp # sharp = keskin
+kid_describing_2.pointed|pointed||sivri|
+kid_describing_2.sticky|sticky||yapışkan|
+kid_describing_2.slippery|slippery||kaygan|
+describing_2.crowded # crowded = kalabalık
+quality.busy # busy = meşgul
+quality.free # free = ücretsiz
+quality.possible # possible = mümkün
+kid_describing_2.impossible|impossible||imkânsız|imkansız
+describing.simple # simple = basit
+quality.same # same = aynı
+quality.different # different = farklı
+kid_describing_2.similar|similar||benzer|
+kid_describing_2.opposite|opposite||zıt|karşı
+kid_describing_2.careless|careless||dikkatsiz|
+kid_describing_2.helpful|helpful||yardımsever|
+describing_2.useful # useful = yararlı
+kid_describing_2.useless|useless||işe yaramaz|
+health.broken # broken = kırık
+kid_describing_2.missing|missing||eksik|kayıp
+describing.ready # ready = hazır
+kid_describing_2.wild|wild||vahşi|yabani
+kid_describing_2.tame|tame||evcil|
+kid_describing_2.poisonous|poisonous||zehirli|
+kid_describing_2.harmless|harmless||zararsız|
+kid_describing_2.elegant|elegant||zarif|şık
+quality.ugly # ugly = çirkin
+kid_describing_2.pretty|pretty||hoş|güzel
+
+@sentences 1
+kid_describing_2.s1_1|The floor is slippery.||Yer kaygan.|
+kid_describing_2.s1_2|Your idea is amazing.||Fikrin inanılmaz.|
+kid_describing_2.s1_3|The table is round.||Masa yuvarlak.|
+kid_describing_2.s1_4|Is this mushroom poisonous?||Bu mantar zehirli mi?|
+kid_describing_2.s1_5|My bed is comfortable.||Yatağım rahat.|
+kid_describing_2.s1_6|The glue is sticky.||Yapıştırıcı yapışkan.|
+kid_describing_2.s1_7|One piece is missing.||Bir parça eksik.|
+kid_describing_2.s1_8|Nothing is impossible.||Hiçbir şey imkânsız değildir.|
+
+@sentences 2
+kid_describing_2.s2_1|The twins look the same but they are very different.||İkizler aynı görünüyor ama çok farklılar.|
+kid_describing_2.s2_2|The streets are crowded on market day.|On market day the streets are crowded.|Pazar kurulduğu gün sokaklar kalabalıktır.|
+kid_describing_2.s2_3|A wild animal is not a good pet.||Vahşi bir hayvan iyi bir evcil hayvan değildir.|
+kid_describing_2.s2_4|This map is useful for our trip.|For our trip this map is useful.|Bu harita yolculuğumuz için faydalı.|
+kid_describing_2.s2_5|The stone is smooth and shiny.|The stone is shiny and smooth.|Taş pürüzsüz ve parlak.|
+kid_describing_2.s2_6|My broken bicycle is in the garage.||Bozuk bisikletim garajda.|
+kid_describing_2.s2_7|She is always helpful to new students.|To new students she is always helpful.|Yeni öğrencilere her zaman yardımseverdir.|
+kid_describing_2.s2_8|The old wooden bridge is not safe.||Eski ahşap köprü güvenli değil.|
+
+@sentences 3
+kid_describing_2.s3_1|The elephant looked weak and tired after the long walk.|After the long walk the elephant looked weak and tired.|Fil, uzun yürüyüşten sonra güçsüz ve yorgun görünüyordu.|
+kid_describing_2.s3_2|The questions were so simple that everyone finished early.||Sorular o kadar basitti ki herkes erken bitirdi.|
+kid_describing_2.s3_3|My shoes are similar to yours, but mine are a little bigger.||Ayakkabılarım seninkilere benziyor ama benimkiler biraz daha büyük.|
+kid_describing_2.s3_4|Be careful with the knife because it is very sharp.|Because it is very sharp be careful with the knife.|Bıçağa dikkat et, çünkü çok keskin.|
+kid_describing_2.s3_5|This is the most comfortable chair in the whole house.|In the whole house this is the most comfortable chair.|Bu, bütün evdeki en rahat sandalye.|
+kid_describing_2.s3_6|Some snakes are poisonous, but most of them are harmless.||Bazı yılanlar zehirlidir ama çoğu zararsızdır.|
+kid_describing_2.s3_7|He was careless and left his new jacket on the bus.||Dikkatsizdi ve yeni ceketini otobüste unuttu.|
+kid_describing_2.s3_8|The castle is ancient, but the houses around it are modern.||Kale çok eski ama etrafındaki evler modern.|

@@ -1,0 +1,66 @@
+@theme kid.kid_forest_animals
+@title kid_forest_animals
+@band L1
+
+@words
+@kind word noun
+kid_forest_animals.bat|bat||yarasa|
+kid_forest_animals.pony|pony||midilli|
+kid_forest_animals.mole|mole||köstebek|
+kid_forest_animals.beaver|beaver||kunduz|
+kid_forest_animals.otter|otter||su samuru|
+kid_forest_animals.raccoon|raccoon||rakun|
+kid_forest_animals.skunk|skunk||kokarca|
+kid_forest_animals.badger|badger||porsuk|
+kid_forest_animals.rat|rat||sıçan|fare
+kid_forest_animals.lizard|lizard||kertenkele|
+kid_forest_animals.pigeon|pigeon||güvercin|
+kid_forest_animals.crow|crow||karga|
+kid_forest_animals.seagull|seagull||martı|
+kid_forest_animals.swan|swan||kuğu|
+kid_forest_animals.stork|stork||leylek|
+kid_forest_animals.sparrow|sparrow||serçe|
+kid_forest_animals.woodpecker|woodpecker||ağaçkakan|
+kid_forest_animals.fly|fly||sinek|
+kid_forest_animals.mosquito|mosquito||sivrisinek|
+kid_forest_animals.wasp|wasp||yaban arısı|eşek arısı
+kid_forest_animals.grasshopper|grasshopper||çekirge|
+kid_forest_animals.dragonfly|dragonfly||yusufçuk|
+kid_forest_animals.caterpillar|caterpillar||tırtıl|
+kid_forest_animals.bull|bull||boğa|
+kid_forest_animals.llama|llama||lama|
+kid_forest_animals.jaguar|jaguar||jaguar|
+kid_forest_animals.chimpanzee|chimpanzee|chimp|şempanze|
+kid_forest_animals.seahorse|seahorse||denizatı|
+kid_forest_animals.starfish|starfish||denizyıldızı|deniz yıldızı
+kid_forest_animals.lobster|lobster||ıstakoz|
+kid_forest_animals.shrimp|shrimp||karides|
+kid_forest_animals.walrus|walrus||mors|
+kid_forest_animals.chameleon|chameleon||bukalemun|
+kid_forest_animals.scorpion|scorpion||akrep|
+kid_forest_animals.porcupine|porcupine||oklu kirpi|
+kid_forest_animals.cub|cub||yavru|yavru hayvan
+kid_forest_animals.wing|wing||kanat|
+kid_forest_animals.beak|beak||gaga|
+kid_forest_animals.horn|horn||boynuz|
+kid_forest_animals.claw|claw||pençe|
+
+@sentences 1
+kid_forest_animals.s1_1|The bat sleeps in a cave.||Yarasa mağarada uyur.|
+kid_forest_animals.s1_2|My pony is brown.||Midillim kahverengi.|
+kid_forest_animals.s1_3|The swan is white.||Kuğu beyaz.|
+kid_forest_animals.s1_4|I see a crow.||Bir karga görüyorum.|
+kid_forest_animals.s1_5|The stork has a red beak.||Leyleğin kırmızı bir gagası var.|
+kid_forest_animals.s1_6|This is a green lizard.||Bu yeşil bir kertenkele.|
+kid_forest_animals.s1_7|The bull has two horns.||Boğanın iki boynuzu var.|
+kid_forest_animals.s1_8|The seahorse is very small.||Denizatı çok küçük.|
+
+@sentences 2
+kid_forest_animals.s2_1|The woodpecker makes a hole in the tree.||Ağaçkakan ağaçta bir delik açar.|
+kid_forest_animals.s2_2|The caterpillar eats green leaves all day.||Tırtıl bütün gün yeşil yaprak yer.|
+kid_forest_animals.s2_3|The beaver lives near the river.||Kunduz nehrin yakınında yaşar.|
+kid_forest_animals.s2_4|Pigeons eat bread in the park.||Güvercinler parkta ekmek yer.|
+kid_forest_animals.s2_5|The mole has small eyes and big claws.|The mole has big claws and small eyes.|Köstebeğin küçük gözleri ve büyük pençeleri var.|
+kid_forest_animals.s2_6|A chameleon can change its color.||Bukalemun rengini değiştirebilir.|
+kid_forest_animals.s2_7|The bear plays with her two cubs.||Ayı iki yavrusuyla oynuyor.|
+kid_forest_animals.s2_8|The seagull flies over the blue sea.||Martı mavi denizin üstünde uçuyor.|

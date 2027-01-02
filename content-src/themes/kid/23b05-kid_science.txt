@@ -1,0 +1,86 @@
+@theme kid.kid_science
+@title kid_science
+@band L3
+
+@words
+science_health.laboratory # laboratory = laboratuvar
+science_health.microscope # microscope = mikroskop
+@kind word noun
+kid_science.magnet|magnet||mıknatıs|
+kid_science.liquid|liquid||sıvı|
+kid_science.solid|solid||katı|
+kid_science.atom|atom||atom|
+kid_science.heat|heat||ısı|
+kid_science.steam|steam||buhar|
+@kind word verb
+kid_science.freeze|freeze||donmak|dondurmak
+@kind word noun
+kid_science.force|force||kuvvet|
+kid_science.speed|speed||hız|
+kid_science.friction|friction||sürtünme|
+kid_science.electric|electric||elektrikli|
+kid_science.shadow|shadow||gölge|
+kid_science.reflection|reflection||yansıma|
+@kind word verb
+kid_science.mix|mix||karıştırmak|
+kid_science.observe|observe||gözlemlemek|
+@kind word noun
+kid_science.result|result||sonuç|
+kid_science.fact|fact||gerçek|bilgi
+science_health.theory # theory = teori
+kid_science.fossil|fossil||fosil|
+kid_science.mineral|mineral||mineral|
+kid_science.crystal|crystal||kristal|
+kid_science.lava|lava||lav|
+@kind word verb
+kid_science.erupt|erupt||patlamak|püskürmek
+@kind word noun
+kid_science.ash|ash||kül|
+kid_science.explosion|explosion||patlama|
+@kind phrase
+kid_science.test_tube|test tube||deney tüpü|
+kid_science.safety_glasses|safety glasses||koruyucu gözlük|
+@kind word noun
+kid_science.chemical|chemical||kimyasal|kimyasal madde
+kid_science.mammal|mammal||memeli|
+kid_science.reptile|reptile||sürüngen|
+kid_science.amphibian|amphibian||amfibi|iki yaşamlı
+kid_science.predator|predator||yırtıcı|avcı
+kid_science.prey|prey||av|
+environment.species # species = tür
+@kind phrase
+kid_science.food_chain|food chain||besin zinciri|
+kid_science.life_cycle|life cycle||yaşam döngüsü|
+@kind word noun
+kid_science.cell|cell||hücre|
+kid_science.invisible|invisible||görünmez|
+
+@sentences 1
+kid_science.s1_1|Water is a liquid.||Su bir sıvıdır.|
+kid_science.s1_2|The stone sinks quickly.||Taş hızla batar.|
+kid_science.s1_3|Air is invisible.||Hava görünmezdir.|
+kid_science.s1_4|Water freezes at zero degrees.|At zero degrees water freezes.|Su sıfır derecede donar.|
+kid_science.s1_5|Whales are mammals.||Balinalar memelidir.|
+kid_science.s1_6|The magnet pulls the nail.||Mıknatıs çiviyi çeker.|
+kid_science.s1_7|We observe the ants.||Karıncaları gözlemliyoruz.|
+kid_science.s1_8|Snakes are reptiles.||Yılanlar sürüngendir.|
+
+@sentences 2
+kid_science.s2_1|The volcano erupted and the lava was very hot.||Yanardağ patladı ve lav çok sıcaktı.|
+kid_science.s2_2|We found a fossil of a fish in the rock.|In the rock we found a fossil of a fish.|Kayada bir balık fosili bulduk.|
+kid_science.s2_3|Our shadows are long in the evening.|In the evening our shadows are long.|Gölgelerimiz akşamları uzundur.|
+kid_science.s2_4|You can see small cells with a microscope.|With a microscope you can see small cells.|Mikroskopla küçük hücreleri görebilirsin.|
+kid_science.s2_5|The chick hatches from the egg after three weeks.|After three weeks the chick hatches from the egg.|Civciv üç hafta sonra yumurtadan çıkar.|
+kid_science.s2_6|Wear your safety glasses during the experiment.|During the experiment wear your safety glasses.|Deney sırasında koruyucu gözlüğünü tak.|
+kid_science.s2_7|The speed of light is faster than sound.||Işığın hızı sesten daha yüksektir.|
+kid_science.s2_8|Steam comes out when the water boils.|When the water boils steam comes out.|Su kaynayınca buhar çıkar.|
+
+@sentences 3
+kid_science.s3_1|When you heat ice, it melts and turns into water.||Buzu ısıtınca erir ve suya dönüşür.|
+kid_science.s3_2|A chameleon uses camouflage, so its prey cannot see it.||Bukalemun kamuflaj kullanır, bu yüzden avı onu göremez.|
+kid_science.s3_3|The moon has no light; it reflects the light of the sun.||Ayın ışığı yoktur, güneşin ışığını yansıtır.|
+kid_science.s3_4|Wood floats on water because it is lighter than water.|Because it is lighter than water wood floats on water.|Tahta sudan hafif olduğu için suda yüzer.|
+kid_science.s3_5|In the food chain, the big fish eats the small fish.|The big fish eats the small fish in the food chain.|Besin zincirinde büyük balık küçük balığı yer.|
+kid_science.s3_6|We write down the results after we measure the temperature of the water.|After we measure the temperature of the water we write down the results.|Suyun sıcaklığını ölçtükten sonra sonuçları yazarız.|
+kid_science.s3_7|Frogs are amphibians, so they can live in water and on land.|Frogs are amphibians, so they can live on land and in water.|Kurbağalar amfibidir, bu yüzden suda da karada da yaşayabilirler.|
+kid_science.s3_8|Scientists think that there are millions of species we have not discovered.||Bilim insanları henüz keşfetmediğimiz milyonlarca tür olduğunu düşünüyor.|

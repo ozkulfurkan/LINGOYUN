@@ -1,0 +1,95 @@
+@theme adult.crime_safety
+@title crime_safety
+@band B1
+
+@words
+@kind word noun
+crime_safety.burglar|burglar||hırsız|ev hırsızı
+crime_safety.burglary|burglary||ev soygunu|hırsızlık
+crime_safety.robbery|robbery||soygun|
+@kind word verb
+crime_safety.rob|rob||soymak|
+@kind word noun
+crime_safety.murder|murder||cinayet|
+crime_safety.murderer|murderer||katil|
+crime_safety.suspect|suspect||şüpheli|
+crime_safety.fingerprint|fingerprint||parmak izi|
+@kind word noun
+kid_books_stories.clue|clue||ipucu|
+@kind phrase
+crime_safety.security_camera|security camera||güvenlik kamerası|
+@kind word noun
+crime_safety.alarm|alarm||alarm|
+@kind word verb
+crime_safety.investigate|investigate||soruşturmak|araştırmak
+@kind word noun
+crime_safety.investigation|investigation||soruşturma|
+@kind word verb
+crime_safety.accuse|accuse||suçlamak|
+crime_safety.confess|confess||itiraf etmek|
+crime_safety.deny|deny||inkâr etmek|inkar etmek
+@kind word noun
+crime_safety.sentence|sentence||ceza|mahkûmiyet
+@kind word adjective
+crime_safety.fine|fine||para cezası|
+@kind word noun
+crime_safety.jail|jail||hapishane|cezaevi
+crime_safety.weapon|weapon||silah|
+crime_safety.gun|gun||tabanca|silah
+@kind word verb
+crime_safety.shoot|shoot||ateş etmek|vurmak
+crime_safety.attack|attack||saldırmak|
+crime_safety.threaten|threaten||tehdit etmek|
+crime_safety.kidnap|kidnap||kaçırmak|
+@kind word noun
+crime_safety.blackmail|blackmail||şantaj|
+crime_safety.fraud|fraud||dolandırıcılık|
+crime_safety.scam|scam||dolandırıcılık tuzağı|dolandırıcılık
+@kind phrase
+crime_safety.con_artist|con artist||dolandırıcı|
+@kind word noun
+crime_safety.pickpocket|pickpocket||yankesici|
+crime_safety.shoplifting|shoplifting||mağaza hırsızlığı|
+crime_safety.vandalism|vandalism||vandallık|vandalizm
+crime_safety.smuggling|smuggling||kaçakçılık|
+@kind word verb
+crime_safety.break_into|break into||zorla girmek|
+crime_safety.get_away_with|get away with||paçayı kurtarmak|yanına kâr kalmak
+crime_safety.turn_yourself_in|turn yourself in||teslim olmak|
+@kind word noun
+crime_safety.bulletproof|bulletproof||kurşungeçirmez|
+crime_safety.self_defense|self-defense||meşru müdafaa|öz savunma
+@kind word verb
+crime_safety.warn|warn||uyarmak|
+@kind word noun
+crime_safety.warning|warning||uyarı|
+
+@sentences 1
+crime_safety.s1_1|Someone broke into our house.||Biri evimize zorla girdi.|
+crime_safety.s1_2|The suspect denied everything.||Şüpheli her şeyi inkâr etti.|
+crime_safety.s1_3|The alarm went off at midnight.|At midnight the alarm went off.|Alarm gece yarısı çaldı.|
+crime_safety.s1_4|He paid a fine for speeding.||Hız yaptığı için para cezası ödedi.|
+crime_safety.s1_5|The thief finally confessed.|Finally the thief confessed.|Hırsız sonunda itiraf etti.|
+crime_safety.s1_6|They threatened to call the police.||Polisi aramakla tehdit ettiler.|
+crime_safety.s1_7|The police found two clues.||Polis iki ipucu buldu.|
+crime_safety.s1_8|She took a self-defense class.||Öz savunma dersi aldı.|
+
+@sentences 2
+crime_safety.s2_1|The security camera recorded the robbery from start to finish.||Güvenlik kamerası soygunu baştan sona kaydetti.|
+crime_safety.s2_2|The detective found a fingerprint on the broken window.|On the broken window the detective found a fingerprint.|Dedektif kırık pencerede bir parmak izi buldu.|
+crime_safety.s2_3|My neighbor lost all his savings in an online scam.|In an online scam my neighbor lost all his savings.|Komşum bütün birikimini bir internet dolandırıcılığında kaybetti.|
+crime_safety.s2_4|The police warned us about pickpockets near the station.||Polis bizi istasyon yakınındaki yankesiciler konusunda uyardı.|
+crime_safety.s2_5|He was accused of a crime he did not commit.||İşlemediği bir suçla suçlandı.|
+crime_safety.s2_6|Two prisoners escaped from the jail last night.|Last night two prisoners escaped from the jail.|Dün gece hapishaneden iki mahkûm kaçtı.|
+crime_safety.s2_7|The judge gave him a sentence of five years.||Hâkim ona beş yıl ceza verdi.|
+crime_safety.s2_8|An officer was arrested for taking a bribe.||Bir memur rüşvet aldığı için tutuklandı.|
+
+@sentences 3
+crime_safety.s3_1|The burglars knew that the family was on vacation, so they took their time.||Hırsızlar ailenin tatilde olduğunu biliyordu, bu yüzden acele etmediler.|
+crime_safety.s3_2|If the witness had not called the police, the robbers would have got away with it.|The robbers would have got away with it if the witness had not called the police.|Tanık polisi aramasaydı soyguncular paçayı kurtaracaktı.|
+crime_safety.s3_3|After hiding in the forest for three days, the murderer turned himself in at the nearest police station.|The murderer turned himself in at the nearest police station after hiding in the forest for three days.|Katil, üç gün ormanda saklandıktan sonra en yakın karakola giderek teslim oldu.|
+crime_safety.s3_4|The kidnappers demanded a huge ransom, but the hostage was rescued before the family paid anything.||Kaçıranlar çok büyük bir fidye istedi ama aile bir şey ödemeden rehine kurtarıldı.|
+crime_safety.s3_5|Never share your bank details by phone, because con artists often pretend to work for your bank.||Banka bilgilerinizi asla telefonda paylaşmayın, çünkü dolandırıcılar sık sık bankanızda çalışıyormuş gibi davranır.|
+crime_safety.s3_6|The investigation lasted two years and showed that several officials had been involved in the smuggling.||Soruşturma iki yıl sürdü ve birkaç görevlinin kaçakçılığa karıştığını ortaya çıkardı.|
+crime_safety.s3_7|If you see anything suspicious on the train, please tell the driver or a police officer immediately.|Please tell the driver or a police officer immediately if you see anything suspicious on the train.|Trende şüpheli bir şey görürseniz lütfen hemen makiniste ya da bir polise haber verin.|
+crime_safety.s3_8|He claimed that he had acted in self-defense, but the fingerprints on the gun told another story.||Meşru müdafaada bulunduğunu iddia etti ama silahtaki parmak izleri başka bir hikâye anlatıyordu.|

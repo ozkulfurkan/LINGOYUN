@@ -1,0 +1,75 @@
+@theme adult.nature_1
+@title nature_1
+@band A1
+
+@words
+nature.grass # grass = çimen
+nature.leaf # leaf = yaprak
+kid_nature.root # root = kök
+kid_nature.seed # seed = tohum
+kid_nature.plant # plant = bitki
+kid_nature.bush # bush = çalı
+kid_nature.hill # hill = tepe
+kid_nature.valley # valley = vadi
+kid_nature.ocean # ocean = okyanus
+kid_nature.waterfall # waterfall = şelale
+kid_nature.cave # cave = mağara
+kid_nature.desert # desert = çöl
+kid_nature.field # field = tarla
+nature.rock # rock = kaya
+@kind word noun
+kid_garden.stone|stone||taş|
+nature.sand # sand = kum
+kid_nature.mud # mud = çamur
+kid_nature.pond # pond = gölet
+kid_nature.wave # wave = dalga
+nature.volcano # volcano = yanardağ
+kid_space.sunrise # sunrise = gün doğumu
+kid_space.sunset # sunset = gün batımı
+shape.star # star = yıldız
+kid_space.space # space = uzay
+@kind word noun
+kid_garden.rose|rose||gül|
+@kind word noun
+kid_garden.daisy|daisy||papatya|
+@kind word noun
+kid_garden.tulip|tulip||lale|
+vegetable.mushroom # mushroom = mantar
+kid_pets_farm.feather # feather = tüy
+kid_nature.nest # nest = yuva
+animal.worm # worm = solucan
+animal.snail # snail = salyangoz
+@kind word noun
+kid_garden.sunlight|sunlight||güneş ışığı|
+@kind word noun
+kid_garden.shade|shade||gölge|
+kid_months_weather.snowman # snowman = kardan adam
+@kind word noun
+kid_garden.puddle|puddle||su birikintisi|
+@kind word noun
+kid_garden.path|path||yol|patika
+@kind word noun
+kid_garden.soil|soil||toprak|
+@kind word noun
+kid_environment.nature|nature||doğa|
+nature_1.air|air||hava|
+
+@sentences 1
+nature_1.s1_1|The sunset is beautiful.||Gün batımı çok güzel.|
+nature_1.s1_2|There are many stars.||Çok yıldız var.|
+nature_1.s1_3|The leaves are yellow.||Yapraklar sarı.|
+nature_1.s1_4|We sit in the shade.||Gölgede oturuyoruz.|
+nature_1.s1_5|I love nature.||Doğayı severim.|
+nature_1.s1_6|The sand is hot.||Kum sıcak.|
+nature_1.s1_7|Plants need water.||Bitkilerin suya ihtiyacı var.|
+nature_1.s1_8|The cave is dark and cold.|The cave is cold and dark.|Mağara karanlık ve soğuk.|
+
+@sentences 2
+nature_1.s2_1|We walk up the hill every Sunday morning.|Every Sunday morning we walk up the hill.|Her pazar sabahı tepeye yürürüz.|
+nature_1.s2_2|There is a small pond behind our house.|Behind our house there is a small pond.|Evimizin arkasında küçük bir gölet var.|
+nature_1.s2_3|She has red roses and white daisies in her garden.|In her garden she has red roses and white daisies.|Bahçesinde kırmızı güller ve beyaz papatyalar var.|
+nature_1.s2_4|It is very hot in the desert during the day.|During the day it is very hot in the desert.|Çölde gündüzleri hava çok sıcaktır.|
+nature_1.s2_5|The bird has a nest on this branch.||Kuşun bu dalda bir yuvası var.|
+nature_1.s2_6|The path goes through the forest to the waterfall.||Patika ormanın içinden şelaleye gider.|
+nature_1.s2_7|We watched the sunrise from the beach.|From the beach we watched the sunrise.|Gün doğumunu plajdan izledik.|
+nature_1.s2_8|I want to live near the ocean.||Okyanusun yakınında yaşamak istiyorum.|

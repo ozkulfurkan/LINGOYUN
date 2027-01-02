@@ -1,0 +1,89 @@
+@theme adult.numbers_2
+@title numbers_2
+@band A1
+
+@words
+@kind word noun
+kid_numbers_2.sixth|sixth||altıncı|
+@kind word noun
+kid_numbers_2.seventh|seventh||yedinci|
+@kind word noun
+kid_numbers_2.eighth|eighth||sekizinci|
+@kind word noun
+kid_numbers_2.ninth|ninth||dokuzuncu|
+@kind word noun
+kid_numbers_2.tenth|tenth||onuncu|
+@kind word noun
+kid_numbers_2.pair|pair||çift|
+@kind word noun
+kid_numbers_2.dozen|dozen||düzine|
+@kind word noun
+kid_numbers_2.both|both||ikisi de|
+@kind word noun
+kid_numbers_2.once|once||bir kez|
+@kind word noun
+kid_numbers_2.twice|twice||iki kez|
+@kind word noun
+kid_numbers_2.double|double||iki kat|çift
+numbers_2.percent|percent||yüzde|
+kid_numbers.plus # plus = artı
+kid_numbers.minus # minus = eksi
+kid_numbers.equals # equals = eşittir
+@kind word noun
+kid_numbers_2.meter|meter|metre|metre|
+@kind word noun
+kid_numbers_2.centimeter|centimeter|centimetre|santimetre|
+@kind word noun
+kid_numbers_2.kilometer|kilometer|kilometre|kilometre|
+@kind word noun
+kid_numbers_2.kilogram|kilogram||kilogram|kilo
+@kind word noun
+kid_numbers_2.gram|gram||gram|
+@kind word noun
+kid_numbers_2.liter|liter|litre|litre|
+@kind word noun
+kid_numbers_2.more|more||daha fazla|
+@kind word noun
+kid_numbers_2.less|less||daha az|
+@kind word noun
+kid_numbers_2.many|many||çok|
+@kind word noun
+kid_numbers_2.few|few||az|
+numbers_2.each|each||her bir|
+numbers_2.all|all||bütün|hepsi
+numbers_2.none|none||hiçbiri|
+numbers_2.some|some||biraz|bazı
+numbers_2.any|any||hiç|herhangi
+numbers_2.another|another||bir tane daha|başka bir
+numbers_2.other|other||diğer|başka
+numbers_2.extra|extra||fazladan|ekstra
+numbers_2.total|total||toplam|
+numbers_2.part|part||parça|bölüm
+numbers_2.whole|whole||tam|bütün
+@kind word adjective
+numbers_2.tiny|tiny||minicik|minik
+@kind word adjective
+kid_numbers_2.huge|huge||kocaman|devasa
+@kind word adjective
+kid_numbers_2.thick|thick||kalın|
+shape.circle # circle = daire
+
+@sentences 1
+numbers_2.s1_1|I need some milk.||Biraz süte ihtiyacım var.|
+numbers_2.s1_2|We both like tea.||İkimiz de çay severiz.|
+numbers_2.s1_3|It is five kilometers away.||Beş kilometre uzakta.|
+numbers_2.s1_4|Do you have any questions?||Hiç sorunuz var mı?|
+numbers_2.s1_5|I want another coffee.||Bir kahve daha istiyorum.|
+numbers_2.s1_6|This is my tenth book.||Bu benim onuncu kitabım.|
+numbers_2.s1_7|The box is at the bottom.||Kutu en altta.|
+numbers_2.s1_8|Eat less sugar.||Daha az şeker ye.|
+
+@sentences 2
+numbers_2.s2_1|I go to the gym twice a week.|Twice a week I go to the gym.|Haftada iki kez spor salonuna giderim.|
+numbers_2.s2_2|Two kilograms of apples and one liter of milk, please.|One liter of milk and two kilograms of apples, please.|İki kilo elma ve bir litre süt lütfen.|
+numbers_2.s2_3|All the students have the same book.||Bütün öğrencilerde aynı kitap var.|
+numbers_2.s2_4|She bought a pair of black shoes.||Bir çift siyah ayakkabı aldı.|
+numbers_2.s2_5|Each ticket costs fifteen dollars.||Her bilet on beş dolar.|
+numbers_2.s2_6|There are only a few chairs in the room.|In the room there are only a few chairs.|Odada yalnızca birkaç sandalye var.|
+numbers_2.s2_7|The other keys are on the top shelf.||Diğer anahtarlar en üst rafta.|
+numbers_2.s2_8|This table is thick but that one is thin.||Bu masa kalın ama şu ince.|

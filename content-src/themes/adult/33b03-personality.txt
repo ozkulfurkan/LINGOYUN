@@ -1,0 +1,76 @@
+@theme adult.personality
+@title personality
+@band B1
+
+@words
+@kind word noun
+personality.personality|personality||kişilik|
+personality.characteristic|characteristic||özellik|
+personality.confidence|confidence||özgüven|güven
+personality.courage|courage||cesaret|
+personality.courageous|courageous||cesur|
+personality.shyness|shyness||utangaçlık|
+personality.patience|patience||sabır|
+personality.honesty|honesty||dürüstlük|
+personality.kindness|kindness||nezaket|iyilik
+personality.curiosity|curiosity||merak|
+personality.optimistic|optimistic||iyimser|
+personality.pessimistic|pessimistic||karamsar|kötümser
+personality.realistic|realistic||gerçekçi|
+personality.sociable|sociable||sosyal|girişken
+personality.outgoing|outgoing||dışa dönük|
+personality.introverted|introverted||içe dönük|
+personality.talkative|talkative||konuşkan|
+personality.moody|moody||huysuz|değişken ruh hâlli
+personality.greedy|greedy||açgözlü|
+personality.ungrateful|ungrateful||nankör|
+personality.mature|mature||olgun|
+personality.immature|immature||olgunlaşmamış|çocukça davranan
+personality.responsible|responsible||sorumluluk sahibi|sorumlu
+personality.irresponsible|irresponsible||sorumsuz|
+personality.organized|organized||düzenli|planlı
+personality.disorganized|disorganized||dağınık|düzensiz
+personality.punctual|punctual||dakik|
+personality.absent_minded|absent-minded||dalgın|unutkan
+personality.determined|determined||kararlı|azimli
+personality.indecisive|indecisive||kararsız|
+personality.sensitive|sensitive||hassas|duyarlı
+personality.insensitive|insensitive||duyarsız|
+personality.tolerant|tolerant||hoşgörülü|
+personality.strict|strict||katı|sert
+personality.modest|modest||mütevazı|
+personality.vain|vain||kibirli|kendini beğenmiş
+personality.cheeky|cheeky||arsız|yüzsüz
+personality.charming|charming||çekici|cana yakın
+personality.annoying|annoying||sinir bozucu|
+personality.trustworthy|trustworthy||güvenilir|
+
+@sentences 1
+personality.s1_1|My boss is always punctual.||Patronum her zaman dakiktir.|
+personality.s1_2|Do not be so greedy!||Bu kadar açgözlü olma!|
+personality.s1_3|He has a great sense of humor.||Harika bir mizah anlayışı var.|
+personality.s1_4|She is too indecisive.||O fazla kararsız.|
+personality.s1_5|Teaching needs a lot of patience.||Öğretmenlik çok sabır ister.|
+personality.s1_6|I was quite shy as a child.|As a child I was quite shy.|Çocukken oldukça utangaçtım.|
+personality.s1_7|My father was very strict.||Babam çok katıydı.|
+personality.s1_8|He never keeps his promises.||O hiç sözünü tutmaz.|
+
+@sentences 2
+personality.s2_1|My sister is outgoing, but I am rather introverted.||Kız kardeşim dışa dönük ama ben oldukça içe dönüğüm.|
+personality.s2_2|He is so absent-minded that he often forgets his keys.||O kadar dalgın ki sık sık anahtarlarını unutuyor.|
+personality.s2_3|It takes courage to admit that you are wrong.||Haksız olduğunu kabul etmek cesaret ister.|
+personality.s2_4|She stayed optimistic even during the hardest months.|Even during the hardest months she stayed optimistic.|En zor aylarda bile iyimser kaldı.|
+personality.s2_5|My roommate is annoying because he never stops talking.|Because he never stops talking my roommate is annoying.|Oda arkadaşım sinir bozucu, çünkü hiç susmuyor.|
+personality.s2_6|We need someone responsible and organized for this job.|For this job we need someone responsible and organized.|Bu iş için sorumluluk sahibi ve düzenli birine ihtiyacımız var.|
+personality.s2_7|She is very mature for a girl of fifteen.|For a girl of fifteen she is very mature.|On beş yaşında bir kıza göre çok olgun.|
+personality.s2_8|Grandpa gets grumpy when he is hungry.|When he is hungry grandpa gets grumpy.|Büyükbabam acıkınca huysuzlaşır.|
+
+@sentences 3
+personality.s3_1|Although he seems cold at first, he is one of the kindest people I have ever met.|He is one of the kindest people I have ever met although he seems cold at first.|İlk başta soğuk görünse de tanıdığım en iyi kalpli insanlardan biridir.|
+personality.s3_2|She lost her confidence after the accident, but with time and patience she learned to drive again.||Kazadan sonra özgüvenini kaybetti ama zamanla ve sabırla yeniden araba kullanmayı öğrendi.|
+personality.s3_3|People who are sensitive often notice small changes in the mood of the people around them.||Hassas insanlar, çevrelerindekilerin ruh hâlindeki küçük değişiklikleri çoğu zaman fark eder.|
+personality.s3_4|If you break a promise to a child, it may take a long time to win back their trust.|It may take a long time to win back their trust if you break a promise to a child.|Bir çocuğa verdiğin sözü tutmazsan güvenini yeniden kazanmak uzun sürebilir.|
+personality.s3_5|He is modest about his success and always says that it was the result of teamwork.||Başarısı konusunda mütevazıdır ve bunun hep ekip çalışmasının sonucu olduğunu söyler.|
+personality.s3_6|Being realistic does not mean being pessimistic; it means seeing both the problems and the chances.||Gerçekçi olmak karamsar olmak demek değildir; hem sorunları hem de fırsatları görmek demektir.|
+personality.s3_7|My teacher was strict but fair, and that is why we all respected her so much.||Öğretmenim katı ama adildi, ona bu kadar saygı duymamızın sebebi de buydu.|
+personality.s3_8|Curiosity is the characteristic that all great scientists and artists seem to have in common.||Merak, bütün büyük bilim insanlarının ve sanatçıların ortak özelliği gibi görünüyor.|

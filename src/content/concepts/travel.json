@@ -10,7 +10,7 @@
     "id": "travel.passport",
     "topic": "travel",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["noun"]
   },
   {
@@ -45,7 +45,7 @@
     "id": "travel.straight",
     "topic": "travel",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["adverb"]
   },
   {
@@ -87,7 +87,7 @@
     "id": "travel.flight",
     "topic": "travel",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["noun"]
   },
   {
@@ -101,14 +101,14 @@
     "id": "travel.tourist",
     "topic": "travel",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["noun"]
   },
   {
     "id": "travel.trip",
     "topic": "travel",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["noun"]
   },
   {
@@ -122,21 +122,21 @@
     "id": "travel.border",
     "topic": "travel",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["noun"]
   },
   {
     "id": "travel.abroad",
     "topic": "travel",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["noun"]
   },
   {
     "id": "travel.guide",
     "topic": "travel",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["noun"]
   },
   {
@@ -178,21 +178,21 @@
     "id": "travel.arrive",
     "topic": "travel",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["verb"]
   },
   {
     "id": "travel.leave",
     "topic": "travel",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["verb"]
   },
   {
     "id": "travel.travel",
     "topic": "travel",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["verb"]
   },
   {

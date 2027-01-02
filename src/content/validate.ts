@@ -1,6 +1,7 @@
 // The file itself, not the folder: answer-check reads content (import cycle).
 import { MAX_FREE_ITEMS, splitAroundItems } from '@/features/answer-check/freeOrder';
 import { findCourse, LANGUAGE_CODES } from '@/features/languages';
+import { MAX_SENTENCE_TIER } from '@/features/path/tiers';
 import { PROFILE_TYPES } from '@/features/profiles/types';
 
 import type { ContentBundle, ContentIssue, Entry } from './types';
@@ -162,6 +163,8 @@ export function validateContent(bundle: ContentBundle): ContentIssue[] {
         }
         for (const tier of ['1', '2', '3'] as const) {
           const n = theme.sentences[tier]?.length ?? 0;
+          // The learner never sees this tier in the band, so a theme may do without it.
+          if (n === 0 && Number(tier) > (MAX_SENTENCE_TIER[theme.band] ?? 3)) continue;
           if (n < MIN_THEME_SENTENCES) {
             error(where, `${n} sentences at difficulty ${tier} (needs ${MIN_THEME_SENTENCES})`);
           }

@@ -1,7 +1,13 @@
 import { pathOf } from '@/content';
 import { content } from '@/content/bundle';
 import { findCourse, type CourseId } from '@/features/languages';
-import { parsePathProgress, startPath, type PathProgress } from '@/features/path';
+import {
+  fromStoredPath,
+  PATH_OF_1_0,
+  startPath,
+  toStoredPath,
+  type PathProgress,
+} from '@/features/path';
 import type { Profile } from '@/features/profiles/types';
 
 import { storage } from './storage';
@@ -15,23 +21,28 @@ const key = (profileId: string, courseId: CourseId) => `path.v1.${profileId}.${c
  * level points to.
  */
 export function loadPath(profile: Profile): PathProgress {
+  const type = profile.type === 'mini' ? 'kid' : profile.type;
+  const themes = pathOf(content, profile.courseId, type);
   const raw = storage.getString(key(profile.id, profile.courseId));
   if (raw !== undefined) {
     try {
-      const parsed = parsePathProgress(JSON.parse(raw));
+      const parsed = fromStoredPath(JSON.parse(raw), themes, PATH_OF_1_0[type]);
       if (parsed) return parsed;
     } catch {
       // Broken data: fall through to a fresh start.
     }
   }
-  const type = profile.type === 'mini' ? 'kid' : profile.type;
   const scale = findCourse(profile.courseId)?.levels[type] ?? [];
   const band = profile.courses[profile.courseId]?.level ?? scale[0] ?? '';
-  return startPath(pathOf(content, profile.courseId, type), scale, band);
+  return startPath(themes, scale, band);
 }
 
-export function savePath(profileId: string, courseId: CourseId, progress: PathProgress): void {
-  storage.set(key(profileId, courseId), JSON.stringify(progress));
+export function savePath(
+  owner: Pick<Profile, 'id' | 'type' | 'courseId'>,
+  progress: PathProgress,
+): void {
+  const themes = pathOf(content, owner.courseId, owner.type === 'mini' ? 'kid' : owner.type);
+  storage.set(key(owner.id, owner.courseId), JSON.stringify(toStoredPath(progress, themes)));
 }
 
 /** Removes every path of a profile (call when the profile is deleted). */

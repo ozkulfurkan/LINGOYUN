@@ -1,0 +1,76 @@
+@theme adult.nouns_c1
+@title nouns_c1
+@band C1
+
+@words
+@kind word noun
+nouns_c1.abundance|abundance||bolluk|bereket
+nouns_c1.acclaim|acclaim||övgü|takdir
+nouns_c1.adversity|adversity||zorluk|sıkıntı
+nouns_c1.affinity|affinity||yakınlık|doğal eğilim
+nouns_c1.aftermath|aftermath||sonrası|ardından gelen dönem
+nouns_c1.allegiance|allegiance||bağlılık|sadakat
+nouns_c1.ambiguity|ambiguity||belirsizlik|muğlaklık
+nouns_c1.animosity|animosity||düşmanlık|husumet
+nouns_c1.antagonism|antagonism||karşıtlık|düşmanlık
+nouns_c1.apprehension|apprehension||endişe|kaygı
+nouns_c1.aptitude|aptitude||yetenek|yatkınlık
+nouns_c1.aspiration|aspiration||emel|özlem
+nouns_c1.assertion|assertion||iddia|sav
+nouns_c1.audacity|audacity||cüret|küstahlık
+nouns_c1.backlash|backlash||sert tepki|tepki dalgası
+nouns_c1.barrier|barrier||engel|bariyer
+nouns_c1.bias|bias||önyargı|taraflılık
+nouns_c1.brevity|brevity||kısalık|özlülük
+nouns_c1.burden|burden||yük|külfet
+nouns_c1.caution|caution||ihtiyat|dikkat
+nouns_c1.chaos|chaos||kaos|karmaşa
+nouns_c1.charisma|charisma||karizma|
+nouns_c1.coincidence|coincidence||tesadüf|rastlantı
+nouns_c1.competence|competence||yeterlilik|yetkinlik
+nouns_c1.complexity|complexity||karmaşıklık|
+nouns_c1.composure|composure||soğukkanlılık|itidal
+nouns_c1.conformity|conformity||uyumluluk|uyma
+nouns_c1.controversy|controversy||tartışma|ihtilaf
+nouns_c1.conviction|conviction||inanç|kanaat
+nouns_c1.credibility|credibility||güvenilirlik|inandırıcılık
+nouns_c1.deception|deception||aldatma|aldatmaca
+nouns_c1.deterrent|deterrent||caydırıcı unsur|caydırıcı
+nouns_c1.disparity|disparity||eşitsizlik|fark
+nouns_c1.eloquence|eloquence||belagat|güzel konuşma
+nouns_c1.endurance|endurance||dayanıklılık|tahammül
+nouns_c1.enthusiasm|enthusiasm||heves|coşku
+nouns_c1.exile|exile||sürgün|
+nouns_c1.foresight|foresight||öngörü|ileri görüşlülük
+nouns_c1.frailty|frailty||zayıflık|kırılganlık
+nouns_c1.hindsight|hindsight||sonradan anlama|geriye dönük bakış
+
+@sentences 1
+nouns_c1.s1_1|It was a pure coincidence.||Bu tamamen tesadüftü.|
+nouns_c1.s1_2|He had the audacity to laugh.||Gülme cüretini gösterdi.|
+nouns_c1.s1_3|She never loses her composure.||O soğukkanlılığını hiç kaybetmez.|
+nouns_c1.s1_4|The city was in chaos.||Şehir kaos içindeydi.|
+nouns_c1.s1_5|Money is not his main incentive.||Para onun asıl teşvik kaynağı değil.|
+nouns_c1.s1_6|The decision caused a huge controversy.||Karar büyük bir tartışmaya yol açtı.|
+nouns_c1.s1_7|This victory is a milestone for us.|For us this victory is a milestone.|Bu zafer bizim için bir dönüm noktası.|
+nouns_c1.s1_8|The campaign is losing momentum.||Kampanya ivme kaybediyor.|
+
+@sentences 2
+nouns_c1.s2_1|With hindsight, we should have sold the house earlier.|We should have sold the house earlier with hindsight.|Geriye dönüp bakınca evi daha erken satmalıymışız.|
+nouns_c1.s2_2|The accident was the result of pure negligence.||Kaza tamamen ihmalin sonucuydu.|
+nouns_c1.s2_3|The actor faced a backlash after his comments about women.|After his comments about women the actor faced a backlash.|Aktör, kadınlarla ilgili sözlerinden sonra sert tepkiyle karşılaştı.|
+nouns_c1.s2_4|She has a natural aptitude for languages and mathematics.|She has a natural aptitude for mathematics and languages.|Dillere ve matematiğe doğal bir yatkınlığı var.|
+nouns_c1.s2_5|The writer spent the last years of his life in exile.||Yazar hayatının son yıllarını sürgünde geçirdi.|
+nouns_c1.s2_6|A witness with no credibility can ruin the whole case.||Güvenilirliği olmayan bir tanık bütün davayı mahvedebilir.|
+nouns_c1.s2_7|The report highlights the disparity between urban and rural schools.|The report highlights the disparity between rural and urban schools.|Rapor, kentsel ve kırsal okullar arasındaki eşitsizliği vurguluyor.|
+nouns_c1.s2_8|Despite several setbacks, the bridge opened on time.|The bridge opened on time despite several setbacks.|Birkaç aksiliğe rağmen köprü zamanında açıldı.|
+
+@sentences 3
+nouns_c1.s3_1|In the aftermath of the earthquake, the resilience of the local people impressed the whole world.|The resilience of the local people impressed the whole world in the aftermath of the earthquake.|Depremin ardından yerel halkın dayanıklılığı bütün dünyayı etkiledi.|
+nouns_c1.s3_2|Her legacy is not the company she founded but the generation of engineers she inspired.||Onun bıraktığı miras kurduğu şirket değil, ilham verdiği mühendis kuşağıdır.|
+nouns_c1.s3_3|What worries me most is not open animosity but the quiet indifference of those who simply look away.||Beni en çok kaygılandıran açık düşmanlık değil, başını çevirip geçenlerin sessiz kayıtsızlığı.|
+nouns_c1.s3_4|The documentary draws attention to the plight of farmers who have lost their land to the desert.||Belgesel, topraklarını çöle kaptıran çiftçilerin içler acısı durumuna dikkat çekiyor.|
+nouns_c1.s3_5|He approached the negotiations with caution, knowing that he had very little leverage over the other side.||Karşı tarafa karşı elinde çok az koz olduğunu bilerek görüşmelere ihtiyatla yaklaştı.|
+nouns_c1.s3_6|Years of political turmoil have left the younger generation with a rather gloomy outlook on the future.||Yıllar süren siyasi çalkantı, genç kuşağı geleceğe dair oldukça karamsar bir bakış açısıyla baş başa bıraktı.|
+nouns_c1.s3_7|Brevity is a virtue in business writing, because a busy reader rarely gets beyond the first paragraph.||İş yazışmalarında kısalık bir erdemdir, çünkü meşgul bir okur nadiren ilk paragrafın ötesine geçer.|
+nouns_c1.s3_8|Success often owes less to talent than to persistence in the face of adversity.||Başarı çoğu zaman yetenekten çok, zorluklar karşısında gösterilen azme borçludur.|

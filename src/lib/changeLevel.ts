@@ -17,7 +17,7 @@ export function changeLevel(profile: Profile, level: string): string | null {
   const path = moveToBand(loadPath(profile), themes, scale, level);
   const band = bandAt(themes, path.themeIndex);
   if (!band) return null;
-  savePath(profile.id, profile.courseId, path);
+  savePath(profile, path);
   profilesStore.update((state) => setCourseLevel(state, profile.id, band));
   return band;
 }

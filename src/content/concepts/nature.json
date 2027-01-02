@@ -388,7 +388,7 @@
     "id": "nature.environment",
     "topic": "nature",
     "kind": "word",
-    "ageGroups": ["adult"],
+    "ageGroups": ["adult", "kid"],
     "tags": ["noun"]
   },
   {

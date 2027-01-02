@@ -1,0 +1,79 @@
+@theme kid.kid_sea_beach
+@title kid_sea_beach
+@band L2
+
+@words
+@kind word noun
+kid_sea_beach.coast|coast||kıyı|sahil
+kid_sea_beach.sandcastle|sandcastle||kumdan kale|
+kid_sea_beach.sunscreen|sunscreen||güneş kremi|
+@kind phrase
+kid_sea_beach.beach_umbrella|beach umbrella||plaj şemsiyesi|
+kid_sea_beach.beach_ball|beach ball||plaj topu|
+@kind word noun
+kid_sea_beach.flippers|flippers||palet|paletler
+kid_sea_beach.snorkel|snorkel||şnorkel|
+kid_sea_beach.goggles|goggles||deniz gözlüğü|
+kid_sea_beach.sailboat|sailboat||yelkenli|
+kid_sea_beach.sail|sail||yelken|
+kid_sea_beach.anchor|anchor||çapa|demir
+kid_sea_beach.lighthouse|lighthouse||deniz feneri|
+kid_sea_beach.harbor|harbor|harbour|liman|
+kid_sea_beach.captain|captain||kaptan|
+kid_sea_beach.sailor|sailor||denizci|
+kid_sea_beach.crew|crew||mürettebat|tayfa
+kid_sea_beach.pirate|pirate||korsan|
+kid_sea_beach.treasure|treasure||hazine|
+@kind phrase
+kid_sea_beach.treasure_map|treasure map||hazine haritası|
+@kind word noun
+kid_sea_beach.tide|tide||gelgit|
+kid_sea_beach.coral|coral||mercan|
+@kind phrase
+kid_sea_beach.coral_reef|coral reef||mercan resifi|
+@kind word noun
+kid_sea_beach.seaweed|seaweed||yosun|deniz yosunu
+kid_sea_beach.squid|squid||kalamar|mürekkep balığı
+kid_sea_beach.clam|clam||midye|deniz tarağı
+kid_sea_beach.pearl|pearl||inci|
+kid_sea_beach.diver|diver||dalgıç|
+@kind word verb
+kid_sea_beach.dive|dive||dalmak|
+@kind word noun
+kid_sea_beach.sunburn|sunburn||güneş yanığı|
+@kind word verb
+kid_sea_beach.sunbathe|sunbathe||güneşlenmek|
+kid_sea_beach.tan|tan||bronzlaşmak|
+kid_sea_beach.surf|surf||sörf yapmak|
+@kind word noun
+kid_sea_beach.surfboard|surfboard||sörf tahtası|
+@kind phrase
+kid_sea_beach.life_jacket|life jacket||can yeleği|
+@kind word noun
+kid_sea_beach.pebble|pebble||çakıl taşı|çakıl
+kid_sea_beach.cliff|cliff||uçurum|yalı
+kid_sea_beach.shore|shore||sahil|kıyı
+@kind phrase
+kid_sea_beach.salt_water|salt water||tuzlu su|
+kid_sea_beach.dolphin_show|dolphin show||yunus gösterisi|
+kid_sea_beach.fishing_rod|fishing rod||olta|
+
+@sentences 1
+kid_sea_beach.s1_1|The pirates have a treasure map.||Korsanların bir hazine haritası var.|
+kid_sea_beach.s1_2|We build a big sandcastle.||Büyük bir kumdan kale yapıyoruz.|
+kid_sea_beach.s1_3|The captain is on the ship.||Kaptan gemide.|
+kid_sea_beach.s1_4|The diver sees a pearl.||Dalgıç bir inci görüyor.|
+kid_sea_beach.s1_5|Wear your life jacket!||Can yeleğini giy!|
+kid_sea_beach.s1_6|The sailboat is very fast.||Yelkenli çok hızlı.|
+kid_sea_beach.s1_7|I like the salt water.||Tuzlu suyu severim.|
+kid_sea_beach.s1_8|Where is my sunscreen?||Güneş kremim nerede?|
+
+@sentences 2
+kid_sea_beach.s2_1|The lighthouse helps the ships at night.|At night the lighthouse helps the ships.|Deniz feneri geceleri gemilere yardım eder.|
+kid_sea_beach.s2_2|My uncle has a small fishing boat in the harbor.|In the harbor my uncle has a small fishing boat.|Dayımın limanda küçük bir balıkçı teknesi var.|
+kid_sea_beach.s2_3|We collect white pebbles on the shore.|On the shore we collect white pebbles.|Sahilde beyaz çakıl taşları topluyoruz.|
+kid_sea_beach.s2_4|Many colorful fish live near the coral reef.|Near the coral reef live many colorful fish.|Mercan resifinin yakınında birçok renkli balık yaşar.|
+kid_sea_beach.s2_5|Dad sits under the beach umbrella and reads.||Babam plaj şemsiyesinin altında oturup kitap okur.|
+kid_sea_beach.s2_6|I can dive with my goggles and flippers.|I can dive with my flippers and goggles.|Deniz gözlüğüm ve paletlerimle dalabilirim.|
+kid_sea_beach.s2_7|The waves destroyed our sandcastle in the evening.|In the evening the waves destroyed our sandcastle.|Akşam dalgalar kumdan kalemizi yıktı.|
+kid_sea_beach.s2_8|The sailors raise the anchor and leave the harbor.||Denizciler çapayı kaldırıp limandan ayrılıyor.|

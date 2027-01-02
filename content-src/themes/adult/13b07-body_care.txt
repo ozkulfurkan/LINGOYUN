@@ -1,0 +1,78 @@
+@theme adult.body_care
+@title body_care
+@band A1
+
+@words
+kid_body.body # body = vücut
+kid_body.forehead # forehead = alın
+body.cheek # cheek = yanak
+kid_body.throat # throat = boğaz
+kid_body.chest # chest = göğüs
+body.tummy # tummy = karın
+kid_body.hip # hip = kalça
+kid_body.thumb # thumb = başparmak
+kid_body.ankle # ankle = ayak bileği
+kid_body.heel # heel = topuk
+kid_body.wrist # wrist = bilek
+kid_body.bone # bone = kemik
+kid_body.muscle # muscle = kas
+kid_body.eyelash # eyelash = kirpik
+@kind word noun
+kid_body_2.mustache|mustache||bıyık|
+kid_jobs.hairdresser # hairdresser = kuaför
+body_care.haircut|haircut||saç kesimi|saç tıraşı
+@kind word noun
+kid_bathroom.hairbrush|hairbrush||saç fırçası|
+@kind phrase
+body_care.hair_dryer|hair dryer||saç kurutma makinesi|
+@kind word verb
+body_care.shave|shave||tıraş olmak|
+@kind word noun
+body_care.razor|razor||tıraş bıçağı|jilet
+body_care.makeup|makeup||makyaj|
+body_care.lipstick|lipstick||ruj|
+body_care.perfume|perfume||parfüm|
+@kind word noun
+kid_bathroom.tissue|tissue||kâğıt mendil|mendil
+body_care.deodorant|deodorant||deodorant|
+@kind word noun
+kid_body_2.curly|curly||kıvırcık|
+@kind word noun
+kid_body_2.blond|blond||sarışın|sarı
+@kind word noun
+kid_body_2.bald|bald||kel|
+body_care.slim|slim||ince|zayıf
+body_care.fat|fat||şişman|
+body_care.weak|weak||zayıf|güçsüz
+body_care.height|height||boy|
+body_care.weight|weight||kilo|
+kid_family.age # age = yaş
+@kind word noun
+kid_describing_2.pretty|pretty||hoş|güzel
+@kind word adjective
+body_care.sleepy|sleepy||uykulu|
+@kind word noun
+kid_bathroom.stomachache|stomachache||karın ağrısı|mide ağrısı
+body_care.backache|backache||sırt ağrısı|bel ağrısı
+@kind phrase
+body_care.runny_nose|runny nose||burun akıntısı|
+
+@sentences 1
+body_care.s1_1|My throat hurts.||Boğazım ağrıyor.|
+body_care.s1_2|She has curly hair.||Onun kıvırcık saçı var.|
+body_care.s1_3|My uncle is bald.||Amcam kel.|
+body_care.s1_4|I have a stomachache.||Karnım ağrıyor.|
+body_care.s1_5|Your skin is very soft.||Cildin çok yumuşak.|
+body_care.s1_6|He shaves every morning.|Every morning he shaves.|O her sabah tıraş olur.|
+body_care.s1_7|This perfume smells good.||Bu parfüm güzel kokuyor.|
+body_care.s1_8|What is your height?||Boyun kaç?|
+
+@sentences 2
+body_care.s2_1|My wrist hurts when I write.|When I write my wrist hurts.|Yazı yazınca bileğim ağrıyor.|
+body_care.s2_2|She wears red lipstick but no other makeup.||Kırmızı ruj sürer ama başka makyaj yapmaz.|
+body_care.s2_3|I need a haircut before the wedding.|Before the wedding I need a haircut.|Düğünden önce saçımı kestirmem gerek.|
+body_care.s2_4|The baby is sleepy and hungry.|The baby is hungry and sleepy.|Bebek uykulu ve aç.|
+body_care.s2_5|My father has a mustache but no beard.||Babamın bıyığı var ama sakalı yok.|
+body_care.s2_6|Use this cream for your dry hands.|For your dry hands use this cream.|Kuru ellerin için bu kremi kullan.|
+body_care.s2_7|The hairdresser is open until seven.||Kuaför yediye kadar açık.|
+body_care.s2_8|He has strong bones and muscles.|He has strong muscles and bones.|Onun güçlü kemikleri ve kasları var.|

@@ -12,6 +12,8 @@ import { shuffle, type Rng } from '@/features/quiz/rng';
 import type { Question } from '@/features/quiz/types';
 import type { Deck } from '@/features/srs';
 
+import { MAX_SENTENCE_TIER } from './tiers';
+
 /** Steps per theme: four that teach ten new words each, then the theme exam. */
 export const STEP_COUNT = 5;
 export const EXAM_STEP = STEP_COUNT - 1;
@@ -81,20 +83,6 @@ export function stepWords(theme: Theme, stepIndex: number): string[] {
 export function wordsUpTo(theme: Theme, stepIndex: number): string[] {
   return theme.words.slice(0, Math.min(stepIndex + 1, EXAM_STEP) * WORDS_PER_STEP);
 }
-
-/**
- * The hardest sentence tier a band may see. Tiers are written the same way in
- * every band (tier 3 is 10–12 words for kids, 16–23 for adults, with linked
- * clauses), so the lower bands stop at tier 2: an A1 learner who did well in
- * placement gets longer simple sentences, not B1 grammar (LNG-48). Bands not
- * listed (L3, B1 and up) use every tier.
- */
-export const MAX_SENTENCE_TIER: Readonly<Record<string, Difficulty>> = {
-  L1: 2,
-  L2: 2,
-  A1: 2,
-  A2: 2,
-};
 
 export function sentenceTier(band: string, difficulty: Difficulty): Difficulty {
   return Math.min(difficulty, MAX_SENTENCE_TIER[band] ?? 3) as Difficulty;

@@ -1,0 +1,79 @@
+@theme adult.phrasal_verbs_1
+@title phrasal_verbs_1
+@band B1
+
+@words
+@kind word verb
+phrasal_verbs_1.look_up|look up||aramak|sözlükte aramak
+phrasal_verbs_1.look_out|look out||dikkat etmek|
+phrasal_verbs_1.look_around|look around||etrafa bakmak|gezinmek
+phrasal_verbs_1.give_up|give up||vazgeçmek|bırakmak
+phrasal_verbs_1.give_away|give away||bedava vermek|ele vermek
+@kind word verb
+kid_friends_games.give_back|give back||geri vermek|
+phrasal_verbs_1.put_away|put away||yerine koymak|kaldırmak
+phrasal_verbs_1.put_down|put down||yere bırakmak|indirmek
+phrasal_verbs_1.go_on|go on||devam etmek|
+phrasal_verbs_1.go_over|go over||gözden geçirmek|
+phrasal_verbs_1.go_off|go off||çalmak|bozulmak
+phrasal_verbs_1.go_back|go back||geri dönmek|
+phrasal_verbs_1.come_along|come along||birlikte gelmek|
+phrasal_verbs_1.come_from|come from||-den gelmek|-li olmak
+phrasal_verbs_1.come_out|come out||ortaya çıkmak|yayımlanmak
+phrasal_verbs_1.turn_up|turn up||çıkagelmek|sesini açmak
+@kind word verb
+kid_actions_2.turn_around|turn around||arkasını dönmek|
+phrasal_verbs_1.turn_into|turn into||dönüşmek|
+phrasal_verbs_1.take_out|take out||dışarı çıkarmak|
+phrasal_verbs_1.take_back|take back||geri götürmek|geri almak
+phrasal_verbs_1.take_after|take after||benzemek|çekmek
+phrasal_verbs_1.take_off|take off||havalanmak|çıkarmak
+phrasal_verbs_1.pick_out|pick out||seçmek|
+phrasal_verbs_1.set_up|set up||kurmak|
+phrasal_verbs_1.cut_off|cut off||kesmek|
+phrasal_verbs_1.break_down|break down||bozulmak|arızalanmak
+phrasal_verbs_1.break_up|break up||ayrılmak|
+phrasal_verbs_1.cheer_up|cheer up||neşelenmek|neşelendirmek
+phrasal_verbs_1.clean_up|clean up||temizlemek|toplamak
+phrasal_verbs_1.eat_out|eat out||dışarıda yemek yemek|
+phrasal_verbs_1.fall_over|fall over||düşmek|devrilmek
+phrasal_verbs_1.fill_up|fill up||doldurmak|
+phrasal_verbs_1.find_out|find out||öğrenmek|ortaya çıkarmak
+phrasal_verbs_1.hand_in|hand in||teslim etmek|
+phrasal_verbs_1.hand_out|hand out||dağıtmak|
+@kind word verb
+kid_friends_games.hang_out|hang out||takılmak|vakit geçirmek
+phrasal_verbs_1.hurry_up|hurry up||acele etmek|
+phrasal_verbs_1.knock_down|knock down||devirmek|yıkmak
+phrasal_verbs_1.leave_out|leave out||dışarıda bırakmak|atlamak
+phrasal_verbs_1.let_in|let in||içeri almak|
+
+@sentences 1
+phrasal_verbs_1.s1_1|Slow down, please!|Please slow down!|Yavaşla lütfen!|
+phrasal_verbs_1.s1_2|She takes after her father.||O babasına çekmiş.|
+phrasal_verbs_1.s1_3|We eat out every Friday.|Every Friday we eat out.|Her cuma dışarıda yemek yeriz.|
+phrasal_verbs_1.s1_4|Look out, there is a car!||Dikkat et, araba var!|
+phrasal_verbs_1.s1_5|He gave up smoking last year.|Last year he gave up smoking.|Geçen yıl sigarayı bıraktı.|
+phrasal_verbs_1.s1_6|I work out three times a week.|Three times a week I work out.|Haftada üç kez egzersiz yaparım.|
+phrasal_verbs_1.s1_7|Cheer up, it is only a game.||Neşelen, bu sadece bir oyun.|
+phrasal_verbs_1.s1_8|Our car broke down yesterday.|Yesterday our car broke down.|Dün arabamız bozuldu.|
+
+@sentences 2
+phrasal_verbs_1.s2_1|I found out the truth by accident.|By accident I found out the truth.|Gerçeği tesadüfen öğrendim.|
+phrasal_verbs_1.s2_2|You have to hand in your homework before Friday.|Before Friday you have to hand in your homework.|Ödevini cumadan önce teslim etmek zorundasın.|
+phrasal_verbs_1.s2_3|We waited for an hour but nobody showed up.||Bir saat bekledik ama kimse gelmedi.|
+phrasal_verbs_1.s2_4|Look up the word if you do not know it.|If you do not know it look up the word.|Bilmiyorsan kelimeyi sözlükte ara.|
+phrasal_verbs_1.s2_5|My alarm did not go off this morning.|This morning my alarm did not go off.|Bu sabah alarmım çalmadı.|
+phrasal_verbs_1.s2_6|The children stayed up late to watch the match.|To watch the match the children stayed up late.|Çocuklar maçı izlemek için geç saate kadar oturdu.|
+phrasal_verbs_1.s2_7|Write down the address before you forget it.|Before you forget it write down the address.|Unutmadan önce adresi yaz.|
+phrasal_verbs_1.s2_8|She threw away all her old school notebooks.||Bütün eski okul defterlerini attı.|
+
+@sentences 3
+phrasal_verbs_1.s3_1|As soon as the plane took off, my little son fell asleep on my shoulder.|My little son fell asleep on my shoulder as soon as the plane took off.|Uçak havalanır havalanmaz küçük oğlum omzumda uyuyakaldı.|
+phrasal_verbs_1.s3_2|They broke up two years ago, but they still hang out with the same group of friends.||İki yıl önce ayrıldılar ama hâlâ aynı arkadaş grubuyla takılıyorlar.|
+phrasal_verbs_1.s3_3|Could you go over the report once more before we hand it out to the customers?||Müşterilere dağıtmadan önce raporu bir kez daha gözden geçirir misin?|
+phrasal_verbs_1.s3_4|The caterpillar turns into a butterfly, and children are always amazed when they see it.||Tırtıl bir kelebeğe dönüşür ve çocuklar bunu gördüklerinde hep hayret eder.|
+phrasal_verbs_1.s3_5|If the shoes do not fit, you can take them back to the store within thirty days.|You can take them back to the store within thirty days if the shoes do not fit.|Ayakkabılar olmazsa otuz gün içinde mağazaya geri götürebilirsin.|
+phrasal_verbs_1.s3_6|The phone company cut off our line because we had forgotten to pay the last two bills.||Son iki faturayı ödemeyi unuttuğumuz için telefon şirketi hattımızı kesti.|
+phrasal_verbs_1.s3_7|He kept on talking even though everyone in the room was clearly tired and wanted to leave.||Odadaki herkes açıkça yorgun olmasına ve gitmek istemesine rağmen konuşmaya devam etti.|
+phrasal_verbs_1.s3_8|When you have finished with the tools, please clean up the garage and put everything away.|Please clean up the garage and put everything away when you have finished with the tools.|Aletlerle işin bitince lütfen garajı topla ve her şeyi yerine koy.|

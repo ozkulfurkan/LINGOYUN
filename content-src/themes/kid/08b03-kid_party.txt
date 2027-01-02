@@ -1,0 +1,74 @@
+@theme kid.kid_party
+@title kid_party
+@band L1
+
+@words
+leisure.party # party = parti
+leisure.gift # gift = hediye
+action.invite # invite = davet etmek
+@kind word noun
+kid_party.candle|candle||mum|
+kid_party.invitation|invitation||davetiye|davet
+kid_party.decoration|decoration||süs|süsleme
+kid_party.ribbon|ribbon||kurdele|
+kid_party.confetti|confetti||konfeti|
+@kind phrase
+kid_party.party_hat|party hat||parti şapkası|
+@kind word noun
+kid_party.card|card||kart|
+kid_party.surprise|surprise||sürpriz|
+kid_party.clown|clown||palyaço|
+kid_party.magic|magic||sihir|büyü
+kid_party.magician|magician||sihirbaz|
+kid_party.wish|wish||dilek|
+tech.camera # camera = fotoğraf makinesi
+kid_party.cupcake|cupcake||kap kek|küçük kek
+kid_party.crown|crown||taç|
+@kind word verb
+kid_party.wrap|wrap||paketlemek|sarmak
+@kind word noun
+kid_party.bow|bow||fiyonk|
+kid_party.lollipop|lollipop||lolipop|
+kid_party.gum|gum|chewing gum|sakız|
+kid_party.jelly|jelly||jöle|jel
+@kind phrase
+kid_party.cotton_candy|cotton candy||pamuk şeker|
+@kind word noun
+kid_party.joke|joke||şaka|
+kid_party.fun|fun||eğlence|
+action.smile # smile = gülümsemek
+kid_party.laughter|laughter||kahkaha|
+@kind word verb
+kid_party.shout|shout||bağırmak|
+kid_party.blow|blow||üflemek|
+actions_2.hide # hide = saklamak
+actions_2.share # share = paylaşmak
+actions_3.join # join = katılmak
+kid_party.enjoy|enjoy||keyif almak|tadını çıkarmak
+@kind word noun
+kid_party.fireworks|fireworks||havai fişek|havai fişekler
+kid_party.parade|parade||geçit töreni|
+kid_party.prize|prize||ödül|
+kid_party.treat|treat||ikram|
+kid_party.everyone|everyone|everybody|herkes|
+kid_party.present|present|gift|armağan|
+
+@sentences 1
+kid_party.s1_1|This gift is for you.||Bu hediye senin için.|
+kid_party.s1_2|Blow out the candles!||Mumları üfle!|
+kid_party.s1_3|Make a wish!||Bir dilek tut!|
+kid_party.s1_4|The clown is funny.||Palyaço komik.|
+kid_party.s1_5|I love surprises.||Sürprizleri severim.|
+kid_party.s1_6|Her crown is gold.||Onun tacı altın.|
+kid_party.s1_7|Everyone is here.||Herkes burada.|
+kid_party.s1_8|Do you want a lollipop?||Lolipop ister misin?|
+
+@sentences 2
+kid_party.s2_1|There are seven candles on my cake.|On my cake there are seven candles.|Pastamın üstünde yedi mum var.|
+kid_party.s2_2|I invite all my friends to my party.||Bütün arkadaşlarımı partime davet ediyorum.|
+kid_party.s2_3|The magician has a rabbit in his hat.||Sihirbazın şapkasında bir tavşan var.|
+kid_party.s2_4|We wrap the gift with a red ribbon.||Hediyeyi kırmızı bir kurdeleyle paketliyoruz.|
+kid_party.s2_5|My sister is eating pink cotton candy.||Kız kardeşim pembe pamuk şeker yiyor.|
+kid_party.s2_6|My brother tells funny jokes at the party.||Erkek kardeşim partide komik şakalar yapıyor.|
+kid_party.s2_7|We can see the fireworks from our window.||Havai fişekleri penceremizden görebiliyoruz.|
+kid_party.s2_8|The winner of the game gets a prize.||Oyunun kazananı bir ödül alır.|

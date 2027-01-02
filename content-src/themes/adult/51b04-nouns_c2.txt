@@ -1,0 +1,76 @@
+@theme adult.nouns_c2
+@title nouns_c2
+@band C2
+
+@words
+@kind word noun
+nouns_c2.aberration|aberration||sapma|anormallik
+nouns_c2.accolade|accolade||övgü|onur ödülü
+nouns_c2.acumen|acumen||keskin zekâ|kavrayış
+nouns_c2.alacrity|alacrity||şevk|can atma
+nouns_c2.anathema|anathema||lanetlenen şey|tiksinilen şey
+nouns_c2.anomaly|anomaly||anormallik|aykırılık
+nouns_c2.antithesis|antithesis||tam zıttı|antitez
+nouns_c2.apathy|apathy||ilgisizlik|duyarsızlık
+nouns_c2.avarice|avarice||para hırsı|açgözlülük
+nouns_c2.bastion|bastion||kale|son kale
+nouns_c2.benefactor|benefactor||hayırsever|velinimet
+nouns_c2.bravado|bravado||kabadayılık|gösterişli cesaret
+nouns_c2.cacophony|cacophony||kakofoni|ses kargaşası
+nouns_c2.camaraderie|camaraderie||yoldaşlık|arkadaşlık
+nouns_c2.catharsis|catharsis||arınma|duygusal boşalma
+nouns_c2.chagrin|chagrin||üzüntü|can sıkıntısı
+nouns_c2.charlatan|charlatan||şarlatan|
+nouns_c2.conduit|conduit||aracı|kanal
+nouns_c2.connotation|connotation||çağrışım|yan anlam
+nouns_c2.conundrum|conundrum||muamma|bilmece
+nouns_c2.corollary|corollary||doğal sonuç|
+nouns_c2.cornucopia|cornucopia||bolluk|bereket boynuzu
+nouns_c2.debacle|debacle||fiyasko|hezimet
+nouns_c2.decorum|decorum||edep|adap
+nouns_c2.delusion|delusion||kuruntu|sanrı
+nouns_c2.demeanor|demeanor||tavır|hâl ve tavır
+nouns_c2.demise|demise||sonu|yıkılışı
+nouns_c2.denouement|denouement||çözüm|düğümün çözülmesi
+nouns_c2.deprivation|deprivation||yoksunluk|mahrumiyet
+nouns_c2.dichotomy|dichotomy||ikilik|ikiye ayrılma
+nouns_c2.discord|discord||uyuşmazlık|geçimsizlik
+nouns_c2.disdain|disdain||küçümseme|hor görme
+nouns_c2.duplicity|duplicity||ikiyüzlülük|
+nouns_c2.enigma|enigma||esrar|bilinmez
+nouns_c2.epitome|epitome||en iyi örneği|özü
+nouns_c2.equanimity|equanimity||serinkanlılık|gönül rahatlığı
+nouns_c2.euphemism|euphemism||örtmece|hafifletilmiş söz
+nouns_c2.euphoria|euphoria||aşırı mutluluk|coşku
+nouns_c2.exodus|exodus||toplu göç|büyük göç
+nouns_c2.facade|facade||dış görünüş|cephe
+
+@sentences 1
+nouns_c2.s1_1|There is no panacea for poverty.|For poverty there is no panacea.|Yoksulluğun her derde deva bir çaresi yok.|
+nouns_c2.s1_2|The talks have reached an impasse.||Görüşmeler çıkmaza girdi.|
+nouns_c2.s1_3|He is the epitome of good manners.||O, görgünün en iyi örneğidir.|
+nouns_c2.s1_4|The launch was a total debacle.||Lansman tam bir fiyaskoydu.|
+nouns_c2.s1_5|The onus is on the seller.||Sorumluluk satıcıda.|
+nouns_c2.s1_6|She accepted with alacrity.||Şevkle kabul etti.|
+nouns_c2.s1_7|Medical jargon confuses most patients.||Tıp jargonu çoğu hastanın kafasını karıştırır.|
+nouns_c2.s1_8|The band is on hiatus.||Grup müziğe ara verdi.|
+
+@sentences 2
+nouns_c2.s2_1|It was not a monster but a figment of his imagination.||Bu bir canavar değil, onun hayal ürünüydü.|
+nouns_c2.s2_2|Her calm demeanor hid a deep sense of discord.||Sakin tavrı derin bir huzursuzluğu gizliyordu.|
+nouns_c2.s2_3|The word has a negative connotation in modern English.|In modern English the word has a negative connotation.|Sözcüğün çağdaş İngilizcede olumsuz bir çağrışımı var.|
+nouns_c2.s2_4|Voter apathy is more dangerous than any political party.||Seçmen ilgisizliği her siyasi partiden daha tehlikelidir.|
+nouns_c2.s2_5|I committed a faux pas by forgetting the name of my host.|By forgetting the name of my host I committed a faux pas.|Ev sahibimin adını unutarak pot kırdım.|
+nouns_c2.s2_6|Anyone with a modicum of sense would have refused.||Azıcık aklı olan herkes reddederdi.|
+nouns_c2.s2_7|The doctor turned out to be a charlatan without any training.||Doktorun hiçbir eğitimi olmayan bir şarlatan olduğu ortaya çıktı.|
+nouns_c2.s2_8|After the initial euphoria, reality quickly returned.|Reality quickly returned after the initial euphoria.|İlk coşkunun ardından gerçekler çabucak geri döndü.|
+
+@sentences 3
+nouns_c2.s3_1|Collateral damage is a chilling euphemism for the death of ordinary people who were simply in the way.||İkincil hasar, yalnızca yol üstünde bulunan sıradan insanların ölümü için kullanılan ürpertici bir örtmecedir.|
+nouns_c2.s3_2|It was hubris, not bad luck, that led to the demise of an empire many had thought eternal.||Birçoklarının ebedî sandığı bir imparatorluğun sonunu getiren şey kötü şans değil, aşırı kibirdi.|
+nouns_c2.s3_3|The author rejects the simple dichotomy between good and evil and shows us the foibles of every character.||Yazar, iyi ile kötü arasındaki basit ikiliği reddeder ve bize her karakterin zaaflarını gösterir.|
+nouns_c2.s3_4|The closure of the mine triggered an exodus that left the once lively town almost empty.||Madenin kapanması, bir zamanlar canlı olan kasabayı neredeyse bomboş bırakan toplu bir göçü tetikledi.|
+nouns_c2.s3_5|She faced her illness with a fortitude and equanimity that put the rest of us to shame.|She faced her illness with an equanimity and fortitude that put the rest of us to shame.|Hastalığını, geri kalanımızı utandıran bir metanet ve serinkanlılıkla karşıladı.|
+nouns_c2.s3_6|At this critical juncture, a single ill-chosen word could turn a fragile peace into mayhem.|A single ill-chosen word could turn a fragile peace into mayhem at this critical juncture.|Bu kritik dönemeçte tek bir yanlış söz, kırılgan barışı kargaşaya çevirebilir.|
+nouns_c2.s3_7|Behind the elegant facade of the bank, investigators discovered years of avarice and duplicity.|Investigators discovered years of avarice and duplicity behind the elegant facade of the bank.|Bankanın şık dış görünüşünün ardında müfettişler yıllarca süren açgözlülüğü ve ikiyüzlülüğü ortaya çıkardı.|
+nouns_c2.s3_8|The camaraderie that had grown during the long expedition gave the team the impetus to go on.||Uzun keşif gezisi boyunca gelişen yoldaşlık, ekibe devam etmek için itici güç verdi.|

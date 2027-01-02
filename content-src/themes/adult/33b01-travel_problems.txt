@@ -1,0 +1,96 @@
+@theme adult.travel_problems
+@title travel_problems
+@band B1
+
+@words
+@kind word noun
+travel_problems.itinerary|itinerary||gezi planı|seyahat programı
+travel_problems.destination|destination||varış noktası|gidilecek yer
+travel_problems.layover|layover|stopover|aktarma|aktarma molası
+@kind phrase
+travel_problems.connecting_flight|connecting flight||aktarmalı uçuş|bağlantılı uçuş
+travel_problems.missed_connection|missed connection||kaçırılan aktarma|
+@kind word noun
+travel_problems.overbooked|overbooked||fazla rezervasyon yapılmış|
+@kind phrase
+travel_problems.baggage_claim|baggage claim||bagaj alım yeri|bagaj alımı
+@kind word noun
+travel_problems.carry_on|carry-on||el bagajı|kabin bagajı
+@kind word verb
+travel_problems.check_in|check in||check-in yapmak|giriş yapmak
+travel_problems.check_out|check out||otelden ayrılmak|çıkış yapmak
+@kind phrase
+travel_problems.aisle_seat|aisle seat||koridor koltuğu|
+travel_problems.window_seat|window seat||pencere kenarı koltuğu|
+travel_problems.jet_lag|jet lag||jet lag|saat farkı yorgunluğu
+@kind word noun
+travel_problems.seasick|seasick||deniz tutmuş|
+travel_problems.turbulence|turbulence||türbülans|
+@kind phrase
+travel_problems.emergency_exit|emergency exit||acil çıkış|
+travel_problems.security_check|security check||güvenlik kontrolü|
+travel_problems.customs_officer|customs officer||gümrük memuru|
+travel_problems.travel_insurance|travel insurance||seyahat sigortası|
+@kind word noun
+travel_problems.hostel|hostel||hostel|pansiyon
+travel_problems.guesthouse|guesthouse||pansiyon|misafirhane
+travel_problems.resort|resort||tatil köyü|tatil beldesi
+@kind phrase
+travel_problems.single_room|single room||tek kişilik oda|
+travel_problems.double_room|double room||çift kişilik oda|
+@kind word noun
+travel_problems.vacancy|vacancy||boş oda|
+@kind phrase
+travel_problems.half_board|half board||yarım pansiyon|
+@kind word noun
+travel_problems.sightseeing|sightseeing||gezi|şehir turu
+travel_problems.landmark|landmark||simge yapı|önemli yapı
+@kind phrase
+travel_problems.off_season|off season||sezon dışı|düşük sezon
+travel_problems.peak_season|peak season||yüksek sezon|
+@kind word noun
+travel_problems.stranded|stranded||mahsur|mahsur kalmış
+travel_problems.breakdown|breakdown||arıza|
+@kind phrase
+travel_problems.flat_tire|flat tire||patlak lastik|
+@kind word noun
+travel_problems.detour|detour||dolambaçlı yol|servis yolu
+travel_problems.toll|toll||geçiş ücreti|
+@kind phrase
+travel_problems.rental_car|rental car||kiralık araba|
+@kind word verb
+travel_problems.hitchhike|hitchhike||otostop çekmek|
+travel_problems.set_off|set off||yola çıkmak|
+travel_problems.get_lost|get lost||kaybolmak|
+@kind phrase
+travel_problems.ripped_off|ripped off||kazıklanmış|
+
+@sentences 1
+travel_problems.s1_1|Our flight was overbooked.||Uçuşumuza fazla rezervasyon yapılmıştı.|
+travel_problems.s1_2|We got lost in the old town.|In the old town we got lost.|Eski şehirde kaybolduk.|
+travel_problems.s1_3|I always ask for an aisle seat.||Her zaman koridor koltuğu isterim.|
+travel_problems.s1_4|We had a flat tire on the highway.|On the highway we had a flat tire.|Otoyolda lastiğimiz patladı.|
+travel_problems.s1_5|Do you have any vacancies tonight?||Bu gece boş odanız var mı?|
+travel_problems.s1_6|We set off before sunrise.|Before sunrise we set off.|Gün doğmadan yola çıktık.|
+travel_problems.s1_7|She gets seasick on small boats.|On small boats she gets seasick.|Onu küçük teknelerde deniz tutar.|
+travel_problems.s1_8|The baggage claim is downstairs.||Bagaj alım yeri alt katta.|
+
+@sentences 2
+travel_problems.s2_1|We missed our connecting flight because of the storm.|Because of the storm we missed our connecting flight.|Fırtına yüzünden aktarma uçuşumuzu kaçırdık.|
+travel_problems.s2_2|It took me three days to get over the jet lag.||Saat farkı yorgunluğunu atmam üç gün sürdü.|
+travel_problems.s2_3|Hotels are much cheaper in the off season.|In the off season hotels are much cheaper.|Sezon dışında oteller çok daha ucuz.|
+travel_problems.s2_4|The taxi driver ripped us off on our first day.|On our first day the taxi driver ripped us off.|Taksi şoförü ilk günümüzde bizi kazıkladı.|
+travel_problems.s2_5|You have to check out of the hotel before noon.|Before noon you have to check out of the hotel.|Öğleden önce otelden çıkış yapmanız gerekiyor.|
+travel_problems.s2_6|They were stranded at the airport for two days.|For two days they were stranded at the airport.|İki gün boyunca havaalanında mahsur kaldılar.|
+travel_problems.s2_7|We rented a car and explored the unspoiled villages.||Araba kiralayıp bozulmamış köyleri keşfettik.|
+travel_problems.s2_8|My whole family came to the airport to see me off.||Bütün ailem beni uğurlamak için havaalanına geldi.|
+
+@sentences 3
+travel_problems.s3_1|If you had bought travel insurance, you would not have paid for the lost luggage yourself.|You would not have paid for the lost luggage yourself if you had bought travel insurance.|Seyahat sigortası yaptırsaydın kayıp bavulun parasını kendin ödemezdin.|
+travel_problems.s3_2|The customs officer asked us to open every bag, even though we had nothing to declare.||Beyan edecek hiçbir şeyimiz olmamasına rağmen gümrük memuru bütün çantaları açmamızı istedi.|
+travel_problems.s3_3|When the plane flew into heavy turbulence, the flight attendants told everyone to stay in their seats.|The flight attendants told everyone to stay in their seats when the plane flew into heavy turbulence.|Uçak şiddetli türbülansa girince hostesler herkese yerinde kalmasını söyledi.|
+travel_problems.s3_4|We had to take a long detour through the mountains because a bridge had been damaged by the flood.|Because a bridge had been damaged by the flood we had to take a long detour through the mountains.|Bir köprü selde hasar gördüğü için dağlardan uzun bir dolambaçlı yola girmek zorunda kaldık.|
+travel_problems.s3_5|The hostel was so noisy that we moved to a small guesthouse near the harbor the next morning.||Hostel o kadar gürültülüydü ki ertesi sabah limanın yakınındaki küçük bir pansiyona geçtik.|
+travel_problems.s3_6|Most tourists only visit the famous landmarks and never see the quiet streets where local people live.||Çoğu turist yalnızca ünlü yapıları gezer ve yerel halkın yaşadığı sessiz sokakları hiç görmez.|
+travel_problems.s3_7|After a breakdown in the middle of the desert, they waited six hours for another driver to pass.|They waited six hours for another driver to pass after a breakdown in the middle of the desert.|Çölün ortasında araçları bozulunca başka bir sürücünün geçmesi için altı saat beklediler.|
+travel_problems.s3_8|He planned the whole itinerary himself, but he forgot to check whether the museums were open on Mondays.||Bütün gezi planını kendisi yaptı ama müzelerin pazartesi günleri açık olup olmadığına bakmayı unuttu.|

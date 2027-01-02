@@ -1,0 +1,78 @@
+@theme kid.kid_technology
+@title kid_technology
+@band L3
+
+@words
+tech.internet # internet = internet
+tech.website # website = web sitesi
+tech.password # password = şifre
+tech.keyboard # keyboard = klavye
+tech.laptop # laptop = dizüstü bilgisayar
+@kind word noun
+kid_technology.tablet|tablet||tablet|
+tech.screen # screen = ekran
+work_tech.printer # printer = yazıcı
+tech.charger # charger = şarj aleti
+tech.app # app = uygulama
+tech.download # download = indirmek
+work_tech.upload # upload = yüklemek
+@kind word verb
+kid_technology.click|click||tıklamak|
+kid_technology.type|type||yazmak|klavyede yazmak
+kid_technology.search|search||aramak|
+tech.message # message = mesaj
+tech.email # email = e-posta
+shopping.online # online = internetten
+tech.video # video = video
+meetings.video_call # video call = görüntülü arama
+digital_future.drone # drone = dron
+@kind word noun
+kid_technology.machine|machine||makine|
+kid_technology.engine|engine||motor|
+digital_future.invention # invention = icat
+housing.electricity # electricity = elektrik
+kid_technology.switch|switch||anahtar|düğme
+kid_technology.cable|cable||kablo|
+kid_technology.speaker|speaker||hoparlör|
+kid_technology.smartphone|smartphone||akıllı telefon|
+kid_technology.smartwatch|smartwatch||akıllı saat|
+kid_technology.program|program||program|
+kid_technology.code|code||kod|
+kid_technology.coding|coding||kodlama|
+kid_technology.gamer|gamer||oyuncu|
+kid_technology.level|level||seviye|
+kid_technology.joystick|joystick||oyun kolu|
+science_health.virus # virus = virüs
+digital_future.artificial_intelligence # artificial intelligence = yapay zekâ
+science_health.data # data = veri
+digital_future.user # user = kullanıcı
+
+@sentences 1
+kid_technology.s1_1|Turn off the computer.|Turn the computer off.|Bilgisayarı kapat.|
+kid_technology.s1_2|I forgot my password.||Şifremi unuttum.|
+kid_technology.s1_3|This app is free.||Bu uygulama ücretsiz.|
+kid_technology.s1_4|Click on the blue button.||Mavi düğmeye tıkla.|
+kid_technology.s1_5|The screen is too bright.||Ekran çok parlak.|
+kid_technology.s1_6|My tablet needs a charger.||Tabletimin şarj aletine ihtiyacı var.|
+kid_technology.s1_7|She is learning coding.||O kodlama öğreniyor.|
+kid_technology.s1_8|The drone flies over us.||Dron üstümüzde uçuyor.|
+
+@sentences 2
+kid_technology.s2_1|Never tell your password to a stranger.||Şifreni asla bir yabancıya söyleme.|
+kid_technology.s2_2|We had a video call with our cousins yesterday.|Yesterday we had a video call with our cousins.|Dün kuzenlerimizle görüntülü konuştuk.|
+kid_technology.s2_3|The robot moves when you press this button.|When you press this button the robot moves.|Bu düğmeye basınca robot hareket eder.|
+kid_technology.s2_4|I reached the last level of the game.||Oyunun son seviyesine ulaştım.|
+kid_technology.s2_5|We search for information on the internet.|On the internet we search for information.|Bilgiyi internette ararız.|
+kid_technology.s2_6|Without electricity, the machines do not work.|The machines do not work without electricity.|Elektrik olmadan makineler çalışmaz.|
+kid_technology.s2_7|My father deleted the old files from his laptop.||Babam dizüstü bilgisayarından eski dosyaları sildi.|
+kid_technology.s2_8|The smartwatch counts your steps every day.|Every day the smartwatch counts your steps.|Akıllı saat her gün adımlarını sayar.|
+
+@sentences 3
+kid_technology.s3_1|You should not look at the screen for more than one hour.||Ekrana bir saatten fazla bakmamalısın.|
+kid_technology.s3_2|The light bulb was one of the most important inventions in history.||Ampul, tarihteki en önemli icatlardan biriydi.|
+kid_technology.s3_3|If the battery is empty, you must charge your phone before we leave.|You must charge your phone before we leave if the battery is empty.|Pil bittiyse, biz çıkmadan önce telefonunu şarj etmelisin.|
+kid_technology.s3_4|My sister wrote a small program that can draw stars and circles.|My sister wrote a small program that can draw circles and stars.|Ablam yıldız ve daire çizebilen küçük bir program yazdı.|
+kid_technology.s3_5|In the future, robots may help doctors and nurses in hospitals.|Robots may help doctors and nurses in hospitals in the future.|Gelecekte robotlar hastanelerde doktorlara ve hemşirelere yardım edebilir.|
+kid_technology.s3_6|I want to send a message, but there is no signal in the mountains.||Mesaj göndermek istiyorum ama dağlarda sinyal yok.|
+kid_technology.s3_7|We turned off our phones because we wanted to talk to each other.|Because we wanted to talk to each other we turned off our phones.|Birbirimizle konuşmak istediğimiz için telefonlarımızı kapattık.|
+kid_technology.s3_8|Artificial intelligence can answer questions, but it can also make mistakes.||Yapay zekâ soruları cevaplayabilir ama hata da yapabilir.|

@@ -1,0 +1,76 @@
+@theme adult.verbs_b2
+@title verbs_b2
+@band B2
+
+@words
+@kind word verb
+verbs_b2.absorb|absorb||emmek|özümsemek
+verbs_b2.accompany|accompany||eşlik etmek|
+verbs_b2.accumulate|accumulate||biriktirmek|birikmek
+verbs_b2.adapt|adapt||uyum sağlamak|uyarlamak
+verbs_b2.adjust|adjust||ayarlamak|alışmak
+verbs_b2.anticipate|anticipate||önceden görmek|beklemek
+verbs_b2.appeal_to|appeal to||hitap etmek|çekici gelmek
+verbs_b2.appoint|appoint||atamak|tayin etmek
+verbs_b2.appreciate|appreciate||takdir etmek|minnettar olmak
+verbs_b2.assess|assess||değerlendirmek|
+verbs_b2.assure|assure||temin etmek|güvence vermek
+verbs_b2.attract|attract||çekmek|cezbetmek
+verbs_b2.ban|ban||yasaklamak|
+verbs_b2.boost|boost||artırmak|canlandırmak
+verbs_b2.clash|clash||çatışmak|uyuşmamak
+verbs_b2.combine|combine||birleştirmek|
+verbs_b2.conclude|conclude||sonuca varmak|sonuçlandırmak
+verbs_b2.confirm|confirm||onaylamak|doğrulamak
+verbs_b2.confront|confront||yüzleşmek|karşı karşıya gelmek
+verbs_b2.consist_of|consist of||-den oluşmak|
+verbs_b2.contribute|contribute||katkıda bulunmak|
+verbs_b2.cooperate|cooperate||iş birliği yapmak|
+verbs_b2.cope_with|cope with||baş etmek|başa çıkmak
+verbs_b2.declare|declare||ilan etmek|beyan etmek
+verbs_b2.demonstrate|demonstrate||göstermek|kanıtlamak
+verbs_b2.disrupt|disrupt||aksatmak|bozmak
+verbs_b2.distinguish|distinguish||ayırt etmek|
+verbs_b2.distract|distract||dikkatini dağıtmak|
+verbs_b2.distribute|distribute||dağıtmak|
+verbs_b2.eliminate|eliminate||ortadan kaldırmak|elemek
+verbs_b2.enable|enable||olanak sağlamak|mümkün kılmak
+verbs_b2.encourage|encourage||teşvik etmek|cesaretlendirmek
+verbs_b2.discourage|discourage||cesaretini kırmak|vazgeçirmek
+verbs_b2.ensure|ensure||garanti etmek|sağlamak
+verbs_b2.establish|establish||kurmak|tesis etmek
+verbs_b2.exclude|exclude||hariç tutmak|dışlamak
+verbs_b2.exploit|exploit||sömürmek|yararlanmak
+verbs_b2.expose|expose||maruz bırakmak|ortaya çıkarmak
+verbs_b2.generate|generate||üretmek|yaratmak
+verbs_b2.highlight|highlight||vurgulamak|öne çıkarmak
+
+@sentences 1
+verbs_b2.s1_1|I really appreciate your help.||Yardımını gerçekten takdir ediyorum.|
+verbs_b2.s1_2|The team consists of six people.||Ekip altı kişiden oluşuyor.|
+verbs_b2.s1_3|Smoking is banned here.|Here smoking is banned.|Burada sigara içmek yasak.|
+verbs_b2.s1_4|She declined the invitation.||Daveti geri çevirdi.|
+verbs_b2.s1_5|Prices vary from city to city.||Fiyatlar şehirden şehre değişir.|
+verbs_b2.s1_6|The music distracted me.||Müzik dikkatimi dağıttı.|
+verbs_b2.s1_7|He was appointed as manager.||O müdür olarak atandı.|
+verbs_b2.s1_8|Please confirm your address.|Confirm your address, please.|Lütfen adresinizi onaylayın.|
+
+@sentences 2
+verbs_b2.s2_1|It took her months to adapt to the new school.||Yeni okula uyum sağlaması aylar sürdü.|
+verbs_b2.s2_2|The report reveals how the company exploited its workers.||Rapor, şirketin işçilerini nasıl sömürdüğünü ortaya koyuyor.|
+verbs_b2.s2_3|My teacher encouraged me to pursue a career in music.||Öğretmenim müzik alanında kariyer yapmam için beni teşvik etti.|
+verbs_b2.s2_4|Heavy snow disrupted traffic across the whole country.|Across the whole country heavy snow disrupted traffic.|Yoğun kar bütün ülkede trafiği aksattı.|
+verbs_b2.s2_5|The job involves a lot of travel and long hours.|The job involves long hours and a lot of travel.|İş çok seyahat ve uzun saatler gerektiriyor.|
+verbs_b2.s2_6|Do not neglect your health because of work.|Because of work do not neglect your health.|İş yüzünden sağlığını ihmal etme.|
+verbs_b2.s2_7|The accident occurred at half past six this morning.|This morning the accident occurred at half past six.|Kaza bu sabah altı buçukta meydana geldi.|
+verbs_b2.s2_8|Children find it hard to distinguish ads from real stories.||Çocuklar reklamları gerçek hikâyelerden ayırt etmekte zorlanır.|
+
+@sentences 3
+verbs_b2.s3_1|The new app enables teachers to monitor the progress of each student without extra paperwork.||Yeni uygulama, öğretmenlerin ek evrak işi olmadan her öğrencinin ilerlemesini izlemesini sağlıyor.|
+verbs_b2.s3_2|Everyone who participates in the study will be assured that their answers will remain private.||Araştırmaya katılan herkese cevaplarının gizli kalacağı konusunda güvence verilecek.|
+verbs_b2.s3_3|After evaluating all the evidence, the committee concluded that the accident could have been prevented.|The committee concluded that the accident could have been prevented after evaluating all the evidence.|Kurul, bütün kanıtları değerlendirdikten sonra kazanın önlenebileceği sonucuna vardı.|
+verbs_b2.s3_4|If we want to preserve these forests, we must tackle the problem of illegal building immediately.|We must tackle the problem of illegal building immediately if we want to preserve these forests.|Bu ormanları korumak istiyorsak kaçak yapılaşma sorununu hemen ele almalıyız.|
+verbs_b2.s3_5|The results can be interpreted in different ways, but they clearly demonstrate that sleep boosts memory.||Sonuçlar farklı şekillerde yorumlanabilir ama uykunun belleği güçlendirdiğini açıkça gösteriyor.|
+verbs_b2.s3_6|Maintaining a friendship over a long distance involves more effort than most people anticipate.||Uzaktan bir arkadaşlığı sürdürmek çoğu insanın beklediğinden daha fazla çaba gerektirir.|
+verbs_b2.s3_7|Parents who struggle to cope with a newborn should be encouraged to ask for help without shame.||Yenidoğanla baş etmekte zorlanan anne babalar, utanmadan yardım istemeleri için teşvik edilmelidir.|
+verbs_b2.s3_8|The city attracted thousands of artists in the twenties and was transformed into a cultural capital.|In the twenties the city attracted thousands of artists and was transformed into a cultural capital.|Şehir yirmili yıllarda binlerce sanatçıyı kendine çekti ve bir kültür başkentine dönüştü.|
