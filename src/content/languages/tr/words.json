@@ -1006,7 +1006,7 @@
   },
   "family.girl": {
     "text": "kız",
-    "alt": ["kız çocuk"]
+    "alt": ["kız çocuk", "kız çocuğu"]
   },
   "family.friend": {
     "text": "arkadaş",
@@ -2206,7 +2206,7 @@
   },
   "feeling.angry": {
     "text": "kızgın",
-    "alt": ["sinirli"]
+    "alt": ["sinirli", "öfkeli"]
   },
   "feeling.afraid": {
     "text": "korkmuş"
@@ -2520,7 +2520,8 @@
     "text": "düşmek"
   },
   "action.throw": {
-    "text": "atmak"
+    "text": "atmak",
+    "alt": ["fırlatmak"]
   },
   "action.catch": {
     "text": "yakalamak"
@@ -3628,7 +3629,7 @@
   },
   "home_life.vacuum_cleaner": {
     "text": "elektrik süpürgesi",
-    "alt": ["süpürge"]
+    "alt": ["süpürge", "elektrikli süpürge"]
   },
   "home_life.iron": {
     "text": "ütü"
@@ -4237,7 +4238,8 @@
     "alt": ["aile ağacı"]
   },
   "kid_family.hug": {
-    "text": "sarılmak"
+    "text": "sarılmak",
+    "alt": ["kucaklamak"]
   },
   "kid_family.kiss": {
     "text": "öpmek"
@@ -4490,7 +4492,7 @@
   },
   "kid_school.paintbrush": {
     "text": "boya fırçası",
-    "alt": ["fırça"]
+    "alt": ["fırça", "resim fırçası"]
   },
   "kid_school.marker": {
     "text": "keçeli kalem"
@@ -6226,7 +6228,8 @@
     "text": "golf"
   },
   "kid_sports.bowling": {
-    "text": "bovling"
+    "text": "bovling",
+    "alt": ["bowling"]
   },
   "kid_sports.coach": {
     "text": "antrenör",
@@ -6282,7 +6285,7 @@
   },
   "kid_jobs.builder": {
     "text": "inşaat işçisi",
-    "alt": ["yapı ustası"]
+    "alt": ["yapı ustası", "inşaatçı"]
   },
   "kid_jobs.mechanic": {
     "text": "tamirci",
@@ -6521,7 +6524,7 @@
   },
   "kid_space.galaxy": {
     "text": "galaksi",
-    "alt": ["gökada"]
+    "alt": ["gökada", "gök ada"]
   },
   "kid_space.milky_way": {
     "text": "Samanyolu"
@@ -9146,7 +9149,8 @@
     "alt": ["vapur"]
   },
   "kid_friends_games.scooter": {
-    "text": "scooter"
+    "text": "scooter",
+    "alt": ["skuter"]
   },
   "kid_technology.engine": {
     "text": "motor"
@@ -9734,8 +9738,8 @@
     "text": "fırın eldiveni"
   },
   "cooking_2.rolling_pin": {
-    "text": "oklava",
-    "alt": ["merdane"]
+    "text": "merdane",
+    "alt": ["oklava"]
   },
   "cooking_2.frying_pan": {
     "text": "tava",
@@ -10046,7 +10050,8 @@
     "text": "pense"
   },
   "repairs_tools.wrench": {
-    "text": "İngiliz anahtarı"
+    "text": "İngiliz anahtarı",
+    "alt": ["somun anahtarı"]
   },
   "repairs_tools.tape_measure": {
     "text": "şerit metre",
@@ -14858,7 +14863,8 @@
     "text": "şempanze"
   },
   "kid_forest_animals.seahorse": {
-    "text": "denizatı"
+    "text": "denizatı",
+    "alt": ["deniz atı"]
   },
   "kid_forest_animals.starfish": {
     "text": "denizyıldızı",
@@ -14899,7 +14905,8 @@
     "text": "pençe"
   },
   "kid_kitchen.teapot": {
-    "text": "çaydanlık"
+    "text": "çaydanlık",
+    "alt": ["demlik"]
   },
   "kid_kitchen.oil": {
     "text": "yağ",
@@ -14955,7 +14962,7 @@
   },
   "kid_party.cupcake": {
     "text": "kap kek",
-    "alt": ["küçük kek"]
+    "alt": ["küçük kek", "kek"]
   },
   "kid_party.crown": {
     "text": "taç"
@@ -15091,7 +15098,8 @@
     "text": "tırmık"
   },
   "kid_garden.sunflower": {
-    "text": "ayçiçeği"
+    "text": "ayçiçeği",
+    "alt": ["günebakan"]
   },
   "kid_garden.ivy": {
     "text": "sarmaşık"
@@ -15129,13 +15137,15 @@
     "alt": ["baraka"]
   },
   "kid_garden.birdhouse": {
-    "text": "kuş evi"
+    "text": "kuş evi",
+    "alt": ["kuş yuvası"]
   },
   "kid_garden.hammock": {
     "text": "hamak"
   },
   "kid_garden.acorn": {
-    "text": "meşe palamudu"
+    "text": "meşe palamudu",
+    "alt": ["palamut"]
   },
   "kid_garden.pine_cone": {
     "text": "kozalak"
@@ -15212,7 +15222,8 @@
     "text": "kızılcık"
   },
   "kid_meals.raspberry": {
-    "text": "ahududu"
+    "text": "ahududu",
+    "alt": ["frambuaz"]
   },
   "kid_meals.milkshake": {
     "text": "milkshake",
@@ -15376,7 +15387,8 @@
     "text": "cadı"
   },
   "kid_fairy_tales.wizard": {
-    "text": "büyücü"
+    "text": "büyücü",
+    "alt": ["sihirbaz"]
   },
   "kid_fairy_tales.wand": {
     "text": "değnek",
@@ -15392,7 +15404,8 @@
     "text": "deniz kızı"
   },
   "kid_fairy_tales.unicorn": {
-    "text": "tek boynuzlu at"
+    "text": "tek boynuzlu at",
+    "alt": ["unicorn"]
   },
   "kid_fairy_tales.palace": {
     "text": "saray"
@@ -16076,5 +16089,162 @@
   "kid_work_city.roundabout": {
     "text": "göbekli kavşak",
     "alt": ["döner kavşak"]
+  },
+  "mini_people.mom": {
+    "text": "anne"
+  },
+  "mini_people.dad": {
+    "text": "baba"
+  },
+  "mini_people.grandma": {
+    "text": "büyükanne",
+    "alt": ["babaanne", "anneanne", "nine"]
+  },
+  "mini_people.grandpa": {
+    "text": "büyükbaba",
+    "alt": ["dede"]
+  },
+  "mini_people.friends": {
+    "text": "arkadaşlar"
+  },
+  "mini_feelings.surprised": {
+    "text": "şaşkın",
+    "alt": ["şaşırmış"]
+  },
+  "mini_feelings.scared": {
+    "text": "korkmuş"
+  },
+  "mini_feelings.bored": {
+    "text": "sıkılmış"
+  },
+  "mini_feelings.confused": {
+    "text": "kafası karışık",
+    "alt": ["şaşırmış"]
+  },
+  "mini_feelings.silly": {
+    "text": "şapşal",
+    "alt": ["komik"]
+  },
+  "mini_jobs.police": {
+    "text": "polis",
+    "alt": ["polis memuru"]
+  },
+  "mini_actions.draw": {
+    "text": "resim yapmak",
+    "alt": ["çizmek", "resim çizmek"]
+  },
+  "mini_actions.wave": {
+    "text": "el sallamak"
+  },
+  "mini_actions.brush_teeth": {
+    "text": "diş fırçalamak",
+    "alt": ["dişlerini fırçalamak"]
+  },
+  "mini_music.maracas": {
+    "text": "marakas"
+  },
+  "mini_music.radio": {
+    "text": "radyo"
+  },
+  "mini_school.blackboard": {
+    "text": "kara tahta",
+    "alt": ["tahta"]
+  },
+  "mini_school.paint": {
+    "text": "boya"
+  },
+  "mini_school.magnifying_glass": {
+    "text": "büyüteç"
+  },
+  "mini_school.envelope": {
+    "text": "zarf"
+  },
+  "mini_sports.soccer_ball": {
+    "text": "futbol topu"
+  },
+  "mini_sports.skis": {
+    "text": "kayak",
+    "alt": ["kayaklar"]
+  },
+  "mini_sports.dumbbell": {
+    "text": "dambıl",
+    "alt": ["halter", "ağırlık"]
+  },
+  "mini_sea.stingray": {
+    "text": "vatoz"
+  },
+  "mini_sea.palm_tree": {
+    "text": "palmiye"
+  },
+  "mini_sea.beach_umbrella": {
+    "text": "plaj şemsiyesi",
+    "alt": ["güneş şemsiyesi"]
+  },
+  "mini_sea.life_buoy": {
+    "text": "can simidi"
+  },
+  "mini_sea.flippers": {
+    "text": "dalış paleti",
+    "alt": ["palet", "paletler"]
+  },
+  "mini_tasty.croissant": {
+    "text": "kruvasan"
+  },
+  "mini_chores.apron": {
+    "text": "önlük",
+    "alt": ["mutfak önlüğü"]
+  },
+  "mini_chores.whisk": {
+    "text": "çırpıcı"
+  },
+  "mini_chores.rolling_pin": {
+    "text": "merdane",
+    "alt": ["oklava"]
+  },
+  "mini_chores.trash_can": {
+    "text": "çöp kutusu"
+  },
+  "mini_chores.hair_dryer": {
+    "text": "saç kurutma makinesi"
+  },
+  "mini_garden.cactus": {
+    "text": "kaktüs"
+  },
+  "mini_garden.watering_can": {
+    "text": "sulama kabı",
+    "alt": ["sulama ibriği"]
+  },
+  "mini_garden.well": {
+    "text": "kuyu"
+  },
+  "mini_garden.scarecrow": {
+    "text": "korkuluk",
+    "alt": ["bostan korkuluğu"]
+  },
+  "mini_garden.windmill": {
+    "text": "yel değirmeni"
+  },
+  "mini_garden.axe": {
+    "text": "balta"
+  },
+  "mini_party.bow_tie": {
+    "text": "papyon"
+  },
+  "mini_party.party_hat": {
+    "text": "parti şapkası"
+  },
+  "mini_tales.magic_wand": {
+    "text": "sihirli değnek",
+    "alt": ["değnek"]
+  },
+  "mini_tales.magic_lamp": {
+    "text": "sihirli lamba"
+  },
+  "mini_tales.flying_carpet": {
+    "text": "uçan halı"
+  },
+  "mini_space.moon_rover": {
+    "text": "ay aracı",
+    "alt": ["ay arabası"]
   }
 }

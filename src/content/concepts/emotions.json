@@ -16,8 +16,9 @@
     "id": "feeling.angry",
     "topic": "feeling",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["adjective"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["adjective"],
+    "image": "pic.angry"
   },
   {
     "id": "feeling.afraid",
@@ -51,8 +52,9 @@
     "id": "feeling.excited",
     "topic": "feeling",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["adjective"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["adjective"],
+    "image": "pic.excited"
   },
   {
     "id": "feeling.lonely",

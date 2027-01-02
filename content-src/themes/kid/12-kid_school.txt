@@ -38,7 +38,7 @@ kid_school.science|science||fen bilimleri|fen
 kid_school.bell|bell||zil|
 kid_school.recess|recess|break|teneffüs|
 kid_school.lunchbox|lunchbox||beslenme çantası|
-kid_school.paintbrush|paintbrush||boya fırçası|fırça
+kid_school.paintbrush|paintbrush|brush|boya fırçası|fırça;resim fırçası
 kid_school.marker|marker||keçeli kalem|
 kid_school.calculator|calculator||hesap makinesi|
 kid_school.globe|globe||dünya küresi|küre

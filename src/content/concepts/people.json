@@ -66,8 +66,9 @@
     "id": "person.shy",
     "topic": "person",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["adjective"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["adjective"],
+    "image": "pic.shy"
   },
   {
     "id": "person.friendly",

@@ -38,7 +38,7 @@ home.box # box = kutu
 @kind word noun
 home_life.drawer|drawer||çekmece|
 home_life.doorbell|doorbell|bell|kapı zili|zil
-home_life.vacuum_cleaner|vacuum cleaner|vacuum;hoover|elektrik süpürgesi|süpürge
+home_life.vacuum_cleaner|vacuum cleaner|vacuum;hoover|elektrik süpürgesi|süpürge;elektrikli süpürge
 home_life.iron|iron||ütü|
 home_life.heating|heating|central heating;radiator|kalorifer|ısıtma
 home_life.landlord|landlord|landlady|ev sahibi|

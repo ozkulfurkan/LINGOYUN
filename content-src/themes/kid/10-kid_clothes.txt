@@ -32,7 +32,7 @@ clothes.zipper # zipper = fermuar
 kid_clothes.sneakers|sneakers||spor ayakkabı|
 kid_clothes.sandals|sandals||sandalet|
 kid_clothes.jeans|jeans||kot pantolon|kot
-kid_clothes.vest|vest||yelek|
+kid_clothes.vest|vest|waistcoat|yelek|
 kid_clothes.tie|tie|necktie|kravat|
 kid_clothes.cap|cap|baseball cap|kep|beyzbol şapkası
 kid_clothes.sunglasses|sunglasses||güneş gözlüğü|

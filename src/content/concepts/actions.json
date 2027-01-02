@@ -3,15 +3,17 @@
     "id": "action.eat",
     "topic": "action",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["verb"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["verb"],
+    "image": "pic.eat"
   },
   {
     "id": "action.drink",
     "topic": "action",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["verb"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["verb"],
+    "image": "pic.drink"
   },
   {
     "id": "action.go",
@@ -45,29 +47,33 @@
     "id": "action.read",
     "topic": "action",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["verb"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["verb"],
+    "image": "pic.read"
   },
   {
     "id": "action.write",
     "topic": "action",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["verb"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["verb"],
+    "image": "pic.write"
   },
   {
     "id": "action.run",
     "topic": "action",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["verb"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["verb"],
+    "image": "pic.run"
   },
   {
     "id": "action.sit",
     "topic": "action",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["verb"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["verb"],
+    "image": "pic.sit"
   },
   {
     "id": "action.play",
@@ -80,8 +86,9 @@
     "id": "action.sleep",
     "topic": "action",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["verb"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["verb"],
+    "image": "pic.sleep"
   },
   {
     "id": "action.open",
@@ -115,22 +122,25 @@
     "id": "action.walk",
     "topic": "action",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["verb"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["verb"],
+    "image": "pic.walk"
   },
   {
     "id": "action.swim",
     "topic": "action",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["verb"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["verb"],
+    "image": "pic.swim"
   },
   {
     "id": "action.sing",
     "topic": "action",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["verb"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["verb"],
+    "image": "pic.sing"
   },
   {
     "id": "action.draw",
@@ -143,8 +153,9 @@
     "id": "action.listen",
     "topic": "action",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["verb"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["verb"],
+    "image": "pic.listen"
   },
   {
     "id": "action.speak",
@@ -164,8 +175,9 @@
     "id": "action.wash",
     "topic": "action",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["verb"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["verb"],
+    "image": "pic.wash"
   },
   {
     "id": "action.do",
@@ -262,8 +274,9 @@
     "id": "action.cook",
     "topic": "action",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["verb"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["verb"],
+    "image": "pic.cook"
   },
   {
     "id": "action.drive",
@@ -353,8 +366,9 @@
     "id": "action.carry",
     "topic": "action",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["verb"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["verb"],
+    "image": "pic.carry"
   },
   {
     "id": "action.bring",
@@ -535,8 +549,9 @@
     "id": "action.laugh",
     "topic": "action",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["verb"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["verb"],
+    "image": "pic.laugh"
   },
   {
     "id": "action.smile",
@@ -549,15 +564,17 @@
     "id": "action.cry",
     "topic": "action",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["verb"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["verb"],
+    "image": "pic.cry"
   },
   {
     "id": "action.dance",
     "topic": "action",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["verb"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["verb"],
+    "image": "pic.dance"
   },
   {
     "id": "action.win",
@@ -612,8 +629,9 @@
     "id": "action.throw",
     "topic": "action",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["verb"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["verb"],
+    "image": "pic.throw"
   },
   {
     "id": "action.catch",

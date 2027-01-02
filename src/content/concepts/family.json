@@ -31,22 +31,25 @@
     "id": "family.baby",
     "topic": "family",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["noun"],
+    "image": "pic.baby"
   },
   {
     "id": "family.boy",
     "topic": "family",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["noun"],
+    "image": "pic.boy"
   },
   {
     "id": "family.girl",
     "topic": "family",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["noun"],
+    "image": "pic.girl"
   },
   {
     "id": "family.friend",
@@ -59,8 +62,9 @@
     "id": "family.teacher",
     "topic": "family",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["noun"],
+    "image": "pic.teacher"
   },
   {
     "id": "family.grandmother",
@@ -115,8 +119,9 @@
     "id": "family.family",
     "topic": "family",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["noun"],
+    "image": "pic.family"
   },
   {
     "id": "family.son",

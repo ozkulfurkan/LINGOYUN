@@ -50,7 +50,17 @@ export const OPTION_COUNT = { listen: 4, read: 4, basket: 3, shadow: 3, balloon:
  * Topics whose pictures share one outline (color swatches, body parts drawn on
  * the same child, both halves of an opposite): their shadows look alike.
  */
-export const NO_SHADOW_WORLDS: readonly string[] = ['colors', 'body', 'opposites'];
+export const NO_SHADOW_WORLDS: readonly string[] = [
+  'colors',
+  'body',
+  'opposites',
+  // Heads and shoulders make nearly the same shadow.
+  'people',
+  'feelings',
+  'jobs',
+  'actions',
+  'tales',
+];
 /** Plain color swatches: four pieces of one color are no puzzle. */
 export const NO_JIGSAW_WORLDS: readonly string[] = ['colors'];
 

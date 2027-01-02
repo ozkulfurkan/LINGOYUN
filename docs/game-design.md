@@ -50,7 +50,7 @@ Rozet kimlikleri kayda geçer; asla yeniden adlandırılmaz.
 
 ## Öğrenme yolu (`src/features/path`, LNG-43)
 
-Ekranda seviye adı (A1, L2…) hiç görünmez. Yol **1'den başlayan numaralı temalardır**: Selamlaşma, Kişiler ve aile, Sayılar… (yetişkin 51, 7–12 yaş 24 tema). Sıra `src/content/courses/tr-en.json` içindeki `paths` alanındadır. Harita (LNG-65) nehir gibi kıvrılır: bir sırada üç tema, her temanın kendi resmi (`src/features/map/themePictures.ts`), her seviyenin başında tabela. Yeni tema eklerken resmini de ekle. Her temanın gizli bir **bandı** (A1…C2 / L1…L10) vardır; yalnızca seviye testi ve içerik planlaması için kullanılır.
+Ekranda seviye adı (A1, L2…) hiç görünmez. Yol **1'den başlayan numaralı temalardır**: Selamlaşma, Kişiler ve aile, Sayılar… (yetişkin 102, 7–12 yaş 48 tema). Sıra `src/content/courses/tr-en.json` içindeki `paths` alanındadır. Harita (LNG-65) nehir gibi kıvrılır: bir sırada üç tema, her temanın kendi resmi (`src/features/map/themePictures.ts`), her seviyenin başında tabela. Yeni tema eklerken resmini de ekle. Her temanın gizli bir **bandı** (A1…C2 / L1…L10) vardır; yalnızca seviye testi ve içerik planlaması için kullanılır.
 
 **Her tema 5 basamak (18 soru, Furkan'ın kararı, LNG-45):**
 
@@ -147,7 +147,7 @@ Sesler `scripts/generate-sounds.mjs` ile sentezlenir. iOS'ta sessiz mod sesi kap
 
 ## Çocuk oyunları (LNG-53)
 
-- **2–7 konuları ve aşamaları (LNG-58):** 12 konu, her biri 4 aşama; kelimeler konunun içinde kolaydan zora (`stages`). Bir oturum 10 etkinlik (`planFor`):
+- **2–7 konuları ve aşamaları (LNG-58, LNG-67):** 27 konu, her biri 4 aşama; kelimeler konunun içinde kolaydan zora (`stages`). Bir oturum 10 etkinlik (`planFor`):
   - **1 Tanış:** buğulu cam ve yapboz kelimeyi gösterir, dinleme aynı kelimeyi sorar.
   - **2 Bul:** dinle, balon, sepet, gölge.
   - **3 Hatırla:** kim saklandı, hafıza, tren, araya balon ve sepet.

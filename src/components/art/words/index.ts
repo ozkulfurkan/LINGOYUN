@@ -8,7 +8,12 @@ import { transportArt } from './transport';
 import { produceArt } from './produce';
 import { mealArt } from './meals';
 import { wardrobeArt } from './wardrobe';
+import { fantasyArt } from './fantasy';
+import { householdMoreArt } from './household-2';
 import { kidThingArt } from './kid-things';
+import { pastimeArt } from './pastimes';
+import { peopleArt } from './people';
+import { wildlifeArt } from './wildlife';
 import { householdArt } from './household';
 import { playthingArt } from './playthings';
 import { oppositeArt } from './opposites';
@@ -53,6 +58,11 @@ const WORD_ART: WordArtMap = {
   ...numberArt,
   ...bodyArt,
   ...kidThingArt,
+  ...peopleArt,
+  ...fantasyArt,
+  ...pastimeArt,
+  ...wildlifeArt,
+  ...householdMoreArt,
 };
 
 /** Image ids that have a drawn picture. */

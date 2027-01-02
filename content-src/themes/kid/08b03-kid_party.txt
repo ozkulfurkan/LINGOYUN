@@ -22,7 +22,7 @@ kid_party.magic|magic||sihir|büyü
 kid_party.magician|magician||sihirbaz|
 kid_party.wish|wish||dilek|
 tech.camera # camera = fotoğraf makinesi
-kid_party.cupcake|cupcake||kap kek|küçük kek
+kid_party.cupcake|cupcake||kap kek|küçük kek;kek
 kid_party.crown|crown||taç|
 @kind word verb
 kid_party.wrap|wrap||paketlemek|sarmak

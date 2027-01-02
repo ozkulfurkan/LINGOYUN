@@ -25,7 +25,7 @@ kid_space.meteor|meteor||meteor|göktaşı
 kid_space.asteroid|asteroid||asteroit|asteroid
 kid_space.shooting_star|shooting star|falling star|kayan yıldız|
 kid_space.full_moon|full moon||dolunay|
-kid_space.galaxy|galaxy||galaksi|gökada
+kid_space.galaxy|galaxy||galaksi|gökada;gök ada
 kid_space.milky_way|Milky Way|the Milky Way|Samanyolu|
 kid_space.solar_system|solar system|the solar system|Güneş Sistemi|
 kid_space.universe|universe|the universe|evren|kâinat

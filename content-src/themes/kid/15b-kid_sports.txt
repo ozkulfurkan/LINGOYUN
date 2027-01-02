@@ -32,7 +32,7 @@ kid_sports.roller_skates|roller skates|skates|paten|
 kid_sports.horse_riding|horseback riding|horse riding;riding|ata binme|binicilik
 kid_sports.baseball|baseball||beyzbol|
 kid_sports.golf|golf||golf|
-kid_sports.bowling|bowling||bovling|
+kid_sports.bowling|bowling||bovling|bowling
 kid_sports.coach|coach||antrenör|koç;çalıştırıcı
 kid_sports.referee|referee||hakem|
 kid_sports.goalkeeper|goalkeeper|goalie|kaleci|

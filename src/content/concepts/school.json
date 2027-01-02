@@ -31,22 +31,25 @@
     "id": "school.notebook",
     "topic": "school",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["noun"],
+    "image": "pic.notebook"
   },
   {
     "id": "school.eraser",
     "topic": "school",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["noun"],
+    "image": "pic.eraser"
   },
   {
     "id": "school.ruler",
     "topic": "school",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["noun"],
+    "image": "pic.ruler"
   },
   {
     "id": "school.lesson",

@@ -509,6 +509,17 @@ Etiketler: **BULUT** (bulutta doğrulanabilir) · **CİHAZ** (gerçek cihaz test
     3. Bir taşa dokun: kart altta çıkmalı; aynı taşa yeniden dokununca kapanmalı.
     4. Telefonda "Hareketi azalt" açıkken şu anki temanın parıltısı durmalı.
 
+- [~] **LNG-67** CİHAZ — Kelime sayısı iki katına çıktı (Furkan, 2027-01-02).
+  - ✅ 2–7 yaş: 300 → 600 kelime, 12 → 27 konu. Yeni konular: ailem, duygular, meslekler, hareketler, müzik, okulum, spor ve oyun, deniz, daha çok hayvan, lezzetli şeyler, mutfak ve ev işleri, bahçe, süslenelim, masal dünyası, uzay. 236 yeni resim çizildi (`src/components/art/words/`, kısa çizim dili `shapes.tsx`).
+  - ✅ 7–12 yaş: 24 → 48 tema; yetişkin: 51 → 102 tema. Yeni temalar her seviyenin sonuna eklendi, her birinde 40 kelime ve cümleler var.
+  - ✅ Kullanıcının haritadaki yeri artık tema numarasıyla değil tema kimliğiyle saklanır (`src/features/path/anchor.ts`): 1.0 kullanan biri güncelleyince aynı temada, aynı basamakta kalır.
+  - Kalan: yeni konu adlarının ve kelimelerin stüdyo kaydı (`npm run voices`, Azure anahtarı Furkan'da). O zamana kadar telefonun sesi okur.
+  - Cihazda nasıl test edilir:
+    1. Güncellemeden önce yetişkin ve 7–12 profilinin bulunduğu temayı not et; güncelleyince aynı temada olmalı.
+    2. 2–7 profilinde Ayarlar → konular: 27 konu görünmeli. "Meslekler", "Duygular" ve "Uzay" konularını açıp oyna: resimler net, sorulan kelimeyle aynı olmalı.
+    3. Haritayı hızlıca sona kaydır (102 tema): takılma olmamalı.
+    4. Uygulamanın açılış süresi eskisine göre belirgin uzamamalı (içerik dosyası büyüdü).
+
 ## Faz 7 — Yayın
 
 - [x] **LNG-35** BULUT — Gizlilik politikası taslağı (KVKK, COPPA, GDPR-K), mağaza metinleri TR + EN.

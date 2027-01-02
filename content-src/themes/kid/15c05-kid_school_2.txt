@@ -45,7 +45,7 @@ kid_school_2.stapler|stapler||zımba|
 @kind phrase
 kid_school_2.paper_clip|paper clip||ataş|
 @kind word noun
-kid_school_2.tape|tape||bant|
+kid_school_2.tape|tape|sticky tape|bant|
 kid_school_2.folder|folder||dosya|klasör
 @kind phrase
 kid_school_2.notice_board|notice board||ilan panosu|pano

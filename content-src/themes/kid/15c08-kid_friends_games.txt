@@ -23,7 +23,7 @@ kid_friends_games.sandbox|sandbox||kum havuzu|
 @kind phrase
 kid_friends_games.monkey_bars|monkey bars||tırmanma demiri|
 @kind word noun
-kid_friends_games.scooter|scooter||scooter|
+kid_friends_games.scooter|scooter||scooter|skuter
 kid_friends_games.treehouse|treehouse||ağaç ev|
 kid_friends_games.fair|fair||lunapark|panayır
 @kind phrase

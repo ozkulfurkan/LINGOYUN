@@ -24,8 +24,9 @@
     "id": "travel.map",
     "topic": "travel",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["noun"],
+    "image": "pic.map"
   },
   {
     "id": "travel.left",
@@ -150,8 +151,9 @@
     "id": "travel.bridge",
     "topic": "travel",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["noun"],
+    "image": "pic.bridge"
   },
   {
     "id": "travel.corner",

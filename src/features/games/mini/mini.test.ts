@@ -40,7 +40,7 @@ const animals = findWorld(content, 'tr-en', 'animals')!;
 const images = new Map(content.concepts.map((c) => [c.id, c.image]));
 
 describe('miniWorlds', () => {
-  it('has twelve topics in course order, easy ones first, each with a cover picture', () => {
+  it('has 27 topics in course order, easy ones first, each with a cover picture', () => {
     expect(worlds.map((w) => w.id)).toEqual([
       'colors',
       'numbers',
@@ -54,13 +54,28 @@ describe('miniWorlds', () => {
       'vehicles',
       'nature',
       'opposites',
+      'people',
+      'feelings',
+      'jobs',
+      'actions',
+      'music',
+      'school',
+      'sports',
+      'sea',
+      'wildlife',
+      'tasty',
+      'chores',
+      'garden',
+      'party',
+      'tales',
+      'space',
     ]);
     for (const w of worlds) {
       expect(w.cover).toBe(images.get(w.concepts[0]));
       expect(w.stages).toHaveLength(STAGE_COUNT);
       expect(w.stages.flat()).toEqual(w.concepts);
     }
-    expect(findWorld(content, 'tr-en', 'space')).toBeUndefined();
+    expect(findWorld(content, 'tr-en', 'weather')).toBeUndefined();
   });
 
   it('keeps every topic to its own kind of thing', () => {

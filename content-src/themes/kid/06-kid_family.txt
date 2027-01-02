@@ -42,7 +42,7 @@ leisure.wedding # wedding = düğün
 kid_family.family_tree|family tree||soy ağacı|aile ağacı
 function.together # together = birlikte
 @kind word verb
-kid_family.hug|hug||sarılmak|
+kid_family.hug|hug||sarılmak|kucaklamak
 kid_family.kiss|kiss||öpmek|
 @kind word noun
 kid_family.love|love||sevgi|

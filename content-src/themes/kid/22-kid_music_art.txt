@@ -10,7 +10,7 @@ kid_music_art.singer|singer||şarkıcı|
 kid_music_art.dancer|dancer||dansçı|
 kid_music_art.art|art||sanat|
 work.artist # artist = sanatçı
-kid_music_art.painter|painter||ressam|
+kid_music_art.painter|painter|artist|ressam|
 @kind word verb
 kid_music_art.paint|paint||boyamak|resim yapmak
 @kind word noun

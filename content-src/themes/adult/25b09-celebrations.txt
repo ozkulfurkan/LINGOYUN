@@ -11,7 +11,7 @@ celebrations.celebration|celebration||kutlama|
 kid_party.invitation|invitation||davetiye|davet
 celebrations.ceremony|ceremony||tören|
 celebrations.bride|bride||gelin|
-celebrations.groom|groom||damat|
+celebrations.groom|groom|bridegroom|damat|
 @kind phrase
 celebrations.wedding_dress|wedding dress||gelinlik|
 @kind word noun

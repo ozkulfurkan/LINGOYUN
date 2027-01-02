@@ -31,15 +31,17 @@
     "id": "quality.hungry",
     "topic": "quality",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["adjective"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["adjective"],
+    "image": "pic.hungry"
   },
   {
     "id": "quality.thirsty",
     "topic": "quality",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["adjective"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["adjective"],
+    "image": "pic.thirsty"
   },
   {
     "id": "quality.tired",

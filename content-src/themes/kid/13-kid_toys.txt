@@ -22,7 +22,7 @@ toy.jump_rope # jump rope = atlama ipi
 leisure.game # game = oyun
 @kind word noun
 kid_toys.marbles|marbles||bilye|misket;bilyeler;misketler
-kid_toys.spinning_top|spinning top||topaç|
+kid_toys.spinning_top|spinning top|top|topaç|
 kid_toys.whistle|whistle||düdük|
 kid_toys.guitar|guitar||gitar|
 kid_toys.piano|piano||piyano|
@@ -40,7 +40,7 @@ kid_toys.toy_boat|toy boat||oyuncak tekne|oyuncak gemi
 kid_toys.dinosaur|dinosaur||dinozor|
 kid_toys.trampoline|trampoline||trambolin|
 kid_toys.bucket|bucket|pail|kova|
-kid_toys.shovel|shovel||kürek|
+kid_toys.shovel|shovel|spade|kürek|
 kid_toys.video_game|video game||video oyunu|bilgisayar oyunu
 kid_toys.mask|mask||maske|
 kid_toys.carousel|carousel|merry-go-round|atlıkarınca|

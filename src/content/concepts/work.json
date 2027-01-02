@@ -10,15 +10,17 @@
     "id": "work.doctor",
     "topic": "work",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["noun"],
+    "image": "pic.doctor"
   },
   {
     "id": "work.nurse",
     "topic": "work",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["noun"],
+    "image": "pic.nurse"
   },
   {
     "id": "work.engineer",
@@ -38,8 +40,9 @@
     "id": "work.waiter",
     "topic": "work",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["noun"],
+    "image": "pic.waiter"
   },
   {
     "id": "work.company",
@@ -150,15 +153,17 @@
     "id": "work.farmer",
     "topic": "work",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["noun"],
+    "image": "pic.farmer"
   },
   {
     "id": "work.chef",
     "topic": "work",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["noun"],
+    "image": "pic.chef"
   },
   {
     "id": "work.artist",

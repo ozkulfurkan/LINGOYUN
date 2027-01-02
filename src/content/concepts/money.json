@@ -59,8 +59,9 @@
     "id": "money.wallet",
     "topic": "money",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["noun"],
+    "image": "pic.wallet"
   },
   {
     "id": "money.coin",

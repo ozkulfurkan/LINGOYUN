@@ -2060,8 +2060,9 @@
     "id": "shopping.basket",
     "topic": "shopping",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["noun"],
+    "image": "pic.basket"
   },
   {
     "id": "shopping.shopping_cart",
@@ -2781,15 +2782,17 @@
     "id": "home_life.vacuum_cleaner",
     "topic": "home_life",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["noun"],
+    "image": "pic.vacuum"
   },
   {
     "id": "home_life.iron",
     "topic": "home_life",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["noun"],
+    "image": "pic.iron"
   },
   {
     "id": "home_life.heating",
@@ -3323,15 +3326,17 @@
     "id": "actions_2.jump",
     "topic": "actions_2",
     "kind": "word",
-    "ageGroups": ["adult"],
-    "tags": ["verb"]
+    "ageGroups": ["mini", "adult"],
+    "tags": ["verb"],
+    "image": "pic.jump"
   },
   {
     "id": "actions_2.climb",
     "topic": "actions_2",
     "kind": "word",
-    "ageGroups": ["adult"],
-    "tags": ["verb"]
+    "ageGroups": ["mini", "adult"],
+    "tags": ["verb"],
+    "image": "pic.climb"
   },
   {
     "id": "actions_2.fly",
@@ -5288,7 +5293,7 @@
     "id": "kid_fruits_vegetables.melon",
     "topic": "kid_fruits_vegetables",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
+    "ageGroups": ["mini", "kid", "adult"],
     "tags": ["noun"],
     "image": "kid_fruits_vegetables.melon"
   },
@@ -5303,7 +5308,7 @@
     "id": "kid_fruits_vegetables.kiwi",
     "topic": "kid_fruits_vegetables",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
+    "ageGroups": ["mini", "kid", "adult"],
     "tags": ["noun"],
     "image": "kid_fruits_vegetables.kiwi"
   },
@@ -5311,7 +5316,7 @@
     "id": "kid_fruits_vegetables.pomegranate",
     "topic": "kid_fruits_vegetables",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
+    "ageGroups": ["mini", "kid", "adult"],
     "tags": ["noun"],
     "image": "kid_fruits_vegetables.pomegranate"
   },
@@ -5319,7 +5324,7 @@
     "id": "kid_fruits_vegetables.blueberry",
     "topic": "kid_fruits_vegetables",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
+    "ageGroups": ["mini", "kid", "adult"],
     "tags": ["noun"],
     "image": "kid_fruits_vegetables.blueberry"
   },
@@ -5327,7 +5332,7 @@
     "id": "kid_fruits_vegetables.coconut",
     "topic": "kid_fruits_vegetables",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
+    "ageGroups": ["mini", "kid", "adult"],
     "tags": ["noun"],
     "image": "kid_fruits_vegetables.coconut"
   },
@@ -5335,14 +5340,15 @@
     "id": "kid_fruits_vegetables.walnut",
     "topic": "kid_fruits_vegetables",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["noun"],
+    "image": "pic.walnut"
   },
   {
     "id": "kid_fruits_vegetables.eggplant",
     "topic": "kid_fruits_vegetables",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
+    "ageGroups": ["mini", "kid", "adult"],
     "tags": ["noun"],
     "image": "kid_fruits_vegetables.eggplant"
   },
@@ -5350,8 +5356,9 @@
     "id": "kid_fruits_vegetables.lettuce",
     "topic": "kid_fruits_vegetables",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["noun"],
+    "image": "pic.lettuce"
   },
   {
     "id": "kid_fruits_vegetables.cabbage",
@@ -5371,7 +5378,7 @@
     "id": "kid_fruits_vegetables.broccoli",
     "topic": "kid_fruits_vegetables",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
+    "ageGroups": ["mini", "kid", "adult"],
     "tags": ["noun"],
     "image": "kid_fruits_vegetables.broccoli"
   },
@@ -5379,7 +5386,7 @@
     "id": "kid_fruits_vegetables.garlic",
     "topic": "kid_fruits_vegetables",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
+    "ageGroups": ["mini", "kid", "adult"],
     "tags": ["noun"],
     "image": "kid_fruits_vegetables.garlic"
   },
@@ -5538,7 +5545,7 @@
     "id": "kid_food.french_fries",
     "topic": "kid_food",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
+    "ageGroups": ["mini", "kid", "adult"],
     "tags": ["noun"],
     "image": "kid_food.french_fries"
   },
@@ -5546,7 +5553,7 @@
     "id": "kid_food.hamburger",
     "topic": "kid_food",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
+    "ageGroups": ["mini", "kid", "adult"],
     "tags": ["noun"],
     "image": "kid_food.hamburger"
   },
@@ -5554,7 +5561,7 @@
     "id": "kid_food.sausage",
     "topic": "kid_food",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
+    "ageGroups": ["mini", "kid", "adult"],
     "tags": ["noun"],
     "image": "kid_food.sausage"
   },
@@ -5562,7 +5569,7 @@
     "id": "kid_food.pancake",
     "topic": "kid_food",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
+    "ageGroups": ["mini", "kid", "adult"],
     "tags": ["noun"],
     "image": "kid_food.pancake"
   },
@@ -5591,7 +5598,7 @@
     "id": "kid_food.lemonade",
     "topic": "kid_food",
     "kind": "word",
-    "ageGroups": ["kid"],
+    "ageGroups": ["mini", "kid"],
     "tags": ["noun"],
     "image": "kid_food.lemonade"
   },
@@ -5599,7 +5606,7 @@
     "id": "kid_food.hot_chocolate",
     "topic": "kid_food",
     "kind": "word",
-    "ageGroups": ["kid"],
+    "ageGroups": ["mini", "kid"],
     "tags": ["noun"],
     "image": "kid_food.hot_chocolate"
   },
@@ -5729,8 +5736,9 @@
     "id": "kid_family.twins",
     "topic": "kid_family",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["noun"],
+    "image": "pic.twins"
   },
   {
     "id": "kid_family.relatives",
@@ -5771,8 +5779,9 @@
     "id": "kid_family.hug",
     "topic": "kid_family",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["verb"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["verb"],
+    "image": "pic.hug"
   },
   {
     "id": "kid_family.kiss",
@@ -5898,15 +5907,17 @@
     "id": "kid_pets_farm.chick",
     "topic": "kid_pets_farm",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.chick"
   },
   {
     "id": "kid_pets_farm.lamb",
     "topic": "kid_pets_farm",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.lamb"
   },
   {
     "id": "kid_pets_farm.calf",
@@ -5926,8 +5937,9 @@
     "id": "kid_pets_farm.turkey",
     "topic": "kid_pets_farm",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["noun"],
+    "image": "pic.turkey"
   },
   {
     "id": "kid_pets_farm.hamster",
@@ -6115,7 +6127,7 @@
     "id": "kid_zoo.koala",
     "topic": "kid_zoo",
     "kind": "word",
-    "ageGroups": ["kid"],
+    "ageGroups": ["mini", "kid"],
     "tags": ["noun"],
     "image": "kid_zoo.koala"
   },
@@ -6123,14 +6135,15 @@
     "id": "kid_zoo.gorilla",
     "topic": "kid_zoo",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.gorilla"
   },
   {
     "id": "kid_zoo.rhino",
     "topic": "kid_zoo",
     "kind": "word",
-    "ageGroups": ["kid"],
+    "ageGroups": ["mini", "kid"],
     "tags": ["noun"],
     "image": "kid_zoo.rhino"
   },
@@ -6138,7 +6151,7 @@
     "id": "kid_zoo.polar_bear",
     "topic": "kid_zoo",
     "kind": "word",
-    "ageGroups": ["kid"],
+    "ageGroups": ["mini", "kid"],
     "tags": ["noun"],
     "image": "kid_zoo.polar_bear"
   },
@@ -6146,7 +6159,7 @@
     "id": "kid_zoo.flamingo",
     "topic": "kid_zoo",
     "kind": "word",
-    "ageGroups": ["kid"],
+    "ageGroups": ["mini", "kid"],
     "tags": ["noun"],
     "image": "kid_zoo.flamingo"
   },
@@ -6154,21 +6167,23 @@
     "id": "kid_zoo.peacock",
     "topic": "kid_zoo",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.peacock"
   },
   {
     "id": "kid_zoo.ostrich",
     "topic": "kid_zoo",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.ostrich"
   },
   {
     "id": "kid_zoo.seal",
     "topic": "kid_zoo",
     "kind": "word",
-    "ageGroups": ["kid"],
+    "ageGroups": ["mini", "kid"],
     "tags": ["noun"],
     "image": "kid_zoo.seal"
   },
@@ -6176,8 +6191,9 @@
     "id": "kid_zoo.leopard",
     "topic": "kid_zoo",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.leopard"
   },
   {
     "id": "kid_zoo.cheetah",
@@ -6190,14 +6206,15 @@
     "id": "kid_zoo.sloth",
     "topic": "kid_zoo",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.sloth"
   },
   {
     "id": "kid_zoo.jellyfish",
     "topic": "kid_zoo",
     "kind": "word",
-    "ageGroups": ["kid"],
+    "ageGroups": ["mini", "kid"],
     "tags": ["noun"],
     "image": "kid_zoo.jellyfish"
   },
@@ -6605,7 +6622,7 @@
     "id": "kid_clothes.sandals",
     "topic": "kid_clothes",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
+    "ageGroups": ["mini", "kid", "adult"],
     "tags": ["noun"],
     "image": "kid_clothes.sandals"
   },
@@ -6620,14 +6637,15 @@
     "id": "kid_clothes.vest",
     "topic": "kid_clothes",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["noun"],
+    "image": "pic.vest"
   },
   {
     "id": "kid_clothes.tie",
     "topic": "kid_clothes",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
+    "ageGroups": ["mini", "kid", "adult"],
     "tags": ["noun"],
     "image": "kid_clothes.tie"
   },
@@ -6635,7 +6653,7 @@
     "id": "kid_clothes.cap",
     "topic": "kid_clothes",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
+    "ageGroups": ["mini", "kid", "adult"],
     "tags": ["noun"],
     "image": "kid_clothes.cap"
   },
@@ -6643,7 +6661,7 @@
     "id": "kid_clothes.sunglasses",
     "topic": "kid_clothes",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
+    "ageGroups": ["mini", "kid", "adult"],
     "tags": ["noun"],
     "image": "kid_clothes.sunglasses"
   },
@@ -6658,7 +6676,7 @@
     "id": "kid_clothes.watch",
     "topic": "kid_clothes",
     "kind": "word",
-    "ageGroups": ["kid"],
+    "ageGroups": ["mini", "kid"],
     "tags": ["noun"],
     "image": "kid_clothes.watch"
   },
@@ -6666,7 +6684,7 @@
     "id": "kid_clothes.ring",
     "topic": "kid_clothes",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
+    "ageGroups": ["mini", "kid", "adult"],
     "tags": ["noun"],
     "image": "kid_clothes.ring"
   },
@@ -6674,7 +6692,7 @@
     "id": "kid_clothes.necklace",
     "topic": "kid_clothes",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
+    "ageGroups": ["mini", "kid", "adult"],
     "tags": ["noun"],
     "image": "kid_clothes.necklace"
   },
@@ -6682,15 +6700,17 @@
     "id": "kid_clothes.earrings",
     "topic": "kid_clothes",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["noun"],
+    "image": "pic.earrings"
   },
   {
     "id": "kid_clothes.bracelet",
     "topic": "kid_clothes",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["noun"],
+    "image": "pic.bracelet"
   },
   {
     "id": "kid_clothes.uniform",
@@ -6968,7 +6988,7 @@
     "id": "kid_school.backpack",
     "topic": "kid_school",
     "kind": "word",
-    "ageGroups": ["kid"],
+    "ageGroups": ["mini", "kid"],
     "tags": ["noun"],
     "image": "kid_school.backpack"
   },
@@ -6983,15 +7003,17 @@
     "id": "kid_school.sharpener",
     "topic": "kid_school",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.sharpener"
   },
   {
     "id": "kid_school.glue",
     "topic": "kid_school",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["noun"],
+    "image": "pic.glue"
   },
   {
     "id": "kid_school.board",
@@ -7046,7 +7068,7 @@
     "id": "kid_school.bell",
     "topic": "kid_school",
     "kind": "word",
-    "ageGroups": ["kid"],
+    "ageGroups": ["mini", "kid"],
     "tags": ["noun"],
     "image": "kid_school.bell"
   },
@@ -7061,7 +7083,7 @@
     "id": "kid_school.lunchbox",
     "topic": "kid_school",
     "kind": "word",
-    "ageGroups": ["kid"],
+    "ageGroups": ["mini", "kid"],
     "tags": ["noun"],
     "image": "kid_school.lunchbox"
   },
@@ -7069,8 +7091,9 @@
     "id": "kid_school.paintbrush",
     "topic": "kid_school",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["noun"],
+    "image": "pic.paintbrush"
   },
   {
     "id": "kid_school.marker",
@@ -7083,7 +7106,7 @@
     "id": "kid_school.calculator",
     "topic": "kid_school",
     "kind": "word",
-    "ageGroups": ["kid"],
+    "ageGroups": ["mini", "kid"],
     "tags": ["noun"],
     "image": "kid_school.calculator"
   },
@@ -7091,7 +7114,7 @@
     "id": "kid_school.globe",
     "topic": "kid_school",
     "kind": "word",
-    "ageGroups": ["kid"],
+    "ageGroups": ["mini", "kid"],
     "tags": ["noun"],
     "image": "kid_school.globe"
   },
@@ -7240,14 +7263,15 @@
     "id": "kid_toys.spinning_top",
     "topic": "kid_toys",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.spinning_top"
   },
   {
     "id": "kid_toys.whistle",
     "topic": "kid_toys",
     "kind": "word",
-    "ageGroups": ["kid"],
+    "ageGroups": ["mini", "kid"],
     "tags": ["noun"],
     "image": "kid_toys.whistle"
   },
@@ -7255,7 +7279,7 @@
     "id": "kid_toys.guitar",
     "topic": "kid_toys",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
+    "ageGroups": ["mini", "kid", "adult"],
     "tags": ["noun"],
     "image": "kid_toys.guitar"
   },
@@ -7263,7 +7287,7 @@
     "id": "kid_toys.piano",
     "topic": "kid_toys",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
+    "ageGroups": ["mini", "kid", "adult"],
     "tags": ["noun"],
     "image": "kid_toys.piano"
   },
@@ -7278,7 +7302,7 @@
     "id": "kid_toys.dice",
     "topic": "kid_toys",
     "kind": "word",
-    "ageGroups": ["kid"],
+    "ageGroups": ["mini", "kid"],
     "tags": ["noun"],
     "image": "kid_toys.dice"
   },
@@ -7335,7 +7359,7 @@
     "id": "kid_toys.paper_plane",
     "topic": "kid_toys",
     "kind": "word",
-    "ageGroups": ["kid"],
+    "ageGroups": ["mini", "kid"],
     "tags": ["noun"],
     "image": "kid_toys.paper_plane"
   },
@@ -7350,7 +7374,7 @@
     "id": "kid_toys.dinosaur",
     "topic": "kid_toys",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
+    "ageGroups": ["mini", "kid", "adult"],
     "tags": ["noun"],
     "image": "kid_toys.dinosaur"
   },
@@ -7358,14 +7382,15 @@
     "id": "kid_toys.trampoline",
     "topic": "kid_toys",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.trampoline"
   },
   {
     "id": "kid_toys.bucket",
     "topic": "kid_toys",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
+    "ageGroups": ["mini", "kid", "adult"],
     "tags": ["noun"],
     "image": "kid_toys.bucket"
   },
@@ -7373,8 +7398,9 @@
     "id": "kid_toys.shovel",
     "topic": "kid_toys",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["noun"],
+    "image": "pic.shovel"
   },
   {
     "id": "kid_toys.video_game",
@@ -7546,8 +7572,9 @@
     "id": "kid_days_time.alarm_clock",
     "topic": "kid_days_time",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["noun"],
+    "image": "pic.alarm_clock"
   },
   {
     "id": "kid_days_time.bedtime",
@@ -7929,7 +7956,7 @@
     "id": "kid_months_weather.snowman",
     "topic": "kid_months_weather",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
+    "ageGroups": ["mini", "kid", "adult"],
     "tags": ["noun"],
     "image": "kid_months_weather.snowman"
   },
@@ -8097,7 +8124,7 @@
     "id": "kid_nature.cave",
     "topic": "kid_nature",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
+    "ageGroups": ["mini", "kid", "adult"],
     "tags": ["noun"],
     "image": "kid_nature.cave"
   },
@@ -8133,7 +8160,7 @@
     "id": "kid_nature.nest",
     "topic": "kid_nature",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
+    "ageGroups": ["mini", "kid", "adult"],
     "tags": ["noun"],
     "image": "kid_nature.nest"
   },
@@ -8141,7 +8168,7 @@
     "id": "kid_nature.shell",
     "topic": "kid_nature",
     "kind": "word",
-    "ageGroups": ["kid"],
+    "ageGroups": ["mini", "kid"],
     "tags": ["noun"],
     "image": "kid_nature.shell"
   },
@@ -12190,8 +12217,9 @@
     "id": "science_health.scientist",
     "topic": "science_health",
     "kind": "word",
-    "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult"],
+    "tags": ["noun"],
+    "image": "pic.scientist"
   },
   {
     "id": "science_health.experiment",
@@ -13031,7 +13059,7 @@
     "id": "kid_sports.basketball",
     "topic": "kid_sports",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
+    "ageGroups": ["mini", "kid", "adult"],
     "tags": ["noun"],
     "image": "kid_sports.basketball"
   },
@@ -13039,7 +13067,7 @@
     "id": "kid_sports.volleyball",
     "topic": "kid_sports",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
+    "ageGroups": ["mini", "kid", "adult"],
     "tags": ["noun"],
     "image": "kid_sports.volleyball"
   },
@@ -13075,7 +13103,7 @@
     "id": "kid_sports.goal",
     "topic": "kid_sports",
     "kind": "word",
-    "ageGroups": ["kid"],
+    "ageGroups": ["mini", "kid"],
     "tags": ["noun"],
     "image": "kid_sports.goal"
   },
@@ -13097,7 +13125,7 @@
     "id": "kid_sports.medal",
     "topic": "kid_sports",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
+    "ageGroups": ["mini", "kid", "adult"],
     "tags": ["noun"],
     "image": "kid_sports.medal"
   },
@@ -13105,7 +13133,7 @@
     "id": "kid_sports.helmet",
     "topic": "kid_sports",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
+    "ageGroups": ["mini", "kid", "adult"],
     "tags": ["noun"],
     "image": "kid_sports.helmet"
   },
@@ -13113,8 +13141,9 @@
     "id": "kid_sports.kick",
     "topic": "kid_sports",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["verb"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["verb"],
+    "image": "pic.kick"
   },
   {
     "id": "kid_sports.table_tennis",
@@ -13183,8 +13212,9 @@
     "id": "kid_sports.bowling",
     "topic": "kid_sports",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["noun"],
+    "image": "pic.bowling"
   },
   {
     "id": "kid_sports.coach",
@@ -13211,7 +13241,7 @@
     "id": "kid_sports.racket",
     "topic": "kid_sports",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
+    "ageGroups": ["mini", "kid", "adult"],
     "tags": ["noun"],
     "image": "kid_sports.racket"
   },
@@ -13233,7 +13263,7 @@
     "id": "kid_sports.trophy",
     "topic": "kid_sports",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
+    "ageGroups": ["mini", "kid", "adult"],
     "tags": ["noun"],
     "image": "kid_sports.trophy"
   },
@@ -13420,22 +13450,25 @@
     "id": "kid_jobs.firefighter",
     "topic": "kid_jobs",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["noun"],
+    "image": "pic.firefighter"
   },
   {
     "id": "kid_jobs.pilot",
     "topic": "kid_jobs",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["noun"],
+    "image": "pic.pilot"
   },
   {
     "id": "kid_jobs.vet",
     "topic": "kid_jobs",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["noun"],
+    "image": "pic.vet"
   },
   {
     "id": "kid_jobs.baker",
@@ -13448,29 +13481,33 @@
     "id": "kid_jobs.builder",
     "topic": "kid_jobs",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["noun"],
+    "image": "pic.builder"
   },
   {
     "id": "kid_jobs.mechanic",
     "topic": "kid_jobs",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["noun"],
+    "image": "pic.mechanic"
   },
   {
     "id": "kid_jobs.hairdresser",
     "topic": "kid_jobs",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["noun"],
+    "image": "pic.hairdresser"
   },
   {
     "id": "kid_jobs.mail_carrier",
     "topic": "kid_jobs",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["noun"],
+    "image": "pic.mail_carrier"
   },
   {
     "id": "kid_jobs.scientist",
@@ -13483,8 +13520,9 @@
     "id": "kid_jobs.photographer",
     "topic": "kid_jobs",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["noun"],
+    "image": "pic.photographer"
   },
   {
     "id": "kid_jobs.writer",
@@ -13497,15 +13535,17 @@
     "id": "kid_jobs.fisherman",
     "topic": "kid_jobs",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["noun"],
+    "image": "pic.fisherman"
   },
   {
     "id": "kid_jobs.gardener",
     "topic": "kid_jobs",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["noun"],
+    "image": "pic.gardener"
   },
   {
     "id": "kid_jobs.shepherd",
@@ -13595,8 +13635,9 @@
     "id": "kid_jobs.hammer",
     "topic": "kid_jobs",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["noun"],
+    "image": "pic.hammer"
   },
   {
     "id": "kid_jobs.tool",
@@ -13753,8 +13794,9 @@
     "id": "kid_music_art.singer",
     "topic": "kid_music_art",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["noun"],
+    "image": "pic.singer"
   },
   {
     "id": "kid_music_art.dancer",
@@ -13774,8 +13816,9 @@
     "id": "kid_music_art.painter",
     "topic": "kid_music_art",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["noun"],
+    "image": "pic.painter"
   },
   {
     "id": "kid_music_art.paint",
@@ -13788,7 +13831,7 @@
     "id": "kid_music_art.violin",
     "topic": "kid_music_art",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
+    "ageGroups": ["mini", "kid", "adult"],
     "tags": ["noun"],
     "image": "kid_music_art.violin"
   },
@@ -13796,14 +13839,15 @@
     "id": "kid_music_art.flute",
     "topic": "kid_music_art",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["noun"],
+    "image": "pic.flute"
   },
   {
     "id": "kid_music_art.trumpet",
     "topic": "kid_music_art",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
+    "ageGroups": ["mini", "kid", "adult"],
     "tags": ["noun"],
     "image": "kid_music_art.trumpet"
   },
@@ -13811,14 +13855,15 @@
     "id": "kid_music_art.harp",
     "topic": "kid_music_art",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.harp"
   },
   {
     "id": "kid_music_art.xylophone",
     "topic": "kid_music_art",
     "kind": "word",
-    "ageGroups": ["kid"],
+    "ageGroups": ["mini", "kid"],
     "tags": ["noun"],
     "image": "kid_music_art.xylophone"
   },
@@ -13826,28 +13871,31 @@
     "id": "kid_music_art.tambourine",
     "topic": "kid_music_art",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.tambourine"
   },
   {
     "id": "kid_music_art.accordion",
     "topic": "kid_music_art",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.accordion"
   },
   {
     "id": "kid_music_art.saxophone",
     "topic": "kid_music_art",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.saxophone"
   },
   {
     "id": "kid_music_art.microphone",
     "topic": "kid_music_art",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
+    "ageGroups": ["mini", "kid", "adult"],
     "tags": ["noun"],
     "image": "kid_music_art.microphone"
   },
@@ -13939,7 +13987,7 @@
     "id": "kid_music_art.headphones",
     "topic": "kid_music_art",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
+    "ageGroups": ["mini", "kid", "adult"],
     "tags": ["noun"],
     "image": "kid_music_art.headphones"
   },
@@ -13947,8 +13995,9 @@
     "id": "kid_music_art.clap",
     "topic": "kid_music_art",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["verb"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["verb"],
+    "image": "pic.clap"
   },
   {
     "id": "kid_music_art.ballet",
@@ -13968,7 +14017,7 @@
     "id": "kid_music_art.palette",
     "topic": "kid_music_art",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
+    "ageGroups": ["mini", "kid", "adult"],
     "tags": ["noun"],
     "image": "kid_music_art.palette"
   },
@@ -14127,7 +14176,7 @@
     "id": "kid_space.astronaut",
     "topic": "kid_space",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
+    "ageGroups": ["mini", "kid", "adult"],
     "tags": ["noun"],
     "image": "kid_space.astronaut"
   },
@@ -14135,7 +14184,7 @@
     "id": "kid_space.alien",
     "topic": "kid_space",
     "kind": "word",
-    "ageGroups": ["kid"],
+    "ageGroups": ["mini", "kid"],
     "tags": ["noun"],
     "image": "kid_space.alien"
   },
@@ -14150,7 +14199,7 @@
     "id": "kid_space.earth",
     "topic": "kid_space",
     "kind": "word",
-    "ageGroups": ["kid"],
+    "ageGroups": ["mini", "kid"],
     "tags": ["noun"],
     "image": "kid_space.earth"
   },
@@ -14158,7 +14207,7 @@
     "id": "kid_space.mars",
     "topic": "kid_space",
     "kind": "word",
-    "ageGroups": ["kid"],
+    "ageGroups": ["mini", "kid"],
     "tags": ["noun"],
     "image": "kid_space.mars"
   },
@@ -14173,7 +14222,7 @@
     "id": "kid_space.saturn",
     "topic": "kid_space",
     "kind": "word",
-    "ageGroups": ["kid"],
+    "ageGroups": ["mini", "kid"],
     "tags": ["noun"],
     "image": "kid_space.saturn"
   },
@@ -14209,7 +14258,7 @@
     "id": "kid_space.telescope",
     "topic": "kid_space",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
+    "ageGroups": ["mini", "kid", "adult"],
     "tags": ["noun"],
     "image": "kid_space.telescope"
   },
@@ -14217,8 +14266,9 @@
     "id": "kid_space.satellite",
     "topic": "kid_space",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.satellite"
   },
   {
     "id": "kid_space.space_station",
@@ -14238,7 +14288,7 @@
     "id": "kid_space.comet",
     "topic": "kid_space",
     "kind": "word",
-    "ageGroups": ["kid"],
+    "ageGroups": ["mini", "kid"],
     "tags": ["noun"],
     "image": "kid_space.comet"
   },
@@ -14274,8 +14324,9 @@
     "id": "kid_space.galaxy",
     "topic": "kid_space",
     "kind": "word",
-    "ageGroups": ["kid", "adult"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid", "adult"],
+    "tags": ["noun"],
+    "image": "pic.galaxy"
   },
   {
     "id": "kid_space.milky_way",
@@ -14344,8 +14395,9 @@
     "id": "kid_space.space_shuttle",
     "topic": "kid_space",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.space_shuttle"
   },
   {
     "id": "kid_space.observatory",
@@ -14591,7 +14643,7 @@
     "id": "kid_space.ufo",
     "topic": "kid_space",
     "kind": "word",
-    "ageGroups": ["kid"],
+    "ageGroups": ["mini", "kid"],
     "tags": ["noun"],
     "image": "kid_space.ufo"
   },
@@ -20611,8 +20663,9 @@
     "id": "kid_garden.rose",
     "topic": "nature_1",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["noun"],
+    "image": "pic.rose"
   },
   {
     "id": "kid_garden.daisy",
@@ -20625,8 +20678,9 @@
     "id": "kid_garden.tulip",
     "topic": "nature_1",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["noun"],
+    "image": "pic.tulip"
   },
   {
     "id": "kid_garden.sunlight",
@@ -20777,15 +20831,17 @@
     "id": "kid_meals.mango",
     "topic": "fruit_vegetables",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["noun"],
+    "image": "pic.mango"
   },
   {
     "id": "kid_meals.avocado",
     "topic": "fruit_vegetables",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["noun"],
+    "image": "pic.avocado"
   },
   {
     "id": "kid_meals.zucchini",
@@ -20971,15 +21027,17 @@
     "id": "kid_kitchen.pot",
     "topic": "kitchen_1",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["noun"],
+    "image": "pic.pot"
   },
   {
     "id": "kid_kitchen.pan",
     "topic": "kitchen_1",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["noun"],
+    "image": "pic.pan"
   },
   {
     "id": "kid_kitchen.kettle",
@@ -21006,15 +21064,17 @@
     "id": "kid_kitchen.tray",
     "topic": "kitchen_1",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["noun"],
+    "image": "pic.tray"
   },
   {
     "id": "kid_kitchen.jug",
     "topic": "kitchen_1",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["noun"],
+    "image": "pic.jug"
   },
   {
     "id": "kid_kitchen.teaspoon",
@@ -21055,15 +21115,17 @@
     "id": "kid_kitchen.blender",
     "topic": "kitchen_1",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["noun"],
+    "image": "pic.blender"
   },
   {
     "id": "kid_kitchen.toaster",
     "topic": "kitchen_1",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["noun"],
+    "image": "pic.toaster"
   },
   {
     "id": "kid_kitchen.mug",
@@ -21090,8 +21152,9 @@
     "id": "kitchen_1.sponge",
     "topic": "kitchen_1",
     "kind": "word",
-    "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult"],
+    "tags": ["noun"],
+    "image": "pic.sponge"
   },
   {
     "id": "kitchen_1.dishes",
@@ -21546,8 +21609,9 @@
     "id": "kid_party.candle",
     "topic": "home_2",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["noun"],
+    "image": "pic.candle"
   },
   {
     "id": "kid_home_2.light_bulb",
@@ -21587,8 +21651,9 @@
     "id": "home_2.broom",
     "topic": "home_2",
     "kind": "word",
-    "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult"],
+    "tags": ["noun"],
+    "image": "pic.broom"
   },
   {
     "id": "kid_home_2.mop",
@@ -21601,22 +21666,25 @@
     "id": "home_2.nail",
     "topic": "home_2",
     "kind": "word",
-    "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult"],
+    "tags": ["noun"],
+    "image": "pic.nail"
   },
   {
     "id": "home_2.screwdriver",
     "topic": "home_2",
     "kind": "word",
-    "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult"],
+    "tags": ["noun"],
+    "image": "pic.screwdriver"
   },
   {
     "id": "kid_garden.ladder",
     "topic": "home_2",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["noun"],
+    "image": "pic.ladder"
   },
   {
     "id": "home_2.brush",
@@ -21629,8 +21697,9 @@
     "id": "kid_garden.fence",
     "topic": "home_2",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["noun"],
+    "image": "pic.fence"
   },
   {
     "id": "home_2.yard",
@@ -21664,8 +21733,9 @@
     "id": "kid_bathroom.comb",
     "topic": "home_2",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["noun"],
+    "image": "pic.comb"
   },
   {
     "id": "kid_bathroom.toilet_paper",
@@ -21939,8 +22009,9 @@
     "id": "body_care.sleepy",
     "topic": "body_care",
     "kind": "word",
-    "ageGroups": ["adult"],
-    "tags": ["adjective"]
+    "ageGroups": ["mini", "adult"],
+    "tags": ["adjective"],
+    "image": "pic.sleepy"
   },
   {
     "id": "kid_bathroom.stomachache",
@@ -22228,8 +22299,9 @@
     "id": "kid_fairy_tales.soldier",
     "topic": "jobs_1",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["noun"],
+    "image": "pic.soldier"
   },
   {
     "id": "kid_work_city.guard",
@@ -22420,8 +22492,9 @@
     "id": "kid_sea_beach.sailboat",
     "topic": "vehicles_1",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["noun"],
+    "image": "pic.sailboat"
   },
   {
     "id": "vehicles_1.ferry",
@@ -22434,8 +22507,9 @@
     "id": "kid_friends_games.scooter",
     "topic": "vehicles_1",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["noun"],
+    "image": "pic.scooter"
   },
   {
     "id": "kid_technology.engine",
@@ -23631,15 +23705,17 @@
     "id": "kid_home_2.sweep",
     "topic": "actions_1b",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["verb"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["verb"],
+    "image": "pic.sweep"
   },
   {
     "id": "kid_garden.dig",
     "topic": "actions_1b",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["verb"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["verb"],
+    "image": "pic.dig"
   },
   {
     "id": "actions_1b.pick",
@@ -24526,8 +24602,9 @@
     "id": "kid_world_countries.flag",
     "topic": "countries",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["noun"],
+    "image": "pic.flag"
   },
   {
     "id": "kid_world_countries.nation",
@@ -24596,15 +24673,17 @@
     "id": "kid_fairy_tales.king",
     "topic": "countries",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["noun"],
+    "image": "pic.king"
   },
   {
     "id": "kid_fairy_tales.queen",
     "topic": "countries",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["noun"],
+    "image": "pic.queen"
   },
   {
     "id": "kid_world_countries.peace",
@@ -25051,8 +25130,9 @@
     "id": "repairs_tools.saw",
     "topic": "repairs_tools",
     "kind": "word",
-    "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult"],
+    "tags": ["noun"],
+    "image": "pic.saw"
   },
   {
     "id": "repairs_tools.pliers",
@@ -25065,8 +25145,9 @@
     "id": "repairs_tools.wrench",
     "topic": "repairs_tools",
     "kind": "word",
-    "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult"],
+    "tags": ["noun"],
+    "image": "pic.wrench"
   },
   {
     "id": "repairs_tools.tape_measure",
@@ -25078,8 +25159,9 @@
     "id": "kid_school_2.tape",
     "topic": "repairs_tools",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["noun"],
+    "image": "pic.tape"
   },
   {
     "id": "repairs_tools.rope",
@@ -25643,15 +25725,17 @@
     "id": "kid_fairy_tales.ghost",
     "topic": "books_movies",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["noun"],
+    "image": "pic.ghost"
   },
   {
     "id": "kid_fairy_tales.monster",
     "topic": "books_movies",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["noun"],
+    "image": "pic.monster"
   },
   {
     "id": "kid_friends_games.comic_book",
@@ -26525,15 +26609,17 @@
     "id": "celebrations.bride",
     "topic": "celebrations",
     "kind": "word",
-    "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult"],
+    "tags": ["noun"],
+    "image": "pic.bride"
   },
   {
     "id": "celebrations.groom",
     "topic": "celebrations",
     "kind": "word",
-    "ageGroups": ["adult"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult"],
+    "tags": ["noun"],
+    "image": "pic.groom"
   },
   {
     "id": "celebrations.wedding_dress",
@@ -27073,8 +27159,9 @@
     "id": "kid_garden.bench",
     "topic": "city_services",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["noun"],
+    "image": "pic.bench"
   },
   {
     "id": "city_services.block",
@@ -29674,8 +29761,9 @@
     "id": "kid_science.magnet",
     "topic": "nature_science",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["noun"],
+    "image": "pic.magnet"
   },
   {
     "id": "kid_science.chemical",
@@ -38736,8 +38824,9 @@
     "id": "kid_forest_animals.bat",
     "topic": "kid_forest_animals",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.bat"
   },
   {
     "id": "kid_forest_animals.pony",
@@ -38757,8 +38846,9 @@
     "id": "kid_forest_animals.beaver",
     "topic": "kid_forest_animals",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.beaver"
   },
   {
     "id": "kid_forest_animals.otter",
@@ -38771,8 +38861,9 @@
     "id": "kid_forest_animals.raccoon",
     "topic": "kid_forest_animals",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.raccoon"
   },
   {
     "id": "kid_forest_animals.skunk",
@@ -38799,15 +38890,17 @@
     "id": "kid_forest_animals.lizard",
     "topic": "kid_forest_animals",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.lizard"
   },
   {
     "id": "kid_forest_animals.pigeon",
     "topic": "kid_forest_animals",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.pigeon"
   },
   {
     "id": "kid_forest_animals.crow",
@@ -38827,15 +38920,17 @@
     "id": "kid_forest_animals.swan",
     "topic": "kid_forest_animals",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.swan"
   },
   {
     "id": "kid_forest_animals.stork",
     "topic": "kid_forest_animals",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.stork"
   },
   {
     "id": "kid_forest_animals.sparrow",
@@ -38855,8 +38950,9 @@
     "id": "kid_forest_animals.fly",
     "topic": "kid_forest_animals",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.fly"
   },
   {
     "id": "kid_forest_animals.wasp",
@@ -38876,15 +38972,17 @@
     "id": "kid_forest_animals.dragonfly",
     "topic": "kid_forest_animals",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.dragonfly"
   },
   {
     "id": "kid_forest_animals.caterpillar",
     "topic": "kid_forest_animals",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.caterpillar"
   },
   {
     "id": "kid_forest_animals.bull",
@@ -38918,29 +39016,33 @@
     "id": "kid_forest_animals.seahorse",
     "topic": "kid_forest_animals",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.seahorse"
   },
   {
     "id": "kid_forest_animals.starfish",
     "topic": "kid_forest_animals",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.starfish"
   },
   {
     "id": "kid_forest_animals.lobster",
     "topic": "kid_forest_animals",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.lobster"
   },
   {
     "id": "kid_forest_animals.shrimp",
     "topic": "kid_forest_animals",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.shrimp"
   },
   {
     "id": "kid_forest_animals.walrus",
@@ -38953,15 +39055,17 @@
     "id": "kid_forest_animals.chameleon",
     "topic": "kid_forest_animals",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.chameleon"
   },
   {
     "id": "kid_forest_animals.scorpion",
     "topic": "kid_forest_animals",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.scorpion"
   },
   {
     "id": "kid_forest_animals.porcupine",
@@ -39105,8 +39209,9 @@
     "id": "kid_kitchen.teapot",
     "topic": "kid_kitchen",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.teapot"
   },
   {
     "id": "kid_kitchen.oil",
@@ -39319,15 +39424,17 @@
     "id": "kid_party.cupcake",
     "topic": "kid_party",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.cupcake"
   },
   {
     "id": "kid_party.crown",
     "topic": "kid_party",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.crown"
   },
   {
     "id": "kid_party.bow",
@@ -39340,8 +39447,9 @@
     "id": "kid_party.lollipop",
     "topic": "kid_party",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.lollipop"
   },
   {
     "id": "kid_party.gum",
@@ -39395,8 +39503,9 @@
     "id": "kid_party.fireworks",
     "topic": "kid_party",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.fireworks"
   },
   {
     "id": "kid_party.prize",
@@ -39890,15 +39999,17 @@
     "id": "kid_garden.rake",
     "topic": "kid_garden",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.rake"
   },
   {
     "id": "kid_garden.sunflower",
     "topic": "kid_garden",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.sunflower"
   },
   {
     "id": "kid_garden.ivy",
@@ -39930,15 +40041,17 @@
     "id": "kid_garden.wheelbarrow",
     "topic": "kid_garden",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.wheelbarrow"
   },
   {
     "id": "kid_garden.flowerpot",
     "topic": "kid_garden",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.flowerpot"
   },
   {
     "id": "kid_garden.stem",
@@ -39972,8 +40085,9 @@
     "id": "kid_garden.birdhouse",
     "topic": "kid_garden",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.birdhouse"
   },
   {
     "id": "kid_garden.hammock",
@@ -39986,8 +40100,9 @@
     "id": "kid_garden.acorn",
     "topic": "kid_garden",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.acorn"
   },
   {
     "id": "kid_garden.pine_cone",
@@ -40305,8 +40420,9 @@
     "id": "kid_meals.ketchup",
     "topic": "kid_meals",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.ketchup"
   },
   {
     "id": "kid_meals.mustard",
@@ -40340,8 +40456,9 @@
     "id": "kid_meals.raspberry",
     "topic": "kid_meals",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.raspberry"
   },
   {
     "id": "kid_meals.milkshake",
@@ -40381,8 +40498,9 @@
     "id": "kid_meals.donut",
     "topic": "kid_meals",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.donut"
   },
   {
     "id": "kid_meals.s1_1",
@@ -40491,8 +40609,9 @@
     "id": "kid_sea_beach.sandcastle",
     "topic": "kid_sea_beach",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.sandcastle"
   },
   {
     "id": "kid_sea_beach.beach_umbrella",
@@ -40538,15 +40657,17 @@
     "id": "kid_sea_beach.anchor",
     "topic": "kid_sea_beach",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.anchor"
   },
   {
     "id": "kid_sea_beach.lighthouse",
     "topic": "kid_sea_beach",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.lighthouse"
   },
   {
     "id": "kid_sea_beach.harbor",
@@ -40566,8 +40687,9 @@
     "id": "kid_sea_beach.sailor",
     "topic": "kid_sea_beach",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.sailor"
   },
   {
     "id": "kid_sea_beach.crew",
@@ -40580,15 +40702,17 @@
     "id": "kid_sea_beach.pirate",
     "topic": "kid_sea_beach",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.pirate"
   },
   {
     "id": "kid_sea_beach.treasure",
     "topic": "kid_sea_beach",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.treasure"
   },
   {
     "id": "kid_sea_beach.treasure_map",
@@ -40600,8 +40724,9 @@
     "id": "kid_sea_beach.coral",
     "topic": "kid_sea_beach",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.coral"
   },
   {
     "id": "kid_sea_beach.coral_reef",
@@ -40613,8 +40738,9 @@
     "id": "kid_sea_beach.seaweed",
     "topic": "kid_sea_beach",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.seaweed"
   },
   {
     "id": "kid_sea_beach.squid",
@@ -40634,15 +40760,17 @@
     "id": "kid_sea_beach.pearl",
     "topic": "kid_sea_beach",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.pearl"
   },
   {
     "id": "kid_sea_beach.diver",
     "topic": "kid_sea_beach",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.diver"
   },
   {
     "id": "kid_sea_beach.dive",
@@ -40669,8 +40797,9 @@
     "id": "kid_sea_beach.surfboard",
     "topic": "kid_sea_beach",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.surfboard"
   },
   {
     "id": "kid_sea_beach.pebble",
@@ -40798,85 +40927,97 @@
     "id": "kid_fairy_tales.fairy",
     "topic": "kid_fairy_tales",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.fairy"
   },
   {
     "id": "kid_fairy_tales.prince",
     "topic": "kid_fairy_tales",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.prince"
   },
   {
     "id": "kid_fairy_tales.princess",
     "topic": "kid_fairy_tales",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.princess"
   },
   {
     "id": "kid_fairy_tales.castle",
     "topic": "kid_fairy_tales",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.castle"
   },
   {
     "id": "kid_fairy_tales.knight",
     "topic": "kid_fairy_tales",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.knight"
   },
   {
     "id": "kid_fairy_tales.dragon",
     "topic": "kid_fairy_tales",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.dragon"
   },
   {
     "id": "kid_fairy_tales.sword",
     "topic": "kid_fairy_tales",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.sword"
   },
   {
     "id": "kid_fairy_tales.shield",
     "topic": "kid_fairy_tales",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.shield"
   },
   {
     "id": "kid_fairy_tales.giant",
     "topic": "kid_fairy_tales",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.giant"
   },
   {
     "id": "kid_fairy_tales.dwarf",
     "topic": "kid_fairy_tales",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.dwarf"
   },
   {
     "id": "kid_fairy_tales.witch",
     "topic": "kid_fairy_tales",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.witch"
   },
   {
     "id": "kid_fairy_tales.wizard",
     "topic": "kid_fairy_tales",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.wizard"
   },
   {
     "id": "kid_fairy_tales.wand",
@@ -40902,15 +41043,17 @@
     "id": "kid_fairy_tales.mermaid",
     "topic": "kid_fairy_tales",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.mermaid"
   },
   {
     "id": "kid_fairy_tales.unicorn",
     "topic": "kid_fairy_tales",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.unicorn"
   },
   {
     "id": "kid_fairy_tales.palace",
@@ -42087,8 +42230,9 @@
     "id": "kid_friends_games.seesaw",
     "topic": "kid_friends_games",
     "kind": "word",
-    "ageGroups": ["kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "kid"],
+    "tags": ["noun"],
+    "image": "pic.seesaw"
   },
   {
     "id": "kid_friends_games.sandbox",

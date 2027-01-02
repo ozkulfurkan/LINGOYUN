@@ -45,8 +45,9 @@
     "id": "health.dentist",
     "topic": "health",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["noun"],
+    "image": "pic.dentist"
   },
   {
     "id": "health.appointment",
@@ -101,8 +102,9 @@
     "id": "health.sick",
     "topic": "health",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["adjective"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["adjective"],
+    "image": "pic.sick"
   },
   {
     "id": "health.healthy",

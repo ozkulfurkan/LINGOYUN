@@ -14,7 +14,7 @@ kid_sea_beach.beach_ball|beach ball||plaj topu|
 kid_sea_beach.flippers|flippers||palet|paletler
 kid_sea_beach.snorkel|snorkel||şnorkel|
 kid_sea_beach.goggles|goggles||deniz gözlüğü|
-kid_sea_beach.sailboat|sailboat||yelkenli|
+kid_sea_beach.sailboat|sailboat|sailing boat|yelkenli|
 kid_sea_beach.sail|sail||yelken|
 kid_sea_beach.anchor|anchor||çapa|demir
 kid_sea_beach.lighthouse|lighthouse||deniz feneri|
@@ -23,7 +23,7 @@ kid_sea_beach.captain|captain||kaptan|
 kid_sea_beach.sailor|sailor||denizci|
 kid_sea_beach.crew|crew||mürettebat|tayfa
 kid_sea_beach.pirate|pirate||korsan|
-kid_sea_beach.treasure|treasure||hazine|
+kid_sea_beach.treasure|treasure|treasure chest|hazine|
 @kind phrase
 kid_sea_beach.treasure_map|treasure map||hazine haritası|
 @kind word noun

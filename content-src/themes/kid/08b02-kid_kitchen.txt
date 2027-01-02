@@ -12,9 +12,9 @@ restaurant.napkin # napkin = peçete
 restaurant.recipe # recipe = tarif
 @kind word noun
 kid_kitchen.flour|flour||un|
-kid_kitchen.pan|pan||tava|
+kid_kitchen.pan|pan|frying pan|tava|
 kid_kitchen.pot|pot||tencere|
-kid_kitchen.teapot|teapot||çaydanlık|
+kid_kitchen.teapot|teapot||çaydanlık|demlik
 kid_kitchen.jar|jar||kavanoz|
 kid_kitchen.tray|tray||tepsi|
 kid_kitchen.jug|jug|pitcher|sürahi|

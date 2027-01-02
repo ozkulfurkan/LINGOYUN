@@ -24,7 +24,7 @@ cooking_2.freeze|freeze||dondurmak|
 cooking_2.defrost|defrost||buzunu çözmek|
 @kind phrase
 cooking_2.oven_glove|oven glove|oven mitt|fırın eldiveni|
-cooking_2.rolling_pin|rolling pin||oklava|merdane
+cooking_2.rolling_pin|rolling pin||merdane|oklava
 cooking_2.frying_pan|frying pan||tava|kızartma tavası
 @kind word noun
 cooking_2.saucepan|saucepan||sos tenceresi|küçük tencere

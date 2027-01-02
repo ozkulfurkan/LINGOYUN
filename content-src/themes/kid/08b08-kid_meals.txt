@@ -39,7 +39,7 @@ kid_meals.mayonnaise|mayonnaise|mayo|mayonez|
 kid_meals.vinegar|vinegar||sirke|
 kid_meals.raisin|raisin||kuru üzüm|
 kid_meals.cranberry|cranberry||kızılcık|
-kid_meals.raspberry|raspberry||ahududu|
+kid_meals.raspberry|raspberry||ahududu|frambuaz
 kid_meals.mango|mango||mango|
 kid_meals.avocado|avocado||avokado|
 kid_meals.zucchini|zucchini|courgette|kabak|

@@ -1141,7 +1141,8 @@
     "text": "run"
   },
   "action.sit": {
-    "text": "sit"
+    "text": "sit",
+    "alt": ["sit down"]
   },
   "action.play": {
     "text": "play"
@@ -1578,7 +1579,8 @@
     "text": "living room"
   },
   "home.computer": {
-    "text": "computer"
+    "text": "computer",
+    "alt": ["laptop"]
   },
   "home.knife": {
     "text": "knife"
@@ -2151,7 +2153,8 @@
     "text": "furniture"
   },
   "home.washing_machine": {
-    "text": "washing machine"
+    "text": "washing machine",
+    "alt": ["washer"]
   },
   "home.dishwasher": {
     "text": "dishwasher"
@@ -2173,7 +2176,8 @@
     "text": "stay"
   },
   "feeling.angry": {
-    "text": "angry"
+    "text": "angry",
+    "alt": ["mad"]
   },
   "feeling.afraid": {
     "text": "afraid",
@@ -4294,7 +4298,8 @@
     "text": "jeans"
   },
   "kid_clothes.vest": {
-    "text": "vest"
+    "text": "vest",
+    "alt": ["waistcoat"]
   },
   "kid_clothes.tie": {
     "text": "tie",
@@ -4381,7 +4386,8 @@
     "text": "lunchbox"
   },
   "kid_school.paintbrush": {
-    "text": "paintbrush"
+    "text": "paintbrush",
+    "alt": ["brush"]
   },
   "kid_school.marker": {
     "text": "marker"
@@ -4402,7 +4408,8 @@
     "text": "marbles"
   },
   "kid_toys.spinning_top": {
-    "text": "spinning top"
+    "text": "spinning top",
+    "alt": ["top"]
   },
   "kid_toys.whistle": {
     "text": "whistle"
@@ -4460,7 +4467,8 @@
     "alt": ["pail"]
   },
   "kid_toys.shovel": {
-    "text": "shovel"
+    "text": "shovel",
+    "alt": ["spade"]
   },
   "kid_toys.video_game": {
     "text": "video game"
@@ -6118,13 +6126,15 @@
     "text": "baker"
   },
   "kid_jobs.builder": {
-    "text": "builder"
+    "text": "builder",
+    "alt": ["construction worker"]
   },
   "kid_jobs.mechanic": {
     "text": "mechanic"
   },
   "kid_jobs.hairdresser": {
-    "text": "hairdresser"
+    "text": "hairdresser",
+    "alt": ["hair stylist"]
   },
   "kid_jobs.mail_carrier": {
     "text": "mail carrier",
@@ -6200,7 +6210,8 @@
     "text": "art"
   },
   "kid_music_art.painter": {
-    "text": "painter"
+    "text": "painter",
+    "alt": ["artist"]
   },
   "kid_music_art.paint": {
     "text": "paint"
@@ -8514,7 +8525,8 @@
     "text": "pot"
   },
   "kid_kitchen.pan": {
-    "text": "pan"
+    "text": "pan",
+    "alt": ["frying pan"]
   },
   "kid_kitchen.kettle": {
     "text": "kettle"
@@ -8809,7 +8821,8 @@
     "text": "pretty"
   },
   "body_care.sleepy": {
-    "text": "sleepy"
+    "text": "sleepy",
+    "alt": ["tired"]
   },
   "kid_bathroom.stomachache": {
     "text": "stomachache"
@@ -8893,7 +8906,8 @@
     "text": "van"
   },
   "kid_sea_beach.sailboat": {
-    "text": "sailboat"
+    "text": "sailboat",
+    "alt": ["sailing boat"]
   },
   "vehicles_1.ferry": {
     "text": "ferry"
@@ -9750,7 +9764,8 @@
     "text": "tape measure"
   },
   "kid_school_2.tape": {
-    "text": "tape"
+    "text": "tape",
+    "alt": ["sticky tape"]
   },
   "repairs_tools.rope": {
     "text": "rope"
@@ -10222,7 +10237,8 @@
     "text": "bride"
   },
   "celebrations.groom": {
-    "text": "groom"
+    "text": "groom",
+    "alt": ["bridegroom"]
   },
   "celebrations.wedding_dress": {
     "text": "wedding dress"
@@ -13804,7 +13820,8 @@
     "text": "lizard"
   },
   "kid_forest_animals.pigeon": {
-    "text": "pigeon"
+    "text": "pigeon",
+    "alt": ["dove"]
   },
   "kid_forest_animals.crow": {
     "text": "crow"
@@ -13862,7 +13879,8 @@
     "text": "lobster"
   },
   "kid_forest_animals.shrimp": {
-    "text": "shrimp"
+    "text": "shrimp",
+    "alt": ["prawn"]
   },
   "kid_forest_animals.walrus": {
     "text": "walrus"
@@ -14090,7 +14108,8 @@
     "text": "wheelbarrow"
   },
   "kid_garden.flowerpot": {
-    "text": "flowerpot"
+    "text": "flowerpot",
+    "alt": ["plant pot"]
   },
   "kid_garden.stem": {
     "text": "stem"
@@ -14252,7 +14271,8 @@
     "text": "pirate"
   },
   "kid_sea_beach.treasure": {
-    "text": "treasure"
+    "text": "treasure",
+    "alt": ["treasure chest"]
   },
   "kid_sea_beach.treasure_map": {
     "text": "treasure map"
@@ -14990,5 +15010,162 @@
   },
   "kid_work_city.roundabout": {
     "text": "roundabout"
+  },
+  "mini_people.mom": {
+    "text": "mom",
+    "alt": ["mum", "mother", "mommy"]
+  },
+  "mini_people.dad": {
+    "text": "dad",
+    "alt": ["father", "daddy"]
+  },
+  "mini_people.grandma": {
+    "text": "grandma",
+    "alt": ["grandmother", "granny"]
+  },
+  "mini_people.grandpa": {
+    "text": "grandpa",
+    "alt": ["grandfather", "granddad"]
+  },
+  "mini_people.friends": {
+    "text": "friends"
+  },
+  "mini_feelings.surprised": {
+    "text": "surprised"
+  },
+  "mini_feelings.scared": {
+    "text": "scared",
+    "alt": ["afraid", "frightened"]
+  },
+  "mini_feelings.bored": {
+    "text": "bored"
+  },
+  "mini_feelings.confused": {
+    "text": "confused"
+  },
+  "mini_feelings.silly": {
+    "text": "silly",
+    "alt": ["goofy"]
+  },
+  "mini_jobs.police": {
+    "text": "police officer",
+    "alt": ["policeman", "cop"]
+  },
+  "mini_actions.draw": {
+    "text": "draw"
+  },
+  "mini_actions.wave": {
+    "text": "wave"
+  },
+  "mini_actions.brush_teeth": {
+    "text": "brush teeth"
+  },
+  "mini_music.maracas": {
+    "text": "maracas"
+  },
+  "mini_music.radio": {
+    "text": "radio"
+  },
+  "mini_school.blackboard": {
+    "text": "blackboard",
+    "alt": ["chalkboard", "board"]
+  },
+  "mini_school.paint": {
+    "text": "paint"
+  },
+  "mini_school.magnifying_glass": {
+    "text": "magnifying glass"
+  },
+  "mini_school.envelope": {
+    "text": "envelope"
+  },
+  "mini_sports.soccer_ball": {
+    "text": "soccer ball",
+    "alt": ["football"]
+  },
+  "mini_sports.skis": {
+    "text": "skis"
+  },
+  "mini_sports.dumbbell": {
+    "text": "dumbbell",
+    "alt": ["weight"]
+  },
+  "mini_sea.stingray": {
+    "text": "stingray",
+    "alt": ["ray"]
+  },
+  "mini_sea.palm_tree": {
+    "text": "palm tree"
+  },
+  "mini_sea.beach_umbrella": {
+    "text": "beach umbrella",
+    "alt": ["parasol"]
+  },
+  "mini_sea.life_buoy": {
+    "text": "life buoy",
+    "alt": ["life ring"]
+  },
+  "mini_sea.flippers": {
+    "text": "flippers",
+    "alt": ["fins"]
+  },
+  "mini_tasty.croissant": {
+    "text": "croissant"
+  },
+  "mini_chores.apron": {
+    "text": "apron"
+  },
+  "mini_chores.whisk": {
+    "text": "whisk"
+  },
+  "mini_chores.rolling_pin": {
+    "text": "rolling pin"
+  },
+  "mini_chores.trash_can": {
+    "text": "trash can",
+    "alt": ["garbage can", "bin"]
+  },
+  "mini_chores.hair_dryer": {
+    "text": "hair dryer"
+  },
+  "mini_garden.cactus": {
+    "text": "cactus"
+  },
+  "mini_garden.watering_can": {
+    "text": "watering can"
+  },
+  "mini_garden.well": {
+    "text": "well"
+  },
+  "mini_garden.scarecrow": {
+    "text": "scarecrow"
+  },
+  "mini_garden.windmill": {
+    "text": "windmill"
+  },
+  "mini_garden.axe": {
+    "text": "axe",
+    "alt": ["ax"]
+  },
+  "mini_party.bow_tie": {
+    "text": "bow tie"
+  },
+  "mini_party.party_hat": {
+    "text": "party hat"
+  },
+  "mini_tales.magic_wand": {
+    "text": "magic wand",
+    "alt": ["wand"]
+  },
+  "mini_tales.magic_lamp": {
+    "text": "magic lamp"
+  },
+  "mini_tales.flying_carpet": {
+    "text": "flying carpet",
+    "alt": ["magic carpet"]
+  },
+  "mini_space.moon_rover": {
+    "text": "moon rover",
+    "alt": ["lunar rover"]
   }
 }

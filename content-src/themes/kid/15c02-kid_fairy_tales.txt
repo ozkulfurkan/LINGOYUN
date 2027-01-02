@@ -19,14 +19,14 @@ kid_fairy_tales.shield|shield||kalkan|
 kid_fairy_tales.giant|giant||dev|
 kid_fairy_tales.dwarf|dwarf||cüce|
 kid_fairy_tales.witch|witch||cadı|
-kid_fairy_tales.wizard|wizard||büyücü|
+kid_fairy_tales.wizard|wizard||büyücü|sihirbaz
 kid_fairy_tales.wand|wand||değnek|sihirli değnek
 @kind phrase
 kid_fairy_tales.magic_carpet|magic carpet||uçan halı|
 @kind word noun
 kid_fairy_tales.genie|genie||cin|
 kid_fairy_tales.mermaid|mermaid||deniz kızı|
-kid_fairy_tales.unicorn|unicorn||tek boynuzlu at|
+kid_fairy_tales.unicorn|unicorn||tek boynuzlu at|unicorn
 kid_fairy_tales.monster|monster||canavar|
 kid_fairy_tales.ghost|ghost||hayalet|
 kid_fairy_tales.hero|hero||kahraman|

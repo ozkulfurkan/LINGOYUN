@@ -16,7 +16,7 @@ kid_garden.bench|bench||bank|
 kid_garden.rose|rose||gül|
 kid_garden.tulip|tulip||lale|
 kid_garden.daisy|daisy||papatya|
-kid_garden.sunflower|sunflower||ayçiçeği|
+kid_garden.sunflower|sunflower||ayçiçeği|günebakan
 kid_garden.ivy|ivy||sarmaşık|
 kid_garden.weed|weed||yabani ot|ot
 @kind phrase
@@ -25,7 +25,7 @@ kid_garden.vegetable_garden|vegetable garden||sebze bahçesi|
 @kind word noun
 kid_garden.greenhouse|greenhouse||sera|
 kid_garden.wheelbarrow|wheelbarrow||el arabası|
-kid_garden.flowerpot|flowerpot||saksı|
+kid_garden.flowerpot|flowerpot|plant pot|saksı|
 kid_garden.stem|stem||sap|gövde
 kid_garden.petal|petal||taç yaprağı|taç yaprak
 @kind word verb
@@ -38,13 +38,13 @@ kid_garden.stone|stone||taş|
 kid_garden.path|path||yol|patika
 kid_garden.ladder|ladder||merdiven|
 kid_garden.shed|shed||kulübe|baraka
-kid_garden.birdhouse|birdhouse||kuş evi|
+kid_garden.birdhouse|birdhouse||kuş evi|kuş yuvası
 @kind word verb
 kid_garden.hammock|hammock||hamak|
 @kind word noun
 kid_garden.barbecue|barbecue||mangal|
 kid_garden.tent|tent||çadır|
-kid_garden.acorn|acorn||meşe palamudu|
+kid_garden.acorn|acorn||meşe palamudu|palamut
 @kind phrase
 kid_garden.pine_cone|pine cone||kozalak|
 @kind word noun

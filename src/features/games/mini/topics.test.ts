@@ -25,7 +25,7 @@ describe('open topics', () => {
   it('starts with the first four; a finished one opens the next and stays open', () => {
     expect(ids(NO_TOPICS)).toEqual(['colors', 'numbers', 'animals', 'produce']);
     expect(ids(done('numbers'))).toEqual(['colors', 'numbers', 'animals', 'produce', 'body']);
-    expect(ids(done(...worlds.map((w) => w.id)))).toHaveLength(12);
+    expect(ids(done(...worlds.map((w) => w.id)))).toHaveLength(27);
   });
 
   it("a grown-up's choice replaces that and does not grow on its own", () => {

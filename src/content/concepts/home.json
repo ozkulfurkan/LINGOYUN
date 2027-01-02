@@ -367,22 +367,25 @@
     "id": "home.computer",
     "topic": "home",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["noun"],
+    "image": "pic.computer"
   },
   {
     "id": "home.knife",
     "topic": "home",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["noun"],
+    "image": "pic.knife"
   },
   {
     "id": "home.bottle",
     "topic": "home",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["noun"],
+    "image": "pic.bottle"
   },
   {
     "id": "home.stairs",
@@ -465,8 +468,9 @@
     "id": "home.washing_machine",
     "topic": "home",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["noun"],
+    "image": "pic.washing_machine"
   },
   {
     "id": "home.dishwasher",

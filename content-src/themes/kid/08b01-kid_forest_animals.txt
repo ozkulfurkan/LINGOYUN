@@ -14,7 +14,7 @@ kid_forest_animals.skunk|skunk||kokarca|
 kid_forest_animals.badger|badger||porsuk|
 kid_forest_animals.rat|rat||sıçan|fare
 kid_forest_animals.lizard|lizard||kertenkele|
-kid_forest_animals.pigeon|pigeon||güvercin|
+kid_forest_animals.pigeon|pigeon|dove|güvercin|
 kid_forest_animals.crow|crow||karga|
 kid_forest_animals.seagull|seagull||martı|
 kid_forest_animals.swan|swan||kuğu|
@@ -31,10 +31,10 @@ kid_forest_animals.bull|bull||boğa|
 kid_forest_animals.llama|llama||lama|
 kid_forest_animals.jaguar|jaguar||jaguar|
 kid_forest_animals.chimpanzee|chimpanzee|chimp|şempanze|
-kid_forest_animals.seahorse|seahorse||denizatı|
+kid_forest_animals.seahorse|seahorse||denizatı|deniz atı
 kid_forest_animals.starfish|starfish||denizyıldızı|deniz yıldızı
 kid_forest_animals.lobster|lobster||ıstakoz|
-kid_forest_animals.shrimp|shrimp||karides|
+kid_forest_animals.shrimp|shrimp|prawn|karides|
 kid_forest_animals.walrus|walrus||mors|
 kid_forest_animals.chameleon|chameleon||bukalemun|
 kid_forest_animals.scorpion|scorpion||akrep|

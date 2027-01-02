@@ -50,7 +50,7 @@ kid_family.age # age = yaş
 @kind word noun
 kid_describing_2.pretty|pretty||hoş|güzel
 @kind word adjective
-body_care.sleepy|sleepy||uykulu|
+body_care.sleepy|sleepy|tired|uykulu|
 @kind word noun
 kid_bathroom.stomachache|stomachache||karın ağrısı|mide ağrısı
 body_care.backache|backache||sırt ağrısı|bel ağrısı

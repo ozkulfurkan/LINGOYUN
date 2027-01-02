@@ -8,7 +8,7 @@ Kullanıcıyla **Türkçe** konuş. Kod, değişken adları ve commit mesajları
 
 | Grup     | Profil tipi | Seviye                                     | Seviye testi |
 | -------- | ----------- | ------------------------------------------ | ------------ |
-| 2–7 yaş  | `mini`      | 12 konu × 4 aşama, 300 kelime, resim + ses | **Yok**      |
+| 2–7 yaş  | `mini`      | 27 konu × 4 aşama, 600 kelime, resim + ses | **Yok**      |
 | 7–12 yaş | `kid`       | Numaralı temalar (iç bant L1–L10)          | Var          |
 | Yetişkin | `adult`     | Numaralı temalar (iç bant A1–C2)           | Var          |
 

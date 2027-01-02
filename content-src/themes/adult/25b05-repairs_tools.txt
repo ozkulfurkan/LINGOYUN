@@ -8,7 +8,7 @@ repairs_tools.screw|screw||vida|
 repairs_tools.drill|drill||matkap|
 repairs_tools.saw|saw||testere|
 repairs_tools.pliers|pliers||pense|
-repairs_tools.wrench|wrench|spanner|İngiliz anahtarı|
+repairs_tools.wrench|wrench|spanner|İngiliz anahtarı|somun anahtarı
 @kind phrase
 repairs_tools.tape_measure|tape measure||şerit metre|metre
 @kind word noun

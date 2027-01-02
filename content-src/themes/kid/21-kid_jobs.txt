@@ -14,9 +14,9 @@ kid_jobs.pilot|pilot||pilot|
 kid_jobs.vet|vet|veterinarian|veteriner|hayvan doktoru
 health.dentist # dentist = diş hekimi
 kid_jobs.baker|baker||fırıncı|
-kid_jobs.builder|builder||inşaat işçisi|yapı ustası
+kid_jobs.builder|builder|construction worker|inşaat işçisi|yapı ustası;inşaatçı
 kid_jobs.mechanic|mechanic||tamirci|araba tamircisi;oto tamircisi
-kid_jobs.hairdresser|hairdresser||kuaför|berber
+kid_jobs.hairdresser|hairdresser|hair stylist|kuaför|berber
 kid_jobs.mail_carrier|mail carrier|mailman;postman;mail man|postacı|
 kid_jobs.scientist|scientist||bilim insanı|bilim adamı
 work.engineer # engineer = mühendis

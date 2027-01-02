@@ -94,8 +94,9 @@
     "id": "leisure.gift",
     "topic": "leisure",
     "kind": "word",
-    "ageGroups": ["adult", "kid"],
-    "tags": ["noun"]
+    "ageGroups": ["mini", "adult", "kid"],
+    "tags": ["noun"],
+    "image": "pic.gift"
   },
   {
     "id": "leisure.birthday",

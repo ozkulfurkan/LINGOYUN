@@ -16,6 +16,7 @@ import health from './concepts/health.json';
 import home from './concepts/home.json';
 import idioms from './concepts/idioms.json';
 import leisure from './concepts/leisure.json';
+import mini from './concepts/mini.json';
 import money from './concepts/money.json';
 import nature from './concepts/nature.json';
 import path from './concepts/path.json';
@@ -70,6 +71,7 @@ export const content: ContentBundle = {
     ...falseFriends,
     ...restaurant,
     ...path,
+    ...mini,
   ] as Concept[],
   languages: {
     tr: { words: trWords, sentences: trSentences },
