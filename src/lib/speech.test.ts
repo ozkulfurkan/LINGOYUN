@@ -1,6 +1,6 @@
 import * as Speech from 'expo-speech';
 
-import { clipFor, narrate, readAloud, speakSequence, stopSpeaking } from './speech';
+import { clipFor, narrate, readAloud, speak, speakSequence, stopSpeaking } from './speech';
 
 import type { AudioStatusLike } from './sound';
 
@@ -58,11 +58,12 @@ describe('clipFor', () => {
 });
 
 describe('speakSequence', () => {
-  it('speaks everything through the phone when nothing is recorded', () => {
+  it('speaks everything through the phone when nothing is recorded', async () => {
     speakSequence([
       { text: 'Hangisi?', language: 'tr' },
       { text: 'pear', language: 'en' },
     ]);
+    await flush();
     expect(spoken()).toEqual(['Hangisi?', 'pear']);
     expect(played).toEqual([]);
   });
@@ -116,6 +117,71 @@ describe('speakSequence', () => {
     stopSpeaking();
     players[0].listener?.({ didJustFinish: true });
     await flush();
+    expect(spoken()).toEqual([]);
+  });
+});
+
+describe('a voice that does not start (BUG-8)', () => {
+  const silent = () => jest.mocked(Speech.speak).mockImplementationOnce(() => undefined);
+  beforeEach(() => {
+    jest.mocked(Speech.stop).mockClear();
+    jest.useFakeTimers();
+  });
+  afterEach(() => {
+    stopSpeaking();
+    jest.useRealTimers();
+  });
+
+  it('asks once more when iOS swallows the word', () => {
+    silent();
+    speak('pear', 'en');
+    expect(spoken()).toEqual(['pear']);
+    jest.advanceTimersByTime(2_000);
+    expect(spoken()).toEqual(['pear', 'pear']);
+    jest.advanceTimersByTime(60_000);
+    expect(spoken()).toHaveLength(2);
+  });
+
+  it('leaves a voice alone that has started', () => {
+    jest.mocked(Speech.speak).mockImplementationOnce((_text, options) => {
+      (options as { onStart(): void }).onStart();
+    });
+    speak('a longer sentence', 'en');
+    jest.advanceTimersByTime(5_000);
+    expect(spoken()).toHaveLength(1);
+  });
+
+  it('never asks again after it was stopped', () => {
+    silent();
+    speak('pear', 'en');
+    stopSpeaking();
+    jest.advanceTimersByTime(5_000);
+    expect(spoken()).toEqual(['pear']);
+  });
+
+  it('stops the phone only while it talks, so new words are not taken along', () => {
+    speak('pear', 'en'); // the mock finishes at once
+    speak('plum', 'en');
+    expect(Speech.stop).not.toHaveBeenCalled();
+    silent();
+    speak('fig', 'en');
+    speak('lime', 'en');
+    expect(Speech.stop).toHaveBeenCalledTimes(1);
+  });
+
+  it.each(['breaks', 'never starts'])('reads a clip itself when it %s', async (how) => {
+    speak('apple', 'en');
+    expect(played).toEqual([7]);
+    if (how === 'breaks') players[0].listener?.({ didJustFinish: false, error: 'gone' });
+    else jest.advanceTimersByTime(3_000);
+    await jest.advanceTimersByTimeAsync(0);
+    expect(spoken()).toEqual(['apple']);
+  });
+
+  it('lets a clip that has started play to its end', async () => {
+    speak('apple', 'en');
+    players[0].listener?.({ didJustFinish: false, currentTime: 0.2 });
+    await jest.advanceTimersByTimeAsync(10_000);
     expect(spoken()).toEqual([]);
   });
 });

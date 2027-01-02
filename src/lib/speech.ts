@@ -1,4 +1,5 @@
 import * as Speech from 'expo-speech';
+import { Platform } from 'react-native';
 
 import { getLanguage, type LanguageCode } from '@/features/languages';
 import { partAt } from '@/features/stories/reader';
@@ -15,7 +16,16 @@ const NARRATION_TICK_MS = 100;
 /** A recording that has not started by then hands over to the phone's voice. */
 const NARRATION_START_MS = 4_000;
 /** A clip that never reports its end must not block what comes after it. */
-const CLIP_TIMEOUT_MS = 8_000;
+const CLIP_TIMEOUT_MS = 20_000;
+/** A clip that has not started by then is read by the phone instead. */
+const CLIP_START_MS = 2_500;
+/**
+ * iOS sometimes swallows an utterance asked for right after another one was
+ * stopped: when it has not started by then, it is asked for once more.
+ */
+const SPEECH_START_MS = 1_500;
+/** The longest a phone voice can take: a fixed wait and a slow pace per letter. */
+const speechLimitMs = (text: string, slow: boolean) => 6_000 + text.length * (slow ? 300 : 150);
 
 export type SpokenPart = {
   text: string;
@@ -36,6 +46,8 @@ export function clipFor(
 // Every new utterance gets a number; parts of an older one stop when it changes.
 let generation = 0;
 let current: AudioPlayerLike | null = null;
+/** Ends the wait for the phone's voice; set while it has words it has not finished. */
+let endTalk: (() => void) | null = null;
 
 /** Stops one utterance, and only while it is still the one playing. */
 export type CancelSpeech = () => void;
@@ -52,10 +64,7 @@ export function speak(text: string, language: LanguageCode, { slow = false } = {
   // The slow button is for the phone's speech: recordings have one speed.
   if (!slow && clipFor(text, language) !== null) return speakSequence([{ text, language }]);
   stopSpeaking();
-  Speech.speak(text, {
-    language: getLanguage(language).ttsVoice,
-    ...(slow ? { rate: SLOW_RATE } : {}),
-  });
+  void say({ text, language }, generation, slow);
   return cancelFor(generation);
 }
 
@@ -70,7 +79,9 @@ export function stopSpeaking(): void {
     }
     current = null;
   }
-  // Stopping when nothing is playing, or on a device without speech, is harmless.
+  // Only when it is talking: a stop just before new words can take them along.
+  if (!endTalk) return;
+  endTalk();
   Speech.stop().catch(() => undefined);
 }
 
@@ -82,15 +93,10 @@ export function stopSpeaking(): void {
 export function speakSequence(parts: readonly SpokenPart[]): CancelSpeech {
   stopSpeaking();
   const cancel = cancelFor(generation);
-  const said = parts.filter((p) => p.text.trim());
-  if (!said.some((p) => clipFor(p.text, p.language) !== null)) {
-    // No recordings: the platform engines queue utterances themselves.
-    for (const { text, language } of said) {
-      Speech.speak(text, { language: getLanguage(language).ttsVoice });
-    }
-    return cancel;
-  }
-  void playParts(said, generation);
+  void playParts(
+    parts.filter((p) => p.text.trim()),
+    generation,
+  );
   return cancel;
 }
 
@@ -100,7 +106,7 @@ async function playParts(parts: readonly SpokenPart[], run: number): Promise<voi
     const clip = clipFor(part.text, part.language);
     if (clip !== null && (await playClip(clip, run))) continue;
     if (run !== generation) return;
-    await say(part);
+    await say(part, run);
   }
 }
 
@@ -118,6 +124,7 @@ function playClip(clip: number, run: number): Promise<boolean> {
     current = player;
     const finish = (played: boolean) => {
       clearTimeout(timer);
+      clearTimeout(starter);
       subscription?.remove();
       if (current === player) {
         current = null;
@@ -130,8 +137,11 @@ function playClip(clip: number, run: number): Promise<boolean> {
       resolve(played || run !== generation);
     };
     const timer = setTimeout(() => finish(true), CLIP_TIMEOUT_MS);
+    const starter = setTimeout(() => finish(false), CLIP_START_MS);
     const subscription = player.addListener?.('playbackStatusUpdate', (status) => {
-      if (status.didJustFinish) finish(true);
+      if (status.error) return finish(false);
+      if (status.didJustFinish) return finish(true);
+      if ((status.currentTime ?? 0) > 0) clearTimeout(starter);
     });
     try {
       player.play();
@@ -168,7 +178,7 @@ export function readAloud(
       const clip = slow || part.pitch !== undefined ? null : clipFor(part.text, part.language);
       if (clip !== null && (await playClip(clip, run))) continue;
       if (run !== generation) return;
-      await say(part, slow);
+      await say(part, run, slow);
     }
     if (run === generation) onDone?.();
   })();
@@ -251,15 +261,48 @@ export function narrate(
   return cancel;
 }
 
-function say({ text, language, pitch }: SpokenPart, slow = false): Promise<void> {
+/** The phone's voice; resolves when it is done, was stopped or cannot speak. Never hangs. */
+function say({ text, language, pitch }: SpokenPart, run: number, slow = false): Promise<void> {
   return new Promise((resolve) => {
-    Speech.speak(text, {
-      language: getLanguage(language).ttsVoice,
-      ...(slow ? { rate: SLOW_RATE } : {}),
-      ...(pitch !== undefined ? { pitch } : {}),
-      onDone: () => resolve(),
-      onStopped: () => resolve(),
-      onError: () => resolve(),
-    });
+    let attempt = 0;
+    let over = false;
+    let starter: ReturnType<typeof setTimeout> | undefined;
+    const end = () => {
+      if (over) return;
+      over = true;
+      clearTimeout(starter);
+      clearTimeout(limit);
+      if (endTalk === end) endTalk = null;
+      resolve();
+    };
+    const limit = setTimeout(end, speechLimitMs(text, slow));
+    const ask = () => {
+      const mine = ++attempt;
+      // The events of a first try that was given up must not end the second one.
+      const ifMine = (then: () => void) => () => {
+        if (mine === attempt) then();
+      };
+      Speech.speak(text, {
+        language: getLanguage(language).ttsVoice,
+        ...(slow ? { rate: SLOW_RATE } : {}),
+        ...(pitch !== undefined ? { pitch } : {}),
+        onStart: ifMine(() => clearTimeout(starter)),
+        onDone: ifMine(end),
+        onStopped: ifMine(end),
+        onError: ifMine(end),
+      });
+    };
+    endTalk = end;
+    // Android loads its voice on first use, which can take seconds, and then
+    // says everything asked so far: a second try there would be heard twice.
+    if (Platform.OS === 'ios') {
+      starter = setTimeout(() => {
+        if (over || run !== generation) return;
+        attempt++;
+        Speech.stop().catch(() => undefined);
+        ask();
+      }, SPEECH_START_MS);
+    }
+    ask();
   });
 }

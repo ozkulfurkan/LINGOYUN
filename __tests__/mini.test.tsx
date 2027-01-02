@@ -18,7 +18,8 @@ import { loadTopics, saveTopics } from '@/storage/topics';
 import { clearTestAccess, startTestTrial } from '../test-support/access';
 
 jest.mock('expo-speech', () => ({
-  speak: jest.fn(),
+  // Each part is over at once, so the next one is spoken.
+  speak: jest.fn((_text: string, options?: { onDone?: () => void }) => options?.onDone?.()),
   stop: jest.fn(() => Promise.resolve()),
 }));
 

@@ -32,7 +32,7 @@ Bir quiz uygulaması ile bir oyun arasındaki fark buradadır. Her etkileşim **
 
 - Yanlış cevap asla "kaybettin" ekranı değildir: doğruyu göster, kısa bir an bekle, devam et.
 - Yetişkin modunda aynı sistem, daha kısa ve daha az gösterişli (`adult` motion profili).
-- Ses ve titreşim ayarlardan kapatılabilir; sessiz modda ses çalma (iOS'ta `playsInSilentMode: false`).
+- Ses ve titreşim ayarlardan kapatılabilir; iOS sessiz anahtarında da ses çalar (`playsInSilentMode: true`, BUG-8: dinleme sorusu sessiz kalırsa cevaplanamaz); oyuncular yalnızca `loadAudio()` ile açılır.
 - Bir sonraki soru, önceki geri bildirim bitmeden **otomatik** gelmez; çocuk ritmi kendisi belirler (2–7 yaşta "devam" karakter dokunuşuyla).
 
 ## Test
